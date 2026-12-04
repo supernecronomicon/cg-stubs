@@ -5,6 +5,7 @@ import hwebserver
 import sop
 from _hwebserver import *
 import asyncio
+import haio as haio
 import threading
 import typing
 from _hwebserver import PyServer as PyServer, PyURLHandler as PyURLHandler, PyWebSocket as PyWebSocket, Request as Request, Response as Response, webServerSeverity as webServerSeverity, webServerVerbosity as webServerVerbosity

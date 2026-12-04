@@ -43,6 +43,7 @@ from mypy.nodes import (
     Decorator,
     Expression,
     FuncDef,
+    Import,
     ImportFrom,
     OverloadedFuncDef,
     SymbolNode,
@@ -441,6 +442,13 @@ class ASTStubGenerator(mypy.stubgen.ASTStubGenerator):
         super().__init__(*args, **kwargs)
         self._in_method = False
         self._overlay_private_names: set[str] | None = None
+
+    def visit_import(self, o: Import) -> None:
+        super().visit_import(o)
+        # Preserve explicit module reexports when a later plain import repeats them.
+        for name, as_name in o.ids:
+            if as_name == name:
+                self.import_tracker.reexport(name)
 
     def visit_import_from(self, o: ImportFrom) -> None:
         super().visit_import_from(o)

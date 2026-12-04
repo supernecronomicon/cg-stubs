@@ -4205,7 +4205,7 @@ class _clone_Connection:
 # don't cover.
 class Error:
     @replace
-    def __init__(self, message: str = ..., /) -> None: ...
+    def __init__(self, message: str | None = ..., /) -> None: ...
 
 
 class NotAvailable:
@@ -4441,7 +4441,7 @@ class dop:
 
 class DopObject:
     # The geometry is None when the data has no guide geometry.
-    def guideGeometry(self, data_name: str, time: float) -> Tuple[Optional[Geometry], Matrix4]: ...
+    def guideGeometry(self, data_name: str | None, time: float) -> Tuple[Optional[Geometry], Matrix4]: ...
 
 
 class DopRecord:
@@ -5438,3 +5438,8 @@ class logging:
     LogEntry: TypeAlias = _logging_LogEntry
     MemorySink: TypeAlias = _logging_MemorySink
     Sink: TypeAlias = _logging_Sink
+
+
+class SopVerb:
+    @replace
+    def execute(self, dest: Geometry, inputs: Sequence[Geometry | None]) -> None: ...
