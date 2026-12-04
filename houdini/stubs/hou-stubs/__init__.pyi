@@ -8312,7 +8312,7 @@ class Error(Exception):
 
     """
     thisown: bool
-    def __init__(self, message: str = ..., /) -> None:
+    def __init__(self, message: str | None = ..., /) -> None:
         """
 
         hou.Error
@@ -33766,7 +33766,7 @@ class DopObject(DopData):
           >     return result
 
         '''
-    def guideGeometry(self, data_name: str, time: float) -> Tuple[Optional[Geometry], Matrix4]:
+    def guideGeometry(self, data_name: str | None, time: float) -> Tuple[Optional[Geometry], Matrix4]:
         """
 
         guideGeometry(self, data_name, time) -> tuple of hou.Goemetry and
@@ -82952,7 +82952,7 @@ class SopVerb(OpVerb):
     """
     thisown: bool
     def __init__(self, *, no_constructor: Never) -> None: ...
-    def execute(self, dest: Geometry, inputs: Sequence[Geometry]) -> None:
+    def execute(self, dest: Geometry, inputs: Sequence[Geometry | None]) -> None:
         """
 
         execute(self, destgeo, inputgeolist)

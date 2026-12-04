@@ -1,3 +1,4 @@
+import haio as haio
 import asyncio
 import threading
 from collections.abc import Awaitable, Callable, Iterable, Mapping, MutableMapping, Sequence
