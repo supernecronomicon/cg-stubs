@@ -46,3 +46,8 @@ rez env houdini-22 -- ./stubgen_houdini.sh
 `stubgen_houdini.py` generates `hou`; `stubgen_houdini_libs.py` generates everything else. Both
 merge in the annotation overlays. For a new Houdini version, see
 [annotate/README.md](annotate/README.md#upgrading-to-a-new-houdini-version).
+
+## Fork integration direction
+
+For this fork's public `hou` and `pdg` migration, the canonical architecture principles are in
+[ADR 0001](../docs/adr/0001-houdini-integration.md). It records the agreed package, evidence and delivery boundaries.
