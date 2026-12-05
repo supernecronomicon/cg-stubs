@@ -1,0 +1,126 @@
+{
+  "version": "22.0.508",
+  "functions": [
+    "pdg.AttributeOwner.attribValue",
+    "pdg.AttributeOwner.attribArray"
+  ],
+  "newly_typed": 0,
+  "existing_signature_improvements": 0,
+  "native": {
+    "complete": true,
+    "runtime_version": "22.0.508",
+    "exercise_sha256": "d9fa31083bed1c00202ec61aa1a3acad7665e02d6ed5484d3c6c2e96b809d13c",
+    "callbacks": 1,
+    "observations": [
+      {
+        "name": "integer",
+        "array_type": "list",
+        "values": [
+          11,
+          23
+        ],
+        "element_types": [
+          "int",
+          "int"
+        ]
+      },
+      {
+        "name": "float",
+        "array_type": "list",
+        "values": [
+          2.75,
+          4.5
+        ],
+        "element_types": [
+          "float",
+          "float"
+        ]
+      },
+      {
+        "name": "string",
+        "array_type": "list",
+        "values": [
+          "before",
+          "after"
+        ],
+        "element_types": [
+          "str",
+          "str"
+        ]
+      }
+    ],
+    "negative_observations": [
+      {
+        "case": "missing_name",
+        "outcome": "returned",
+        "type": "NoneType",
+        "value": null
+      },
+      {
+        "case": "out_of_range",
+        "outcome": "returned",
+        "type": "NoneType",
+        "value": null
+      },
+      {
+        "case": "wrong_name",
+        "outcome": "raised",
+        "exception": "TypeError"
+      },
+      {
+        "case": "wrong_index",
+        "outcome": "raised",
+        "exception": "TypeError"
+      }
+    ],
+    "newly_typed": 0,
+    "holder_type": "_pdg.WorkItemHolder",
+    "generation_type": "generationType.Static",
+    "work_item_count": 1,
+    "cleanup_preserved_scene": true,
+    "cleanup_preserved_contexts": true
+  },
+  "native_receipt_sha256": "ac7359121e7a16fd44021bebcb2de04128f18380c88de32f9da9ae10614c4a17",
+  "static": {
+    "passed": true,
+    "wheel_sha256": "4fd9b1919213d3e0d12612059e088c1531682169a4f89198efd154ebe1b712d7",
+    "diagnostics": {
+      "pdg_scalar_positive.py": [],
+      "pdg_scalar_negative.py": [
+        [
+          5,
+          22,
+          "arg-type"
+        ],
+        [
+          6,
+          33,
+          "arg-type"
+        ]
+      ]
+    },
+    "providers_relative_to_environment": {
+      "pdg": "lib/python3.13/site-packages/pdg-stubs/__init__.pyi",
+      "_pdg": "lib/python3.13/site-packages/_pdg-stubs/__init__.pyi"
+    },
+    "fixture_sha256": {
+      "pdg_scalar_positive.py": "68170683ee2c9a2794a66b09ddf9c1ea003d0e60aa5ded697c8237d51da28ab7",
+      "pdg_scalar_negative.py": "bc4806528ccce7ce8ab5bf2bd5009394f9f319a5a99b4f730334951ded85d051"
+    },
+    "stdout_sha256": "e0f5b9de092b647310f1953f4b3aa34cc35c7838a41407389f0947c853a7b917",
+    "verbose_log_sha256": "8b37ff555a99de4111d3a4b20c0fd75ee3d6f78ef7a3a2007aa36409f5c948c1",
+    "reused_unchanged_original_scalar_scheduler_report_sha256": "20e16349fc34f7c9d9afbfcfca4bacc62c5ad8534f2b2b5b0696945a5bae7e68",
+    "reuse_reason": "The installed wheel and original callers have not changed; run only the two new scalar PDG callers. Provider paths from this focused verbose run match the installed wheel bytes.",
+    "versions": {
+      "python": "3.13.15 (main, Sep  1 2026, 14:18:08) [Clang 22.1.3 ]",
+      "mypy": "1.16.1",
+      "types-houdini": "22.0.508.2"
+    }
+  },
+  "static_receipt_sha256": "b45b3aed565a84ed7f8e2d0aad0e18c3ac3108f549b33c4938c04daad032f86c",
+  "limits": [
+    "Validation only: the two shared return annotations still use Any. Positive callers explicitly assert Any, not precise scalar return types.",
+    "Integer, float and string values on one owned work item only; arbitrary Python objects and other attribute families remain open.",
+    "Missing names and out-of-range indices returned None; malformed name/index shapes raised TypeError. No general exception or missing-value contract inferred."
+  ]
+}
