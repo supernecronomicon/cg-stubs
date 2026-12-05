@@ -1,0 +1,105 @@
+{
+  "version": "22.0.508",
+  "functions": [
+    "hou.ChopNode.cachedUserData",
+    "hou.ChopNode.cachedUserDataDict"
+  ],
+  "declaration_owners": [
+    "hou.OpNode.cachedUserData",
+    "hou.OpNode.cachedUserDataDict"
+  ],
+  "newly_typed": 2,
+  "existing_signature_improvements": 0,
+  "native": {
+    "complete": true,
+    "runtime_version": "22.0.508",
+    "exercise_sha256": "e8889df16ea0cd5375f41fc0c54c155c685a33e900bd7c866031a6b302314693",
+    "observations": [
+      {
+        "key": "integer",
+        "type": "int",
+        "same_object_by_key": true,
+        "same_object_by_dict": true
+      },
+      {
+        "key": "dictionary",
+        "type": "dict",
+        "same_object_by_key": true,
+        "same_object_by_dict": true
+      },
+      {
+        "key": "none",
+        "type": "NoneType",
+        "same_object_by_key": true,
+        "same_object_by_dict": true
+      },
+      {
+        "key": "object",
+        "type": "StoredObject",
+        "same_object_by_key": true,
+        "same_object_by_dict": true
+      }
+    ],
+    "newly_typed": 0,
+    "node_class": "hou.ChopNode",
+    "missing_key_returns_none": true,
+    "none_key_preserved": true,
+    "cleanup_preserved_scene": true
+  },
+  "native_receipt_sha256": "a22caeada5f68cf254ecfc89469a8bbab736657ea390c969d9709397fa2e8cdb",
+  "generation": {
+    "overlay_sha256": "801529bcc670d1e8649835b2e7273774dfd0cfefa434cd0905ac7bf6bc361a00",
+    "selected_overlay_sha256": "e287db04dcc85dbb823bcd0466ebefd2387206b5fc909ff6cd7b078966752ce7",
+    "generated_sha256": "05da3d57af7f756227afc9c7aa26342782ddd00a5f0d613f24504a5b605525e1",
+    "overlay_engine_sha256": "decc33431d8240c3eaea709a6f9868bd58aa7a33aea5c58188e138362130cb0b",
+    "scope": "Selected two real OpNode overlay methods through existing annotation_overlays.merge(stub=True); exact two-line generated change. Full apply_overlay also reorders unrelated preamble, retained externally rather than committed."
+  },
+  "wheel": {
+    "wheel_sha256": "84b18910abe74f965782d252e239df4baac288bd02b3d733e00ae6993542e1cc",
+    "stub_files": 2165,
+    "changed_stubs": [
+      "hou-stubs/__init__.pyi"
+    ],
+    "installed": false,
+    "published": false
+  },
+  "baseline_static": {
+    "wheel_sha256": "4fd9b1919213d3e0d12612059e088c1531682169a4f89198efd154ebe1b712d7",
+    "positive_diagnostics": [
+      [
+        7,
+        5,
+        "assert-type"
+      ],
+      [
+        9,
+        5,
+        "assert-type"
+      ]
+    ],
+    "negative_diagnostics": [],
+    "receipt_sha256": "8d5016936c202d2b0f243d535c8b37ec94504deb52fa9be881461229b3c78324"
+  },
+  "source_static_diagnostics": {
+    "cached_positive.py": [],
+    "cached_negative.py": [
+      [
+        5,
+        5,
+        "attr-defined"
+      ],
+      [
+        6,
+        5,
+        "attr-defined"
+      ]
+    ]
+  },
+  "source_static_stdout_sha256": "a1b5d0874e682e5dcba5e2ac0eeadb4db02be5a7c0f4dfc2b0f95b6741e660ce",
+  "installed_static_status": "pending explicit per-request approval to install the reviewed changed wheel",
+  "limits": [
+    "Arbitrary cached Python objects and None remain accepted; no key-name-dependent return precision.",
+    "Native exercise uses one owned CHOP node and preserves object identity and missing-key/None distinction.",
+    "Source checks distinguish old Any returns from new object returns; changed-wheel installed checks are not yet run."
+  ]
+}
