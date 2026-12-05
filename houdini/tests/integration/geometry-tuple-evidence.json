@@ -1,0 +1,114 @@
+{
+  "version": "22.0.508",
+  "functions": [
+    "hou.Geometry.addAttrib",
+    "hou.Geometry.setGlobalAttribValue",
+    "hou.Geometry.attribValue"
+  ],
+  "newly_typed": 0,
+  "existing_signature_improvements": 0,
+  "declaration_change": "None: existing three method annotations already cover these tuple shapes.",
+  "native": {
+    "complete": true,
+    "runtime_version": "22.0.508",
+    "exercise_sha256": "046d2e2f69a7375e98f9dca959e7e20b5e7c5c0e84ca49d41654adfa2148b587",
+    "observations": [
+      {
+        "action": "set_by_name",
+        "lookup": "name",
+        "type": "tuple",
+        "value": [
+          4.0,
+          5.0,
+          6.0
+        ]
+      },
+      {
+        "action": "set_by_name",
+        "lookup": "handle",
+        "type": "tuple",
+        "value": [
+          4.0,
+          5.0,
+          6.0
+        ]
+      },
+      {
+        "action": "set_by_handle",
+        "lookup": "name",
+        "type": "tuple",
+        "value": [
+          4.0,
+          5.0,
+          6.0
+        ]
+      },
+      {
+        "action": "set_by_handle",
+        "lookup": "handle",
+        "type": "tuple",
+        "value": [
+          4.0,
+          5.0,
+          6.0
+        ]
+      }
+    ],
+    "negative_observations": [
+      {
+        "case": "object_element_default",
+        "exception": "TypeError"
+      },
+      {
+        "case": "object_element_value",
+        "exception": "TypeError"
+      }
+    ],
+    "newly_typed": 0,
+    "creation_value": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "creation_type": "tuple",
+    "cleanup_preserved_scene": true
+  },
+  "native_receipt_sha256": "2d8427fc639db4d97323fc4d28f4f368174bedfcdb2fdc705c62aa130232ef5c",
+  "static": {
+    "passed": true,
+    "diagnostics": {
+      "geometry_tuple_positive.py": [],
+      "geometry_tuple_negative.py": [
+        [
+          5,
+          54,
+          "arg-type"
+        ],
+        [
+          6,
+          46,
+          "arg-type"
+        ]
+      ]
+    },
+    "wheel_sha256": "84b18910abe74f965782d252e239df4baac288bd02b3d733e00ae6993542e1cc",
+    "provider": "lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+    "provider_matches_wheel_and_source": true,
+    "preserved_regressions": "cached-installed-final-20261206/report.json reused for unchanged hou declarations and original fixtures; PDG source checks separate",
+    "expected_diagnostics_exact": true,
+    "invocation": "Explicit prepared candidate consumer, isolated mypy strict checking with project-independent config; exact invocation retained in external receipt."
+  },
+  "static_receipt_sha256": "493d6bfaa4e862dbb0874d116701208d26b7c25e7ec22beea5ec18a5d5aab620",
+  "fixture_sha256": {
+    "geometry_tuple_native.py": "046d2e2f69a7375e98f9dca959e7e20b5e7c5c0e84ca49d41654adfa2148b587",
+    "geometry_tuple_positive.py": "f83ad06779af86e4208067652fa42330218bce994413d2cc376054346b2426df",
+    "geometry_tuple_negative.py": "aa249a6b4053c5765c52aa92503c4ce107bf825e46c0e450f1b7028ed9934ede"
+  },
+  "preserved_scalar_evidence_sha256": "cca0b3e45a5ddfa584123f9f14dec4032d1b7f08b8b3ba720c544995436eb035",
+  "limits": [
+    "Exactly three floating components in a global attribute; no key-specific return precision or other arity/array claim.",
+    "The object-element attempts raised TypeError; no general exception guarantee.",
+    "No new declaration owner is typed and these same three map rows add no distinct function coverage.",
+    "PDG return corrections in the preceding PR have separate source/native proof and still await changed-wheel installation approval."
+  ]
+}
