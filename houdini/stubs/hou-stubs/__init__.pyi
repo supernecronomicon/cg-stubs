@@ -13958,7 +13958,7 @@ class OpNode(Node):
 
 
         """
-    def cachedUserDataDict(self) -> dict[str, Any]:
+    def cachedUserDataDict(self) -> dict[str, object]:
         """
 
         cachedUserDataDict(self) -> dict of str to any python object`
@@ -14006,7 +14006,7 @@ class OpNode(Node):
 
 
         '''
-    def cachedUserData(self, name: str) -> Any:
+    def cachedUserData(self, name: str) -> object:
         '''
 
         cachedUserData(self, name) -> any python obect or None

@@ -519,3 +519,25 @@ The checkpoint map retains these four changes under `mapping_updates`, separatel
 from the native-call and installed-static evidence updates.
 The report-level tool fingerprints retain the initial comparison snapshot; the
 `mapping_updates` entry records the adapter hash used for this later mapping change.
+
+## Require checks before using cached node data
+
+The two existing `hou.OpNode` cached-data read methods now return `object` and
+`dict[str, object]`, including their public CHOP aliases. Callers must check a
+value's type before using specific methods. Arbitrary Python values, including
+`None`, remain supported; the key does not promise a particular return type.
+The existing overlay merge produces exactly the two selected return changes.
+
+`cached_data_native.py` stores an integer, dictionary, `None` and custom Python
+object on one owned CHOP node. Key and dictionary reads preserve object identity;
+a missing key returns `None`, while the dictionary distinguishes it from a key
+whose stored value is `None`. Cleanup passes. The baseline accepts unsafe member
+calls through `Any`; source checks reject both after the correction and accept
+the narrowed valid caller. The exact diagnostics are in `cached-diagnostics.json`.
+
+`cached-evidence.json` records two newly typed declaration owners, without double
+counting public aliases. This is annotation progress, not full usage completion.
+The reviewed changed wheel is built but not installed or released. Its installed
+validation awaits explicit approval for that exact wheel in the prepared managed
+consumer environment. The selected map rows have native evidence but no new
+installed-static credit until that validation passes.
