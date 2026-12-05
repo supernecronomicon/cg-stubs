@@ -22,9 +22,10 @@ def expired(signum, frame):
 signal.signal(signal.SIGALRM, expired)
 signal.alarm(90)
 output = Path(sys.argv[1])
+static_mode = '--static' in sys.argv[2:]
 result = {'complete': False, 'runtime_version': hou.applicationVersionString(),
           'exercise_sha256': hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
-          'callbacks': [], 'newly_typed': 0}
+          'callbacks': [], 'newly_typed': 0, 'requested_static_mode': static_mode}
 original = LocalScheduler.onStartCook
 
 
@@ -59,8 +60,20 @@ try:
     wedge = network.createNode('wedge', 'source')
     merge = network.createNode('merge', 'merge')
     merge.setInput(0, wedge)
-    merge.cookWorkItems(block=True)
+    if static_mode:
+        # Initialize TOPs without a PDG cook, then request the SDK's static mode.
+        merge.cookWorkItems(block=True, tops_only=True)
+        context = merge.getPDGGraphContext()
+        node = merge.getPDGNode()
+        assert context is not None and node is not None
+        result['cook_mode'] = 'StaticDepsFull'
+        result['context_cook_result'] = context.cook(True, pdg.cookType.StaticDepsFull, node.name)
+        assert result['context_cook_result'] is True
+    else:
+        merge.cookWorkItems(block=True)
     assert result['callbacks'], 'Actual graph cook did not reach patched local onStartCook'
+    if static_mode:
+        assert any(c['static_value'] is True for c in result['callbacks']), 'No static callback reached'
     result['work_item_count'] = len(merge.getPDGNode().workItems)
     assert result['work_item_count'] > 0
     result['complete'] = True
