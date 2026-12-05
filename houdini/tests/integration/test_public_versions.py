@@ -1,0 +1,62 @@
+"""Saved-input checks: no Houdini runtime or production inventory needed."""
+
+import json
+from pathlib import Path
+import sys
+import tempfile
+import unittest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'annotate'))
+from compare_public_versions import compare, declaration_index, pinned_json, resolve
+
+
+class PublicVersionsTest(unittest.TestCase):
+    def test_versions_do_not_share_validation_credit(self):
+        records = [{'id': 'hou.' + name, 'signature_typed': True,
+                    'validation_status': 'finite_evidence_recorded',
+                    'validation_evidence': [{'native_receipt_sha256': 'historical-only'}]}
+                   for name in ('exact', 'alias', 'absent', 'unknown')]
+        owner = {'file': 'stubs/hou-stubs/__init__.pyi', 'line': 1,
+                 'annotation_status': 'annotated_by_existing_check'}
+        declarations = {name: owner for name in ('hou.exact', 'hou.renamed', 'hou.new')}
+        rows, new = compare(records, declarations, {'hou.alias': 'hou.renamed'}, {},
+                            absent=('hou.absent',), expected_count=4)
+        self.assertEqual([r['mapping_status'] for r in rows], ['exact', 'alias', 'absent', 'unresolved'])
+        self.assertEqual([r['identity'] for r in new], ['hou.new'])
+        self.assertEqual(len(rows), 4)
+        self.assertTrue(all(r['target_native_evidence_ref'] is None and
+                            r['target_static_evidence_ref'] is None for r in rows))
+        self.assertTrue(all(r['native_evidence_ref']['version'] == '22.0.429' for r in rows))
+        with self.assertRaisesRegex(ValueError, 'uniqueness'):
+            compare(records + records[:1], declarations, {}, {}, expected_count=5)
+
+    def test_exports_and_missing_annotations(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            for package, text in {
+                'hou': 'import hwebserver\nwebServer = hwebserver\nclass Geometry:\n def f(self, x: int) -> str: ...\n def loose(self, x): ...\n',
+                'pdg': 'from _pdg import *\n',
+                '_pdg': 'class Node:\n def cook(self) -> None: ...\n',
+                'hwebserver': 'def run() -> None: ...\n',
+            }.items():
+                folder = root / (package + '-stubs')
+                folder.mkdir()
+                (folder / '__init__.pyi').write_text(text)
+            declarations, aliases, stars, _ = declaration_index(root)
+            self.assertEqual(resolve('hou.webServer.run', declarations, aliases, stars), 'hwebserver.run')
+            self.assertEqual(resolve('pdg.Node.cook', declarations, aliases, stars), '_pdg.Node.cook')
+            self.assertEqual(declarations['hou.Geometry.loose']['annotation_status'], 'needs_annotation')
+            self.assertEqual(declarations['hou.Geometry.f']['annotation_status'], 'annotated_by_existing_check')
+            self.assertIsNone(resolve('hou.not_in_stubs', declarations, aliases, stars))
+            self.assertIsNone(resolve('pdg.Node.cook', {'fallback.Node.cook': {}},
+                                      {'pdg.Node': 'actual.Node'}, {'pdg': ['fallback']}))
+            # Cyclic wildcard exports can grow the spelling on every rewrite.
+            self.assertIsNone(resolve('pdg.missing', {}, {}, {'pdg': ['pdg.loop']}))
+            source = root / 'input.json'
+            source.write_text(json.dumps({'input': 'changed'}))
+            with self.assertRaisesRegex(ValueError, 'digest mismatch'):
+                pinned_json(source, 'wrong-digest')
+
+
+if __name__ == '__main__':
+    unittest.main()

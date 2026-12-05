@@ -371,3 +371,61 @@ Command stdout/stderr are retained beside it. At the current pin, a passing cand
 run compares 2,165 installed files, accepts every valid call and rejects nine invalid
 calls. These are bounded static checks. They add no runtime observations and do not
 prove every usage of the affected functions or validate other Houdini versions.
+
+## Compare the historical public register with build 508
+
+`compare_public_versions.py` shows which previously tracked functions have a
+matching declaration in this package and which need more investigation. It reads
+saved inputs; it does not import Houdini, regenerate an inventory or launch native
+checks. The committed `public-integration-map.json` is its output.
+
+Run with the existing development interpreter, the historical progress register
+and the runtime inventory to which that register is bound:
+
+```bash
+houdini/.venv/bin/python houdini/annotate/compare_public_versions.py \
+  --progress /path/to/prototype/progress.json \
+  --progress-sha256 4f1d0fb23728f28a80980f5e8df0d2bf2b42ee89ac229ae5b8a90fc47093c8a2 \
+  --inventory /path/to/runtime-inventory-v10.json \
+  --inventory-sha256 c481ce28ae7079720ba0519c4c689193645e7aef2114a06f048422239eda9c0e \
+  --source-revision 2da7a46c221f7cb618eb3e9464564ab1ad1b9f9f \
+  --output houdini/annotate/public-integration-map.json
+```
+
+Those historical inputs are retained outside this repository. Their hashes are
+required, and the adapter verifies their mutual binding before using them. It
+refuses changed counts rather than replacing the 9,744-function denominator.
+The output also records every inspected stub hash, source revision, Python version
+and both adapter and existing annotation-check hashes. Historical evidence references
+point back to records in the hash-identified progress input; they are not new test
+results, and the runtime receipt files are not copied here.
+
+Each historical function or method has one row, including its public exposure
+paths (aliases that name the same function), matching declaration and correction
+owner. The adapter follows explicit import/assignment exports. It does not infer
+inheritance or guess equivalence from similar names. A missing match is
+`unresolved`: absence from a stub cannot establish absence from Houdini. The
+comparison function also supports explicit `absent` results when an authoritative
+runtime input establishes absence; this run supplies none.
+
+Annotation status uses the existing `check_annotations.loose_items` rule, also used
+by `build_batches.py`. This reports missing annotations and direct Any/Incomplete
+uses; it does not expand type aliases or validate calls. A declaration that passes
+that check still needs matching runtime and installed-package caller evidence.
+Declarations unmatched to the historical register are listed separately as possible
+new target entries, with runtime presence unverified. They do not enlarge the old
+denominator or define the complete build-508 public runtime surface.
+
+Historical totals stay 9,588/9,744 annotated and 5,447/9,744 with the recorded finite
+runtime-evidence status. Historical installed-static completion and full usage
+completion remain unknown. No build-508 evidence is automatically attached to map
+rows, including the separate evidence already delivered with the integration
+prototype. A later task must link the actual matching record and its limits. Each
+row retains the next required evidence and the fact that other usage branches are
+unvalidated. This comparison adds zero newly typed functions.
+
+The small saved-input checks run without Hython or the production inventory:
+
+```bash
+houdini/.venv/bin/python houdini/tests/integration/test_public_versions.py
+```
