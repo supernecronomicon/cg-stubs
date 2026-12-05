@@ -177,6 +177,22 @@ def pinned_json(path, expected):
     return json.loads(path.read_text())
 
 
+def verified_method_aliases(evidence, declarations):
+    """Accept only the four inspected CHOP descriptors, never infer inheritance."""
+    if not evidence.get('complete') or evidence.get('runtime_version') != '22.0.508':
+        return {}
+    aliases = {}
+    for row in evidence.get('methods', []):
+        for name in ('inputsAsData', 'outputsAsData', 'setInputsFromData', 'setOutputsFromData'):
+            identity, target = 'hou.ChopNode.' + name, 'hou.OpNode.' + name
+            if (row.get('historical_identity') == identity and row.get('target_identity') == target
+                    and row.get('exists') is True and row.get('same_descriptor') is True
+                    and row.get('verified') is True and row.get('defining_class') == 'hou.OpNode'
+                    and target in declarations):
+                aliases[identity] = target
+    return aliases
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--progress', type=Path, required=True)
@@ -185,8 +201,12 @@ def main():
     parser.add_argument('--inventory-sha256', required=True)
     parser.add_argument('--source-revision', required=True)
     parser.add_argument('--stubs', type=Path, default=HOUDINI / 'stubs')
+    parser.add_argument('--method-evidence', type=Path, help='Optional four-method CHOP descriptor record')
+    parser.add_argument('--method-evidence-sha256', help='Required digest when method evidence is supplied')
     parser.add_argument('--output', type=Path, required=True)
     args = parser.parse_args()
+    if bool(args.method_evidence) != bool(args.method_evidence_sha256):
+        parser.error('--method-evidence and --method-evidence-sha256 must be supplied together')
     progress = pinned_json(args.progress, args.progress_sha256)
     inventory = pinned_json(args.inventory, args.inventory_sha256)
     tracking = progress['public_function_tracking']
@@ -202,6 +222,9 @@ def main():
     if (historical['annotated'], historical['finite_native'], historical['denominator']) != (9588, 5447, 9744):
         raise ValueError('Historical totals changed; retain and investigate the discrepancy')
     declarations, aliases, stars, fingerprints = declaration_index(args.stubs)
+    if args.method_evidence:
+        evidence = pinned_json(args.method_evidence, args.method_evidence_sha256)
+        aliases.update(verified_method_aliases(evidence, declarations))
     rows, new = compare(records, declarations, aliases, stars)
     report = {'schema': 1, 'source_revision': args.source_revision,
               'inputs': {'historical_progress': args.progress_sha256,
@@ -217,6 +240,8 @@ def main():
               'historical': historical, 'mapping_counts': dict(Counter(r['mapping_status'] for r in rows)),
               'annotation_counts': dict(Counter(r['annotation_status'] for r in rows)),
               'new_target_declarations': new, 'rows': rows}
+    if args.method_evidence:
+        report['inputs']['method_evidence'] = args.method_evidence_sha256
     # One historical row per line keeps later evidence-only changes reviewable.
     header = {key: value for key, value in report.items() if key != 'rows'}
     args.output.write_text(json.dumps(header, indent=2)[:-2] + ',\n  \"rows\": [\n' +

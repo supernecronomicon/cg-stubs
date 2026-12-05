@@ -7,10 +7,33 @@ import tempfile
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'annotate'))
-from compare_public_versions import compare, declaration_index, pinned_json, resolve
+from compare_public_versions import compare, declaration_index, pinned_json, resolve, verified_method_aliases
 
 
 class PublicVersionsTest(unittest.TestCase):
+    def test_only_verified_chop_descriptors_resolve(self):
+        names = ('inputsAsData', 'outputsAsData', 'setInputsFromData', 'setOutputsFromData')
+        records = [{'id': 'hou.ChopNode.' + name} for name in names]
+        declarations = {'hou.OpNode.' + name: {'file': 'hou.pyi', 'line': 1,
+                        'annotation_status': 'annotated_by_existing_check'} for name in names}
+        evidence = {'complete': True, 'runtime_version': '22.0.508', 'methods': [
+            {'historical_identity': record['id'], 'target_identity': 'hou.OpNode.' + name,
+             'exists': True, 'same_descriptor': True, 'defining_class': 'hou.OpNode',
+             'verified': True} for record, name in zip(records, names)]}
+        unresolved, _ = compare(records, declarations, {}, {}, expected_count=4)
+        self.assertTrue(all(row['mapping_status'] == 'unresolved' for row in unresolved))
+        evidence['methods'][-1]['same_descriptor'] = False
+        aliases = verified_method_aliases(evidence, declarations)
+        rows, _ = compare(records, declarations, aliases, {}, expected_count=4)
+        self.assertEqual([row['mapping_status'] for row in rows], ['alias'] * 3 + ['unresolved'])
+        self.assertTrue(all(row['target_native_evidence_ref'] is None and
+                            row['target_static_evidence_ref'] is None for row in rows))
+        evidence['runtime_version'] = '22.0.429'
+        self.assertEqual(verified_method_aliases(evidence, declarations), {})
+        evidence['runtime_version'] = '22.0.508'
+        evidence['complete'] = False
+        self.assertEqual(verified_method_aliases(evidence, declarations), {})
+
     def test_versions_do_not_share_validation_credit(self):
         records = [{'id': 'hou.' + name, 'signature_typed': True,
                     'validation_status': 'finite_evidence_recorded',
