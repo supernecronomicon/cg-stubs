@@ -581,3 +581,27 @@ so this changes no declarations and adds zero newly typed methods or signature
 improvements. Extra custom-constructor arguments remain supported and unvalidated,
 as do batching, cloning, services and parent arrays. The map now links nine native
 rows and seven installed-static rows, without claiming full usage completion.
+
+## Check a real static scheduler cook
+
+The existing `local_scheduler_native.py` now accepts `--static`. The thin
+`local_scheduler_static_native.py` wrapper selects it through the unchanged local
+launcher. Initialize TOPs with `tops_only=True` without a PDG cook, then use the
+SDK's `GraphContext.cook` with `pdg.cookType.StaticDepsFull` on the owned merge.
+The installed local scheduler documents this mode and its static cook mixin.
+
+The actual callback receives exact `True` and a list containing a native
+`_pdg.Processor` and Python `Wedge`. The original implementation returns `True`;
+one work item is produced, with scene and context cleanup preserved. This adds
+static-mode evidence to the previous dynamic `False` record, which remains
+unchanged in `scheduler-evidence.json`. Both exercise hashes remain recorded;
+the old dynamic script bytes are identified by their original receipt.
+
+`scheduler_static_positive.py` accepts the matching strict override and caller;
+`scheduler_static_negative.py` produces exactly four expected override/argument
+errors. The installed PDG and local scheduler provider paths and bytes match the
+reviewed wheel. Original regressions retain their unchanged passing receipt.
+`scheduler-static-evidence.json` records all hashes and the selected SDK control.
+No declaration changes or new typed functions are needed. Other graph families,
+schedulers and modes remain open. This extends one existing map row, so totals
+stay nine native-linked rows and seven installed-static-linked rows.

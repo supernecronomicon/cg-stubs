@@ -1,0 +1,113 @@
+{
+  "version": "22.0.508",
+  "functions": [
+    "pdg.types.schedulers.local.LocalScheduler.onStartCook"
+  ],
+  "newly_typed": 0,
+  "existing_signature_improvements": 0,
+  "native": {
+    "complete": true,
+    "runtime_version": "22.0.508",
+    "exercise_sha256": "92b866d177fe2a91b9d65d3aff45d718bef514bd73d3a49e8b1a69ccc83d7a2f",
+    "callbacks": [
+      {
+        "static_type": "bool",
+        "static_value": true,
+        "collection_type": "builtins.list",
+        "is_list": true,
+        "elements": [
+          {
+            "type": "pdg.types.utils.wedge.Wedge",
+            "is_native_node": false,
+            "is_python_node": true,
+            "name": "source",
+            "identity": 139914022049776
+          },
+          {
+            "type": "_pdg.Processor",
+            "is_native_node": true,
+            "is_python_node": false,
+            "name": "merge",
+            "identity": 139914022713584
+          }
+        ],
+        "return_type": "bool",
+        "return_value": true
+      }
+    ],
+    "newly_typed": 0,
+    "requested_static_mode": true,
+    "cook_mode": "StaticDepsFull",
+    "context_cook_result": true,
+    "work_item_count": 1,
+    "cleanup_preserved_scene": true,
+    "cleanup_preserved_contexts": true
+  },
+  "native_receipt_sha256": "fb6051df4f34b71e8539de713b99fd7e48faa8f6b27bccd9e59fa3058f92f6bb",
+  "wrapper_sha256": "55d8f7b9b3bfd9fae9cf8b61dbc81ff0b0328fc468a2b083770dddfff5490369",
+  "static": {
+    "returncode": 1,
+    "wheel_sha256": "4fd9b1919213d3e0d12612059e088c1531682169a4f89198efd154ebe1b712d7",
+    "versions": {
+      "python": "3.13.15 (main, Sep  1 2026, 14:18:08) [Clang 22.1.3 ]",
+      "mypy": "1.16.1",
+      "types-houdini": "22.0.508.2"
+    },
+    "diagnostics": {
+      "scheduler_static_positive.py": [],
+      "scheduler_static_negative.py": [
+        [
+          8,
+          27,
+          "override"
+        ],
+        [
+          13,
+          41,
+          "override"
+        ],
+        [
+          18,
+          27,
+          "arg-type"
+        ],
+        [
+          19,
+          34,
+          "list-item"
+        ]
+      ]
+    },
+    "providers_relative_to_environment": {
+      "pdg": "lib/python3.13/site-packages/pdg-stubs/__init__.pyi",
+      "_pdg": "lib/python3.13/site-packages/_pdg-stubs/__init__.pyi",
+      "pdg.types.schedulers.local": "lib/python3.13/site-packages/pdg-stubs/types/schedulers/local.pyi"
+    },
+    "fixture_sha256": {
+      "scheduler_static_positive.py": "7f8945b31e7d495abf06eb760858afad6af60bde90f4c341b1a76dfdc3b02264",
+      "scheduler_static_negative.py": "2d5d7f04bb2bac669704cf1600f6c616b9fa47acd2ade5e1f7af28d5acda672b"
+    },
+    "stdout_sha256": "1d8a458f0e412c6fcd2e6dded580407320d9358b0124ad4e3d20d38092390121",
+    "verbose_log_sha256": "9b67a3f675a9973da39278ba569084e16c882f49443b0f37dae300500c3ce94e",
+    "reused_unchanged_original_scalar_scheduler_report_sha256": "20e16349fc34f7c9d9afbfcfca4bacc62c5ad8534f2b2b5b0696945a5bae7e68",
+    "reuse_reason": "Only these new callers run; original callers, export fixtures and installed wheel are unchanged and their passing receipt is retained.",
+    "passed": true
+  },
+  "static_receipt_sha256": "a6e06dee5ce5d24fa4e28b6960783524a4d4d3cf0d188186447ff3b22bbf8dde",
+  "preserved_dynamic_evidence": {
+    "file": "tests/integration/scheduler-evidence.json",
+    "sha256": "6f68751c387234100730f2669b18ffcd2e55fbc81020f388581f786c2e310dcc",
+    "mode": "dynamic; static flag False; original native exercise hash retained"
+  },
+  "sdk_control": {
+    "mode": "pdg.cookType.StaticDepsFull",
+    "initialization": "hou.TopNode.cookWorkItems(block=True, tops_only=True) creates PDG nodes without cooking them. Then GraphContext.cook(True, mode, target_name).",
+    "scheduler_source_sha256": "5e421f3df08522a5aeae1c8e817dbdc3d1bedaac85311fd7437f1c4e3bc2d2d6",
+    "static_mixin_source_sha256": "5f38f95d34b989a20ad51b6ae714471620576b18f6e1629c80644e5c0745cab1"
+  },
+  "limits": [
+    "One actual StaticDepsFull cook of the owned wedge-to-merge graph, bool True callback, mixed native Processor and Python Wedge list, bool True return, one work item.",
+    "Other schedulers, graph families and modes remain unvalidated. This adds a mode to one already linked row, not another function.",
+    "No declaration correction was needed. Prior installed original, geometry and dynamic scheduler checks reuse their unchanged passing receipt."
+  ]
+}
