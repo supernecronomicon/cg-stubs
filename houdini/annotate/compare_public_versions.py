@@ -1,0 +1,229 @@
+"""Compare the saved public register with declarations in the delivered package.
+
+This is a read-only adapter. Missing declarations stay unresolved: a stub tree is
+not an authoritative runtime inventory and cannot establish that an API vanished.
+"""
+
+import argparse
+import ast
+from collections import Counter
+import hashlib
+import json
+from pathlib import Path
+import sys
+
+HOUDINI = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(HOUDINI))
+from check_annotations import loose_items
+
+
+def digest(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def public(identity):
+    return all(not part.startswith('_') or part.startswith('__') and part.endswith('__')
+               for part in identity.split('.')) and not identity.endswith('.__swig_destroy__')
+
+
+def declaration_index(stubs):
+    """Index declarations, reusing the package's existing untyped-item check.
+
+    Resolve only explicit import/assignment aliases. Do not guess inheritance,
+    dynamic exports or correspondence from similar spelling.
+    """
+    declarations, aliases, stars, fingerprints = {}, {}, {}, {}
+    roots = ('hou-stubs', 'pdg-stubs', '_pdg-stubs', '_pdgutils-stubs',
+             'hwebserver-stubs', 'haio-stubs', '_houfs-stubs', 'houshfs-stubs')
+    for package in roots:
+        for path in sorted((stubs / package).rglob('*.pyi')):
+            rel = path.relative_to(stubs)
+            module = '.'.join((package.removesuffix('-stubs'), *rel.parts[1:])).removesuffix('.pyi')
+            module = module.removesuffix('.__init__')
+            overlay = Path(package.removesuffix('-stubs'), *rel.parts[1:])
+            module_overlay = HOUDINI / 'annotations' / (package.removesuffix('-stubs') + '.pyi')
+            if len(rel.parts) == 2 and path.name == '__init__.pyi' and module_overlay.exists():
+                overlay = Path(module_overlay.name)
+            text = path.read_text()
+            fingerprints[str(rel)] = digest(path)
+            loose = {item.split('  (', 1)[0].removeprefix('def ')
+                     for item in loose_items(text) if item.startswith('def ')}
+
+            def walk(body, scope=''):
+                for node in body:
+                    name = getattr(node, 'name', None)
+                    if isinstance(node, ast.ClassDef):
+                        walk(node.body, scope + name + '.')
+                    elif isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef)):
+                        if any(ast.unparse(d).endswith(('property', '.setter', '.deleter'))
+                               for d in node.decorator_list):
+                            continue
+                        local = scope + name
+                        identity = module + '.' + local
+                        owner = {'file': 'stubs/' + str(rel), 'line': node.lineno,
+                                 'correction_owner': ('annotations/' + str(overlay))
+                                     if (HOUDINI / 'annotations' / overlay).exists()
+                                     else ('stubgen_houdini.py' if package == 'hou-stubs' else 'stubgen_houdini_libs.py'),
+                                 'annotation_status': 'needs_annotation' if local in loose
+                                 else 'annotated_by_existing_check'}
+                        # All overloads must satisfy the existing loose-item check.
+                        declarations.setdefault(identity, owner)
+            tree = ast.parse(text)
+            walk(tree.body)
+            for node in tree.body:
+                if isinstance(node, ast.Import):
+                    for alias in node.names:
+                        if alias.asname:
+                            aliases[module + '.' + alias.asname] = alias.name
+                elif isinstance(node, ast.ImportFrom):
+                    if node.level:
+                        parts = module.split('.') if path.name == '__init__.pyi' else module.split('.')[:-1]
+                        parent = parts[:len(parts) - node.level + 1]
+                        origin = '.'.join([*parent, *([node.module] if node.module else [])])
+                    else:
+                        origin = node.module or ''
+                    for alias in node.names:
+                        if alias.name == '*':
+                            stars.setdefault(module, []).append(origin)
+                        else:
+                            aliases[module + '.' + (alias.asname or alias.name)] = origin + '.' + alias.name
+                elif isinstance(node, ast.Assign) and isinstance(node.value, (ast.Name, ast.Attribute)):
+                    for target in node.targets:
+                        if isinstance(target, ast.Name):
+                            value = ast.unparse(node.value)
+                            aliases[module + '.' + target.id] = aliases.get(module + '.' + value, value)
+    return declarations, aliases, stars, fingerprints
+
+
+def resolve(identity, declarations, aliases, stars, seen=()):
+    if identity in declarations:
+        return identity
+    if identity in seen:
+        return None
+    seen = (*seen, identity)
+    pieces = identity.split('.')
+    for split in range(len(pieces), 0, -1):
+        prefix, rest = '.'.join(pieces[:split]), '.'.join(pieces[split:])
+        edge = ('alias', prefix, aliases.get(prefix))
+        if prefix in aliases:
+            if edge in seen:
+                return None
+            return resolve(aliases[prefix] + ('.' + rest if rest else ''),
+                             declarations, aliases, stars, (*seen, edge))
+        candidates = {answer for source in stars.get(prefix, [])
+                      if ('star', prefix, source) not in seen
+                      and (answer := resolve(source + ('.' + rest if rest else ''),
+                                            declarations, aliases, stars,
+                                            (*seen, ('star', prefix, source))))}
+        if len(candidates) == 1:
+            return candidates.pop()
+        if len(candidates) > 1:
+            return None
+    return None
+
+
+def compare(records, declarations, aliases, stars, absent=(), expected_count=9744):
+    ids = [row['id'] for row in records]
+    if len(ids) != expected_count or len(set(ids)) != expected_count:
+        raise ValueError('Historical register count or uniqueness differs from expected count')
+    rows, used = [], set()
+    for old in records:
+        identity = old['id']
+        exposures = old.get('public_exposures', [identity])
+        mapped = {name: resolve(name, declarations, aliases, stars) for name in exposures}
+        target = resolve(identity, declarations, aliases, stars)
+        if not target:
+            candidates = set(mapped.values()) - {None}
+            target = next(iter(candidates)) if len(candidates) == 1 else None
+        status = ('exact' if identity == target else 'alias') if target else (
+                  'absent' if identity in absent else 'unresolved')
+        used.update(value for value in mapped.values() if value)
+        if target:
+            used.add(target)
+        owner = declarations.get(target)
+        rows.append({'historical_identity': identity, 'target_identity': target,
+                     'mapping_status': status, 'public_exposures': mapped,
+                     'annotation_status': owner['annotation_status'] if owner else 'unknown',
+                     'declaration_owner': owner,
+                     'historical_annotation_status': bool(old.get('signature_typed')),
+                     'historical_validation_status': old.get('validation_status'),
+                     'native_evidence_ref': {'version': '22.0.429', 'input': 'historical_progress',
+                                             'identity': identity,
+                                             'receipts': sorted({e['native_receipt_sha256']
+                                                 for e in old.get('validation_evidence', [])
+                                                 if 'native_receipt_sha256' in e})},
+                     'static_evidence_ref': {'version': '22.0.429', 'input': 'historical_progress',
+                                             'identity': identity,
+                                             'receipts': sorted({e['strict_result_sha256']
+                                                 for e in old.get('validation_evidence', [])
+                                                 if 'strict_result_sha256' in e})},
+                     'target_native_evidence_ref': None, 'target_static_evidence_ref': None,
+                     'remaining_boundary': {'owner': owner.get('correction_owner', owner['file']) if owner else 'annotate/compare_public_versions.py',
+                         'needed': ['validate matching installed-package callers on build 508',
+                                    'observe bounded build-508 runtime behavior'] if owner else
+                                   ['resolve target identity using build-508 runtime evidence'],
+                         'other_usage_branches': 'unvalidated'}})
+    new = [{'identity': name, 'declaration_owner': owner,
+            'status': 'not matched to the historical register; runtime presence not checked'}
+           for name, owner in sorted(declarations.items())
+           if name not in used and name.startswith(('hou.', 'pdg.')) and public(name)]
+    return rows, new
+
+
+def pinned_json(path, expected):
+    actual = digest(path)
+    if actual != expected:
+        raise ValueError('Input digest mismatch: ' + path.name)
+    return json.loads(path.read_text())
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--progress', type=Path, required=True)
+    parser.add_argument('--progress-sha256', required=True)
+    parser.add_argument('--inventory', type=Path, required=True)
+    parser.add_argument('--inventory-sha256', required=True)
+    parser.add_argument('--source-revision', required=True)
+    parser.add_argument('--stubs', type=Path, default=HOUDINI / 'stubs')
+    parser.add_argument('--output', type=Path, required=True)
+    args = parser.parse_args()
+    progress = pinned_json(args.progress, args.progress_sha256)
+    inventory = pinned_json(args.inventory, args.inventory_sha256)
+    tracking = progress['public_function_tracking']
+    if tracking['inputs']['inventory_sha256'] != args.inventory_sha256:
+        raise ValueError('Progress register is bound to a different inventory')
+    if inventory['houdini_version'] != '22.0.429':
+        raise ValueError('Historical runtime version differs from the reviewed pin')
+    records = tracking['records']
+    historical = {'annotated': sum(r['signature_typed'] for r in records),
+                  'finite_native': sum(r['validation_status'] == 'finite_evidence_recorded' for r in records),
+                  'denominator': len(records), 'version': inventory['houdini_version'],
+                  'installed_static_completion': None, 'full_usage_completion': None}
+    if (historical['annotated'], historical['finite_native'], historical['denominator']) != (9588, 5447, 9744):
+        raise ValueError('Historical totals changed; retain and investigate the discrepancy')
+    declarations, aliases, stars, fingerprints = declaration_index(args.stubs)
+    rows, new = compare(records, declarations, aliases, stars)
+    report = {'schema': 1, 'source_revision': args.source_revision,
+              'inputs': {'historical_progress': args.progress_sha256,
+                         'historical_runtime_inventory': args.inventory_sha256,
+                         'target_stub_files': fingerprints},
+              'tools': {'python': sys.version, 'adapter_sha256': digest(Path(__file__)),
+                        'annotation_check_sha256': digest(HOUDINI / 'check_annotations.py')},
+              'target': {'version': '22.0.508', 'runtime_enumerated': False,
+                         'annotation_rule': 'check_annotations.loose_items; no alias type expansion',
+                         'rows_with_linked_native_evidence': 0, 'rows_with_linked_installed_static_evidence': 0,
+                         'validation_denominator': 'unknown; target runtime not enumerated',
+                         'newly_typed': 0, 'full_usage_completion': None},
+              'historical': historical, 'mapping_counts': dict(Counter(r['mapping_status'] for r in rows)),
+              'annotation_counts': dict(Counter(r['annotation_status'] for r in rows)),
+              'new_target_declarations': new, 'rows': rows}
+    # One historical row per line keeps later evidence-only changes reviewable.
+    header = {key: value for key, value in report.items() if key != 'rows'}
+    args.output.write_text(json.dumps(header, indent=2)[:-2] + ',\n  \"rows\": [\n' +
+                           ',\n'.join('    ' + json.dumps(row, separators=(',', ':')) for row in rows) +
+                           '\n  ]\n}\n')
+    print(json.dumps({k: report[k] for k in ('historical', 'mapping_counts', 'annotation_counts', 'target')}, indent=2))
+
+
+if __name__ == '__main__':
+    main()
