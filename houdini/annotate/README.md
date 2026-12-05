@@ -490,9 +490,14 @@ check. Multiple pairs can share one run by listing all caller files and combinin
 their diagnostic mappings. The runner records explanatory mypy notes separately
 from errors and still requires exact error positions/codes.
 
-The reviewed changed wheel has not been released. Its installed validation is
-pending the explicit package-install approval required for a changed wheel;
-source-tree type-check results do not satisfy that requirement. The evidence file
-states that status. Only the reached dynamic cook/build/graph is established;
+The reviewed changed wheel has not been released. After explicit operator
+approval, uv installed only that wheel offline without dependencies into the
+prepared candidate consumer virtual environment, with system site packages disabled.
+All 2,165 installed stub files match its bytes and all six declaration providers
+resolve inside that environment. Original, scalar and scheduler valid callers have
+zero diagnostics; invalid callers have exactly nine, two and four expected
+diagnostics respectively. The module-export check also passes. The evidence file
+records tool versions, wheel and receipt hashes, and provider paths relative to
+the environment. Only the reached dynamic cook/build/graph is established;
 static cooks and other scheduler modes remain unknown. This corrects one already
 annotated signature and adds zero newly typed functions.
