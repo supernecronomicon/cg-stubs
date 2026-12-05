@@ -11,4 +11,3 @@ def read_cached(node: hou.ChopNode) -> None:
         assert_type(value + 1, int)
     node.setCachedUserData('object', object())
     node.setCachedUserData('none', None)
-
