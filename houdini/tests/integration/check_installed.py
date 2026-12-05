@@ -15,6 +15,9 @@ import zipfile
 
 HERE = Path(__file__).resolve().parent
 MODULES = ('hou', 'pdg', '_pdg', '_pdgutils', 'hwebserver', 'haio')
+# This dependency is a submodule file, rather than a package __init__.pyi.
+PROVIDER_FILES = {module: module + '-stubs/__init__.pyi' for module in MODULES}
+PROVIDER_FILES['hrecipes.rtypes'] = 'hrecipes-stubs/rtypes.pyi'
 
 
 def main():
@@ -113,10 +116,10 @@ print(json.dumps({'python':sys.version,'mypy':m.version('mypy'),'types-houdini':
             report['diagnostics'] = actual
             require(result.returncode == 1 and actual == expected, 'Caller diagnostics differ from expected')
             providers = {}
-            for module in MODULES:
+            for module, member in PROVIDER_FILES.items():
                 pattern = re.compile(r'^LOG:  Parsing (.+) \(' + re.escape(module) + r'\)$')
                 found = [m[1] for line in result.stderr.splitlines() if (m := pattern.fullmatch(line))]
-                wanted = paths.get(module + '-stubs/__init__.pyi')
+                wanted = paths.get(member)
                 require(wanted is not None and len(found) == 1 and
                         Path(found[0]).resolve() == Path(wanted).resolve(),
                         'Wrong or missing installed provider for ' + module + ': ' + repr(found))
