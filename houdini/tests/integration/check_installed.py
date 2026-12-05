@@ -1,0 +1,147 @@
+"""Check the reviewed wheel in an existing environment. Never installs packages."""
+
+import argparse
+import ast
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import subprocess
+import sys
+import tempfile
+import time
+import zipfile
+
+HERE = Path(__file__).resolve().parent
+MODULES = ('hou', 'pdg', '_pdg', '_pdgutils', 'hwebserver', 'haio')
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--python', required=True, type=Path, help='Prepared wheel consumer interpreter')
+    parser.add_argument('--wheel', required=True, type=Path, help='Existing reviewed wheel; never installed here')
+    parser.add_argument('--generator-python', required=True, type=Path, help='Prepared source-mypy environment')
+    parser.add_argument('--generator-root', type=Path, default=HERE.parents[1])
+    parser.add_argument('--baseline-generator-root', type=Path, help='Optional unchanged root-PR base sources')
+    parser.add_argument('--expect', choices=('candidate', 'baseline'), default='candidate')
+    parser.add_argument('--output', required=True, type=Path, help='New directory for report and command logs')
+    args = parser.parse_args()
+    # Keep venv symlinks intact: resolving bin/python can select the system environment.
+    consumer = str(args.python.absolute())
+    generator_python = str(args.generator_python.absolute())
+    wheel_path = args.wheel.resolve()
+    output = args.output.resolve()
+    output.mkdir(parents=True, exist_ok=False)
+    env = dict(os.environ)
+    for key in ('VIRTUAL_ENV', 'PYTHONPATH', 'MYPYPATH'):
+        env.pop(key, None)
+    env['PYTHONDONTWRITEBYTECODE'] = '1'
+    report = {'passed': False, 'checks': [], 'limitation':
+              'Static caller and export checks only. No new native evidence or whole-API validation.'}
+
+    def run(label, command, cwd):
+        start = time.perf_counter()
+        result = subprocess.run(command, cwd=cwd, env=env, capture_output=True, text=True)
+        (output / (label + '.stdout')).write_text(result.stdout)
+        (output / (label + '.stderr')).write_text(result.stderr)
+        report['checks'].append({'label': label, 'command': command,
+                                'seconds': time.perf_counter() - start, 'returncode': result.returncode})
+        return result
+
+    def require(condition, message):
+        if not condition:
+            raise RuntimeError(message)
+
+    try:
+        with tempfile.TemporaryDirectory(prefix='houdini-installed-check-') as temporary:
+            temporary = Path(temporary)
+            # Query metadata without importing any Houdini module (the package is stubs only).
+            query = """import importlib.metadata as m, json, sys
+from pathlib import Path
+d=m.distribution('types-houdini')
+print(json.dumps({'python':sys.version,'mypy':m.version('mypy'),'types-houdini':d.version,
+ 'files':{str(f):str(Path(d.locate_file(f)).absolute()) for f in d.files or [] if '-stubs/' in str(f)}}))
+"""
+            result = run('distribution', [consumer, '-I', '-c', query], temporary)
+            require(result.returncode == 0, 'Cannot inspect prepared consumer environment')
+            installed = json.loads(result.stdout)
+            paths = installed.pop('files')
+            report['versions'] = installed
+            report['wheel_sha256'] = hashlib.sha256(wheel_path.read_bytes()).hexdigest()
+            with zipfile.ZipFile(wheel_path) as wheel:
+                members = {n for n in wheel.namelist() if '-stubs/' in n and not n.endswith('/')}
+                require(members and members == set(paths), 'Installed stub file list differs from wheel')
+                for name in sorted(members):
+                    require(Path(paths[name]).read_bytes() == wheel.read(name), 'Installed stub differs: ' + name)
+                report['wheel_matches_installed_stub_files'] = len(members)
+            report['fixture_sha256'] = {
+                f.name: hashlib.sha256(f.read_bytes()).hexdigest() for f in
+                (HERE / name for name in ('check_installed.py', 'positive.py', 'negative.py', 'mypy.ini',
+                                         'expected-diagnostics.json', 'module_reexports.py'))}
+            # No project config, current-directory stubs or inherited search path participates.
+            command = [consumer, '-I', '-m', 'mypy', '--config-file', str(HERE / 'mypy.ini'),
+                       '--strict', '--follow-imports=silent', '--no-incremental',
+                       '--cache-dir', str(temporary / 'cache'), '--show-column-numbers',
+                       '--show-error-codes', '--no-pretty', '--no-error-summary', '--verbose',
+                       str(HERE / 'positive.py'), str(HERE / 'negative.py')]
+            result = run('installed-callers', command, temporary)
+            actual = {'positive.py': [], 'negative.py': []}
+            for line in result.stdout.splitlines():
+                match = re.fullmatch(r'(.+):(\d+):(\d+): error: .*  \[([\w-]+)\]', line)
+                require(match is not None, 'Unexpected mypy output: ' + line)
+                filename = Path(match[1]).name
+                require(filename in actual, 'Diagnostic outside caller fixtures: ' + line)
+                actual[filename].append([int(match[2]), int(match[3]), match[4]])
+            expected = json.loads((HERE / 'expected-diagnostics.json').read_text())[args.expect]
+            report['diagnostics'] = actual
+            require(result.returncode == 1 and actual == expected, 'Caller diagnostics differ from expected')
+            providers = {}
+            for module in MODULES:
+                pattern = re.compile(r'^LOG:  Parsing (.+) \(' + re.escape(module) + r'\)$')
+                found = [m[1] for line in result.stderr.splitlines() if (m := pattern.fullmatch(line))]
+                wanted = paths.get(module + '-stubs/__init__.pyi')
+                require(wanted is not None and len(found) == 1 and
+                        Path(found[0]).resolve() == Path(wanted).resolve(),
+                        'Wrong or missing installed provider for ' + module + ': ' + repr(found))
+                providers[module] = wanted
+            report['providers'] = providers
+            result = run('generator-versions', [generator_python, '-I', '-c',
+                         "import sys,importlib.metadata as m,json;print(json.dumps({"
+                         "'python':sys.version,'mypy':m.version('mypy'),'libcst':m.version('libcst')}))"], temporary)
+            require(result.returncode == 0, 'Cannot inspect prepared generator environment')
+            report['generator_versions'] = json.loads(result.stdout)
+            roots = [('candidate', args.generator_root)]
+            if args.baseline_generator_root:
+                roots.insert(0, ('baseline', args.baseline_generator_root))
+            for label, root in roots:
+                root = root.resolve()
+                code = ("import sys;sys.path.insert(0,sys.argv[1]);import stubgen_houdini_libs as g;"
+                        "g.run_stubgen(['--no-import','-o',sys.argv[2],sys.argv[3]])")
+                generated = temporary / label
+                result = run('module-export-' + label,
+                             [generator_python, '-I', '-c', code, str(root), str(generated),
+                              str(HERE / 'module_reexports.py')], temporary)
+                require(result.returncode == 0, 'Stub generation failed: ' + label)
+                stub = (generated / 'module_reexports.pyi').read_text()
+                aliases = [(a.name, a.asname) for node in ast.parse(stub).body
+                           if isinstance(node, ast.Import) for a in node.names]
+                require((('haio', 'haio') in aliases) == (label == 'candidate'),
+                        'Unexpected same-name export: ' + label)
+                require(not any(alias in ('_private', 'alternate') for _, alias in aliases),
+                        'Unintended alias exported: ' + label)
+                report['generator_' + label] = {
+                    'source_sha256': {name: hashlib.sha256((root / name).read_bytes()).hexdigest()
+                                      for name in ('stubgen_houdini_libs.py', 'annotation_overlays.py')},
+                    'aliases': aliases}
+            report['passed'] = True
+    except Exception as error:
+        report['error'] = str(error)
+    finally:
+        (output / 'report.json').write_text(json.dumps(report, indent=2) + '\n')
+        print(json.dumps(report, indent=2))
+    return 0 if report['passed'] else 1
+
+
+if __name__ == '__main__':
+    sys.exit(main())

@@ -324,3 +324,50 @@ including those that add keys to it. Import it at the top of the overlay like an
 copies an overlay's top-level imports. A key a callback only sometimes gets is not required, so
 the source's `kwargs["node"]` in a state's `onMouseEvent` is an error to basedpyright; that is
 right, as nodeless states have no node.
+
+## Check the delivered integration fixes
+
+The portable check in `tests/integration/check_installed.py` protects the nullable
+inputs, polling-client types and public module exports delivered by the integration
+prototype. It checks user code against an **already installed wheel**, rather than
+assuming the checkout is the package the type checker reads.
+
+From the repository root, use existing prepared environments and a reviewed wheel:
+
+```bash
+python houdini/tests/integration/check_installed.py \
+  --python /path/to/prepared-consumer/bin/python \
+  --wheel /path/to/reviewed/types_houdini-22.0.508.2-py3-none-any.whl \
+  --generator-python /path/to/prepared-generator/bin/python \
+  --output /path/to/new-check-results
+```
+
+The consumer needs the wheel and mypy already installed. The generator environment
+needs this project's existing locked development dependencies, including source
+mypy. The command installs nothing. A missing environment or changed wheel needs
+explicit per-request installation approval before any installation; issue approval
+alone does not grant it. Do not publish the prototype wheel under the upstream version.
+
+The check compares every installed stub file with the supplied wheel, then records
+the actual declaration paths used for `hou`, `pdg`, `_pdg`, `_pdgutils`, `hwebserver`
+and `haio`. A different provider or changed byte fails the check. Valid callers must
+produce zero diagnostics; deliberately invalid callers must produce the nine exact
+line, column and error-code entries in `expected-diagnostics.json`. The fixture files
+are type-checker inputs and must never execute in Houdini.
+
+The final check uses the existing generator on a tiny import fixture: an explicit
+same-name import stays public even when followed by a plain import. Private aliases
+and differently named aliases stay excluded. Optionally supply
+`--baseline-generator-root /path/to/root-pr-base/houdini` to verify that the unchanged
+base generator drops that export. The saved `baseline` diagnostic expectations
+record the seven valid-call failures at revision
+`613cee6ad2c4b6632cf4270816fdf7e180da1cc0`; `--expect baseline` can check an already
+prepared baseline consumer against its own matching wheel. It does not reinterpret
+the candidate wheel as baseline evidence.
+
+Use a new output directory for each run. `report.json` records timings, commands,
+fixture and wheel hashes, tool versions, provider paths and generator source hashes.
+Command stdout/stderr are retained beside it. At the current pin, a passing candidate
+run compares 2,165 installed files, accepts every valid call and rejects nine invalid
+calls. These are bounded static checks. They add no runtime observations and do not
+prove every usage of the affected functions or validate other Houdini versions.
