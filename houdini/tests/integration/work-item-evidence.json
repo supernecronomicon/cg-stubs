@@ -1,0 +1,132 @@
+{
+  "version": "22.0.508",
+  "functions": [
+    "pdg.WorkItemHolder.addWorkItem"
+  ],
+  "newly_typed": 0,
+  "existing_signature_improvements": 0,
+  "native": {
+    "complete": true,
+    "runtime_version": "22.0.508",
+    "exercise_sha256": "5a96399cfca2de151404f15d5be5514a12704c5aafab5ba5ac62f26105e8e235",
+    "callbacks": 1,
+    "observations": [],
+    "negative_observations": [
+      {
+        "case": "wrong_index",
+        "exception": "TypeError"
+      }
+    ],
+    "newly_typed": 0,
+    "holder_type": "_pdg.WorkItemHolder",
+    "generation_type": "generationType.Static",
+    "created_item": {
+      "type": "_pdg.WorkItem",
+      "name": "owned_1",
+      "index": 7,
+      "priority": 0
+    },
+    "requested_options": {
+      "typeName": null,
+      "name": "named_probe",
+      "index": 7,
+      "priority": 13
+    },
+    "requested_values_preserved": {
+      "name": false,
+      "index": true,
+      "priority": false
+    },
+    "work_item_count": 1,
+    "cleanup_preserved_scene": true,
+    "cleanup_preserved_contexts": true
+  },
+  "native_receipt_sha256": "d031ecbaef455c16a746c8b28bb2b87322edb2e6f67cbd1014184a36db053fc5",
+  "static": {
+    "returncode": 1,
+    "wheel_sha256": "4fd9b1919213d3e0d12612059e088c1531682169a4f89198efd154ebe1b712d7",
+    "versions": {
+      "python": "3.13.15 (main, Sep  1 2026, 14:18:08) [Clang 22.1.3 ]",
+      "mypy": "1.16.1",
+      "types-houdini": "22.0.508.2"
+    },
+    "diagnostics": {
+      "work_item_positive.py": [],
+      "work_item_negative.py": [
+        [
+          5,
+          52,
+          "arg-type"
+        ]
+      ]
+    },
+    "providers_relative_to_environment": {
+      "pdg": "lib/python3.13/site-packages/pdg-stubs/__init__.pyi",
+      "_pdg": "lib/python3.13/site-packages/_pdg-stubs/__init__.pyi"
+    },
+    "fixture_sha256": {
+      "work_item_positive.py": "1245906fff2cba8018af586bff6385ffa2a3f7bd4999bac4856d6bdf045ec897",
+      "work_item_negative.py": "181007402edfe80cd87351267e058333a9613ad5265e7211d2cafb3b47ac7258"
+    },
+    "stdout_sha256": "94bb0922ee786aa09887293c2d54189b9b75a4b31f5019f73ff14ed8bf2d5359",
+    "verbose_log_sha256": "d3857e65036eb4e03f5e39f7a683230d7f3f3870385e6cc9cd351a13a38ca562",
+    "reused_unchanged_original_scalar_scheduler_report_sha256": "20e16349fc34f7c9d9afbfcfca4bacc62c5ad8534f2b2b5b0696945a5bae7e68",
+    "reuse_reason": "Only these new callers run; original callers, export fixtures and installed wheel are unchanged and their passing receipt is retained.",
+    "passed": true
+  },
+  "static_receipt_sha256": "4e16d1268fc4a91c3e8dbc54cb2546397a70bd03e7347f96d10e63472b6fb2e1",
+  "retained_failed_runs": [
+    {
+      "native": {
+        "complete": false,
+        "runtime_version": "22.0.508",
+        "exercise_sha256": "c0eea704c2631ff9672f7d4db11e21a4f2f53e3b84c6ce6a72d573ab13d36d11",
+        "callbacks": 1,
+        "observations": [],
+        "negative_observations": [],
+        "newly_typed": 0,
+        "holder_type": "_pdg.WorkItemHolder",
+        "generation_type": "generationType.Static",
+        "work_item_count": 0,
+        "fatal_type": "AssertionError",
+        "cleanup_preserved_scene": true,
+        "cleanup_preserved_contexts": true
+      },
+      "receipt_sha256": "a9657e6dd53f5021de79d022446ea07a1513e4aa8e3abad24fbf60fab63fa5d6",
+      "reason": "Initial exercise read an additional field before recording the option results; callback failed, no native success credit."
+    },
+    {
+      "native": {
+        "complete": false,
+        "runtime_version": "22.0.508",
+        "exercise_sha256": "07e5a9fb73e11189c2865ec8922a3fcf6de05ba374db9106bd20497c2864b99a",
+        "callbacks": 1,
+        "observations": [],
+        "negative_observations": [],
+        "newly_typed": 0,
+        "holder_type": "_pdg.WorkItemHolder",
+        "generation_type": "generationType.Static",
+        "created_item": {
+          "type": "_pdg.WorkItem",
+          "name": "owned_1",
+          "index": 7,
+          "priority": 0
+        },
+        "callback_error": {
+          "type": "AssertionError",
+          "message": ""
+        },
+        "fatal_type": "AssertionError",
+        "cleanup_preserved_scene": true,
+        "cleanup_preserved_contexts": true
+      },
+      "receipt_sha256": "51d243fd8e17040ea6a7d5bf443019993765974868ce87ccfd952ee8268bd533",
+      "reason": "Preservation assertion failed: actual name and priority differ from requested options. The successful record preserves this behavior rather than claiming it was fixed."
+    }
+  ],
+  "limits": [
+    "Default typeName=None and one named name/index/priority option group through actual processor generation only.",
+    "Requested name named_probe and priority13 are not preserved: observed owned_1 and0. Index7 is preserved. Matching field types do not establish value preservation or its cause.",
+    "Custom-type extra args/kwargs, batches, clones, services and parent arrays remain open. Existing custom constructor support is unchanged."
+  ]
+}
