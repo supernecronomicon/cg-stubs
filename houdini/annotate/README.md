@@ -541,3 +541,24 @@ The reviewed changed wheel is built but not installed or released. Its installed
 validation awaits explicit approval for that exact wheel in the prepared managed
 consumer environment. The selected map rows have native evidence but no new
 installed-static credit until that validation passes.
+
+## Check scalar PDG attribute reads
+
+`pdg_scalar_native.py` uses a real Python processor generation callback to create
+one work item. Integer, float and string arrays and indexed values read back with
+exact types and values. Missing names and out-of-range indices return `None` in
+this exercise; malformed name/index shapes raise `TypeError`. The owned graph,
+scene and context cleanup pass.
+
+`pdg_scalar_positive.py` and `pdg_scalar_negative.py` check the installed package.
+The valid calls pass and the two demonstrated invalid shapes produce exactly two
+argument diagnostics. Verbose provider paths and provider bytes match the already
+installed reviewed wheel. Original, geometry and scheduler checks reuse their
+unchanged passing receipt rather than rerunning. Details and hashes are in
+`tests/integration/pdg-scalar-evidence.json`.
+
+Both shared returns still use `Any`, explicitly asserted by the positive fixture.
+Arbitrary Python-object attributes and other families remain unvalidated, so this
+slice changes no declaration and adds zero newly typed functions or signature
+improvements. The map now links eight build-508 native rows and six installed
+static rows; these are finite evidence counts, not complete usage coverage.
