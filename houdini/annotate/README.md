@@ -562,3 +562,22 @@ Arbitrary Python-object attributes and other families remain unvalidated, so thi
 slice changes no declaration and adds zero newly typed functions or signature
 improvements. The map now links eight build-508 native rows and six installed
 static rows; these are finite evidence counts, not complete usage coverage.
+
+## Check default work-item creation options
+
+`work_item_native.py` obtains a real holder during processor generation, creates
+one default work item with explicit name/index/priority options, and records the
+public fields. Index `7` is preserved. Requested name `named_probe` and priority
+`13` are **not** preserved: the observed values are `owned_1` and `0`. The record
+does not establish why those values differ or promise value preservation. The
+initial failed preservation assertion is retained in `work-item-evidence.json`.
+A malformed string index raises `TypeError`; graph, scene and context cleanup pass.
+
+Installed callers accept that option group, assert the concrete `pdg.WorkItem`
+return and field types, and reject exactly the demonstrated string index. Provider
+paths and bytes match the unchanged installed wheel; original regressions retain
+their passing receipt. Existing named option types already match these shapes,
+so this changes no declarations and adds zero newly typed methods or signature
+improvements. Extra custom-constructor arguments remain supported and unvalidated,
+as do batching, cloning, services and parent arrays. The map now links nine native
+rows and seven installed-static rows, without claiming full usage completion.
