@@ -429,3 +429,41 @@ The small saved-input checks run without Hython or the production inventory:
 ```bash
 houdini/.venv/bin/python houdini/tests/integration/test_public_versions.py
 ```
+
+## Check scalar geometry attribute usage
+
+`tests/integration/scalar_geometry_native.py` exercises only global integer, float
+and string attributes on a fresh owned Geometry. Use the existing licensed launcher
+and its isolated output directory, two-core limit and memory gate (at least 8 GiB
+available before launch). Do not launch another native child alongside it. The
+exercise has a 90-second alarm, disables core dumps and checks scene cleanup. It
+adds no launcher and needs no package installation.
+
+Build 508 created integer and float defaults as supplied. It created the string
+attribute with `""` despite receiving `"before"`. The first run's failed expectation
+is retained in `scalar-evidence.json`; it must not be reported as a passing default
+check. The revised exercise records that raw creation value, explicitly initializes
+`"before"` with the setter, changes it to `"after"`, and checks exact values and
+scalar types by name and handle. Unknown-name lookup raised OperationFailed;
+arbitrary object defaults and setter values raised TypeError. These observations
+do not justify changing the existing signatures.
+
+The matching installed callers preserve the declared return union and narrow it
+with `isinstance`; they do not invent a return type tied to an attribute name. To
+check these callers and all original integration regressions in one invocation,
+append these options to the installed-package command above:
+
+```bash
+  --additional-callers houdini/tests/integration/scalar_positive.py \
+    houdini/tests/integration/scalar_negative.py \
+  --additional-diagnostics houdini/tests/integration/scalar-diagnostics.json
+```
+
+The extra callers must have unique basenames and explicit expected diagnostics.
+A passing run accepts the scalar callers and rejects the two arbitrary-object
+values, while preserving the original nine rejections and module exports. Evidence
+links are added only to the three selected map rows. The committed map is a
+checkpoint: regenerating the initial comparison alone does not replay later
+`evidence_updates`; retain their hash-identified records when refreshing it.
+Arrays, dictionaries, topology, UI and other usage branches remain open. All three
+functions were already annotated, so this validation adds zero newly typed functions.

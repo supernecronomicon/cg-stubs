@@ -25,6 +25,8 @@ def main():
     parser.add_argument('--generator-root', type=Path, default=HERE.parents[1])
     parser.add_argument('--baseline-generator-root', type=Path, help='Optional unchanged root-PR base sources')
     parser.add_argument('--expect', choices=('candidate', 'baseline'), default='candidate')
+    parser.add_argument('--additional-callers', nargs='+', type=Path, default=[])
+    parser.add_argument('--additional-diagnostics', type=Path, help='Expected diagnostics keyed by unique caller basename')
     parser.add_argument('--output', required=True, type=Path, help='New directory for report and command logs')
     args = parser.parse_args()
     # Keep venv symlinks intact: resolving bin/python can select the system environment.
@@ -79,21 +81,31 @@ print(json.dumps({'python':sys.version,'mypy':m.version('mypy'),'types-houdini':
                 f.name: hashlib.sha256(f.read_bytes()).hexdigest() for f in
                 (HERE / name for name in ('check_installed.py', 'positive.py', 'negative.py', 'mypy.ini',
                                          'expected-diagnostics.json', 'module_reexports.py'))}
+            callers = [HERE / 'positive.py', HERE / 'negative.py',
+                       *(path.resolve() for path in args.additional_callers)]
+            expected = json.loads((HERE / 'expected-diagnostics.json').read_text())[args.expect]
+            if args.additional_callers:
+                require(args.additional_diagnostics is not None, 'Additional callers need diagnostic expectations')
+                extra = json.loads(args.additional_diagnostics.read_text())
+                require(not set(extra) & set(expected), 'Additional caller basenames must be unique')
+                require(set(extra) == {p.name for p in args.additional_callers}, 'Additional caller expectations differ')
+                expected.update(extra)
+                report['additional_fixture_sha256'] = {path.name: hashlib.sha256(path.read_bytes()).hexdigest()
+                    for path in [*args.additional_callers, args.additional_diagnostics]}
             # No project config, current-directory stubs or inherited search path participates.
             command = [consumer, '-I', '-m', 'mypy', '--config-file', str(HERE / 'mypy.ini'),
                        '--strict', '--follow-imports=silent', '--no-incremental',
                        '--cache-dir', str(temporary / 'cache'), '--show-column-numbers',
                        '--show-error-codes', '--no-pretty', '--no-error-summary', '--verbose',
-                       str(HERE / 'positive.py'), str(HERE / 'negative.py')]
+                       *(str(path) for path in callers)]
             result = run('installed-callers', command, temporary)
-            actual = {'positive.py': [], 'negative.py': []}
+            actual = {name: [] for name in expected}
             for line in result.stdout.splitlines():
                 match = re.fullmatch(r'(.+):(\d+):(\d+): error: .*  \[([\w-]+)\]', line)
                 require(match is not None, 'Unexpected mypy output: ' + line)
                 filename = Path(match[1]).name
                 require(filename in actual, 'Diagnostic outside caller fixtures: ' + line)
                 actual[filename].append([int(match[2]), int(match[3]), match[4]])
-            expected = json.loads((HERE / 'expected-diagnostics.json').read_text())[args.expect]
             report['diagnostics'] = actual
             require(result.returncode == 1 and actual == expected, 'Caller diagnostics differ from expected')
             providers = {}
