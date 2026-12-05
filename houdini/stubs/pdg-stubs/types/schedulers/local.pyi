@@ -1,9 +1,10 @@
 import _pdg
 import subprocess
 import threading
-from collections.abc import Iterator, Mapping, MutableMapping, Sequence, Set as AbstractSet
+from collections.abc import Iterator, Mapping, MutableMapping, Sequence
 from pdg.job.callbackserver import CallbackServerAPI as CallbackServerAPI, CallbackServerMixin as CallbackServerMixin
 from pdg.job.eventdispatch import _Event
+from pdg.node import PyNode as PyNode
 from pdg.scheduler import PyScheduler as PyScheduler, convertEnvMapToUTF8 as convertEnvMapToUTF8
 from pdg.staticcook import StaticCookMixin as StaticCookMixin
 from pdg.utils import expand_vars as expand_vars, parseEnvironmentFile as parseEnvironmentFile
@@ -103,7 +104,7 @@ class LocalScheduler(CallbackServerMixin, StaticCookMixin, MQSchedulerMixin, PyS
     def startServiceClient(self, service: _pdg.Service, client: _pdg.ServiceClientInfo) -> bool: ...
     def stopServiceClient(self, service: _pdg.Service, client: _pdg.ServiceClientInfo) -> bool: ...
     def execEvent(self, event: _Event) -> str | None: ...
-    def onStartCook(self, static: bool, cook_set: AbstractSet[_pdg.Node]) -> bool:
+    def onStartCook(self, static: bool, cook_set: list[_pdg.Node | PyNode]) -> bool:
         """
         [virtual] Called when a graph cook starts.
         """
