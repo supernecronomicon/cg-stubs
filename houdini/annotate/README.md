@@ -624,3 +624,12 @@ The target runtime denominator and full strict usage completion remain unknown.
 The scalar PDG returns still use `Any`, work-item name/priority preservation is
 not established, and other recorded usage branches remain open. No merge,
 release, additional package installation or new batch follows from this result.
+
+
+### Approved follow-up batch: PDG arbitrary-value returns
+
+Issue 23 replaces four unchecked PDG getter returns with `object`, preserving arbitrary values and requiring checked use. The actual processor-generation exercise returned the stored nested dictionary, list, None and custom object through all four getters. In particular, `attribArray` returned the Python object itself; it is not restricted to lists. Missing-name results were None in the three selected owner getters. The old scalar receipt remains unchanged under its original fixture and wheel identities.
+
+This delivery adds four newly typed unique owners and zero improvements to already typed signatures. Current annotation counts are 8,704 annotated, 37 needing annotations and 1,003 unknown identities. Native call evidence now links 11 rows. Seven rows retain installed evidence for their current declarations; the two older scalar PDG static links are preserved separately as previous evidence because their Any assertions describe the old wheel. The four corrected returns await separate exact-wheel installation approval and installed checks. Source validation is recorded separately and cannot discharge that gate.
+
+Historical build-429 annotation 9,588/9,744 (98.40%) and finite native 5,447/9,744 (55.90%) are unchanged. Full target runtime coverage and strict usage completion remain unknown. The approved three-task batch remains in progress; geometry tuple and CHOP connection exercises are next. No merge or wheel installation is authorized by scope approval.

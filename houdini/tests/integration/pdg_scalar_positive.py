@@ -1,12 +1,12 @@
-from typing import Any, assert_type
+from typing import assert_type
 import pdg
 
 
 def read_scalar_values(item: pdg.WorkItem) -> None:
-    # These shared declarations still leak Any; this fixture does not claim precision.
-    assert_type(item.attribValue('integer', 0), Any)
-    assert_type(item.attribValue('float', 1), Any)
-    assert_type(item.attribValue('string', 0), Any)
-    assert_type(item.attribArray('integer'), Any)
-    assert_type(item.attribArray('float'), Any)
-    assert_type(item.attribArray('string'), Any)
+    # Shared getters preserve arbitrary values; each use needs a checked narrowing.
+    assert_type(item.attribValue('integer', 0), object)
+    assert_type(item.attribValue('float', 1), object)
+    assert_type(item.attribValue('string', 0), object)
+    assert_type(item.attribArray('integer'), object)
+    assert_type(item.attribArray('float'), object)
+    assert_type(item.attribArray('string'), object)

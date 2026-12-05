@@ -1,3 +1,4 @@
+import builtins
 from collections.abc import Callable, Iterable, Iterator, Mapping, Sequence
 from types import ModuleType
 from typing import Any, ClassVar, Generic, Literal, Never, NoReturn, NotRequired, ParamSpec, Protocol, TypeAlias, TypedDict, TypeVar, overload, type_check_only
@@ -1133,7 +1134,7 @@ class AttributeOwner:
 
         Looks up an attribute by name and type
         """
-    def attribArray(self, arg0: str) -> Any:
+    def attribArray(self, arg0: str) -> object:
         """attribArray(self: _pdg.AttributeOwner, arg0: str) -> object
 
         Returns the array value of the attribute with the specified name
@@ -1182,7 +1183,7 @@ class AttributeOwner:
         pdg.attributeType.Undefined if there is no attribute with that
         name on the work item
         """
-    def attribValue(self, name: str, index: int = ...) -> Any:
+    def attribValue(self, name: str, index: int = ...) -> object:
         """attribValue(self: _pdg.AttributeOwner, name: str, index: int = 0) -> object
 
         Returns the value of the attribute with the specified name/index
@@ -1308,7 +1309,7 @@ class AttributeOwner:
 
         Returns the total number of attributes
         """
-    def pyObjectAttribValue(self, arg0: str) -> Any:
+    def pyObjectAttribValue(self, arg0: str) -> object:
         """pyObjectAttribValue(self: _pdg.AttributeOwner, arg0: str) -> object
 
         Returns the value of the PyObject attribute with the specified
@@ -1615,7 +1616,7 @@ class AttributePyObject(AttributePyObjectBase):
 
         Sets the value of the attribute. The index is ignored for this type.
         """
-    def value(self, index: int = ...) -> Any:
+    def value(self, index: int = ...) -> builtins.object:
         """value(self: _pdg.AttributePyObject, index: int = 0) -> object
 
         Returns the Py Object stored in the attribute
