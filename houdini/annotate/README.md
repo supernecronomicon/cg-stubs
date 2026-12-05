@@ -614,14 +614,14 @@ checkpoint, totals stayed nine native rows and seven installed-static rows.
 
 ## Approved batch completion checkpoint
 
-The five approved tasks have passed their finite gates. The current map links
+At the five-task batch completion checkpoint, all five tasks had passed their finite gates. The map then linked
 nine build-508 native rows and nine installed-static rows. The two cached-data
 return owners are the batch's only newly typed methods; this installed-evidence
 follow-up adds zero new types and zero signature improvements. Public aliases
 are not extra functions. Historical annotation remains 9,588/9,744 (98.40%) and
 finite native evidence remains 5,447/9,744 (55.90%), under the original version.
 The target runtime denominator and full strict usage completion remain unknown.
-The scalar PDG returns still use `Any`, work-item name/priority preservation is
+At that checkpoint the scalar PDG returns still used `Any`; work-item name/priority preservation was
 not established, and other recorded usage branches remain open. No merge,
 release, additional package installation or new batch follows from this result.
 
@@ -630,16 +630,16 @@ release, additional package installation or new batch follows from this result.
 
 Issue 23 replaces four unchecked PDG getter returns with `object`, preserving arbitrary values and requiring checked use. The actual processor-generation exercise returned the stored nested dictionary, list, None and custom object through all four getters. In particular, `attribArray` returned the Python object itself; it is not restricted to lists. Missing-name results were None in the three selected owner getters. The old scalar receipt remains unchanged under its original fixture and wheel identities.
 
-This delivery adds four newly typed unique owners and zero improvements to already typed signatures. Current annotation counts are 8,704 annotated, 37 needing annotations and 1,003 unknown identities. Native call evidence now links 11 rows. Seven rows retain installed evidence for their current declarations; the two older scalar PDG static links are preserved separately as previous evidence because their Any assertions describe the old wheel. The four corrected returns await separate exact-wheel installation approval and installed checks. Source validation is recorded separately and cannot discharge that gate.
+This delivery adds four newly typed unique owners and zero improvements to already typed signatures. At the PDG source checkpoint, annotation counts were 8,704 annotated, 37 needing annotations and 1,003 unknown identities. Native call evidence linked 11 rows. Seven rows retained installed evidence for their current declarations; the two older scalar PDG static links are preserved separately as previous evidence because their Any assertions describe the old wheel. The four corrected returns await separate exact-wheel installation approval and installed checks. Source validation is recorded separately and cannot discharge that gate.
 
-Historical build-429 annotation 9,588/9,744 (98.40%) and finite native 5,447/9,744 (55.90%) are unchanged. Full target runtime coverage and strict usage completion remain unknown. The approved three-task batch remains in progress; geometry tuple and CHOP connection exercises are next. No merge or wheel installation is authorized by scope approval.
+Historical build-429 annotation 9,588/9,744 (98.40%) and finite native 5,447/9,744 (55.90%) are unchanged. Full target runtime coverage and strict usage completion remain unknown. At that checkpoint the approved three-task batch was in progress; geometry tuple and CHOP connection exercises were next. No merge or wheel installation is authorized by scope approval.
 
 
 ### Three-component geometry values
 
 Issue 24 validates the existing three geometry methods without changing their declarations. Native creation read back the actual `(1.0, 2.0, 3.0)` default; name and handle writes/readbacks returned `(4.0, 5.0, 6.0)`. Tuples containing an object element raised TypeError. The currently installed approved cached-data wheel accepts the valid caller and rejects both object-element calls at the exact expected positions; its hou provider bytes match both the wheel and current source. The scalar record remains unchanged.
 
-This task adds zero newly typed methods and zero existing-signature improvements. The same three map rows receive additional value-shape evidence, so current totals remain 11 native rows and seven current-declaration installed-static rows. The new approved batch has one of three tasks through all finite gates; PDG installed validation is pending and CHOP is next. Four new unique owners have source typing corrections in the batch so far. Historical ratios remain 98.40% annotated and 55.90% finite native under their original build and denominator; full usage completion remains unknown.
+This task adds zero newly typed methods and zero existing-signature improvements. The same three map rows receive additional value-shape evidence, so the geometry checkpoint retained 11 native rows and seven current-declaration installed-static rows. At that checkpoint the new approved batch had one of three tasks through all finite gates; PDG installed validation was pending and CHOP was next. Four new unique owners have source typing corrections in the batch so far. Historical ratios remain 98.40% annotated and 55.90% finite native under their original build and denominator; full usage completion remains unknown.
 
 
 ### CHOP connection calls and current approved-batch gate
@@ -649,3 +649,12 @@ Issue 25 calls the four previously mapped CHOP methods on one owned constant-to-
 The existing installed checker now also verifies the actual hrecipes.rtypes submodule provider, while retaining its six original provider checks. All 2,165 installed stub bytes match the approved cached-data wheel. Nine valid callers pass with exactly 28 expected diagnostics, including both geometry and both CHOP rejections. The historical PDG scalar Any caller is preserved under its original hash for this unchanged wheel; the new object-return callers remain source-checked separately. Module-export checks pass. No fresh native run was repeated for unchanged inputs.
 
 This task adds zero newly typed methods and zero existing-signature improvements. The approved batch now has two of three tasks through their finite gates and four newly typed unique owners in source, with zero already typed signature improvements. Current map totals are 15 native-linked rows and 11 installed-static-linked rows for current declarations. Four PDG returns await the reviewed candidate wheel's separate installation approval. That wheel changes only the _pdg stub member and matches all 2,165 source stubs. No installation has occurred. Historical build-429 annotation 9,588/9,744 (98.40%) and finite native 5,447/9,744 (55.90%) remain unchanged; the full target runtime denominator and usage completion remain unknown.
+
+
+### Map summary accounting
+
+The saved map's `target` summary describes the current map, not the latest batch alone. Its linked-evidence fields count rows with current native or installed-static references: 15 native and 11 installed-static rows. Preserved previous references do not count as current evidence. These finite row counts do not establish whole-API usage coverage.
+
+`target.newly_typed` is cumulative since this integration map began: six distinct declaration owners, comprising two cached-data owners from the five-task batch and four PDG getter owners from the current three-task batch. Aliases count once. The current batch delta is four; this accounting repair adds zero typed owners and zero signature improvements. Source typing credit does not imply installed validation: the four PDG getters still await the separately approved candidate installation. Historical annotation and native ratios keep their original build and denominator.
+
+The saved-input check in `tests/integration/test_public_versions.py` compares these summary fields with the current rows and the unique owners credited by the linked typing records. It also verifies every evidence-file digest, including preserved and mapping-only records, without granting them extra coverage credit.

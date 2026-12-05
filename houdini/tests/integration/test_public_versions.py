@@ -1,5 +1,6 @@
 """Saved-input checks: no Houdini runtime or production inventory needed."""
 
+import hashlib
 import json
 from pathlib import Path
 import sys
@@ -11,6 +12,42 @@ from compare_public_versions import compare, declaration_index, pinned_json, res
 
 
 class PublicVersionsTest(unittest.TestCase):
+    def test_saved_map_summary_matches_rows_and_typing_evidence(self):
+        root = Path(__file__).resolve().parents[2]
+        report = json.loads((root / 'annotate/public-integration-map.json').read_text())
+        rows = report['rows']
+        by_identity = {row['historical_identity']: row for row in rows}
+        owners = set()
+        for update in report['evidence_updates']:
+            evidence = json.loads((root / update['file']).read_text())
+            if evidence.get('newly_typed', 0):
+                credited = {by_identity[name]['target_identity'] for name in evidence['functions']}
+                self.assertNotIn(None, credited)
+                self.assertEqual(evidence['newly_typed'], len(credited))
+                owners.update(credited)
+        expected = {
+            'rows_with_linked_native_evidence': sum(bool(row['target_native_evidence_ref']) for row in rows),
+            'rows_with_linked_installed_static_evidence': sum(bool(row['target_static_evidence_ref']) for row in rows),
+            'newly_typed': len(owners),
+        }
+        for field, count in expected.items():
+            with self.subTest(field=field):
+                self.assertEqual(report['target'][field], count)
+
+        # Include current, preserved and mapping-only references without granting extra credit.
+        def check_references(value):
+            if isinstance(value, dict):
+                if 'file' in value and 'sha256' in value:
+                    path = root / value['file']
+                    self.assertEqual(value['sha256'], hashlib.sha256(path.read_bytes()).hexdigest())
+                for child in value.values():
+                    check_references(child)
+            elif isinstance(value, list):
+                for child in value:
+                    check_references(child)
+
+        check_references(report)
+
     def test_only_verified_chop_descriptors_resolve(self):
         names = ('inputsAsData', 'outputsAsData', 'setInputsFromData', 'setOutputsFromData')
         records = [{'id': 'hou.ChopNode.' + name} for name in names]
