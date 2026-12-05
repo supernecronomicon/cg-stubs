@@ -537,10 +537,15 @@ the narrowed valid caller. The exact diagnostics are in `cached-diagnostics.json
 
 `cached-evidence.json` records two newly typed declaration owners, without double
 counting public aliases. This is annotation progress, not full usage completion.
-The reviewed changed wheel is built but not installed or released. Its installed
-validation awaits explicit approval for that exact wheel in the prepared managed
-consumer environment. The selected map rows have native evidence but no new
-installed-static credit until that validation passes.
+After explicit approval of its exact SHA256, uv installed the reviewed changed
+wheel offline without dependencies into the prepared managed consumer environment,
+with system site packages disabled. The wheel remains unreleased. Both cached-data
+map rows now have paired native and installed-static evidence. The narrowed valid
+caller passes; both unsafe member calls produce the expected errors that the old
+installed wheel missed. All 2,165 installed stub files match the reviewed bytes,
+and all six module providers plus the local scheduler resolve to those installed
+files. Original and all approved batch callers retain their exact expected results.
+No native exercise was repeated.
 
 ## Check scalar PDG attribute reads
 
@@ -560,8 +565,8 @@ unchanged passing receipt rather than rerunning. Details and hashes are in
 Both shared returns still use `Any`, explicitly asserted by the positive fixture.
 Arbitrary Python-object attributes and other families remain unvalidated, so this
 slice changes no declaration and adds zero newly typed functions or signature
-improvements. The map now links eight build-508 native rows and six installed
-static rows; these are finite evidence counts, not complete usage coverage.
+improvements. At the scalar-read checkpoint, the map linked eight build-508 native
+rows and six installed-static rows; these are finite evidence counts, not complete usage coverage.
 
 ## Check default work-item creation options
 
@@ -579,8 +584,9 @@ paths and bytes match the unchanged installed wheel; original regressions retain
 their passing receipt. Existing named option types already match these shapes,
 so this changes no declarations and adds zero newly typed methods or signature
 improvements. Extra custom-constructor arguments remain supported and unvalidated,
-as do batching, cloning, services and parent arrays. The map now links nine native
-rows and seven installed-static rows, without claiming full usage completion.
+as do batching, cloning, services and parent arrays. At the work-item checkpoint,
+the map linked nine native rows and seven installed-static rows, without claiming
+full usage completion.
 
 ## Check a real static scheduler cook
 
@@ -603,5 +609,18 @@ errors. The installed PDG and local scheduler provider paths and bytes match the
 reviewed wheel. Original regressions retain their unchanged passing receipt.
 `scheduler-static-evidence.json` records all hashes and the selected SDK control.
 No declaration changes or new typed functions are needed. Other graph families,
-schedulers and modes remain open. This extends one existing map row, so totals
-stay nine native-linked rows and seven installed-static-linked rows.
+schedulers and modes remain open. This extends one existing map row. At that
+checkpoint, totals stayed nine native rows and seven installed-static rows.
+
+## Approved batch completion checkpoint
+
+The five approved tasks have passed their finite gates. The current map links
+nine build-508 native rows and nine installed-static rows. The two cached-data
+return owners are the batch's only newly typed methods; this installed-evidence
+follow-up adds zero new types and zero signature improvements. Public aliases
+are not extra functions. Historical annotation remains 9,588/9,744 (98.40%) and
+finite native evidence remains 5,447/9,744 (55.90%), under the original version.
+The target runtime denominator and full strict usage completion remain unknown.
+The scalar PDG returns still use `Any`, work-item name/priority preservation is
+not established, and other recorded usage branches remain open. No merge,
+release, additional package installation or new batch follows from this result.
