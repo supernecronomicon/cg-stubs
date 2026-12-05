@@ -501,3 +501,21 @@ records tool versions, wheel and receipt hashes, and provider paths relative to
 the environment. Only the reached dynamic cook/build/graph is established;
 static cooks and other scheduler modes remain unknown. This corrects one already
 annotated signature and adds zero newly typed functions.
+
+## Resolve four inherited CHOP connection methods
+
+`tests/integration/chop_connections_native.py` inspected only the four connection
+method descriptors on build-508 `hou.ChopNode` and `hou.OpNode`. All four are the
+same descriptor defined by `hou.OpNode`; the record is
+`tests/integration/chop-connection-evidence.json`. This establishes their owner,
+not whether any call succeeds. No signature or usage-credit count changed.
+
+The comparison adapter accepts that pinned record through `--method-evidence`
+and `--method-evidence-sha256`. It accepts only the four named CHOP-to-OpNode
+matches with successful descriptor evidence on build 508 and an existing target
+declaration. Other inheritance remains unresolved. The small saved-input test
+proves that refused, incomplete and wrong-version evidence grants no match.
+The checkpoint map retains these four changes under `mapping_updates`, separately
+from the native-call and installed-static evidence updates.
+The report-level tool fingerprints retain the initial comparison snapshot; the
+`mapping_updates` entry records the adapter hash used for this later mapping change.
