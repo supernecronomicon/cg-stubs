@@ -467,3 +467,32 @@ checkpoint: regenerating the initial comparison alone does not replay later
 `evidence_updates`; retain their hash-identified records when refreshing it.
 Arrays, dictionaries, topology, UI and other usage branches remain open. All three
 functions were already annotated, so this validation adds zero newly typed functions.
+
+## Check local scheduler start-cook arguments
+
+`tests/integration/local_scheduler_native.py` intercepts `onStartCook` while an
+owned wedge-to-merge graph actually cooks. It calls the original implementation
+and records the arguments and return, then destroys the graph and checks scene
+and context cleanup. Run only through the same existing licensed launcher and
+resource limits as the scalar exercise; no farm job is created.
+
+Build 508 passed `False` and a list containing both a native `_pdg.Processor` and a
+Python `pdg.node.PyNode` subclass. The original `AbstractSet[_pdg.Node]` declaration
+rejected that actual usage. The existing overlay and regenerated local scheduler
+stub now use `list[_pdg.Node | PyNode]`; no new protocol or generator is introduced.
+The failed assertion against the original set/native-node expectation is retained.
+The successful real cook returned `True` and produced one work item.
+
+`scheduler_positive.py` checks the mixed list and a matching subclass override;
+`scheduler_negative.py` checks wrong flag/element types and incompatible overrides.
+Pass both as `--additional-callers` with `scheduler-diagnostics.json` to the installed
+check. Multiple pairs can share one run by listing all caller files and combining
+their diagnostic mappings. The runner records explanatory mypy notes separately
+from errors and still requires exact error positions/codes.
+
+The reviewed changed wheel has not been released. Its installed validation is
+pending the explicit package-install approval required for a changed wheel;
+source-tree type-check results do not satisfy that requirement. The evidence file
+states that status. Only the reached dynamic cook/build/graph is established;
+static cooks and other scheduler modes remain unknown. This corrects one already
+annotated signature and adds zero newly typed functions.

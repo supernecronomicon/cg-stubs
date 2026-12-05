@@ -1,0 +1,117 @@
+{
+  "version": "22.0.508",
+  "functions": [
+    "pdg.types.schedulers.local.LocalScheduler.onStartCook"
+  ],
+  "newly_typed": 0,
+  "signature_improvements": 1,
+  "native": {
+    "complete": true,
+    "runtime_version": "22.0.508",
+    "exercise_sha256": "874e30407cf6d5c0c29c5f13ce34a1d92b0787043f1351d2b64619eaec1a50e9",
+    "callbacks": [
+      {
+        "static_type": "bool",
+        "static_value": false,
+        "collection_type": "builtins.list",
+        "is_list": true,
+        "elements": [
+          {
+            "type": "_pdg.Processor",
+            "is_native_node": true,
+            "is_python_node": false,
+            "name": "merge",
+            "identity": 140619881527088
+          },
+          {
+            "type": "pdg.types.utils.wedge.Wedge",
+            "is_native_node": false,
+            "is_python_node": true,
+            "name": "source",
+            "identity": 140619767205232
+          }
+        ],
+        "return_type": "bool",
+        "return_value": true
+      }
+    ],
+    "newly_typed": 0,
+    "work_item_count": 1,
+    "cleanup_preserved_scene": true,
+    "cleanup_preserved_contexts": true
+  },
+  "native_receipt_sha256": "cc1a41f10e9d6795de3a382c8bc6c893e504c9c2dc55e59470fed9538c182e28",
+  "retained_failed_run": {
+    "complete": false,
+    "runtime_version": "22.0.508",
+    "exercise_sha256": "78094a3de6b77901d9f1dcf9c20d086a36ce973c743f4076a5a3da47dd900fa7",
+    "callbacks": [
+      {
+        "static_type": "bool",
+        "static_value": false,
+        "collection_type": "builtins.list",
+        "is_abstract_set": false,
+        "elements": [
+          {
+            "type": "pdg.types.utils.wedge.Wedge",
+            "is_native_node": false,
+            "name": "source",
+            "identity": 140615931513888
+          }
+        ],
+        "return_type": "bool",
+        "return_value": true
+      }
+    ],
+    "newly_typed": 0,
+    "fatal_type": "OperationFailed",
+    "cleanup_preserved_scene": true,
+    "cleanup_preserved_contexts": true
+  },
+  "failed_receipt_sha256": "7ff8da893f2e7290067e23c5c05fa61b86448f8c78e4e1db8c3a4164b3f2e6b3",
+  "generation": {
+    "source_sha256": "5e421f3df08522a5aeae1c8e817dbdc3d1bedaac85311fd7437f1c4e3bc2d2d6",
+    "overlay_sha256": "817590ee56b91a98c4472ef2d752ba80f86a30a8184b846bdebcb96c583d98bb",
+    "generated_sha256": "f99bdaebd3a41327d62abbf29513016055409062295ee148d3d6e8f9170c287d"
+  },
+  "wheel": {
+    "wheel_sha256": "4fd9b1919213d3e0d12612059e088c1531682169a4f89198efd154ebe1b712d7",
+    "stub_files": 2165,
+    "changed_stubs": [
+      "pdg-stubs/types/schedulers/local.pyi"
+    ],
+    "installed": false,
+    "published": false
+  },
+  "source_static_diagnostics": {
+    "scheduler_positive.py": [],
+    "scheduler_negative.py": [
+      [
+        8,
+        27,
+        "override"
+      ],
+      [
+        13,
+        41,
+        "override"
+      ],
+      [
+        18,
+        27,
+        "arg-type"
+      ],
+      [
+        19,
+        35,
+        "list-item"
+      ]
+    ]
+  },
+  "installed_static_status": "pending explicit per-request approval to install the reviewed changed wheel",
+  "limits": [
+    "Actual dynamic cook of owned wedge-to-merge graph, one callback and one produced work item; bool flag False, mixed native Processor/PyNode list, bool True return.",
+    "Other graph families, static cooks, scheduler implementations and callback modes remain unvalidated.",
+    "Source static checks pass intended callers and reject incompatible overrides/arguments; they are not installed-wheel validation."
+  ]
+}

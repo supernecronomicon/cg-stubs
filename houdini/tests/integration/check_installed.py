@@ -100,7 +100,11 @@ print(json.dumps({'python':sys.version,'mypy':m.version('mypy'),'types-houdini':
                        *(str(path) for path in callers)]
             result = run('installed-callers', command, temporary)
             actual = {name: [] for name in expected}
+            report['notes'] = []
             for line in result.stdout.splitlines():
+                if re.fullmatch(r'.+:\d+:\d+: note: .*', line):
+                    report['notes'].append(line)
+                    continue
                 match = re.fullmatch(r'(.+):(\d+):(\d+): error: .*  \[([\w-]+)\]', line)
                 require(match is not None, 'Unexpected mypy output: ' + line)
                 filename = Path(match[1]).name
