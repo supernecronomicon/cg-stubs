@@ -138,6 +138,38 @@ class PublicVersionsTest(unittest.TestCase):
             self.assertEqual(aliases['hou.Unknown'], 'Missing')
             self.assertIsNone(resolve('hou.CycleA.read', declarations, aliases, stars))
 
+    def test_element_attributes_count_twenty_owners_without_setup_credit(self):
+        root = Path(__file__).resolve().parents[2]
+        evidence = json.loads((root / 'tests/integration/element-attributes-evidence.json').read_text())
+        methods = ('floatAttribValue', 'floatListAttribValue', 'intAttribValue',
+                   'intListAttribValue', 'stringAttribValue', 'stringListAttribValue',
+                   'dictAttribValue', 'dictListAttribValue', 'setAttribValue', 'attribValue')
+        expected = {'hou.' + kind + '.' + method for kind in ('Point', 'Vertex') for method in methods}
+        self.assertEqual(set(evidence['functions']), expected)
+        self.assertEqual(len(evidence['functions']), 20)
+        native = evidence['native']
+        self.assertEqual({row['historical_identity'] for row in native['methods']}, expected)
+        self.assertEqual(len(native['methods']), 20)
+        self.assertTrue(all(row['gate_passed'] for row in native['methods']))
+        self.assertTrue(native['owned_topology_preserved'])
+        self.assertEqual(native['controls_preserved'], ['Point', 'Vertex'])
+        self.assertEqual(native['target_invocation_gates_passed'], 20)
+        for row in native['methods']:
+            self.assertTrue(row['observed']['name_and_handle'])
+            if row['historical_identity'].endswith('dictListAttribValue'):
+                self.assertTrue(row['observed']['scalar_dictionary_singleton'])
+                self.assertEqual(row['observed']['dictionary_arrays'], 'not tested')
+        for field in ('newly_typed', 'existing_signature_improvements', 'property_annotation_improvements'):
+            self.assertEqual(evidence[field], 0)
+        installed_ref = evidence['installed_static']['evidence_ref']
+        installed = json.loads((root / installed_ref['file']).read_text())
+        self.assertEqual(set(installed['functions']), expected)
+        self.assertEqual(evidence['native_usage_delta'], 20)
+        self.assertEqual(installed['installed_usage_delta'], 20)
+        self.assertFalse(installed['installed_static']['source_shadow'])
+        for ref in [evidence['exercise_ref'], installed_ref, *evidence['caller_refs'], *evidence['priority_basis']]:
+            self.assertEqual(ref['sha256'], hashlib.sha256((root / ref['file']).read_bytes()).hexdigest())
+
     def test_comparison_usage_counts_thirty_existing_owners(self):
         root = Path(__file__).resolve().parents[2]
         evidence = json.loads((root / 'tests/integration/value-comparisons-evidence.json').read_text())
