@@ -1,0 +1,270 @@
+{
+  "version": "22.0.508",
+  "functions": [
+    "hou.Geometry.createVertexGroup",
+    "hou.Geometry.findVertexGroup",
+    "hou.Geometry.vertexGroups",
+    "hou.VertexGroup.geometry",
+    "hou.VertexGroup.name",
+    "hou.VertexGroup.isOrdered",
+    "hou.VertexGroup.contains",
+    "hou.VertexGroup.containsNumber",
+    "hou.VertexGroup.add",
+    "hou.VertexGroup.vertices",
+    "hou.VertexGroup.iterVertices",
+    "hou.VertexGroup.vertexCount",
+    "hou.VertexGroup.count",
+    "hou.VertexGroup.remove",
+    "hou.VertexGroup.clear",
+    "hou.VertexGroup.destroy"
+  ],
+  "newly_typed": 0,
+  "existing_signature_improvements": 0,
+  "property_annotation_improvements": 0,
+  "native_usage_delta": 16,
+  "installed_usage_delta": 16,
+  "native": {
+    "complete": true,
+    "runtime_version": "22.0.508",
+    "exercise_sha256": "147a72027f568fbfeb99134857c2c389ef3540e4b6ae693475dc448af067c61c",
+    "methods": [
+      {
+        "historical_identity": "hou.Geometry.createVertexGroup",
+        "gate_passed": true,
+        "observed": {
+          "owned_names": [
+            "audit_vertex_main",
+            "audit_vertex_donor"
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.findVertexGroup",
+        "gate_passed": true,
+        "observed": {
+          "present_equal": true,
+          "missing_none": true
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.vertexGroups",
+        "gate_passed": true,
+        "observed": {
+          "owned_subset_present": true,
+          "default_and_explicit_public": true
+        }
+      },
+      {
+        "historical_identity": "hou.VertexGroup.geometry",
+        "gate_passed": true,
+        "observed": {
+          "non_none_owned_case": true,
+          "live_group_readback": true
+        }
+      },
+      {
+        "historical_identity": "hou.VertexGroup.name",
+        "gate_passed": true,
+        "observed": [
+          "audit_vertex_main",
+          "audit_vertex_donor"
+        ]
+      },
+      {
+        "historical_identity": "hou.VertexGroup.isOrdered",
+        "gate_passed": true,
+        "observed": {
+          "main": true,
+          "donor": false
+        }
+      },
+      {
+        "historical_identity": "hou.VertexGroup.contains",
+        "gate_passed": true,
+        "observed": {
+          "selected": true,
+          "valid_unselected": false
+        }
+      },
+      {
+        "historical_identity": "hou.VertexGroup.containsNumber",
+        "gate_passed": true,
+        "observed": {
+          "existing_selected": true,
+          "existing_unselected": false
+        }
+      },
+      {
+        "historical_identity": "hou.VertexGroup.add",
+        "gate_passed": true,
+        "observed": {
+          "single_sequence_group": true,
+          "ordered_numbers": [
+            3,
+            0,
+            4,
+            1,
+            2,
+            5
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.VertexGroup.vertices",
+        "gate_passed": true,
+        "observed": {
+          "container": "tuple",
+          "numbers": [
+            3,
+            0,
+            4,
+            1,
+            2,
+            5
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.VertexGroup.iterVertices",
+        "gate_passed": true,
+        "observed": {
+          "consumed_once": true,
+          "numbers": [
+            3,
+            0,
+            4,
+            1,
+            2,
+            5
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.VertexGroup.vertexCount",
+        "gate_passed": true,
+        "observed": 6
+      },
+      {
+        "historical_identity": "hou.VertexGroup.count",
+        "gate_passed": true,
+        "observed": 6
+      },
+      {
+        "historical_identity": "hou.VertexGroup.remove",
+        "gate_passed": true,
+        "observed": {
+          "single_sequence_group": true,
+          "donor_preserved": true
+        }
+      },
+      {
+        "historical_identity": "hou.VertexGroup.clear",
+        "gate_passed": true,
+        "observed": {
+          "nonempty_to_empty": true
+        }
+      },
+      {
+        "historical_identity": "hou.VertexGroup.destroy",
+        "gate_passed": true,
+        "observed": {
+          "owned_names_absent": true,
+          "post_destroy_calls": false
+        }
+      }
+    ],
+    "newly_typed": 0,
+    "existing_signature_improvements": 0,
+    "target_invocation_gates_total": 16,
+    "donors_preserved": [
+      "Vertex"
+    ],
+    "owned_geometry_elements_preserved": true,
+    "vertex_mapping_preserved": true,
+    "vertex_mapping": {
+      "0": [
+        0,
+        0,
+        0
+      ],
+      "1": [
+        0,
+        1,
+        1
+      ],
+      "2": [
+        0,
+        2,
+        2
+      ],
+      "3": [
+        1,
+        0,
+        0
+      ],
+      "4": [
+        1,
+        1,
+        2
+      ],
+      "5": [
+        1,
+        2,
+        3
+      ]
+    },
+    "target_invocation_gates_passed": 16,
+    "cleanup_preserved_scene": true,
+    "cleanup_preserved_contexts": true
+  },
+  "native_run_id": "run-369ee84d83794d6d91a7ad249b4879d7",
+  "native_seconds": 13.064253428950906,
+  "native_result_sha256": "3771a547062d4d89b161f8cb9851c0a27abf0f443a98adb10fb2d60b514e95de",
+  "native_receipt_sha256": "589b85aaf9824a28299d82bf03bbc4ef73cab5b46f7fc4adf952d04f0acc5653",
+  "native_source_preserved": true,
+  "exercise_ref": {
+    "file": "tests/integration/vertex_groups_native.py",
+    "sha256": "147a72027f568fbfeb99134857c2c389ef3540e4b6ae693475dc448af067c61c"
+  },
+  "caller_refs": [
+    {
+      "file": "tests/integration/vertex_groups_positive.py",
+      "sha256": "b3032e37110d06d5b38a5c0d8e55e197d36430dd4d2dc81dc17535c0ad96825c"
+    },
+    {
+      "file": "tests/integration/vertex_groups_negative.py",
+      "sha256": "3b19c2b7626e784ebb54e135b001b290a2a5dcd0c3a5a2c3dc6d6b7be1157c2d"
+    }
+  ],
+  "installed_static": {
+    "passed": true,
+    "evidence_ref": {
+      "file": "tests/integration/vertex-groups-installed-evidence.json",
+      "sha256": "2be8f0d94557d7fad2739064aa6c42e900ea4c1c2859b27f7f0505eb53ff52f9",
+      "version": "22.0.508",
+      "section": "installed_static"
+    }
+  },
+  "priority_basis": [
+    {
+      "file": "tests/integration/remaining-typing-priority-evidence.json",
+      "sha256": "13700fb687ce12427b1b5bfeee4ebd1dc0f33098cdd0c2b5258a3f97e71c2a2c"
+    },
+    {
+      "file": "tests/integration/static-loaded-surface-evidence.json",
+      "sha256": "8a71af4683ff22fbaf5cd72dc50657e807c1c3bce965d0bce770fa25f9c4322d"
+    },
+    {
+      "file": "tests/integration/scheduler-exports-evidence.json",
+      "sha256": "63dc4f910c82c8a9e20de1e9d220625786f206d5a475c65093231f678ac565ef"
+    }
+  ],
+  "limits": [
+    "Sixteen existing typed unique methods receive usage evidence. Zero new typing, existing-signature/property improvements, inherited or setup credit.",
+    "Only two owned in-memory triangles sharing points and six vertices. Actual linear vertex numbers identify membership, while independent primitive/local/point mappings are preserved. Non-monotonic insertion order distinguishes ordered membership from numeric sorting. Selected and valid unselected containsNumber cases share local number zero but differ linear numbers.",
+    "Ordered main group and singleton unordered donor cover all three single/sequence/group add/remove forms. Donor membership stays unchanged. Only main ordered membership has order assertions; donor checks are sets/sorted identities. Exact tuple and consumed iterator item shapes, integer counts and bool flags are checked.",
+    "Default/explicit public listing, optional present/missing lookup and live geometry topology/name readbacks are checked without wrapper identity assumptions. Clear begins nonempty; fresh lookups establish destruction without using destroyed handles. Coordinates/topology, scene, contexts and protected source are preserved.",
+    "Options, data IDs, private scopes, constructor rejection and comparison/hash/representation are outside this slice. No files, network, UI, jobs or scheduler work. Unchanged installed wheel needs no build/install/dependency; source shadows earn no installed credit.",
+    "Annotation inspection covered all 499 unresolved historical attributes and 571 representation candidates; four concrete export defects were repaired first. No demonstrated unblocked annotation defect remains in those inspected cohorts. Full public discovery and denominator remain unknown; UI, Tractor, usable iterator and shell callback prerequisites remain separate."
+  ]
+}
