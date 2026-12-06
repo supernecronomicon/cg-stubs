@@ -1,0 +1,399 @@
+{
+  "2": [
+    {
+      "branch": "equal",
+      "left": [
+        1,
+        -2,
+        3,
+        -4
+      ],
+      "right": [
+        1,
+        -2,
+        3,
+        -4
+      ],
+      "checks": [
+        {
+          "expected": true
+        }
+      ]
+    },
+    {
+      "branch": "single_element_inside_default",
+      "left": [
+        1,
+        -2,
+        3,
+        -4
+      ],
+      "right": [
+        1,
+        -2,
+        3,
+        -3.999992
+      ],
+      "checks": [
+        {
+          "expected": true
+        }
+      ]
+    },
+    {
+      "branch": "outside_default",
+      "left": [
+        1,
+        -2,
+        3,
+        -4
+      ],
+      "right": [
+        1,
+        -2,
+        3,
+        -3.99998
+      ],
+      "checks": [
+        {
+          "expected": false
+        }
+      ]
+    },
+    {
+      "branch": "explicit_tolerances",
+      "left": [
+        1,
+        -2,
+        3,
+        -4
+      ],
+      "right": [
+        1,
+        -2,
+        3,
+        -3.875
+      ],
+      "checks": [
+        {
+          "tolerance": 0.25,
+          "expected": true
+        },
+        {
+          "tolerance": 0.0625,
+          "expected": false
+        }
+      ]
+    }
+  ],
+  "3": [
+    {
+      "branch": "equal",
+      "left": [
+        1,
+        -2,
+        3,
+        -4,
+        5,
+        -6,
+        7,
+        -8,
+        9
+      ],
+      "right": [
+        1,
+        -2,
+        3,
+        -4,
+        5,
+        -6,
+        7,
+        -8,
+        9
+      ],
+      "checks": [
+        {
+          "expected": true
+        }
+      ]
+    },
+    {
+      "branch": "single_element_inside_default",
+      "left": [
+        1,
+        -2,
+        3,
+        -4,
+        5,
+        -6,
+        7,
+        -8,
+        9
+      ],
+      "right": [
+        1,
+        -2,
+        3,
+        -4,
+        5,
+        -6,
+        7,
+        -8,
+        9.000008
+      ],
+      "checks": [
+        {
+          "expected": true
+        }
+      ]
+    },
+    {
+      "branch": "outside_default",
+      "left": [
+        1,
+        -2,
+        3,
+        -4,
+        5,
+        -6,
+        7,
+        -8,
+        9
+      ],
+      "right": [
+        1,
+        -2,
+        3,
+        -4,
+        5,
+        -6,
+        7,
+        -8,
+        9.00002
+      ],
+      "checks": [
+        {
+          "expected": false
+        }
+      ]
+    },
+    {
+      "branch": "explicit_tolerances",
+      "left": [
+        1,
+        -2,
+        3,
+        -4,
+        5,
+        -6,
+        7,
+        -8,
+        9
+      ],
+      "right": [
+        1,
+        -2,
+        3,
+        -4,
+        5,
+        -6,
+        7,
+        -8,
+        9.125
+      ],
+      "checks": [
+        {
+          "tolerance": 0.25,
+          "expected": true
+        },
+        {
+          "tolerance": 0.0625,
+          "expected": false
+        }
+      ]
+    }
+  ],
+  "4": [
+    {
+      "branch": "equal",
+      "left": [
+        1,
+        -2,
+        3,
+        -4,
+        5,
+        -6,
+        7,
+        -8,
+        9,
+        -10,
+        11,
+        -12,
+        13,
+        -14,
+        15,
+        -16
+      ],
+      "right": [
+        1,
+        -2,
+        3,
+        -4,
+        5,
+        -6,
+        7,
+        -8,
+        9,
+        -10,
+        11,
+        -12,
+        13,
+        -14,
+        15,
+        -16
+      ],
+      "checks": [
+        {
+          "expected": true
+        }
+      ]
+    },
+    {
+      "branch": "single_element_inside_default",
+      "left": [
+        1,
+        -2,
+        3,
+        -4,
+        5,
+        -6,
+        7,
+        -8,
+        9,
+        -10,
+        11,
+        -12,
+        13,
+        -14,
+        15,
+        -16
+      ],
+      "right": [
+        1,
+        -2,
+        3,
+        -4,
+        5,
+        -6,
+        7,
+        -8,
+        9,
+        -10,
+        11,
+        -12,
+        13,
+        -14,
+        15,
+        -15.999992
+      ],
+      "checks": [
+        {
+          "expected": true
+        }
+      ]
+    },
+    {
+      "branch": "outside_default",
+      "left": [
+        1,
+        -2,
+        3,
+        -4,
+        5,
+        -6,
+        7,
+        -8,
+        9,
+        -10,
+        11,
+        -12,
+        13,
+        -14,
+        15,
+        -16
+      ],
+      "right": [
+        1,
+        -2,
+        3,
+        -4,
+        5,
+        -6,
+        7,
+        -8,
+        9,
+        -10,
+        11,
+        -12,
+        13,
+        -14,
+        15,
+        -15.99998
+      ],
+      "checks": [
+        {
+          "expected": false
+        }
+      ]
+    },
+    {
+      "branch": "explicit_tolerances",
+      "left": [
+        1,
+        -2,
+        3,
+        -4,
+        5,
+        -6,
+        7,
+        -8,
+        9,
+        -10,
+        11,
+        -12,
+        13,
+        -14,
+        15,
+        -16
+      ],
+      "right": [
+        1,
+        -2,
+        3,
+        -4,
+        5,
+        -6,
+        7,
+        -8,
+        9,
+        -10,
+        11,
+        -12,
+        13,
+        -14,
+        15,
+        -15.875
+      ],
+      "checks": [
+        {
+          "tolerance": 0.25,
+          "expected": true
+        },
+        {
+          "tolerance": 0.0625,
+          "expected": false
+        }
+      ]
+    }
+  ]
+}
