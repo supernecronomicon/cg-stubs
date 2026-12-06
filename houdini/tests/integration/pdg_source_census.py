@@ -172,7 +172,8 @@ def class_route_inventory(stubs, bindings, aliases, stars, functions, *, max_fil
 
 
 def census(libs, stubs, loaded_modules, *, max_files=512, max_file_bytes=2 * 1024 * 1024,
-           max_total_bytes=40 * 1024 * 1024, include_class_routes=False):
+           max_total_bytes=40 * 1024 * 1024, include_class_routes=False,
+           logical_paths=None, max_nodes=200000):
     """Use the generator's logical paths and precedence, including extra roots."""
     declarations, aliases, stars, fingerprints = declaration_index(stubs)
     result = {'complete': False, 'source_modules': [], 'bindings': [], 'parse_failures': [],
@@ -183,10 +184,20 @@ def census(libs, stubs, loaded_modules, *, max_files=512, max_file_bytes=2 * 102
     total_bytes = 0
     package_candidates = set()
     try:
-        selected = [(relative, path) for relative, path in source_files(libs)
-                    if relative.startswith('pdg/') and path.suffix == '.py']
+        available = source_files(libs)
+        if logical_paths is None:
+            selected = [(relative, path) for relative, path in available
+                        if relative.startswith('pdg/') and path.suffix == '.py']
+        else:
+            if not logical_paths or len(set(logical_paths)) != len(logical_paths):
+                raise CensusLimit('explicit source selection is empty or duplicated')
+            result['selected_logical_paths'] = list(logical_paths)
+            selected = [(relative, path) for relative, path in available
+                        if relative in logical_paths and path.suffix == '.py']
+            if {relative for relative, _ in selected} != set(logical_paths):
+                raise CensusLimit('explicit source selection has missing paths')
         if len(selected) > max_files:
-            raise CensusLimit('PDG source file cap reached')
+            raise CensusLimit('source file cap reached')
         for relative, path in selected:
             module = module_name(relative)
             if module in modules:
@@ -195,9 +206,9 @@ def census(libs, stubs, loaded_modules, *, max_files=512, max_file_bytes=2 * 102
             content = path.read_bytes()
             total_bytes += len(content)
             if total_bytes > max_total_bytes:
-                raise CensusLimit('PDG total source byte cap reached')
+                raise CensusLimit('total source byte cap reached')
             if len(content) > max_file_bytes:
-                raise CensusLimit('PDG source byte cap reached')
+                raise CensusLimit('source byte cap reached')
             record = {'module': module, 'logical_path': relative,
                       'source_sha256': hashlib.sha256(content).hexdigest(),
                       'bytes': len(content), 'public_module_path': public(module),
@@ -207,7 +218,7 @@ def census(libs, stubs, loaded_modules, *, max_files=512, max_file_bytes=2 * 102
                 package_candidates.add('.'.join(module.split('.')[:index]))
             try:
                 rows = source_bindings(content.decode('utf-8'), module,
-                                       package=Path(relative).name == '__init__.py')
+                                       package=Path(relative).name == '__init__.py', max_nodes=max_nodes)
             except (SyntaxError, UnicodeError, RecursionError) as error:
                 result['parse_failures'].append({'module': module, 'error_type': type(error).__name__})
                 continue
