@@ -1,4 +1,4 @@
-"""Bounded metadata-only scan of installed HOM documentation, without extraction."""
+"""Bounded metadata-only scan of installed hou/PDG documentation, without extraction."""
 import hashlib
 from io import BytesIO
 from pathlib import PurePosixPath
@@ -10,11 +10,13 @@ class DocumentationLimit(ValueError):
     """The fixed documentation input cannot be safely or completely scanned."""
 
 
-def page_records(text, member):
+def page_records(text, member, *, package="hou"):
     """Recognize explicit headers/sections; never infer signatures or ownership."""
+    if package not in ("hou", "pdg"):
+        raise DocumentationLimit("unsupported documentation root")
     normalization_flags = ['leading_utf8_bom'] if text.startswith('\ufeff') else []
     lines = text.removeprefix('\ufeff').splitlines()
-    identities = [re.fullmatch(r'= (hou(?:\.[A-Za-z_]\w*)*)(\(\))? ?=', line)
+    identities = [re.fullmatch(rf'= ({package}(?:\.[A-Za-z_]\w*)*)(\(\))? ?=', line)
                   for line in lines[:20] if line.startswith('= ')]
     types = [line.partition(':')[2].strip() for line in lines[:20] if line.startswith('#type:')]
     identity = identities[0].group(1) if len(identities) == 1 and identities[0] else None
@@ -30,11 +32,17 @@ def page_records(text, member):
         normalization_flags.append('empty_call_suffix')
     if identity and identity != expected:
         normalization_flags.append('header_path_identity_mismatch')
-    supported = identity == expected and (not empty_call_suffix or kind == 'homfunction') and kind in ('homclass', 'homfunction', 'hommodule', 'pypackage', 'hompackage')
+    class_kind, module_kind = ('homclass', 'hommodule') if package == 'hou' else ('pyclass', 'pymodule')
+    allowed = ('homclass', 'homfunction', 'hommodule', 'pypackage', 'hompackage') if package == 'hou' else ('pyclass', 'pymodule', 'pypackage')
+    supported = identity == expected and (not empty_call_suffix or kind == 'homfunction') and kind in allowed
     page = {'member': member, 'identity': identity, 'page_type': kind,
             'status': 'recognized_page' if supported else 'unsupported_metadata',
             'normalization_flags': normalization_flags,
             'member_records': [], 'unsupported_headings': [], 'example_headings_excluded': 0}
+    if package == 'pdg':
+        page['tag_records'] = [{'line': number, 'tags': line.partition(':')[2].split()}
+                               for number, line in enumerate(lines[:20], 1) if line.startswith('#tags:')]
+        page['explicit_internal_tag'] = any('internal' in x['tags'] for x in page['tag_records'])
     if not supported:
         return page
     section, fence_depth = None, 0
@@ -59,14 +67,14 @@ def page_records(text, member):
         role = None
         if section in ('@methods', '@functions'):
             match = re.match(r'`([A-Za-z_]\w*)\([^`]*\)`', heading)
-            if match and (section == '@methods' and kind == 'homclass' or
-                          section == '@functions' and kind in ('hommodule', 'pypackage')):
+            if match and (section == '@methods' and kind == class_kind or
+                          section == '@functions' and kind in (module_kind, 'pypackage')):
                 name = match.group(1)
                 role = 'method' if section == '@methods' else 'function'
         elif section in ('@properties', '@values'):
             match = re.fullmatch(r'(?:`([A-Za-z_]\w*)`|([A-Za-z_]\w*))\s*:?', heading)
-            if match and (section == '@properties' and kind == 'homclass' or
-                          section == '@values' and kind == 'hommodule'):
+            if match and (section == '@properties' and kind == class_kind or
+                          section == '@values' and kind == module_kind):
                 name = match.group(1) or match.group(2)
                 role = 'property' if section == '@properties' else 'enum_value'
         if name is None:
@@ -82,8 +90,10 @@ def page_records(text, member):
     return page
 
 
-def documentation_records(path, *, max_archive_bytes=16*1024**2, max_members=1500,
+def documentation_records(path, *, package="hou", max_archive_bytes=16*1024**2, max_members=1500,
                           max_member_bytes=1024**2, max_total_bytes=6*1024**2):
+    if package not in ('hou', 'pdg'):
+        raise DocumentationLimit('unsupported documentation root')
     with path.open('rb') as stream:
         archive_bytes = stream.read(max_archive_bytes + 1)
     if len(archive_bytes) > max_archive_bytes:
@@ -101,7 +111,7 @@ def documentation_records(path, *, max_archive_bytes=16*1024**2, max_members=150
         if sum(item.file_size for item in infos) > max_total_bytes:
             raise DocumentationLimit('total uncompressed cap')
         for item in infos:
-            if not (item.filename.startswith('hou/') and item.filename.endswith('.txt')):
+            if not (item.filename.startswith(package + '/') and item.filename.endswith('.txt')):
                 continue
             if item.file_size > max_member_bytes:
                 raise DocumentationLimit('selected member byte cap')
@@ -113,7 +123,7 @@ def documentation_records(path, *, max_archive_bytes=16*1024**2, max_members=150
                 text = data.decode('utf-8')
             except UnicodeError as error:
                 raise DocumentationLimit('unsupported member encoding') from error
-            page = page_records(text, item.filename)
+            page = page_records(text, item.filename, package=package)
             page.update(member_sha256=hashlib.sha256(data).hexdigest(), bytes=len(data))
             pages.append(page)
     return {'archive_sha256': hashlib.sha256(archive_bytes).hexdigest(),
