@@ -8,7 +8,7 @@ import tempfile
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'annotate'))
-from compare_public_versions import compare, declaration_index, pinned_json, resolve, verified_method_aliases
+from compare_public_versions import compare, declaration_index, pinned_json, resolve, verified_method_aliases, loose_items
 
 
 class PublicVersionsTest(unittest.TestCase):
@@ -25,6 +25,20 @@ class PublicVersionsTest(unittest.TestCase):
                 self.assertNotIn(None, credited)
                 self.assertEqual(evidence['newly_typed'], len(credited))
                 owners.update(credited)
+                # Resolve local names from each defining file, including package submodules.
+                # A public alias must not hide a still-untyped canonical declaration.
+                for name in evidence['functions']:
+                    row = by_identity[name]
+                    defining = Path(row['declaration_owner']['file'])
+                    parts = defining.relative_to('stubs').parts
+                    module = '.'.join((parts[0].removesuffix('-stubs'), *parts[1:])).removesuffix('.pyi').removesuffix('.__init__')
+                    identity = row['target_identity']
+                    self.assertTrue(identity.startswith(module + '.'))
+                    local = identity[len(module) + 1:]
+                    untyped = {item.split('  (', 1)[0].removeprefix('def ')
+                               for item in loose_items((root / defining).read_text())
+                               if item.startswith('def ')}
+                    self.assertNotIn(local, untyped)
         expected = {
             'rows_with_linked_native_evidence': sum(bool(row['target_native_evidence_ref']) for row in rows),
             'rows_with_linked_installed_static_evidence': sum(bool(row['target_static_evidence_ref']) for row in rows),
