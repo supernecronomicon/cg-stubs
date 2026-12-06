@@ -1,0 +1,243 @@
+{
+  "version": "22.0.508",
+  "functions": [
+    "hou.Geometry.createEdgeGroup",
+    "hou.Geometry.findEdgeGroup",
+    "hou.Geometry.edgeGroups",
+    "hou.EdgeGroup.geometry",
+    "hou.EdgeGroup.name",
+    "hou.EdgeGroup.contains",
+    "hou.EdgeGroup.add",
+    "hou.EdgeGroup.edges",
+    "hou.EdgeGroup.iterEdges",
+    "hou.EdgeGroup.edgeCount",
+    "hou.EdgeGroup.count",
+    "hou.EdgeGroup.remove",
+    "hou.EdgeGroup.clear",
+    "hou.EdgeGroup.destroy"
+  ],
+  "newly_typed": 0,
+  "existing_signature_improvements": 0,
+  "property_annotation_improvements": 0,
+  "native_usage_delta": 14,
+  "installed_usage_delta": 14,
+  "native": {
+    "complete": true,
+    "runtime_version": "22.0.508",
+    "exercise_sha256": "787b56577dff7c7f025232259f11a84b7b030decf3017bb398151c88a95e2a77",
+    "methods": [
+      {
+        "historical_identity": "hou.Geometry.createEdgeGroup",
+        "gate_passed": true,
+        "observed": {
+          "owned_names": [
+            "audit_edge_main",
+            "audit_edge_donor"
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.findEdgeGroup",
+        "gate_passed": true,
+        "observed": {
+          "present": true,
+          "missing_none": true
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.edgeGroups",
+        "gate_passed": true,
+        "observed": {
+          "default_and_explicit_public": true
+        }
+      },
+      {
+        "historical_identity": "hou.EdgeGroup.geometry",
+        "gate_passed": true,
+        "observed": {
+          "topology_and_live_name": true,
+          "wrapper_identity_assumed": false
+        }
+      },
+      {
+        "historical_identity": "hou.EdgeGroup.name",
+        "gate_passed": true,
+        "observed": {
+          "owned_names": [
+            "audit_edge_main",
+            "audit_edge_donor"
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.EdgeGroup.contains",
+        "gate_passed": true,
+        "observed": {
+          "selected": true,
+          "valid_unselected": false
+        }
+      },
+      {
+        "historical_identity": "hou.EdgeGroup.add",
+        "gate_passed": true,
+        "observed": {
+          "single_sequence_group": true,
+          "donor_preserved": true
+        }
+      },
+      {
+        "historical_identity": "hou.EdgeGroup.edges",
+        "gate_passed": true,
+        "observed": {
+          "tuple_members": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "order_assumed": false
+        }
+      },
+      {
+        "historical_identity": "hou.EdgeGroup.iterEdges",
+        "gate_passed": true,
+        "observed": {
+          "consumed_once": true,
+          "endpoint_pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.EdgeGroup.edgeCount",
+        "gate_passed": true,
+        "observed": 3
+      },
+      {
+        "historical_identity": "hou.EdgeGroup.count",
+        "gate_passed": true,
+        "observed": 3
+      },
+      {
+        "historical_identity": "hou.EdgeGroup.remove",
+        "gate_passed": true,
+        "observed": {
+          "single_sequence_group": true,
+          "donor_preserved": true
+        }
+      },
+      {
+        "historical_identity": "hou.EdgeGroup.clear",
+        "gate_passed": true,
+        "observed": {
+          "nonempty_to_empty": true
+        }
+      },
+      {
+        "historical_identity": "hou.EdgeGroup.destroy",
+        "gate_passed": true,
+        "observed": {
+          "fresh_name_lookups_absent": true,
+          "post_destroy_handle_calls": false
+        }
+      }
+    ],
+    "observations": {
+      "members": {
+        "type": "tuple",
+        "endpoint_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    "newly_typed": 0,
+    "existing_signature_improvements": 0,
+    "property_annotation_improvements": 0,
+    "target_invocation_gates_total": 14,
+    "donor_preserved": true,
+    "owned_topology_preserved": true,
+    "target_invocation_gates_passed": 14,
+    "cleanup_preserved_scene": true,
+    "cleanup_preserved_contexts": true
+  },
+  "native_run_id": "run-af83296e5eb24e18b3eaebb60afafb5e",
+  "native_seconds": 12.596994905965403,
+  "native_result_sha256": "74bae6817d922cda01848a0b8de0e7fecb71af674c3b2797daccb64ab2728a98",
+  "native_receipt_sha256": "af49bf796df6b47cdd2f8d1cdb481e8301f0c8c56bc0d2d578e831405d58060e",
+  "native_source_preserved": true,
+  "exercise_ref": {
+    "file": "tests/integration/edge_groups_native.py",
+    "sha256": "787b56577dff7c7f025232259f11a84b7b030decf3017bb398151c88a95e2a77"
+  },
+  "caller_refs": [
+    {
+      "file": "tests/integration/edge_groups_positive.py",
+      "sha256": "2409df99332122b498fb302cf6b3dbdef5b4aacf6d7bba1cc031ab4647f6c8ac"
+    },
+    {
+      "file": "tests/integration/edge_groups_negative.py",
+      "sha256": "810bfed4e075656d9969a1349ccc67ee923e448e320eed1b3d580b033a0c5368"
+    }
+  ],
+  "installed_static": {
+    "passed": true,
+    "evidence_ref": {
+      "file": "tests/integration/edge-groups-installed-evidence.json",
+      "sha256": "f7bcff448d289a3b3077dbe80430eb20add06b5380d038ee24d9cc7bfb5ae039",
+      "version": "22.0.508",
+      "section": "installed_static"
+    }
+  },
+  "priority_basis": [
+    {
+      "file": "tests/integration/remaining-typing-priority-evidence.json",
+      "sha256": "13700fb687ce12427b1b5bfeee4ebd1dc0f33098cdd0c2b5258a3f97e71c2a2c"
+    },
+    {
+      "file": "tests/integration/static-loaded-surface-evidence.json",
+      "sha256": "8a71af4683ff22fbaf5cd72dc50657e807c1c3bce965d0bce770fa25f9c4322d"
+    },
+    {
+      "file": "tests/integration/scheduler-exports-evidence.json",
+      "sha256": "63dc4f910c82c8a9e20de1e9d220625786f206d5a475c65093231f678ac565ef"
+    }
+  ],
+  "limits": [
+    "Fourteen existing typed unique methods receive usage evidence. Zero new typing, signature/property improvements, inherited or setup credit.",
+    "Only one owned in-memory triangle, three distinct edges and two owned public groups. Single-edge, sequence and group add/remove routes are checked, including independent unchanged donor membership. Membership comparisons use unordered endpoint-number pairs, not wrapper identity or iteration order.",
+    "Default and explicit public group listing, present/missing optional lookup, owner topology/name readback, tuple and consumed iterator item shapes, selected/valid-unselected membership and exact integer counts are checked. Clear starts nonempty. Destroyed handles are not reused; fresh names are absent after cleanup.",
+    "Geometry coordinates/topology, scene, graph contexts and protected source are preserved. No data IDs, constructor rejection, comparison/hash/representation methods or private scopes are claimed. Constructors and previously evidenced setup/getter methods earn no extra credit.",
+    "No files, network, UI, scheduler or jobs. The unchanged reviewed wheel needs no build, installation or added dependency; source shadows earn no installed credit.",
+    "Annotation inspection covered all 499 unresolved historical attributes and 571 representation candidates; four concrete export defects were repaired first. No demonstrated unblocked annotation defect remains in those inspected cohorts. Full public discovery and denominator remain unknown; UI, Tractor, usable iterator and shell callback prerequisites remain separate."
+  ]
+}
