@@ -1,6 +1,6 @@
 """Inspect stored public bindings; never evaluate an API descriptor or signature."""
 from collections import deque
-from types import (BuiltinFunctionType, FunctionType, GetSetDescriptorType,
+from types import (BuiltinFunctionType, CodeType, FunctionType, GetSetDescriptorType,
                    MemberDescriptorType, ModuleType)
 
 # Invoke only CPython's fixed metadata descriptors, bypassing custom metaclasses.
@@ -9,6 +9,9 @@ _TYPE_MRO = type.__dict__['__mro__']
 _TYPE_NAME = type.__dict__['__qualname__']
 _TYPE_MODULE = type.__dict__['__module__']
 _MODULE_DICT = ModuleType.__dict__['__dict__']
+_FUNCTION_CODE = FunctionType.__dict__['__code__']
+_CODE_METADATA = {name: CodeType.__dict__[name]
+                  for name in ('co_filename', 'co_firstlineno', 'co_qualname')}
 _FUNCTION_METADATA = {
     kind: {name: kind.__dict__[name] for name in ('__name__', '__qualname__')}
     for kind in (FunctionType, BuiltinFunctionType)
@@ -33,8 +36,19 @@ def function_metadata(value):
     """Known concrete CPython function types only, without invoking the function."""
     descriptors = _FUNCTION_METADATA[type(value)]
     values = {name: descriptor.__get__(value) for name, descriptor in descriptors.items()}
+    code_metadata = {'status': 'builtin_unsupported'}
+    if type(value) is FunctionType:
+        code = _FUNCTION_CODE.__get__(value)
+        if type(code) is not CodeType:
+            raise InventoryLimit('unexpected Python code type')
+        metadata = {name: descriptor.__get__(code) for name, descriptor in _CODE_METADATA.items()}
+        if (type(metadata['co_filename']) is not str or type(metadata['co_firstlineno']) is not int
+                or type(metadata['co_qualname']) is not str):
+            raise InventoryLimit('unexpected Python code metadata')
+        code_metadata = {'status': 'python_code', **metadata}
     return {'function_name': values['__name__'] if type(values['__name__']) is str else '',
-            'function_qualname': values['__qualname__'] if type(values['__qualname__']) is str else ''}
+            'function_qualname': values['__qualname__'] if type(values['__qualname__']) is str else '',
+            'function_code': code_metadata}
 
 
 def stored_type_is(value, *expected):

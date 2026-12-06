@@ -574,3 +574,85 @@ def hou_forwarding_routes(sources, *, max_file_bytes=8 * 1024 * 1024,
             'factory_routes': routes, 'factory_status_counts': dict(Counter(r['status'] for r in routes)),
             'shim_routes': shim, 'shim_status_counts': dict(Counter(r['status'] for r in shim)),
             'full_public_denominator_known': False}
+
+
+def function_source_index(sources, *, max_files=200, max_file_bytes=8 * 1024 * 1024,
+                          max_total_bytes=64 * 1024 * 1024, max_nodes=200000,
+                          max_definitions=20000):
+    """Index fixed source selections for code correspondence, never ownership."""
+    if len(sources) > max_files:
+        raise CensusLimit('function source file cap reached')
+    definitions, metadata, total = [], [], 0
+    for logical_path, filename, text in sources:
+        if not Path(filename).is_absolute():
+            raise CensusLimit('function source filename must be absolute')
+        size = len(text.encode())
+        total += size
+        if size > max_file_bytes or total > max_total_bytes:
+            raise CensusLimit('function source byte cap reached')
+        tree = ast.parse(text)
+        if sum(1 for _ in ast.walk(tree)) > max_nodes:
+            raise CensusLimit('function source AST cap reached')
+        metadata.append({'logical_path': logical_path, 'filename': filename,
+                         'source_sha256': hashlib.sha256(text.encode()).hexdigest(), 'bytes': size})
+
+        def walk(node, scope=''):
+            if isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef)):
+                qualified = scope + node.name
+                definitions.append({'logical_path': logical_path, 'filename': filename,
+                                    'qualified_name': qualified, 'definition_line': node.lineno,
+                                    'code_first_line': min([node.lineno] +
+                                        [x.lineno for x in node.decorator_list]),
+                                    'local_definition': '<locals>' in qualified.split('.')})
+                if len(definitions) > max_definitions:
+                    raise CensusLimit('function definition cap reached')
+                for child in node.body:
+                    walk(child, qualified + '.<locals>.')
+            elif isinstance(node, ast.ClassDef):
+                for child in node.body:
+                    walk(child, scope + node.name + '.')
+            else:
+                for child in ast.iter_child_nodes(node):
+                    walk(child, scope)
+        walk(tree)
+    return {'sources': metadata, 'definitions': definitions}
+
+
+def match_function_code(records, index, *, max_functions=2000):
+    """Keep source definitions, name metadata and function instances separate."""
+    by_key = {}
+    for definition in index['definitions']:
+        key = (definition['filename'], definition['qualified_name'], definition['code_first_line'])
+        by_key.setdefault(key, []).append(definition)
+    filenames = {x['filename'] for x in index['sources']}
+    result, seen = [], set()
+    for row in records:
+        if row['kind'] != 'function':
+            continue
+        if len(result) >= max_functions:
+            raise CensusLimit('function observation cap reached')
+        if row['identity'] in seen:
+            raise CensusLimit('duplicate function exposure')
+        seen.add(row['identity'])
+        code = row.get('function_code', {})
+        candidates = []
+        status = 'missing_code_metadata'
+        if code.get('status') == 'builtin_unsupported':
+            status = 'builtin_unsupported'
+        elif code.get('status') == 'python_code':
+            key = (code['co_filename'], code['co_qualname'], code['co_firstlineno'])
+            candidates = by_key.get(key, [])
+            status = 'unmatched_filename' if key[0] not in filenames else 'unmatched_source_location'
+            if len(candidates) > 1:
+                status = 'ambiguous_source_definition'
+            elif candidates:
+                status = ('local_code_correspondence' if candidates[0]['local_definition']
+                          else 'direct_source_code_correspondence')
+        result.append({**row, 'source_code_status': status, 'source_candidates': candidates,
+                       'name_metadata_agrees_with_code': (code.get('status') == 'python_code' and
+                           row.get('function_qualname') == code.get('co_qualname')),
+                       'established_sdk_owner': None, 'runtime_behavior_proven': False,
+                       'source_definition_is_function_instance': False})
+    return {'functions': result,
+            'status_counts': dict(Counter(x['source_code_status'] for x in result)),
+            'full_public_denominator_known': False}
