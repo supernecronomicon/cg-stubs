@@ -1,5 +1,6 @@
 """Saved-input checks: no Houdini runtime or production inventory needed."""
 
+from collections import Counter
 import hashlib
 import json
 from pathlib import Path
@@ -16,6 +17,8 @@ class PublicVersionsTest(unittest.TestCase):
         root = Path(__file__).resolve().parents[2]
         report = json.loads((root / 'annotate/public-integration-map.json').read_text())
         rows = report['rows']
+        self.assertEqual(report['mapping_counts'], dict(Counter(row['mapping_status'] for row in rows)))
+        self.assertEqual(report['annotation_counts'], dict(Counter(row['annotation_status'] for row in rows)))
         by_identity = {row['historical_identity']: row for row in rows}
         owners = set()
         for update in report['evidence_updates']:
