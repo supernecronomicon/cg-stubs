@@ -186,6 +186,75 @@ def pinned_json(path, expected):
     return json.loads(path.read_text())
 
 
+def reconcile_loaded_owners(records, declarations, aliases, stars, owned_provider):
+    """Account for a frozen loaded cohort without treating bindings as owners.
+
+    The collector records defining classes for methods, but not original function
+    names. Function routes therefore remain route-only, even when indexed. The
+    provider is reconstructed from the recorded class spelling, not re-observed.
+    This neither expands class aliases nor establishes a public denominator.
+    """
+    callables, properties, seen = [], [], set()
+    for source in records:
+        kind, identity = source['kind'], source['identity']
+        if kind not in ('callable', 'function', 'property') or not public(identity):
+            continue
+        if identity in seen:
+            raise ValueError('Duplicate public exposure: ' + identity)
+        seen.add(identity)
+        member = identity.rsplit('.', 1)[-1]
+        owner = source.get('owner')
+        provider = (owner.rsplit('.', 1)[0] if owner and '.' in owner
+                    else source.get('provider'))
+        sdk = owned_provider(provider, identity.split('.')[0]) if provider else False
+        declared = source.get('declared_here')
+        if kind == 'function':
+            provenance = ('sdk_defined' if sdk else 'foreign_defined_or_imported'
+                          if provider else 'unresolved')
+        elif owner and provider and type(declared) is bool:
+            provenance = (('sdk_defined' if declared else 'sdk_inherited') if sdk
+                          else 'foreign_defined_or_imported' if declared
+                          else 'foreign_inherited')
+        else:
+            provenance = 'unresolved'
+        owner_identity = owner + '.' + member if owner else None
+        route_target = resolve(identity, declarations, aliases, stars)
+        owner_target = (resolve(owner_identity, declarations, aliases, stars)
+                        if owner_identity else None)
+        conflict = bool(route_target and owner_target and route_target != owner_target)
+        # Foreign contracts and functions lacking their original name stay outside
+        # the established SDK owner count, even if an exposed stub route resolves.
+        established = owner_target if sdk and not conflict else None
+        status = ('conflicting_targets' if conflict else 'resolved_sdk_owner'
+                  if established else 'foreign_contract' if provenance.startswith('foreign_')
+                  else 'route_only' if route_target else 'unresolved')
+        row = {**source, 'member_name': member, 'defining_provider': provider,
+               'provenance': provenance, 'defining_owner_identity': owner_identity,
+               'route_target': route_target, 'defining_owner_target': owner_target,
+               'reconciliation_status': status, 'established_sdk_owner': established,
+               'annotation_status': declarations[established]['annotation_status']
+                   if established else 'unknown'}
+        (properties if kind == 'property' else callables).append(row)
+    owners = sorted({row['established_sdk_owner'] for row in callables
+                     if row['established_sdk_owner']})
+    return {'callables': callables, 'properties': properties,
+            'summary': {'callable_exposures': len(callables),
+                        'property_exposures': len(properties),
+                        'callable_provenance': dict(Counter(r['provenance'] for r in callables)),
+                        'callable_reconciliation': dict(Counter(r['reconciliation_status']
+                                                               for r in callables)),
+                        'callable_annotation': dict(Counter(r['annotation_status']
+                                                           for r in callables)),
+                        'resolved_owner_with_unresolved_exposed_route': sum(
+                            bool(r['established_sdk_owner']) and not r['route_target']
+                            for r in callables),
+                        'functions_without_recorded_original_name': sum(
+                            r['kind'] == 'function' for r in callables),
+                        'resolved_sdk_declaration_owners': len(owners)},
+            'resolved_sdk_declaration_owners': owners,
+            'full_public_denominator_known': False}
+
+
 def verified_method_aliases(evidence, declarations):
     """Accept only eighteen inspected descriptor aliases, never infer inheritance."""
     if (not isinstance(evidence, dict) or evidence.get('complete') is not True
