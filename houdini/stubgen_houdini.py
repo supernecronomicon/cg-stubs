@@ -885,20 +885,41 @@ def swig_positional_only_lines(text: str) -> list[int]:
 
 
 def rejects_keywords(func: Callable[..., object]) -> bool:
-    """Whether a C builtin takes no keyword arguments.
+    """Whether a callable's signature or supported builtin flags reject keywords.
 
-    Without a text signature to tell, it is called with an unknown keyword: CPython rejects
-    keywords for a builtin that takes none before calling it, and one that takes keywords fails
-    on the unknown name in its argument parsing.
+    A missing signature must not be tested by calling the target: builtins that
+    accept arbitrary keywords can execute before any argument error is raised.
+    Unsupported metadata remains conservative rather than invoking the function.
     """
     try:
         params = inspect.signature(func).parameters.values()
-    except ValueError:
+    except (TypeError, ValueError):
+        import types
+
+        if sys.implementation.name != "cpython" or type(func) is not types.BuiltinFunctionType:
+            return False
         try:
-            func(__no_such_keyword__=None)
-        except TypeError as e:
-            return "takes no keyword arguments" in str(e)
-        return False
+            import ctypes
+        except ImportError:
+            return False
+        try:
+            flags_of = ctypes.pythonapi["PyCFunction_GetFlags"]
+            flags_of.argtypes = [ctypes.py_object]
+            flags_of.restype = ctypes.c_int
+            flags = flags_of(func)
+        except (AttributeError, OSError, TypeError, ValueError, SystemError, ctypes.ArgumentError):
+            return False
+        # CPython methodobject.h: VARARGS=1, KEYWORDS=2, NOARGS=4, O=8,
+        # FASTCALL=0x80. Class/static/coexist flags do not alter this
+        # keyword bit. METH_METHOD and unknown combinations stay unsupported.
+        if not isinstance(flags, int) or flags < 0 or flags & ~0x00FF:
+            return False
+        convention = flags & 0x008D
+        if convention not in {0x0001, 0x0004, 0x0008, 0x0080}:
+            return False
+        if flags & 0x0002:
+            return False
+        return True
     return all(p.kind is inspect.Parameter.POSITIONAL_ONLY for p in params)
 
 
