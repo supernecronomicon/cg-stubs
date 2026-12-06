@@ -82,8 +82,8 @@
     "version": "22.0.508",
     "runtime_enumerated": false,
     "annotation_rule": "check_annotations.loose_items; no alias type expansion",
-    "rows_with_linked_native_evidence": 366,
-    "rows_with_linked_installed_static_evidence": 405,
+    "rows_with_linked_native_evidence": 367,
+    "rows_with_linked_installed_static_evidence": 406,
     "validation_denominator": "unknown; target runtime not enumerated",
     "newly_typed": 136,
     "full_usage_completion": null,
@@ -106,12 +106,12 @@
   },
   "mapping_counts": {
     "exact": 6614,
-    "unresolved": 530,
-    "alias": 2600
+    "unresolved": 529,
+    "alias": 2601
   },
   "annotation_counts": {
-    "annotated_by_existing_check": 9214,
-    "unknown": 530
+    "annotated_by_existing_check": 9215,
+    "unknown": 529
   },
   "new_target_declarations": [
     {
@@ -7200,6 +7200,24 @@
         "hou.webServer.webServerVerbosity.__setstate__"
       ],
       "declaration_change": "Actual installed callers for12explicit web enum methods; zero duplicate typing credit."
+    },
+    {
+      "file": "tests/integration/socket-state-evidence.json",
+      "sha256": "98a5c29f4225d318ccdb4c3642d017e4846b4fc5318f9891b86daa6868f1b57b",
+      "identities": [
+        "hou.webServer.haio.TransportSocket.__getstate__"
+      ],
+      "declaration_change": "Zero newtyping; one existing signature precision improvement; one finite native getter gate; installed pending"
+    },
+    {
+      "file": "tests/integration/socket-state-installed-evidence.json",
+      "sha256": "c71bd93f10bf2259a4d7a7cd92727a677917c5052dec7e2989286b66684192c5",
+      "version": "22.0.508",
+      "section": "installed_static",
+      "identities": [
+        "hou.webServer.haio.TransportSocket.__getstate__"
+      ],
+      "declaration_change": "Actual installed socket serialization rejection contract; zero duplicate typing credit."
     }
   ],
   "mapping_updates": [
@@ -8588,6 +8606,14 @@
         "hou.webServer.webServerVerbosity.__setstate__"
       ],
       "scope": "12explicit web enum declarations through ordinary imports;3new setters9inheritedzero"
+    },
+    {
+      "file": "tests/integration/socket-state-evidence.json",
+      "sha256": "98a5c29f4225d318ccdb4c3642d017e4846b4fc5318f9891b86daa6868f1b57b",
+      "identities": [
+        "hou.webServer.haio.TransportSocket.__getstate__"
+      ],
+      "scope": "Restore one existing NoReturn annotation dropped by source generation; no newly typed owner"
     }
   ],
   "rows": [
@@ -15811,7 +15837,7 @@
     {"historical_identity":"hou.webServer.haio.ReadSubprocessPipeProto.data_received","target_identity":"haio.ReadSubprocessPipeProto.data_received","mapping_status":"alias","public_exposures":{"hou.webServer.haio.ReadSubprocessPipeProto.data_received":"haio.ReadSubprocessPipeProto.data_received"},"annotation_status":"annotated_by_existing_check","declaration_owner":{"file":"stubs/haio-stubs/__init__.pyi","line":183,"correction_owner":"annotations/haio.pyi","annotation_status":"annotated_by_existing_check"},"historical_annotation_status":true,"historical_validation_status":"finite_evidence_recorded","native_evidence_ref":{"version":"22.0.429","input":"historical_progress","identity":"hou.webServer.haio.ReadSubprocessPipeProto.data_received","receipts":[]},"static_evidence_ref":{"version":"22.0.429","input":"historical_progress","identity":"hou.webServer.haio.ReadSubprocessPipeProto.data_received","receipts":["f32b15610bc8bec5d7b6bfe4262049ea43df5a368eae4ed4d0289c9996cd72ae"]},"target_native_evidence_ref":null,"target_static_evidence_ref":null,"remaining_boundary":{"owner":"annotations/haio.pyi","needed":["validate matching installed-package callers on build 508","observe bounded build-508 runtime behavior"],"other_usage_branches":"unvalidated"}},
     {"historical_identity":"hou.webServer.haio.ReadSubprocessPipeProto.pause_writing","target_identity":"haio.WriteSubprocessPipeProto.pause_writing","mapping_status":"alias","public_exposures":{"hou.webServer.haio.WriteSubprocessPipeProto.pause_writing":"haio.WriteSubprocessPipeProto.pause_writing"},"annotation_status":"annotated_by_existing_check","declaration_owner":{"file":"stubs/haio-stubs/__init__.pyi","line":179,"correction_owner":"annotations/haio.pyi","annotation_status":"annotated_by_existing_check"},"historical_annotation_status":true,"historical_validation_status":"finite_evidence_recorded","native_evidence_ref":{"version":"22.0.429","input":"historical_progress","identity":"hou.webServer.haio.ReadSubprocessPipeProto.pause_writing","receipts":[]},"static_evidence_ref":{"version":"22.0.429","input":"historical_progress","identity":"hou.webServer.haio.ReadSubprocessPipeProto.pause_writing","receipts":["f32b15610bc8bec5d7b6bfe4262049ea43df5a368eae4ed4d0289c9996cd72ae"]},"target_native_evidence_ref":null,"target_static_evidence_ref":null,"remaining_boundary":{"owner":"annotations/haio.pyi","needed":["validate matching installed-package callers on build 508","observe bounded build-508 runtime behavior"],"other_usage_branches":"unvalidated"}},
     {"historical_identity":"hou.webServer.haio.ReadSubprocessPipeProto.resume_writing","target_identity":"haio.WriteSubprocessPipeProto.resume_writing","mapping_status":"alias","public_exposures":{"hou.webServer.haio.WriteSubprocessPipeProto.resume_writing":"haio.WriteSubprocessPipeProto.resume_writing"},"annotation_status":"annotated_by_existing_check","declaration_owner":{"file":"stubs/haio-stubs/__init__.pyi","line":180,"correction_owner":"annotations/haio.pyi","annotation_status":"annotated_by_existing_check"},"historical_annotation_status":true,"historical_validation_status":"finite_evidence_recorded","native_evidence_ref":{"version":"22.0.429","input":"historical_progress","identity":"hou.webServer.haio.ReadSubprocessPipeProto.resume_writing","receipts":[]},"static_evidence_ref":{"version":"22.0.429","input":"historical_progress","identity":"hou.webServer.haio.ReadSubprocessPipeProto.resume_writing","receipts":["f32b15610bc8bec5d7b6bfe4262049ea43df5a368eae4ed4d0289c9996cd72ae"]},"target_native_evidence_ref":null,"target_static_evidence_ref":null,"remaining_boundary":{"owner":"annotations/haio.pyi","needed":["validate matching installed-package callers on build 508","observe bounded build-508 runtime behavior"],"other_usage_branches":"unvalidated"}},
-    {"historical_identity":"hou.webServer.haio.TransportSocket.__getstate__","target_identity":null,"mapping_status":"unresolved","public_exposures":{"hou.webServer.haio.TransportSocket.__getstate__":null},"annotation_status":"unknown","declaration_owner":null,"historical_annotation_status":true,"historical_validation_status":"finite_evidence_recorded","native_evidence_ref":{"version":"22.0.429","input":"historical_progress","identity":"hou.webServer.haio.TransportSocket.__getstate__","receipts":[]},"static_evidence_ref":{"version":"22.0.429","input":"historical_progress","identity":"hou.webServer.haio.TransportSocket.__getstate__","receipts":["c11404871b04f897c6ee0b712dd402abf439a068d91041daa93aaceaa281f929"]},"target_native_evidence_ref":null,"target_static_evidence_ref":null,"remaining_boundary":{"owner":"annotate/compare_public_versions.py","needed":["resolve target identity using build-508 runtime evidence"],"other_usage_branches":"unvalidated"}},
+    {"historical_identity":"hou.webServer.haio.TransportSocket.__getstate__","target_identity":"haio.TransportSocket.__getstate__","mapping_status":"alias","public_exposures":{"hou.webServer.haio.TransportSocket.__getstate__":"haio.TransportSocket.__getstate__"},"annotation_status":"annotated_by_existing_check","declaration_owner":{"file":"stubs/haio-stubs/__init__.pyi","line":113,"correction_owner":"annotations/haio.pyi","annotation_status":"annotated_by_existing_check"},"historical_annotation_status":true,"historical_validation_status":"finite_evidence_recorded","native_evidence_ref":{"version":"22.0.429","input":"historical_progress","identity":"hou.webServer.haio.TransportSocket.__getstate__","receipts":[]},"static_evidence_ref":{"version":"22.0.429","input":"historical_progress","identity":"hou.webServer.haio.TransportSocket.__getstate__","receipts":["c11404871b04f897c6ee0b712dd402abf439a068d91041daa93aaceaa281f929"]},"target_native_evidence_ref":{"file":"tests/integration/socket-state-evidence.json","sha256":"98a5c29f4225d318ccdb4c3642d017e4846b4fc5318f9891b86daa6868f1b57b","version":"22.0.508","section":"native"},"target_static_evidence_ref":{"file":"tests/integration/socket-state-installed-evidence.json","sha256":"c71bd93f10bf2259a4d7a7cd92727a677917c5052dec7e2989286b66684192c5","version":"22.0.508","section":"installed_static"},"remaining_boundary":{"owner":"annotations/haio.pyi","needed":["Existing source NoReturn annotation is retained rather than a new owner typed; zero newly typed and one existing-signature improvement. Inherited representation remains unchanged.","One owned unconnected socket getter produced exact TypeError; descriptor remained owned until independent close. No bind/connect/listen/webserver/UI or pickle; source shows unconditional rejection, native is one finite observation.","Fresh haio source stubgen plus actual package_stubs baseline/changed checks recover one getter and preserve all other declarations. Replay across1755existing stub files from1756stagedsourcefiles recovers only this getter; unrelated whole-SDK generation not repeated.","Generator rejects direct nested Any/Incomplete, quoted or call annotations, nonstandard/decorated getters; does not establish every future annotation alias is free of loose types.","Existing inline class suite declaration loss repaired through the existing merger; seven deterministic testgroups cover final binding, existing members, imports, nested classes, comments, exclusions and idempotence.","Iterator runtime0/18, UI, Tractor, shell callback and unknown full target/public denominator remain open."],"other_usage_branches":"unvalidated"},"target_mapping_evidence_ref":{"file":"tests/integration/socket-state-evidence.json","sha256":"98a5c29f4225d318ccdb4c3642d017e4846b4fc5318f9891b86daa6868f1b57b","section":"generation"}},
     {"historical_identity":"hou.webServer.haio.TransportSocket.__init__","target_identity":"haio.TransportSocket.__init__","mapping_status":"alias","public_exposures":{"hou.webServer.haio.TransportSocket.__init__":"haio.TransportSocket.__init__"},"annotation_status":"annotated_by_existing_check","declaration_owner":{"file":"stubs/haio-stubs/__init__.pyi","line":86,"correction_owner":"annotations/haio.pyi","annotation_status":"annotated_by_existing_check"},"historical_annotation_status":true,"historical_validation_status":"finite_evidence_recorded","native_evidence_ref":{"version":"22.0.429","input":"historical_progress","identity":"hou.webServer.haio.TransportSocket.__init__","receipts":[]},"static_evidence_ref":{"version":"22.0.429","input":"historical_progress","identity":"hou.webServer.haio.TransportSocket.__init__","receipts":["d16d546d50ba37d062c55b2629e0d62bfb4b4bc1fea4a6af5ba38f4dcd18245d"]},"target_native_evidence_ref":null,"target_static_evidence_ref":null,"remaining_boundary":{"owner":"annotations/haio.pyi","needed":["validate matching installed-package callers on build 508","observe bounded build-508 runtime behavior"],"other_usage_branches":"unvalidated"}},
     {"historical_identity":"hou.webServer.haio.TransportSocket.__repr__","target_identity":null,"mapping_status":"unresolved","public_exposures":{"hou.webServer.haio.TransportSocket.__repr__":null},"annotation_status":"unknown","declaration_owner":null,"historical_annotation_status":true,"historical_validation_status":"finite_evidence_recorded","native_evidence_ref":{"version":"22.0.429","input":"historical_progress","identity":"hou.webServer.haio.TransportSocket.__repr__","receipts":[]},"static_evidence_ref":{"version":"22.0.429","input":"historical_progress","identity":"hou.webServer.haio.TransportSocket.__repr__","receipts":["d16d546d50ba37d062c55b2629e0d62bfb4b4bc1fea4a6af5ba38f4dcd18245d"]},"target_native_evidence_ref":null,"target_static_evidence_ref":null,"remaining_boundary":{"owner":"annotate/compare_public_versions.py","needed":["resolve target identity using build-508 runtime evidence"],"other_usage_branches":"unvalidated"}},
     {"historical_identity":"hou.webServer.haio.TransportSocket.dup","target_identity":"haio.TransportSocket.dup","mapping_status":"alias","public_exposures":{"hou.webServer.haio.TransportSocket.dup":"haio.TransportSocket.dup"},"annotation_status":"annotated_by_existing_check","declaration_owner":{"file":"stubs/haio-stubs/__init__.pyi","line":94,"correction_owner":"annotations/haio.pyi","annotation_status":"annotated_by_existing_check"},"historical_annotation_status":true,"historical_validation_status":"finite_evidence_recorded","native_evidence_ref":{"version":"22.0.429","input":"historical_progress","identity":"hou.webServer.haio.TransportSocket.dup","receipts":[]},"static_evidence_ref":{"version":"22.0.429","input":"historical_progress","identity":"hou.webServer.haio.TransportSocket.dup","receipts":["d16d546d50ba37d062c55b2629e0d62bfb4b4bc1fea4a6af5ba38f4dcd18245d"]},"target_native_evidence_ref":null,"target_static_evidence_ref":null,"remaining_boundary":{"owner":"annotations/haio.pyi","needed":["validate matching installed-package callers on build 508","observe bounded build-508 runtime behavior"],"other_usage_branches":"unvalidated"}},
