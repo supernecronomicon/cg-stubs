@@ -419,3 +419,158 @@ def census(libs, stubs, loaded_modules, *, max_files=512, max_file_bytes=2 * 102
             result['complete'] = False
             result['class_route_failure'] = {'error_type': type(error).__name__, 'message': str(error)}
     return result
+
+
+def hou_forwarding_routes(sources, *, max_file_bytes=8 * 1024 * 1024,
+                          max_total_bytes=16 * 1024 * 1024, max_nodes=200000):
+    """Account for three explicit source selections, without importing the SDK.
+
+    A verified forwarding shape is source correspondence, not a runtime owner.
+    Companion star imports and arbitrary factories are deliberately unresolved.
+    """
+    selected = {'hou', 'houcppportion', 'houpythonportion'}
+    if set(sources) != selected:
+        raise CensusLimit('exact three-source selection required')
+    sizes = {name: len(text.encode()) for name, text in sources.items()}
+    if any(size > max_file_bytes for size in sizes.values()) or sum(sizes.values()) > max_total_bytes:
+        raise CensusLimit('forwarding source byte cap reached')
+    trees, bindings = {}, {}
+    for name, text in sources.items():
+        tree = ast.parse(text)
+        if sum(1 for _ in ast.walk(tree)) > max_nodes:
+            raise CensusLimit('forwarding AST node cap reached')
+        trees[name] = tree
+        bindings[name] = source_bindings(text, name, package=name == 'houpythonportion', max_nodes=max_nodes)
+
+    def module_nodes(node):
+        yield node
+        if not isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef, ast.Lambda)):
+            for child in ast.iter_child_nodes(node):
+                yield from module_nodes(child)
+
+    def name(node, wanted):
+        return isinstance(node, ast.Name) and node.id == wanted
+
+    def clean_body(node):
+        return [n for n in node.body if not (isinstance(n, ast.Expr) and
+                isinstance(n.value, ast.Constant) and isinstance(n.value.value, str))]
+
+    def plain_args(args, positional, vararg=None, kwarg=None):
+        return (not args.posonlyargs and [a.arg for a in args.args] == positional and
+                not args.kwonlyargs and not args.defaults and not args.kw_defaults and
+                (args.vararg.arg if args.vararg else None) == vararg and
+                (args.kwarg.arg if args.kwarg else None) == kwarg)
+
+    def helper_shape(node):
+        if (not isinstance(node, ast.FunctionDef) or node.decorator_list or
+                not plain_args(node.args, ['name'])):
+            return False
+        body = clean_body(node)
+        if len(body) != 2 or not isinstance(body[0], ast.FunctionDef):
+            return False
+        child = body[0]
+        if child.decorator_list or not plain_args(child.args, [], 'args', 'kwargs'):
+            return False
+        inner = clean_body(child)
+        if len(inner) != 3 or not isinstance(inner[0], ast.Import):
+            return False
+        if [(a.name, a.asname) for a in inner[0].names] != [('houpythonportion', None)]:
+            return False
+        assignment, ret = inner[1:]
+        if (not isinstance(assignment, ast.Assign) or len(assignment.targets) != 1 or
+                not isinstance(assignment.targets[0], ast.Name)):
+            return False
+        value = assignment.value
+        if (not isinstance(value, ast.Call) or not name(value.func, 'getattr') or value.keywords or
+                len(value.args) != 2 or not name(value.args[0], 'houpythonportion') or
+                not name(value.args[1], 'name')):
+            return False
+        if not isinstance(ret, ast.Return) or not isinstance(ret.value, ast.Call):
+            return False
+        call = ret.value
+        return (name(call.func, assignment.targets[0].id) and len(call.args) == 1 and
+                isinstance(call.args[0], ast.Starred) and name(call.args[0].value, 'args') and
+                len(call.keywords) == 1 and call.keywords[0].arg is None and
+                name(call.keywords[0].value, 'kwargs') and isinstance(body[1], ast.Return) and
+                name(body[1].value, child.name))
+
+    primary = trees['hou']
+    nodes = list(module_nodes(primary))
+    helper_name = '__createTopLevelFunc'
+    helpers = [n for n in nodes if isinstance(n, ast.FunctionDef) and n.name == helper_name]
+    helper_valid = (len(helpers) == 1 and helpers[0] in primary.body and helper_shape(helpers[0]))
+    helper_mutations = [n.lineno for n in nodes if
+                        isinstance(n, ast.Name) and n.id == helper_name and
+                        isinstance(n.ctx, (ast.Store, ast.Del)) or
+                        isinstance(n, (ast.ClassDef, ast.AsyncFunctionDef)) and n.name == helper_name]
+    helper_imports = [row for row in bindings['hou'] if row['identity'] == 'hou.' + helper_name
+                      and row['kind'] != 'function']
+    factory_calls = [n for n in nodes if isinstance(n, ast.Call) and name(n.func, helper_name)]
+    routes = []
+    for call in factory_calls:
+        assignments = [n for n in nodes if isinstance(n, ast.Assign) and n.value is call]
+        row = {'line': call.lineno, 'identity': None, 'companion_identity': None,
+               'source_correspondence': False, 'runtime_owner_established': False}
+        status = 'unsupported_factory_call'
+        if (len(assignments) == 1 and len(assignments[0].targets) == 1 and
+                isinstance(assignments[0].targets[0], ast.Name)):
+            assignment = assignments[0]
+            target = assignment.targets[0].id
+            row['identity'] = 'hou.' + target
+            literal = (len(call.args) == 1 and not call.keywords and
+                       isinstance(call.args[0], ast.Constant) and isinstance(call.args[0].value, str))
+            related = [r for r in bindings['hou'] if r['identity'] == row['identity']]
+            stores = [n for n in nodes if isinstance(n, ast.Name) and n.id == target and
+                      isinstance(n.ctx, (ast.Store, ast.Del))]
+            status = 'nonliteral_or_mismatched_name'
+            if literal and call.args[0].value == target:
+                row['companion_identity'] = 'houpythonportion.' + target
+                status = 'unsupported_or_rebound_helper'
+                shadows = [n for n in nodes if isinstance(n, ast.ImportFrom) and
+                           any(a.name == '*' for a in n.names) and helpers and
+                           helpers[0].lineno < n.lineno < call.lineno]
+                if helper_valid and not helper_mutations and not helper_imports and not shadows:
+                    status = 'conditional_or_rebound_route'
+                    if (assignment in primary.body and helpers[0].lineno < assignment.lineno and
+                            len(related) == 1 and len(related[0]['locations']) == 1 and len(stores) == 1):
+                        definitions = [r for r in bindings['houpythonportion']
+                                       if r['identity'] == row['companion_identity']]
+                        status = 'unresolved_companion_binding'
+                        if (len(definitions) == 1 and definitions[0]['kind'] == 'function' and
+                                len(definitions[0]['locations']) == 1 and
+                                not definitions[0]['locations'][0]['conditional_containers'] and
+                                not any(x['line'] > definitions[0]['locations'][0]['line']
+                                        for r in bindings['houpythonportion']
+                                        if r['identity'] == 'houpythonportion.*' and r['kind'] == 'star_import'
+                                        for x in r['locations'])):
+                            row['companion_locations'] = definitions[0]['locations']
+                            row['source_correspondence'] = True
+                            status = 'direct_companion_definition'
+        row['status'] = status
+        routes.append(row)
+    shim = []
+    stars = [r for r in bindings['hou'] if r['kind'] == 'star_import' and
+             any(x['origin'] == 'houcppportion.*' for x in r['locations'])]
+    for row in bindings['houcppportion']:
+        if not row['public']:
+            continue
+        result = {'identity': 'hou.' + row['identity'].split('.', 1)[1],
+                  'shim_identity': row['identity'], 'locations': row['locations'],
+                  'source_correspondence': False, 'runtime_owner_established': False,
+                  'status': 'unsupported_or_ambiguous_shim_binding'}
+        related = [r for r in bindings['houcppportion'] if r['identity'] == row['identity']]
+        conflicting = [r for r in bindings['hou'] if r['identity'] == result['identity']]
+        if (len(related) == 1 and row['kind'] == 'import' and len(row['locations']) == 1 and
+                not row['locations'][0]['conditional_containers'] and len(stars) == 1 and
+                len(stars[0]['locations']) == 1 and not stars[0]['locations'][0]['conditional_containers']
+                and not conflicting and
+                not any(r['identity'] == 'houcppportion.__all__' for r in bindings['houcppportion'])):
+            result.update(origin=row['locations'][0]['origin'], source_correspondence=True,
+                          status='explicit_shim_import')
+        shim.append(result)
+    return {'source_metadata': {name: {'source_sha256': hashlib.sha256(sources[name].encode()).hexdigest(),
+                                     'source_bytes': sizes[name]} for name in sorted(selected)},
+            'helper_shape_verified': helper_valid, 'helper_mutation_lines': helper_mutations,
+            'factory_routes': routes, 'factory_status_counts': dict(Counter(r['status'] for r in routes)),
+            'shim_routes': shim, 'shim_status_counts': dict(Counter(r['status'] for r in shim)),
+            'full_public_denominator_known': False}
