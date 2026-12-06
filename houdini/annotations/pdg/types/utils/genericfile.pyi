@@ -1,3 +1,4 @@
+from pdg import attribFlag as attribFlag
 import ssl
 from collections.abc import Callable
 

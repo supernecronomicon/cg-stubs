@@ -1,3 +1,4 @@
+from pdg import TypeRegistry as TypeRegistry
 import _pdg
 from pdg.node import PyNode
 from pdg.processor import PyProcessor
