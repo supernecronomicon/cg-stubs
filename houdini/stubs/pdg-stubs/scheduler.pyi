@@ -321,7 +321,7 @@ def evaluateParamOr(scheduler: PyScheduler, node: _pdg.Node | None, prefix: str,
 def evaluateParamOr(scheduler: PyScheduler, node: _pdg.Node | None, prefix: str, key: str, work_item: _pdg.WorkItem | None, default_value: int, toggle_prefix: str | None = ...) -> int: ...
 @typing.overload
 def evaluateParamOr(scheduler: PyScheduler, node: _pdg.Node | None, prefix: str, key: str, work_item: _pdg.WorkItem | None, default_value: float, toggle_prefix: str | None = ...) -> float: ...
-def submitGraphAsJob(kwargs: ParmCallbackKwargs, topnode: hou.TopNode, sched_name: str, quiet: bool = False) -> str | tuple[str | None, Any]:
+def submitGraphAsJob(kwargs: ParmCallbackKwargs, topnode: hou.TopNode, sched_name: str, quiet: bool = False) -> str | tuple[str | None, object]:
     """
     Helper function for the Submit Graph as Job button on
     scheduler TOP nodes, calls the scheduler submitAsJob function.
