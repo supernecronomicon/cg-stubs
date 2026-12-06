@@ -1,5 +1,5 @@
 from collections.abc import Sequence
-from typing import ClassVar, Never
+from typing import ClassVar, Never, type_check_only
 
 class FileReader:
     def fileno(self) -> int: ...
@@ -26,9 +26,27 @@ class PDGNetError:
 
 class PDGNetLogLevel:
     __members__: ClassVar[dict[str, PDGNetLogLevel]]
+    # State is opaque; observed alternative inputs are accepted by this binding.
+    @type_check_only
+    def __repr__(self) -> str: ...
+    @type_check_only
+    def __str__(self) -> str: ...
+    @type_check_only
+    def __getstate__(self) -> object: ...
+    @type_check_only
+    def __setstate__(self, state: object, /) -> None: ...
 
 class PDGNetMessageType:
     __members__: ClassVar[dict[str, PDGNetMessageType]]
+    # State is opaque; observed alternative inputs are accepted by this binding.
+    @type_check_only
+    def __repr__(self) -> str: ...
+    @type_check_only
+    def __str__(self) -> str: ...
+    @type_check_only
+    def __getstate__(self) -> object: ...
+    @type_check_only
+    def __setstate__(self, state: object, /) -> None: ...
 
 class PDGNetTLSConfig:
     # None when the certificate or key can't be loaded.
