@@ -794,3 +794,10 @@ Current map: 27 native-linked / 27 installed-static-linked rows and 18 cumulativ
 
 
 The additional whole-utility source check is not wholly green. A same-environment comparison finds the same four diagnostics with the previous and candidate overlays, with zero introduced by the timer correction. Three are beyond the raw-source baseline: optional TimerScope.start subtraction and two broad attribute-union clear() accesses in setParmOnItem. The fourth is an existing str.decode access. Their evidence is retained and the relevant annotation gaps remain on map rows; this finite timer delivery does not resolve them or claim full module correctness.
+
+
+### SQL data-tag source checkpoint
+
+The public pdg.types.utils.sql.get_by_data_tag return now requires object-value checks. Source callers pass 23 valid fixtures / 50 exact errors; installed proof awaits a combined helper/callback candidate. The finite owned native exercise reads None/missing, integer scalar/list, string scalar and output-tag metadata results from the actual helper. It records the actual source provider hash and preserves owned cleanup/scene/contexts. No database connection, driver loading, SQL execution or referenced output-file creation occurred. Other attribute kinds and empty-string branches remain unvalidated.
+
+This adds one newly typed unique function owner, zero already typed signature improvements and zero property changes. Current map: 28 native-linked / 27 installed-linked rows and 19 cumulative typed owners; annotation 8,717 / 24 needs / 1,003 unresolved. Historical ratios retain their original build and 9,744 denominator; target denominator and full public usage remain unknown. Continue the reviewed callback lookup task and combined installed validation autonomously.

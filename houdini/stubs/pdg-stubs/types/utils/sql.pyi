@@ -29,7 +29,7 @@ def get_column_type(data: object, column_name: str) -> tuple[type[int | str | fl
         - 5, "auto_another_column_0"      -> (int, "another_column", 0)
         - 5, "string_another_column_0"    -> (str, "another_column", 0)
     '''
-def get_by_data_tag(tag: str, upstream_item: _pdg.WorkItem | None) -> Any:
+def get_by_data_tag(tag: str, upstream_item: _pdg.WorkItem | None) -> object:
     """Using a 'data tag', look up something in a work item.
     The tag is used to look up a workitem by name, or a result item by tag.
 
