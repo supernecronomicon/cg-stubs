@@ -12,8 +12,9 @@ class DocumentationLimit(ValueError):
 
 def page_records(text, member):
     """Recognize explicit headers/sections; never infer signatures or ownership."""
-    lines = text.splitlines()
-    identities = [re.fullmatch(r'= (hou(?:\.[A-Za-z_]\w*)*) =', line)
+    normalization_flags = ['leading_utf8_bom'] if text.startswith('\ufeff') else []
+    lines = text.removeprefix('\ufeff').splitlines()
+    identities = [re.fullmatch(r'= (hou(?:\.[A-Za-z_]\w*)*)(\(\))? ?=', line)
                   for line in lines[:20] if line.startswith('= ')]
     types = [line.partition(':')[2].strip() for line in lines[:20] if line.startswith('#type:')]
     identity = identities[0].group(1) if len(identities) == 1 and identities[0] else None
@@ -21,9 +22,18 @@ def page_records(text, member):
     expected = member.removesuffix('.txt').replace('/', '.')
     if expected.endswith('.index'):
         expected = expected.removesuffix('.index')
-    supported = identity == expected and kind in ('homclass', 'homfunction', 'hommodule', 'pypackage', 'hompackage')
+    title = next((line for line in lines[:20] if line.startswith('= ')), '')
+    if identity and not title.endswith(' ='):
+        normalization_flags.append('no_space_before_closing_equals')
+    empty_call_suffix = bool(identity and identities[0].group(2))
+    if empty_call_suffix:
+        normalization_flags.append('empty_call_suffix')
+    if identity and identity != expected:
+        normalization_flags.append('header_path_identity_mismatch')
+    supported = identity == expected and (not empty_call_suffix or kind == 'homfunction') and kind in ('homclass', 'homfunction', 'hommodule', 'pypackage', 'hompackage')
     page = {'member': member, 'identity': identity, 'page_type': kind,
             'status': 'recognized_page' if supported else 'unsupported_metadata',
+            'normalization_flags': normalization_flags,
             'member_records': [], 'unsupported_headings': [], 'example_headings_excluded': 0}
     if not supported:
         return page

@@ -34,6 +34,16 @@ class DocumentationTests(unittest.TestCase):
         self.assertFalse(page['member_records'])
         self.assertEqual(len(page['unsupported_headings']), 3)
 
+    def test_narrow_title_format_normalization(self):
+        for text in ('\ufeff= hou.F =\n#type: homfunction', '= hou.F=\n#type: homfunction', '= hou.F() =\n#type: homfunction'):
+            page = page_records(text, 'hou/F.txt')
+            self.assertEqual(page['status'], 'recognized_page')
+            self.assertEqual(page['identity'], 'hou.F')
+
+    def test_title_normalization_rejects_ambiguous_forms(self):
+        for text in ('\ufeff\ufeff= hou.F =\n#type: homfunction', '= hou.\ufeffF =\n#type: homfunction', '= hou.F(arg) =\n#type: homfunction', '= hou.F() =\n#type: homclass', '= hou.F =\n= hou.F =\n#type: homfunction', '= hou.Other=\n#type: homfunction'):
+            self.assertEqual(page_records(text, 'hou/F.txt')['status'], 'unsupported_metadata')
+
     def test_metadata_must_match_and_be_unique(self):
         for text in ('= hou.Wrong =\n#type: homclass', '= hou.Example =\n#type: homclass\n#type: hommodule', '= hou.Example =\n#type: unknown'):
             self.assertEqual(page_records(text, 'hou/Example.txt')['status'], 'unsupported_metadata')
