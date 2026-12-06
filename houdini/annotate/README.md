@@ -1775,3 +1775,13 @@ All 314 other import-origin records have separate provenance dispositions: 19 al
 All 59 original source hashes match using existing extra-root precedence; hou and hutil.Qt prefix inputs bring the pinned set to 61 files and 5,307,664 bytes. Next assess actual installed typing providers for the two hutil.Qt imports using existing mechanisms, while retaining source-prefix and runtime-origin limits. No third-party installation is authorized by this checkpoint.
 
 New owner/typing/signature/property and native/installed API-call deltas are zero. Cumulative newly typed remains 166, historical native links 657, installed links 696 and unresolved historical identities 499. Full unique public denominator remains unknown. Inventory/aliases/exclusions, per-owner annotation, independent finite native/installed usage and reproducible packaging/regressions remain separate completion milestones. No SDK import, native/UI retry, stub/scanner change, wheel, installation, dependency or merge.
+
+### Installed Qt callers with SDK dependency types
+
+The isolated consumer resolves the PDG save-dialog Qt fields as Any when PySide6 dependency types are absent. The existing installed checker now offers an explicit opt-in SDK type directory. It verifies the installed project providers and all wheel bytes, plus the actual SDK QtCore/QtWidgets provider paths and hashes and py.typed hash. Only PySide6 dependency diagnostics are suppressed; caller and project-stub errors remain visible.
+
+The default profile retains 78 positive fixtures, 627 exact errors, 26 project providers and 2,165 wheel files. The SDK profile passes 79 positive fixtures, 631 exact errors, 30 project providers and two SDK dependency providers. Seven new concrete type assertions cover save-dialog fields, text reads/writes, QSize.width and constructor inputs; four deliberate caller errors are detected. Three invalid SDK path configurations fail before consumer execution.
+
+This is installed project stubs plus SDK dependency types, not proof of PySide6 installation in the candidate, dependency-stub cleanliness, native Qt behavior or UI availability. No stub, wheel or dependency changed and no package was installed. Six older checker-input fingerprints retain their pre-change source revision.
+
+Newly typed, existing-signature and property improvements are zero; cumulative newly typed remains 166. Historical native links remain 657, installed links 696 and unresolved identities 499. The seven static assertions do not change those row counts or establish full usage. Full public unique denominator remains unknown. Continue the inventory-boundary assessment with the existing sole medium reviewer before another usage-only slice.

@@ -49,6 +49,8 @@ def main():
     parser.add_argument('--expect', choices=('candidate', 'baseline'), default='candidate')
     parser.add_argument('--additional-callers', nargs='+', type=Path, default=[])
     parser.add_argument('--additional-diagnostics', type=Path, help='Expected diagnostics keyed by unique caller basename')
+    parser.add_argument('--sdk-qt-types', type=Path,
+                        help='Opt-in existing SDK site-packages directory containing PySide6 types; never installs')
     parser.add_argument('--output', required=True, type=Path, help='New directory for report and command logs')
     args = parser.parse_args()
     # Keep venv symlinks intact: resolving bin/python can select the system environment.
@@ -80,6 +82,37 @@ def main():
     try:
         with tempfile.TemporaryDirectory(prefix='houdini-installed-check-') as temporary:
             temporary = Path(temporary)
+            config = HERE / 'mypy.ini'
+            provider_files = dict(PROVIDER_FILES)
+            sdk_providers = {}
+            if args.sdk_qt_types:
+                sdk_root = args.sdk_qt_types.resolve()
+                require(not any(char in str(sdk_root) for char in ('\n', '\r', ',', os.pathsep)),
+                        'SDK type path cannot contain newline or mypy path separators')
+                for module in ('QtCore', 'QtWidgets'):
+                    path = sdk_root / 'PySide6' / (module + '.pyi')
+                    require(path.is_file(), 'Missing existing SDK Qt types: ' + str(path))
+                    sdk_providers['PySide6.' + module] = path
+                require((sdk_root / 'PySide6' / 'py.typed').is_file(),
+                        'Existing SDK PySide6 types need py.typed')
+                config = temporary / 'sdk-qt.ini'
+                config.write_text((HERE / 'mypy.ini').read_text() +
+                                  '\nmypy_path = ' + str(sdk_root) +
+                                  '\n\n[mypy-PySide6,PySide6.*]\nignore_errors = True\n')
+                report['dependency_profile'] = {
+                    'label': 'installed own stubs plus SDK dependency types',
+                    'sdk_types_root': str(sdk_root),
+                    'config': config.read_text(),
+                    'config_sha256': hashlib.sha256(config.read_bytes()).hexdigest(),
+                    'py_typed_sha256': hashlib.sha256(
+                        (sdk_root / 'PySide6' / 'py.typed').read_bytes()).hexdigest(),
+                    'suppressed_dependency_modules': ['PySide6', 'PySide6.*'],
+                    'limitation': 'Does not prove candidate PySide6 installation, dependency stub cleanliness or native/UI behavior.'}
+                provider_files.update({
+                    'pdg.hda.savehda': 'pdg-stubs/hda/savehda.pyi',
+                    'hutil.Qt': 'hutil-stubs/Qt/__init__.pyi',
+                    'hutil.Qt.QtCore': 'hutil-stubs/Qt/QtCore.pyi',
+                    'hutil.Qt.QtWidgets': 'hutil-stubs/Qt/QtWidgets.pyi'})
             # Query metadata without importing any Houdini module (the package is stubs only).
             query = """import importlib.metadata as m, json, sys
 from pathlib import Path
@@ -115,7 +148,7 @@ print(json.dumps({'python':sys.version,'mypy':m.version('mypy'),'types-houdini':
                 report['additional_fixture_sha256'] = {path.name: hashlib.sha256(path.read_bytes()).hexdigest()
                     for path in [*args.additional_callers, args.additional_diagnostics]}
             # No project config, current-directory stubs or inherited search path participates.
-            command = [consumer, '-I', '-m', 'mypy', '--config-file', str(HERE / 'mypy.ini'),
+            command = [consumer, '-I', '-m', 'mypy', '--config-file', str(config),
                        '--strict', '--follow-imports=silent', '--no-incremental',
                        '--cache-dir', str(temporary / 'cache'), '--show-column-numbers',
                        '--show-error-codes', '--no-pretty', '--no-error-summary', '--verbose',
@@ -135,7 +168,7 @@ print(json.dumps({'python':sys.version,'mypy':m.version('mypy'),'types-houdini':
             report['diagnostics'] = actual
             require(result.returncode == 1 and actual == expected, 'Caller diagnostics differ from expected')
             providers = {}
-            for module, member in PROVIDER_FILES.items():
+            for module, member in provider_files.items():
                 pattern = re.compile(r'^LOG:  Parsing (.+) \(' + re.escape(module) + r'\)$')
                 found = [m[1] for line in result.stderr.splitlines() if (m := pattern.fullmatch(line))]
                 wanted = paths.get(member)
@@ -144,6 +177,16 @@ print(json.dumps({'python':sys.version,'mypy':m.version('mypy'),'types-houdini':
                         'Wrong or missing installed provider for ' + module + ': ' + repr(found))
                 providers[module] = wanted
             report['providers'] = providers
+            if sdk_providers:
+                dependency_providers = {}
+                for module, wanted in sdk_providers.items():
+                    pattern = re.compile(r'^LOG:  Parsing (.+) \(' + re.escape(module) + r'\)$')
+                    found = [m[1] for line in result.stderr.splitlines() if (m := pattern.fullmatch(line))]
+                    require(len(found) == 1 and Path(found[0]).resolve() == wanted.resolve(),
+                            'Wrong or missing SDK dependency provider for ' + module + ': ' + repr(found))
+                    dependency_providers[module] = {
+                        'path': str(wanted), 'sha256': hashlib.sha256(wanted.read_bytes()).hexdigest()}
+                report['dependency_providers'] = dependency_providers
             result = run('generator-versions', [generator_python, '-I', '-c',
                          "import sys,importlib.metadata as m,json;print(json.dumps({"
                          "'python':sys.version,'mypy':m.version('mypy'),'libcst':m.version('libcst')}))"], temporary)
