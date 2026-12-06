@@ -1,3 +1,5 @@
+from typing import TypeVar
+_T = TypeVar("_T")
 import _pdg
 from collections.abc import Mapping, Sequence, Set as AbstractSet
 from pdg.job.callbackserver import CallbackServerMixin as CallbackServerMixin
@@ -17,7 +19,7 @@ class PythonScheduler(CallbackServerMixin, PyScheduler):
     @classmethod
     def templateName(cls) -> str: ...
     def getEvaluationContext(self) -> _pdg.EvaluationContext: ...
-    def evaluateWrapped(self, port: _pdg.Port, funcName: str, args: dict[str, Any]) -> Any:
+    def evaluateWrapped(self, port: _pdg.Port, funcName: str, args: dict[str, _T]) -> object:
         """
         evaluateWrapped(self, port, funcName, args) -> return function result
 
