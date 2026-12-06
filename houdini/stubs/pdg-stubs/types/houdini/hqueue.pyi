@@ -1,3 +1,4 @@
+from pdgutils import mqSetLogLevel as mqSetLogLevel
 import _pdg
 import re
 import threading

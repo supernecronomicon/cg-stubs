@@ -1,3 +1,4 @@
+from pdgutils import mqGetError as mqGetError, mqCreateMessage as mqCreateMessage
 from _pdg import BaseType as BaseType, Service as Service, _DictValue
 from _pdgutils import PDGNPollingClient as PDGNPollingClient
 from collections.abc import Callable as Callable

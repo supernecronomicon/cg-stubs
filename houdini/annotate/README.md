@@ -1072,3 +1072,14 @@ The saved-input test failed before the fix on `Request.body`. It now checks name
 Historical mapping now has 6,582 exact matches, 2,301 aliases and 861 unresolved identities: 8,883 annotated rows and 861 unknown rows across 9,744 identities. Historical usage evidence remains 80 native-linked and 86 installed-linked rows. Four new-target owners have separate installed evidence and no native credit. Cumulative typing corrections remain 46 unique owners: 42 historical and four new-target owners.
 
 The remaining 861 unknown names include 819 special methods and 42 other names. Classify these before selecting usage-only work. Earlier UI, Tractor and shell callback gates remain open, as do the full target denominator and public usage goal. Historical build 429 totals retain their separate scope. No merge.
+
+
+### Three restored PDG public exports
+
+The SDK publicly imports mqGetError and mqCreateMessage through pdg.utils.mq, and mqSetLogLevel through pdg.types.houdini.hqueue. The shipped stubs omitted these bindings. Explicit same-name exports now reuse their existing typed pdgutils owners. Delta: three export repairs, zero newly typed unique owners, existing-signature improvements, property improvements or native usage credit.
+
+The previous installed wheel rejected these names as missing. The source, actual SDK generation and installed candidate now pass all three export gates. The complete focused caller suite passes 48 positive callers and 99 exact diagnostics. SDK source comparisons introduce zero errors while retaining 46 MQ and 316 HQueue existing diagnostics; this does not establish whole-module consistency.
+
+Reviewed wheel 2d112964fdbbab834bdabf0319eb039be235ae778bb597d463c181089556363f changes only the two PDG public stubs. Explicit uv offline/no-dependency installation used the existing isolated managed consumer with system packages disabled. All 2,165 stub-byte checks, 14 actual providers including hrecipes.rtypes and both PDG modules, scheduler checks and preserved caller regressions pass. Source shadows remain separate from installed validation; no native run or runtime function invocation is claimed.
+
+Historical mapping now has 6,582 exact matches, 2,304 aliases and 858 unresolved identities across 9,744 rows; 8,886 rows are annotated. Native-linked rows remain 80, installed-linked rows increase to 89. Four new-target owners retain separate installed evidence. Cumulative newly typed credit remains 46 unique owners: 42 historical and 4 new-target. Zero known matched/new-target annotation flags remain; unresolved identities and the unknown full target/public denominator prevent a completion claim. Continue resolving owners before choosing usage-only work. UI, Tractor and shell callback gates remain unmet.

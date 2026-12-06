@@ -1,3 +1,4 @@
+from pdgutils import mqSetLogLevel as mqSetLogLevel
 import re
 import threading
 import xmlrpc.client
