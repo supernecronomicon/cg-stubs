@@ -1,3 +1,4 @@
+from pdg import AttributeInfo as AttributeInfo, CookError as CookError, File as File, TypeRegistry as TypeRegistry, attribOrigin as attribOrigin, nodeType as nodeType, result as result
 import threading
 
 import _pdg
