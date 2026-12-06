@@ -3379,7 +3379,7 @@ class EvaluationContext:
         Dirtys all attribute dependencies
         """
     @staticmethod
-    def evaluateCode(arg0: str, arg1: bool) -> Any:
+    def evaluateCode(arg0: str, arg1: bool) -> object:
         """evaluateCode(arg0: str, arg1: bool) -> object
 
         Evaluate a string of Python code using the local context
@@ -3398,7 +3398,7 @@ class EvaluationContext:
         Returns true if the calling thread is evaluating a PDG workitem
         """
     @staticmethod
-    def localDict() -> dict[str, Any]:
+    def localDict() -> dict[str, object] | None:
         """localDict() -> object
 
         Returns the local dictionary of extra arguments posted for
