@@ -7,10 +7,132 @@ import tempfile
 import subprocess
 import unittest
 
-from pdg_source_census import CensusLimit, census, class_route_inventory, companion_registrations, module_name, source_bindings
+from pdg_source_census import CensusLimit, census, class_route_inventory, companion_registrations, module_name, source_bindings, hou_forwarding_routes
 
 
 class PdgSourceCensusTest(unittest.TestCase):
+    @staticmethod
+    def forwarding_sources():
+        # Synthetic factory; only its forwarding shape is under test.
+        return {
+            'hou': """
+def __createTopLevelFunc(name):
+    def invoke(*args, **kwargs):
+        import houpythonportion
+        implementation = getattr(houpythonportion, name)
+        return implementation(*args, **kwargs)
+    return invoke
+sample = __createTopLevelFunc("sample")
+from houcppportion import *
+""",
+            'houcppportion': 'import _houfs as fs\nimport houshfs as shfs\n',
+            'houpythonportion': 'def sample(value): pass\n',
+        }
+
+    def test_forwarding_discovery_keeps_source_correspondence_separate(self):
+        sources = self.forwarding_sources()
+        r = hou_forwarding_routes(sources)
+        self.assertTrue(r['helper_shape_verified'])
+        self.assertEqual(r['factory_status_counts'], {'direct_companion_definition': 1})
+        self.assertEqual(r['shim_status_counts'], {'explicit_shim_import': 2})
+        self.assertEqual(r['factory_routes'][0]['companion_identity'], 'houpythonportion.sample')
+        self.assertTrue(all(not x['runtime_owner_established']
+                            for x in r['factory_routes'] + r['shim_routes']))
+        self.assertFalse(r['full_public_denominator_known'])
+        self.assertEqual(r['source_metadata']['hou']['source_bytes'], len(sources['hou'].encode()))
+
+    def test_forwarding_discovery_rejects_changed_and_rebound_helpers(self):
+        for replacement in ('return implementation(args, kwargs)', 'return None'):
+            sources = self.forwarding_sources()
+            sources['hou'] = sources['hou'].replace('return implementation(*args, **kwargs)', replacement)
+            r = hou_forwarding_routes(sources)
+            self.assertFalse(r['helper_shape_verified'])
+            self.assertFalse(r['factory_routes'][0]['source_correspondence'])
+        for extra in ('__createTopLevelFunc = another', 'del __createTopLevelFunc',
+                      'import other as __createTopLevelFunc',
+                      'for __createTopLevelFunc in values: pass'):
+            with self.subTest(extra=extra):
+                sources = self.forwarding_sources()
+                sources['hou'] += extra + '\n'
+                self.assertFalse(hou_forwarding_routes(sources)['factory_routes'][0]['source_correspondence'])
+
+    def test_forwarding_discovery_rejects_nonliteral_conditional_and_duplicate_routes(self):
+        for replacement in ('sample = __createTopLevelFunc(variable)',
+                            'sample = __createTopLevelFunc("other")',
+                            'if flag: sample = __createTopLevelFunc("sample")',
+                            'sample = __createTopLevelFunc("sample")\nsample = __createTopLevelFunc("sample")'):
+            sources = self.forwarding_sources()
+            sources['hou'] = sources['hou'].replace('sample = __createTopLevelFunc("sample")', replacement)
+            rows = hou_forwarding_routes(sources)['factory_routes']
+            self.assertTrue(rows)
+            self.assertTrue(all(not row['source_correspondence'] for row in rows))
+
+    def test_forwarding_discovery_retains_ambiguous_companions_and_shim_imports(self):
+        for companion in ('from companion import *\n', 'def sample(x): pass\nsample = replacement\n',
+                          'if flag:\n    def sample(x): pass\n'):
+            sources = self.forwarding_sources()
+            sources['houpythonportion'] = companion
+            self.assertEqual(hou_forwarding_routes(sources)['factory_status_counts'],
+                             {'unresolved_companion_binding': 1})
+        for extra in ('import other as fs\n', 'fs = replacement\n'):
+            sources = self.forwarding_sources()
+            sources['houcppportion'] += extra
+            fs = next(r for r in hou_forwarding_routes(sources)['shim_routes'] if r['identity'] == 'hou.fs')
+            self.assertFalse(fs['source_correspondence'])
+        sources = self.forwarding_sources()
+        sources['hou'] += 'fs = replacement\n'
+        fs = next(r for r in hou_forwarding_routes(sources)['shim_routes'] if r['identity'] == 'hou.fs')
+        self.assertFalse(fs['source_correspondence'])
+
+    def test_forwarding_discovery_rejects_conditional_helper_redefinition(self):
+        sources = self.forwarding_sources()
+        sources['hou'] += 'if flag:\n    def __createTopLevelFunc(name): return replacement\n'
+        self.assertFalse(hou_forwarding_routes(sources)['factory_routes'][0]['source_correspondence'])
+
+    def test_forwarding_discovery_retains_post_definition_wildcard_ambiguity(self):
+        sources = self.forwarding_sources()
+        sources['houpythonportion'] += 'from uncertain import *\n'
+        self.assertFalse(hou_forwarding_routes(sources)['factory_routes'][0]['source_correspondence'])
+
+    def test_forwarding_discovery_does_not_evaluate_shim_all(self):
+        sources = self.forwarding_sources()
+        sources['houcppportion'] += '__all__ = []\n'
+        self.assertTrue(all(not r['source_correspondence']
+                            for r in hou_forwarding_routes(sources)['shim_routes']))
+
+    def test_saved_forwarding_discovery_separates_dispositions_from_credit(self):
+        root = Path(__file__).resolve().parents[2]
+        r = json.loads((root / 'tests/integration/hou-forwarding-discovery-evidence.json').read_text())
+        self.assertEqual(set(r['source_metadata']), {'hou', 'houcppportion', 'houpythonportion'})
+        self.assertEqual(r['factory_status_counts'], dict(Counter(x['status'] for x in r['factory_routes'])))
+        self.assertEqual(len(r['factory_routes']), 14)
+        self.assertEqual(r['factory_status_counts'], {'direct_companion_definition': 9,
+                                                     'unresolved_companion_binding': 5})
+        self.assertEqual({x['stub_alias_target'] for x in r['shim_routes']}, {'_houfs', 'houshfs'})
+        self.assertTrue(all(x['indexed_annotation_status'] == 'annotated_by_existing_check'
+                            for x in r['factory_routes']))
+        self.assertTrue(all(not x['runtime_owner_established']
+                            for x in r['factory_routes'] + r['shim_routes']))
+        self.assertTrue(all(not x['prior_candidates_establish_export'] for x in r['factory_routes']
+                            if x['status'] == 'unresolved_companion_binding'))
+        for field in ('newly_typed', 'existing_signature_improvements', 'property_annotation_improvements',
+                      'native_usage_delta', 'installed_usage_delta'):
+            self.assertEqual(r[field], 0)
+        self.assertFalse(r['full_public_denominator_known'])
+        for key in ('adapter_ref', 'test_ref', 'native_metadata_basis_ref', 'companion_basis_ref',
+                    'primary_source_basis_ref'):
+            item = r[key]
+            self.assertEqual(hashlib.sha256((root / item['file']).read_bytes()).hexdigest(), item['sha256'])
+
+    def test_forwarding_discovery_enforces_fixed_selection_and_caps(self):
+        sources = self.forwarding_sources()
+        for kwargs in ({'max_file_bytes': 1}, {'max_total_bytes': 1}, {'max_nodes': 1}):
+            with self.assertRaises(CensusLimit):
+                hou_forwarding_routes(sources, **kwargs)
+        sources.pop('houcppportion')
+        with self.assertRaises(CensusLimit):
+            hou_forwarding_routes(sources)
+
     def test_explicit_initializer_selection_preserves_globals_locals_and_effects(self):
         text = """
 def finish():
