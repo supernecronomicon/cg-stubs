@@ -38,7 +38,9 @@ Any extra check must cover a gap these owners do not already observe.
 ## Delivery and resource bounds
 
 The root draft PR contains the exact reviewed integration prototype. Later delivery PRs form one linear chain from its tip. Do not merge as part of this work.
-Prepare bounded, dependency-ordered tickets before attempting the full migration. Ticket publication requires operator approval of the concrete breakdown.
+Prepare, review and publish bounded, dependency-ordered tickets throughout the existing full public hou+pdg goal. On 6 December 2026 the operator superseded per-batch approval with standing authorization to select, prepare, publish and execute successive in-scope tasks autonomously. Batch completion is a checkpoint, not a new human decision or terminal goal. Preserve historical approvals as evidence. No merge or unrelated scope is authorized.
+
+Keep one source writer and one medium-effort read-only reviewer. Continue independent authorized source/native tasks while a genuine installation decision is pending. Combine changed project stubs into meaningful validation candidates; source shadow checks never count as installed-package validation. New package installations retain the explicit per-request human approval requirement, including new dependencies and changed local wheels. Only a real missing authority or external prerequisite blocking all safe in-scope work may stall the goal.
 Use the existing licensed native launcher. Run at most one two-core Hython child, with at least 8 GiB available memory before launch.
 Do not publish the prototype wheel under its unchanged upstream version. Package installation requires explicit operator approval; existing committed lockfile reproduction remains allowed.
 

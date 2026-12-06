@@ -651,7 +651,7 @@ The existing installed checker now also verifies the actual hrecipes.rtypes subm
 This task adds zero newly typed methods and zero existing-signature improvements. At the CHOP checkpoint, the approved batch had two of three tasks through their finite gates and four newly typed unique owners in source, with zero already typed signature improvements. At that checkpoint, map totals were 15 native-linked rows and 11 installed-static-linked rows for current declarations. Four PDG returns still awaited the reviewed candidate wheel's separate installation approval at that checkpoint. That wheel changes only the _pdg stub member and matches all 2,165 source stubs. No candidate installation had occurred at that checkpoint. Historical build-429 annotation 9,588/9,744 (98.40%) and finite native 5,447/9,744 (55.90%) remain unchanged; the full target runtime denominator and usage completion remain unknown.
 
 
-### Map summary accounting
+### Map summary accounting at the PR30 checkpoint
 
 The saved map's `target` summary describes the current map, not the latest batch alone. Its linked-evidence fields count rows with current native or installed-static references: 15 native and 15 installed-static rows. Preserved previous references do not count as current evidence. These finite row counts do not establish whole-API usage coverage.
 
@@ -669,3 +669,12 @@ Ten valid installed callers pass and all 32 expected rejection diagnostics match
 The batch adds four newly typed unique public method owners and zero improvements to already typed signatures. This installed-evidence follow-up adds zero of either. The map now links 15 native rows and 15 installed-static rows; its cumulative newly typed count remains six (two cached-data owners plus four PDG owners). These row counts are finite evidence, not a completion ratio for the full public hou and pdg API.
 
 Historical build-429 ratios remain 9,588/9,744 annotated (98.40%) and 5,447/9,744 with finite native evidence (55.90%). The target runtime denominator and full usage completion remain unknown. Key-dependent PDG return precision, property object/queryP, other attribute families, geometry arities, CHOP modes and work-item value preservation remain open. The approved batch is 3/3 complete; the full public API goal remains open. No merge or further package installation follows from this result.
+
+
+### Autonomous continuation: expression globals
+
+The operator superseded per-batch scope approval on 6 December 2026. Continue selecting, reviewing, publishing and delivering bounded tasks throughout the full public hou+pdg goal; batch completion is a checkpoint. New package installations retain their separate human gate. ADR 0001 records this authority.
+
+Issue 31 corrects hou.expressionGlobals from dict[str, Any] to dict[str, object] through the existing overlay merger. The actual live dictionary retained integer, nested dictionary, None and custom-instance values with identity preserved; owned entries were removed and the original keys/entry identities restored. Writes remain unrestricted Python values. This adds one newly typed owner and zero already typed signature improvements. The baseline wheel accepts the unsafe member call; source shadow checks pass 11 positive callers with exactly 33 expected diagnostics. Those checks are not installed validation. The changed return awaits a combined reviewed wheel with successive source corrections, not another scope decision.
+
+Current autonomous checkpoint: 16 native-linked rows, 15 installed-static-linked rows, 7 cumulative newly typed owners (two cached-data, four PDG getter, one expression-global). Annotation counts are 8,705 annotated / 36 needing annotations / 1,003 unresolved identities. Historical build-429 ratios remain 98.40% annotated and 55.90% finite native under 9,744 historical identities. Full target runtime denominator and full usage completion remain unknown. Namespace UI/parameter evaluation and other usage branches remain open.
