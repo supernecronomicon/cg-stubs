@@ -101,6 +101,43 @@ class PublicVersionsTest(unittest.TestCase):
         evidence['complete'] = False
         self.assertEqual(verified_method_aliases(evidence, declarations), {})
 
+    def test_public_backing_exports_and_ambiguity(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            packages = {
+                'hou': 'import hwebserver\nwebServer = hwebserver\nimport houshfs\nshfs = houshfs\n',
+                'hwebserver': 'from _hwebserver import *\nfrom _haio import *\nfrom _hwebserver import Request as Request\n',
+                'haio': 'from _haio import *\n',
+                'houshfs': 'from _houshfs import *\n',
+                'pdgutils': 'from .relay import Relay as Relay\n',
+                'pdgjob': '',
+                'pdg': 'from pdgjob.pdgmq import *\nfrom pdgutils import Relay as Relay\n',
+                '_hwebserver': 'class Request:\n def body(self) -> str: ...\nclass UploadedFile:\n def read(self) -> bytes: ...\ndef collision() -> int: ...\n',
+                '_haio': 'class CppErrorCode:\n def clear(self) -> None: ...\ndef collision() -> str: ...\n',
+                '_houshfs': 'def isInstalled(path: str) -> bool: ...\n',
+            }
+            for package, text in packages.items():
+                directory = root / (package + '-stubs')
+                directory.mkdir()
+                (directory / '__init__.pyi').write_text(text)
+            (root / 'pdgutils-stubs/relay.pyi').write_text('class Relay:\n def stop(self) -> None: ...\n')
+            (root / 'pdgjob-stubs/pdgmq.pyi').write_text('class RelayProtocol:\n def recvACK(self) -> str: ...\n')
+            declarations, aliases, stars, fingerprints = declaration_index(root)
+            for public_name, canonical in {
+                'hou.webServer.Request.body': '_hwebserver.Request.body',
+                'hou.webServer.UploadedFile.read': '_hwebserver.UploadedFile.read',
+                'haio.CppErrorCode.clear': '_haio.CppErrorCode.clear',
+                'hou.shfs.isInstalled': '_houshfs.isInstalled',
+                'pdg.Relay.stop': 'pdgutils.relay.Relay.stop',
+                'pdg.RelayProtocol.recvACK': 'pdgjob.pdgmq.RelayProtocol.recvACK',
+            }.items():
+                self.assertEqual(resolve(public_name, declarations, aliases, stars), canonical)
+                self.assertEqual(declarations[canonical]['annotation_status'], 'annotated_by_existing_check')
+            self.assertIsNone(resolve('hou.webServer.collision', declarations, aliases, stars))
+            self.assertIsNone(resolve('hou.webServer.missing', declarations, aliases, stars))
+            for package in ('_hwebserver', '_haio', '_houshfs'):
+                self.assertIn(package + '-stubs/__init__.pyi', fingerprints)
+
     def test_apex_aliases_require_exact_descriptor_evidence(self):
         names = ('inputsWithIndices', 'outputsWithIndices')
         declarations = {'hou.Node.' + name: {'annotation_status': 'annotated_by_existing_check'}

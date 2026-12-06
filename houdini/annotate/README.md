@@ -1061,3 +1061,14 @@ Two unresolved historical names, ApexNode.inputsWithIndices and outputsWithIndic
 Descriptor gates pass2/2 and the focused already-working installed caller1/1. Zero new typing, signature/property improvement, inherited, native usage or installed usage credit. The verifier accepts only the existing four reviewed CHOP aliases plus these two Apex aliases, requiring exact version, descriptor identity and defining class; malformed or mismatching records are rejected. Mapping evidence is separate from usage evidence.
 
 Historical identity counts are now6,582exact/2,163alias/999unresolved;8,745matched rows annotated and999unknown across9,744identities. Historical usage rows remain80native/86installed; four new-target owners have separate installed evidence and zero native. Cumulative unique typing corrections remain46=42historical+4newtarget. Remaining999unknownidentities comprise866dunder names and133other names; missing declarations do not prove runtime absence. Continue classification and concrete owner corrections before another usage-only batch. Full target/publicusage denominator and earlier UI/Tractor/shellnativegates remain open. Historical build429 annotation9,588/9,744 and finite native5,447/9,744 retain separate scope; no merge.
+
+
+### Explicit backing-module index coverage
+
+The index followed public exports but omitted five shipped backing and forwarding roots: `_hwebserver`, `_haio`, `_houshfs`, `pdgutils` and `pdgjob`. Adding those roots resolves 138 historical identities through existing named imports, star exports and relative aliases. All 138 canonical owners were already annotated. This adds no typing, signature/property improvement, inherited or usage credit and exposes no new loose owners.
+
+The saved-input test failed before the fix on `Request.body`. It now checks named and star exports, relative aliases, unresolved names and ambiguous exports. The six reviewed descriptor aliases remain separately guarded. This is source correspondence only; actual runtime presence, behavior and absence remain unproved. Shipped source and stubs did not change, so the existing installed wheel's byte/provider evidence is reused without another build, installation or native run.
+
+Historical mapping now has 6,582 exact matches, 2,301 aliases and 861 unresolved identities: 8,883 annotated rows and 861 unknown rows across 9,744 identities. Historical usage evidence remains 80 native-linked and 86 installed-linked rows. Four new-target owners have separate installed evidence and no native credit. Cumulative typing corrections remain 46 unique owners: 42 historical and four new-target owners.
+
+The remaining 861 unknown names include 819 special methods and 42 other names. Classify these before selecting usage-only work. Earlier UI, Tractor and shell callback gates remain open, as do the full target denominator and public usage goal. Historical build 429 totals retain their separate scope. No merge.
