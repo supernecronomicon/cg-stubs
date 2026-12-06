@@ -6257,7 +6257,7 @@ class SchedulerBase(TypeInstance, NodeInterface, EventEmitter):
 
         Sets the values of the local and remote script directory paths (__PDG_SCRIPTDIR__), \t     by default this is __PDG_TEMP__/scripts
         """
-    def setSharedServerInfo(self, arg0: str, arg1: dict[str, Any] | _SharedServerInfo) -> str:
+    def setSharedServerInfo(self, arg0: str, arg1: dict[str, _T] | _SharedServerInfo) -> str:
         """setSharedServerInfo(self: _pdg.SchedulerBase, arg0: str, arg1: PDG_ValueArgs) -> str
 
         Sets the meta data for an existing sharedserver instance
