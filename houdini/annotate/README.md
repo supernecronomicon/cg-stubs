@@ -1129,3 +1129,16 @@ Source and actual SDK generation export gates pass 2/2 with zero introduced diag
 Delta: two class exports and eighteen ownership resolutions, zero newly typed unique owners, existing-signature/property improvements, inherited or native usage credit. Twelve enum rows gain installed-static evidence; the six mapping-only rows gain none. Historical mapping is now 6,600 exact / 2,328 alias / 816 unresolved across 9,744 rows, with 8,928 annotated, 80 native-linked and 119 installed-linked. Four new-target owners have separate installed proof. Cumulative typing remains 61 unique owners: 57 historical and four new-target.
 
 Eight enum repr/string/state methods remain unresolved. Continue inspecting callable-variable representation and special-method gaps before selecting usage-only work. Iterator runtime calls remain 0/18; UI, Tractor and shell callback gates and the unknown full target/public denominator remain open. No merge.
+
+
+### Conservative PDG enum state contracts
+
+Eight methods on the two exported PDG enums now have explicit declarations. Representation and string methods retain str; state getters retain object. The two missing setters accept a positional object and return None. The existing compiled-overlay declaration mechanism restores these methods; saved compiled-baseline generation checks preserve all prior declarations, with no fresh whole-SDK generation claim.
+
+One bounded Hython run on two newly constructed zero-valued enums passed 8/8 method gates. Both getters returned integer zero, which does not justify narrowing every state result to int. Setters accepted None, text and an empty tuple as well as their exact state. Owned values were restored afterward; public constant bindings/values, scene and protected source were preserved. This does not prove rejection, absence of intermediate mutation, keyword behavior, every enum value or general serialization semantics.
+
+Actual previous installed callers reproduced the missing setters. Source and actual installed suites pass 51 positive caller files and 112 exact diagnostics. Sole medium review cleared wheel 0f83d2b6479f8af528dc4309c9d19225efafe065f119a2b15210249e64b49b6a, changing only the enum backing stub. Explicit offline/no-dependency uv installation preserved the isolated consumer, disabled system packages and identities. All 2,165 byte checks, 14 actual providers including hrecipes.rtypes, export/scheduler checks and preserved regressions pass.
+
+Delta: two newly typed unique setter owners; six inherited representation/getter declarations receive zero new typing credit. Existing-signature/property improvement delta is zero. Source/native/installed method gates are each 8/8, with evidence limits above. Historical mapping is 6,600 exact / 2,336 alias / 808 unresolved across 9,744 rows, with 8,936 annotated, 88 native-linked and 127 installed-linked. Four new-target owners have separate installed proof. Cumulative typing is 63 unique owners: 59 historical and four new-target.
+
+Next inspect seven source-visible hou state wrappers before usage-only work. The remaining 808 identities include inherited and external methods and index representation limits, so they are not 808 proven missing annotations. Iterator runtime calls remain 0/18; UI, Tractor and shell callback gates and the unknown full target/public denominator remain open. No merge.
