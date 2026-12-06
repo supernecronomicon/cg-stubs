@@ -97,6 +97,35 @@ class StaticSurfaceTest(unittest.TestCase):
             collect({'hou': ModuleType('hou')}, self.helpers(), result, max_namespaces=0)
         self.assertNotIn('traversal_finished', result)
 
+    def test_selected_namespace_inspects_type_without_touching_instance(self):
+        touched = []
+        class Namespace:
+            __module__ = 'hou'
+            def __getattribute__(self, name):
+                touched.append(name)
+                raise AssertionError('namespace instance accessed')
+            @property
+            def explosive(self):
+                raise AssertionError('property bound')
+            def action(self):
+                raise AssertionError('API invoked')
+        module = ModuleType('hou')
+        module.ns = Namespace()
+        module.same = module.ns
+        result = {'rows': []}
+        collect({'hou': module}, self.helpers(), result,
+                namespace_instances=('hou.ns', 'hou.same'))
+        self.assertEqual(touched, [])
+        self.assertEqual(result['selected_namespace_instances'], ['hou.ns', 'hou.same'])
+        rows = {row['identity']: row for row in result['rows'] if row['kind'] == 'singleton_namespace'}
+        self.assertEqual(rows['hou.ns']['canonical_binding'], rows['hou.same']['canonical_binding'])
+        self.assertEqual(sum(row['kind'] == 'class_alias' for row in result['rows']), 1)
+        self.assertEqual(sum(row['identity'].endswith('.action') for row in result['rows']), 1)
+        missing = {'rows': []}
+        with self.assertRaises(InventoryLimit):
+            collect({'hou': module}, self.helpers(), missing, namespace_instances=('hou.absent',))
+        self.assertNotIn('traversal_finished', missing)
+
     def test_saved_metadata_scope_and_zero_credit(self):
         root = Path(__file__).resolve().parents[2]
         evidence = json.loads((root / 'tests/integration/static-loaded-surface-evidence.json').read_text())
@@ -123,6 +152,42 @@ class StaticSurfaceTest(unittest.TestCase):
         for field in ('newly_typed', 'existing_signature_improvements',
                       'property_annotation_improvements', 'native_usage_delta', 'installed_usage_delta'):
             self.assertEqual(evidence[field], 0)
-        for field in ('exercise_ref', 'collector_ref'):
+        for field in ('exercise_ref',):
             ref = evidence[field]
             self.assertEqual(ref['sha256'], hashlib.sha256((root / ref['file']).read_bytes()).hexdigest())
+
+
+    def test_namespace_discovery_keeps_missing_route_and_zero_usage_credit(self):
+        root = Path(__file__).resolve().parents[2]
+        evidence = json.loads((root / 'tests/integration/namespace-discovery-evidence.json').read_text())
+        self.assertEqual(len(evidence['selected_namespace_instances']), 22)
+        self.assertEqual(evidence['native']['selected_cohort'], '22/22')
+        self.assertFalse(evidence['full_public_denominator_known'])
+        rows = evidence['rows']
+        callables = [row for row in rows if row['kind'] != 'property']
+        self.assertEqual(len(callables), 1181)
+        self.assertEqual(len({row['canonical_binding'] for row in callables}), 583)
+        self.assertEqual(sum(row['kind'] == 'property' for row in rows), 124)
+        self.assertEqual(evidence['comparison']['owner_reconciliation_counts'],
+                         {'direct_typed': 404, 'runtime_owner_typed': 136, 'unresolved_owner': 641})
+        inspection = evidence['installed_name_inspection']
+        self.assertEqual(inspection['expression_count'], 1181)
+        self.assertEqual(inspection['diagnostics'], 142)
+        self.assertEqual(inspection['missing_class_route'], 'hou.ik.targetType')
+        missing = [row for row in inspection['rows'] if '[attr-defined]' in row['diagnostic']]
+        self.assertEqual(len(missing), 22)
+        self.assertTrue(all(row['identity'].startswith('hou.ik.targetType.') for row in missing))
+        self.assertEqual(inspection['ordinary_method_errors'], 0)
+        self.assertEqual(inspection['ordinary_method_any'], 0)
+        for field in ('newly_typed', 'existing_signature_improvements',
+                      'property_annotation_improvements', 'native_usage_delta', 'installed_usage_delta'):
+            self.assertEqual(evidence[field], 0)
+        for field in ('exercise_ref', 'collector_ref', 'typing_exercise_ref'):
+            ref = evidence[field]
+            self.assertEqual(ref['sha256'], hashlib.sha256((root / ref['file']).read_bytes()).hexdigest())
+        historical = json.loads((root / 'tests/integration/static-loaded-surface-evidence.json').read_text())
+        fingerprint = historical['collector_ref']
+        self.assertNotIn('file', fingerprint)
+        self.assertEqual(fingerprint['path'], 'tests/integration/static_loaded_surface.py')
+        self.assertTrue(fingerprint['source_revision'].startswith('e521be5'))
+        self.assertEqual(fingerprint['sha256'], 'c95af3fbd899f9669c6151f0399e4cec6d9b45372c7f21490fa46190da006cdb')

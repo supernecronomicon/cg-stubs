@@ -33,8 +33,10 @@ class InventoryLimit(BaseException):
 
 
 def collect(roots, helpers, result, *, max_namespaces=128, max_classes=2048,
-            max_members=100000):
+            max_members=100000, namespace_instances=()):
     """Only the observed loaded module/class closure, excluding singletons."""
+    namespace_instances = frozenset(namespace_instances)
+    selected_instances = set()
     bindings = helpers.BindingIndex()
     modules = {}
     classes = {}
@@ -115,10 +117,24 @@ def collect(roots, helpers, result, *, max_namespaces=128, max_classes=2048,
                 append({'identity': path, 'kind': 'function',
                         'provider': provider if type(provider) is str else '',
                         'canonical_binding': bindings.canonical(path, raw)})
+            elif path in namespace_instances:
+                # Never read an instance attribute: inspect only its fixed type metadata.
+                cls = type(raw)
+                provider = origin(cls)
+                if not helpers.owned_provider(provider, root):
+                    raise InventoryLimit('selected namespace has foreign type')
+                selected_instances.add(path)
+                append({'identity': path, 'kind': 'singleton_namespace',
+                        'runtime_type': class_name(cls), 'provider': provider,
+                        'canonical_binding': bindings.canonical(path, raw)})
+                visit_class(path, cls, root)
             else:
                 # Arbitrary callable objects and singleton namespaces stay unexpanded.
                 append({'identity': path, 'kind': 'excluded_instance_or_constant',
                         'runtime_type': class_name(type(raw))})
     result['namespaces_inspected'] = len(modules)
     result['classes_inspected'] = len(classes)
+    result['selected_namespace_instances'] = sorted(selected_instances)
+    if selected_instances != namespace_instances:
+        raise InventoryLimit('selected namespace absent or no longer an instance')
     result['traversal_finished'] = True
