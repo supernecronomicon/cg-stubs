@@ -63851,7 +63851,7 @@ class Matrix2:
 
 
         """
-    def asTuple(self) -> Tuple[float, ...]:
+    def asTuple(self) -> tuple[float, float, float, float]:
         """
 
         asTuple(self) -> tuple of float
@@ -63860,7 +63860,7 @@ class Matrix2:
 
 
         """
-    def asTupleOfTuples(self) -> Tuple[Tuple[float, ...], ...]:
+    def asTupleOfTuples(self) -> tuple[tuple[float, float], tuple[float, float]]:
         """
 
         asTupleOfTuples(self) -> tuple of tuple of float
@@ -64081,7 +64081,7 @@ class Matrix3:
 
 
         """
-    def asTuple(self) -> Tuple[float, ...]:
+    def asTuple(self) -> tuple[float, float, float, float, float, float, float, float, float]:
         """
 
         asTuple(self) -> tuple of float
@@ -64090,7 +64090,7 @@ class Matrix3:
 
 
         """
-    def asTupleOfTuples(self) -> Tuple[Tuple[float, ...], ...]:
+    def asTupleOfTuples(self) -> tuple[tuple[float, float, float], tuple[float, float, float], tuple[float, float, float]]:
         """
 
         asTupleOfTuples(self) -> tuple of tuple of float
@@ -64436,7 +64436,7 @@ class Matrix4:
 
 
         """
-    def asTuple(self) -> Tuple[float, ...]:
+    def asTuple(self) -> tuple[float, float, float, float, float, float, float, float, float, float, float, float, float, float, float, float]:
         """
 
         asTuple(self) -> tuple of float
@@ -64445,7 +64445,7 @@ class Matrix4:
 
 
         """
-    def asTupleOfTuples(self) -> Tuple[Tuple[float, ...], ...]:
+    def asTupleOfTuples(self) -> tuple[tuple[float, float, float, float], tuple[float, float, float, float], tuple[float, float, float, float], tuple[float, float, float, float]]:
         """
 
         asTupleOfTuples(self) -> tuple of tuple of float
