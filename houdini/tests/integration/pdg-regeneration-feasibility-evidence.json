@@ -1,0 +1,923 @@
+{
+  "schema": 1,
+  "version": "22.0.508",
+  "assessment_only": false,
+  "source_refs": [
+    {
+      "file": "stubgen_houdini_libs.py",
+      "sha256": "e9306f882647e7d9018d5b1d549b9f3ed533754b55fda20d716cd77d83a1618c"
+    },
+    {
+      "file": "annotation_overlays.py",
+      "sha256": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1"
+    },
+    {
+      "file": "annotations/_pdg.pyi",
+      "sha256": "5c547e41429604ac50167e4acf999f91f901c6b121b364da732bf6d27e5b45b7"
+    },
+    {
+      "file": "stubs/_pdg-stubs/__init__.pyi",
+      "sha256": "a4dd75e06da31df149139fa391ba5bb14d7acf1f5567e119e0d027c01f4de803"
+    },
+    {
+      "file": "pyproject.toml",
+      "sha256": "e1f898bd0e8beb270841c1a0d88a426952a01895e25e40960c9ff534d34b7563"
+    }
+  ],
+  "generator_function_ranges": {
+    "main": {
+      "first_line": 3939,
+      "last_line": 3967,
+      "AST_sha256": "f89f7249bac2e0c9d3668e0d536e270830b7f422d5d0b2bebc81bad846d0163b"
+    },
+    "run_stubgen": {
+      "first_line": 658,
+      "last_line": 663,
+      "AST_sha256": "fc7e577573328484d7d279b13a98a87ad29ecc433b309e8750e227106d493dd4"
+    },
+    "import_compiled_modules": {
+      "first_line": 666,
+      "last_line": 679,
+      "AST_sha256": "2059b04f08570bd1898f4f860908b804b387f1a57167174724ac5dbbed08b7fe"
+    },
+    "package_stubs": {
+      "first_line": 706,
+      "last_line": 770,
+      "AST_sha256": "1b41e4ed93b314792c043968b8760bab0ea54ef014a2a838218b884c723aa2b5"
+    },
+    "add_reexports": {
+      "first_line": 3114,
+      "last_line": 3198,
+      "AST_sha256": "088d3ffff359cfaee66f5c28aa2346640d19eafa1f42fe77b82ee379e0562dd0"
+    },
+    "stub_module_paths": {
+      "first_line": 3010,
+      "last_line": 3020,
+      "AST_sha256": "46e6a4c720afd9dfda477c869bc6f077b6e7adb9a80448a2af10a6218cdde99c"
+    },
+    "apply_compiled_overlay": {
+      "first_line": 3522,
+      "last_line": 3535,
+      "AST_sha256": "852164ea803a9c8b52ce306a2e11501f19251718b3e9b8276b7e352fcf9f2e89"
+    },
+    "fix_compiled_stub": {
+      "first_line": 3547,
+      "last_line": 3614,
+      "AST_sha256": "b015296332c4cfab1e79b0e4281aaadad2cc70302513a62cd4dfbcddd3fed99c"
+    },
+    "type_constructors": {
+      "first_line": 1773,
+      "last_line": 1838,
+      "AST_sha256": "9da28e41107c21a2a8abf0b9ed01cd83e9aa07e5b524fe3ca029dd382e11fc25"
+    },
+    "constructor_signatures": {
+      "first_line": 1694,
+      "last_line": 1730,
+      "AST_sha256": "809268ac198e6b7cd9a553a4dd2925ba79a09bdb8d096dde5cdde0b7715c979d"
+    },
+    "stub_unsigned_methods": {
+      "first_line": 2765,
+      "last_line": 2861,
+      "AST_sha256": "49fac6a5e54496ed5d1fd1b675cda18801a0908c87158e16258d7021c6bb85d8"
+    },
+    "stub_modules": {
+      "first_line": 3757,
+      "last_line": 3769,
+      "AST_sha256": "72d3a4d0dc080adf6e5a57293cd542e95d431ff3d361bc99862ec000d1efa872"
+    },
+    "HoudiniLibsTypeFixer": {
+      "first_line": 152,
+      "last_line": 200,
+      "AST_sha256": "882847770b35abeccd5d7724a25aa5dd74f955cbf16c189b55c617508f8be0de"
+    },
+    "InProcessModuleInspect": {
+      "first_line": 608,
+      "last_line": 624,
+      "AST_sha256": "c68775fb6f528facdc93f438fc5f6c5d59bd2e4d6327138ff1eda2443fdbe2ed"
+    }
+  },
+  "SDK_inputs": {
+    "_pdg.so": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+    "_pdgd.so": "b2d283072a250ea89016879631946e035caa942c95ed9ae88766049fcfd3c02d",
+    "_pdgutils.so": "2fa14f6e5b4fca0afb22f05a2262141b175ac5c07a7ce9a62828be517fc0e9e9",
+    "hou.py": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+  },
+  "prepared_tools": {
+    "mypy": {
+      "version": "1.16.1",
+      "module_origin": "houdini/.venv/lib/python3.13/site-packages/mypy/__init__.py",
+      "module_sha256": "e32a78dea340659d15881a559f9e8173b300e07d943177b459354f7643833fa9"
+    },
+    "libcst": {
+      "version": "1.9.0",
+      "module_origin": "houdini/.venv/lib/python3.13/site-packages/libcst/__init__.py",
+      "module_sha256": "e207a29546d61442a9ab52955736b6e73cbcebc5f30b1ad68cc652b7e1976512"
+    },
+    "stubgenlib": {
+      "version": "0.3.0",
+      "module_origin": "houdini/.venv/lib/python3.13/site-packages/stubgenlib/__init__.py",
+      "module_sha256": "3fdefa7c1d1e683ea29d6675f4271780a5a5a8e429a7f6a795d858c6aa49aabc"
+    }
+  },
+  "prepared_interpreter": {
+    "executable": "houdini/.venv/bin/python",
+    "prefix": "houdini/.venv",
+    "base_prefix": "uv-managed-python/cpython-3.13.15-linux-x86_64-gnu",
+    "managed_base": true
+  },
+  "pipeline": [
+    "Load hou then the selected _pdg extension under the existing licensed Hython helper.",
+    "Import existing stubgen_houdini_libs, which installs in-process mypy inspection/signature patches without calling main.",
+    "run_stubgen([--inspect-mode,--include-docstrings,-o,<owned raw>,-m,_pdg]) uses the existing generator.",
+    "Inspect generated raw constructor shapes and overlay effects before executing type_constructors.",
+    "Redirect module STUBS_DIR to a fresh owned temporary package root, then package_stubs(raw,[_pdg],empty_staging) if reviewed constructor behavior permits. Restore global in finally.",
+    "Compare candidate output against frozen shipped file; preserve both, classify discrepancies; do not overwrite source."
+  ],
+  "boundaries": [
+    {
+      "mechanism": "package_stubs deletion",
+      "observation": "Deletes every non-handwritten *-stubs directory under STUBS_DIR before packaging.",
+      "condition": "STUBS_DIR must resolve strictly inside a fresh owned run directory; assert distinct from repository stubs before call. Empty output is required."
+    },
+    {
+      "mechanism": "cross-module reexports",
+      "observation": "add_reexports reads generated STUBS_DIR and staging. A singleton package excludes dependencies/importers present in a full run.",
+      "condition": "Standalone result is not full all-provider regeneration equivalence; classify missing cross-module effects separately."
+    },
+    {
+      "mechanism": "constructor probing",
+      "observation": "constructor_signatures calls cls() for pybind11/nanobind/Boost or cls.__new__ for Shiboken. A successful zero-argument construction is possible despite the docstring claim that nothing is constructed.",
+      "condition": "Do not run package_stubs blindly. Capture raw and post-overlay untyped constructor candidates, compare exact owners against existing native/source evidence, then review concrete call list."
+    },
+    {
+      "mechanism": "indirect imports",
+      "observation": "HoudiniLibsTypeFixer may import _pdgd while resolving C++ names. stubgen may import referenced dependencies; selected generation is not a promise of only one module loaded.",
+      "condition": "Record before/after module names and actual tool providers; no arbitrary all-provider import helper."
+    },
+    {
+      "mechanism": "source scan and imports",
+      "observation": "add_missing_imports calls cached stub_modules; this scans existing source filenames and configured compiled names without generating those providers.",
+      "condition": "Pin source precedence and retain finite scope. No source staging tree or all-provider main."
+    },
+    {
+      "mechanism": "runtime introspection",
+      "observation": "Existing inspection and postprocessors inspect runtime members; they are not a purely lexical operation.",
+      "condition": "Use reviewed owned native process, one child, two cores, 8 GiB gate, deadline, preserved failures/cleanup and source hashes. No API usage credit."
+    }
+  ],
+  "proposed_first_execution": {
+    "scope": "Raw _pdg inspection only, plus lexical overlay/constructor-candidate analysis; do not invoke package_stubs yet.",
+    "output": "Fresh owned run/raw and report under external evidence root; repository read-only.",
+    "prerequisites": "Sole medium review of exact child and launcher; tool providers and no new dependency installation.",
+    "comparison": "Raw vs shipped differences expected because postprocessing and overlays have not all run. No defect or reproducibility verdict from raw differences."
+  },
+  "comparison_rules": [
+    "Preserve byte hashes for raw, intermediate overlay and final candidate, exact generator/tool/SDK inputs and logs.",
+    "Use existing AST declaration helpers where available to compare public names, argument kinds/defaults, return/property annotations, overloads, imports and literals separately.",
+    "Normalize only existing generator address rule and formatting for secondary comparisons; preserve original bytes and every semantic difference.",
+    "Missing/extra declarations, signature/property differences and singleton-context differences require classification; do not silently patch shipped files.",
+    "Zero new unique typed owner, signature improvement, property improvement, API usage or installed validation credit for feasibility/raw inspection alone."
+  ],
+  "completed_ratios": {
+    "traced_selected_functions": "14/14",
+    "pinned_project_inputs": "5/5",
+    "raw_selected_modules": "1/1",
+    "property_overlay_equivalence": "1/1",
+    "raw_constructor_shapes_classified": "104/104",
+    "packaged_modules": "0/1",
+    "native_API_usage": "0",
+    "installed_new_proof": "0"
+  },
+  "newly_typed": 0,
+  "existing_signature_improvements": 0,
+  "property_annotation_improvements": 0,
+  "native_usage_delta": 0,
+  "installed_usage_delta": 0,
+  "cumulative_newly_typed": 166,
+  "full_public_denominator_known": false,
+  "limits": [
+    "Source feasibility does not prove executable tool compatibility under Hython.",
+    "Singleton _pdg output cannot establish full hou+pdg regeneration or full unique public denominator.",
+    "Existing installed wheel and native API evidence remain unchanged; no rebuild, install or retry.",
+    "Raw inspection completed in15.612s, not full package generation or reproducibility. Parent180s is hard bound; introspection may catch Python timeout exceptions.",
+    "The pre-overlay fixer reads runtime attributes. Post-overlay declarations count187 top-level classes and2106 function declarations; not raw counts or unique public owners.",
+    "AttributePyObject.values raw Any becomes builtins.object after existing overlay and matches shipped property; no new annotation or installed proof credit."
+  ],
+  "raw_inspection_completed": true,
+  "packaging_completed": false,
+  "native_observations": {
+    "complete": true,
+    "phase": "captured",
+    "newly_typed": 0,
+    "existing_signature_improvements": 0,
+    "property_annotation_improvements": 0,
+    "native_usage_delta": 0,
+    "installed_usage_delta": 0,
+    "package_stubs_called": false,
+    "constructors_probed": 0,
+    "exercise_sha256": "5094b514263ad34deaa087e650102e2784609072f928c36dd6f0152cc5186d19",
+    "plan_sha256": "a64322955a30a192290ea5e5980a2cb47cf55b49f4637d9b3fa0b0485117166a",
+    "tool_providers": {
+      "mypy": "houdini/.venv/lib/python3.13/site-packages/mypy/__init__.py",
+      "mypy.stubgen": "houdini/.venv/lib/python3.13/site-packages/mypy/stubgen.py",
+      "mypy.stubgenc": "houdini/.venv/lib/python3.13/site-packages/mypy/stubgenc.py",
+      "mypy.stubdoc": "houdini/.venv/lib/python3.13/site-packages/mypy/stubdoc.py",
+      "mypy.moduleinspect": "houdini/.venv/lib/python3.13/site-packages/mypy/moduleinspect.py",
+      "libcst": "houdini/.venv/lib/python3.13/site-packages/libcst/__init__.py",
+      "stubgenlib": "houdini/.venv/lib/python3.13/site-packages/stubgenlib/__init__.py",
+      "stubgenlib.siggen": "houdini/.venv/lib/python3.13/site-packages/stubgenlib/siggen/__init__.py"
+    },
+    "stubgen_arguments": [
+      "--inspect-mode",
+      "--include-docstrings",
+      "-o",
+      "external-evidence/pdg-regeneration-aee536f213df491aa418ffc4aad20f70/raw",
+      "-m",
+      "_pdg"
+    ],
+    "raw_outputs": {
+      "raw/_pdg.pyi": "123657a27f4db863b39897d57323bf01868f47ad520b1840248abcf9bf096e92"
+    },
+    "post_overlay_sha256": "21706f2015d8a1e75816061452ed27a03b4191a87e234f9c13897a7d1963ccb0",
+    "tentative_constructor_candidates": [
+      {
+        "class": "ActiveItemBlock",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "AddDependencyResult",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "AddNodeResult",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "AddParameterResult",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "AddSchedulerResult",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "AttributeConfig",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "AttributeDictionary",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "AttributeDictionaryBase",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "AttributeFile",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "AttributeFileBase",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "AttributeFloat",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "AttributeFloatBase",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "AttributeGeometry",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "AttributeGeometryBase",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "AttributeInfo",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "AttributeInt",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "AttributeIntBase",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "AttributeOwner",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "AttributePyObject",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "AttributePyObjectBase",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "AttributeSplit",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "AttributeString",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "AttributeStringBase",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "AttributeUtils",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "BasePattern",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "BaseType",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "BaseTypeRegistry",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "BatchWorkItem",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "Command",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "CommandChunk",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "ConnectResult",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "ConstWorkItemList",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "DeferredTask",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "DeleteResult",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "Dependency",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "DependencyHolder",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "DependencyType",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "DisconnectResult",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "EvaluationContext",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "EvaluationOptions",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "Event",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "EventEmitter",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "EventHandler",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "FeedbackBegin",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "FileDependency",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "FrameUtils",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "Graph",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "IgnoreAttributeWarningsBlock",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "InjectBlock",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "JobScriptInfo",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "LockAttributesBlock",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "Mapper",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "MemoryInfo",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "Node",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "NodeCallbackType",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "NodeInterface",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "NodeOptions",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "NodeStats",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "PartitionHolder",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "Partitioner",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "PathMap",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "PathMapEditBlock",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "PathMapEntry",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "Port",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "Processor",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "PyBaseObject",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "PyDeferredTask",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "PyDependencyType",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "PyEventHandler",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "PyNodeCallbackType",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "PySchedulerType",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "PyWorkItemData",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "PyWorkItemDataType",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "RemoveDependencyResult",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "RenameNodeResult",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "Scheduler",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "SchedulerBase",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "SchedulerType",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "ScriptWorkItemData",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "Service",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "ServiceAddClientsBlock",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "ServiceClientInfo",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "ServiceManager",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "ServiceType",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "SetDefaultSchedulerResult",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "SetExpressionResult",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "SetSchedulerResult",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "SetValueResult",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "TypeInstance",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "TypeRegistry",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "WorkItem",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "WorkItemData",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "WorkItemDataType",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "WorkItemDirty",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "WorkItemHolder",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "WorkItemList",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "WorkItemStats",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "_DictionaryItemIter",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "_DictionaryItemView",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "_DictionaryKeyIter",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "_DictionaryKeyView",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "_DictionaryValueIter",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "_DictionaryValueView",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      },
+      {
+        "class": "debugging",
+        "declaration": "def __init__(self, *args, **kwargs) -> None:\n    \"\"\"Initialize self.  See help(type(self)) for accurate signature.\"\"\""
+      }
+    ],
+    "candidate_limit": "Lexical post-overlay shapes only. Later packaging passes may alter them; no constructor or package_stubs call made.",
+    "post_overlay_declarations": {
+      "top_level_classes": 187,
+      "all_function_declarations": 2106
+    },
+    "project_inputs_unchanged": true,
+    "imported_module_names": [
+      "_ctypes",
+      "_curses",
+      "annotation_overlays",
+      "ctypes",
+      "ctypes._endian",
+      "curses",
+      "gc",
+      "importlib.readers",
+      "importlib.resources",
+      "importlib.resources._adapters",
+      "importlib.resources._common",
+      "importlib.resources._functional",
+      "importlib.resources._itertools",
+      "importlib.resources.abc",
+      "importlib.resources.readers",
+      "libcst",
+      "libcst._add_slots",
+      "libcst._batched_visitor",
+      "libcst._exceptions",
+      "libcst._flatten_sentinel",
+      "libcst._maybe_sentinel",
+      "libcst._metadata_dependent",
+      "libcst._nodes",
+      "libcst._nodes.base",
+      "libcst._nodes.deep_equals",
+      "libcst._nodes.expression",
+      "libcst._nodes.internal",
+      "libcst._nodes.module",
+      "libcst._nodes.op",
+      "libcst._nodes.statement",
+      "libcst._nodes.whitespace",
+      "libcst._parser",
+      "libcst._parser.detect_config",
+      "libcst._parser.entrypoints",
+      "libcst._parser.parso",
+      "libcst._parser.parso.python",
+      "libcst._parser.parso.python.py_token",
+      "libcst._parser.parso.python.token",
+      "libcst._parser.parso.python.tokenize",
+      "libcst._parser.parso.utils",
+      "libcst._parser.types",
+      "libcst._parser.types.config",
+      "libcst._parser.types.py_config",
+      "libcst._parser.types.py_token",
+      "libcst._parser.types.py_whitespace_state",
+      "libcst._parser.types.token",
+      "libcst._parser.types.whitespace_state",
+      "libcst._parser.wrapped_tokenize",
+      "libcst._position",
+      "libcst._removal_sentinel",
+      "libcst._tabs",
+      "libcst._type_enforce",
+      "libcst._typed_visitor",
+      "libcst._typed_visitor_base",
+      "libcst._types",
+      "libcst._version",
+      "libcst._visitors",
+      "libcst.helpers",
+      "libcst.helpers._template",
+      "libcst.helpers.common",
+      "libcst.helpers.expression",
+      "libcst.helpers.module",
+      "libcst.helpers.node_fields",
+      "libcst.metadata",
+      "libcst.metadata.accessor_provider",
+      "libcst.metadata.base_provider",
+      "libcst.metadata.expression_context_provider",
+      "libcst.metadata.file_path_provider",
+      "libcst.metadata.full_repo_manager",
+      "libcst.metadata.name_provider",
+      "libcst.metadata.parent_node_provider",
+      "libcst.metadata.position_provider",
+      "libcst.metadata.reentrant_codegen",
+      "libcst.metadata.scope_provider",
+      "libcst.metadata.span_provider",
+      "libcst.metadata.type_inference_provider",
+      "libcst.metadata.wrapper",
+      "libcst.native",
+      "mypy",
+      "mypy.applytype",
+      "mypy.argmap",
+      "mypy.binder",
+      "mypy.bogus_type",
+      "mypy.build",
+      "mypy.checker",
+      "mypy.checker_shared",
+      "mypy.checkexpr",
+      "mypy.checkmember",
+      "mypy.checkpattern",
+      "mypy.checkstrformat",
+      "mypy.config_parser",
+      "mypy.constant_fold",
+      "mypy.constraints",
+      "mypy.copytype",
+      "mypy.defaults",
+      "mypy.erasetype",
+      "mypy.error_formatter",
+      "mypy.errorcodes",
+      "mypy.errors",
+      "mypy.expandtype",
+      "mypy.exprtotype",
+      "mypy.fastparse",
+      "mypy.find_sources",
+      "mypy.fixup",
+      "mypy.freetree",
+      "mypy.fscache",
+      "mypy.graph_utils",
+      "mypy.indirection",
+      "mypy.infer",
+      "mypy.join",
+      "mypy.literals",
+      "mypy.lookup",
+      "mypy.maptype",
+      "mypy.meet",
+      "mypy.message_registry",
+      "mypy.messages",
+      "mypy.metastore",
+      "mypy.mixedtraverser",
+      "mypy.modulefinder",
+      "mypy.moduleinspect",
+      "mypy.mro",
+      "mypy.nodes",
+      "mypy.operators",
+      "mypy.options",
+      "mypy.parse",
+      "mypy.partially_defined",
+      "mypy.patterns",
+      "mypy.plugin",
+      "mypy.plugins",
+      "mypy.plugins.common",
+      "mypy.plugins.dataclasses",
+      "mypy.plugins.default",
+      "mypy.pyinfo",
+      "mypy.reachability",
+      "mypy.renaming",
+      "mypy.scope",
+      "mypy.semanal",
+      "mypy.semanal_classprop",
+      "mypy.semanal_enum",
+      "mypy.semanal_infer",
+      "mypy.semanal_main",
+      "mypy.semanal_namedtuple",
+      "mypy.semanal_newtype",
+      "mypy.semanal_pass1",
+      "mypy.semanal_shared",
+      "mypy.semanal_typeargs",
+      "mypy.semanal_typeddict",
+      "mypy.server",
+      "mypy.server.aststrip",
+      "mypy.server.trigger",
+      "mypy.sharedparse",
+      "mypy.solve",
+      "mypy.state",
+      "mypy.stats",
+      "mypy.strconv",
+      "mypy.stubdoc",
+      "mypy.stubgen",
+      "mypy.stubgenc",
+      "mypy.stubinfo",
+      "mypy.stubutil",
+      "mypy.subtypes",
+      "mypy.traverser",
+      "mypy.treetransform",
+      "mypy.tvar_scope",
+      "mypy.type_visitor",
+      "mypy.typeanal",
+      "mypy.typeops",
+      "mypy.types",
+      "mypy.types_utils",
+      "mypy.typestate",
+      "mypy.typetraverser",
+      "mypy.typevars",
+      "mypy.typevartuples",
+      "mypy.util",
+      "mypy.version",
+      "mypy.visitor",
+      "mypy_extensions",
+      "pathspec",
+      "pathspec._meta",
+      "pathspec.gitignore",
+      "pathspec.pathspec",
+      "pathspec.pattern",
+      "pathspec.patterns",
+      "pathspec.patterns.gitwildmatch",
+      "pathspec.util",
+      "stubgen_houdini_libs",
+      "stubgenlib",
+      "stubgenlib.siggen",
+      "stubgenlib.siggen.advanced",
+      "stubgenlib.siggen.boost",
+      "stubgenlib.siggen.default",
+      "stubgenlib.siggen.docstring",
+      "stubgenlib.siggen.sigfixer",
+      "stubgenlib.utils",
+      "tomllib",
+      "tomllib._parser",
+      "tomllib._re",
+      "tomllib._types",
+      "typing_extensions"
+    ]
+  },
+  "native_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 15.611969306017272,
+    "root": "external-evidence/pdg-regeneration-aee536f213df491aa418ffc4aad20f70",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "c7eadb4e053162db6449a7ba3fed11aed13407f131a45134f2c6577a22931a6c",
+    "log_sha256": "c44086a3deb911450b80f7a817e4482091f0864970a26c1602ed0844d3e43e85",
+    "receipt_sha256": "f39047616af085452730815e2641c8b20c28f3fe244a2ff15da7bb3ab2257ae9"
+  },
+  "native_exercise_ref": {
+    "file": "tests/integration/pdg_regeneration_native.py",
+    "sha256": "5094b514263ad34deaa087e650102e2784609072f928c36dd6f0152cc5186d19"
+  },
+  "raw_report_fingerprints": {
+    "pdg-regeneration-native-run-result-20261206.json": "aa96707585ea73e48017dfe8c9514303edeae730a43e3c492f3a14c44b572966",
+    "pdg-regeneration-launch-review-20261206.json": "d0cb83424b096e45244b5a2661c452a82e2a1c92a1c5ae84c0bc4ed87c6998e2",
+    "pdg-regeneration-launch-inputs-20261206.json": "a64322955a30a192290ea5e5980a2cb47cf55b49f4637d9b3fa0b0485117166a",
+    "pdg-regeneration-constructor-shape-comparison-20261206.json": "77739eeb19fc3f98de544cec4abedc4effd31cdafbf76be39437b537cdd4682d",
+    "run_pdg_regeneration_native.py": "c7eadb4e053162db6449a7ba3fed11aed13407f131a45134f2c6577a22931a6c",
+    "pdg-regeneration-aee536f213df491aa418ffc4aad20f70/native.json": "025c1a1d6b4a7b1f47d5a8e5aa0c315915fee18df02fd4866145b9d5d46f7370",
+    "pdg-regeneration-aee536f213df491aa418ffc4aad20f70/native.log": "c44086a3deb911450b80f7a817e4482091f0864970a26c1602ed0844d3e43e85",
+    "pdg-regeneration-aee536f213df491aa418ffc4aad20f70/receipt.json": "f39047616af085452730815e2641c8b20c28f3fe244a2ff15da7bb3ab2257ae9",
+    "pdg-regeneration-aee536f213df491aa418ffc4aad20f70/raw/_pdg.pyi": "123657a27f4db863b39897d57323bf01868f47ad520b1840248abcf9bf096e92",
+    "pdg-regeneration-aee536f213df491aa418ffc4aad20f70/post-overlay.pyi": "21706f2015d8a1e75816061452ed27a03b4191a87e234f9c13897a7d1963ccb0"
+  },
+  "post_overlay_constructor_candidates": 104,
+  "shipped_comparison": {
+    "all_candidate_classes_present": true,
+    "all_104_shipped_constructors_require_no_constructor_Never": true,
+    "limit": "Shipped annotations are not proof of runtime constructor rejection or safety."
+  },
+  "property_comparison": {
+    "raw": [
+      "Any"
+    ],
+    "post_overlay": [
+      "builtins.object"
+    ],
+    "shipped": [
+      "builtins.object"
+    ]
+  },
+  "next_action": "Review the 104 exact constructor candidates and existing evidence before any constructor probes; preserve raw inspection and continue isolated packaging assessment without replaying it."
+}
