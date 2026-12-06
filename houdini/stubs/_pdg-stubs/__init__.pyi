@@ -3405,7 +3405,7 @@ class EvaluationContext:
         use during expression evaluation
         """
     @staticmethod
-    def setDict(arg0: dict[str, Any]) -> None:
+    def setDict(arg0: dict[str, _T]) -> None:
         """setDict(arg0: dict) -> None
 
         Sets a dictionary of variables to use when evaluating
