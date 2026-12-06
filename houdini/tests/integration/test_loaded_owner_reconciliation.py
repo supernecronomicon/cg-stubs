@@ -260,7 +260,9 @@ class LoadedOwnerReconciliationTest(unittest.TestCase):
                       subprocess.check_output(['git', 'show', item['source_revision'] + ':houdini/' + item['path']], cwd=root))
             self.assertEqual(hashlib.sha256(source).hexdigest(), item['sha256'])
         for relative, digest in evidence['stub_fingerprints'].items():
-            self.assertEqual(hashlib.sha256((root / 'stubs' / relative).read_bytes()).hexdigest(), digest)
+            content = subprocess.check_output(
+                ['git', 'show', evidence['source_revision'] + ':houdini/stubs/' + relative], cwd=root)
+            self.assertEqual(hashlib.sha256(content).hexdigest(), digest)
 
 
 if __name__ == '__main__':

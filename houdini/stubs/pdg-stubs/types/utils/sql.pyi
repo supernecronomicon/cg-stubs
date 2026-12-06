@@ -1,3 +1,5 @@
+from pdg import utils as _pdg_utils
+pdg_utils = _pdg_utils
 import _pdg
 from collections.abc import Iterable, Mapping, Sequence
 from pdg import PyProcessor as PyProcessor

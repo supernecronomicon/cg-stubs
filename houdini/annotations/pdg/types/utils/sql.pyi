@@ -1,3 +1,5 @@
+from pdg import utils as _pdg_utils
+pdg_utils = _pdg_utils
 from collections.abc import Iterable, Mapping, Sequence
 from typing import Any
 

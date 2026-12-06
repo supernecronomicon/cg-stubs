@@ -1,0 +1,36 @@
+from typing import Any, assert_type
+import pdg.types.schedulers.tbdeadline as deadline
+import pdg.types.utils.sql as sql
+
+# These deliberate mismatches must fail: each exported function must have a concrete callable type.
+assert_type(deadline.tbut.appendJobFrameRange, Any)
+assert_type(deadline.tbut.callDeadlineCommand, Any)
+assert_type(deadline.tbut.executeScript, Any)
+assert_type(deadline.tbut.failJob, Any)
+assert_type(deadline.tbut.failJobs, Any)
+assert_type(deadline.tbut.getDeadlineCommand, Any)
+assert_type(deadline.tbut.getDeadlineCommandProc, Any)
+assert_type(deadline.tbut.getJobTaskInfo, Any)
+assert_type(deadline.tbut.printLog, Any)
+assert_type(deadline.tbut.setJobExtraInfoKeyValue, Any)
+assert_type(sql.pdg_utils.addItemFromSerialized, Any)
+assert_type(sql.pdg_utils.common_path_part, Any)
+assert_type(sql.pdg_utils.expand_vars, Any)
+assert_type(sql.pdg_utils.format_results, Any)
+assert_type(sql.pdg_utils.get_result_data_tag, Any)
+assert_type(sql.pdg_utils.get_result_viewer, Any)
+assert_type(sql.pdg_utils.make_glob_pattern, Any)
+assert_type(sql.pdg_utils.natural_sort_key, Any)
+assert_type(sql.pdg_utils.parmAttribName, Any)
+assert_type(sql.pdg_utils.parseDatalayerServerAddr, Any)
+assert_type(sql.pdg_utils.parseEnvDefinition, Any)
+assert_type(sql.pdg_utils.parseEnvironmentFile, Any)
+assert_type(sql.pdg_utils.print_headless, Any)
+assert_type(sql.pdg_utils.read_file, Any)
+assert_type(sql.pdg_utils.setMultiParameter, Any)
+assert_type(sql.pdg_utils.setParmOnItem, Any)
+
+deadline.tbut.getDeadlineCommand(1)
+sql.pdg_utils.natural_sort_key(1)
+deadline.tbut.nonexistent_helper()
+sql.pdg_utils.nonexistent_helper()

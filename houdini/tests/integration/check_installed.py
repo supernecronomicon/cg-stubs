@@ -35,6 +35,8 @@ PROVIDER_FILES['pdg.job.eventdispatch'] = 'pdg-stubs/job/eventdispatch.pyi'
 PROVIDER_FILES['pdgjob.pdgmq'] = 'pdgjob-stubs/pdgmq.pyi'
 PROVIDER_FILES['pdg.types.schedulers.local'] = 'pdg-stubs/types/schedulers/local.pyi'
 PROVIDER_FILES['pdg.types.schedulers.tbdeadline'] = 'pdg-stubs/types/schedulers/tbdeadline.pyi'
+PROVIDER_FILES['pdg.types.schedulers.tbdeadline_utils'] = 'pdg-stubs/types/schedulers/tbdeadline_utils.pyi'
+PROVIDER_FILES['pdg.utils'] = 'pdg-stubs/utils/__init__.pyi'
 
 
 def main():
