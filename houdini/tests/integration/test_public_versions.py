@@ -78,6 +78,43 @@ class PublicVersionsTest(unittest.TestCase):
 
         check_references(report)
 
+    def test_remaining_typing_priority_preserves_zero_inherited_credit(self):
+        root = Path(__file__).resolve().parents[2]
+        audit = json.loads((root / 'tests/integration/remaining-typing-priority-evidence.json').read_text())
+        frozen = json.loads((root / audit['owner_evidence_ref']['file']).read_text())
+        owners = {row['historical_identity']: row for row in frozen['native_metadata']['rows']}
+        rows = audit['rows']
+        self.assertEqual(len(rows), 499)
+        self.assertEqual(len({row['identity'] for row in rows}), 499)
+        self.assertEqual(audit['classification_counts'], dict(Counter(row['classification'] for row in rows)))
+        self.assertEqual(audit['classification_counts'], {
+            'representation_return': 415, 'generated_record_contract': 60,
+            'inherited_allocation_return': 3, 'inherited_asyncio_contract': 19,
+            'inherited_object_lookup': 1, 'callable_variable_index_limit': 1})
+        for row in rows:
+            self.assertEqual(row['actual_owner'], owners[row['identity']].get('defining_class'))
+            self.assertEqual(row['newly_typed'], 0)
+            self.assertNotEqual(row['installed_attribute_type'], '"Any"')
+            if row['classification'] == 'representation_return':
+                self.assertIn('-> builtins.str', row['installed_attribute_type'])
+            if row['classification'] == 'inherited_asyncio_contract':
+                self.assertTrue(row['actual_owner'].startswith('asyncio.events.'))
+            if row['classification'] == 'generated_record_contract':
+                self.assertTrue(row['identity'].startswith('pdg.job.callbackserver.'))
+                self.assertIn(row['identity'].rsplit('.', 1)[-1], ('__new__', '__replace__'))
+        self.assertEqual(audit['installed_inspection']['identities_resolved'], 499)
+        self.assertEqual(audit['installed_inspection']['errors'], 0)
+        for field in ('newly_typed', 'existing_signature_improvements',
+                      'property_annotation_improvements', 'native_usage_delta', 'installed_usage_delta'):
+            self.assertEqual(audit[field], 0)
+        for ref in ('owner_evidence_ref', 'exercise_ref'):
+            self.assertEqual(audit[ref]['sha256'], hashlib.sha256((root / audit[ref]['file']).read_bytes()).hexdigest())
+        # Preserve the inspected cohort after later deliveries change the current map.
+        expressions = [line.removeprefix('reveal_type(').removesuffix(')')
+                       for line in (root / audit['exercise_ref']['file']).read_text().splitlines()
+                       if line.startswith('reveal_type(')]
+        self.assertEqual(expressions, [row['identity'] for row in rows])
+
     def test_only_verified_chop_descriptors_resolve(self):
         names = ('inputsAsData', 'outputsAsData', 'setInputsFromData', 'setOutputsFromData')
         records = [{'id': 'hou.ChopNode.' + name} for name in names]
