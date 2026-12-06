@@ -1,3 +1,4 @@
+from _houqt import QT_AbstractAttributeModel as _QtAbstractAttributeModel, QT_MixerFilterProxyModel as _QtMixerFilterProxyModel
 from collections.abc import MutableMapping, Callable
 from typing import type_check_only
 from collections.abc import Buffer, Callable, Generator, Iterable, Iterator, Mapping, MutableMapping, Sequence
@@ -75913,6 +75914,8 @@ class qt:
 
 
     """
+    AbstractAttributeModel: TypeAlias = _QtAbstractAttributeModel
+    MixerFilterProxyModel: TypeAlias = _QtMixerFilterProxyModel
     TreeView: TypeAlias = _QtTreeView
     mimeType: _QtMimeTypes
     _galleryDataRole: _QtGalleryDataRoles
@@ -76277,8 +76280,6 @@ class qt:
         """Class added by stubgen"""
         def __init__(self, menu: QtWidgets.QMenu) -> None: ...
 
-    class MixerFilterProxyModel(QtCore.QSortFilterProxyModel):
-        """Class added by stubgen"""
 
     class NodeChooserButton(QtWidgets.QToolButton):
         """Class added by stubgen"""

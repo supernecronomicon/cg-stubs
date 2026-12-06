@@ -1,3 +1,4 @@
+from _houqt import QT_AbstractAttributeModel as _QtAbstractAttributeModel, QT_MixerFilterProxyModel as _QtMixerFilterProxyModel
 # Fixes to the hou stub that stubgen_houdini.py generates from SideFX's docs, merged in last
 # (see "The hou overlay" in annotate/README.md).  A plain entry gives the stub's parameters and
 # return their types; a `@replace` entry (or `@replace` `@overload` entries) replaces a
@@ -1867,6 +1868,8 @@ class ParameterEditor:
 # them).  qt.ViewerOverlay's private members are the helpers its subclasses (statehud,
 # viewerhandle) call.
 class qt:
+    AbstractAttributeModel: TypeAlias = _QtAbstractAttributeModel
+    MixerFilterProxyModel: TypeAlias = _QtMixerFilterProxyModel
     @type_check_only
     @staticmethod
     def toQColor(hom_color: Color, alpha: float = ...) -> QtGui.QColor: ...
@@ -2173,9 +2176,6 @@ class qt:
         """Class added by stubgen"""
         def __init__(self, menu: QtWidgets.QMenu) -> None: ...
 
-    @type_check_only
-    class MixerFilterProxyModel(QtCore.QSortFilterProxyModel):
-        """Class added by stubgen"""
 
     @type_check_only
     class NodeChooserButton(QtWidgets.QToolButton):
