@@ -7827,8 +7827,8 @@ class WorkItemHolder(DependencyHolder):
         cookType: workItemCookType | None = ...,
         isPartialCook: bool | None = ...,
         isDynamicBatch: bool | None = ...,
-        *args: Any,
-        **kwargs: Any,
+        *args: object,
+        **kwargs: object,
     ) -> WorkItem: ...
 
 class WorkItemList:

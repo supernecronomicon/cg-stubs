@@ -841,8 +841,8 @@ class WorkItemHolder:
         cookType: workItemCookType | None = ...,
         isPartialCook: bool | None = ...,
         isDynamicBatch: bool | None = ...,
-        *args: Any,
-        **kwargs: Any,
+        *args: object,
+        **kwargs: object,
     ) -> WorkItem: ...
     def addWorkItemArrayFromDict(
         self, dict, parent: WorkItem | None, strategy, preserve_type, preserve_index, add_attributes
