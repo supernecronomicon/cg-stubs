@@ -1,3 +1,4 @@
+from pdg import CookError as CookError, ServiceError as ServiceError, attribFlag as attribFlag, scheduleResult as scheduleResult, serviceState as serviceState, tickResult as tickResult
 from pdgutils import mqGetError as mqGetError
 from pdgutils import PDGNetLogLevel as PDGNetLogLevel
 from pdgutils import mqSetLogLevel as mqSetLogLevel
