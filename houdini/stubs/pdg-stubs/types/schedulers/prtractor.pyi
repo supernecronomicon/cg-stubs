@@ -61,7 +61,7 @@ class TaskSpooler:
                 spool_tractor_task.
         scheduler: TractorScheduler instance
         """
-    def spool_task(self, task: author.Task, rpcserverproxy: xmlrpc.client.ServerProxy | None = None) -> Any:
+    def spool_task(self, task: author.Task, rpcserverproxy: xmlrpc.client.ServerProxy | None = None) -> object:
         """
         Spools the given task, which may be asynchronous.
         task: author.Task

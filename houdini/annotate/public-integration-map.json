@@ -85,8 +85,16 @@
     "rows_with_linked_native_evidence": 80,
     "rows_with_linked_installed_static_evidence": 86,
     "validation_denominator": "unknown; target runtime not enumerated",
-    "newly_typed": 42,
-    "full_usage_completion": null
+    "newly_typed": 46,
+    "full_usage_completion": null,
+    "newly_typed_scope": "Cumulative unique canonical public function/method owners across historical matched and new-target cohorts; inherited signatures excluded",
+    "newly_typed_historical_owners": 42,
+    "newly_typed_new_target_owners": 4,
+    "new_target_annotation_counts": {
+      "annotated_by_existing_check": 593
+    },
+    "new_target_with_linked_installed_static_evidence": 4,
+    "new_target_with_linked_native_evidence": 0
   },
   "historical": {
     "annotated": 9588,
@@ -3122,9 +3130,19 @@
         "file": "stubs/hou-stubs/__init__.pyi",
         "line": 76387,
         "correction_owner": "annotations/hou.pyi",
-        "annotation_status": "needs_annotation"
+        "annotation_status": "annotated_by_existing_check"
       },
-      "status": "not matched to the historical register; runtime presence not checked"
+      "status": "Source/generation/actual installed annotation gates passed; native Qt/Tractor prerequisite unmet. Not in historical register.",
+      "annotation_evidence_ref": {
+        "file": "tests/integration/qt-context-evidence.json",
+        "sha256": "88bc7ff93554a1446ff8ee569b0dcdc0a6907bfcede12afdbabedcb09f5b765f"
+      },
+      "target_static_evidence_ref": {
+        "file": "tests/integration/new-target-installed-evidence.json",
+        "sha256": "238aecb4af4b6b4ebd3de832946316a39a7a2c84e0e78af808d0d8f25ff8ae9e",
+        "version": "22.0.508",
+        "section": "installed_static"
+      }
     },
     {
       "identity": "hou.qt.XMLMenuParser.handleKeyPress",
@@ -3132,9 +3150,19 @@
         "file": "stubs/hou-stubs/__init__.pyi",
         "line": 76390,
         "correction_owner": "annotations/hou.pyi",
-        "annotation_status": "needs_annotation"
+        "annotation_status": "annotated_by_existing_check"
       },
-      "status": "not matched to the historical register; runtime presence not checked"
+      "status": "Source/generation/actual installed annotation gates passed; native Qt/Tractor prerequisite unmet. Not in historical register.",
+      "annotation_evidence_ref": {
+        "file": "tests/integration/qt-context-evidence.json",
+        "sha256": "88bc7ff93554a1446ff8ee569b0dcdc0a6907bfcede12afdbabedcb09f5b765f"
+      },
+      "target_static_evidence_ref": {
+        "file": "tests/integration/new-target-installed-evidence.json",
+        "sha256": "238aecb4af4b6b4ebd3de832946316a39a7a2c84e0e78af808d0d8f25ff8ae9e",
+        "version": "22.0.508",
+        "section": "installed_static"
+      }
     },
     {
       "identity": "hou.qt.XMLMenuParser.hotkeyContext",
@@ -3212,9 +3240,19 @@
         "file": "stubs/hou-stubs/__init__.pyi",
         "line": 76028,
         "correction_owner": "annotations/hou.pyi",
-        "annotation_status": "needs_annotation"
+        "annotation_status": "annotated_by_existing_check"
       },
-      "status": "not matched to the historical register; runtime presence not checked"
+      "status": "Source/generation/actual installed annotation gates passed; native Qt/Tractor prerequisite unmet. Not in historical register.",
+      "annotation_evidence_ref": {
+        "file": "tests/integration/qt-context-evidence.json",
+        "sha256": "88bc7ff93554a1446ff8ee569b0dcdc0a6907bfcede12afdbabedcb09f5b765f"
+      },
+      "target_static_evidence_ref": {
+        "file": "tests/integration/new-target-installed-evidence.json",
+        "sha256": "238aecb4af4b6b4ebd3de832946316a39a7a2c84e0e78af808d0d8f25ff8ae9e",
+        "version": "22.0.508",
+        "section": "installed_static"
+      }
     },
     {
       "identity": "hou.qt.createComboBox",
@@ -5552,9 +5590,19 @@
         "file": "stubs/pdg-stubs/types/schedulers/prtractor.pyi",
         "line": 64,
         "correction_owner": "annotations/pdg/types/schedulers/prtractor.pyi",
-        "annotation_status": "needs_annotation"
+        "annotation_status": "annotated_by_existing_check"
       },
-      "status": "not matched to the historical register; runtime presence not checked"
+      "status": "Source/generation/actual installed annotation gates passed; native Qt/Tractor prerequisite unmet. Not in historical register.",
+      "annotation_evidence_ref": {
+        "file": "tests/integration/tractor-result-evidence.json",
+        "sha256": "a2128e2dee8eaf71f23dc5e9f070e4606e18dc48b9aeb38e096e72d5f29e21c6"
+      },
+      "target_static_evidence_ref": {
+        "file": "tests/integration/new-target-installed-evidence.json",
+        "sha256": "238aecb4af4b6b4ebd3de832946316a39a7a2c84e0e78af808d0d8f25ff8ae9e",
+        "version": "22.0.508",
+        "section": "installed_static"
+      }
     },
     {
       "identity": "pdg.types.schedulers.prtractor.TractorScheduler.__init__",
@@ -6619,6 +6667,35 @@
         "hou.NetworkEditor.pushEventContext"
       ],
       "declaration_change": "Actual installed context annotation proof; zero duplicate credit and no native UI proof."
+    },
+    {
+      "file": "tests/integration/qt-context-evidence.json",
+      "sha256": "88bc7ff93554a1446ff8ee569b0dcdc0a6907bfcede12afdbabedcb09f5b765f",
+      "identities": [
+        "hou.qt.XMLMenuParser.generateMenu",
+        "hou.qt.XMLMenuParser.handleKeyPress",
+        "hou.qt.createCheckBox"
+      ],
+      "declaration_change": "Mutable XML context and callback values are object; caller overrides invalidate fixed label/id schema. Checkbox property values are opaque object; preserve overloads, no new rejection claim. New-target cohort; no native or installed row credit."
+    },
+    {
+      "file": "tests/integration/tractor-result-evidence.json",
+      "sha256": "a2128e2dee8eaf71f23dc5e9f070e4606e18dc48b9aeb38e096e72d5f29e21c6",
+      "identities": [
+        "pdg.types.schedulers.prtractor.TaskSpooler.spool_task"
+      ],
+      "declaration_change": "Configurable Tractor spool delegate/RPC result is opaque object; caller must narrow. Task/proxy inputs inherited, no new input compatibility proof. New-target cohort; no native or installed row credit."
+    },
+    {
+      "file": "tests/integration/new-target-installed-evidence.json",
+      "sha256": "238aecb4af4b6b4ebd3de832946316a39a7a2c84e0e78af808d0d8f25ff8ae9e",
+      "identities": [
+        "hou.qt.XMLMenuParser.generateMenu",
+        "hou.qt.XMLMenuParser.handleKeyPress",
+        "hou.qt.createCheckBox",
+        "pdg.types.schedulers.prtractor.TaskSpooler.spool_task"
+      ],
+      "declaration_change": "Actual installed new-target annotation proof; zero duplicate typing/native/historical-row credit."
     }
   ],
   "mapping_updates": [
