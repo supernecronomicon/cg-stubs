@@ -1,0 +1,184 @@
+"""Read PDG source declarations without importing or executing SDK modules."""
+import ast
+from collections import Counter
+import hashlib
+from pathlib import Path
+import sys
+
+HOUDINI = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(HOUDINI))
+sys.path.insert(0, str(HOUDINI / 'annotate'))
+from annotation_overlays import source_files
+from compare_public_versions import declaration_index, public, resolve
+
+
+class CensusLimit(Exception):
+    """Stop bounded parsing while retaining already collected records."""
+
+
+def module_name(relative):
+    parts = list(Path(relative).with_suffix('').parts)
+    if parts[-1] == '__init__':
+        parts.pop()
+    return '.'.join(parts)
+
+
+def source_bindings(text, module, *, package=False, max_nodes=200000):
+    """Potential lexical bindings, not an import or runtime availability claim."""
+    tree = ast.parse(text)
+    if sum(1 for _ in ast.walk(tree)) > max_nodes:
+        raise CensusLimit('AST node cap reached')
+    records = {}
+
+    def dotted_name(value):
+        if isinstance(value, ast.Name):
+            return value.id
+        if isinstance(value, ast.Attribute):
+            parent = dotted_name(value.value)
+            return parent + '.' + value.attr if parent else None
+        return None
+
+    def add(name, kind, node, scope, conditions, **extra):
+        identity = module + '.' + scope + name
+        key = (identity, kind)
+        row = records.setdefault(key, {'identity': identity, 'kind': kind,
+                                       'public': public(identity), 'locations': []})
+        row['locations'].append({'line': node.lineno, 'conditional_containers': conditions,
+                                 **extra})
+
+    def walk(body, scope='', conditions=()):
+        for node in body:
+            if isinstance(node, ast.ClassDef):
+                add(node.name, 'class', node, scope, list(conditions))
+                walk(node.body, scope + node.name + '.', conditions)
+            elif isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef)):
+                decorators = [ast.unparse(item) for item in node.decorator_list]
+                is_property = any(item == 'property' or item.endswith(('.setter', '.getter', '.deleter'))
+                                  for item in decorators)
+                add(node.name, 'property' if is_property else 'function', node, scope,
+                    list(conditions), overload=any(item.endswith('overload') for item in decorators),
+                    asynchronous=isinstance(node, ast.AsyncFunctionDef))
+                # Function bodies contain local closures, not module/class API members.
+            elif isinstance(node, ast.Import):
+                for item in node.names:
+                    name = item.asname or item.name.split('.')[0]
+                    add(name, 'import', node, scope, list(conditions),
+                        origin=item.name if item.asname else item.name.split('.')[0],
+                        imported_module=item.name, explicit_alias=item.asname is not None)
+            elif isinstance(node, ast.ImportFrom):
+                parent = module.split('.') if package else module.split('.')[:-1]
+                if node.level:
+                    parent = parent[:len(parent) - node.level + 1]
+                    origin = '.'.join(parent + ([node.module] if node.module else []))
+                else:
+                    origin = node.module or ''
+                for item in node.names:
+                    add(item.asname or item.name, 'star_import' if item.name == '*' else 'import',
+                        node, scope, list(conditions), origin=origin + '.' + item.name,
+                        explicit_alias=item.asname is not None)
+            elif isinstance(node, (ast.Assign, ast.AnnAssign)):
+                targets = node.targets if isinstance(node, ast.Assign) else [node.target]
+                for target in targets:
+                    if isinstance(target, ast.Name):
+                        origin = dotted_name(node.value)
+                        simple = origin is not None
+                        add(target.id, 'assignment_alias' if simple else 'dynamic_or_value_assignment',
+                            node, scope, list(conditions),
+                            origin=origin)
+            elif isinstance(node, (ast.If, ast.For, ast.AsyncFor, ast.While)):
+                tag = conditions + (type(node).__name__ + ':' + str(node.lineno),)
+                walk(node.body, scope, tag + ('body',))
+                walk(node.orelse, scope, tag + ('else',))
+            elif isinstance(node, (ast.Try, ast.TryStar)):
+                tag = conditions + (type(node).__name__ + ':' + str(node.lineno),)
+                branches = [('body', node.body), ('else', node.orelse), ('finally', node.finalbody)]
+                branches += [('handler:' + str(item.lineno), item.body) for item in node.handlers]
+                for label, branch in branches:
+                    walk(branch, scope, tag + (label,))
+            elif isinstance(node, (ast.With, ast.AsyncWith)):
+                walk(node.body, scope, conditions + (type(node).__name__ + ':' + str(node.lineno),))
+            elif isinstance(node, ast.Match):
+                for case in node.cases:
+                    walk(case.body, scope, conditions + ('Match:' + str(node.lineno),))
+    walk(tree.body)
+    return sorted(records.values(), key=lambda row: (row['identity'], row['kind']))
+
+
+def census(libs, stubs, loaded_modules, *, max_files=512, max_file_bytes=2 * 1024 * 1024,
+           max_total_bytes=40 * 1024 * 1024):
+    """Use the generator's logical paths and precedence, including extra roots."""
+    declarations, aliases, stars, fingerprints = declaration_index(stubs)
+    result = {'complete': False, 'source_modules': [], 'bindings': [], 'parse_failures': [],
+              'implicit_package_candidates': [], 'stub_fingerprints': fingerprints,
+              'newly_typed': 0, 'native_usage_delta': 0, 'installed_usage_delta': 0,
+              'full_public_denominator_known': False}
+    modules = set()
+    total_bytes = 0
+    package_candidates = set()
+    try:
+        selected = [(relative, path) for relative, path in source_files(libs)
+                    if relative.startswith('pdg/') and path.suffix == '.py']
+        if len(selected) > max_files:
+            raise CensusLimit('PDG source file cap reached')
+        for relative, path in selected:
+            module = module_name(relative)
+            if module in modules:
+                raise CensusLimit('duplicate logical module')
+            modules.add(module)
+            content = path.read_bytes()
+            total_bytes += len(content)
+            if total_bytes > max_total_bytes:
+                raise CensusLimit('PDG total source byte cap reached')
+            if len(content) > max_file_bytes:
+                raise CensusLimit('PDG source byte cap reached')
+            record = {'module': module, 'logical_path': relative,
+                      'source_sha256': hashlib.sha256(content).hexdigest(),
+                      'bytes': len(content), 'public_module_path': public(module),
+                      'present_in_loaded_inventory': module in loaded_modules}
+            result['source_modules'].append(record)
+            for index in range(1, len(module.split('.'))):
+                package_candidates.add('.'.join(module.split('.')[:index]))
+            try:
+                rows = source_bindings(content.decode('utf-8'), module,
+                                       package=Path(relative).name == '__init__.py')
+            except (SyntaxError, UnicodeError, RecursionError) as error:
+                result['parse_failures'].append({'module': module, 'error_type': type(error).__name__})
+                continue
+            for row in rows:
+                row['logical_path'] = relative
+                if row['kind'] == 'function' and row['public']:
+                    target = resolve(row['identity'], declarations, aliases, stars)
+                    owner = declarations.get(target)
+                    row.update(target_identity=target, declaration_owner=owner,
+                               status=owner['annotation_status'] if owner else 'unresolved_index')
+                result['bindings'].append(row)
+        result['implicit_package_candidates'] = sorted(package_candidates - modules)
+        result['complete'] = not result['parse_failures']
+    except CensusLimit as error:
+        result['limit'] = str(error)
+    # Import origins can expose omitted function routes in modules not yet loaded.
+    # An index match still does not prove a strict checker exports that spelling.
+    result['imported_function_routes'] = []
+    for row in result['bindings']:
+        if row['kind'] != 'import' or not row['public']:
+            continue
+        for location in row['locations']:
+            origin = resolve(location['origin'], declarations, aliases, stars)
+            if origin not in declarations:
+                continue
+            target = resolve(row['identity'], declarations, aliases, stars)
+            result['imported_function_routes'].append({
+                'identity': row['identity'], 'origin': location['origin'],
+                'origin_owner': origin, 'target_identity': target,
+                'target_found': target in declarations,
+                'origin_annotation_status': declarations[origin]['annotation_status'],
+                'logical_path': row['logical_path'], 'location': location})
+    result['source_file_count'] = len(result['source_modules'])
+    result['source_modules_not_in_loaded_inventory'] = sorted(
+        row['module'] for row in result['source_modules'] if not row['present_in_loaded_inventory'])
+    public_functions = [row for row in result['bindings'] if row['public'] and row['kind'] == 'function']
+    result['public_function_candidates'] = len(public_functions)
+    result['candidate_status_counts'] = dict(Counter(row['status'] for row in public_functions))
+    result['public_property_candidates'] = sum(row['public'] and row['kind'] == 'property'
+                                                for row in result['bindings'])
+    return result
