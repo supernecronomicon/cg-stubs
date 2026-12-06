@@ -25549,7 +25549,7 @@ class Camera:
 
 
         """
-    def cropMin(self) -> Tuple[float, ...]:
+    def cropMin(self) -> tuple[float, float]:
         """
 
         cropMin(self) -> tuple of float
@@ -25558,7 +25558,7 @@ class Camera:
 
 
         """
-    def cropMax(self) -> Tuple[float, ...]:
+    def cropMax(self) -> tuple[float, float]:
         """
 
         cropMax(self) -> tuple of float
@@ -25567,7 +25567,7 @@ class Camera:
 
 
         """
-    def windowMin(self) -> Tuple[float, ...]:
+    def windowMin(self) -> tuple[float, float]:
         """
 
         windowMin(self) -> tuple of float
@@ -25576,7 +25576,7 @@ class Camera:
 
 
         """
-    def windowMax(self) -> Tuple[float, ...]:
+    def windowMax(self) -> tuple[float, float]:
         """
 
         windowMax(self) -> tuple of float
@@ -25585,7 +25585,7 @@ class Camera:
 
 
         """
-    def clippingPlanes(self) -> Tuple[float, ...]:
+    def clippingPlanes(self) -> tuple[float, float]:
         """
 
         clippingPlanes(self) -> tuple of float
@@ -25612,7 +25612,7 @@ class Camera:
 
 
         """
-    def shutter(self) -> Tuple[float, ...]:
+    def shutter(self) -> tuple[float, float]:
         """
 
         shutter(self) -> tuple of float
@@ -27309,7 +27309,7 @@ class CameraPrim(Prim):
 
 
         """
-    def cropMin(self) -> Tuple[float, ...]:
+    def cropMin(self) -> tuple[float, float]:
         """
 
         cropMin(self) -> tuple of float
@@ -27318,7 +27318,7 @@ class CameraPrim(Prim):
 
 
         """
-    def cropMax(self) -> Tuple[float, ...]:
+    def cropMax(self) -> tuple[float, float]:
         """
 
         cropMax(self) -> tuple of float
@@ -27327,7 +27327,7 @@ class CameraPrim(Prim):
 
 
         """
-    def windowMin(self) -> Tuple[float, ...]:
+    def windowMin(self) -> tuple[float, float]:
         """
 
         windowMin(self) -> tuple of float
@@ -27336,7 +27336,7 @@ class CameraPrim(Prim):
 
 
         """
-    def windowMax(self) -> Tuple[float, ...]:
+    def windowMax(self) -> tuple[float, float]:
         """
 
         windowMax(self) -> tuple of float
@@ -27345,7 +27345,7 @@ class CameraPrim(Prim):
 
 
         """
-    def clippingPlanes(self) -> Tuple[float, ...]:
+    def clippingPlanes(self) -> tuple[float, float]:
         """
 
         clippingPlanes(self) -> tuple of float
@@ -27372,7 +27372,7 @@ class CameraPrim(Prim):
 
 
         """
-    def shutter(self) -> Tuple[float, ...]:
+    def shutter(self) -> tuple[float, float]:
         """
 
         shutter(self) -> tuple of float
