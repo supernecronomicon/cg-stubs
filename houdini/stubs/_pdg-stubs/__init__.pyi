@@ -1,3 +1,4 @@
+import typing
 import builtins
 from collections.abc import Callable, Iterable, Iterator, Mapping, Sequence
 from types import ModuleType
@@ -154,43 +155,50 @@ import typing
 from typing import Any, Callable, ClassVar, Iterable, Iterator, overload
 
 class ActiveItemBlock:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def __enter__(self) -> WorkItem:
         """__enter__(self: _pdg.ActiveItemBlock) -> PDG_WorkItem"""
     def __exit__(self, type: type[BaseException] | None, value: BaseException | None, traceback: types.TracebackType | None) -> bool:
         """__exit__(self: _pdg.ActiveItemBlock, arg0: object, arg1: object, arg2: object) -> bool"""
 
 class AddDependencyResult(Command):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def result(self) -> Dependency: ...
 
 class AddNodeResult(Command):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def result(self) -> Node: ...
 
 class AddParameterResult(Command):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def result(self) -> Port: ...
 
 class AddSchedulerResult(Command):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def result(self) -> Scheduler: ...
 
 class AttribError(Exception): ...
 
 class AttributeConfig:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def attributeOrigins(self) -> dict[str, int]: ...
     @property
     def defaultOrigin(self) -> int: ...
 
 class AttributeDictionary(AttributeDictionaryBase):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def clear(self) -> None:
         """clear(self: _pdg.AttributeDictionary) -> None
 
@@ -304,7 +312,8 @@ class AttributeDictionary(AttributeDictionaryBase):
     def values(self) -> list[Dictionary]: ...
 
 class AttributeDictionaryBase:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def asFile(self, index: int = ..., tag: str = ..., hash: int = ..., own: bool = ...) -> File:
         """asFile(self: _pdg.AttributeDictionaryBase, index: int = 0, tag: str = '', hash: int = 0, own: bool = False) -> PDG_File
 
@@ -428,7 +437,8 @@ class AttributeDictionaryBase:
     def type(self) -> attribType: ...
 
 class AttributeFile(AttributeFileBase):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def clear(self) -> None:
         """clear(self: _pdg.AttributeFile) -> None
 
@@ -485,7 +495,8 @@ class AttributeFile(AttributeFileBase):
     def values(self) -> list[File]: ...
 
 class AttributeFileBase:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def asFile(self, index: int = ..., tag: str = ..., hash: int = ..., own: bool = ...) -> File:
         """asFile(self: _pdg.AttributeFileBase, index: int = 0, tag: str = '', hash: int = 0, own: bool = False) -> PDG_File
 
@@ -609,7 +620,8 @@ class AttributeFileBase:
     def type(self) -> attribType: ...
 
 class AttributeFloat(AttributeFloatBase):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def clear(self) -> None:
         """clear(self: _pdg.AttributeFloat) -> None
 
@@ -656,7 +668,8 @@ class AttributeFloat(AttributeFloatBase):
     def values(self) -> list[float]: ...
 
 class AttributeFloatBase:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def asFile(self, index: int = ..., tag: str = ..., hash: int = ..., own: bool = ...) -> File:
         """asFile(self: _pdg.AttributeFloatBase, index: int = 0, tag: str = '', hash: int = 0, own: bool = False) -> PDG_File
 
@@ -781,12 +794,14 @@ class AttributeFloatBase:
 
 class AttributeGeometry(AttributeGeometryBase):
     geometry: hou.Geometry
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def description(self) -> str: ...
 
 class AttributeGeometryBase:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def asFile(self, index: int = ..., tag: str = ..., hash: int = ..., own: bool = ...) -> File:
         """asFile(self: _pdg.AttributeGeometryBase, index: int = 0, tag: str = '', hash: int = 0, own: bool = False) -> PDG_File
 
@@ -915,7 +930,8 @@ class AttributeInfo:
     Version: ClassVar[int] = ...
     inputFiles: ClassVar[str] = ...
     outputFiles: ClassVar[str] = ...
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def inputAttribs(self) -> AttributeConfig: ...
     @property
@@ -924,7 +940,8 @@ class AttributeInfo:
     def upstreamAttribs(self) -> AttributeConfig: ...
 
 class AttributeInt(AttributeIntBase):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def asWorkItems(self, graph: Graph, include_none: bool = ...) -> list[WorkItem | None]:
         """asWorkItems(self: _pdg.AttributeInt, graph: PDG_Graph, include_none: bool = False) -> list
 
@@ -976,7 +993,8 @@ class AttributeInt(AttributeIntBase):
     def values(self) -> list[int]: ...
 
 class AttributeIntBase:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def asFile(self, index: int = ..., tag: str = ..., hash: int = ..., own: bool = ...) -> File:
         """asFile(self: _pdg.AttributeIntBase, index: int = 0, tag: str = '', hash: int = 0, own: bool = False) -> PDG_File
 
@@ -1100,7 +1118,8 @@ class AttributeIntBase:
     def type(self) -> attribType: ...
 
 class AttributeOwner:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def addAttrib(self, name: str, type: _pdg.attribType, overwrite: attribOverwrite = ..., error_level: attribErrorLevel = ...) -> _Attribute:
         """addAttrib(self: _pdg.AttributeOwner, name: str, type: _pdg.attribType, overwrite: _pdg.attribOverwrite = <attribOverwrite.Match: 1>, error_level: _pdg.attribErrorLevel = <attribErrorLevel.Error: 2>) -> object
 
@@ -1582,7 +1601,8 @@ class AttributePattern(BasePattern):
 
 class AttributePyObject(AttributePyObjectBase):
     object: builtins.object
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def queryF(self, arg0: str, arg1: int) -> float:
         """queryF(self: _pdg.AttributePyObject, arg0: str, arg1: int) -> float
 
@@ -1625,7 +1645,8 @@ class AttributePyObject(AttributePyObjectBase):
     def values(self) -> builtins.object: ...
 
 class AttributePyObjectBase:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def asFile(self, index: int = ..., tag: str = ..., hash: int = ..., own: bool = ...) -> File:
         """asFile(self: _pdg.AttributePyObjectBase, index: int = 0, tag: str = '', hash: int = 0, own: bool = False) -> PDG_File
 
@@ -1749,7 +1770,8 @@ class AttributePyObjectBase:
     def type(self) -> attribType: ...
 
 class AttributeSplit:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @staticmethod
     def batchByFrame(arg0: Sequence[WorkItem] | ConstWorkItemList | WorkItemList) -> tuple[list[list[WorkItem]], list[WorkItem]]:
         """batchByFrame(arg0: UT_Array[PDG_WorkItem]) -> object
@@ -1782,7 +1804,8 @@ class AttributeSplit:
         """
 
 class AttributeString(AttributeStringBase):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def clear(self) -> None:
         """clear(self: _pdg.AttributeString) -> None
 
@@ -1829,7 +1852,8 @@ class AttributeString(AttributeStringBase):
     def values(self) -> list[str]: ...
 
 class AttributeStringBase:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def asFile(self, index: int = ..., tag: str = ..., hash: int = ..., own: bool = ...) -> File:
         """asFile(self: _pdg.AttributeStringBase, index: int = 0, tag: str = '', hash: int = 0, own: bool = False) -> PDG_File
 
@@ -1953,13 +1977,15 @@ class AttributeStringBase:
     def type(self) -> attribType: ...
 
 class AttributeUtils:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @staticmethod
     def ignoreWarnings() -> IgnoreAttributeWarningsBlock:
         """ignoreWarnings() -> _pdg.IgnoreAttributeWarningsBlock"""
 
 class BasePattern:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def errors(self) -> str: ...
     @property
@@ -1968,7 +1994,8 @@ class BasePattern:
     def pattern(self) -> str: ...
 
 class BaseType:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def instanceCount(self) -> int: ...
     @property
@@ -1983,12 +2010,14 @@ class BaseType:
     def typeName(self) -> str: ...
 
 class BaseTypeRegistry:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
 
 class BatchWorkItem(WorkItem):
     activationCount: int
     activationMode: batchActivation
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def appendSubItem(self) -> WorkItem:
         """appendSubItem(self: _pdg.BatchWorkItem) -> _pdg.WorkItem
 
@@ -2015,22 +2044,26 @@ class BatchWorkItem(WorkItem):
     def offset(self) -> int: ...
 
 class Command:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def description(self) -> str: ...
     @property
     def done(self) -> bool: ...
 
 class CommandChunk(Command):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
 
 class ConnectResult(Command):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def result(self) -> tuple[Port, Port]: ...
 
 class ConstWorkItemList:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def append(self, arg0: WorkItem) -> None:
         """append(self: _pdg.ConstWorkItemList, arg0: PDG_WorkItem) -> None"""
     def count(self, arg0: WorkItem) -> int:
@@ -2158,22 +2191,26 @@ class CookOptions(EvaluationOptions):
         """
 
 class DeferredTask:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
 
 class DeleteResult(Command):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def result(self) -> bool: ...
 
 class Dependency(TypeInstance):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def key(self) -> str: ...
     @property
     def nodes(self) -> list[Node | PyNode]: ...
 
 class DependencyHolder:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def addDependency(self, arg0: WorkItem, arg1: WorkItem) -> None:
         """addDependency(self: _pdg.DependencyHolder, arg0: PDG_WorkItem, arg1: PDG_WorkItem) -> None
 
@@ -2181,7 +2218,8 @@ class DependencyHolder:
         """
 
 class DependencyType(BaseType):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
 
 class Dictionary:
     @typing.overload
@@ -3360,12 +3398,14 @@ class Dictionary:
         """
 
 class DisconnectResult(Command):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def result(self) -> bool: ...
 
 class EvaluationContext:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @staticmethod
     def builtinFunctions() -> list[str]:
         """builtinFunctions() -> list
@@ -3453,10 +3493,12 @@ class EvaluationOptions:
     autoRecook: bool
     autoRecookInterval: int
     blocking: bool
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
 
 class Event:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def context(self) -> GraphContext: ...
     @property
@@ -3477,7 +3519,8 @@ class Event:
     def workItemIds(self) -> list[int]: ...
 
 class EventEmitter:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @overload
     def addEventHandler(self, handler: _EventCallback, pass_handler: bool = ...) -> PyEventHandler:
         """addEventHandler(*args, **kwargs)
@@ -3575,7 +3618,8 @@ class EventEmitter:
     def supportedEventTypes(self) -> list[EventType]: ...
 
 class EventHandler:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def removeFromAllEmitters(self) -> None:
         """removeFromAllEmitters(self: _pdg.EventHandler) -> None
 
@@ -3666,7 +3710,8 @@ class EventType:
 class ExpressionError(Exception): ...
 
 class FeedbackBegin(Processor):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def isFeedbackAttribs(self) -> bool:
         """isFeedbackAttribs(self: _pdg.FeedbackBegin) -> bool
 
@@ -3892,7 +3937,8 @@ class File:
     def type(self) -> fileType: ...
 
 class FileDependency(Dependency):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
 
 class Filter:
     @overload
@@ -4005,7 +4051,8 @@ class FilterPattern(BasePattern):
         """
 
 class FrameUtils:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @staticmethod
     def batchByFrame(arg0: Sequence[WorkItem] | ConstWorkItemList | WorkItemList) -> tuple[list[list[WorkItem]], list[WorkItem]]:
         """batchByFrame(arg0: UT_Array[PDG_WorkItem]) -> object
@@ -4031,7 +4078,8 @@ class FrameUtils:
         """
 
 class Graph(AttributeOwner):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def bindGlobalAttribute(self, arg0: str, arg1: WorkItem) -> None:
         """bindGlobalAttribute(self: _pdg.Graph, arg0: str, arg1: PDG_WorkItem) -> None
 
@@ -4763,21 +4811,24 @@ class GraphContext(EventEmitter):
     def setValues(self, name: str, values: Mapping[str, _ParmValue] | None, **kwargs: _ParmValue) -> None: ...
 
 class IgnoreAttributeWarningsBlock:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def __enter__(self) -> None:
         """__enter__(self: _pdg.IgnoreAttributeWarningsBlock) -> None"""
     def __exit__(self, type: type[BaseException] | None, value: BaseException | None, traceback: types.TracebackType | None) -> bool:
         """__exit__(self: _pdg.IgnoreAttributeWarningsBlock, arg0: object, arg1: object, arg2: object) -> bool"""
 
 class InjectBlock:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def __enter__(self) -> WorkItemHolder:
         """__enter__(self: _pdg.InjectBlock) -> PDG_WorkItemHolder"""
     def __exit__(self, type: type[BaseException] | None, value: BaseException | None, traceback: types.TracebackType | None) -> bool:
         """__exit__(self: _pdg.InjectBlock, arg0: object, arg1: object, arg2: object) -> bool"""
 
 class JobScriptInfo:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def command(self) -> str: ...
     @property
@@ -4798,26 +4849,30 @@ class JobScriptInfo:
     def serviceTypeNames(self) -> list[str]: ...
 
 class LockAttributesBlock:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def __enter__(self) -> AttributeOwner:
         """__enter__(self: _pdg.LockAttributesBlock) -> PDG_AttributeOwner"""
     def __exit__(self, type: type[BaseException] | None, value: BaseException | None, traceback: types.TracebackType | None) -> bool:
         """__exit__(self: _pdg.LockAttributesBlock, arg0: object, arg1: object, arg2: object) -> bool"""
 
 class Mapper(Node):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
 
 class MemoryInfo:
     attributeMemory: int
     graphMemory: int
     nodeMemory: int
     workItemMemory: int
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def totalMemory(self) -> int: ...
 
 class Node(NodeInterface, EventEmitter):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def appendDirty(self, arg0: WorkItemDirty) -> None:
         """appendDirty(self: _pdg.Node, arg0: PDG_WorkItemDirty) -> None
 
@@ -4924,8 +4979,6 @@ class Node(NodeInterface, EventEmitter):
     def type(self) -> NodeCallbackType: ...
     @property
     def workItems(self) -> WorkItemList: ...
-    # The methods pdg/node.py adds. connect and disconnect take port names: they pass the ports
-    # through str(), which for a Port gives `node.port`, not a name the node has.
     def addDependency(self, type_name: str, dep_key: str) -> Dependency: ...
     def addFileDependency(self, file_name: str) -> Dependency: ...
     def addParameter(self, name: str, label: str, tag: str | Sequence[str], param_type: dataType, size: int = ...) -> Port: ...
@@ -4942,7 +4995,8 @@ class Node(NodeInterface, EventEmitter):
     def __setitem__(self, key: str, value: Port | _ParmValue) -> None: ...
 
 class NodeCallbackType(BaseType):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def isStaticGenerator(self) -> bool: ...
     @property
@@ -4950,7 +5004,8 @@ class NodeCallbackType(BaseType):
 
 class NodeInterface:
     topNode: ClassVar[Callable[[NodeInterface], hou.TopNode | None]] = ...
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def default(self, arg0: str) -> _PortValue | None:
         """default(self: _pdg.NodeInterface, arg0: str) -> object
 
@@ -5164,7 +5219,8 @@ class NodeOptions:
     stateFilter: list[workItemState]
     usesDynamicBatching: bool
     usesSharedServers: bool
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def setInputAttrib(self, arg0: str, arg1: attribOrigin | int) -> None:
         """setInputAttrib(self: _pdg.NodeOptions, arg0: str, arg1: int) -> None
 
@@ -5198,7 +5254,8 @@ class NodeOptions:
     def portOrigins(self) -> dict[str, int]: ...
 
 class NodeStats:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def stat(self, arg0: nodeStatType) -> float:
         """stat(self: _pdg.NodeStats, arg0: _pdg.nodeStatType) -> float
 
@@ -5222,7 +5279,8 @@ class NodeStats:
     def wallclockCookTime(self) -> float: ...
 
 class PartitionHolder:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def addItemToAllPartitions(self, arg0: WorkItem) -> None:
         """addItemToAllPartitions(self: _pdg.PartitionHolder, arg0: PDG_WorkItem) -> None
 
@@ -5300,14 +5358,16 @@ class PartitionHolder:
     def splitValue(self) -> str: ...
 
 class Partitioner(Node):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
 
 class PathMap:
     AllZone: ClassVar[str] = ...
     LinuxZone: ClassVar[str] = ...
     MacZone: ClassVar[str] = ...
     WindowsZone: ClassVar[str] = ...
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def addPathMapping(self, zone: str, mapFrom: str, mapTo: str, createdBy: str = ..., matchType: pathMapMatchType = ...) -> None:
         """addPathMapping(self: _pdg.PathMap, zone: str, mapFrom: str, mapTo: str, createdBy: str = '', matchType: _pdg.pathMapMatchType = <pathMapMatchType.Contains: 0>) -> None
 
@@ -5399,14 +5459,16 @@ class PathMap:
         """
 
 class PathMapEditBlock:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def __enter__(self) -> PathMap:
         """__enter__(self: _pdg.PathMapEditBlock) -> PDG_PathMap"""
     def __exit__(self, type: type[BaseException] | None, value: BaseException | None, traceback: types.TracebackType | None) -> bool:
         """__exit__(self: _pdg.PathMapEditBlock, arg0: object, arg1: object, arg2: object) -> bool"""
 
 class PathMapEntry:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def createdBy(self) -> str: ...
     @property
@@ -5419,7 +5481,8 @@ class PathMapEntry:
     def zone(self) -> str: ...
 
 class Port:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def evaluate(self, work_item: WorkItem | None = ...) -> _PortValue:
         """evaluate(self: _pdg.Port, work_item: PDG_WorkItem = None) -> object
 
@@ -5767,7 +5830,8 @@ class Port:
     def value(self) -> _PortValue: ...
 
 class Processor(Node):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def injectStaticItems(self) -> InjectBlock:
         """injectStaticItems(self: _pdg.Processor) -> _pdg.InjectBlock
 
@@ -5780,10 +5844,12 @@ class Processor(Node):
     def staticWorkItems(self) -> WorkItemList: ...
 
 class PyBaseObject:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
 
 class PyDeferredTask(DeferredTask, Generic[_R_co]):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def wait(self) -> _R_co | None:
         """wait(self: _pdg.PyDeferredTask) -> object
 
@@ -5795,17 +5861,20 @@ class PyDeferredTask(DeferredTask, Generic[_R_co]):
     def result(self) -> _R_co | None: ...
 
 class PyDependencyType(DependencyType, PyBaseObject):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def typeObject(self) -> type[PyDependency]: ...
 
 class PyEventHandler(EventHandler):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def callback(self) -> _EventCallback: ...
 
 class PyNodeCallbackType(NodeCallbackType, PyBaseObject):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def reload(self) -> None:
         """reload(self: _pdg.PyNodeCallbackType) -> None"""
     def setCustomCallback(self, arg0: str, arg1: Callable[..., object]) -> None:
@@ -5818,35 +5887,42 @@ class PyNodeCallbackType(NodeCallbackType, PyBaseObject):
     def typeObject(self) -> type[PyNode]: ...
 
 class PySchedulerType(SchedulerType, PyBaseObject):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def reload(self) -> None:
         """reload(self: _pdg.PySchedulerType) -> None"""
     @property
     def typeObject(self) -> type[PyScheduler]: ...
 
 class PyWorkItemData(WorkItemData):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
 
 class PyWorkItemDataType(WorkItemDataType, PyBaseObject):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def typeObject(self) -> type[PyWorkItem]: ...
 
 class RemoveDependencyResult(Command):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def result(self) -> bool: ...
 
 class RenameNodeResult(Command):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def result(self) -> bool: ...
 
 class Scheduler(SchedulerBase):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
 
 class SchedulerBase(TypeInstance, NodeInterface, EventEmitter):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def applicationBin(self, arg0: str, arg1: WorkItem) -> str:
         """applicationBin(self: _pdg.SchedulerBase, arg0: str, arg1: PDG_WorkItem) -> str
 
@@ -6327,9 +6403,6 @@ class SchedulerBase(TypeInstance, NodeInterface, EventEmitter):
     def name(self) -> str: ...
     @property
     def workItemDataSource(self) -> _pdg.workItemDataSource: ...
-    # pdg/__init__.py's. The other arguments go to the function; waiting gives its result, or None
-    # if the cook is canceled first. A `work_item` keyword is taken out of them, so those
-    # overloads can't check them against the function (a ParamSpec can't leave out a keyword).
     @overload
     def runOnMainThread(self, wait: Literal[True], function: Callable[..., _R], *args: object, work_item: WorkItem | None, **kwargs: object) -> _R | None: ...
     @overload
@@ -6342,12 +6415,14 @@ class SchedulerBase(TypeInstance, NodeInterface, EventEmitter):
     def runOnMainThread(self, wait: bool, function: Callable[_P, _R], *args: _P.args, **kwargs: _P.kwargs) -> _R | PyDeferredTask[_R] | None: ...
 
 class SchedulerType(BaseType):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def parm_category(self) -> str: ...
 
 class ScriptWorkItemData(WorkItemData):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def setScript(self, arg0: str) -> None:
         """setScript(self: _pdg.ScriptWorkItemData, arg0: str) -> None
 
@@ -6378,7 +6453,8 @@ class Service(TypeInstance):
     schedulerTypeName: str
     serviceSchedulerType: _pdg.serviceSchedulerType
     state: serviceState
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def addClients(self, scheduler: SchedulerBase | None = ...) -> ServiceAddClientsBlock:
         """addClients(self: _pdg.Service, scheduler: _pdg.SchedulerBase = None) -> _pdg.ServiceAddClientsBlock
 
@@ -6467,7 +6543,8 @@ class Service(TypeInstance):
     def script(self) -> str: ...
 
 class ServiceAddClientsBlock:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def __enter__(self) -> Service:
         """__enter__(self: _pdg.ServiceAddClientsBlock) -> PDG_Service"""
     def __exit__(self, type: type[BaseException] | None, value: BaseException | None, traceback: types.TracebackType | None) -> bool:
@@ -6475,7 +6552,8 @@ class ServiceAddClientsBlock:
 
 class ServiceClientInfo:
     id: int
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def address(self) -> str: ...
     @property
@@ -6504,7 +6582,8 @@ class ServiceClientInfo:
 class ServiceError(Exception): ...
 
 class ServiceManager(EventEmitter):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def deregisterService(self, arg0: str) -> None:
         """deregisterService(self: _pdg.ServiceManager, arg0: str) -> None
 
@@ -6617,29 +6696,34 @@ class ServiceManager(EventEmitter):
         """
 
 class ServiceType(BaseType):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def command(self) -> str: ...
     @property
     def isInternal(self) -> bool: ...
 
 class SetDefaultSchedulerResult(Command):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def result(self) -> bool: ...
 
 class SetExpressionResult(Command):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def result(self) -> bool: ...
 
 class SetSchedulerResult(Command):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def result(self) -> bool: ...
 
 class SetValueResult(Command):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def result(self) -> bool: ...
 
@@ -6679,14 +6763,16 @@ class TransferPair:
     def result(self) -> transferResult: ...
 
 class TypeInstance:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @property
     def type(self) -> BaseType: ...
     @property
     def typeName(self) -> str: ...
 
 class TypeRegistry(BaseTypeRegistry):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def addExtensionTag(self, arg0: str, arg1: str) -> None:
         """addExtensionTag(self: _pdg.TypeRegistry, arg0: str, arg1: str) -> None
 
@@ -7073,7 +7159,8 @@ class WorkItem(EventEmitter, AttributeOwner):
             Loads attrbutes from a string of JSON data and returns True on success
             """
     priority: int
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def addEnvironmentVar(self, arg0: str, arg1: _EnvValue) -> None:
         """addEnvironmentVar(self: _pdg.WorkItem, arg0: str, arg1: PDGT_Value) -> None
 
@@ -7598,7 +7685,8 @@ class WorkItem(EventEmitter, AttributeOwner):
     def workingDir(self) -> str: ...
 
 class WorkItemData(TypeInstance):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def clearFloatData(self) -> bool:
         """clearFloatData(self: _pdg.WorkItemData) -> bool
 
@@ -7711,10 +7799,12 @@ class WorkItemData(TypeInstance):
     def workItem(self) -> WorkItem: ...
 
 class WorkItemDataType(BaseType):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
 
 class WorkItemDirty:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def applyDirty(self, arg0: bool) -> None:
         """applyDirty(self: _pdg.WorkItemDirty, arg0: bool) -> None
 
@@ -7738,7 +7828,8 @@ class WorkItemDirty:
     def keepFiles(self) -> list[str]: ...
 
 class WorkItemHolder(DependencyHolder):
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def addWorkItemArrayFromDict(self, dict: Dictionary, parent: WorkItem | None = ..., strategy: attribCollisionStrategy = ..., preserve_type: bool = ..., preserve_index: bool = ..., add_attributes: bool = ...) -> list[WorkItem]:
         """addWorkItemArrayFromDict(self: _pdg.WorkItemHolder, dict: _pdg.Dictionary, parent: _pdg.WorkItem = None, strategy: _pdg.attribCollisionStrategy = <attribCollisionStrategy.Replace: 1>, preserve_type: bool = False, preserve_index: bool = True, add_attributes: bool = True) -> UT_Array[_pdg.WorkItem]
 
@@ -7805,8 +7896,6 @@ class WorkItemHolder(DependencyHolder):
     def isEmpty(self) -> bool: ...
     @property
     def workItems(self) -> list[WorkItem]: ...
-    # pdg/__init__.py's. Each option set (not None) overrides the field of the WorkItemOptions;
-    # the extra arguments go to the python work item type.
     def addWorkItem(
         self,
         options: WorkItemOptions | None = ...,
@@ -7836,7 +7925,8 @@ class WorkItemHolder(DependencyHolder):
     ) -> WorkItem: ...
 
 class WorkItemList:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def append(self, arg0: WorkItem) -> None:
         """append(self: _pdg.WorkItemList, arg0: PDG_WorkItem) -> None"""
     def count(self, arg0: WorkItem) -> int:
@@ -7996,35 +8086,40 @@ class WorkItemOptions:
         """
 
 class WorkItemStats:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def stat(self, arg0: workItemStatType) -> float:
         """stat(self: _pdg.WorkItemStats, arg0: _pdg.workItemStatType) -> float"""
     @property
     def serviceClient(self) -> str: ...
 
 class _DictionaryItemIter:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def __iter__(self) -> _DictionaryItemIter:
         """__iter__(self: _pdg._DictionaryItemIter) -> _pdg._DictionaryItemIter"""
     def __next__(self) -> tuple[str, _DictValue]:
         """__next__(self: _pdg._DictionaryItemIter) -> object"""
 
 class _DictionaryItemView:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def __iter__(self) -> _DictionaryItemIter:
         """__iter__(self: _pdg._DictionaryItemView) -> _pdg._DictionaryItemIter"""
     def __len__(self) -> int:
         """__len__(self: _pdg._DictionaryItemView) -> int"""
 
 class _DictionaryKeyIter:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def __iter__(self) -> _DictionaryKeyIter:
         """__iter__(self: _pdg._DictionaryKeyIter) -> _pdg._DictionaryKeyIter"""
     def __next__(self) -> str:
         """__next__(self: _pdg._DictionaryKeyIter) -> str"""
 
 class _DictionaryKeyView:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def __contains__(self, other: str) -> bool:
         """__contains__(self: _pdg._DictionaryKeyView, arg0: str) -> bool"""
     def __iter__(self) -> _DictionaryKeyIter:
@@ -8033,14 +8128,16 @@ class _DictionaryKeyView:
         """__len__(self: _pdg._DictionaryKeyView) -> int"""
 
 class _DictionaryValueIter:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def __iter__(self) -> _DictionaryValueIter:
         """__iter__(self: _pdg._DictionaryValueIter) -> _pdg._DictionaryValueIter"""
     def __next__(self) -> _DictValue:
         """__next__(self: _pdg._DictionaryValueIter) -> object"""
 
 class _DictionaryValueView:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     def __iter__(self) -> _DictionaryValueIter:
         """__iter__(self: _pdg._DictionaryValueView) -> _pdg._DictionaryValueIter"""
     def __len__(self) -> int:
@@ -8861,7 +8958,8 @@ class debugLogType:
     def __setstate__(self, state: object, /) -> None: ...
 
 class debugging:
-    def __init__(self, *, no_constructor: Never) -> None: ...
+    def __init__(self, *, no_constructor: Never) -> None:
+        """Initialize self.  See help(type(self)) for accurate signature."""
     @staticmethod
     def configureFromEnvironment(force: bool = ...) -> bool:
         """configureFromEnvironment(force: bool = False) -> bool
