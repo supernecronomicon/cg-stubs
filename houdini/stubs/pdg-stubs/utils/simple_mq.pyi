@@ -1,3 +1,5 @@
+from pdgutils import mqCreateMessage as mqCreateMessage, mqGetError as mqGetError, mqSetLogLevel as mqSetLogLevel
+from pdgutils import PDGNetMessageType as PDGNetMessageType, PDGNetLogLevel as PDGNetLogLevel
 from _pdgutils import PDGNPollingClient as PDGNPollingClient
 from collections.abc import Callable as Callable
 from pdg.job.callbackserver import CallbackServerAPI as CallbackServerAPI

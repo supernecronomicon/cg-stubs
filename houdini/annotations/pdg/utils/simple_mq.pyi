@@ -1,3 +1,5 @@
+from pdgutils import mqCreateMessage as mqCreateMessage, mqGetError as mqGetError, mqSetLogLevel as mqSetLogLevel
+from pdgutils import PDGNetMessageType as PDGNetMessageType, PDGNetLogLevel as PDGNetLogLevel
 from collections.abc import Callable
 
 from _pdgutils import PDGNetTLSConfig, PDGNPollingClient
