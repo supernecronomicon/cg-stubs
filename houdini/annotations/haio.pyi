@@ -10,6 +10,8 @@ from typing import IO, Any, Never, NoReturn, Protocol, TypeAlias, TypedDict, Typ
 from _haio import ErrorCode, PyAsyncioHandle, PyAsyncioLoop, PyAsyncioTimer, PyReadPipe, PyTCPSocket, PyUDPSocket, PyWritePipe
 
 _T = TypeVar("_T")
+_YieldT = TypeVar("_YieldT")
+_SendT = TypeVar("_SendT")
 _Ts = TypeVarTuple("_Ts")
 _ProtocolT = TypeVar("_ProtocolT", bound=asyncio.BaseProtocol)
 _SubprocessProtocolT = TypeVar("_SubprocessProtocolT", bound=asyncio.SubprocessProtocol)
@@ -421,10 +423,10 @@ class HoudiniEventLoop(asyncio.AbstractEventLoop, PyAsyncioLoop):
         *args: Unpack[_Ts],
         context: contextvars.Context | None = ...,
     ) -> "AsyncioTimerHandle": ...
-    def create_future(self) -> asyncio.Future[Any]: ...
+    def create_future(self) -> asyncio.Future[_T]: ...
     def create_task(
         self,
-        coro: Coroutine[Any, Any, _T],
+        coro: Coroutine[_YieldT, _SendT, _T],
         *args: Never,
         **kwargs: Unpack[_TaskOptions],
     ) -> asyncio.Task[_T]: ...
