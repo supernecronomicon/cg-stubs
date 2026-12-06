@@ -5,6 +5,8 @@ from typing import TypeVar
 from typing import TypeVar
 _T = TypeVar('_T')
 class PythonCallback:
+    # Opaque native binding; public forwarded results still require narrowing.
+    _cpp_object: Any
     """
     Base class for all object that are created in Python, but owned and called
     from C++
@@ -48,7 +50,7 @@ class PythonCallback:
 
         Returns a list of attributes on the object
         """
-    def __getattr__(self, attr_name: str) -> Any:
+    def __getattr__(self, attr_name: str) -> object:
         """
         __getattr__(self, str) -> attr
 
