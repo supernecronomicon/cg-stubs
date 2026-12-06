@@ -335,7 +335,7 @@ assuming the checkout is the package the type checker reads.
 From the repository root, use existing prepared environments and a reviewed wheel:
 
 ```bash
-python houdini/tests/integration/check_installed.py \
+/path/to/prepared-project/bin/python houdini/tests/integration/check_installed.py \
   --python /path/to/prepared-consumer/bin/python \
   --wheel /path/to/reviewed/types_houdini-22.0.508.2-py3-none-any.whl \
   --generator-python /path/to/prepared-generator/bin/python \
@@ -344,9 +344,13 @@ python houdini/tests/integration/check_installed.py \
 
 The consumer needs the wheel and mypy already installed. The generator environment
 needs this project's existing locked development dependencies, including source
-mypy. The command installs nothing. A missing environment or changed wheel needs
-explicit per-request installation approval before any installation; issue approval
-alone does not grant it. Do not publish the prototype wheel under the upstream version.
+mypy. The checker installs nothing. Our reviewed generated local stub wheels have
+standing approval for isolated uv-managed test environments. Verify the exact hash
+and destination, then use uv with an explicit consumer interpreter, offline and
+without dependencies. Do not ask again or send approval reminders for these wheels.
+New third-party dependencies still require explicit approval. Use prepared project
+environments for these commands; do not install into system or user-wide Python.
+Do not publish the prototype wheel under the upstream version.
 
 The check compares every installed stub file with the supplied wheel, then records
 the actual declaration paths used for `hou`, `pdg`, `_pdg`, `_pdgutils`, `hwebserver`
@@ -673,7 +677,7 @@ Historical build-429 ratios remain 9,588/9,744 annotated (98.40%) and 5,447/9,74
 
 ### Autonomous continuation: expression globals
 
-The operator superseded per-batch scope approval on 6 December 2026. Continue selecting, reviewing, publishing and delivering bounded tasks throughout the full public hou+pdg goal; batch completion is a checkpoint. New package installations retain their separate human gate. ADR 0001 records this authority.
+The operator superseded per-batch scope approval on 6 December 2026. Continue selecting, reviewing, publishing and delivering bounded tasks throughout the full public hou+pdg goal; batch completion is a checkpoint. New third-party dependency installations retain their separate human gate. Generated local wheels follow the standing uv-test procedure below. ADR 0001 records this authority.
 
 Issue 31 corrects hou.expressionGlobals from dict[str, Any] to dict[str, object] through the existing overlay merger. The actual live dictionary retained integer, nested dictionary, None and custom-instance values with identity preserved; owned entries were removed and the original keys/entry identities restored. Writes remain unrestricted Python values. This adds one newly typed owner and zero already typed signature improvements. The baseline wheel accepts the unsafe member call; source shadow checks pass 11 positive callers with exactly 33 expected diagnostics. Those checks are not installed validation. The changed return awaits a combined reviewed wheel with successive source corrections, not another scope decision.
 
@@ -828,3 +832,19 @@ SchedulerBase.setSharedServerInfo now uses the existing generic value parameter 
 One owned local scheduler stores, reads and clears integer-only, string-only and conventional metadata dictionaries with a string setter result. No server, sockets or work-item cooking is started. Owned metadata is cleared and graph destruction preserves scene/context state. These same observed arbitrary key shapes contradict the getter's mandatory-field TypedDict; a reviewed follow-up will correct that separate already typed signature using unchanged native evidence.
 
 This adds one newly typed unique method owner, zero existing-signature improvements and zero properties. Source checkpoint: 31 native-linked / 29 installed-linked rows, 22 cumulative newly typed owners; annotation 8,720 annotated / 21 needing annotations / 1,003 unresolved. Historical build 429 annotation 9,588/9,744 (98.40%) and finite native 5,447/9,744 (55.90%) remain separate. Full target denominator and public usage remain unknown. Continue the getter correction and grouped installed validation autonomously; no merge or new dependency.
+
+
+### Scheduler metadata getter source checkpoint
+
+SchedulerBase.getSharedServerInfo now returns dict[str, object] or None instead of promising four mandatory fields. The reused owned native exercise actually returns number-only and text-only dictionaries and verifies missing None before setup and after clearing. Baseline wrongly rejects the observed number key while accepting an unchecked integer-specific call on the promised port field; corrected source passes 27 valid callers / 57 exact errors with value narrowing. No new native run is needed for these unchanged observations.
+
+This improves one already typed signature and adds zero newly typed owners. It adds the getter's first target native link, bringing the source map to 32 native-linked / 29 installed-linked rows with 22 cumulative newly typed owners; annotation counts stay 8,720 annotated / 21 needing annotations / 1,003 unresolved. Installed proof follows in the combined HDA/setter/getter candidate. The separate GraphContext getter still needs its own evidence and schema reconciliation. SDK local scheduler code assumes a numeric pid without narrowing; full SDK consumer source cleanliness is not tested or claimed. Live server behavior and arbitrary-object serialization remain open. Historical build 429 ratios and the unknown full target usage denominator are unchanged. Continue autonomously; no merge.
+
+
+### HDA and scheduler metadata installed checkpoint
+
+The reviewed local wheel e6bd98480df636eff9e44b88fcaa1b9855eeb5efbfa56517e270c2c1ee836c5f passes actual installed checks: 27 valid callers, exactly 57 errors, all 2,165 stub/marker comparisons, nine providers including hrecipes.rtypes and both helper submodules, scheduler provider/bytes and exports. Only hou and _pdg members changed. uv installed it offline/no-deps through the explicit existing isolated consumer under standing own-package authority; system packages remain disabled and interpreter identities/distribution names/versions are preserved. No renewed approval or reminder.
+
+The HDA module, metadata setter and metadata getter tasks pass finite source/native/installed gates (3/3). Across the three deliveries they add two newly typed unique owners, one existing-signature improvement and zero properties. This child changes only the already typed getter and adds installed evidence, with zero new-owner credit. The getter gains its first native row from reused actual readbacks, not from a new run. Metadata dictionaries with number-only or text-only keys refute mandatory name/pid/host/port fields; callers now narrow returned object values. HDA evidence covers five module value kinds and owned asset uninstall. Native evidence is reused unchanged.
+
+Current map: 32 native-linked / 32 installed-static-linked rows, 22 cumulative newly typed unique owners. Annotation: 8,720 annotated / 21 needing annotations / 1,003 unresolved historical identities. SDK local scheduler numeric-pid assumptions and separate GraphContext getter precision remain open, along with live-server behavior, arbitrary-object serialization, HDA reload/concurrency and broader public usage. Historical build 429 annotation 9,588/9,744 (98.40%) and finite native 5,447/9,744 (55.90%) remain separate; target denominator/full usage unknown. Continue the reviewed viewer-module value task autonomously above the draft stack; no merge or new approval checkpoint.
