@@ -1,0 +1,260 @@
+{
+  "version": "22.0.508",
+  "functions": [
+    "hou.BoundingRect.__init__",
+    "hou.BoundingRect.min",
+    "hou.BoundingRect.max",
+    "hou.BoundingRect.size",
+    "hou.BoundingRect.center",
+    "hou.BoundingRect.isAlmostEqual",
+    "hou.BoundingRect.setTo",
+    "hou.BoundingRect.translate",
+    "hou.BoundingRect.scale",
+    "hou.BoundingRect.expand",
+    "hou.BoundingRect.isValid",
+    "hou.BoundingRect.enlargeToContain",
+    "hou.BoundingRect.intersect",
+    "hou.BoundingRect.contains",
+    "hou.BoundingRect.intersects",
+    "hou.BoundingRect.closestPoint",
+    "hou.BoundingRect.getOffsetToAvoid"
+  ],
+  "newly_typed": 0,
+  "existing_signature_improvements": 0,
+  "property_annotation_improvements": 0,
+  "native_usage_delta": 17,
+  "installed_usage_delta": 17,
+  "native": {
+    "complete": true,
+    "runtime_version": "22.0.508",
+    "exercise_sha256": "4aee80df64191f20bc42f7f6d3a96fe15b0a818aa7b67dd951e3f6a48511c2d9",
+    "methods": [
+      {
+        "historical_identity": "hou.BoundingRect.__init__",
+        "gate_passed": true,
+        "observed": {
+          "forms": [
+            "empty",
+            "scalar_bounds",
+            "vector_corners",
+            "copy"
+          ],
+          "copy_independent": true
+        }
+      },
+      {
+        "historical_identity": "hou.BoundingRect.min",
+        "gate_passed": true,
+        "observed": [
+          1.0,
+          2.0
+        ]
+      },
+      {
+        "historical_identity": "hou.BoundingRect.max",
+        "gate_passed": true,
+        "observed": [
+          5.0,
+          8.0
+        ]
+      },
+      {
+        "historical_identity": "hou.BoundingRect.size",
+        "gate_passed": true,
+        "observed": [
+          4.0,
+          6.0
+        ]
+      },
+      {
+        "historical_identity": "hou.BoundingRect.center",
+        "gate_passed": true,
+        "observed": [
+          3.0,
+          5.0
+        ]
+      },
+      {
+        "historical_identity": "hou.BoundingRect.isAlmostEqual",
+        "gate_passed": true,
+        "observed": {
+          "same": true,
+          "default_near": false,
+          "explicit_tolerance_near": true
+        }
+      },
+      {
+        "historical_identity": "hou.BoundingRect.setTo",
+        "gate_passed": true,
+        "observed": {
+          "four_bounds_readback": true,
+          "wrong_length": "InvalidSize",
+          "post_exception_state": "not inspected"
+        }
+      },
+      {
+        "historical_identity": "hou.BoundingRect.translate",
+        "gate_passed": true,
+        "observed": {
+          "tuple_and_vector_inputs": true,
+          "bounds": [
+            3.0,
+            1.0,
+            7.0,
+            7.0
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.BoundingRect.scale",
+        "gate_passed": true,
+        "observed": {
+          "positive_vector_bounds": [
+            2.0,
+            3.0,
+            4.0,
+            6.0
+          ],
+          "negative_tuple_invalid": true
+        }
+      },
+      {
+        "historical_identity": "hou.BoundingRect.expand",
+        "gate_passed": true,
+        "observed": {
+          "positive_tuple_bounds": [
+            0.0,
+            0.0,
+            3.0,
+            3.0
+          ],
+          "excessive_vector_shrink_invalid": true
+        }
+      },
+      {
+        "historical_identity": "hou.BoundingRect.isValid",
+        "gate_passed": true,
+        "observed": {
+          "empty": false,
+          "zero_size_initialized": true,
+          "ordinary": true,
+          "negative_scale_and_excessive_shrink": false
+        }
+      },
+      {
+        "historical_identity": "hou.BoundingRect.enlargeToContain",
+        "gate_passed": true,
+        "observed": {
+          "point_rectangle_vector": true,
+          "contained_no_op": true,
+          "operand_preserved": true
+        }
+      },
+      {
+        "historical_identity": "hou.BoundingRect.intersect",
+        "gate_passed": true,
+        "observed": {
+          "intersection_bounds": [
+            0.5,
+            0.5,
+            1.0,
+            1.0
+          ],
+          "operand_preserved": true
+        }
+      },
+      {
+        "historical_identity": "hou.BoundingRect.contains",
+        "gate_passed": true,
+        "observed": {
+          "point_and_rectangle": true,
+          "inside_boundary_outside": true
+        }
+      },
+      {
+        "historical_identity": "hou.BoundingRect.intersects",
+        "gate_passed": true,
+        "observed": {
+          "rectangle_line_triangle": true,
+          "each_true_false": true
+        }
+      },
+      {
+        "historical_identity": "hou.BoundingRect.closestPoint",
+        "gate_passed": true,
+        "observed": {
+          "inside_and_outside_clamping": true,
+          "tuple_vector_inputs": true
+        }
+      },
+      {
+        "historical_identity": "hou.BoundingRect.getOffsetToAvoid",
+        "gate_passed": true,
+        "observed": {
+          "disjoint_zero": true,
+          "directed_sdk_example": [
+            0.8,
+            0.0
+          ],
+          "touching_overlap_semantics": "not asserted"
+        }
+      }
+    ],
+    "newly_typed": 0,
+    "existing_signature_improvements": 0,
+    "target_invocation_gates_total": 17,
+    "owned_operands_preserved": true,
+    "target_invocation_gates_passed": 17,
+    "cleanup_preserved_scene": true,
+    "cleanup_preserved_contexts": true
+  },
+  "native_run_id": "run-6ed0565f567543fcae399fe1c14e7f11",
+  "native_seconds": 12.556957000982948,
+  "native_result_sha256": "7c6b9c9129e733c07d8be6da445e2bd8a937615cf20c8af46c16ba1bfaef2f4a",
+  "native_receipt_sha256": "02925f697767d92da5e1d44f2b92ba6dc0696ecf35d1092d575d10efd343033a",
+  "native_source_preserved": true,
+  "exercise_ref": {
+    "file": "tests/integration/bounding_rect_native.py",
+    "sha256": "4aee80df64191f20bc42f7f6d3a96fe15b0a818aa7b67dd951e3f6a48511c2d9"
+  },
+  "caller_refs": [
+    {
+      "file": "tests/integration/bounding_rect_positive.py",
+      "sha256": "529d22ffb855d8846a73682479d6a98e75520063ee91fe4b224745a044900d1e"
+    },
+    {
+      "file": "tests/integration/bounding_rect_negative.py",
+      "sha256": "f498bca79594606479fac452efd7bfe392131ac52eedbdd16b06dc55686407bf"
+    }
+  ],
+  "installed_static": {
+    "passed": true,
+    "evidence_ref": {
+      "file": "tests/integration/bounding-rect-installed-evidence.json",
+      "sha256": "220a8351dbf1c2e9955f253030e850246b0eaa6347b9c4672d8acd1af3190c15",
+      "version": "22.0.508",
+      "section": "installed_static"
+    }
+  },
+  "priority_basis": [
+    {
+      "file": "tests/integration/remaining-typing-priority-evidence.json",
+      "sha256": "13700fb687ce12427b1b5bfeee4ebd1dc0f33098cdd0c2b5258a3f97e71c2a2c"
+    },
+    {
+      "file": "tests/integration/static-loaded-surface-evidence.json",
+      "sha256": "8a71af4683ff22fbaf5cd72dc50657e807c1c3bce965d0bce770fa25f9c4322d"
+    },
+    {
+      "file": "tests/integration/scheduler-exports-evidence.json",
+      "sha256": "63dc4f910c82c8a9e20de1e9d220625786f206d5a475c65093231f678ac565ef"
+    }
+  ],
+  "limits": [
+    "Seventeen existing typed owners; constructor forms and overloaded methods count once each. Zero new typing, signature or property improvements, inherited or extra setup credit.",
+    "Owned value objects cover empty/scalar/vector-corner/copy constructors, calculated bounds/size/center, explicit mutations and copy independence. Invalid examples remain separate from normal containment/intersection checks. Malformed setTo raises InvalidSize without inspecting its post-exception state.",
+    "Containment covers inside/boundary/outside point and rectangle cases. Intersections cover rectangle, two-point line and three-point triangle true/false examples. Closest-point clamping and directed offset use finite examples; touching-boundary overlap semantics remain unasserted. Vector comparisons use 1e-6 relative and absolute tolerance.",
+    "No scene edits, files, network, UI, scheduler or job execution. The unchanged reviewed wheel is reused without build, installation or added dependencies. Source shadows earn no installed credit.",
+    "The annotation audit inspected all 499 unresolved historical attributes and 571 representation candidates; four concrete export defects were repaired first. No demonstrated unblocked annotation defect remains in those inspected cohorts. Full public discovery and denominator remain unknown; UI, Tractor, usable iterator and shell callback prerequisites remain separate."
+  ]
+}
