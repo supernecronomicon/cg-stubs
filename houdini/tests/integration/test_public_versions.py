@@ -13,6 +13,119 @@ from compare_public_versions import compare, declaration_index, pinned_json, res
 
 
 class PublicVersionsTest(unittest.TestCase):
+    def test_explicit_class_type_aliases_resolve_without_new_declarations(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            package = root / 'hou-stubs'
+            package.mkdir()
+            source = package / '__init__.pyi'
+            source.write_text("""
+from typing import TypeAlias as TA
+import typing as t
+class Backing:
+    def read(self) -> bool: ...
+class Public:
+    Alias: TA = Backing
+    Qualified: t.TypeAlias = Backing
+    class NestedBacking:
+        def read(self) -> int: ...
+    Nested: TA = NestedBacking
+    A: TA = B
+    B: TA = A
+    class Inner:
+        Alias: TA = Backing
+""")
+            declarations, aliases, stars, _ = declaration_index(root)
+            self.assertEqual(len(declarations), 2)
+            for name in ('Alias', 'Qualified', 'Inner.Alias'):
+                self.assertEqual(resolve('hou.Public.' + name + '.read', declarations, aliases, stars),
+                                 'hou.Backing.read')
+            self.assertEqual(resolve('hou.Public.Nested.read', declarations, aliases, stars),
+                             'hou.Public.NestedBacking.read')
+            self.assertIsNone(resolve('hou.Public.A.read', declarations, aliases, stars))
+            self.assertIsNone(resolve('hou.Public.B.read', declarations, aliases, stars))
+
+    def test_identical_type_alias_imports_dominate_only_earlier_stars(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            package = root / 'hou-stubs'
+            package.mkdir()
+            source = package / '__init__.pyi'
+            body = 'class Backing:\n def read(self) -> bool: ...\nclass Public:\n Alias: TypeAlias = Backing\n'
+            prefix = 'from typing import TypeAlias\nfrom uncertain import *\nfrom typing import TypeAlias\n'
+            source.write_text(prefix + body)
+            declarations, aliases, stars, _ = declaration_index(root)
+            self.assertEqual(resolve('hou.Public.Alias.read', declarations, aliases, stars), 'hou.Backing.read')
+            for extra in ('from uncertain import *\n', 'TypeAlias = other\n',
+                          'if flag:\n from typing import TypeAlias\n'):
+                source.write_text(prefix + extra + body)
+                declarations, aliases, stars, _ = declaration_index(root)
+                self.assertNotIn('hou.Public.Alias', aliases)
+
+    def test_class_type_aliases_reject_ambiguous_bindings_and_expressions(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            package = root / 'hou-stubs'
+            package.mkdir()
+            source = package / '__init__.pyi'
+            header = 'from typing import TypeAlias\nclass Backing:\n def read(self) -> bool: ...\n'
+            bodies = [
+                'class Public:\n Alias: TypeAlias = factory()\n',
+                'class Public:\n def local(self) -> bool: ...\n Alias: TypeAlias = local\n',
+                'class Public:\n Alias: TypeAlias = Backing.read\n',
+                'class Public:\n Alias: TypeAlias = list[Backing]\n',
+                'class Public:\n if flag:\n  Alias: TypeAlias = Backing\n',
+                'class Public:\n Alias: TypeAlias = Backing\n Alias: TypeAlias = Backing\n',
+                'class Public:\n TypeAlias = other\n Alias: TypeAlias = Backing\n',
+                'class Public:\n for TypeAlias in values: pass\n Alias: TypeAlias = Backing\n',
+                'class Public:\n Alias: TypeAlias = Backing\n if flag:\n  Alias = other\n',
+            ]
+            for body in bodies:
+                source.write_text(header + body)
+                declarations, aliases, stars, _ = declaration_index(root)
+                self.assertIsNone(resolve('hou.Public.Alias.read', declarations, aliases, stars))
+            source.write_text('from typing import TypeAlias\ndef Backing() -> bool: ...\n'
+                              'class Public:\n Alias: TypeAlias = Backing\n')
+            declarations, aliases, stars, _ = declaration_index(root)
+            self.assertNotIn('hou.Public.Alias', aliases)
+            source.write_text(header + 'from uncertain import *\nfrom typing import TypeAlias\n'
+                              'class Public:\n Alias: TypeAlias = Backing\n')
+            declarations, aliases, stars, _ = declaration_index(root)
+            self.assertNotIn('hou.Public.Alias', aliases)
+            for replacement in ('TypeAlias = other\n', 'for TypeAlias in values: pass\n',
+                                'from uncertain import *\n', 'Backing = other\n'):
+                source.write_text(header + replacement + 'class Public:\n Alias: TypeAlias = Backing\n')
+                declarations, aliases, stars, _ = declaration_index(root)
+                self.assertIsNone(resolve('hou.Public.Alias.read', declarations, aliases, stars))
+
+    def test_saved_class_type_alias_repair_preserves_existing_owner_totals(self):
+        root = Path(__file__).resolve().parents[2]
+        evidence = json.loads((root / 'tests/integration/class-type-alias-evidence.json').read_text())
+        self.assertTrue(evidence['complete'])
+        self.assertTrue(evidence['declarations_unchanged'])
+        self.assertEqual(len(evidence['added_aliases']), 9)
+        self.assertEqual(len(evidence['unsupported_aliases']), 1)
+        self.assertEqual(evidence['unsupported_aliases'][0]['identity'], 'hou.qt.TreeView')
+        self.assertLess(evidence['unsupported_aliases'][0]['backing_class_line'],
+                        evidence['unsupported_aliases'][0]['wildcard_import_line'])
+        projections = [m for row in evidence['aliases'] for m in row['methods']]
+        self.assertEqual(len(projections), 128)
+        self.assertTrue(all(row['before'] is None and row['after'] == row['target_identity'] for row in projections))
+        self.assertEqual(len(evidence['changed_loaded_rows']), 128)
+        self.assertTrue(all(set(row['changes']) == {'route_target'} for row in evidence['changed_loaded_rows']))
+        self.assertEqual(evidence['newly_resolved_existing_owner_candidates'], [])
+        for key in ('before_summary', 'after_summary'):
+            self.assertEqual(evidence[key]['resolved_sdk_declaration_owners'], 8848)
+        self.assertEqual(evidence['before_summary']['resolved_owner_with_unresolved_exposed_route'], 7967)
+        self.assertEqual(evidence['after_summary']['resolved_owner_with_unresolved_exposed_route'], 7839)
+        for field in ('newly_typed', 'existing_signature_improvements', 'property_annotation_improvements',
+                      'native_usage_delta', 'installed_usage_delta'):
+            self.assertEqual(evidence[field], 0)
+        self.assertFalse(evidence['full_public_denominator_known'])
+        for field in ('resolver_ref', 'test_ref', 'metadata_basis_ref', 'companion_basis_ref'):
+            ref = evidence[field]
+            self.assertEqual(hashlib.sha256((root / ref['file']).read_bytes()).hexdigest(), ref['sha256'])
+
     def test_saved_map_summary_matches_rows_and_typing_evidence(self):
         root = Path(__file__).resolve().parents[2]
         report = json.loads((root / 'annotate/public-integration-map.json').read_text())

@@ -101,6 +101,103 @@ def declaration_index(stubs):
                             elif isinstance(node.value, ast.Name) and value in local_declarations:
                                 value = local
                             aliases[module + '.' + target.id] = value
+            def scope_bindings(body):
+                """Names bound without interpreting control flow or local bodies."""
+                found = Counter()
+                def visit(node):
+                    if isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef)):
+                        found[node.name] += 1
+                    elif isinstance(node, (ast.Import, ast.ImportFrom)):
+                        for item in node.names:
+                            found[item.asname or item.name.split('.')[0]] += 1
+                    elif isinstance(node, ast.Name) and isinstance(node.ctx, (ast.Store, ast.Del)):
+                        found[node.id] += 1
+                    elif isinstance(node, ast.ExceptHandler) and node.name:
+                        found[node.name] += 1
+                    elif isinstance(node, (ast.MatchAs, ast.MatchStar)) and node.name:
+                        found[node.name] += 1
+                    elif isinstance(node, ast.MatchMapping) and node.rest:
+                        found[node.rest] += 1
+                    for field, value in ast.iter_fields(node):
+                        if field == 'body' and isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef,
+                                                                 ast.ClassDef, ast.Lambda)):
+                            continue
+                        for child in value if isinstance(value, list) else [value]:
+                            if isinstance(child, ast.AST):
+                                visit(child)
+                for node in body:
+                    visit(node)
+                return found
+
+            module_bindings = scope_bindings(tree.body)
+            annotation_imports = {}
+            star_lines = []
+            for node in tree.body:
+                if isinstance(node, ast.ImportFrom) and any(item.name == '*' for item in node.names):
+                    star_lines.append(node.lineno)
+                if isinstance(node, ast.ImportFrom) and node.module == 'typing' and not node.level:
+                    for item in node.names:
+                        if item.name == 'TypeAlias':
+                            annotation_imports.setdefault(item.asname or item.name, []).append(node.lineno)
+                elif isinstance(node, ast.Import):
+                    for item in node.names:
+                        if item.name == 'typing':
+                            name = item.asname or item.name
+                            annotation_imports.setdefault(name + '.TypeAlias', []).append(node.lineno)
+            # Repeated identical imports have one origin. A final direct import
+            # can dominate earlier wildcard imports; later/conditional stars or
+            # any other binding of the annotation root remain unsupported.
+            type_alias_annotations = {
+                annotation: max(lines) for annotation, lines in annotation_imports.items()
+                if module_bindings[annotation.split('.')[0]] == len(lines)
+                and module_bindings['*'] == len(star_lines)
+                and (not star_lines or max(star_lines) < max(lines))}
+
+            class_symbols, alias_symbols = {}, set()
+            def collect_class_symbols(body, scope=''):
+                counts = scope_bindings(body)
+                for node in body:
+                    if isinstance(node, ast.ClassDef) and counts[node.name] == 1:
+                        identity = module + '.' + scope + node.name
+                        class_symbols[identity] = node.lineno
+                        collect_class_symbols(node.body, scope + node.name + '.')
+                    elif (scope and isinstance(node, ast.AnnAssign)
+                          and isinstance(node.target, ast.Name) and counts[node.target.id] == 1
+                          and ast.unparse(node.annotation) in type_alias_annotations):
+                        alias_symbols.add(module + '.' + scope + node.target.id)
+            collect_class_symbols(tree.body)
+
+            def class_type_aliases(body, scope='', shadowed=()):
+                bindings = scope_bindings(body)
+                for node in body:
+                    if isinstance(node, ast.ClassDef) and bindings[node.name] == 1:
+                        class_type_aliases(node.body, scope + node.name + '.',
+                                           (*shadowed, set(bindings) if scope else set()))
+                    elif scope and isinstance(node, ast.AnnAssign) and isinstance(node.target, ast.Name):
+                        annotation = ast.unparse(node.annotation)
+                        root = annotation.split('.')[0]
+                        if (annotation not in type_alias_annotations
+                                or node.lineno < type_alias_annotations.get(annotation, 0) or root in bindings
+                                or any(root in names for names in shadowed)
+                                or bindings[node.target.id] != 1 or bindings['*']):
+                            continue
+                        if not isinstance(node.value, (ast.Name, ast.Attribute)):
+                            continue
+                        value = ast.unparse(node.value)
+                        first = value.split('.')[0]
+                        if first in bindings and bindings[first] == 1:
+                            value = module + '.' + scope + value
+                        elif first not in bindings and module_bindings[first] == 1:
+                            defining_line = class_symbols.get(module + '.' + first)
+                            if defining_line is None or star_lines and defining_line < max(star_lines):
+                                continue
+                            value = module + '.' + value
+                        else:
+                            continue
+                        if value not in class_symbols and value not in alias_symbols:
+                            continue
+                        aliases[module + '.' + scope + node.target.id] = value
+            class_type_aliases(tree.body)
     return declarations, aliases, stars, fingerprints
 
 

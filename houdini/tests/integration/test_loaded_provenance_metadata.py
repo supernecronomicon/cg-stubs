@@ -2,6 +2,7 @@
 from collections import Counter
 import hashlib
 import json
+import subprocess
 from pathlib import Path
 import unittest
 
@@ -56,7 +57,9 @@ class LoadedProvenanceMetadataTest(unittest.TestCase):
         for field in ('collector_ref', 'exercise_ref', 'resolver_ref', 'frozen_comparison_basis_ref',
                       'prior_conflict_disposition_ref', 'unchanged_installed_evidence_ref'):
             ref = evidence[field]
-            self.assertEqual(hashlib.sha256((root / ref['file']).read_bytes()).hexdigest(), ref['sha256'])
+            content = ((root / ref['file']).read_bytes() if 'file' in ref else
+                       subprocess.check_output(['git', 'show', ref['source_revision'] + ':houdini/' + ref['path']], cwd=root))
+            self.assertEqual(hashlib.sha256(content).hexdigest(), ref['sha256'])
         for key in ('newly_typed', 'existing_signature_improvements', 'property_annotation_improvements',
                     'native_usage_delta', 'installed_usage_delta'):
             self.assertEqual(evidence[key], 0)
