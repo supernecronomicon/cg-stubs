@@ -5445,3 +5445,7 @@ class logging:
 class SopVerb:
     @replace
     def execute(self, dest: Geometry, inputs: Sequence[Geometry | None]) -> None: ...
+
+
+class HDAModule:
+    def __getattr__(self, name: str) -> object: ...
