@@ -275,6 +275,95 @@ def reconcile_loaded_owners(records, declarations, aliases, stars, owned_provide
             'full_public_denominator_known': False}
 
 
+def reconcile_class_aliases(records, declarations, aliases, stars, owned_provider,
+                            *, max_members=100000):
+    """Derive direct stored-member spellings from same-child class aliases only.
+
+    This does not perform attribute lookup, recursively expand aliases or establish
+    runtime call behavior. Original observations stay outside the derived rows.
+    """
+    if max_members < 0:
+        raise ValueError('Negative derived-member cap')
+    classes, class_aliases, members, observed = {}, {}, {}, {}
+    for row in records:
+        identity, kind = row['identity'], row['kind']
+        prior = observed.setdefault(identity, set())
+        if prior and (kind in prior or prior | {kind} not in (
+                {'singleton_namespace', 'class'}, {'singleton_namespace', 'class_alias'})):
+            raise ValueError('Duplicate observed exposure: ' + identity)
+        prior.add(kind)
+        if kind in ('class', 'class_alias'):
+            table = classes if kind == 'class' else class_aliases
+            if identity in table:
+                raise ValueError('Duplicate class exposure: ' + identity)
+            table[identity] = row
+        elif kind in ('callable', 'property'):
+            parent = identity.rsplit('.', 1)[0]
+            group = members.setdefault(parent, {})
+            if identity in group:
+                raise ValueError('Duplicate member exposure: ' + identity)
+            group[identity] = row
+    if classes.keys() & class_aliases.keys():
+        raise ValueError('Class exposure also recorded as alias')
+    dispositions, derived, complete = [], [], True
+    for identity, alias in sorted(class_aliases.items()):
+        if not public(identity):
+            continue
+        representative = alias.get('canonical_binding')
+        cls = classes.get(representative)
+        status = ('unprocessed_after_cap' if not complete else
+                  'missing_representative_class' if cls is None else
+                  'private_representative' if not public(representative) else
+                  'foreign_representative' if not owned_provider(cls.get('provider', ''), identity.split('.')[0])
+                  else 'derived')
+        count = 0
+        if status == 'derived':
+            for source_identity, source in sorted(members.get(representative, {}).items()):
+                suffix = source_identity[len(representative) + 1:]
+                target = identity + '.' + suffix
+                if not public(target):
+                    continue
+                if len(derived) >= max_members:
+                    status, complete = 'member_cap_reached', False
+                    break
+                derived.append({**source, 'identity': target,
+                                'derivation': 'same_child_class_alias_direct_stored_member',
+                                'alias_class_identity': identity,
+                                'representative_class_identity': representative,
+                                'observed_member_identity': source_identity,
+                                'observed_identity_collision': target in observed})
+                count += 1
+        dispositions.append({**alias, 'status': status, 'derived_member_count': count})
+    result = reconcile_loaded_owners(derived, declarations, aliases, stars, owned_provider)
+    for row in result['callables'] + result['properties']:
+        representative_target = resolve(row['observed_member_identity'], declarations, aliases, stars)
+        row['representative_route_target'] = representative_target
+        row['alias_route_target'] = row['route_target']
+        row['alias_representative_target_disagreement'] = bool(
+            representative_target and row['route_target'] and representative_target != row['route_target'])
+        targets = {target for target in (representative_target, row['route_target'],
+                                         row['defining_owner_target']) if target}
+        if row['observed_identity_collision'] or len(targets) > 1:
+            row['reconciliation_status'] = 'conflicting_targets'
+            row['established_sdk_owner'] = None
+            row['annotation_status'] = 'unknown'
+    callables = result['callables']
+    owners = sorted({row['established_sdk_owner'] for row in callables
+                     if row['established_sdk_owner']})
+    result['resolved_sdk_declaration_owners'] = owners
+    result['summary'].update(
+        callable_reconciliation=dict(Counter(r['reconciliation_status'] for r in callables)),
+        callable_annotation=dict(Counter(r['annotation_status'] for r in callables)),
+        resolved_sdk_declaration_owners=len(owners),
+        resolved_owner_with_unresolved_exposed_route=sum(
+            bool(r['established_sdk_owner']) and not r['route_target'] for r in callables))
+    result.update(complete=complete, class_alias_dispositions=dispositions,
+                  class_alias_status_counts=dict(Counter(r['status'] for r in dispositions)),
+                  derived_member_cap=max_members, original_observations_modified=False,
+                  newly_typed=0, native_usage_delta=0, installed_usage_delta=0)
+    return result
+
+
 def verified_method_aliases(evidence, declarations):
     """Accept only eighteen inspected descriptor aliases, never infer inheritance."""
     if (not isinstance(evidence, dict) or evidence.get('complete') is not True
