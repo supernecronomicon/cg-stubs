@@ -1,0 +1,21 @@
+import hou
+
+def check(a: hou.Matrix2, b: hou.Matrix3, c: hou.Matrix4) -> None:
+    a.determinant(0)
+    wrong_a_determinant: str = a.determinant()
+    a.transposed(0)
+    wrong_a_transposed: str = a.transposed()
+    a.inverted(0)
+    wrong_a_inverted: str = a.inverted()
+    b.determinant(0)
+    wrong_b_determinant: str = b.determinant()
+    b.transposed(0)
+    wrong_b_transposed: str = b.transposed()
+    b.inverted(0)
+    wrong_b_inverted: str = b.inverted()
+    c.determinant(0)
+    wrong_c_determinant: str = c.determinant()
+    c.transposed(0)
+    wrong_c_transposed: str = c.transposed()
+    c.inverted(0)
+    wrong_c_inverted: str = c.inverted()
