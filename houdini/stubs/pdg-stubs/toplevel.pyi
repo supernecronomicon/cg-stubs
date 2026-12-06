@@ -17,7 +17,7 @@ def isEvaluating() -> bool:
     """
     Returns True if the thread is evaluating a PDG work item
     """
-def attrib(name: str, index: int | None = None, default_value: object = None) -> Any:
+def attrib(name: str, index: int | None = None, default_value: object = None) -> object:
     """
     Returns value of an attribute on the active work item. If an index is not
     specified, this method returns the full value array for the attribute if
