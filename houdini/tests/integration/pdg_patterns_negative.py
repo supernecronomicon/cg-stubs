@@ -1,0 +1,25 @@
+import pdg
+
+
+def invalid(attribute: pdg.AttributePattern, value: pdg.ValuePattern) -> None:
+    pdg.AttributePattern(0)
+    attribute.components(0)
+    attribute.contains(0)
+    pdg.AttributePattern.isValidName(0)
+    pdg.AttributePattern.makeValidName(0)
+    attribute.multiComponents([0])
+    attribute.multiMatch([0])
+    pdg.ValuePattern(0)
+    value.componentRange("bad")
+    value.componentStep("bad")
+    value.contains(object())
+    value.containsRange("bad")
+    value.floatArray(sorted="bad")
+    value.floatArrayMap(sorted="bad")
+    value.intArray(sorted="bad")
+    value.intArrayMap(sorted="bad")
+    value.stringArray(sorted="bad")
+    value.stringArrayMap(sorted="bad")
+    value.hasVariableStep()
+    value.isNumeric()
+    value.minimumStep()

@@ -1,0 +1,755 @@
+{
+  "version": "22.0.508",
+  "functions": [
+    "pdg.AttributePattern.__init__",
+    "pdg.AttributePattern.components",
+    "pdg.AttributePattern.contains",
+    "pdg.AttributePattern.isValidName",
+    "pdg.AttributePattern.makeValidName",
+    "pdg.AttributePattern.multiComponents",
+    "pdg.AttributePattern.multiMatch",
+    "pdg.ValuePattern.__init__",
+    "pdg.ValuePattern.componentRange",
+    "pdg.ValuePattern.componentStep",
+    "pdg.ValuePattern.contains",
+    "pdg.ValuePattern.containsRange",
+    "pdg.ValuePattern.floatArray",
+    "pdg.ValuePattern.floatArrayMap",
+    "pdg.ValuePattern.intArray",
+    "pdg.ValuePattern.intArrayMap",
+    "pdg.ValuePattern.stringArray",
+    "pdg.ValuePattern.stringArrayMap"
+  ],
+  "properties": [
+    "pdg.ValuePattern.hasVariableStep",
+    "pdg.ValuePattern.isNumeric",
+    "pdg.ValuePattern.minimumStep"
+  ],
+  "newly_typed": 0,
+  "existing_signature_improvements": 0,
+  "property_annotation_improvements": 0,
+  "native_usage_delta": 18,
+  "installed_usage_delta": 18,
+  "native_property_usage_delta": 3,
+  "installed_property_usage_delta": 3,
+  "native": {
+    "complete": true,
+    "runtime_version": "22.0.508",
+    "exercise_sha256": "7912a7347953298d7fff5b7ad65bd404c451fe95600ca149962fa65dfd7ce931",
+    "methods": [
+      {
+        "historical_identity": "pdg.AttributePattern.__init__",
+        "gate_passed": true,
+        "observed": {
+          "wildcard_plain": true,
+          "explicit_Both": true,
+          "relaxed_strict": true,
+          "comma_delimiters": true
+        }
+      },
+      {
+        "historical_identity": "pdg.AttributePattern.components",
+        "gate_passed": true,
+        "observed": {
+          "matched": [
+            "an_",
+            "example",
+            "_string"
+          ],
+          "missing": null
+        }
+      },
+      {
+        "historical_identity": "pdg.AttributePattern.contains",
+        "gate_passed": true,
+        "observed": {
+          "matching_and_missing": true
+        }
+      },
+      {
+        "historical_identity": "pdg.AttributePattern.isValidName",
+        "gate_passed": true,
+        "observed": {
+          "valid_and_invalid": true
+        }
+      },
+      {
+        "historical_identity": "pdg.AttributePattern.makeValidName",
+        "gate_passed": true,
+        "observed": {
+          "input": "has space",
+          "result": "has_space"
+        }
+      },
+      {
+        "historical_identity": "pdg.AttributePattern.multiComponents",
+        "gate_passed": true,
+        "observed": {
+          "matched_map": {
+            "unmatched": [
+              "",
+              "",
+              ""
+            ],
+            "an_example_string": [
+              "an_",
+              "example",
+              "_string"
+            ]
+          },
+          "keep_plain_map": {
+            "literal": [
+              "",
+              "literal",
+              ""
+            ],
+            "unmatched": [
+              "",
+              "",
+              ""
+            ],
+            "an_example_string": [
+              "an_",
+              "example",
+              "_string"
+            ]
+          }
+        }
+      },
+      {
+        "historical_identity": "pdg.AttributePattern.multiMatch",
+        "gate_passed": true,
+        "observed": {
+          "matched": [
+            "an_example_string"
+          ],
+          "keep_plain_names": [
+            "an_example_string",
+            "literal"
+          ],
+          "input_preserved": true
+        }
+      },
+      {
+        "historical_identity": "pdg.ValuePattern.__init__",
+        "gate_passed": true,
+        "observed": {
+          "numeric_step_words_and_comma_forms": true
+        }
+      },
+      {
+        "historical_identity": "pdg.ValuePattern.componentRange",
+        "gate_passed": true,
+        "observed": {
+          "exclusive_last": [
+            1.0,
+            3.0,
+            1.0
+          ],
+          "inclusive_last": [
+            1.0,
+            4.0,
+            1.0
+          ],
+          "missing": null
+        }
+      },
+      {
+        "historical_identity": "pdg.ValuePattern.componentStep",
+        "gate_passed": true,
+        "observed": {
+          "default": 1.0,
+          "explicit": 2.0
+        }
+      },
+      {
+        "historical_identity": "pdg.ValuePattern.contains",
+        "gate_passed": true,
+        "observed": {
+          "int_float": true,
+          "numeric_string_result": false,
+          "endpoint_and_missing": true,
+          "word_literal": true
+        }
+      },
+      {
+        "historical_identity": "pdg.ValuePattern.containsRange",
+        "gate_passed": true,
+        "observed": {
+          "exclusive": [
+            1.0,
+            3.0,
+            1.0
+          ],
+          "inclusive": [
+            1.0,
+            4.0,
+            1.0
+          ],
+          "missing": null
+        }
+      },
+      {
+        "historical_identity": "pdg.ValuePattern.floatArray",
+        "gate_passed": true,
+        "observed": {
+          "exclusive": [
+            1.0,
+            2.0,
+            3.0,
+            8.0
+          ],
+          "inclusive": [
+            1.0,
+            2.0,
+            3.0,
+            4.0,
+            8.0
+          ],
+          "unsorted": [
+            8.0,
+            1.0,
+            2.0,
+            3.0
+          ]
+        }
+      },
+      {
+        "historical_identity": "pdg.ValuePattern.floatArrayMap",
+        "gate_passed": true,
+        "observed": {
+          "component_keys_are_int": true,
+          "exclusive": {
+            "0": [
+              1.0,
+              2.0,
+              3.0
+            ],
+            "1": [
+              8.0
+            ]
+          },
+          "inclusive": {
+            "0": [
+              1.0,
+              2.0,
+              3.0,
+              4.0
+            ],
+            "1": [
+              8.0
+            ]
+          },
+          "dict_order_assumed": false
+        }
+      },
+      {
+        "historical_identity": "pdg.ValuePattern.intArray",
+        "gate_passed": true,
+        "observed": {
+          "exclusive": [
+            1,
+            2,
+            3,
+            8
+          ],
+          "inclusive": [
+            1,
+            2,
+            3,
+            4,
+            8
+          ],
+          "unsorted": [
+            8,
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      {
+        "historical_identity": "pdg.ValuePattern.intArrayMap",
+        "gate_passed": true,
+        "observed": {
+          "component_keys_are_int": true,
+          "exclusive": {
+            "0": [
+              1,
+              2,
+              3
+            ],
+            "1": [
+              8
+            ]
+          },
+          "inclusive": {
+            "0": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "1": [
+              8
+            ]
+          },
+          "dict_order_assumed": false
+        }
+      },
+      {
+        "historical_identity": "pdg.ValuePattern.stringArray",
+        "gate_passed": true,
+        "observed": {
+          "exclusive": [
+            "1",
+            "2",
+            "3",
+            "8"
+          ],
+          "inclusive": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "8"
+          ],
+          "unsorted": [
+            "8",
+            "1",
+            "2",
+            "3"
+          ]
+        }
+      },
+      {
+        "historical_identity": "pdg.ValuePattern.stringArrayMap",
+        "gate_passed": true,
+        "observed": {
+          "component_keys_are_int": true,
+          "exclusive": {
+            "0": [
+              "1",
+              "2",
+              "3"
+            ],
+            "1": [
+              "8"
+            ]
+          },
+          "inclusive": {
+            "0": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "1": [
+              "8"
+            ]
+          },
+          "dict_order_assumed": false
+        }
+      }
+    ],
+    "properties": [
+      {
+        "identity": "pdg.ValuePattern.hasVariableStep",
+        "gate_passed": true,
+        "observed": [
+          false,
+          true
+        ],
+        "annotation_improvement": 0
+      },
+      {
+        "identity": "pdg.ValuePattern.isNumeric",
+        "gate_passed": true,
+        "observed": [
+          true,
+          false
+        ],
+        "annotation_improvement": 0
+      },
+      {
+        "identity": "pdg.ValuePattern.minimumStep",
+        "gate_passed": true,
+        "observed": [
+          1.0,
+          0.5
+        ],
+        "annotation_improvement": 0
+      }
+    ],
+    "observations": {
+      "attribute_components": {
+        "type": "tuple",
+        "value": [
+          "an_",
+          "example",
+          "_string"
+        ]
+      },
+      "attribute_components_missing": {
+        "type": "NoneType",
+        "value": null
+      },
+      "made_valid_name": {
+        "type": "str",
+        "value": "has_space"
+      },
+      "multi_components": {
+        "type": "dict",
+        "value": {
+          "unmatched": [
+            "",
+            "",
+            ""
+          ],
+          "an_example_string": [
+            "an_",
+            "example",
+            "_string"
+          ]
+        }
+      },
+      "multi_components_keep_plain": {
+        "type": "dict",
+        "value": {
+          "literal": [
+            "",
+            "literal",
+            ""
+          ],
+          "unmatched": [
+            "",
+            "",
+            ""
+          ],
+          "an_example_string": [
+            "an_",
+            "example",
+            "_string"
+          ]
+        }
+      },
+      "multi_match": {
+        "type": "list",
+        "value": [
+          "an_example_string"
+        ]
+      },
+      "multi_match_keep_plain": {
+        "type": "list",
+        "value": [
+          "an_example_string",
+          "literal"
+        ]
+      },
+      "component_range": {
+        "type": "list",
+        "value": [
+          1.0,
+          3.0,
+          1.0
+        ]
+      },
+      "component_range_inclusive": {
+        "type": "list",
+        "value": [
+          1.0,
+          4.0,
+          1.0
+        ]
+      },
+      "component_range_missing": {
+        "type": "NoneType",
+        "value": null
+      },
+      "numeric_string_contains": {
+        "type": "bool",
+        "value": false
+      },
+      "contains_range": {
+        "type": "list",
+        "value": [
+          1.0,
+          3.0,
+          1.0
+        ]
+      },
+      "contains_range_inclusive": {
+        "type": "list",
+        "value": [
+          1.0,
+          4.0,
+          1.0
+        ]
+      },
+      "contains_range_missing": {
+        "type": "NoneType",
+        "value": null
+      },
+      "floatArray": {
+        "type": "list",
+        "value": [
+          1.0,
+          2.0,
+          3.0,
+          8.0
+        ]
+      },
+      "floatArray_inclusive": {
+        "type": "list",
+        "value": [
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          8.0
+        ]
+      },
+      "floatArray_unsorted": {
+        "type": "list",
+        "value": [
+          8.0,
+          1.0,
+          2.0,
+          3.0
+        ]
+      },
+      "floatArrayMap": {
+        "type": "dict",
+        "value": {
+          "0": [
+            1.0,
+            2.0,
+            3.0
+          ],
+          "1": [
+            8.0
+          ]
+        }
+      },
+      "floatArrayMap_inclusive": {
+        "type": "dict",
+        "value": {
+          "0": [
+            1.0,
+            2.0,
+            3.0,
+            4.0
+          ],
+          "1": [
+            8.0
+          ]
+        }
+      },
+      "intArray": {
+        "type": "list",
+        "value": [
+          1,
+          2,
+          3,
+          8
+        ]
+      },
+      "intArray_inclusive": {
+        "type": "list",
+        "value": [
+          1,
+          2,
+          3,
+          4,
+          8
+        ]
+      },
+      "intArray_unsorted": {
+        "type": "list",
+        "value": [
+          8,
+          1,
+          2,
+          3
+        ]
+      },
+      "intArrayMap": {
+        "type": "dict",
+        "value": {
+          "0": [
+            1,
+            2,
+            3
+          ],
+          "1": [
+            8
+          ]
+        }
+      },
+      "intArrayMap_inclusive": {
+        "type": "dict",
+        "value": {
+          "0": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "1": [
+            8
+          ]
+        }
+      },
+      "stringArray": {
+        "type": "list",
+        "value": [
+          "1",
+          "2",
+          "3",
+          "8"
+        ]
+      },
+      "stringArray_inclusive": {
+        "type": "list",
+        "value": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "8"
+        ]
+      },
+      "stringArray_unsorted": {
+        "type": "list",
+        "value": [
+          "8",
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      "stringArrayMap": {
+        "type": "dict",
+        "value": {
+          "0": [
+            "1",
+            "2",
+            "3"
+          ],
+          "1": [
+            "8"
+          ]
+        }
+      },
+      "stringArrayMap_inclusive": {
+        "type": "dict",
+        "value": {
+          "0": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "1": [
+            "8"
+          ]
+        }
+      },
+      "hasVariableStep_0": {
+        "type": "bool",
+        "value": false
+      },
+      "hasVariableStep_1": {
+        "type": "bool",
+        "value": true
+      },
+      "isNumeric_0": {
+        "type": "bool",
+        "value": true
+      },
+      "isNumeric_1": {
+        "type": "bool",
+        "value": false
+      },
+      "minimumStep_0": {
+        "type": "float",
+        "value": 1.0
+      },
+      "minimumStep_1": {
+        "type": "float",
+        "value": 0.5
+      }
+    },
+    "newly_typed": 0,
+    "existing_signature_improvements": 0,
+    "property_annotation_improvements": 0,
+    "target_invocation_gates_total": 18,
+    "property_gates_total": 3,
+    "owned_patterns_preserved": true,
+    "target_invocation_gates_passed": 18,
+    "property_gates_passed": 3,
+    "cleanup_preserved_scene": true,
+    "cleanup_preserved_contexts": true
+  },
+  "native_run_id": "run-03bbc3c70d354d4fa5ab2eb62b1f9a38",
+  "native_seconds": 12.47528101503849,
+  "native_result_sha256": "e221228a04a73d86f29c424daf15a308be6f6d1f8279d0b6bcb93bee867d4145",
+  "native_receipt_sha256": "51adc2454575066646f1685e607b41027aa17a878e5495f7bab91e6c54421dce",
+  "native_source_preserved": true,
+  "exercise_ref": {
+    "file": "tests/integration/pdg_patterns_native.py",
+    "sha256": "7912a7347953298d7fff5b7ad65bd404c451fe95600ca149962fa65dfd7ce931"
+  },
+  "caller_refs": [
+    {
+      "file": "tests/integration/pdg_patterns_positive.py",
+      "sha256": "efac11231f7366821fd6525b6628c0035a8c5d1944136e3ab1ca6046376874a2"
+    },
+    {
+      "file": "tests/integration/pdg_patterns_negative.py",
+      "sha256": "84f3aac836f1dbbb9f177f47310cf448953a242bb4a4f4038339baee8d1ecb1b"
+    }
+  ],
+  "installed_static": {
+    "passed": true,
+    "evidence_ref": {
+      "file": "tests/integration/pdg-patterns-installed-evidence.json",
+      "sha256": "d8e6403a4e83800c0ee68fc3ff53cdba974108bcbe0add1d02234e47f49613da",
+      "version": "22.0.508",
+      "section": "installed_static"
+    }
+  },
+  "priority_basis": [
+    {
+      "file": "tests/integration/remaining-typing-priority-evidence.json",
+      "sha256": "13700fb687ce12427b1b5bfeee4ebd1dc0f33098cdd0c2b5258a3f97e71c2a2c"
+    },
+    {
+      "file": "tests/integration/static-loaded-surface-evidence.json",
+      "sha256": "8a71af4683ff22fbaf5cd72dc50657e807c1c3bce965d0bce770fa25f9c4322d"
+    },
+    {
+      "file": "tests/integration/scheduler-exports-evidence.json",
+      "sha256": "63dc4f910c82c8a9e20de1e9d220625786f206d5a475c65093231f678ac565ef"
+    }
+  ],
+  "preserved_partial_run": {
+    "run_id": "run-cc4825ba66e14d4080c6afe6f8d53983",
+    "native_result_sha256": "73e33ca5ee09fd5c4a7a1e5cfd790bb994b1956b5aa2913ec66988852ef128ce",
+    "native_receipt_sha256": "aa301da2981b23189c0b444e1e32253cff9e9ad976e4203f55c4ed473dc5f818",
+    "exercise_sha256": "9d2182ab4db3ed5e98a7a308ce93ea9f512e5fb710f26c37df83ad74361f8ee8",
+    "methods_passed": 5,
+    "method_total": 18,
+    "properties_passed": 0,
+    "property_total": 3,
+    "failure": "multiComponents retained unmatched name as an empty triple; expected omission was too strict."
+  },
+  "limits": [
+    "Eighteen existing typed unique methods and three already typed properties receive separate usage evidence. Zero new typing, existing-signature/property improvement, inherited or setup credit. Properties do not inflate method or new-target row counts.",
+    "Only owned literal patterns: finite numeric ranges, exclusive/inclusive endpoints, explicit step, comma delimiters, word literals and per-component typed maps. Numeric-string membership records its boolean result without claiming numeric coercion. No general parser language or malformed-syntax guarantee.",
+    "Attribute wildcard/plain patterns, explicit Both, relaxed strict mode, delimiters, optional components, multi results, valid/invalid names and sanitization are checked. Sanitization requires a valid string, not a fixed replacement spelling. Dictionary order is not assumed.",
+    "The first partial run passed five of eighteen methods and zero properties before multiComponents returned an unmatched empty triple contrary to SDK prose. Raw result, source and receipt are preserved. The corrected finite expectation reflects measured runtime contents; the existing return annotation remains valid and earns no improvement credit.",
+    "Scene, graph contexts, owned patterns and protected source are preserved. No graphs, jobs, network, files or UI operations. The unchanged installed wheel needs no build, installation or extra dependency; source shadows earn no installed credit.",
+    "The annotation audit inspected all 499 unresolved historical attributes and 571 representation candidates; four concrete export defects were repaired first. No demonstrated unblocked annotation defect remains in those inspected cohorts. Full public discovery and denominator remain unknown; UI, Tractor, usable iterator and shell callback prerequisites remain separate."
+  ]
+}
