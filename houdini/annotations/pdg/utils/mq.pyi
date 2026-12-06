@@ -1,3 +1,4 @@
+from pdgutils import PDGNetMessageType as PDGNetMessageType
 from pdgutils import mqGetError as mqGetError, mqCreateMessage as mqCreateMessage
 from collections.abc import Callable
 from typing import TypeVar

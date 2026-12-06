@@ -213,6 +213,58 @@ class PublicVersionsTest(unittest.TestCase):
                       'property_annotation_improvements', 'native_usage_delta', 'installed_usage_delta'):
             self.assertEqual(audit[field], 0)
 
+    def test_six_existing_owner_aliases_require_audit_evidence(self):
+        pairs = [('hou._logging_FileSink.' + name, 'hou._logging_Sink.' + name, 'hou._logging_Sink')
+                 for name in ('connect', 'connectedSources', 'disconnect', 'setFilterCallback')]
+        pairs += [('hou.webServer.haio.AsyncioTimer.__init__', '_haio.PyAsyncioTimer.__init__',
+                   '_haio.PyAsyncioTimer'),
+                  ('pdg.FeedbackBegin.__setitem__', '_pdg.Node.__setitem__', '_pdg.Node')]
+        declarations = {target: {'annotation_status': 'annotated_by_existing_check'}
+                        for _, target, _ in pairs}
+        methods = [{'historical_identity': identity, 'target_identity': target,
+                    'exists': True, 'same_descriptor': True, 'verified': True,
+                    'defining_class': owner} for identity, target, owner in pairs]
+        evidence = {'complete': True, 'runtime_version': '22.0.508', 'methods': methods}
+        self.assertEqual(verified_method_aliases(evidence, declarations),
+                         {identity: target for identity, target, _ in pairs})
+        for method in methods:
+            for field, value in [('exists', False), ('same_descriptor', False), ('verified', False),
+                                 ('defining_class', 'object'), ('target_identity', 'object.__init__'),
+                                 ('historical_identity', 'hou._logging_FileSink.other')]:
+                with self.subTest(identity=method['historical_identity'], field=field):
+                    self.assertEqual(verified_method_aliases(dict(evidence, methods=[dict(method, **{field: value})]), declarations), {})
+        self.assertEqual(verified_method_aliases(evidence, {}), {})
+        self.assertEqual(verified_method_aliases(dict(evidence, runtime_version='22.0.429'), declarations), {})
+        # Public enum class imports use ordinary export resolution, never new verifier exceptions.
+        enum = dict(methods[0], historical_identity='pdg.utils.mq.PDGNetMessageType.__int__',
+                    target_identity='_pdgutils.PDGNetMessageType.__int__', defining_class='_pdgutils.PDGNetMessageType')
+        self.assertEqual(verified_method_aliases(dict(evidence, methods=[enum]),
+                         {enum['target_identity']: {}}), {})
+
+    def test_six_owner_records_preserve_frozen_audit_facts(self):
+        root = Path(__file__).resolve().parents[2]
+        evidence = json.loads((root / 'tests/integration/enum-owners-evidence.json').read_text())
+        derived = evidence['derived_owner_evidence']
+        audit = json.loads((root / derived['source_audit_ref']['file']).read_text())
+        original = audit['native_metadata']
+        rows = {row['historical_identity']: row for row in original['rows']}
+        self.assertEqual(derived['complete'], original['complete'])
+        self.assertEqual(derived['runtime_version'], original['runtime_version'])
+        self.assertEqual(derived['source_native_result_sha256'], audit['native_result_sha256'])
+        self.assertEqual(derived['source_native_receipt_sha256'], audit['native_receipt_sha256'])
+        self.assertEqual(derived['source_input_sha256'], original['input_sha256'])
+        self.assertEqual(len(derived['methods']), 6)
+        self.assertEqual({row['historical_identity'] for row in derived['methods']},
+                         set(evidence['mapping_only_identities']))
+        for method in derived['methods']:
+            source = rows[method['historical_identity']]
+            self.assertEqual(method['exists'], source['status'] == 'statically_found')
+            self.assertEqual(method['same_descriptor'], source['descriptor_matches_owner'])
+            self.assertEqual(method['defining_class'], source['defining_class'])
+            self.assertEqual(method['target_identity'],
+                             audit['classification_by_identity'][method['historical_identity']]['candidate_identity'])
+            self.assertTrue(method['verified'])
+
     def test_versions_do_not_share_validation_credit(self):
         records = [{'id': 'hou.' + name, 'signature_typed': True,
                     'validation_status': 'finite_evidence_recorded',
