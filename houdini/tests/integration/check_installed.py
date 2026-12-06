@@ -39,6 +39,7 @@ PROVIDER_FILES['pdg.types.schedulers.tbdeadline_utils'] = 'pdg-stubs/types/sched
 PROVIDER_FILES['pdg.utils'] = 'pdg-stubs/utils/__init__.pyi'
 PROVIDER_FILES['pdg.hda.ropconfig'] = 'pdg-stubs/hda/ropconfig.pyi'
 PROVIDER_FILES['pdg.parms'] = 'pdg-stubs/parms.pyi'
+PROVIDER_FILES['pdg.hda.ropwrapper'] = 'pdg-stubs/hda/ropwrapper.pyi'
 
 
 def main():

@@ -8,6 +8,7 @@ import hwebserver
 import pdg
 import pdg.hda.ropconfig
 import pdg.parms
+import pdg.hda.ropwrapper
 
 
 def polling_queries(service: pdg.Service) -> None:
