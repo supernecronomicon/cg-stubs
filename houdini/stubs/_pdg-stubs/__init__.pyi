@@ -4451,7 +4451,7 @@ class GraphContext(EventEmitter):
         Returns an absolute file path to a file on the PDG search path,
         or None of no file with the given name exists
         """
-    def getSharedServerInfo(self, arg0: str) -> _SharedServerInfo | None:
+    def getSharedServerInfo(self, arg0: str) -> dict[str, object] | None:
         """getSharedServerInfo(self: _pdg.GraphContext, arg0: str) -> PDG_ValueArgs
 
         Gets the meta data for an existing sharedserver instance
