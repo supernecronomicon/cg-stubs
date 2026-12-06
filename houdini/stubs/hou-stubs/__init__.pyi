@@ -100089,7 +100089,7 @@ def hscriptExpression(expression: str) -> float|str|Tuple[float,...]|Tuple[str,.
 
 
     '''
-def expressionGlobals() -> dict[str, Any]:
+def expressionGlobals() -> dict[str, object]:
     '''
 
     hou.expressionGlobals
