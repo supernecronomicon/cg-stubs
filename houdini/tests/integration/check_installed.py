@@ -18,6 +18,8 @@ MODULES = ('hou', 'pdg', '_pdg', '_pdgutils', 'hwebserver', 'haio')
 # This dependency is a submodule file, rather than a package __init__.pyi.
 PROVIDER_FILES = {module: module + '-stubs/__init__.pyi' for module in MODULES}
 PROVIDER_FILES['hrecipes.rtypes'] = 'hrecipes-stubs/rtypes.pyi'
+PROVIDER_FILES['pdg.types.utils.sql'] = 'pdg-stubs/types/utils/sql.pyi'
+PROVIDER_FILES['pdg.callback'] = 'pdg-stubs/callback.pyi'
 
 
 def main():
