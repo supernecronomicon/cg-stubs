@@ -1,3 +1,5 @@
+from pdg.types.schedulers import tbdeadline_utils as _tbut
+tbut = _tbut
 from pdg import CookError as CookError, ServiceError as ServiceError, attribFlag as attribFlag, scheduleResult as scheduleResult, serviceState as serviceState, tickResult as tickResult
 from pdgutils import PDGNetMessageType as PDGNetMessageType
 from pdgutils import mqGetError as mqGetError
