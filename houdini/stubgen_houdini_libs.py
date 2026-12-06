@@ -740,6 +740,7 @@ def package_stubs(
             if source.exists():
                 source_text = source.read_text(errors="replace")
                 text = restore_type_definitions(text, source_text)
+                text = restore_state_getters(text, source_text)
                 text = restore_enum_auto_values(text, source_text)
             text = fix_class_bodies(text)
             overlay = annotation_overlays.overlay_path(str(rel.with_suffix(".py")))
@@ -923,6 +924,70 @@ def restore_type_definitions(stub: str, source: str) -> str:
         if body
         else insert + "\n"
     )
+
+
+def restore_state_getters(stub: str, source: str) -> str:
+    """Keep explicit state getter types that stubgen's dunder filter drops.
+
+    Only copy ordinary no-argument getters with explicit, non-loose annotations.
+    Existing stub members win; representation and setter methods stay unchanged.
+    """
+    try:
+        source_tree = ast.parse(source)
+        stub_tree = ast.parse(stub)
+    except SyntaxError:
+        return stub
+    stub_classes = dict(class_bodies(stub_tree.body))
+    declarations: list[str] = []
+    signatures: list[str] = []
+    for scope, cls in dict(class_bodies(source_tree.body)).items():
+        target = stub_classes.get(scope)
+        if target is None or any(
+            "__getstate__" in defined_names(member) for member in target.body
+        ):
+            continue
+        bindings = [member for member in cls.body if "__getstate__" in defined_names(member)]
+        if not bindings:
+            continue
+        method = bindings[-1]
+        if not isinstance(method, ast.FunctionDef):
+            continue
+        args = method.args
+        positional = [*args.posonlyargs, *args.args]
+        if (
+            method.decorator_list
+            or len(positional) != 1
+            or positional[0].arg != "self"
+            or args.vararg or args.kwarg or args.kwonlyargs
+            or args.defaults or method.returns is None
+        ):
+            continue
+        # Quoted annotations can contain C++ doc types; do not reinterpret them.
+        if any(
+            isinstance(node, ast.Name) and node.id in {"Any", "Incomplete"}
+            or isinstance(node, ast.Attribute) and node.attr in {"Any", "Incomplete"}
+            or isinstance(node, ast.Constant) and isinstance(node.value, str)
+            or isinstance(node, ast.Call)
+            for node in ast.walk(method.returns)
+        ):
+            continue
+        # Build from the parsed signature, excluding runtime bodies and decorators.
+        receiver = "self, /" if args.posonlyargs else "self"
+        signature = f"def __getstate__({receiver}) -> {ast.unparse(method.returns)}: ..."
+        signatures.append(signature)
+        declaration = "@type_check_only\n" + signature
+        for name in reversed(scope):
+            body = "\n".join("    " + line for line in declaration.splitlines())
+            declaration = f"class {name}:\n{body}"
+        declarations.append(declaration)
+    if not declarations:
+        return stub
+    overlay = "\n".join(source_imports_for(signatures, stub, source_tree))
+    overlay += "\n" + "\n".join(declarations)
+    merged = annotation_overlays.merge(stub, overlay, stub=True)
+    if merged.unmatched:
+        raise ValueError(f"State getter restoration did not match: {merged.unmatched}")
+    return merged.code
 
 
 def is_auto_call(node: ast.expr) -> bool:

@@ -545,8 +545,17 @@ class OverlayTransformer(cst.CSTTransformer):
         qualname = ".".join(self.scope)
         self.scope.pop()
         matched_here = self.class_matched.pop()
-        if self.function_depth or not isinstance(updated_node.body, cst.IndentedBlock):
+        if self.function_depth:
             return updated_node
+        if isinstance(updated_node.body, cst.SimpleStatementSuite):
+            # An empty generated class may be written `class C: ...`.  Expand its
+            # suite before appending a stub-only declaration, retaining comments.
+            if not self.overlay.declared.get(qualname):
+                return updated_node
+            suite = updated_node.body
+            updated_node = updated_node.with_changes(body=cst.IndentedBlock(body=[
+                cst.SimpleStatementLine(body=suite.body, trailing_whitespace=suite.trailing_whitespace)
+            ]))
         overlay_bases = self.overlay.class_bases.get(qualname)
         if overlay_bases:
             updated_node = updated_node.with_changes(
