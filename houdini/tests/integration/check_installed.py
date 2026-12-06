@@ -20,6 +20,7 @@ PROVIDER_FILES = {module: module + '-stubs/__init__.pyi' for module in MODULES}
 PROVIDER_FILES['hrecipes.rtypes'] = 'hrecipes-stubs/rtypes.pyi'
 PROVIDER_FILES['pdg.types.utils.sql'] = 'pdg-stubs/types/utils/sql.pyi'
 PROVIDER_FILES['pdg.callback'] = 'pdg-stubs/callback.pyi'
+PROVIDER_FILES['pdg.types.schedulers.pythonscheduler'] = 'pdg-stubs/types/schedulers/pythonscheduler.pyi'
 
 
 def main():
