@@ -138,6 +138,41 @@ class PublicVersionsTest(unittest.TestCase):
             self.assertEqual(aliases['hou.Unknown'], 'Missing')
             self.assertIsNone(resolve('hou.CycleA.read', declarations, aliases, stars))
 
+    def test_geometry_query_usage_preserves_empty_shape_observations(self):
+        root = Path(__file__).resolve().parents[2]
+        evidence = json.loads((root / 'tests/integration/geometry-queries-evidence.json').read_text())
+        expected = {'hou.Geometry.' + method for method in (
+            'attribType', 'isValid', 'isReadOnly', 'pointCount', 'primCount', 'vertexCount',
+            'countUnusedPoints', 'point', 'prim', 'vertex', 'prims', 'iterPrims', 'primsOfType',
+            'iterPrimsOfType', 'containsPrimType', 'countPrimType', 'boundingBox',
+            'pointBoundingBox', 'primBoundingBox', 'nearestPoint', 'nearestPoints', 'findEdge')}
+        self.assertEqual(set(evidence['functions']), expected)
+        self.assertEqual(len(evidence['functions']), 22)
+        native = evidence['native']
+        self.assertEqual({row['historical_identity'] for row in native['methods']}, expected)
+        self.assertEqual(len(native['methods']), 22)
+        self.assertTrue(all(row['gate_passed'] for row in native['methods']))
+        self.assertTrue(native['owned_topology_preserved'])
+        self.assertEqual(native['target_invocation_gates_passed'], 22)
+        observations = {row['label']: row for row in native['nearest_points_observations']}
+        self.assertEqual(set(observations),
+                         {'nearest_two', 'selected_pattern', 'radius_filtered', 'empty_geometry'})
+        for row in observations.values():
+            self.assertEqual(row['result_type'], 'tuple')
+            self.assertFalse(row['is_none'])
+        for label in ('radius_filtered', 'empty_geometry'):
+            self.assertEqual(observations[label]['numbers'], [])
+        for field in ('newly_typed', 'existing_signature_improvements', 'property_annotation_improvements'):
+            self.assertEqual(evidence[field], 0)
+        installed_ref = evidence['installed_static']['evidence_ref']
+        installed = json.loads((root / installed_ref['file']).read_text())
+        self.assertEqual(set(installed['functions']), expected)
+        self.assertEqual(evidence['native_usage_delta'], 22)
+        self.assertEqual(installed['installed_usage_delta'], 22)
+        self.assertFalse(installed['installed_static']['source_shadow'])
+        for ref in [evidence['exercise_ref'], installed_ref, *evidence['caller_refs'], *evidence['priority_basis']]:
+            self.assertEqual(ref['sha256'], hashlib.sha256((root / ref['file']).read_bytes()).hexdigest())
+
     def test_element_attributes_count_twenty_owners_without_setup_credit(self):
         root = Path(__file__).resolve().parents[2]
         evidence = json.loads((root / 'tests/integration/element-attributes-evidence.json').read_text())
