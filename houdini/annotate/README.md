@@ -1785,3 +1785,13 @@ The default profile retains 78 positive fixtures, 627 exact errors, 26 project p
 This is installed project stubs plus SDK dependency types, not proof of PySide6 installation in the candidate, dependency-stub cleanliness, native Qt behavior or UI availability. No stub, wheel or dependency changed and no package was installed. Six older checker-input fingerprints retain their pre-change source revision.
 
 Newly typed, existing-signature and property improvements are zero; cumulative newly typed remains 166. Historical native links remain 657, installed links 696 and unresolved identities 499. The seven static assertions do not change those row counts or establish full usage. Full public unique denominator remains unknown. Continue the inventory-boundary assessment with the existing sole medium reviewer before another usage-only slice.
+
+### Import prerequisites beyond the original PDG inventory
+
+Seven public source modules were absent from the source census's original loaded inventory: pdg.hda, hda.ropconfig, hda.ropwrapper, hda.savehda, pdg.parms, types.schedulers.prtractor and utils.simple_mq. This is historical inventory membership, not a claim of current runtime absence. Later simple_mq import/identity proof is already available and is reused.
+
+A bounded source assessment separates direct module/class/definition call candidates and imports from function bodies. RopWrapper creates a scene node in its class body, while its command-line calls remain main-guarded. Save-dialog code retains Qt/UI prerequisites and prtractor retains external Tractor imports. RopConfig has no direct scope calls or imports; parms has only os/errno imports and no direct scope calls. Those facts select a focused later observation, not a transitive import-safety claim.
+
+The selected 59 source modules exactly match 59 stub modules. Current source function records reconcile as 823 already indexed/annotated and six special-method index omissions across 829 records. Existing representation/class-route proof is retained; those omissions are not six demonstrated typing gaps. Full public unique denominator remains unknown.
+
+Next prepare bounded normal imports and native/installed callers for minimal RopConfig configuration and three pure parms path helpers. Exclude RopWrapper scene effects, sectionoverrides file reads and resolveOutputFilenameParm directory creation. Use existing launcher/checker mechanisms and the sole medium reviewer. New typing/signature/property/native/installed deltas are zero; cumulative newly typed remains 166, historical native links 657, installed links 696 and unresolved identities 499. No SDK import, native/UI run, wheel, installation, dependency or merge occurred in this assessment.
