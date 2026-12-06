@@ -138,6 +138,48 @@ class PublicVersionsTest(unittest.TestCase):
             self.assertEqual(aliases['hou.Unknown'], 'Missing')
             self.assertIsNone(resolve('hou.CycleA.read', declarations, aliases, stars))
 
+    def test_metadata_options_preserve_owners_and_restore_full_snapshots(self):
+        root = Path(__file__).resolve().parents[2]
+        evidence = json.loads((root / 'tests/integration/metadata-options-evidence.json').read_text())
+        owners = ('Attrib', 'PointGroup', 'PrimGroup', 'VertexGroup')
+        expected = {'hou.' + owner + '.' + method for owner in owners
+                    for method in ('option', 'options', 'optionType', 'setOption', 'removeOption')}
+        self.assertEqual(set(evidence['functions']), expected)
+        self.assertEqual(len(evidence['functions']), 20)
+        native = evidence['native']
+        self.assertEqual({row['historical_identity'] for row in native['methods']}, expected)
+        self.assertEqual(len(native['methods']), 20)
+        self.assertTrue(all(row['gate_passed'] for row in native['methods']))
+        for flag in ('membership_preserved_before_cleanup', 'all_options_restored',
+                     'owned_groups_destroyed_fresh_lookups', 'owned_topology_preserved'):
+            self.assertTrue(native[flag])
+        observations = native['observations']
+        types = {'boolean': 'bool', 'integer': 'int', 'float': 'float', 'string': 'str',
+                 'vector2': 'Vector2', 'vector3': 'Vector3', 'vector4': 'Vector4',
+                 'quaternion': 'Quaternion', 'matrix3': 'Matrix3', 'matrix4': 'Matrix4',
+                 'int_array': 'tuple', 'float_array': 'tuple'}
+        for owner in owners:
+            self.assertEqual(observations[owner + '_integer_reassigned'], {'type': 'int', 'value': -7})
+            for label, kind in types.items():
+                value = observations[owner + '_' + label]
+                self.assertEqual(value['type'], kind)
+                self.assertEqual(observations[owner + '_' + label + '_setter_return'], 'NoneType')
+                if 'components' in value:
+                    self.assertTrue(all(type(component) is float for component in value['components']))
+            self.assertEqual(observations[owner + '_boolean_field_type'], 'Boolean')
+            self.assertEqual(observations[owner + '_int_array_field_type'], 'IntArray')
+            self.assertEqual(observations[owner + '_float_array_field_type'], 'FloatArray')
+        for field in ('newly_typed', 'existing_signature_improvements', 'property_annotation_improvements'):
+            self.assertEqual(evidence[field], 0)
+        self.assertEqual(evidence['native_usage_delta'], 20)
+        installed_ref = evidence['installed_static']['evidence_ref']
+        installed = json.loads((root / installed_ref['file']).read_text())
+        self.assertEqual(set(installed['functions']), expected)
+        self.assertEqual(installed['installed_usage_delta'], 20)
+        self.assertFalse(installed['installed_static']['source_shadow'])
+        for ref in [evidence['exercise_ref'], installed_ref, *evidence['caller_refs'], *evidence['priority_basis']]:
+            self.assertEqual(ref['sha256'], hashlib.sha256((root / ref['file']).read_bytes()).hexdigest())
+
     def test_color_values_keep_roundtrip_claims_and_noop_controls_explicit(self):
         root = Path(__file__).resolve().parents[2]
         evidence = json.loads((root / 'tests/integration/color-values-evidence.json').read_text())
