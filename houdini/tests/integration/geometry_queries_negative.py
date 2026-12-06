@@ -1,0 +1,26 @@
+import hou
+
+
+def invalid(geometry: hou.Geometry, point: hou.Point) -> None:
+    geometry.attribType(0)
+    geometry.isValid(0)
+    geometry.isReadOnly(0)
+    geometry.pointCount(0)
+    geometry.primCount(0)
+    geometry.vertexCount(0)
+    geometry.countUnusedPoints(0)
+    geometry.point("bad")
+    geometry.prim("bad")
+    geometry.vertex("bad")
+    geometry.prims(0)
+    geometry.iterPrims(0)
+    geometry.primsOfType(0)
+    geometry.iterPrimsOfType(0)
+    geometry.containsPrimType(0)
+    geometry.countPrimType(0)
+    geometry.boundingBox(0)
+    geometry.pointBoundingBox(0)
+    geometry.primBoundingBox(0)
+    geometry.nearestPoint(0)
+    geometry.nearestPoints(0, 2)
+    geometry.findEdge(0, point)

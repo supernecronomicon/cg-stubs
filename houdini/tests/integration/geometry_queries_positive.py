@@ -1,0 +1,35 @@
+import hou
+from collections.abc import Iterator
+from typing import assert_type
+
+
+def contracts(geometry: hou.Geometry, point: hou.Point) -> None:
+    assert_type(geometry.attribType(), hou.EnumValue[hou.attribType])
+    assert_type(geometry.isValid(), bool)
+    assert_type(geometry.isReadOnly(), bool)
+    assert_type(geometry.pointCount(), int)
+    assert_type(geometry.primCount(), int)
+    assert_type(geometry.vertexCount(), int)
+    assert_type(geometry.countUnusedPoints(), int)
+    assert_type(geometry.point(0), hou.Point | None)
+    assert_type(geometry.prim(0), hou.Prim | None)
+    assert_type(geometry.vertex(0), hou.Vertex | None)
+    assert_type(geometry.prims(), tuple[hou.Prim, ...])
+    assert_type(iter(geometry.iterPrims()), Iterator[hou.Prim])
+    assert_type(geometry.primsOfType(hou.primType.Polygon), tuple[hou.Prim, ...])
+    assert_type(iter(geometry.iterPrimsOfType(hou.primType.Polygon)), Iterator[hou.Prim])
+    assert_type(geometry.containsPrimType(hou.primType.Polygon), bool)
+    assert_type(geometry.countPrimType(hou.primType.Polygon), int)
+    assert_type(geometry.boundingBox(), hou.BoundingBox)
+    assert_type(geometry.pointBoundingBox(""), hou.BoundingBox)
+    assert_type(geometry.primBoundingBox(""), hou.BoundingBox)
+    assert_type(geometry.nearestPoint((0.01, 0.01, 0.0)), hou.Point | None)
+    assert_type(geometry.nearestPoints((0.01, 0.01, 0.0), 2), tuple[hou.Point, ...])
+    assert_type(geometry.findEdge(point, point), hou.Edge | None)
+    assert_type(geometry.containsPrimType("Poly"), bool)
+    assert_type(geometry.countPrimType("Poly"), int)
+    assert_type(geometry.boundingBox(hou.Matrix4(1.0)), hou.BoundingBox)
+    assert_type(geometry.pointBoundingBox(None), hou.BoundingBox)
+    assert_type(geometry.primBoundingBox(None), hou.BoundingBox)
+    assert_type(geometry.nearestPoint((0.01, 0.01, 0.0), ptgroup="1", max_radius=10.0), hou.Point | None)
+    assert_type(geometry.nearestPoints((0.01, 0.01, 0.0), 2, ptgroup="1 2", max_radius=10.0), tuple[hou.Point, ...])
