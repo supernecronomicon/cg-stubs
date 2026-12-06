@@ -20,6 +20,14 @@ class PublicVersionsTest(unittest.TestCase):
         self.assertEqual(report['mapping_counts'], dict(Counter(row['mapping_status'] for row in rows)))
         self.assertEqual(report['annotation_counts'], dict(Counter(row['annotation_status'] for row in rows)))
         by_identity = {row['historical_identity']: row for row in rows}
+        new_targets = report['new_target_declarations']
+        # New SDK declarations have no historical row; keep their cohort explicit.
+        self.assertTrue(set(by_identity).isdisjoint(item['identity'] for item in new_targets))
+        historical_owners = {row['target_identity'] for row in rows}
+        by_identity.update({item['identity']: {
+            'target_identity': item['identity'],
+            'declaration_owner': item['declaration_owner'],
+        } for item in new_targets})
         owners = set()
         for update in report['evidence_updates']:
             evidence = json.loads((root / update['file']).read_text())
@@ -46,6 +54,11 @@ class PublicVersionsTest(unittest.TestCase):
             'rows_with_linked_native_evidence': sum(bool(row['target_native_evidence_ref']) for row in rows),
             'rows_with_linked_installed_static_evidence': sum(bool(row['target_static_evidence_ref']) for row in rows),
             'newly_typed': len(owners),
+            'newly_typed_historical_owners': len(owners & historical_owners),
+            'newly_typed_new_target_owners': len(owners - historical_owners),
+            'new_target_annotation_counts': dict(Counter(item['declaration_owner']['annotation_status'] for item in new_targets)),
+            'new_target_with_linked_installed_static_evidence': sum(bool(item.get('target_static_evidence_ref')) for item in new_targets),
+            'new_target_with_linked_native_evidence': sum(bool(item.get('target_native_evidence_ref')) for item in new_targets),
         }
         for field, count in expected.items():
             with self.subTest(field=field):

@@ -22,6 +22,7 @@ PROVIDER_FILES['pdg.types.utils.sql'] = 'pdg-stubs/types/utils/sql.pyi'
 PROVIDER_FILES['pdg.callback'] = 'pdg-stubs/callback.pyi'
 PROVIDER_FILES['pdg.types.schedulers.pythonscheduler'] = 'pdg-stubs/types/schedulers/pythonscheduler.pyi'
 PROVIDER_FILES['pdg.scheduler'] = 'pdg-stubs/scheduler.pyi'
+PROVIDER_FILES['pdg.types.schedulers.prtractor'] = 'pdg-stubs/types/schedulers/prtractor.pyi'
 
 
 def main():

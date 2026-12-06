@@ -9,7 +9,7 @@ import PySide6.QtWidgets
 
 _MenuT = TypeVar("_MenuT", bound=PySide6.QtWidgets.QMenu)
 
-_MenuActionKwargs: TypeAlias = hou._MenuActionKwargs
+_MenuActionKwargs: TypeAlias = dict[str, object]
 
 ICON_SIZE: int
 
@@ -38,21 +38,21 @@ class XMLMenuParser:
     @overload
     def generateMenu(
         self,
-        kwargs: MutableMapping[str, Any],
+        kwargs: MutableMapping[str, object],
         menu: None = ...,
         actionitem_callback: Callable[[_MenuActionKwargs], object] | None = ...,
     ) -> PySide6.QtWidgets.QMenu: ...
     @overload
     def generateMenu(
         self,
-        kwargs: MutableMapping[str, Any],
+        kwargs: MutableMapping[str, object],
         menu: _MenuT,
         actionitem_callback: Callable[[_MenuActionKwargs], object] | None = ...,
     ) -> _MenuT: ...
     def handleKeyPress(
         self,
         keystring: str,
-        kwargs: MutableMapping[str, Any],
+        kwargs: MutableMapping[str, object],
         actionitem_callback: Callable[[_MenuActionKwargs], object] | None = ...,
         hotkey_context: str | None = ...,
     ) -> bool: ...

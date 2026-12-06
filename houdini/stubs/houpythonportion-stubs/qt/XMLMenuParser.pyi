@@ -12,7 +12,7 @@ from typing import TypeAlias
 from typing import TypeVar
 import hou
 _MenuT = TypeVar('_MenuT', bound=PySide6.QtWidgets.QMenu)
-_MenuActionKwargs: TypeAlias = hou._MenuActionKwargs
+_MenuActionKwargs: TypeAlias = dict[str, object]
 ICON_SIZE: int
 
 class _MenuTitleLabel(QtWidgets.QLabel):
@@ -172,10 +172,10 @@ parseFiles(self, xmlfilename)
 
 """
     @typing.overload
-    def generateMenu(self, kwargs: MutableMapping[str, Any], menu: None = ..., actionitem_callback: Callable[[_MenuActionKwargs], object] | None = ...) -> PySide6.QtWidgets.QMenu: ...
+    def generateMenu(self, kwargs: MutableMapping[str, object], menu: None = ..., actionitem_callback: Callable[[_MenuActionKwargs], object] | None = ...) -> PySide6.QtWidgets.QMenu: ...
     @typing.overload
-    def generateMenu(self, kwargs: MutableMapping[str, Any], menu: _MenuT, actionitem_callback: Callable[[_MenuActionKwargs], object] | None = ...) -> _MenuT: ...
-    def handleKeyPress(self, keystring: str, kwargs: MutableMapping[str, Any], actionitem_callback: Callable[[_MenuActionKwargs], object] | None = None, hotkey_context: str | None = None) -> bool:
+    def generateMenu(self, kwargs: MutableMapping[str, object], menu: _MenuT, actionitem_callback: Callable[[_MenuActionKwargs], object] | None = ...) -> _MenuT: ...
+    def handleKeyPress(self, keystring: str, kwargs: MutableMapping[str, object], actionitem_callback: Callable[[_MenuActionKwargs], object] | None = None, hotkey_context: str | None = None) -> bool:
         """
 handleKeyPress(self, keystring, kwargs, actionitem_callback) -> bool
 
