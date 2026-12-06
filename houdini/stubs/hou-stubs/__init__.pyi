@@ -1,3 +1,5 @@
+from collections.abc import MutableMapping, Callable
+from typing import type_check_only
 from collections.abc import Buffer, Callable, Generator, Iterable, Iterator, Mapping, MutableMapping, Sequence
 from types import TracebackType
 from typing import Any, Literal, NoReturn, Never, Protocol, Required, SupportsInt, Tuple, TypeAlias, TypedDict, TypeVar, Unpack
@@ -52149,11 +52151,11 @@ class hda:
     @staticmethod
     def reloadHDAModule(hda_module: HDAModule) -> None: ...
     @staticmethod
-    def setStateEventCallback(hda_globals: MutableMapping[str, Any], state_name: str, event_name: str, callback: Callable[..., object]) -> None: ...
-    @staticmethod
     def reloadHDAViewerStateModule(hda_module: HDAViewerStateModule) -> None: ...
     @staticmethod
     def reloadHDAViewerHandleModule(hda_module: HDAViewerHandleModule) -> None: ...
+    @staticmethod
+    def setStateEventCallback(hda_globals: MutableMapping[str, object], state_name: str, event_name: str, callback: Callable[..., object]) -> None: ...
 
 class HDADefinition:
     """
