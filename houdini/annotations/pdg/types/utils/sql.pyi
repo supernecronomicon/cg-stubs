@@ -11,7 +11,7 @@ def get_column_type(data: object, column_name: str) -> tuple[type[int | str | fl
 
 # The attribute's values, its only value, or the paths of the output files with the tag; a
 # python object attribute's value may be anything.
-def get_by_data_tag(tag: str, upstream_item: _pdg.WorkItem | None) -> Any: ...
+def get_by_data_tag(tag: str, upstream_item: _pdg.WorkItem | None) -> object: ...
 def construct_select_query(
     table_name: str,
     extract_all: int,
