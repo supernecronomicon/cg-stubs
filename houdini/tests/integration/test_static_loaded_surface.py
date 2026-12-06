@@ -191,3 +191,33 @@ class StaticSurfaceTest(unittest.TestCase):
         self.assertEqual(fingerprint['path'], 'tests/integration/static_loaded_surface.py')
         self.assertTrue(fingerprint['source_revision'].startswith('e521be5'))
         self.assertEqual(fingerprint['sha256'], 'c95af3fbd899f9669c6151f0399e4cec6d9b45372c7f21490fa46190da006cdb')
+
+    def test_enum_route_followup_repairs_one_export_without_usage_credit(self):
+        root = Path(__file__).resolve().parents[2]
+        evidence = json.loads((root / 'tests/integration/ik-enum-route-evidence.json').read_text())
+        native = evidence['native']
+        self.assertTrue(native['same_backing_class'])
+        self.assertTrue(native['distinct_stored_constants'])
+        self.assertEqual(native['target_method_invocations'], 0)
+        self.assertEqual(set(native['constants']), {'Position', 'Orientation', 'All'})
+        self.assertTrue(all(row['exact_enum_value_type'] for row in native['constants'].values()))
+        self.assertEqual(evidence['export_improvements'], 1)
+        self.assertEqual(evidence['functions'], [])
+        for field in ('newly_typed', 'existing_signature_improvements',
+                      'property_annotation_improvements', 'native_usage_delta', 'installed_usage_delta'):
+            self.assertEqual(evidence[field], 0)
+        installed = json.loads((root / evidence['installed_static']['evidence_ref']['file']).read_text())
+        followup = installed['name_inspection_followup']
+        self.assertEqual((followup['missing_route_before'], followup['missing_route_after']), (22, 0))
+        self.assertEqual(followup['remaining_operator_diagnostics'], 124)
+        self.assertEqual(installed['installed_static']['diagnostics']['ik_enum_route_positive.py'], [])
+        self.assertEqual(installed['installed_static']['diagnostics']['ik_enum_route_negative.py'],
+                         [[5, 5, 'attr-defined'], [6, 31, 'arg-type'], [7, 5, 'call-arg']])
+        import ast
+        for path in ('annotations/hou.pyi', 'stubs/hou-stubs/__init__.pyi'):
+            cls = next(node for node in ast.parse((root / path).read_text()).body
+                       if isinstance(node, ast.ClassDef) and node.name == 'ik')
+            alias = next(node for node in cls.body if isinstance(node, ast.AnnAssign)
+                         and ast.unparse(node.target) == 'targetType')
+            self.assertEqual(ast.unparse(alias.value), '_ik_targetType')
+            self.assertEqual(ast.unparse(alias.annotation), 'TypeAlias')

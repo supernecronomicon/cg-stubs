@@ -4784,6 +4784,7 @@ class hipFile:
 
 
 class ik:
+    targetType: TypeAlias = _ik_targetType
     Joint: TypeAlias = _ik_Joint
     Skeleton: TypeAlias = _ik_Skeleton
     Target: TypeAlias = _ik_Target
