@@ -138,6 +138,44 @@ class PublicVersionsTest(unittest.TestCase):
             self.assertEqual(aliases['hou.Unknown'], 'Missing')
             self.assertIsNone(resolve('hou.CycleA.read', declarations, aliases, stars))
 
+    def test_geometry_cleanup_keeps_failed_iterator_separate_from_passing_sequence(self):
+        root = Path(__file__).resolve().parents[2]
+        evidence = json.loads((root / 'tests/integration/geometry-copy-cleanup-evidence.json').read_text())
+        expected = {'hou.Geometry.' + name for name in ('__init__', 'createPolygon', 'createPolygons',
+                    'copy', 'merge', 'freeze', 'deletePoints', 'deletePrims', 'clear')}
+        self.assertEqual(set(evidence['functions']), expected)
+        self.assertEqual(len(evidence['functions']), 9)
+        self.assertEqual(evidence['newly_typed'], 0)
+        self.assertEqual(evidence['existing_signature_improvements'], 1)
+        partial = evidence['preserved_partial_native']
+        self.assertEqual((partial['passed'], partial['total']), (5, 9))
+        self.assertTrue(partial['no_full_gate_credit'])
+        native = evidence['native']
+        self.assertTrue(native['complete'])
+        self.assertEqual({row['historical_identity'] for row in native['methods']}, expected)
+        self.assertTrue(native['independent_source_preserved'])
+        self.assertTrue(native['owned_targets_intentionally_mutated'])
+        freeze = next(row['observed'] for row in native['methods']
+                      if row['historical_identity'] == 'hou.Geometry.freeze')
+        self.assertFalse(freeze['identity_or_copy_isolation_claimed'])
+        self.assertFalse(freeze['live_sop_claimed'])
+        installed = json.loads((root / evidence['installed_static']['evidence_ref']['file']).read_text())
+        self.assertEqual(installed['installed_static']['diagnostics']['geometry_copy_cleanup_positive.py'], [])
+        self.assertIn([14, 25, 'arg-type'],
+                      installed['installed_static']['diagnostics']['geometry_copy_cleanup_negative.py'])
+        self.assertFalse(evidence['installed_baseline']['iterator_diagnostic_before'])
+        self.assertTrue(evidence['installed_baseline']['iterator_diagnostic_after'])
+        # The correction belongs to both canonical overlay and generated shipped declaration.
+        import ast
+        signatures = []
+        for path in ('annotations/hou.pyi', 'stubs/hou-stubs/__init__.pyi'):
+            cls = next(node for node in ast.parse((root / path).read_text()).body
+                       if isinstance(node, ast.ClassDef) and node.name == 'Geometry')
+            method = next(node for node in cls.body if isinstance(node, ast.FunctionDef)
+                          and node.name == 'deletePoints')
+            signatures.append(ast.unparse(method.args.posonlyargs[1].annotation))
+        self.assertEqual(signatures, ['Sequence[Point] | PointGroup'] * 2)
+
     def test_metadata_options_preserve_owners_and_restore_full_snapshots(self):
         root = Path(__file__).resolve().parents[2]
         evidence = json.loads((root / 'tests/integration/metadata-options-evidence.json').read_text())
