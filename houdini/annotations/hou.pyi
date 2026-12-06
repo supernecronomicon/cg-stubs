@@ -5460,7 +5460,7 @@ class HDAViewerHandleModule:
 
 
 class SwigPyIterator:
-    # SWIG exposes no constructor. Values and undocumented subtraction remain opaque.
+    # SWIG exposes no constructor. Iterator values remain opaque.
     @replace
     def __init__(self, *, no_constructor: Never) -> None: ...
     @replace
@@ -5494,7 +5494,7 @@ class SwigPyIterator:
     @replace
     def __add__(self, n: int) -> SwigPyIterator: ...
     @replace
-    def __sub__(self, *args: object) -> object: ...
+    def __sub__(self, other: SwigPyIterator, /) -> int: ...
     @replace
     def __iter__(self) -> SwigPyIterator: ...
 
