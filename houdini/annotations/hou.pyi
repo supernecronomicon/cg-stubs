@@ -5449,3 +5449,11 @@ class SopVerb:
 
 class HDAModule:
     def __getattr__(self, name: str) -> object: ...
+
+
+class HDAViewerStateModule:
+    def __getattr__(self, name: str) -> object: ...
+
+
+class HDAViewerHandleModule:
+    def __getattr__(self, name: str) -> object: ...
