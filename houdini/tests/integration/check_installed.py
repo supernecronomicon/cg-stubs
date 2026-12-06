@@ -40,6 +40,7 @@ PROVIDER_FILES['pdg.utils'] = 'pdg-stubs/utils/__init__.pyi'
 PROVIDER_FILES['pdg.hda.ropconfig'] = 'pdg-stubs/hda/ropconfig.pyi'
 PROVIDER_FILES['pdg.parms'] = 'pdg-stubs/parms.pyi'
 PROVIDER_FILES['pdg.hda.ropwrapper'] = 'pdg-stubs/hda/ropwrapper.pyi'
+PROVIDER_FILES['pdg.job.mqrelay'] = 'pdg-stubs/job/mqrelay.pyi'
 
 
 def main():

@@ -9,6 +9,7 @@ import pdg
 import pdg.hda.ropconfig
 import pdg.parms
 import pdg.hda.ropwrapper
+import pdg.job.mqrelay
 
 
 def polling_queries(service: pdg.Service) -> None:
