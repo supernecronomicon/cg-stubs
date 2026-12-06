@@ -59,6 +59,28 @@ class DocumentationTests(unittest.TestCase):
         self.assertEqual(page['status'], 'unterminated_example')
         self.assertFalse(page['member_records'])
 
+    def test_pdg_root_types_and_internal_tags(self):
+        page = page_records('= pdg.F =\n#type: pyclass\n#tags: internal tagattributes\n@methods\n::`read(self)`\n::`value`', 'pdg/F.txt', package='pdg')
+        self.assertEqual(page['status'], 'recognized_page')
+        self.assertEqual([(x['name'], x['kind']) for x in page['member_records']], [('read', 'method')])
+        self.assertEqual(len(page['unsupported_headings']), 1)
+        self.assertTrue(page['explicit_internal_tag'])
+        self.assertEqual(page['tag_records'], [{'line': 3, 'tags': ['internal', 'tagattributes']}])
+        for kind in ('pymodule', 'pypackage'):
+            result = page_records('= pdg =\n#type: ' + kind + '\n@functions\n::`f()`', 'pdg/index.txt', package='pdg')
+            self.assertEqual(result['member_records'][0]['kind'], 'function')
+        self.assertEqual(page_records('= pdg.F =\n#type: homclass', 'pdg/F.txt', package='pdg')['status'], 'unsupported_metadata')
+        self.assertEqual(page_records('= pdg.F =\n#type: pyclass', 'pdg/F.txt')['status'], 'unsupported_metadata')
+        self.assertEqual(page_records('= pdg.F() =\n#type: pyclass', 'pdg/F.txt', package='pdg')['status'], 'unsupported_metadata')
+
+    def test_explicit_root_selection_excludes_siblings(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = self.make_zip(Path(temp), [('pdg/F.txt', '= pdg.F =\n#type: pyclass'), ('pdgd/F.txt', ''), ('pdgutils/F.txt', ''), ('hou/F.txt', '= hou.F =\n#type: homclass')])
+            self.assertEqual([x['member'] for x in documentation_records(path, package='pdg')['selected_pages']], ['pdg/F.txt'])
+            self.assertEqual([x['member'] for x in documentation_records(path)['selected_pages']], ['hou/F.txt'])
+            with self.assertRaises(DocumentationLimit):
+                documentation_records(path, package='other')
+
     def make_zip(self, root, entries):
         path = root / 'docs.zip'
         with warnings.catch_warnings():
