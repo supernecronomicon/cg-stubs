@@ -34,7 +34,9 @@ def declaration_index(stubs):
     """
     declarations, aliases, stars, fingerprints = {}, {}, {}, {}
     roots = ('hou-stubs', 'pdg-stubs', '_pdg-stubs', '_pdgutils-stubs',
-             'hwebserver-stubs', 'haio-stubs', '_houfs-stubs', 'houshfs-stubs')
+             'hwebserver-stubs', 'haio-stubs', '_houfs-stubs', 'houshfs-stubs',
+             '_hwebserver-stubs', '_haio-stubs', '_houshfs-stubs',
+             'pdgutils-stubs', 'pdgjob-stubs')
     for package in roots:
         for path in sorted((stubs / package).rglob('*.pyi')):
             rel = path.relative_to(stubs)
