@@ -104,8 +104,75 @@ def source_bindings(text, module, *, package=False, max_nodes=200000):
     return sorted(records.values(), key=lambda row: (row['identity'], row['kind']))
 
 
+CLASS_ROOTS = ('pdg', '_pdg', 'pdgutils', '_pdgutils')
+
+
+def class_route_inventory(stubs, bindings, aliases, stars, functions, *, max_files=512,
+                          max_file_bytes=2 * 1024 * 1024,
+                          max_total_bytes=40 * 1024 * 1024):
+    """Class presence and route equality, separate from function annotation status."""
+    classes, fingerprints = {}, {}
+    paths = [(root, path) for root in CLASS_ROOTS
+             for path in sorted((stubs / (root + '-stubs')).rglob('*.pyi'))]
+    if len(paths) > max_files:
+        raise CensusLimit('class stub file cap reached')
+    total = 0
+    for root, path in paths:
+        content = path.read_bytes()
+        total += len(content)
+        if len(content) > max_file_bytes or total > max_total_bytes:
+            raise CensusLimit('class stub byte cap reached')
+        relative = path.relative_to(stubs / (root + '-stubs'))
+        suffix = module_name(relative)
+        module = root + ('.' + suffix if suffix else '')
+        fingerprints[str(path.relative_to(stubs))] = hashlib.sha256(content).hexdigest()
+        for row in source_bindings(content.decode('utf-8'), module,
+                                   package=path.name == '__init__.pyi'):
+            if row['kind'] == 'class':
+                classes[row['identity']] = {
+                    'file': 'stubs/' + str(path.relative_to(stubs)),
+                    'locations': row['locations']}
+    routes, unclassified, declared = [], [], []
+    for row in bindings:
+        if not row['public']:
+            continue
+        if row['kind'] == 'class':
+            target = resolve(row['identity'], classes, aliases, stars)
+            declared.append({'identity': row['identity'], 'target_identity': target,
+                             'target_found': target in classes,
+                             'logical_path': row['logical_path'], 'locations': row['locations']})
+        if row['kind'] != 'import':
+            continue
+        for location in row['locations']:
+            origin = resolve(location['origin'], classes, aliases, stars)
+            provenance = {'identity': row['identity'], 'origin': location['origin'],
+                          'logical_path': row['logical_path'], 'location': location}
+            if origin not in classes:
+                function = resolve(location['origin'], functions, aliases, stars)
+                unclassified.append({**provenance,
+                    'reason': 'indexed_function_origin' if function in functions
+                              else 'origin_not_in_selected_class_or_function_index',
+                    'origin_root_selected': location['origin'].split('.')[0] in CLASS_ROOTS})
+                continue
+            target = resolve(row['identity'], classes, aliases, stars)
+            routes.append({**provenance, 'canonical_origin': origin,
+                'origin_declaration': classes[origin], 'target_identity': target,
+                'status': 'matches_origin' if target == origin else
+                          'different_class' if target in classes else 'unresolved_route'})
+    return {'selected_class_roots': list(CLASS_ROOTS), 'stub_fingerprints': fingerprints,
+            'indexed_classes': len(classes), 'imported_class_routes': routes,
+            'route_status_counts': dict(Counter(row['status'] for row in routes)),
+            'unclassified_import_origins': unclassified, 'source_class_candidates': declared,
+            'source_class_candidates_count': len(declared),
+            'source_class_index_matches': sum(row['target_found'] for row in declared),
+            'limits': ['Class presence only; no class/function annotation status, owner denominator or usage credit.',
+                       'Unclassified origins include functions, values, modules, unresolved classes and out-of-scope roots.',
+                       'Existing alias resolver does not infer conditional stub aliases, inheritance or dynamic export behavior.',
+                       'Index matches do not establish strict-checker export or runtime availability.']}
+
+
 def census(libs, stubs, loaded_modules, *, max_files=512, max_file_bytes=2 * 1024 * 1024,
-           max_total_bytes=40 * 1024 * 1024):
+           max_total_bytes=40 * 1024 * 1024, include_class_routes=False):
     """Use the generator's logical paths and precedence, including extra roots."""
     declarations, aliases, stars, fingerprints = declaration_index(stubs)
     result = {'complete': False, 'source_modules': [], 'bindings': [], 'parse_failures': [],
@@ -181,4 +248,12 @@ def census(libs, stubs, loaded_modules, *, max_files=512, max_file_bytes=2 * 102
     result['candidate_status_counts'] = dict(Counter(row['status'] for row in public_functions))
     result['public_property_candidates'] = sum(row['public'] and row['kind'] == 'property'
                                                 for row in result['bindings'])
+    if include_class_routes:
+        try:
+            result['class_route_inventory'] = class_route_inventory(
+                stubs, result['bindings'], aliases, stars, declarations,
+                max_files=max_files, max_file_bytes=max_file_bytes, max_total_bytes=max_total_bytes)
+        except (CensusLimit, SyntaxError, UnicodeError, RecursionError) as error:
+            result['complete'] = False
+            result['class_route_failure'] = {'error_type': type(error).__name__, 'message': str(error)}
     return result
