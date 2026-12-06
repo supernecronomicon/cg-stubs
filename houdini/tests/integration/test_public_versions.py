@@ -192,6 +192,27 @@ class PublicVersionsTest(unittest.TestCase):
                         dict(evidence, complete=1), dict(evidence, runtime_version='22.0.429')]:
             self.assertEqual(verified_method_aliases(invalid, declarations), {})
 
+    def test_remaining_owner_audit_covers_frozen_cohort_once(self):
+        root = Path(__file__).resolve().parents[2]
+        audit = json.loads((root / 'tests/integration/remaining-owner-audit-evidence.json').read_text())
+        inputs = json.loads((root / audit['input_ref']['file']).read_text())
+        native = audit['native_metadata']
+        identities = inputs['identities']
+        self.assertEqual(len(identities), 852)
+        self.assertEqual(len(set(identities)), 852)
+        self.assertEqual(Counter(row['historical_identity'] for row in native['rows']), Counter(identities))
+        self.assertEqual(set(audit['classification_by_identity']), set(identities))
+        self.assertEqual(audit['classification_counts'], dict(Counter(
+            row['classification'] for row in audit['classification_by_identity'].values())))
+        self.assertTrue(native['complete'])
+        self.assertTrue(native['cleanup_preserved_scene'])
+        self.assertEqual(native['runtime_version'], '22.0.508')
+        self.assertEqual(native['input_sha256'], audit['input_ref']['sha256'])
+        self.assertEqual(native['exercise_sha256'], audit['exercise_ref']['sha256'])
+        for field in ('newly_typed', 'existing_signature_improvements',
+                      'property_annotation_improvements', 'native_usage_delta', 'installed_usage_delta'):
+            self.assertEqual(audit[field], 0)
+
     def test_versions_do_not_share_validation_credit(self):
         records = [{'id': 'hou.' + name, 'signature_typed': True,
                     'validation_status': 'finite_evidence_recorded',
