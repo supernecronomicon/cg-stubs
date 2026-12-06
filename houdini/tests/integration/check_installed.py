@@ -25,6 +25,8 @@ PROVIDER_FILES['pdg.scheduler'] = 'pdg-stubs/scheduler.pyi'
 PROVIDER_FILES['pdg.types.schedulers.prtractor'] = 'pdg-stubs/types/schedulers/prtractor.pyi'
 PROVIDER_FILES['pdg.utils.mq'] = 'pdg-stubs/utils/mq.pyi'
 PROVIDER_FILES['pdg.types.houdini.hqueue'] = 'pdg-stubs/types/houdini/hqueue.pyi'
+PROVIDER_FILES['pdg.job.callbackserver'] = 'pdg-stubs/job/callbackserver.pyi'
+PROVIDER_FILES['pdgjob.pdgmq'] = 'pdgjob-stubs/pdgmq.pyi'
 
 
 def main():
