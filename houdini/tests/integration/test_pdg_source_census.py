@@ -4,12 +4,122 @@ from collections import Counter
 import hashlib
 import json
 import tempfile
+import subprocess
 import unittest
 
-from pdg_source_census import CensusLimit, census, class_route_inventory, module_name, source_bindings
+from pdg_source_census import CensusLimit, census, class_route_inventory, companion_registrations, module_name, source_bindings
 
 
 class PdgSourceCensusTest(unittest.TestCase):
+    def test_companion_registration_projection_keeps_source_and_public_routes_separate(self):
+        text = """
+import hou
+from houpythonportion.__utils__ import _addMethod, _addStaticMethod, _addFunction
+@_addMethod(hou.Node)
+def read(self):
+    @_addMethod(hou.Node)
+    def local(self): ...
+if available:
+    @_addStaticMethod(hou.Node)
+    def read(): ...
+@_addFunction(hou)
+def top(): ...
+@_addMethod(factory())
+def dynamic(self): ...
+@_addMethod(hou.Node, bad=True)
+def keyword(self): ...
+"""
+        bindings = source_bindings(text, 'houpythonportion.Node')
+        declarations = {name: {'annotation_status': 'annotated_by_existing_check'}
+                        for name in ['hou.Node.read', 'hou.top']}
+        candidates = companion_registrations(bindings, declarations, {}, {})
+        self.assertEqual(len(candidates), 5)
+        reads = [r for r in candidates if r['projected_identity'] == 'hou.Node.read']
+        self.assertEqual(len(reads), 2)
+        self.assertTrue(all(r['supported_source_mapping'] for r in reads))
+        self.assertTrue(any(r['source_location']['conditional_containers'] for r in reads))
+        self.assertFalse(any(r['source_identity'].endswith('.local') for r in candidates))
+        self.assertTrue(any(r['projected_identity'] == 'hou.top' and r['supported_source_mapping']
+                            for r in candidates))
+        self.assertEqual(sum(r['supported_source_mapping'] for r in candidates), 3)
+        self.assertTrue(all(not r['runtime_reachability_established'] for r in candidates))
+
+    def test_companion_shadowing_aliases_and_star_imports_are_not_confirmed(self):
+        suffix = '\n@_addMethod(hou.Node)\ndef read(self): ...\n'
+        valid = 'import hou\nfrom houpythonportion.__utils__ import _addMethod\n'
+        for prefix in ('import other as hou\nfrom houpythonportion.__utils__ import _addMethod\n',
+                       'import hou\nfrom unrelated import _addMethod\n',
+                       valid + '_addMethod = replacement\n',
+                       valid + 'hou = replacement\n',
+                       valid + 'from uncertain import *\n',
+                       valid + 'for hou in values:\n pass\n',
+                       valid + 'with value as hou:\n pass\n',
+                       valid + 'hou, other = values\n',
+                       valid + 'del hou\n',
+                       valid + '@(hou := replacement)\ndef unrelated(): pass\n',
+                       valid + 'if (hou := value):\n pass\n',
+                       valid + 'try:\n pass\nexcept Error as hou:\n pass\n',
+                       valid + 'match value:\n case {"key": hou}: pass\n',
+                       'if condition:\n import hou\nfrom houpythonportion.__utils__ import _addMethod\n'):
+            row = companion_registrations(source_bindings(prefix + suffix, 'houpythonportion.Node'), {}, {}, {})[0]
+            self.assertFalse(row['supported_source_mapping'])
+            self.assertIsNone(row['target_identity'])
+        renamed = companion_registrations(source_bindings(valid +
+            '@_addMethod(hou.Node)\n@rename\ndef read(self): ...', 'houpythonportion.Node'), {}, {}, {})[0]
+        self.assertFalse(renamed['decorator_stack_supported'])
+        self.assertFalse(renamed['supported_source_mapping'])
+        pure = companion_registrations(source_bindings(valid +
+            '@_addMethod(hou.Node)\n@_addMethod(hou.OpNode)\ndef read(self): ...',
+            'houpythonportion.Node'), {}, {}, {})
+        self.assertEqual(len(pure), 2)
+        self.assertTrue(all(r['supported_source_mapping'] for r in pure))
+        class_rows = source_bindings('''
+class Local:
+    import hou
+    from houpythonportion.__utils__ import _addMethod
+    for hou in values:
+        pass
+    @_addMethod(hou.Node)
+    def read(self): ...
+''', 'houpythonportion.Node')
+        class_candidate = companion_registrations(class_rows, {}, {}, {})[0]
+        self.assertFalse(class_candidate['module_scope_supported'])
+        self.assertFalse(class_candidate['supported_source_mapping'])
+        aliased = source_bindings('import hou\nfrom houpythonportion.__utils__ import _addMethod as register\n'
+                                  '@register(hou.Node)\ndef read(self): ...', 'houpythonportion.Node')
+        self.assertEqual(companion_registrations(aliased, {}, {}, {}), [])
+        function = next(r for r in aliased if r['kind'] == 'function')
+        self.assertEqual(function['locations'][0]['decorators'], ['register(hou.Node)'])
+
+    def test_saved_companion_census_preserves_registration_and_runtime_limits(self):
+        root = Path(__file__).resolve().parents[2]
+        evidence = json.loads((root / 'tests/integration/companion-source-evidence.json').read_text())
+        self.assertTrue(evidence['complete'])
+        self.assertEqual(evidence['source_file_count'], 82)
+        candidates = evidence['registration_candidates']
+        self.assertEqual(len(candidates), 273)
+        public = [r for r in candidates if r['supported_source_mapping'] and r['public_projected_identity']]
+        self.assertEqual(len(public), 266)
+        self.assertEqual(evidence['public_registration_annotation_counts'],
+                         {'annotated_by_existing_check': 264, 'unresolved_index': 2})
+        self.assertEqual(dict(Counter(r['annotation_status'] for r in public)),
+                         evidence['public_registration_annotation_counts'])
+        self.assertTrue(all(not r['runtime_reachability_established'] for r in candidates))
+        absent = evidence['outside_loaded_public_candidates']
+        self.assertEqual(len(absent), 50)
+        self.assertTrue(all(r['projected_identity'].startswith(('hou.ui.', 'hou.qt.')) for r in absent))
+        self.assertTrue(all(r['observed_parent'] is None and not r['observed_exposure'] for r in absent))
+        self.assertEqual({r['projected_identity'] for r in public if r['annotation_status'] == 'unresolved_index'},
+                         {'hou.ik.Joint.hasRotationLimits', 'hou.ik.Joint.hasTranslationLimits'})
+        self.assertTrue(all(r['observed_exposure'] for r in public if r['annotation_status'] == 'unresolved_index'))
+        for key in ('adapter_ref', 'test_ref', 'metadata_basis_ref', 'class_alias_basis_ref', 'primary_source_basis_ref'):
+            ref = evidence[key]
+            self.assertEqual(hashlib.sha256((root / ref['file']).read_bytes()).hexdigest(), ref['sha256'])
+        for key in ('newly_typed', 'existing_signature_improvements', 'property_annotation_improvements',
+                    'native_usage_delta', 'installed_usage_delta'):
+            self.assertEqual(evidence[key], 0)
+        self.assertFalse(evidence['full_public_denominator_known'])
+
     def test_saved_primary_hou_census_retains_ui_and_alias_limits(self):
         root = Path(__file__).resolve().parents[2]
         evidence = json.loads((root / 'tests/integration/hou-source-census-evidence.json').read_text())
@@ -46,7 +156,9 @@ class PdgSourceCensusTest(unittest.TestCase):
         self.assertEqual(evidence['unexpanded_class_alias_candidates'], 5)
         for field in ('adapter_ref', 'resolver_ref', 'metadata_basis_ref'):
             ref = evidence[field]
-            self.assertEqual(hashlib.sha256((root / ref['file']).read_bytes()).hexdigest(), ref['sha256'])
+            content = ((root / ref['file']).read_bytes() if 'file' in ref else
+                       subprocess.check_output(['git', 'show', ref['source_revision'] + ':houdini/' + ref['path']], cwd=root))
+            self.assertEqual(hashlib.sha256(content).hexdigest(), ref['sha256'])
         for key in ('newly_typed', 'existing_signature_improvements', 'property_annotation_improvements',
                     'native_usage_delta', 'installed_usage_delta'):
             self.assertEqual(evidence[key], 0)
