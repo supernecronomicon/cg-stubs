@@ -1,0 +1,360 @@
+{
+  "schema": 1,
+  "checkpoint": "PR74; audit requested during reviewed vector task75",
+  "purpose": "Prioritize actual annotation gaps before selecting another usage-only batch; this is source inspection, not native/installed proof.",
+  "matched_annotation_gap_rows": 19,
+  "new_target_annotation_gap_rows": 4,
+  "unresolved_historical_identities": 1001,
+  "cumulative_newly_typed": 24,
+  "newly_typed_delta": 0,
+  "existing_signature_improvements": 0,
+  "property_annotation_improvements": 0,
+  "records": [
+    {
+      "historical_identity": "hou.NetworkEditor.eventContextData",
+      "target_identity": "hou.NetworkEditor.eventContextData",
+      "cohort": "matched historical",
+      "current_owner": {
+        "file": "stubs/hou-stubs/__init__.pyi",
+        "line": 67092,
+        "correction_owner": "annotations/hou.pyi",
+        "annotation_status": "needs_annotation"
+      },
+      "priority_state": "UI prerequisite",
+      "reason_and_safe_next_action": "Return dictionary values are unchecked Any; object values are plausible, but actual NetworkEditor event-context readbacks require a real UI pane. Headless Hython cannot establish this contract.",
+      "validated_by_this_audit": false
+    },
+    {
+      "historical_identity": "hou.NetworkEditor.pushEventContext",
+      "target_identity": "hou.NetworkEditor.pushEventContext",
+      "cohort": "matched historical",
+      "current_owner": {
+        "file": "stubs/hou-stubs/__init__.pyi",
+        "line": 67077,
+        "correction_owner": "annotations/hou.pyi",
+        "annotation_status": "needs_annotation"
+      },
+      "priority_state": "UI prerequisite",
+      "reason_and_safe_next_action": "Any-valued mutable context input is forwarded into UI event handling. Need an owned live pane/context push/pop and callback cleanup; source preparation can proceed, native gate needs UI.",
+      "validated_by_this_audit": false
+    },
+    {
+      "historical_identity": "hou.hda.setStateEventCallback",
+      "target_identity": "hou.hda.setStateEventCallback",
+      "cohort": "matched historical",
+      "current_owner": {
+        "file": "stubs/hou-stubs/__init__.pyi",
+        "line": 52152,
+        "correction_owner": "annotations/hou.pyi",
+        "annotation_status": "needs_annotation"
+      },
+      "priority_state": "Correct now, headless registration only",
+      "reason_and_safe_next_action": "SDK hda.py only installs nested dictionaries into supplied globals. An owned asset PythonModule can prove storage/identity without viewer dispatch. Replace loose global values through existing hou owner; state-event dispatch stays UI-unvalidated.",
+      "validated_by_this_audit": false
+    },
+    {
+      "historical_identity": "hou.webServer.haio.AsyncioSubprocessTransport.__init__",
+      "target_identity": "haio.AsyncioSubprocessTransport.__init__",
+      "cohort": "matched historical",
+      "current_owner": {
+        "file": "stubs/haio-stubs/__init__.pyi",
+        "line": 189,
+        "correction_owner": "annotations/haio.pyi",
+        "annotation_status": "needs_annotation"
+      },
+      "priority_state": "Inspect retained IO type parameter; subprocess prerequisite",
+      "reason_and_safe_next_action": "Current explicit signature is flagged because IO[Any] appears inside already typed stdio inputs, not because constructor args are missing. Do not hide Any in aliases to improve counts. Review binary/text/file-descriptor protocol needs with BaseSubprocessTransport; native proof needs an owned bounded child and cleanup.",
+      "validated_by_this_audit": false
+    },
+    {
+      "historical_identity": "hou.webServer.haio.AsyncioTransport.get_extra_info",
+      "target_identity": "haio.AsyncioTransport.get_extra_info",
+      "cohort": "matched historical",
+      "current_owner": {
+        "file": "stubs/haio-stubs/__init__.pyi",
+        "line": 263,
+        "correction_owner": "annotations/haio.pyi",
+        "annotation_status": "needs_annotation"
+      },
+      "priority_state": "Correct now after owned transport fixture",
+      "reason_and_safe_next_action": "SDK returns arbitrary stored extra value or caller default unchanged; object/generic-default narrowing is appropriate. Need real owned local transport/socket-pair construction and close/readback, not an uninitialized fabricated object. No external endpoint needed.",
+      "validated_by_this_audit": false
+    },
+    {
+      "historical_identity": "hou.webServer.haio.BaseSubprocessTransport.__init__",
+      "target_identity": "haio.BaseSubprocessTransport.__init__",
+      "cohort": "matched historical",
+      "current_owner": {
+        "file": "stubs/haio-stubs/__init__.pyi",
+        "line": 158,
+        "correction_owner": "annotations/haio.pyi",
+        "annotation_status": "needs_annotation"
+      },
+      "priority_state": "Inspect retained IO type parameter; subprocess prerequisite",
+      "reason_and_safe_next_action": "Same IO[Any] coarse-check flag. Source starts Popen and connects pipes. A precise descriptor/binary/text contract and owned subprocess lifecycle are needed before changing it; no new dependency required.",
+      "validated_by_this_audit": false
+    },
+    {
+      "historical_identity": "hou.webServer.haio.HoudiniEventLoop.create_future",
+      "target_identity": "haio.HoudiniEventLoop.create_future",
+      "cohort": "matched historical",
+      "current_owner": {
+        "file": "stubs/haio-stubs/__init__.pyi",
+        "line": 304,
+        "correction_owner": "annotations/haio.pyi",
+        "annotation_status": "needs_annotation"
+      },
+      "priority_state": "Generic contract design prerequisite",
+      "reason_and_safe_next_action": "SDK creates an unbound asyncio.Future; Future[Any] follows an intentionally unconstrained result type. A blanket Future[object] changes invariant assignment semantics. Review generic inference/default behavior and actual set_result/result callers before calling it a missing annotation.",
+      "validated_by_this_audit": false
+    },
+    {
+      "historical_identity": "hou.webServer.haio.HoudiniEventLoop.create_task",
+      "target_identity": "haio.HoudiniEventLoop.create_task",
+      "cohort": "matched historical",
+      "current_owner": {
+        "file": "stubs/haio-stubs/__init__.pyi",
+        "line": 305,
+        "correction_owner": "annotations/haio.pyi",
+        "annotation_status": "needs_annotation"
+      },
+      "priority_state": "Retain meaningful generic result; review checker classification",
+      "reason_and_safe_next_action": "Already returns Task[T] from Coroutine[Any,Any,T]; Any denotes coroutine yield/send slots, not erased result. Check ownership against standard Coroutine types and retain evidence distinction. Do not change to incompatible slots merely to clear a lexical Any check.",
+      "validated_by_this_audit": false
+    },
+    {
+      "historical_identity": "hou.webServer.haio.HoudiniEventLoop.subprocess_exec",
+      "target_identity": "haio.HoudiniEventLoop.subprocess_exec",
+      "cohort": "matched historical",
+      "current_owner": {
+        "file": "stubs/haio-stubs/__init__.pyi",
+        "line": 313,
+        "correction_owner": "annotations/haio.pyi",
+        "annotation_status": "needs_annotation"
+      },
+      "priority_state": "Correct now with owned subprocess fixture",
+      "reason_and_safe_next_action": "**kwargs: Any forwards Popen options while typed protocol/transport results exist. Existing _PopenKwargs can guide restricted forwarding, but source has mode constraints. Validate owned installed-interpreter child, pipe completion and cleanup; no package or external service needed.",
+      "validated_by_this_audit": false
+    },
+    {
+      "historical_identity": "hou.webServer.haio.HoudiniEventLoop.subprocess_shell",
+      "target_identity": "haio.HoudiniEventLoop.subprocess_shell",
+      "cohort": "matched historical",
+      "current_owner": {
+        "file": "stubs/haio-stubs/__init__.pyi",
+        "line": 312,
+        "correction_owner": "annotations/haio.pyi",
+        "annotation_status": "needs_annotation"
+      },
+      "priority_state": "Correct now with owned shell fixture",
+      "reason_and_safe_next_action": "Same Popen forwarding issue plus shell=True, string command and text/encoding restrictions. Use only fixed owned command and cleanup, preserve exact flags; broader shell execution is not needed for the finite contract.",
+      "validated_by_this_audit": false
+    },
+    {
+      "historical_identity": "pdg.GraphContext.addDependency",
+      "target_identity": "_pdg.GraphContext.addDependency",
+      "cohort": "matched historical",
+      "current_owner": {
+        "file": "stubs/_pdg-stubs/__init__.pyi",
+        "line": 4748,
+        "correction_owner": "annotations/_pdg.pyi",
+        "annotation_status": "needs_annotation"
+      },
+      "priority_state": "Correct now after focused return/forwarding probe",
+      "reason_and_safe_next_action": "SDK pdg/context.py forwards opaque args/kwargs to custom constructors; object inputs remove unchecked erasure without restricting values. Current nominal return needs direct native verification; no new misuse detection claimed for input-only correction.",
+      "validated_by_this_audit": false
+    },
+    {
+      "historical_identity": "pdg.GraphContext.addNode",
+      "target_identity": "_pdg.GraphContext.addNode",
+      "cohort": "matched historical",
+      "current_owner": {
+        "file": "stubs/_pdg-stubs/__init__.pyi",
+        "line": 4750,
+        "correction_owner": "annotations/_pdg.pyi",
+        "annotation_status": "needs_annotation"
+      },
+      "priority_state": "Correct now after focused return/forwarding probe",
+      "reason_and_safe_next_action": "SDK forwards opaque constructor args; actual Python node callbacks can be wrappers rather than raw Node. Review the existing nominal return against actual owner before making a typing claim; no UI or farm required.",
+      "validated_by_this_audit": false
+    },
+    {
+      "historical_identity": "pdg.GraphContext.addScheduler",
+      "target_identity": "_pdg.GraphContext.addScheduler",
+      "cohort": "matched historical",
+      "current_owner": {
+        "file": "stubs/_pdg-stubs/__init__.pyi",
+        "line": 4751,
+        "correction_owner": "annotations/_pdg.pyi",
+        "annotation_status": "needs_annotation"
+      },
+      "priority_state": "Correct now after focused return/forwarding probe",
+      "reason_and_safe_next_action": "Same opaque forwarding boundary; use owned local scheduler and actual callback type readback, no jobs or servers. Do not assume C++ versus Python wrapper return.",
+      "validated_by_this_audit": false
+    },
+    {
+      "historical_identity": "pdg.PyScheduler.submitAsJob",
+      "target_identity": "pdg.scheduler.PyScheduler.submitAsJob",
+      "cohort": "matched historical",
+      "current_owner": {
+        "file": "stubs/pdg-stubs/scheduler.pyi",
+        "line": 217,
+        "correction_owner": "annotations/pdg/scheduler.pyi",
+        "annotation_status": "needs_annotation"
+      },
+      "priority_state": "Correct now, limited callback contract",
+      "reason_and_safe_next_action": "Base SDK method returns empty string; current loose component is arbitrary job identifier in a tuple. object is the safe opaque identifier. A base callback and owned scripted scheduler can be checked without submitting a job; real farm delivery remains open.",
+      "validated_by_this_audit": false
+    },
+    {
+      "historical_identity": "pdg.Scheduler.runOnMainThread",
+      "target_identity": "_pdg.SchedulerBase.runOnMainThread",
+      "cohort": "matched historical",
+      "current_owner": {
+        "file": "stubs/_pdg-stubs/__init__.pyi",
+        "line": 6330,
+        "correction_owner": "annotations/_pdg.pyi",
+        "annotation_status": "needs_annotation"
+      },
+      "priority_state": "Correct now after focused dispatch probe",
+      "reason_and_safe_next_action": "Only work_item overloads erase forwarded args/kwargs; other overloads already preserve ParamSpec/result. SDK removes work_item then forwards values. Preserve exact callback result inference; object forwarding is feasible, no blanket replacement of ParamSpec.",
+      "validated_by_this_audit": false
+    },
+    {
+      "historical_identity": "pdg.WorkItemHolder.addWorkItem",
+      "target_identity": "_pdg.WorkItemHolder.addWorkItem",
+      "cohort": "matched historical",
+      "current_owner": {
+        "file": "stubs/_pdg-stubs/__init__.pyi",
+        "line": 7806,
+        "correction_owner": "annotations/_pdg.pyi",
+        "annotation_status": "needs_annotation"
+      },
+      "priority_state": "Correct now after focused custom-type probe",
+      "reason_and_safe_next_action": "Options already have types. Remaining Any is custom constructor forwarding. Reuse owned generated work items; verify actual returned wrapper and custom values before object-input annotation. No external job needed.",
+      "validated_by_this_audit": false
+    },
+    {
+      "historical_identity": "pdg.scheduler.submitGraphAsJob",
+      "target_identity": "pdg.scheduler.submitGraphAsJob",
+      "cohort": "matched historical",
+      "current_owner": {
+        "file": "stubs/pdg-stubs/scheduler.pyi",
+        "line": 324,
+        "correction_owner": "annotations/pdg/scheduler.pyi",
+        "annotation_status": "needs_annotation"
+      },
+      "priority_state": "Owned graph/callback prerequisite, not farm permission",
+      "reason_and_safe_next_action": "SDK can cook TOP setup, inspect display/scheduler nodes, optionally save/show dialogs, and invokes scheduler submission. Prepare source now; finite native proof must use owned graph and non-submitting scripted callback with quiet=True, no farm or hip overwrite. Do not execute a real backend.",
+      "validated_by_this_audit": false
+    },
+    {
+      "historical_identity": "pdg.types.schedulers.pythonscheduler.PythonScheduler.evaluateWrapped",
+      "target_identity": "pdg.types.schedulers.pythonscheduler.PythonScheduler.evaluateWrapped",
+      "cohort": "matched historical",
+      "current_owner": {
+        "file": "stubs/pdg-stubs/types/schedulers/pythonscheduler.pyi",
+        "line": 20,
+        "correction_owner": "annotations/pdg/types/schedulers/pythonscheduler.pyi",
+        "annotation_status": "needs_annotation"
+      },
+      "priority_state": "Correct now, highest next priority",
+      "reason_and_safe_next_action": "SDK wraps owned port code, injects caller locals, calls already object-typed EvaluationContext.evaluateCode and returns arbitrary result. Return object plus invariant-safe generic dictionary inputs removes unchecked result use. Owned scheduler/known expressions can prove int/string/dict/None/custom identities without jobs, servers or UI. Require explicit owned-local cleanup and fresh readback, including the generated wrapper function name; prior evidence shows setDict({}) does not clear existing entries. Do not treat the SDK reset comment as restoration. Preserve preexisting entries; record the initial-None restoration limit and isolated normal child disposal honestly.",
+      "validated_by_this_audit": false
+    },
+    {
+      "historical_identity": "pdg.types.schedulers.pythonscheduler.PythonScheduler.submitAsJob",
+      "target_identity": "pdg.types.schedulers.pythonscheduler.PythonScheduler.submitAsJob",
+      "cohort": "matched historical",
+      "current_owner": {
+        "file": "stubs/pdg-stubs/types/schedulers/pythonscheduler.pyi",
+        "line": 32,
+        "correction_owner": "annotations/pdg/types/schedulers/pythonscheduler.pyi",
+        "annotation_status": "needs_annotation"
+      },
+      "priority_state": "Correct now with scripted-callback boundary",
+      "reason_and_safe_next_action": "Calls evaluateWrapped on submitasjob port. Correct opaque job-id typing with base/helper consistency after evaluateWrapped. Exercise only owned harmless return expressions; no real submission. Arbitrary invalid script results stay a runtime contract limitation.",
+      "validated_by_this_audit": false
+    },
+    {
+      "historical_identity": null,
+      "target_identity": "hou.qt.XMLMenuParser.generateMenu",
+      "cohort": "new target",
+      "current_owner": {
+        "file": "stubs/hou-stubs/__init__.pyi",
+        "line": 76389,
+        "correction_owner": "annotations/hou.pyi",
+        "annotation_status": "needs_annotation"
+      },
+      "priority_state": "UI prerequisite; mutation contract review",
+      "reason_and_safe_next_action": "kwargs and callbacks carry arbitrary XML context; mutable mapping values and _MenuActionKwargs extra items include Any. Need a real QApplication/menu, controlled XML action and context mutation proof, preserving caller-owned mapping variance. Headless result or source-only check is not UI usage evidence.",
+      "validated_by_this_audit": false
+    },
+    {
+      "historical_identity": null,
+      "target_identity": "hou.qt.XMLMenuParser.handleKeyPress",
+      "cohort": "new target",
+      "current_owner": {
+        "file": "stubs/hou-stubs/__init__.pyi",
+        "line": 76392,
+        "correction_owner": "annotations/hou.pyi",
+        "annotation_status": "needs_annotation"
+      },
+      "priority_state": "UI/hotkey prerequisite",
+      "reason_and_safe_next_action": "Same context/callback contract plus actual hotkey dispatch; requires UI/hotkey registration and cleanup. Source preparation independent, native gate cannot be inferred from parser introspection.",
+      "validated_by_this_audit": false
+    },
+    {
+      "historical_identity": null,
+      "target_identity": "hou.qt.createCheckBox",
+      "cohort": "new target",
+      "current_owner": {
+        "file": "stubs/hou-stubs/__init__.pyi",
+        "line": 76030,
+        "correction_owner": "annotations/hou.pyi",
+        "annotation_status": "needs_annotation"
+      },
+      "priority_state": "UI prerequisite; Qt properties contract",
+      "reason_and_safe_next_action": "Existing overloads already type constructor shapes/result; Any represents arbitrary Qt property keywords. Need real Qt property acceptance and a precise existing Qt constructor contract. Do not drop valid property forwarding just to remove Any.",
+      "validated_by_this_audit": false
+    },
+    {
+      "historical_identity": null,
+      "target_identity": "pdg.types.schedulers.prtractor.TaskSpooler.spool_task",
+      "cohort": "new target",
+      "current_owner": {
+        "file": "stubs/pdg-stubs/types/schedulers/prtractor.pyi",
+        "line": 64,
+        "correction_owner": "annotations/pdg/types/schedulers/prtractor.pyi",
+        "annotation_status": "needs_annotation"
+      },
+      "priority_state": "External integration prerequisite; source can prepare",
+      "reason_and_safe_next_action": "Source calls task.asTcl then an installed Tractor spooler or provided RPC proxy and returns its opaque response. Safe object annotation is plausible, but genuine adapter response proof requires available Tractor/RPC implementation. A fake proxy proves only that fake and cannot be counted as farm validation; no real task submission authorized by this audit.",
+      "validated_by_this_audit": false
+    }
+  ],
+  "prioritization": [
+    "Finish already reviewed vector task75 using unchanged installed wheel; sunk finite work is not justification for another usage-only batch.",
+    "Next select PythonScheduler.evaluateWrapped: an unsafe arbitrary result is directly actionable headlessly with existing expression machinery.",
+    "Then bounded opaque-constructor forwarding, hda callback storage and scheduler callback/job-id consistency, using owned no-job fixtures.",
+    "Prepare UI and external adapter source work independently; obtain genuine available prerequisites for finite usage gates, without pretending they block all other work.",
+    "Inspect intentional stdlib generic Any cases separately; never erase or alias Any solely to improve the coarse count."
+  ],
+  "usage_only_selection_rule": "No further usage-only batch is selected now. It could outrank ready annotation work only when it directly validates a needed annotation prerequisite, resolves an observed regression, or the ready annotation owners are genuinely waiting on an independent prerequisite; state the concrete reason at selection.",
+  "limits": [
+    "SDK/source inspection is feasibility evidence only; every proposed correction still needs a bounded reviewed ticket and appropriate native/source/installed proof.",
+    "No type or mapping changes from this audit; 1001 unresolved identities require explicit owner correspondence, not inherited-signature typing credit.",
+    "No new dependencies, package requests, UI sessions, farms, RPC calls, merges or source custody changes authorized or performed by this audit."
+  ],
+  "source_input_sha256": {
+    "houdini/python3.13libs/pdg/context.py": "ae5dff7e16fc874682984c842f8c7a800042edcb3413bcd88235e8879c0fc586",
+    "houdini/python3.13libs/pdg/__init__.py": "46b0413d2e4e92de506d192c2778318e4c88695e5797e7e0157153eec0441ffd",
+    "houdini/python3.13libs/pdg/scheduler.py": "1e7a18b5d3e26ab1e1241915c0830f3f4db4f74acaff84f4f7ce1c2045a30566",
+    "houdini/pdg/types/schedulers/pythonscheduler.py": "83bef8423615c05e8eba5fa42e564eab26d6697183a5f06439b939963a41fb6d",
+    "houdini/python3.13libs/haio.py": "bee9c8238c5b300568bf112ceabcea08dd8e77e0206d4b90a0bdb255174574a7",
+    "houdini/python3.13libs/houpythonportion/hda.py": "60a3c4246c8aed5317fc574d6c544424db384b7c73b75109ff0de3dc724719e4",
+    "houdini/python3.13libs/houpythonportion/qt/__init__.py": "b65099fd799c76b27fd16a9690cd27aa3417f395f155f115532be78dea3e9bf8",
+    "houdini/python3.13libs/houpythonportion/qt/XMLMenuParser.py": "012759387a8f87d164041d1ef3daf15b99f4cb774f54f84900d6c7a8bc751fbc",
+    "houdini/pdg/types/schedulers/prtractor.py": "f9a893c3b9a9265e583ebb139d7bbdd1e21436103f85f93fd438fcccd76222bb"
+  }
+}

@@ -1,0 +1,661 @@
+{
+  "version": "22.0.508",
+  "functions": [
+    "hou.Vector3.__init__",
+    "hou.Vector3.__len__",
+    "hou.Vector3.__getitem__",
+    "hou.Vector3.__setitem__",
+    "hou.Vector3.setTo",
+    "hou.Vector3.x",
+    "hou.Vector3.y",
+    "hou.Vector3.z",
+    "hou.Vector3.__add__",
+    "hou.Vector3.__sub__",
+    "hou.Vector3.__neg__",
+    "hou.Vector3.__mul__",
+    "hou.Vector3.__rmul__",
+    "hou.Vector3.__truediv__"
+  ],
+  "newly_typed": 0,
+  "existing_signature_improvements": 0,
+  "property_annotation_improvements": 0,
+  "purpose": "Finite native and actual installed usage for fourteen already typed vector owners; no declaration changes or new typing credit.",
+  "native": {
+    "complete": true,
+    "runtime_version": "22.0.508",
+    "exercise_sha256": "d50a2dcbbee188b5b9e78d4e23818a504fcaa1708fdf8b9565dab89059a4b342",
+    "observations": [
+      {
+        "case": "construct/index/components",
+        "default": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "a": [
+          1.0,
+          2.0,
+          3.0
+        ],
+        "b": [
+          3.0,
+          2.0,
+          1.0
+        ],
+        "length": 3,
+        "indexed": [
+          1.0,
+          2.0,
+          3.0
+        ],
+        "components": [
+          1.0,
+          2.0,
+          3.0
+        ]
+      },
+      {
+        "case": "__add__",
+        "type": "Vector3",
+        "coordinates": [
+          4.0,
+          4.0,
+          4.0
+        ]
+      },
+      {
+        "case": "__sub__",
+        "type": "Vector3",
+        "coordinates": [
+          -2.0,
+          0.0,
+          2.0
+        ]
+      },
+      {
+        "case": "__neg__",
+        "type": "Vector3",
+        "coordinates": [
+          -1.0,
+          -2.0,
+          -3.0
+        ]
+      },
+      {
+        "case": "__mul__",
+        "type": "Vector3",
+        "coordinates": [
+          2.0,
+          4.0,
+          6.0
+        ]
+      },
+      {
+        "case": "__rmul__",
+        "type": "Vector3",
+        "coordinates": [
+          2.0,
+          4.0,
+          6.0
+        ]
+      },
+      {
+        "case": "__truediv__",
+        "type": "Vector3",
+        "coordinates": [
+          0.5,
+          1.0,
+          1.5
+        ]
+      },
+      {
+        "case": "index mutation/setTo",
+        "after_index_write": [
+          1.0,
+          8.0,
+          3.0
+        ],
+        "after_setTo": [
+          4.0,
+          5.0,
+          6.0
+        ]
+      }
+    ],
+    "newly_typed": 0,
+    "nonnumeric_mutation_exception": "TypeError",
+    "wrong_length_exception": "InvalidSize",
+    "cleanup_preserved_scene": true,
+    "cleanup_preserved_contexts": true
+  },
+  "native_result_sha256": "efc23a1da687ba7ac4e264e902f7f02420d46c8d657647ef33ed58e3fd537ec0",
+  "native_receipt_sha256": "35c0567da6e8db095647d468980dbcfcc601e92b8224907ef6176772e3fdb29c",
+  "native_exercise": "tests/integration/vector_coordinates_native.py",
+  "baseline": {
+    "returncode": 1,
+    "stderr": "",
+    "scope": "Actual installed unchanged formatting candidate baseline; existing signatures/diagnostics, no newly detected misuse"
+  },
+  "wheel_sha256": "73a51c568e51f3989973dbb5cf99514fd9fd826965316652a0032942f1d2c2f2",
+  "report_sha256": "66157ba2ad3065a117bdabbce298493f2cbbe51cbb40e9dab7bf9c0fc553ffef",
+  "installed_static": {
+    "passed": true,
+    "positive_callers": 33,
+    "exact_diagnostics": 71,
+    "diagnostics": {
+      "positive.py": [],
+      "negative.py": [
+        [
+          8,
+          45,
+          "assignment"
+        ],
+        [
+          10,
+          5,
+          "union-attr"
+        ],
+        [
+          12,
+          29,
+          "assignment"
+        ],
+        [
+          13,
+          33,
+          "arg-type"
+        ],
+        [
+          14,
+          24,
+          "arg-type"
+        ],
+        [
+          14,
+          29,
+          "arg-type"
+        ],
+        [
+          18,
+          15,
+          "arg-type"
+        ],
+        [
+          19,
+          29,
+          "list-item"
+        ],
+        [
+          20,
+          31,
+          "arg-type"
+        ]
+      ],
+      "scalar_positive.py": [],
+      "scalar_negative.py": [
+        [
+          6,
+          54,
+          "arg-type"
+        ],
+        [
+          7,
+          46,
+          "arg-type"
+        ]
+      ],
+      "scheduler_positive.py": [],
+      "scheduler_negative.py": [
+        [
+          8,
+          27,
+          "override"
+        ],
+        [
+          13,
+          41,
+          "override"
+        ],
+        [
+          18,
+          27,
+          "arg-type"
+        ],
+        [
+          19,
+          35,
+          "list-item"
+        ]
+      ],
+      "cached_positive.py": [],
+      "cached_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "pdg_scalar_positive.py": [],
+      "pdg_scalar_negative.py": [
+        [
+          5,
+          22,
+          "arg-type"
+        ],
+        [
+          6,
+          33,
+          "arg-type"
+        ]
+      ],
+      "work_item_positive.py": [],
+      "work_item_negative.py": [
+        [
+          5,
+          52,
+          "arg-type"
+        ]
+      ],
+      "scheduler_static_positive.py": [],
+      "scheduler_static_negative.py": [
+        [
+          8,
+          27,
+          "override"
+        ],
+        [
+          13,
+          41,
+          "override"
+        ],
+        [
+          18,
+          27,
+          "arg-type"
+        ],
+        [
+          19,
+          34,
+          "list-item"
+        ]
+      ],
+      "geometry_tuple_positive.py": [],
+      "geometry_tuple_negative.py": [
+        [
+          5,
+          54,
+          "arg-type"
+        ],
+        [
+          6,
+          46,
+          "arg-type"
+        ]
+      ],
+      "chop_roundtrip_positive.py": [],
+      "chop_roundtrip_negative.py": [
+        [
+          5,
+          28,
+          "arg-type"
+        ],
+        [
+          6,
+          31,
+          "arg-type"
+        ]
+      ],
+      "pdg_object_positive.py": [],
+      "pdg_object_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ],
+        [
+          7,
+          5,
+          "attr-defined"
+        ],
+        [
+          8,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "expression_globals_positive.py": [],
+      "expression_globals_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "data_search_positive.py": [],
+      "data_search_negative.py": [
+        [
+          6,
+          5,
+          "attr-defined"
+        ],
+        [
+          7,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "evaluation_results_positive.py": [],
+      "evaluation_results_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          8,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "iterable_elements_positive.py": [],
+      "iterable_elements_negative.py": [
+        [
+          7,
+          13,
+          "attr-defined"
+        ]
+      ],
+      "loaded_object_positive.py": [],
+      "loaded_object_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "expression_kwargs_positive.py": [],
+      "expression_kwargs_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          8,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "expression_attrib_positive.py": [],
+      "expression_attrib_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "active_expression_attrib_positive.py": [],
+      "active_expression_attrib_negative.py": [
+        [
+          6,
+          44,
+          "arg-type"
+        ]
+      ],
+      "query_object_positive.py": [],
+      "query_object_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "object_property_positive.py": [],
+      "object_property_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "evaluation_dictionary_positive.py": [],
+      "evaluation_dictionary_negative.py": [
+        [
+          6,
+          35,
+          "arg-type"
+        ],
+        [
+          7,
+          35,
+          "arg-type"
+        ]
+      ],
+      "tick_timer_positive.py": [],
+      "tick_timer_negative.py": [
+        [
+          5,
+          5,
+          "call-overload"
+        ],
+        [
+          6,
+          5,
+          "call-overload"
+        ]
+      ],
+      "sql_tag_positive.py": [],
+      "sql_tag_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "callback_lookup_positive.py": [],
+      "callback_lookup_negative.py": [
+        [
+          6,
+          5,
+          "attr-defined"
+        ],
+        [
+          7,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "hda_module_positive.py": [],
+      "hda_module_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "shared_server_positive.py": [],
+      "shared_server_negative.py": [
+        [
+          6,
+          44,
+          "arg-type"
+        ],
+        [
+          7,
+          44,
+          "arg-type"
+        ]
+      ],
+      "shared_metadata_read_positive.py": [],
+      "shared_metadata_read_negative.py": [
+        [
+          7,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "viewer_module_values_positive.py": [],
+      "viewer_module_values_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ],
+        [
+          7,
+          5,
+          "attr-defined"
+        ],
+        [
+          8,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "context_metadata_positive.py": [],
+      "context_metadata_negative.py": [
+        [
+          7,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "point_positions_positive.py": [],
+      "point_positions_negative.py": [
+        [
+          5,
+          23,
+          "arg-type"
+        ],
+        [
+          6,
+          28,
+          "list-item"
+        ]
+      ],
+      "bounding_box_positive.py": [],
+      "bounding_box_negative.py": [
+        [
+          5,
+          15,
+          "arg-type"
+        ],
+        [
+          6,
+          18,
+          "arg-type"
+        ],
+        [
+          7,
+          26,
+          "arg-type"
+        ]
+      ],
+      "box_format_positive.py": [],
+      "box_format_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "vector_coordinates_positive.py": [],
+      "vector_coordinates_negative.py": [
+        [
+          5,
+          14,
+          "operator"
+        ],
+        [
+          6,
+          17,
+          "assignment"
+        ]
+      ]
+    },
+    "wheel_matches_installed_stub_files": 2165,
+    "providers": {
+      "hou": "hou-stubs/__init__.pyi",
+      "pdg": "pdg-stubs/__init__.pyi",
+      "_pdg": "_pdg-stubs/__init__.pyi",
+      "_pdgutils": "_pdgutils-stubs/__init__.pyi",
+      "hwebserver": "hwebserver-stubs/__init__.pyi",
+      "haio": "haio-stubs/__init__.pyi",
+      "hrecipes.rtypes": "hrecipes-stubs/rtypes.pyi",
+      "pdg.types.utils.sql": "pdg-stubs/types/utils/sql.pyi",
+      "pdg.callback": "pdg-stubs/callback.pyi"
+    },
+    "checks": [
+      {
+        "label": "distribution",
+        "returncode": 0
+      },
+      {
+        "label": "installed-callers",
+        "returncode": 1
+      },
+      {
+        "label": "generator-versions",
+        "returncode": 0
+      },
+      {
+        "label": "module-export-candidate",
+        "returncode": 0
+      }
+    ],
+    "versions": {
+      "python": "3.13.15 (main, Sep  1 2026, 14:18:08) [Clang 22.1.3 ]",
+      "mypy": "1.16.1",
+      "types-houdini": "22.0.508.2"
+    },
+    "generator_candidate": {
+      "source_sha256": {
+        "stubgen_houdini_libs.py": "0e8807fccff220607c3a2d37f77919d5081e74fb9c622406852de6d38368d53a",
+        "annotation_overlays.py": "decc33431d8240c3eaea709a6f9868bd58aa7a33aea5c58188e138362130cb0b"
+      },
+      "aliases": [
+        [
+          "haio",
+          "haio"
+        ]
+      ]
+    }
+  },
+  "installation": {
+    "performed": false,
+    "reason": "Reused unchanged reviewed local wheel in existing isolated uv-managed candidate; no dependency changes or reinstall.",
+    "include_system_site_packages": false
+  },
+  "limits": [
+    "Default/tuple/three-number constructors; finite coordinate/index mutation and scalar arithmetic only.",
+    "Sequence annotations do not enforce setTo arity; observed InvalidSize and TypeError are finite runtime observations.",
+    "Baseline operator and assignment errors already existed; no newly detected misuse.",
+    "Matrix products, zero division, slice/out-of-range indexing, Vector4 conversion, geometric products/distances, formatting, tolerance and arbitrary conversions remain open.",
+    "Full target denominator and public usage remain unknown."
+  ]
+}
