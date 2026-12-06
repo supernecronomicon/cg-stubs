@@ -1695,8 +1695,11 @@ def constructor_signatures(cls: type) -> list[str] | None:
     """The `__init__` parameters of a compiled class without a signature, from what calling it
     raises: [] if python can't construct it, None if that isn't known.
 
-    Nothing is constructed: pybind11, nanobind and Boost.Python check the arguments first, and
-    Shiboken's classes are only allocated (`__new__`), which raises for those it can't create.
+    This calls cls() for pybind11, nanobind and Boost.Python, or cls.__new__(cls) for
+    Shiboken. Those calls can allocate or initialize objects and cause side effects; an
+    expected argument error does not prove rejection before effects. Call this only with
+    constructor-specific evidence that the probe is safe. Binding-family metadata alone
+    does not establish safety, and this function does not enforce that prerequisite.
     """
     binding = binding_of(cls)
     try:
