@@ -3749,6 +3749,10 @@ class Matrix4:
 
 class BoundingBox:
     @type_check_only
+    def __str__(self) -> str: ...
+    @type_check_only
+    def __repr__(self) -> str: ...
+    @type_check_only
     def _asVoidPointer(self) -> SupportsInt: ...
     @replace
     @overload
