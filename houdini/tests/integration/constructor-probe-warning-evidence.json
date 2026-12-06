@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "passed": true,
+  "source_revision_before_change": "6ac024d7dfb3d495db28ebd52025438236638562",
+  "generator_source": "stubgen_houdini_libs.py",
+  "generator_sha256_before": "e9306f882647e7d9018d5b1d549b9f3ed533754b55fda20d716cd77d83a1618c",
+  "generator_sha256_after": "b42cbd6d25bb322815c4cd756bac51710ae1f0599ae514056ec0ffeb259543c8",
+  "old_false_claim": "Nothing is constructed: pybind11, nanobind and Boost.Python check the arguments first, and\n    Shiboken's classes are only allocated (`__new__`), which raises for those it can't create.",
+  "corrected_warning": "This calls cls() for pybind11, nanobind and Boost.Python, or cls.__new__(cls) for\n    Shiboken. Those calls can allocate or initialize objects and cause side effects; an\n    expected argument error does not prove rejection before effects. Call this only with\n    constructor-specific evidence that the probe is safe. Binding-family metadata alone\n    does not establish safety, and this function does not enforce that prerequisite.",
+  "only_selected_docstring_changed": true,
+  "AST_equal_after_removing_selected_docstring": true,
+  "source_baseline_sha256": "e9306f882647e7d9018d5b1d549b9f3ed533754b55fda20d716cd77d83a1618c",
+  "unchanged_validated_package_ref": {
+    "file": "tests/integration/iterator-subtraction-evidence.json",
+    "sha256": "37b94f4eaf2cc7872ecf5d2d2c7287bb1d84b45c0096c361de5a44cec2dccdb0"
+  },
+  "unchanged_wheel_sha256": "1ff4ea514fe41af77269ea6608ab3bc81a678f7c913b4505b9d7ebcd6a155bbc",
+  "current_source_wheel_installed_files_matching": 2165,
+  "native_runs": 0,
+  "installed_checker_runs": 0,
+  "package_installations": 0,
+  "newly_typed": 0,
+  "existing_signature_improvements": 0,
+  "property_annotation_improvements": 0,
+  "cumulative_newly_typed": 166,
+  "historical_native_rows": 724,
+  "historical_installed_rows": 748,
+  "unresolved_historical_identities": 499,
+  "constructor_candidates_still_gated": 104,
+  "header_basename_leads": 46,
+  "full_public_denominator_known": false,
+  "limits": [
+    "Docstring correction only; no executable control flow, probe behavior, return semantics, call site or generated package file changes.",
+    "The existing function still calls constructors/allocation methods. This warning does not enforce safety or authorize104 generic probes; per-constructor evidence remains necessary.",
+    "The46 C++ header-name matches do not prove Python binding ownership or constructor behavior. No new public Python owner or discovery closure.",
+    "Reuse exact native and installed evidence with its original scope; package bytes rechecked without imports, Hython, checker reruns or installation.",
+    "Shipped iterator comment correction remains pending for next meaningful wheel candidate; current validated wheel remains byte-identical."
+  ]
+}
