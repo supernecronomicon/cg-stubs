@@ -41224,7 +41224,7 @@ class Geometry:
 
 
         """
-    def deletePoints(self, points: Iterable[Point]|PointGroup, /) -> None:
+    def deletePoints(self, points: Sequence[Point]|PointGroup, /) -> None:
         """
 
         deletePoints(self, points)
