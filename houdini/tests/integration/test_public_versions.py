@@ -138,6 +138,34 @@ class PublicVersionsTest(unittest.TestCase):
             self.assertEqual(aliases['hou.Unknown'], 'Missing')
             self.assertIsNone(resolve('hou.CycleA.read', declarations, aliases, stars))
 
+    def test_attribute_handle_usage_counts_unique_owners_without_setup_credit(self):
+        root = Path(__file__).resolve().parents[2]
+        evidence = json.loads((root / 'tests/integration/attribute-handles-evidence.json').read_text())
+        expected = {'hou.Geometry.' + name for name in (
+            'findPointAttrib', 'findPrimAttrib', 'findVertexAttrib', 'findGlobalAttrib',
+            'pointAttribs', 'primAttribs', 'vertexAttribs', 'globalAttribs')}
+        expected.update('hou.Attrib.' + name for name in (
+            'name', 'type', 'dataType', 'size', 'defaultValue', 'isArrayType',
+            'isTransformedAsNormal', 'qualifier', 'strings'))
+        self.assertEqual(set(evidence['functions']), expected)
+        self.assertEqual(len(evidence['functions']), 17)
+        methods = evidence['native']['methods']
+        self.assertEqual({row['historical_identity'] for row in methods}, expected)
+        self.assertEqual(len(methods), 17)
+        self.assertTrue(all(row['gate_passed'] for row in methods))
+        self.assertTrue(evidence['native']['owned_attribute_state_preserved'])
+        self.assertEqual(evidence['native']['target_invocation_gates_passed'], 17)
+        self.assertEqual(evidence['native_usage_delta'], 17)
+        for field in ('newly_typed', 'existing_signature_improvements', 'property_annotation_improvements'):
+            self.assertEqual(evidence[field], 0)
+        installed_ref = evidence['installed_static']['evidence_ref']
+        installed = json.loads((root / installed_ref['file']).read_text())
+        self.assertEqual(set(installed['functions']), expected)
+        self.assertEqual(installed['installed_usage_delta'], 17)
+        self.assertFalse(installed['installed_static']['source_shadow'])
+        for ref in [evidence['exercise_ref'], installed_ref, *evidence['caller_refs'], *evidence['priority_basis']]:
+            self.assertEqual(ref['sha256'], hashlib.sha256((root / ref['file']).read_bytes()).hexdigest())
+
     def test_only_verified_chop_descriptors_resolve(self):
         names = ('inputsAsData', 'outputsAsData', 'setInputsFromData', 'setOutputsFromData')
         records = [{'id': 'hou.ChopNode.' + name} for name in names]
