@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "version": "22.0.508",
+  "functions": [],
+  "status": "Static prerequisites assessed; application has not been launched",
+  "inspected_files": [
+    {
+      "root": "HFS",
+      "file": "bin/houdini",
+      "sha256": "3c2d7c9eaeed34d81465cd8de10b1fb5fdcddeced67bdbed95e7d94c085befd4"
+    },
+    {
+      "root": "HFS",
+      "file": "bin/app_init.sh",
+      "sha256": "d814a689f72b84c7b3b78826acdbed2178dcb933aed106b00c99b6a8a00f40f4"
+    },
+    {
+      "root": "HFS",
+      "file": "bin/houdini-bin",
+      "sha256": "1541b7199f68a8b3d1c40c72c997b6d23a0abe2d319eea6be82065b3594e2d3c"
+    },
+    {
+      "root": "HFS",
+      "file": "dsolib/Qt_plugins/platforms/libqoffscreen.so",
+      "sha256": "39814a5704600512bc07aab950bfeea10e675072878a41b1884dc65474f9a96f"
+    },
+    {
+      "root": "HFS",
+      "file": "dsolib/libQt6Core.so.6",
+      "sha256": "000cf0b1eda8bb27e6bf38a16a2652037c1fe83607da685991b013239d9cd532"
+    },
+    {
+      "root": "HFS",
+      "file": "dsolib/libQt6Gui.so.6",
+      "sha256": "abf85a24cc4ab4dab3ae6444e71ed0432145a099b0a70bc2e08f5b95629189a7"
+    }
+  ],
+  "packaged_documentation": [
+    {
+      "archive": "houdini/help/ref.zip",
+      "member": "commandline.txt",
+      "sha256": "a883405d6e476bbb8fc67383f0db682c9bae428ebc129f2800e3cb48bb5db915"
+    },
+    {
+      "archive": "houdini/help/hom.zip",
+      "member": "locations.txt",
+      "sha256": "8ea286fec8e36956b276ebedb92a93ab69c90a5ecb06c8432b6c4c7eb2c1d327"
+    },
+    {
+      "archive": "houdini/help/hom.zip",
+      "member": "hou/isUIAvailable.txt",
+      "sha256": "22df1fdc496aa2b933cee5d2664ca0a3d80cafa1c54a564b9f300823f855547d"
+    },
+    {
+      "archive": "houdini/help/hom.zip",
+      "member": "hou/qt/mainWindow.txt",
+      "sha256": "4ef36cf9e097828a0dbe1ce998bfe4c93e226b005428d8417dd53dae1e2e0dc5"
+    },
+    {
+      "archive": "houdini/help/hom.zip",
+      "member": "hou/ui.txt",
+      "sha256": "198db65a2bc0923097ec90e825796c3810838627c884f11959b1556d83658bbd"
+    },
+    {
+      "archive": "houdini/help/hom.zip",
+      "member": "hou/exit.txt",
+      "sha256": "aeca3c20e1260cd3f014d8ad0a883d2c813b6e9d5fe7245470cc4c82f7cc68d7"
+    }
+  ],
+  "offscreen_link_dependencies_resolved": true,
+  "offscreen_dependency_log_sha256": "efb70ea0ae333b5aa648337fc5de48dc569825eeabff319670d484599fa5914b",
+  "native_run_performed": false,
+  "installed_validation_changed": false,
+  "current_original_audit_route_gaps": 0,
+  "original_audit_is_historical_snapshot": true,
+  "candidate_probe_ref": {
+    "file": "tests/integration/ui_prerequisite_probe.py",
+    "sha256": "bdffebbd4cc593332d8266270e5974acb6eb9c7af73cb5818e5e14121c02f6a2"
+  },
+  "candidate_command": [
+    "houdini",
+    "-foreground",
+    "-n",
+    "-j2",
+    "waitforui",
+    "ui_prerequisite_probe.py"
+  ],
+  "candidate_is_not_executed": true,
+  "documented_facts": [
+    "-foreground prevents automatic backgrounding; -n requests manual cooking; -j2 caps Houdini threads.",
+    "waitforui delays subsequent command-line scripts until GUI availability.",
+    "pythonrc.py runs before UI; uiready.py runs in interactive sessions after UI readiness. The candidate uses the explicit waitforui script instead of changing startup hooks.",
+    "hou.isUIAvailable reports hou.ui availability; it does not prove a particular pane.",
+    "hou.exit with suppress_save_prompt avoids scene-save prompts.",
+    "The installed launcher initializes its application environment through app_init.sh; project Python is not activated or replaced."
+  ],
+  "candidate_required_gates": [
+    "Existing licensed helper, pinned hash and lock; FX application license availability remains unproved by Hython licensing success.",
+    "Zero concurrent same-user Hython or Houdini application children, >=8 GiB available memory, two pinned cores and one process group.",
+    "Fresh owned prefs/package/tmp root, scrub inherited Python/Qt/site/project environments; no real hip file or saved scene.",
+    "QT_QPA_PLATFORM=offscreen is a candidate only; loaded dependency resolution is not platform/context initialization proof.",
+    "180-second hard parent deadline; TERM and KILL cleanup for owned process group with licensed helper server restoration verified.",
+    "Separate receipt fields for script reached, QApplication, hou.ui, main window, existing NetworkEditor, standalone checkbox, and unchanged hip path/dirty flag. These two hip values are not a complete scene digest. Probe completion, application readiness and NetworkEditor availability remain separate; no viewport, event dispatch, render or complete inventory claim."
+  ],
+  "newly_typed": 0,
+  "existing_signature_improvements": 0,
+  "property_annotation_improvements": 0,
+  "native_usage_delta": 0,
+  "installed_usage_delta": 0,
+  "cumulative_newly_typed": 166,
+  "historical_native_rows": 657,
+  "historical_installed_rows": 696,
+  "unresolved_historical_identities": 499,
+  "full_public_denominator_known": false,
+  "completion_milestones": [
+    "Versioned public inventory, canonical aliases and explicit exclusions",
+    "Annotations per unique function/method owner; properties separate",
+    "Independent finite native and actual installed usage with explicit prerequisites",
+    "Reproducible generation, package and preserved regressions"
+  ],
+  "next_action": "Review exact isolated probe and launcher before one UI prerequisite run; do not infer UI availability from installed plugin files.",
+  "sole_medium_static_review": "Go; probe field naming and completion separation corrected before execution review"
+}
