@@ -138,6 +138,38 @@ class PublicVersionsTest(unittest.TestCase):
             self.assertEqual(aliases['hou.Unknown'], 'Missing')
             self.assertIsNone(resolve('hou.CycleA.read', declarations, aliases, stars))
 
+    def test_group_usage_counts_unique_owners_and_preserves_donors(self):
+        root = Path(__file__).resolve().parents[2]
+        evidence = json.loads((root / 'tests/integration/geometry-groups-evidence.json').read_text())
+        expected = {'hou.Geometry.' + name for name in (
+            'createPointGroup', 'findPointGroup', 'pointGroups',
+            'createPrimGroup', 'findPrimGroup', 'primGroups')}
+        for kind, iterator, sequence, count in (
+                ('Point', 'iterPoints', 'points', 'pointCount'),
+                ('Prim', 'iterPrims', 'prims', 'primCount')):
+            expected.update('hou.' + kind + 'Group.' + name for name in (
+                'geometry', 'name', iterator, sequence, 'contains', 'containsNumber',
+                'isOrdered', 'add', 'remove', 'clear', 'destroy', count, 'count'))
+        self.assertEqual(set(evidence['functions']), expected)
+        self.assertEqual(len(evidence['functions']), 32)
+        native = evidence['native']
+        self.assertEqual({row['historical_identity'] for row in native['methods']}, expected)
+        self.assertEqual(len(native['methods']), 32)
+        self.assertTrue(all(row['gate_passed'] for row in native['methods']))
+        self.assertEqual(native['donors_preserved'], ['Point', 'Prim'])
+        self.assertTrue(native['owned_geometry_elements_preserved'])
+        self.assertEqual(native['target_invocation_gates_passed'], 32)
+        for field in ('newly_typed', 'existing_signature_improvements', 'property_annotation_improvements'):
+            self.assertEqual(evidence[field], 0)
+        installed_ref = evidence['installed_static']['evidence_ref']
+        installed = json.loads((root / installed_ref['file']).read_text())
+        self.assertEqual(set(installed['functions']), expected)
+        self.assertEqual(evidence['native_usage_delta'], 32)
+        self.assertEqual(installed['installed_usage_delta'], 32)
+        self.assertFalse(installed['installed_static']['source_shadow'])
+        for ref in [evidence['exercise_ref'], installed_ref, *evidence['caller_refs'], *evidence['priority_basis']]:
+            self.assertEqual(ref['sha256'], hashlib.sha256((root / ref['file']).read_bytes()).hexdigest())
+
     def test_attribute_handle_usage_counts_unique_owners_without_setup_credit(self):
         root = Path(__file__).resolve().parents[2]
         evidence = json.loads((root / 'tests/integration/attribute-handles-evidence.json').read_text())
