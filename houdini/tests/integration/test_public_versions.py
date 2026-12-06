@@ -138,6 +138,38 @@ class PublicVersionsTest(unittest.TestCase):
             self.assertEqual(aliases['hou.Unknown'], 'Missing')
             self.assertIsNone(resolve('hou.CycleA.read', declarations, aliases, stars))
 
+    def test_detail_readers_do_not_grant_native_credit_for_license_denial(self):
+        root = Path(__file__).resolve().parents[2]
+        evidence = json.loads((root / 'tests/integration/detail-attributes-evidence.json').read_text())
+        expected = {'hou.Geometry.' + name for name in (
+            'floatAttribValue', 'floatListAttribValue', 'intAttribValue', 'intListAttribValue',
+            'stringAttribValue', 'stringListAttribValue', 'dictAttribValue', 'dictListAttribValue')}
+        self.assertEqual(set(evidence['functions']), expected)
+        self.assertEqual(len(evidence['functions']), 8)
+        native = evidence['native']
+        self.assertFalse(native['complete'])
+        self.assertFalse(native['native_child_executed'])
+        self.assertEqual(native['status'], 'not_started_license_unavailable')
+        self.assertEqual(native['methods'], [])
+        self.assertEqual(native['target_invocation_gates_passed'], 0)
+        self.assertEqual(native['target_invocation_gates_total'], 8)
+        self.assertNotIn('native_result_sha256', evidence)
+        self.assertEqual(evidence['native_usage_delta'], 0)
+        mapping = json.loads((root / 'annotate/public-integration-map.json').read_text())
+        by_identity = {row['historical_identity']: row for row in mapping['rows']}
+        for name in expected:
+            self.assertIsNone(by_identity[name]['target_native_evidence_ref'])
+            self.assertIsNotNone(by_identity[name]['target_static_evidence_ref'])
+        for field in ('newly_typed', 'existing_signature_improvements', 'property_annotation_improvements'):
+            self.assertEqual(evidence[field], 0)
+        installed_ref = evidence['installed_static']['evidence_ref']
+        installed = json.loads((root / installed_ref['file']).read_text())
+        self.assertEqual(set(installed['functions']), expected)
+        self.assertEqual(installed['installed_usage_delta'], 8)
+        self.assertFalse(installed['installed_static']['source_shadow'])
+        for ref in [evidence['exercise_ref'], installed_ref, *evidence['caller_refs'], *evidence['priority_basis']]:
+            self.assertEqual(ref['sha256'], hashlib.sha256((root / ref['file']).read_bytes()).hexdigest())
+
     def test_vertex_groups_distinguish_linear_numbers_and_insertion_order(self):
         root = Path(__file__).resolve().parents[2]
         evidence = json.loads((root / 'tests/integration/vertex-groups-evidence.json').read_text())
