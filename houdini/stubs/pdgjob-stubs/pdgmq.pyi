@@ -26,48 +26,59 @@ class SuccessEvent(NamedTuple):
     index: int  # type: ignore[assignment]
     cook_duration: float
     jobid: str
+    def __getnewargs__(self) -> tuple[_WorkItemId, int, float, str]: ...  # type: ignore[misc]
 
 class CanceledEvent(NamedTuple):
     workitem_id: _WorkItemId
     index: int  # type: ignore[assignment]
     jobid: str
+    def __getnewargs__(self) -> tuple[_WorkItemId, int, str]: ...  # type: ignore[misc]
 
 class FailedEvent(NamedTuple):
     workitem_id: _WorkItemId
     index: int  # type: ignore[assignment]
     jobid: str
+    def __getnewargs__(self) -> tuple[_WorkItemId, int, str]: ...  # type: ignore[misc]
 
 class KeepaliveEvent(NamedTuple):
     workitem_id: _WorkItemId
     jobid: str
+    def __getnewargs__(self) -> tuple[_WorkItemId, str]: ...  # type: ignore[misc]
 
 class StartCookEvent(NamedTuple):
     workitem_id: _WorkItemId
     index: int  # type: ignore[assignment]
     jobid: str
+    def __getnewargs__(self) -> tuple[_WorkItemId, int, str]: ...  # type: ignore[misc]
 
 class SharedServerStartedEvent(NamedTuple):
     info: Mapping[str, str | int]
     jobid: str
+    def __getnewargs__(self) -> tuple[Mapping[str, str | int], str]: ...  # type: ignore[misc]
 
 class IsWorkItemReadyEvent(NamedTuple):
     workitem_id: _WorkItemId
     index: int  # type: ignore[assignment]
+    def __getnewargs__(self) -> tuple[_WorkItemId, int]: ...  # type: ignore[misc]
 
 class AddSubItemBatchEvent(NamedTuple):
     workitem_id: _WorkItemId
+    def __getnewargs__(self) -> tuple[_WorkItemId]: ...  # type: ignore[misc]
 
 class ReleaseJobSlotsEvent(NamedTuple):
     workitem_id: _WorkItemId
     jobid: str
+    def __getnewargs__(self) -> tuple[_WorkItemId, str]: ...  # type: ignore[misc]
 
 class AcquireJobSlotsEvent(NamedTuple):
     workitem_id: _WorkItemId
     jobid: str
+    def __getnewargs__(self) -> tuple[_WorkItemId, str]: ...  # type: ignore[misc]
 
 class GetWorkItemJSONEvent(NamedTuple):
     workitem_id: _WorkItemId
     index: int  # type: ignore[assignment]
+    def __getnewargs__(self) -> tuple[_WorkItemId, int]: ...  # type: ignore[misc]
 
 class ResultDataEvent(NamedTuple):
     workitem_id: _WorkItemId
@@ -76,6 +87,7 @@ class ResultDataEvent(NamedTuple):
     result_data_tag: str
     hash_code: int
     jobid: str
+    def __getnewargs__(self) -> tuple[_WorkItemId, int, bytes, str, int, str]: ...  # type: ignore[misc]
 
 class ResultDataArrayEvent(NamedTuple):
     workitem_id: _WorkItemId
@@ -84,12 +96,14 @@ class ResultDataArrayEvent(NamedTuple):
     result_data_tag: Sequence[str]
     hash_code_array: Sequence[int]
     jobid: str
+    def __getnewargs__(self) -> tuple[_WorkItemId, int, list[bytes], Sequence[str], Sequence[int], str]: ...  # type: ignore[misc]
 
 class WriteAttrEvent(NamedTuple):
     workitem_id: _WorkItemId
     attr_name: str
     value: Sequence[str | int | float]
     jobid: str
+    def __getnewargs__(self) -> tuple[_WorkItemId, str, Sequence[str | int | float], str]: ...  # type: ignore[misc]
 
 class SetStringAttribArrayEvent(NamedTuple):
     workitem_id: _WorkItemId
@@ -97,6 +111,7 @@ class SetStringAttribArrayEvent(NamedTuple):
     attr_name: str
     value: Sequence[str]
     jobid: str
+    def __getnewargs__(self) -> tuple[_WorkItemId, int, str, Sequence[str], str]: ...  # type: ignore[misc]
 
 class SetIntAttribArrayEvent(NamedTuple):
     workitem_id: _WorkItemId
@@ -104,6 +119,7 @@ class SetIntAttribArrayEvent(NamedTuple):
     attr_name: str
     value: Sequence[int]
     jobid: str
+    def __getnewargs__(self) -> tuple[_WorkItemId, int, str, Sequence[int], str]: ...  # type: ignore[misc]
 
 class SetFloatAttribArrayEvent(NamedTuple):
     workitem_id: _WorkItemId
@@ -111,6 +127,7 @@ class SetFloatAttribArrayEvent(NamedTuple):
     attr_name: str
     value: Sequence[float]
     jobid: str
+    def __getnewargs__(self) -> tuple[_WorkItemId, int, str, Sequence[float], str]: ...  # type: ignore[misc]
 
 class SetFileAttribArrayEvent(NamedTuple):
     workitem_id: _WorkItemId
@@ -118,6 +135,7 @@ class SetFileAttribArrayEvent(NamedTuple):
     attr_name: str
     value: Sequence[_FileData]
     jobid: str
+    def __getnewargs__(self) -> tuple[_WorkItemId, int, str, Sequence[_FileData], str]: ...  # type: ignore[misc]
 
 class SetDictAttribArrayEvent(NamedTuple):
     workitem_id: _WorkItemId
@@ -125,6 +143,7 @@ class SetDictAttribArrayEvent(NamedTuple):
     attr_name: str
     value: Sequence[str]
     jobid: str
+    def __getnewargs__(self) -> tuple[_WorkItemId, int, str, Sequence[str], str]: ...  # type: ignore[misc]
 
 class SetStringAttribEvent(NamedTuple):
     workitem_id: _WorkItemId
@@ -133,6 +152,7 @@ class SetStringAttribEvent(NamedTuple):
     attr_index: str
     value: int
     jobid: str
+    def __getnewargs__(self) -> tuple[_WorkItemId, int, str, str, int, str]: ...  # type: ignore[misc]
 
 class SetIntAttribEvent(NamedTuple):
     workitem_id: _WorkItemId
@@ -141,6 +161,7 @@ class SetIntAttribEvent(NamedTuple):
     attr_index: int
     value: int
     jobid: str
+    def __getnewargs__(self) -> tuple[_WorkItemId, int, str, int, int, str]: ...  # type: ignore[misc]
 
 class SetFloatAttribEvent(NamedTuple):
     workitem_id: _WorkItemId
@@ -149,6 +170,7 @@ class SetFloatAttribEvent(NamedTuple):
     attr_index: float
     value: int
     jobid: str
+    def __getnewargs__(self) -> tuple[_WorkItemId, int, str, float, int, str]: ...  # type: ignore[misc]
 
 class SetFileAttribEvent(NamedTuple):
     workitem_id: _WorkItemId
@@ -157,6 +179,7 @@ class SetFileAttribEvent(NamedTuple):
     attr_index: _FileData
     value: int
     jobid: str
+    def __getnewargs__(self) -> tuple[_WorkItemId, int, str, _FileData, int, str]: ...  # type: ignore[misc]
 
 class SetDictAttribEvent(NamedTuple):
     workitem_id: _WorkItemId
@@ -165,6 +188,7 @@ class SetDictAttribEvent(NamedTuple):
     attr_index: str
     value: int
     jobid: str
+    def __getnewargs__(self) -> tuple[_WorkItemId, int, str, str, int, str]: ...  # type: ignore[misc]
 
 class SetPyObjectAttribEvent(NamedTuple):
     workitem_id: _WorkItemId
@@ -172,18 +196,21 @@ class SetPyObjectAttribEvent(NamedTuple):
     attr_name: str
     value: str | xmlrpc.client.Binary
     jobid: str
+    def __getnewargs__(self) -> tuple[_WorkItemId, int, str, str | xmlrpc.client.Binary, str]: ...  # type: ignore[misc]
 
 class SetCustomStateEvent(NamedTuple):
     workitem_id: _WorkItemId
     index: int  # type: ignore[assignment]
     custom_state: str
     jobid: str
+    def __getnewargs__(self) -> tuple[_WorkItemId, int, str, str]: ...  # type: ignore[misc]
 
 class SetCookPercentEvent(NamedTuple):
     workitem_id: _WorkItemId
     index: int  # type: ignore[assignment]
     cook_percent: float
     jobid: str
+    def __getnewargs__(self) -> tuple[_WorkItemId, int, float, str]: ...  # type: ignore[misc]
 
 class AppendLogEvent(NamedTuple):
     workitem_id: _WorkItemId
@@ -191,16 +218,19 @@ class AppendLogEvent(NamedTuple):
     log_data: str
     log_type: int
     jobid: str
+    def __getnewargs__(self) -> tuple[_WorkItemId, int, str, int, str]: ...  # type: ignore[misc]
 
 class InvalidateCacheEvent(NamedTuple):
     workitem_id: _WorkItemId
     index: int  # type: ignore[assignment]
     jobid: str
+    def __getnewargs__(self) -> tuple[_WorkItemId, int, str]: ...  # type: ignore[misc]
 
 class WarningEvent(NamedTuple):
     workitem_id: _WorkItemId
     message: str
     jobid: str
+    def __getnewargs__(self) -> tuple[_WorkItemId, str, str]: ...  # type: ignore[misc]
 
 blocking_events: set[type[IsWorkItemReadyEvent | AddSubItemBatchEvent | ResultDataEvent | ResultDataArrayEvent | SuccessEvent | ReleaseJobSlotsEvent | WriteAttrEvent | GetWorkItemJSONEvent | SetStringAttribArrayEvent | SetIntAttribArrayEvent | SetFloatAttribArrayEvent | SetFileAttribArrayEvent | SetDictAttribArrayEvent | SetStringAttribEvent | SetIntAttribEvent | SetFloatAttribEvent | SetFileAttribEvent | SetDictAttribEvent | SetPyObjectAttribEvent | StartCookEvent]]
 theFirstConnectionTimeout: float

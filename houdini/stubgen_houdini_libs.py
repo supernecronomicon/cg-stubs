@@ -743,6 +743,8 @@ def package_stubs(
                 text = restore_state_getters(text, source_text)
                 text = restore_enum_auto_values(text, source_text)
             text = fix_class_bodies(text)
+            if module_name == "pdgjob.pdgmq":
+                text = declare_record_getnewargs(text)
             overlay = annotation_overlays.overlay_path(str(rel.with_suffix(".py")))
             if overlay.exists():
                 text = apply_overlay_type_ignores(text, overlay.read_text())
@@ -924,6 +926,46 @@ def restore_type_definitions(stub: str, source: str) -> str:
         if body
         else insert + "\n"
     )
+
+
+def declare_record_getnewargs(text: str) -> str:
+    """Expose the field tuples returned by PDG's generated event records.
+
+    Mypy generates their constructors and replacement methods but omits this
+    runtime method. Its NamedTuple prohibition needs a narrow stub-only ignore.
+    """
+    try:
+        tree = ast.parse(text)
+    except SyntaxError:
+        return text
+    additions: list[tuple[int, str]] = []
+    for cls in tree.body:
+        if not isinstance(cls, ast.ClassDef) or not any(
+            isinstance(base, ast.Name) and base.id == "NamedTuple"
+            or isinstance(base, ast.Attribute) and base.attr == "NamedTuple"
+            for base in cls.bases
+        ):
+            continue
+        if any("__getnewargs__" in defined_names(member) for member in cls.body):
+            continue
+        fields = [member for member in cls.body
+                  if isinstance(member, ast.AnnAssign) and isinstance(member.target, ast.Name)]
+        if not fields or any(
+            isinstance(node, ast.Name) and node.id in {"Any", "Incomplete"}
+            or isinstance(node, ast.Attribute) and node.attr in {"Any", "Incomplete"}
+            or isinstance(node, ast.Constant) and isinstance(node.value, str)
+            or isinstance(node, ast.Call)
+            for field in fields for node in ast.walk(field.annotation)
+        ):
+            continue
+        returns = "tuple[" + ", ".join(ast.unparse(field.annotation) for field in fields) + "]"
+        additions.append((cls.end_lineno, f"    def __getnewargs__(self) -> {returns}: ...  # type: ignore[misc]"))
+    if not additions:
+        return text
+    lines = text.splitlines()
+    for end, declaration in reversed(additions):
+        lines[end:end] = [declaration]
+    return "\n".join(lines) + "\n"
 
 
 def restore_state_getters(stub: str, source: str) -> str:
