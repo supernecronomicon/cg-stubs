@@ -1,0 +1,1219 @@
+{
+  "version": "22.0.508",
+  "functions": [
+    "hou.webServer.haio.AsyncioTransport.get_extra_info"
+  ],
+  "newly_typed": 1,
+  "existing_signature_improvements": 0,
+  "native": {
+    "complete": true,
+    "runtime_version": "22.0.508",
+    "exercise_sha256": "825a3838d5a0f4d9c11f71b85aea57b69e4382589e885509c1f6c4991dfd981c",
+    "observations": [
+      {
+        "case": "actual socket metadata",
+        "type": "TransportSocket",
+        "socket_family": 2,
+        "sockname": [
+          "127.0.0.1",
+          47094
+        ],
+        "peername": [
+          "127.0.0.1",
+          58075
+        ],
+        "existing_key_overrides_integer_default": true
+      },
+      {
+        "case": "missing arbitrary default",
+        "type": "int",
+        "same_identity": true,
+        "value": 7
+      },
+      {
+        "case": "missing arbitrary default",
+        "type": "str",
+        "same_identity": true,
+        "value": "checked"
+      },
+      {
+        "case": "missing arbitrary default",
+        "type": "dict",
+        "same_identity": true,
+        "value": {
+          "answer": 23
+        }
+      },
+      {
+        "case": "missing arbitrary default",
+        "type": "ProbeValue",
+        "same_identity": true
+      }
+    ],
+    "newly_typed": 0,
+    "actual_transport_closed": true,
+    "python_socket_detached_boost_descriptor_closed": true,
+    "no_owned_tasks_remain": true,
+    "implementation_sha256": "bee9c8238c5b300568bf112ceabcea08dd8e77e0206d4b90a0bdb255174574a7",
+    "listener_closed_before_transport": true,
+    "owned_loop_close_returned": true,
+    "owned_loop_is_closed_after_close": false,
+    "owned_loop_not_running_after_close": true,
+    "endpoint_close_errors": [],
+    "owned_python_sockets_closed": true,
+    "cleanup_preserved_scene": true,
+    "cleanup_preserved_contexts": true,
+    "limits": [
+      "One owned loopback TCP transport; no AF_UNIX, TLS, external peers or persistent servers.",
+      "Metadata/default cases only; no general key schema, concurrent transport or generic-default result promise.",
+      "Owned singleton close returned and loop stopped; SDK is_closed remains false after its effective close implementation. No flag repair or general loop-lifetime guarantee; normal isolated child exit disposes remaining internals."
+    ]
+  },
+  "native_result_sha256": "9a869c446400ff571ff16461d419c9203e9c77b30dacf68efcbe46bb502581dd",
+  "native_receipt_sha256": "770d3aae7fc744bc89f5659930f95dd85535545ae252c45da6e79ea0a3bc278b",
+  "baseline": {
+    "returncode": 0,
+    "stdout": "Success: no issues found in 1 source file\n",
+    "scope": "Actual installed unchanged combined helper/HDA wheel accepts unchecked metadata and typed-default result members",
+    "wheel_sha256": "f02418db02b63d9d9f5e6383d8ebaa1a73d3b4c48aa62821760b25fa72699b0d"
+  },
+  "source_static": {
+    "passed": true,
+    "scope": "source shadow checks only; NOT installed candidate validation",
+    "returncode": 1,
+    "diagnostics": {
+      "positive.py": [],
+      "negative.py": [
+        [
+          8,
+          45,
+          "assignment"
+        ],
+        [
+          10,
+          5,
+          "union-attr"
+        ],
+        [
+          12,
+          29,
+          "assignment"
+        ],
+        [
+          13,
+          33,
+          "arg-type"
+        ],
+        [
+          14,
+          24,
+          "arg-type"
+        ],
+        [
+          14,
+          29,
+          "arg-type"
+        ],
+        [
+          18,
+          15,
+          "arg-type"
+        ],
+        [
+          19,
+          29,
+          "list-item"
+        ],
+        [
+          20,
+          31,
+          "arg-type"
+        ]
+      ],
+      "scalar_positive.py": [],
+      "scalar_negative.py": [
+        [
+          6,
+          54,
+          "arg-type"
+        ],
+        [
+          7,
+          46,
+          "arg-type"
+        ]
+      ],
+      "scheduler_positive.py": [],
+      "scheduler_negative.py": [
+        [
+          8,
+          27,
+          "override"
+        ],
+        [
+          13,
+          41,
+          "override"
+        ],
+        [
+          18,
+          27,
+          "arg-type"
+        ],
+        [
+          19,
+          35,
+          "list-item"
+        ]
+      ],
+      "cached_positive.py": [],
+      "cached_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "pdg_scalar_positive.py": [],
+      "pdg_scalar_negative.py": [
+        [
+          5,
+          22,
+          "arg-type"
+        ],
+        [
+          6,
+          33,
+          "arg-type"
+        ]
+      ],
+      "work_item_positive.py": [],
+      "work_item_negative.py": [
+        [
+          5,
+          52,
+          "arg-type"
+        ]
+      ],
+      "scheduler_static_positive.py": [],
+      "scheduler_static_negative.py": [
+        [
+          8,
+          27,
+          "override"
+        ],
+        [
+          13,
+          41,
+          "override"
+        ],
+        [
+          18,
+          27,
+          "arg-type"
+        ],
+        [
+          19,
+          34,
+          "list-item"
+        ]
+      ],
+      "geometry_tuple_positive.py": [],
+      "geometry_tuple_negative.py": [
+        [
+          5,
+          54,
+          "arg-type"
+        ],
+        [
+          6,
+          46,
+          "arg-type"
+        ]
+      ],
+      "chop_roundtrip_positive.py": [],
+      "chop_roundtrip_negative.py": [
+        [
+          5,
+          28,
+          "arg-type"
+        ],
+        [
+          6,
+          31,
+          "arg-type"
+        ]
+      ],
+      "pdg_object_positive.py": [],
+      "pdg_object_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ],
+        [
+          7,
+          5,
+          "attr-defined"
+        ],
+        [
+          8,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "expression_globals_positive.py": [],
+      "expression_globals_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "data_search_positive.py": [],
+      "data_search_negative.py": [
+        [
+          6,
+          5,
+          "attr-defined"
+        ],
+        [
+          7,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "evaluation_results_positive.py": [],
+      "evaluation_results_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          8,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "iterable_elements_positive.py": [],
+      "iterable_elements_negative.py": [
+        [
+          7,
+          13,
+          "attr-defined"
+        ]
+      ],
+      "loaded_object_positive.py": [],
+      "loaded_object_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "expression_kwargs_positive.py": [],
+      "expression_kwargs_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          8,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "expression_attrib_positive.py": [],
+      "expression_attrib_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "active_expression_attrib_positive.py": [],
+      "active_expression_attrib_negative.py": [
+        [
+          6,
+          44,
+          "arg-type"
+        ]
+      ],
+      "query_object_positive.py": [],
+      "query_object_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "object_property_positive.py": [],
+      "object_property_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "evaluation_dictionary_positive.py": [],
+      "evaluation_dictionary_negative.py": [
+        [
+          6,
+          35,
+          "arg-type"
+        ],
+        [
+          7,
+          35,
+          "arg-type"
+        ]
+      ],
+      "tick_timer_positive.py": [],
+      "tick_timer_negative.py": [
+        [
+          5,
+          5,
+          "call-overload"
+        ],
+        [
+          6,
+          5,
+          "call-overload"
+        ]
+      ],
+      "sql_tag_positive.py": [],
+      "sql_tag_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "callback_lookup_positive.py": [],
+      "callback_lookup_negative.py": [
+        [
+          6,
+          5,
+          "attr-defined"
+        ],
+        [
+          7,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "hda_module_positive.py": [],
+      "hda_module_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "shared_server_positive.py": [],
+      "shared_server_negative.py": [
+        [
+          6,
+          44,
+          "arg-type"
+        ],
+        [
+          7,
+          44,
+          "arg-type"
+        ]
+      ],
+      "shared_metadata_read_positive.py": [],
+      "shared_metadata_read_negative.py": [
+        [
+          7,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "viewer_module_values_positive.py": [],
+      "viewer_module_values_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ],
+        [
+          7,
+          5,
+          "attr-defined"
+        ],
+        [
+          8,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "context_metadata_positive.py": [],
+      "context_metadata_negative.py": [
+        [
+          7,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "point_positions_positive.py": [],
+      "point_positions_negative.py": [
+        [
+          5,
+          23,
+          "arg-type"
+        ],
+        [
+          6,
+          28,
+          "list-item"
+        ]
+      ],
+      "bounding_box_positive.py": [],
+      "bounding_box_negative.py": [
+        [
+          5,
+          15,
+          "arg-type"
+        ],
+        [
+          6,
+          18,
+          "arg-type"
+        ],
+        [
+          7,
+          26,
+          "arg-type"
+        ]
+      ],
+      "box_format_positive.py": [],
+      "box_format_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "vector_coordinates_positive.py": [],
+      "vector_coordinates_negative.py": [
+        [
+          5,
+          14,
+          "operator"
+        ],
+        [
+          6,
+          17,
+          "assignment"
+        ]
+      ],
+      "wrapped_evaluation_positive.py": [],
+      "wrapped_evaluation_negative.py": [
+        [
+          6,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "hda_state_registration_positive.py": [],
+      "hda_state_registration_negative.py": [
+        [
+          5,
+          35,
+          "arg-type"
+        ]
+      ],
+      "scheduler_job_id_positive.py": [],
+      "scheduler_job_id_negative.py": [
+        [
+          8,
+          9,
+          "attr-defined"
+        ],
+        [
+          11,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "transport_extra_values_positive.py": [],
+      "transport_extra_values_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ]
+      ]
+    },
+    "expected_diagnostics": {
+      "positive.py": [],
+      "negative.py": [
+        [
+          8,
+          45,
+          "assignment"
+        ],
+        [
+          10,
+          5,
+          "union-attr"
+        ],
+        [
+          12,
+          29,
+          "assignment"
+        ],
+        [
+          13,
+          33,
+          "arg-type"
+        ],
+        [
+          14,
+          24,
+          "arg-type"
+        ],
+        [
+          14,
+          29,
+          "arg-type"
+        ],
+        [
+          18,
+          15,
+          "arg-type"
+        ],
+        [
+          19,
+          29,
+          "list-item"
+        ],
+        [
+          20,
+          31,
+          "arg-type"
+        ]
+      ],
+      "scalar_positive.py": [],
+      "scalar_negative.py": [
+        [
+          6,
+          54,
+          "arg-type"
+        ],
+        [
+          7,
+          46,
+          "arg-type"
+        ]
+      ],
+      "scheduler_positive.py": [],
+      "scheduler_negative.py": [
+        [
+          8,
+          27,
+          "override"
+        ],
+        [
+          13,
+          41,
+          "override"
+        ],
+        [
+          18,
+          27,
+          "arg-type"
+        ],
+        [
+          19,
+          35,
+          "list-item"
+        ]
+      ],
+      "cached_positive.py": [],
+      "cached_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "pdg_scalar_positive.py": [],
+      "pdg_scalar_negative.py": [
+        [
+          5,
+          22,
+          "arg-type"
+        ],
+        [
+          6,
+          33,
+          "arg-type"
+        ]
+      ],
+      "work_item_positive.py": [],
+      "work_item_negative.py": [
+        [
+          5,
+          52,
+          "arg-type"
+        ]
+      ],
+      "scheduler_static_positive.py": [],
+      "scheduler_static_negative.py": [
+        [
+          8,
+          27,
+          "override"
+        ],
+        [
+          13,
+          41,
+          "override"
+        ],
+        [
+          18,
+          27,
+          "arg-type"
+        ],
+        [
+          19,
+          34,
+          "list-item"
+        ]
+      ],
+      "geometry_tuple_positive.py": [],
+      "geometry_tuple_negative.py": [
+        [
+          5,
+          54,
+          "arg-type"
+        ],
+        [
+          6,
+          46,
+          "arg-type"
+        ]
+      ],
+      "chop_roundtrip_positive.py": [],
+      "chop_roundtrip_negative.py": [
+        [
+          5,
+          28,
+          "arg-type"
+        ],
+        [
+          6,
+          31,
+          "arg-type"
+        ]
+      ],
+      "pdg_object_positive.py": [],
+      "pdg_object_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ],
+        [
+          7,
+          5,
+          "attr-defined"
+        ],
+        [
+          8,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "expression_globals_positive.py": [],
+      "expression_globals_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "data_search_positive.py": [],
+      "data_search_negative.py": [
+        [
+          6,
+          5,
+          "attr-defined"
+        ],
+        [
+          7,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "evaluation_results_positive.py": [],
+      "evaluation_results_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          8,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "iterable_elements_positive.py": [],
+      "iterable_elements_negative.py": [
+        [
+          7,
+          13,
+          "attr-defined"
+        ]
+      ],
+      "loaded_object_positive.py": [],
+      "loaded_object_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "expression_kwargs_positive.py": [],
+      "expression_kwargs_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          8,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "expression_attrib_positive.py": [],
+      "expression_attrib_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "active_expression_attrib_positive.py": [],
+      "active_expression_attrib_negative.py": [
+        [
+          6,
+          44,
+          "arg-type"
+        ]
+      ],
+      "query_object_positive.py": [],
+      "query_object_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "object_property_positive.py": [],
+      "object_property_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "evaluation_dictionary_positive.py": [],
+      "evaluation_dictionary_negative.py": [
+        [
+          6,
+          35,
+          "arg-type"
+        ],
+        [
+          7,
+          35,
+          "arg-type"
+        ]
+      ],
+      "tick_timer_positive.py": [],
+      "tick_timer_negative.py": [
+        [
+          5,
+          5,
+          "call-overload"
+        ],
+        [
+          6,
+          5,
+          "call-overload"
+        ]
+      ],
+      "sql_tag_positive.py": [],
+      "sql_tag_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "callback_lookup_positive.py": [],
+      "callback_lookup_negative.py": [
+        [
+          6,
+          5,
+          "attr-defined"
+        ],
+        [
+          7,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "hda_module_positive.py": [],
+      "hda_module_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "shared_server_positive.py": [],
+      "shared_server_negative.py": [
+        [
+          6,
+          44,
+          "arg-type"
+        ],
+        [
+          7,
+          44,
+          "arg-type"
+        ]
+      ],
+      "shared_metadata_read_positive.py": [],
+      "shared_metadata_read_negative.py": [
+        [
+          7,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "viewer_module_values_positive.py": [],
+      "viewer_module_values_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ],
+        [
+          7,
+          5,
+          "attr-defined"
+        ],
+        [
+          8,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "context_metadata_positive.py": [],
+      "context_metadata_negative.py": [
+        [
+          7,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "point_positions_positive.py": [],
+      "point_positions_negative.py": [
+        [
+          5,
+          23,
+          "arg-type"
+        ],
+        [
+          6,
+          28,
+          "list-item"
+        ]
+      ],
+      "bounding_box_positive.py": [],
+      "bounding_box_negative.py": [
+        [
+          5,
+          15,
+          "arg-type"
+        ],
+        [
+          6,
+          18,
+          "arg-type"
+        ],
+        [
+          7,
+          26,
+          "arg-type"
+        ]
+      ],
+      "box_format_positive.py": [],
+      "box_format_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "vector_coordinates_positive.py": [],
+      "vector_coordinates_negative.py": [
+        [
+          5,
+          14,
+          "operator"
+        ],
+        [
+          6,
+          17,
+          "assignment"
+        ]
+      ],
+      "wrapped_evaluation_positive.py": [],
+      "wrapped_evaluation_negative.py": [
+        [
+          6,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "hda_state_registration_positive.py": [],
+      "hda_state_registration_negative.py": [
+        [
+          5,
+          35,
+          "arg-type"
+        ]
+      ],
+      "scheduler_job_id_positive.py": [],
+      "scheduler_job_id_negative.py": [
+        [
+          8,
+          9,
+          "attr-defined"
+        ],
+        [
+          11,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "transport_extra_values_positive.py": [],
+      "transport_extra_values_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ]
+      ]
+    },
+    "fixture_sha256": {
+      "positive.py": "07be008edb7bce7180259ed459d7e3125c83bfee090da503e6e17185c4244419",
+      "negative.py": "3b99863dbb0785bf6e829bb955dfadfea1820b565e12bee9b5401ef3f1da56ce",
+      "scalar_positive.py": "07e3f3a4e43a66a4639daab44dde3646eb9040c4a853de5f8c3d62345db6af9c",
+      "scalar_negative.py": "3588bc8d4fbf6ec3f7033f61331bfa5d6ede4f8cdee677a50bd0c93380455325",
+      "scheduler_positive.py": "bad51399738b3bbd6e5f3ebc263000a0dd1fa3eb545a94aa0d9814cfcae856d2",
+      "scheduler_negative.py": "44a62913c005fd863a5a654bf061ee05603541ce643c2c2a0eb7865ac340b75f",
+      "cached_positive.py": "796b8c1955f3f3c054ba635ee349c96aea1c76fc17095ff4220b6c0f68f635e2",
+      "cached_negative.py": "f9650d2c0bb048878b5ddee2decb896a7b959c290132e81a48cce3fcc994fe8f",
+      "pdg_scalar_positive.py": "cef8bd621011819514f25c4369bf5bfbc95f2b683da63c9650cb764f393ebd55",
+      "pdg_scalar_negative.py": "bc4806528ccce7ce8ab5bf2bd5009394f9f319a5a99b4f730334951ded85d051",
+      "work_item_positive.py": "1245906fff2cba8018af586bff6385ffa2a3f7bd4999bac4856d6bdf045ec897",
+      "work_item_negative.py": "181007402edfe80cd87351267e058333a9613ad5265e7211d2cafb3b47ac7258",
+      "scheduler_static_positive.py": "7f8945b31e7d495abf06eb760858afad6af60bde90f4c341b1a76dfdc3b02264",
+      "scheduler_static_negative.py": "2d5d7f04bb2bac669704cf1600f6c616b9fa47acd2ade5e1f7af28d5acda672b",
+      "geometry_tuple_positive.py": "f83ad06779af86e4208067652fa42330218bce994413d2cc376054346b2426df",
+      "geometry_tuple_negative.py": "aa249a6b4053c5765c52aa92503c4ce107bf825e46c0e450f1b7028ed9934ede",
+      "chop_roundtrip_positive.py": "20b4a7e4a0abe4ffb3559ce0423e6f7c495e0f58ec52c11006d5a02d0397fbcd",
+      "chop_roundtrip_negative.py": "958e654bb44554cd9582734b145c3fa34f6378130a74c7501bcb89c163531000",
+      "pdg_object_positive.py": "514dddea7cbca5e21fc8c2d92a2c03e29d9a1879d276f499da5ebaa5d2cd4b1d",
+      "pdg_object_negative.py": "45d6b625ee7c0c78d597c0e7c5b2f255c8998282339ca3c326f8b728881bb202",
+      "expression_globals_positive.py": "f615aaf71cf46edadf0f8f8254950a043cb602a02c8e53308ac8ca2b5f558ff3",
+      "expression_globals_negative.py": "727964c169529cc35eed1764bb7292f0e5ed02461d05ae25a2a90e5f11797abb",
+      "data_search_positive.py": "d1abfad403d6d2f0d190479efe75f2da150d9100aebf5a7059d757068149c04a",
+      "data_search_negative.py": "fb62dfc35ba2d71293b731b3ff88c7e3ca9513c4233e9d1b1de53c514cf88f36",
+      "evaluation_results_positive.py": "e49d2036d54f88b8762b4f5076be1af133989580135b98c738ec3894d6b12f44",
+      "evaluation_results_negative.py": "98fe5691a058d836923fb54081f75ac55e07ee055f93d8e95f905a26b3ff613c",
+      "iterable_elements_positive.py": "c27c386f524cccc2d41f9d845a49a0980d4ff7d8d5a277cb24c74d6a5c59ac8d",
+      "iterable_elements_negative.py": "50e3714a6ae1d53637ec9b1d4d2326fad944b112ca6441435a66caa911a24c4e",
+      "loaded_object_positive.py": "fbaec15c545e128c7e7b864b63e0cae1fe2fd72bcf429bc1e8fe90a9194d249c",
+      "loaded_object_negative.py": "f16940e84da5325012854aed7c3a6ae353ddbdc68590bc54480c40e810ae7a1a",
+      "expression_kwargs_positive.py": "1fd4f1e31db482ae6164544c317e8a26712cc38db66c24c1b8a1a498988159b7",
+      "expression_kwargs_negative.py": "3812488b3cf93dced5e5636e6b8ab917493b851ad742fed04c72c08ad550e71a",
+      "expression_attrib_positive.py": "4031a547258623f50fdd236b1908674e61e2e13a38d61dc51129b7274eb56a2b",
+      "expression_attrib_negative.py": "7b66ffa0ad5c772834930bafd79f3de889f916c40667e04b872da9d7ba8313ae",
+      "active_expression_attrib_positive.py": "3559aa09c4284ab93b1fb12b2a75e806ede908c3c2fe1e409c627268b4b3bf2a",
+      "active_expression_attrib_negative.py": "a83e2bb4800025198d4cdce8027872a09802194b4c3ad188bea7f845622ef467",
+      "query_object_positive.py": "008d7fa380d60c35424e06214aa8fa53139100aa04c80fe6c7e917d06669654a",
+      "query_object_negative.py": "eec0bd617de662e43c29327aacaf6261f126adf20e0cfb5b2c2cd8d6b6da9497",
+      "object_property_positive.py": "fc6b654304a720f6ca080fd2d586e46f15bd7292dfdba16f74a8124ec9bc5d1e",
+      "object_property_negative.py": "f720a3bef328ce71b63180b274658926346b9447cd20c77976ea211f67dc33d1",
+      "evaluation_dictionary_positive.py": "fe163b27f5a15c52854631369cc0aabad573dfdfda071e27925da51d99084141",
+      "evaluation_dictionary_negative.py": "322c3061f5b298a426ca8851f8ae852e94dd98d13c139ea3ac8a3b0fa8992ba2",
+      "tick_timer_positive.py": "807c273c2ba5243f913f6804291f80c8f1ae3c1340dbeccfc8314cb28d458cc4",
+      "tick_timer_negative.py": "843d03f4d22d59b6894e1dee1ec72bafcd75314e3ad17238047eca6ac4a3c177",
+      "sql_tag_positive.py": "3c77b935d99bd89fd780c12c9ba48787e68a2ac8db65acda99aee620e65f93e0",
+      "sql_tag_negative.py": "a9830cbe38e8b4e58c091f6004a328f0b88f3393e0171656ef21cbfdb122d176",
+      "callback_lookup_positive.py": "0f290a27f5b3e8eba0756133ec75c0c964292f4c965c18d4918a8dc893c9462d",
+      "callback_lookup_negative.py": "b0a34ed690dfc888f340898775005244779a2375b9e0c2da94c3ed827bbb2d01",
+      "hda_module_positive.py": "14d8f2d331d8813534f16b5a8d5bde581d7be6a05d956a3bb83b9b9847b5d7e4",
+      "hda_module_negative.py": "03c4a745f7911d70b03b65124d3158ac2d84f10da8dfb2288e45339c3457e8ed",
+      "shared_server_positive.py": "1b84bde729cbc7fe338a3425d031a4925dbc876e5aa9377df2f6de30057a4cd6",
+      "shared_server_negative.py": "943d1d69580aa9e749222eaa68da72e1dafe8af8f2cd678517633bed8d5a8884",
+      "shared_metadata_read_positive.py": "5edff2253141b9feccf0adf8667dd37e3b1da9b8e53523ac205a3df2a023c896",
+      "shared_metadata_read_negative.py": "d444c32b290358b7a21aa44b3e8a139e5439fb7fcf2df4282316c8dc8d05dabd",
+      "viewer_module_values_positive.py": "e3fd87c84dd043b8391298e5ae749ea51d07b279855449219878197beb23e510",
+      "viewer_module_values_negative.py": "bd890a0497536334f66a578f169a2024f5752f6d24e46f55dbee27c6725856a1",
+      "context_metadata_positive.py": "47091d289fdef947624024825f48bfd9a75b06305a71d04fae6a1ba984fbf7cc",
+      "context_metadata_negative.py": "774f21e18b82299a01c77a73c017c8a7e14bfc6d319a0648d1e4d5983c9ccf33",
+      "point_positions_positive.py": "66392e06c7314a426a4f499f331f817d1cb2873a0753d656c6dcf20f349fe026",
+      "point_positions_negative.py": "a9bdc109ca61c128ed8fd9c39436b3e083ec12a866e81fffb9eaeec83bf3b9b5",
+      "bounding_box_positive.py": "5e09edde14543297de79328a94277743099b3cea5ee506c325dc5ebdf289a099",
+      "bounding_box_negative.py": "3e8a6c9ee918824816327370c284a5d94dd1458337b721ac26330a0b16e03907",
+      "box_format_positive.py": "a7fee4e12aaea610ffeb9b04d959a9cb0a4f2942bde332da5f2623188f083968",
+      "box_format_negative.py": "85e2c50f163a0b38ce858690ef85e3838566dc72b6418c96c964f9f2e2727268",
+      "vector_coordinates_positive.py": "d13a89cba24d1345bbb23d8a3e7896352dda6b3b662532f6704bd20684f68306",
+      "vector_coordinates_negative.py": "c5128d7e84fc6c15385ff6b5596c8a9eef65b7e5de5d456956aee08f935615b0",
+      "wrapped_evaluation_positive.py": "b903249a2b9249f7c1808d7af0c8ec7f038e972cb54997f07446d10aa38b73b8",
+      "wrapped_evaluation_negative.py": "d56e3856c71218bcace3427cf518498756c29e6338529a8cbce1d74c07188b2d",
+      "hda_state_registration_positive.py": "df26de572538f89e7710cf7b7352cb5de7d9882277c0176b7fb8a1af8abfe8b2",
+      "hda_state_registration_negative.py": "7ea593c5cdbf0f9bae31607e61e29934fb5eaf352b8ce17784e03976c8aecd4e",
+      "scheduler_job_id_positive.py": "cdb7be6c4c39758ae4b46a56e45a9b2c1347f8f5db0598362376f756c0e97b93",
+      "scheduler_job_id_negative.py": "c1792c164e115a5f9b006de150dc6db5f3da94d374db8d8aaacee2d344d536a9",
+      "transport_extra_values_positive.py": "5b68300c198e5c41a833e52611749d4e08565b43894a85e31bc1ae85c37bad5a",
+      "transport_extra_values_negative.py": "074af85f899ae4e839516ca9dc7f744bd78376c7845879848638836ea77ee5e0"
+    },
+    "shadow_sha256": {
+      "hou-stubs/__init__.pyi": "9d80fbd8f1e6d5192c41dce3d8412a6e1f5bb47ff1cba447c1cb7fb3431df874",
+      "_pdg-stubs/__init__.pyi": "9fba0553b2fe8612d1561fd7ec0d13668565906d10640a55744aeafc7a9ebc6e",
+      "pdg-stubs/__init__.pyi": "42ef34e027905e8cddcec15a8b8826e763fd4e1f0e6a86122a12c02d865bd089",
+      "pdg-stubs/utils/__init__.pyi": "c5d57aee64b809ec7e70471f21c5ea163dfcb7fb87f6ba4318292b4dc18b4ba3",
+      "pdg-stubs/types/utils/sql.pyi": "a70d37f5f866e8479c13588fc4fc7ad46b2bd12b936d6527760759736ab84208",
+      "pdg-stubs/callback.pyi": "761b37c4beb972113345053af502c7f824b01d7e997a6fbcdea0903029e85cc6",
+      "pdg-stubs/types/schedulers/pythonscheduler.pyi": "4150b6cb82e5adeb7e968a2b3096b50e3443cfe991d1bb03477b540611bf87b5",
+      "pdg-stubs/scheduler.pyi": "b34cf1df3e8d48ca3748a58a3a994d6581c310ce57524c2e2d2888d63bb6cd58",
+      "haio-stubs/__init__.pyi": "53e32f55332d86ac8ec1019ffa682a8294a5b58ac887f4bc11099c1bfb0ebbd8"
+    },
+    "report_sha256": "fe88f488ddc2d7d5f760470bf5856581ac308eb88e56e094f3bb4ba48f1029ea"
+  },
+  "installed_static": {
+    "passed": false,
+    "status": "Not executed for changed candidate; combine with successive in-scope source corrections into a meaningful wheel candidate; generated local wheel installation is standing-approved in the isolated uv-managed test environment; verify hash/destination and use offline/no-deps."
+  },
+  "limits": [
+    "Finite native cases only; other usage branches stay unvalidated.",
+    "Source shadow checks are not installed-package proof.",
+    "No new dependency installation or merge.",
+    "One actual local IPv4 TCP transport; no AF_UNIX compatibility, TLS, external peers or persistent servers.",
+    "The SDK effective close returns without setting the flag read by is_closed; actual false flag remains explicit. Owned descriptors/tasks close, loop stops, and normal isolated child disposal is the finite lifetime boundary.",
+    "Default inputs do not determine result type when stored metadata wins; no key-specific or generic-result guarantee.",
+    "Thirty-seven existing merged-source diagnostics retained; full target denominator/usage unknown."
+  ],
+  "native_exercise": "tests/integration/transport_extra_values_native.py",
+  "source_generation": {
+    "passed": true,
+    "method_matches_actual_source_generator": true,
+    "method": {
+      "arguments": "arguments(args=[arg(arg='self'), arg(arg='name', annotation=Name(id='str', ctx=Load())), arg(arg='default', annotation=Name(id='object', ctx=Load()))], defaults=[Constant(value=None)])",
+      "return": "object"
+    },
+    "generated_sha256": "267cc7a7177b943e689f35cb0b519a2dac5fab43ca33abe9395402b618034bd2",
+    "remaining_loose_items": [
+      "def BaseSubprocessTransport.__init__  (stdin: int | IO[Any] | None; stdout: int | IO[Any] | None; stderr: int | IO[Any] | None)",
+      "def AsyncioSubprocessTransport.__init__  (*args: *tuple['HoudiniEventLoop', asyncio.SubprocessProtocol, str | bytes | Sequence[_StrOrBytesPath], bool, int | IO[Any] | None, int | IO[Any] | None, int | IO[Any] | None, int])",
+      "def HoudiniEventLoop.create_future  (return: asyncio.Future[Any])",
+      "def HoudiniEventLoop.create_task  (coro: Coroutine[Any, Any, _T])",
+      "def HoudiniEventLoop.subprocess_shell  (stdin: int | IO[Any] | None; stdout: int | IO[Any] | None; stderr: int | IO[Any] | None; **kwargs: Any)",
+      "def HoudiniEventLoop.subprocess_exec  (stdin: int | IO[Any] | None; stdout: int | IO[Any] | None; stderr: int | IO[Any] | None; **kwargs: Any)"
+    ],
+    "scope": "Focused method source-overlay/stubgen correspondence, not whole-module consistency or installed proof"
+  },
+  "source_owner_check": {
+    "whole_module_consistent": false,
+    "baseline_diagnostics": 37,
+    "candidate_diagnostics": 37,
+    "additional_diagnostic_positions": 0,
+    "before": "== haio.py\n  new errors: 37\n    line 453 [reportIncompatibleMethodOverride] Method \"get_protocol\" overrides class \"BaseTransport\" in an incompatible manner \u00a0\u00a0Return type mismatch: base method returns type \"BaseProtocol\", override returns type \"BaseProtocol | None\" \u00a0\u00a0\u00a0\u00a0Type \"BaseProtocol | None\" is not assignable to type \"BaseProtocol\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"None\" is not assignable to \"BaseProtocol\"\n        def get_protocol(self) -> asyncio.BaseProtocol | None:\n    line 470 [reportAttributeAccessIssue] Cannot access attribute \"detach\" for class \"AsyncioSocket\" \u00a0\u00a0Attribute \"detach\" is unknown\n        self._f.detach()\n    line 707 [reportAttributeAccessIssue] Cannot access attribute \"read\" for class \"AsyncioWritePipe\" \u00a0\u00a0Attribute \"read\" is unknown\n        self._read_fut = self._f.read()\n    line 787 [reportAttributeAccessIssue] Cannot access attribute \"write\" for class \"AsyncioReadPipe\" \u00a0\u00a0Attribute \"write\" is unknown\n        self._write_fut = self._f.write(data)\n    line 904 [reportIncompatibleMethodOverride] Method \"get_protocol\" overrides class \"BaseTransport\" in an incompatible manner \u00a0\u00a0Return type mismatch: base method returns type \"BaseProtocol\", override returns type \"BaseProtocol | None\" \u00a0\u00a0\u00a0\u00a0Type \"BaseProtocol | None\" is not assignable to type \"BaseProtocol\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"None\" is not assignable to \"BaseProtocol\"\n        def get_protocol(self) -> asyncio.BaseProtocol | None:\n    line 944 [reportReturnType] Type \"Unknown | None\" is not assignable to return type \"int\" \u00a0\u00a0Type \"Unknown | None\" is not assignable to type \"int\" \u00a0\u00a0\u00a0\u00a0\"None\" is not assignable to \"int\"\n        return self._pid\n    line 1092 [reportOptionalMemberAccess] \"pause_writing\" is not a known attribute of \"None\"\n        self.proc._protocol.pause_writing()\n    line 1095 [reportOptionalMemberAccess] \"resume_writing\" is not a known attribute of \"None\"\n        self.proc._protocol.resume_writing()\n    line 1838 [reportIncompatibleMethodOverride] Method \"get_protocol\" overrides class \"BaseTransport\" in an incompatible manner \u00a0\u00a0Return type mismatch: base method returns type \"BaseProtocol\", override returns type \"BaseProtocol | None\" \u00a0\u00a0\u00a0\u00a0Type \"BaseProtocol | None\" is not assignable to type \"BaseProtocol\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"None\" is not assignable to \"BaseProtocol\"\n        def get_protocol(self) -> asyncio.BaseProtocol | None:\n    line 2094 [reportArgumentType] Argument of type \"tuple[*_Ts@__init__] | None\" cannot be assigned to parameter \"args\" of type \"Iterable[Any]\" in function \"_format_callback_source\" \u00a0\u00a0Type \"tuple[*_Ts@__init__] | None\" is not assignable to type \"Iterable[Any]\" \u00a0\u00a0\u00a0\u00a0\"None\" is incompatible with protocol \"Iterable[Any]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__iter__\" is not present\n        self._callback, self._args))\n    line 2124 [reportArgumentType] Argument of type \"((*_Ts@__init__) -> object) | None\" cannot be assigned to parameter \"callable\" of type \"(**_P@run) -> _T@run\" in function \"run\" \u00a0\u00a0Type \"((*_Ts@__init__) -> object) | None\" is not assignable to type \"(...) -> _T@run\" \u00a0\u00a0\u00a0\u00a0Type \"None\" is not assignable to type \"(...) -> _T@run\"\n        self._context.run(self._callback, *self._args)\n    line 2206 [reportReturnType] Type \"HoudiniEventLoop | None\" is not assignable to return type \"HoudiniEventLoop\" \u00a0\u00a0Type \"HoudiniEventLoop | None\" is not assignable to type \"HoudiniEventLoop\" \u00a0\u00a0\u00a0\u00a0\"None\" is not assignable to \"HoudiniEventLoop\"\n        return HoudiniEventLoop.__instance\n    line 2214 [reportRedeclaration] Method declaration \"close\" is obscured by a declaration of the same name\n        def close(self) -> None:\n    line 2247 [reportAttributeAccessIssue] Cannot assign to attribute \"_log_destory_pending\" for class \"Task[_T@run_until_complete]\" \u00a0\u00a0Attribute \"_log_destory_pending\" is unknown\n        future._log_destory_pending = False\n    line 2271 [reportIncompatibleMethodOverride] Method \"call_soon\" overrides class \"AbstractEventLoop\" in an incompatible manner \u00a0\u00a0Return type mismatch: base method returns type \"Handle\", override returns type \"AsyncioHandle\" \u00a0\u00a0\u00a0\u00a0\"AsyncioHandle\" is not assignable to \"Handle\"\n        def call_soon(self, callback: Callable[[Unpack[_Ts]], object], *args: Unpack[_Ts], context: contextvars.Context | None=None) -> AsyncioHandle:\n    line 2276 [reportIncompatibleMethodOverride] Method \"call_soon_threadsafe\" overrides class \"AbstractEventLoop\" in an incompatible manner \u00a0\u00a0Return type mismatch: base method returns type \"Handle\", override returns type \"AsyncioHandle\" \u00a0\u00a0\u00a0\u00a0\"AsyncioHandle\" is not assignable to \"Handle\"\n        def call_soon_threadsafe(self, callback: Callable[[Unpack[_Ts]], object], *args: Unpack[_Ts], context: contextvars.Context | None=None) -> AsyncioHandle:\n    line 2292 [reportIncompatibleMethodOverride] Method \"call_later\" overrides class \"AbstractEventLoop\" in an incompatible manner \u00a0\u00a0Return type mismatch: base method returns type \"TimerHandle\", override returns type \"AsyncioTimerHandle\" \u00a0\u00a0\u00a0\u00a0\"AsyncioTimerHandle\" is not assignable to \"TimerHandle\"\n        def call_later(self, delay: float, callback: Callable[[Unpack[_Ts]], object], *args: Unpack[_Ts], context: contextvars.Context | None=None) -> \"AsyncioTimerHandle\":\n    line 2301 [reportIncompatibleMethodOverride] Method \"call_at\" overrides class \"AbstractEventLoop\" in an incompatible manner \u00a0\u00a0Return type mismatch: base method returns type \"TimerHandle\", override returns type \"AsyncioTimerHandle\" \u00a0\u00a0\u00a0\u00a0\"AsyncioTimerHandle\" is not assignable to \"TimerHandle\"\n        def call_at(self, when: float, callback: Callable[[Unpack[_Ts]], object], *args: Unpack[_Ts], context: contextvars.Context | None=None) -> \"AsyncioTimerHandle\":\n    line 2317 [reportAttributeAccessIssue] Cannot access attribute \"_source_traceback\" for class \"Task[_T@create_task]\" \u00a0\u00a0Attribute \"_source_traceback\" is unknown\n        if task._source_traceback:\n    line 2318 [reportAttributeAccessIssue] Cannot access attribute \"_source_traceback\" for class \"Task[_T@create_task]\" \u00a0\u00a0Attribute \"_source_traceback\" is unknown\n        del task._source_traceback[-1]\n    line 2381 [reportIncompatibleMethodOverride] Method \"sock_connect\" overrides class \"AbstractEventLoop\" in an incompatible manner \u00a0\u00a0Parameter 3 type mismatch: base parameter is type \"_Address\", override parameter is type \"_IPAddress\" \u00a0\u00a0\u00a0\u00a0Type \"_Address\" is not assignable to type \"_IPAddress\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Type \"ReadableBuffer\" is not assignable to type \"_IPAddress\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"Buffer\" is not assignable to \"tuple[str, int]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"Buffer\" is not assignable to \"tuple[str, int, int, int]\"\n        async def sock_connect(self, sock: socket.socket, address: _IPAddress) -> None:\n    line 2449 [reportIncompatibleMethodOverride] Method \"create_connection\" overrides class \"AbstractEventLoop\" in an incompatible manner \u00a0\u00a0Parameter \"ssl_shutdown_timeout\" is missing in override \u00a0\u00a0Return type mismatch: base method returns type \"CoroutineType[Any, Any, tuple[Transport, _ProtocolT@create_connection]]\", override returns type \"CoroutineType[Any, Any, tuple[AsyncioTransport | Transport, _ProtocolT@create_connection]]\" \u00a0\u00a0\u00a0\u00a0\"CoroutineType[Any, Any, tuple[AsyncioTransport | Transport, _ProtocolT@create_connection]]\" is not assignable to \"CoroutineType[Any, Any, tuple[Transport, _ProtocolT@create_connection]]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Type parameter \"_ReturnT_nd_co@CoroutineType\" is covariant, but \"tuple[AsyncioTransport | Transport, _ProtocolT@create_connection]\" is not a subtype of \"tuple[Transport, _ProtocolT@create_connection]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"tuple[AsyncioTransport | Transport, _ProtocolT@create_connection]\" is not assignable to \"tuple[Transport, _ProtocolT@create_connection]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Tuple entry 1 is incorrect type\n        async def create_connection(\n    line 2560 [reportAssignmentType] Type \"dict[str, Any] | Any\" is not assignable to declared type \"socket | None\" \u00a0\u00a0Type \"dict[str, Any] | Any\" is not assignable to type \"socket | None\" \u00a0\u00a0\u00a0\u00a0Type \"dict[str, Any]\" is not assignable to type \"socket | None\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"dict[str, Any]\" is not assignable to \"socket\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"dict[str, Any]\" is not assignable to \"None\"\n        sock = transport.get_extra_info('socket')\n    line 2623 [reportIncompatibleMethodOverride] Method \"start_tls\" overrides class \"AbstractEventLoop\" in an incompatible manner \u00a0\u00a0Parameter 2 type mismatch: base parameter is type \"WriteTransport\", override parameter is type \"AsyncioTransport | Transport\" \u00a0\u00a0Parameter \"ssl_shutdown_timeout\" is missing in override \u00a0\u00a0\u00a0\u00a0Type \"WriteTransport\" is not assignable to type \"AsyncioTransport | Transport\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"WriteTransport\" is not assignable to \"AsyncioTransport\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"WriteTransport\" is not assignable to \"Transport\"\n        async def start_tls(self, transport: AsyncioTransport | asyncio.Transport, protocol: asyncio.BaseProtocol, sslcontext: SSLContext, *,\n    line 2637 [reportArgumentType] Argument of type \"float | None\" cannot be assigned to parameter \"ssl_handshake_timeout\" of type \"int | None\" in function \"__init__\" \u00a0\u00a0Type \"float | None\" is not assignable to type \"int | None\" \u00a0\u00a0\u00a0\u00a0Type \"float\" is not assignable to type \"int | None\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"float\" is not assignable to \"int\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"float\" is not assignable to \"None\"\n        ssl_handshake_timeout=ssl_handshake_timeout, call_connection_made=False)\n    line 2657 [reportIncompatibleMethodOverride] Method \"create_server\" overrides class \"AbstractEventLoop\" in an incompatible manner \u00a0\u00a0Keyword parameter \"ssl\" type mismatch: base parameter is type \"_SSLContext\", override parameter is type \"SSLContext | None\" \u00a0\u00a0Parameter \"keep_alive\" is missing in override \u00a0\u00a0Parameter \"ssl_shutdown_timeout\" is missing in override \u00a0\u00a0Return type mismatch: base method returns type \"CoroutineType[Any, Any, Server]\", override returns type \"CoroutineType[Any, Any, AsyncioServer]\" \u00a0\u00a0\u00a0\u00a0Type \"_SSLContext\" is not assignable to type \"SSLContext | None\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Type \"bool\" is not assignable to type \"SSLContext | None\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"bool\" is not assignable to \"SSLContext\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"bool\" is not assignable to \"None\"\n        async def create_server(self, protocol_factory: Callable[[], asyncio.BaseProtocol], host: str | Iterable[str] | None=None, port: int | None=None, *,\n    line 2742 [reportIncompatibleMethodOverride] Method \"create_datagram_endpoint\" overrides class \"AbstractEventLoop\" in an incompatible manner \u00a0\u00a0Parameter 2 type mismatch: base parameter is type \"() -> _ProtocolT@create_datagram_endpoint\", override parameter is type \"() -> _DatagramProtocolT@create_datagram_endpoint\" \u00a0\u00a0Parameter \"reuse_address\" is missing in override \u00a0\u00a0Return type mismatch: base method returns type \"CoroutineType[Any, Any, tuple[DatagramTransport, _ProtocolT@create_datagram_endpoint]]\", override returns type \"CoroutineType[Any, Any, tuple[AsyncioDatagramTransport, _DatagramProtocolT@create_datagram_endpoint]]\" \u00a0\u00a0\u00a0\u00a0Type \"() -> _ProtocolT@create_datagram_endpoint\" is not assignable to type \"() -> _DatagramProtocolT@create_datagram_endpoint\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Function return type \"_ProtocolT@create_datagram_endpoint\" is incompatible with type \"_DatagramProtocolT@create_datagram_endpoint\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Type \"_ProtocolT@create_datagram_endpoint\" is not assignable to type \"DatagramProtocol\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"BaseProtocol*\" is not assignable to \"DatagramProtocol\" \u00a0\u00a0\u00a0\u00a0\"CoroutineType[Any, Any, tuple[AsyncioDatagramTransport, _DatagramProtocolT@create_datagram_endpoint]]\" is not assignable to \"CoroutineType[Any, Any, tuple[DatagramTransport, _ProtocolT@create_datagram_endpoint]]\"   ...\n        async def create_datagram_endpoint(self, protocol_factory: Callable[[], _DatagramProtocolT],\n    line 2775 [reportArgumentType] Argument of type \"tuple[str, int] | str\" cannot be assigned to parameter \"path\" of type \"FileDescriptorOrPath\" in function \"stat\" \u00a0\u00a0Type \"tuple[str, int] | str\" is not assignable to type \"FileDescriptorOrPath\" \u00a0\u00a0\u00a0\u00a0Type \"tuple[str, int]\" is not assignable to type \"FileDescriptorOrPath\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"tuple[str, int]\" is not assignable to \"int\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"tuple[str, int]\" is not assignable to \"str\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"tuple[str, int]\" is not assignable to \"bytes\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"tuple[str, int]\" is incompatible with protocol \"PathLike[str]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__fspath__\" is not present \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"tuple[str, int]\" is incompatible with protocol \"PathLike[bytes]\"   ...\n        if stat.S_ISSOCK(os.stat(local_addr).st_mode):\n    line 2776 [reportArgumentType] Argument of type \"tuple[str, int] | str\" cannot be assigned to parameter \"path\" of type \"StrOrBytesPath\" in function \"remove\" \u00a0\u00a0Type \"tuple[str, int] | str\" is not assignable to type \"StrOrBytesPath\" \u00a0\u00a0\u00a0\u00a0Type \"tuple[str, int]\" is not assignable to type \"StrOrBytesPath\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"tuple[str, int]\" is not assignable to \"str\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"tuple[str, int]\" is not assignable to \"bytes\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"tuple[str, int]\" is incompatible with protocol \"PathLike[str]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__fspath__\" is not present \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"tuple[str, int]\" is incompatible with protocol \"PathLike[bytes]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__fspath__\" is not present\n        os.remove(local_addr)\n    line 2822 [reportArgumentType] Argument of type \"tuple[str, int] | str | Unknown | None\" cannot be assigned to parameter \"ep\" of type \"_IPAddress\" in function \"bind\" \u00a0\u00a0Type \"tuple[str, int] | str | Unknown | None\" is not assignable to type \"_IPAddress\" \u00a0\u00a0\u00a0\u00a0Type \"str\" is not assignable to type \"_IPAddress\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"str\" is not assignable to \"tuple[str, int]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"str\" is not assignable to \"tuple[str, int, int, int]\"\n        boost_sock.bind(local_address)\n    line 2825 [reportArgumentType] Argument of type \"tuple[str, int] | str | Unknown | None\" cannot be assigned to parameter \"ep\" of type \"_IPAddress\" in function \"connect\" \u00a0\u00a0Type \"tuple[str, int] | str | Unknown | None\" is not assignable to type \"_IPAddress\" \u00a0\u00a0\u00a0\u00a0Type \"str\" is not assignable to type \"_IPAddress\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"str\" is not assignable to \"tuple[str, int]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"str\" is not assignable to \"tuple[str, int, int, int]\"\n        await boost_sock.connect(remote_address)\n    line 2880 [reportIncompatibleMethodOverride] Method \"subprocess_shell\" overrides class \"AbstractEventLoop\" in an incompatible manner \u00a0\u00a0Parameter 2 type mismatch: base parameter is type \"() -> _ProtocolT@subprocess_shell\", override parameter is type \"() -> _SubprocessProtocolT@subprocess_shell\" \u00a0\u00a0\u00a0\u00a0Type \"() -> _ProtocolT@subprocess_shell\" is not assignable to type \"() -> _SubprocessProtocolT@subprocess_shell\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Function return type \"_ProtocolT@subprocess_shell\" is incompatible with type \"_SubprocessProtocolT@subprocess_shell\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Type \"_ProtocolT@subprocess_shell\" is not assignable to type \"SubprocessProtocol\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"BaseProtocol*\" is not assignable to \"SubprocessProtocol\"\n        async def subprocess_shell(self, protocol_factory: Callable[[], _SubprocessProtocolT], cmd: bytes | str, *,\n    line 2953 [reportIncompatibleMethodOverride] Method \"connect_accepted_socket\" overrides class \"AbstractEventLoop\" in an incompatible manner \u00a0\u00a0Parameter \"ssl_shutdown_timeout\" is missing in override \u00a0\u00a0Return type mismatch: base method returns type \"CoroutineType[Any, Any, tuple[Transport, _ProtocolT@connect_accepted_socket]]\", override returns type \"CoroutineType[Any, Any, tuple[AsyncioTransport | Transport, _ProtocolT@connect_accepted_socket]]\" \u00a0\u00a0\u00a0\u00a0\"CoroutineType[Any, Any, tuple[AsyncioTransport | Transport, _ProtocolT@connect_accepted_socket]]\" is not assignable to \"CoroutineType[Any, Any, tuple[Transport, _ProtocolT@connect_accepted_socket]]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Type parameter \"_ReturnT_nd_co@CoroutineType\" is covariant, but \"tuple[AsyncioTransport | Transport, _ProtocolT@connect_accepted_socket]\" is not a subtype of \"tuple[Transport, _ProtocolT@connect_accepted_socket]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"tuple[AsyncioTransport | Transport, _ProtocolT@connect_accepted_socket]\" is not assignable to \"tuple[Transport, _ProtocolT@connect_accepted_socket]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Tuple entry 1 is incorrect type\n        async def connect_accepted_socket(\n    line 2981 [reportAssignmentType] Type \"dict[str, Any] | Any\" is not assignable to declared type \"socket\" \u00a0\u00a0Type \"dict[str, Any] | Any\" is not assignable to type \"socket\" \u00a0\u00a0\u00a0\u00a0\"dict[str, Any]\" is not assignable to \"socket\"\n        sock = transport.get_extra_info('socket')\n    line 2985 [reportIncompatibleMethodOverride] Method \"connect_read_pipe\" overrides class \"AbstractEventLoop\" in an incompatible manner \u00a0\u00a0Return type mismatch: base method returns type \"CoroutineType[Any, Any, tuple[ReadTransport, _ProtocolT@connect_read_pipe]]\", override returns type \"CoroutineType[Any, Any, tuple[ReadPipeTransport, _ProtocolT@connect_read_pipe]]\" \u00a0\u00a0\u00a0\u00a0\"CoroutineType[Any, Any, tuple[ReadPipeTransport, _ProtocolT@connect_read_pipe]]\" is not assignable to \"CoroutineType[Any, Any, tuple[ReadTransport, _ProtocolT@connect_read_pipe]]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Type parameter \"_ReturnT_nd_co@CoroutineType\" is covariant, but \"tuple[ReadPipeTransport, _ProtocolT@connect_read_pipe]\" is not a subtype of \"tuple[ReadTransport, _ProtocolT@connect_read_pipe]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"tuple[ReadPipeTransport, _ProtocolT@connect_read_pipe]\" is not assignable to \"tuple[ReadTransport, _ProtocolT@connect_read_pipe]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Tuple entry 1 is incorrect type\n        async def connect_read_pipe(self, protocol_factory: Callable[[], _ProtocolT], pipe: _PipeFile) -> tuple[ReadPipeTransport, _ProtocolT]:\n    line 3000 [reportIncompatibleMethodOverride] Method \"connect_write_pipe\" overrides class \"AbstractEventLoop\" in an incompatible manner \u00a0\u00a0Return type mismatch: base method returns type \"CoroutineType[Any, Any, tuple[WriteTransport, _ProtocolT@connect_write_pipe]]\", override returns type \"CoroutineType[Any, Any, tuple[WritePipeTransport, _ProtocolT@connect_write_pipe]]\" \u00a0\u00a0\u00a0\u00a0\"CoroutineType[Any, Any, tuple[WritePipeTransport, _ProtocolT@connect_write_pipe]]\" is not assignable to \"CoroutineType[Any, Any, tuple[WriteTransport, _ProtocolT@connect_write_pipe]]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Type parameter \"_ReturnT_nd_co@CoroutineType\" is covariant, but \"tuple[WritePipeTransport, _ProtocolT@connect_write_pipe]\" is not a subtype of \"tuple[WriteTransport, _ProtocolT@connect_write_pipe]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"tuple[WritePipeTransport, _ProtocolT@connect_write_pipe]\" is not assignable to \"tuple[WriteTransport, _ProtocolT@connect_write_pipe]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Tuple entry 1 is incorrect type\n        async def connect_write_pipe(self, protocol_factory: Callable[[], _ProtocolT], pipe: _PipeFile) -> tuple[WritePipeTransport, _ProtocolT]:\n    line 3030 [reportIncompatibleMethodOverride] Method \"set_default_executor\" overrides class \"AbstractEventLoop\" in an incompatible manner \u00a0\u00a0Parameter 2 type mismatch: base parameter is type \"Executor\", override parameter is type \"ThreadPoolExecutor\" \u00a0\u00a0\u00a0\u00a0\"Executor\" is not assignable to \"ThreadPoolExecutor\"\n        def set_default_executor(self, executor: concurrent.futures.ThreadPoolExecutor) -> None:\nTOTAL: 37 new errors, 0 untyped/Any items\n",
+    "after": "== haio.py\n  new errors: 37\n    line 453 [reportIncompatibleMethodOverride] Method \"get_protocol\" overrides class \"BaseTransport\" in an incompatible manner \u00a0\u00a0Return type mismatch: base method returns type \"BaseProtocol\", override returns type \"BaseProtocol | None\" \u00a0\u00a0\u00a0\u00a0Type \"BaseProtocol | None\" is not assignable to type \"BaseProtocol\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"None\" is not assignable to \"BaseProtocol\"\n        def get_protocol(self) -> asyncio.BaseProtocol | None:\n    line 470 [reportAttributeAccessIssue] Cannot access attribute \"detach\" for class \"AsyncioSocket\" \u00a0\u00a0Attribute \"detach\" is unknown\n        self._f.detach()\n    line 707 [reportAttributeAccessIssue] Cannot access attribute \"read\" for class \"AsyncioWritePipe\" \u00a0\u00a0Attribute \"read\" is unknown\n        self._read_fut = self._f.read()\n    line 787 [reportAttributeAccessIssue] Cannot access attribute \"write\" for class \"AsyncioReadPipe\" \u00a0\u00a0Attribute \"write\" is unknown\n        self._write_fut = self._f.write(data)\n    line 904 [reportIncompatibleMethodOverride] Method \"get_protocol\" overrides class \"BaseTransport\" in an incompatible manner \u00a0\u00a0Return type mismatch: base method returns type \"BaseProtocol\", override returns type \"BaseProtocol | None\" \u00a0\u00a0\u00a0\u00a0Type \"BaseProtocol | None\" is not assignable to type \"BaseProtocol\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"None\" is not assignable to \"BaseProtocol\"\n        def get_protocol(self) -> asyncio.BaseProtocol | None:\n    line 944 [reportReturnType] Type \"Unknown | None\" is not assignable to return type \"int\" \u00a0\u00a0Type \"Unknown | None\" is not assignable to type \"int\" \u00a0\u00a0\u00a0\u00a0\"None\" is not assignable to \"int\"\n        return self._pid\n    line 1092 [reportOptionalMemberAccess] \"pause_writing\" is not a known attribute of \"None\"\n        self.proc._protocol.pause_writing()\n    line 1095 [reportOptionalMemberAccess] \"resume_writing\" is not a known attribute of \"None\"\n        self.proc._protocol.resume_writing()\n    line 1838 [reportIncompatibleMethodOverride] Method \"get_protocol\" overrides class \"BaseTransport\" in an incompatible manner \u00a0\u00a0Return type mismatch: base method returns type \"BaseProtocol\", override returns type \"BaseProtocol | None\" \u00a0\u00a0\u00a0\u00a0Type \"BaseProtocol | None\" is not assignable to type \"BaseProtocol\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"None\" is not assignable to \"BaseProtocol\"\n        def get_protocol(self) -> asyncio.BaseProtocol | None:\n    line 2094 [reportArgumentType] Argument of type \"tuple[*_Ts@__init__] | None\" cannot be assigned to parameter \"args\" of type \"Iterable[Any]\" in function \"_format_callback_source\" \u00a0\u00a0Type \"tuple[*_Ts@__init__] | None\" is not assignable to type \"Iterable[Any]\" \u00a0\u00a0\u00a0\u00a0\"None\" is incompatible with protocol \"Iterable[Any]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__iter__\" is not present\n        self._callback, self._args))\n    line 2124 [reportArgumentType] Argument of type \"((*_Ts@__init__) -> object) | None\" cannot be assigned to parameter \"callable\" of type \"(**_P@run) -> _T@run\" in function \"run\" \u00a0\u00a0Type \"((*_Ts@__init__) -> object) | None\" is not assignable to type \"(...) -> _T@run\" \u00a0\u00a0\u00a0\u00a0Type \"None\" is not assignable to type \"(...) -> _T@run\"\n        self._context.run(self._callback, *self._args)\n    line 2206 [reportReturnType] Type \"HoudiniEventLoop | None\" is not assignable to return type \"HoudiniEventLoop\" \u00a0\u00a0Type \"HoudiniEventLoop | None\" is not assignable to type \"HoudiniEventLoop\" \u00a0\u00a0\u00a0\u00a0\"None\" is not assignable to \"HoudiniEventLoop\"\n        return HoudiniEventLoop.__instance\n    line 2214 [reportRedeclaration] Method declaration \"close\" is obscured by a declaration of the same name\n        def close(self) -> None:\n    line 2247 [reportAttributeAccessIssue] Cannot assign to attribute \"_log_destory_pending\" for class \"Task[_T@run_until_complete]\" \u00a0\u00a0Attribute \"_log_destory_pending\" is unknown\n        future._log_destory_pending = False\n    line 2271 [reportIncompatibleMethodOverride] Method \"call_soon\" overrides class \"AbstractEventLoop\" in an incompatible manner \u00a0\u00a0Return type mismatch: base method returns type \"Handle\", override returns type \"AsyncioHandle\" \u00a0\u00a0\u00a0\u00a0\"AsyncioHandle\" is not assignable to \"Handle\"\n        def call_soon(self, callback: Callable[[Unpack[_Ts]], object], *args: Unpack[_Ts], context: contextvars.Context | None=None) -> AsyncioHandle:\n    line 2276 [reportIncompatibleMethodOverride] Method \"call_soon_threadsafe\" overrides class \"AbstractEventLoop\" in an incompatible manner \u00a0\u00a0Return type mismatch: base method returns type \"Handle\", override returns type \"AsyncioHandle\" \u00a0\u00a0\u00a0\u00a0\"AsyncioHandle\" is not assignable to \"Handle\"\n        def call_soon_threadsafe(self, callback: Callable[[Unpack[_Ts]], object], *args: Unpack[_Ts], context: contextvars.Context | None=None) -> AsyncioHandle:\n    line 2292 [reportIncompatibleMethodOverride] Method \"call_later\" overrides class \"AbstractEventLoop\" in an incompatible manner \u00a0\u00a0Return type mismatch: base method returns type \"TimerHandle\", override returns type \"AsyncioTimerHandle\" \u00a0\u00a0\u00a0\u00a0\"AsyncioTimerHandle\" is not assignable to \"TimerHandle\"\n        def call_later(self, delay: float, callback: Callable[[Unpack[_Ts]], object], *args: Unpack[_Ts], context: contextvars.Context | None=None) -> \"AsyncioTimerHandle\":\n    line 2301 [reportIncompatibleMethodOverride] Method \"call_at\" overrides class \"AbstractEventLoop\" in an incompatible manner \u00a0\u00a0Return type mismatch: base method returns type \"TimerHandle\", override returns type \"AsyncioTimerHandle\" \u00a0\u00a0\u00a0\u00a0\"AsyncioTimerHandle\" is not assignable to \"TimerHandle\"\n        def call_at(self, when: float, callback: Callable[[Unpack[_Ts]], object], *args: Unpack[_Ts], context: contextvars.Context | None=None) -> \"AsyncioTimerHandle\":\n    line 2317 [reportAttributeAccessIssue] Cannot access attribute \"_source_traceback\" for class \"Task[_T@create_task]\" \u00a0\u00a0Attribute \"_source_traceback\" is unknown\n        if task._source_traceback:\n    line 2318 [reportAttributeAccessIssue] Cannot access attribute \"_source_traceback\" for class \"Task[_T@create_task]\" \u00a0\u00a0Attribute \"_source_traceback\" is unknown\n        del task._source_traceback[-1]\n    line 2381 [reportIncompatibleMethodOverride] Method \"sock_connect\" overrides class \"AbstractEventLoop\" in an incompatible manner \u00a0\u00a0Parameter 3 type mismatch: base parameter is type \"_Address\", override parameter is type \"_IPAddress\" \u00a0\u00a0\u00a0\u00a0Type \"_Address\" is not assignable to type \"_IPAddress\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Type \"ReadableBuffer\" is not assignable to type \"_IPAddress\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"Buffer\" is not assignable to \"tuple[str, int]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"Buffer\" is not assignable to \"tuple[str, int, int, int]\"\n        async def sock_connect(self, sock: socket.socket, address: _IPAddress) -> None:\n    line 2449 [reportIncompatibleMethodOverride] Method \"create_connection\" overrides class \"AbstractEventLoop\" in an incompatible manner \u00a0\u00a0Parameter \"ssl_shutdown_timeout\" is missing in override \u00a0\u00a0Return type mismatch: base method returns type \"CoroutineType[Any, Any, tuple[Transport, _ProtocolT@create_connection]]\", override returns type \"CoroutineType[Any, Any, tuple[AsyncioTransport | Transport, _ProtocolT@create_connection]]\" \u00a0\u00a0\u00a0\u00a0\"CoroutineType[Any, Any, tuple[AsyncioTransport | Transport, _ProtocolT@create_connection]]\" is not assignable to \"CoroutineType[Any, Any, tuple[Transport, _ProtocolT@create_connection]]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Type parameter \"_ReturnT_nd_co@CoroutineType\" is covariant, but \"tuple[AsyncioTransport | Transport, _ProtocolT@create_connection]\" is not a subtype of \"tuple[Transport, _ProtocolT@create_connection]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"tuple[AsyncioTransport | Transport, _ProtocolT@create_connection]\" is not assignable to \"tuple[Transport, _ProtocolT@create_connection]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Tuple entry 1 is incorrect type\n        async def create_connection(\n    line 2560 [reportAssignmentType] Type \"dict[str, Any] | object\" is not assignable to declared type \"socket | None\" \u00a0\u00a0Type \"dict[str, Any] | object\" is not assignable to type \"socket | None\" \u00a0\u00a0\u00a0\u00a0Type \"object\" is not assignable to type \"socket | None\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"object\" is not assignable to \"socket\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"object\" is not assignable to \"None\"\n        sock = transport.get_extra_info('socket')\n    line 2623 [reportIncompatibleMethodOverride] Method \"start_tls\" overrides class \"AbstractEventLoop\" in an incompatible manner \u00a0\u00a0Parameter 2 type mismatch: base parameter is type \"WriteTransport\", override parameter is type \"AsyncioTransport | Transport\" \u00a0\u00a0Parameter \"ssl_shutdown_timeout\" is missing in override \u00a0\u00a0\u00a0\u00a0Type \"WriteTransport\" is not assignable to type \"AsyncioTransport | Transport\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"WriteTransport\" is not assignable to \"AsyncioTransport\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"WriteTransport\" is not assignable to \"Transport\"\n        async def start_tls(self, transport: AsyncioTransport | asyncio.Transport, protocol: asyncio.BaseProtocol, sslcontext: SSLContext, *,\n    line 2637 [reportArgumentType] Argument of type \"float | None\" cannot be assigned to parameter \"ssl_handshake_timeout\" of type \"int | None\" in function \"__init__\" \u00a0\u00a0Type \"float | None\" is not assignable to type \"int | None\" \u00a0\u00a0\u00a0\u00a0Type \"float\" is not assignable to type \"int | None\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"float\" is not assignable to \"int\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"float\" is not assignable to \"None\"\n        ssl_handshake_timeout=ssl_handshake_timeout, call_connection_made=False)\n    line 2657 [reportIncompatibleMethodOverride] Method \"create_server\" overrides class \"AbstractEventLoop\" in an incompatible manner \u00a0\u00a0Keyword parameter \"ssl\" type mismatch: base parameter is type \"_SSLContext\", override parameter is type \"SSLContext | None\" \u00a0\u00a0Parameter \"keep_alive\" is missing in override \u00a0\u00a0Parameter \"ssl_shutdown_timeout\" is missing in override \u00a0\u00a0Return type mismatch: base method returns type \"CoroutineType[Any, Any, Server]\", override returns type \"CoroutineType[Any, Any, AsyncioServer]\" \u00a0\u00a0\u00a0\u00a0Type \"_SSLContext\" is not assignable to type \"SSLContext | None\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Type \"bool\" is not assignable to type \"SSLContext | None\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"bool\" is not assignable to \"SSLContext\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"bool\" is not assignable to \"None\"\n        async def create_server(self, protocol_factory: Callable[[], asyncio.BaseProtocol], host: str | Iterable[str] | None=None, port: int | None=None, *,\n    line 2742 [reportIncompatibleMethodOverride] Method \"create_datagram_endpoint\" overrides class \"AbstractEventLoop\" in an incompatible manner \u00a0\u00a0Parameter 2 type mismatch: base parameter is type \"() -> _ProtocolT@create_datagram_endpoint\", override parameter is type \"() -> _DatagramProtocolT@create_datagram_endpoint\" \u00a0\u00a0Parameter \"reuse_address\" is missing in override \u00a0\u00a0Return type mismatch: base method returns type \"CoroutineType[Any, Any, tuple[DatagramTransport, _ProtocolT@create_datagram_endpoint]]\", override returns type \"CoroutineType[Any, Any, tuple[AsyncioDatagramTransport, _DatagramProtocolT@create_datagram_endpoint]]\" \u00a0\u00a0\u00a0\u00a0Type \"() -> _ProtocolT@create_datagram_endpoint\" is not assignable to type \"() -> _DatagramProtocolT@create_datagram_endpoint\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Function return type \"_ProtocolT@create_datagram_endpoint\" is incompatible with type \"_DatagramProtocolT@create_datagram_endpoint\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Type \"_ProtocolT@create_datagram_endpoint\" is not assignable to type \"DatagramProtocol\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"BaseProtocol*\" is not assignable to \"DatagramProtocol\" \u00a0\u00a0\u00a0\u00a0\"CoroutineType[Any, Any, tuple[AsyncioDatagramTransport, _DatagramProtocolT@create_datagram_endpoint]]\" is not assignable to \"CoroutineType[Any, Any, tuple[DatagramTransport, _ProtocolT@create_datagram_endpoint]]\"   ...\n        async def create_datagram_endpoint(self, protocol_factory: Callable[[], _DatagramProtocolT],\n    line 2775 [reportArgumentType] Argument of type \"tuple[str, int] | str\" cannot be assigned to parameter \"path\" of type \"FileDescriptorOrPath\" in function \"stat\" \u00a0\u00a0Type \"tuple[str, int] | str\" is not assignable to type \"FileDescriptorOrPath\" \u00a0\u00a0\u00a0\u00a0Type \"tuple[str, int]\" is not assignable to type \"FileDescriptorOrPath\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"tuple[str, int]\" is not assignable to \"int\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"tuple[str, int]\" is not assignable to \"str\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"tuple[str, int]\" is not assignable to \"bytes\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"tuple[str, int]\" is incompatible with protocol \"PathLike[str]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__fspath__\" is not present \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"tuple[str, int]\" is incompatible with protocol \"PathLike[bytes]\"   ...\n        if stat.S_ISSOCK(os.stat(local_addr).st_mode):\n    line 2776 [reportArgumentType] Argument of type \"tuple[str, int] | str\" cannot be assigned to parameter \"path\" of type \"StrOrBytesPath\" in function \"remove\" \u00a0\u00a0Type \"tuple[str, int] | str\" is not assignable to type \"StrOrBytesPath\" \u00a0\u00a0\u00a0\u00a0Type \"tuple[str, int]\" is not assignable to type \"StrOrBytesPath\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"tuple[str, int]\" is not assignable to \"str\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"tuple[str, int]\" is not assignable to \"bytes\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"tuple[str, int]\" is incompatible with protocol \"PathLike[str]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__fspath__\" is not present \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"tuple[str, int]\" is incompatible with protocol \"PathLike[bytes]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__fspath__\" is not present\n        os.remove(local_addr)\n    line 2822 [reportArgumentType] Argument of type \"tuple[str, int] | str | Unknown | None\" cannot be assigned to parameter \"ep\" of type \"_IPAddress\" in function \"bind\" \u00a0\u00a0Type \"tuple[str, int] | str | Unknown | None\" is not assignable to type \"_IPAddress\" \u00a0\u00a0\u00a0\u00a0Type \"str\" is not assignable to type \"_IPAddress\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"str\" is not assignable to \"tuple[str, int]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"str\" is not assignable to \"tuple[str, int, int, int]\"\n        boost_sock.bind(local_address)\n    line 2825 [reportArgumentType] Argument of type \"tuple[str, int] | str | Unknown | None\" cannot be assigned to parameter \"ep\" of type \"_IPAddress\" in function \"connect\" \u00a0\u00a0Type \"tuple[str, int] | str | Unknown | None\" is not assignable to type \"_IPAddress\" \u00a0\u00a0\u00a0\u00a0Type \"str\" is not assignable to type \"_IPAddress\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"str\" is not assignable to \"tuple[str, int]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"str\" is not assignable to \"tuple[str, int, int, int]\"\n        await boost_sock.connect(remote_address)\n    line 2880 [reportIncompatibleMethodOverride] Method \"subprocess_shell\" overrides class \"AbstractEventLoop\" in an incompatible manner \u00a0\u00a0Parameter 2 type mismatch: base parameter is type \"() -> _ProtocolT@subprocess_shell\", override parameter is type \"() -> _SubprocessProtocolT@subprocess_shell\" \u00a0\u00a0\u00a0\u00a0Type \"() -> _ProtocolT@subprocess_shell\" is not assignable to type \"() -> _SubprocessProtocolT@subprocess_shell\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Function return type \"_ProtocolT@subprocess_shell\" is incompatible with type \"_SubprocessProtocolT@subprocess_shell\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Type \"_ProtocolT@subprocess_shell\" is not assignable to type \"SubprocessProtocol\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"BaseProtocol*\" is not assignable to \"SubprocessProtocol\"\n        async def subprocess_shell(self, protocol_factory: Callable[[], _SubprocessProtocolT], cmd: bytes | str, *,\n    line 2953 [reportIncompatibleMethodOverride] Method \"connect_accepted_socket\" overrides class \"AbstractEventLoop\" in an incompatible manner \u00a0\u00a0Parameter \"ssl_shutdown_timeout\" is missing in override \u00a0\u00a0Return type mismatch: base method returns type \"CoroutineType[Any, Any, tuple[Transport, _ProtocolT@connect_accepted_socket]]\", override returns type \"CoroutineType[Any, Any, tuple[AsyncioTransport | Transport, _ProtocolT@connect_accepted_socket]]\" \u00a0\u00a0\u00a0\u00a0\"CoroutineType[Any, Any, tuple[AsyncioTransport | Transport, _ProtocolT@connect_accepted_socket]]\" is not assignable to \"CoroutineType[Any, Any, tuple[Transport, _ProtocolT@connect_accepted_socket]]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Type parameter \"_ReturnT_nd_co@CoroutineType\" is covariant, but \"tuple[AsyncioTransport | Transport, _ProtocolT@connect_accepted_socket]\" is not a subtype of \"tuple[Transport, _ProtocolT@connect_accepted_socket]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"tuple[AsyncioTransport | Transport, _ProtocolT@connect_accepted_socket]\" is not assignable to \"tuple[Transport, _ProtocolT@connect_accepted_socket]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Tuple entry 1 is incorrect type\n        async def connect_accepted_socket(\n    line 2981 [reportAssignmentType] Type \"dict[str, Any] | object\" is not assignable to declared type \"socket\" \u00a0\u00a0Type \"dict[str, Any] | object\" is not assignable to type \"socket\" \u00a0\u00a0\u00a0\u00a0\"object\" is not assignable to \"socket\"\n        sock = transport.get_extra_info('socket')\n    line 2985 [reportIncompatibleMethodOverride] Method \"connect_read_pipe\" overrides class \"AbstractEventLoop\" in an incompatible manner \u00a0\u00a0Return type mismatch: base method returns type \"CoroutineType[Any, Any, tuple[ReadTransport, _ProtocolT@connect_read_pipe]]\", override returns type \"CoroutineType[Any, Any, tuple[ReadPipeTransport, _ProtocolT@connect_read_pipe]]\" \u00a0\u00a0\u00a0\u00a0\"CoroutineType[Any, Any, tuple[ReadPipeTransport, _ProtocolT@connect_read_pipe]]\" is not assignable to \"CoroutineType[Any, Any, tuple[ReadTransport, _ProtocolT@connect_read_pipe]]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Type parameter \"_ReturnT_nd_co@CoroutineType\" is covariant, but \"tuple[ReadPipeTransport, _ProtocolT@connect_read_pipe]\" is not a subtype of \"tuple[ReadTransport, _ProtocolT@connect_read_pipe]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"tuple[ReadPipeTransport, _ProtocolT@connect_read_pipe]\" is not assignable to \"tuple[ReadTransport, _ProtocolT@connect_read_pipe]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Tuple entry 1 is incorrect type\n        async def connect_read_pipe(self, protocol_factory: Callable[[], _ProtocolT], pipe: _PipeFile) -> tuple[ReadPipeTransport, _ProtocolT]:\n    line 3000 [reportIncompatibleMethodOverride] Method \"connect_write_pipe\" overrides class \"AbstractEventLoop\" in an incompatible manner \u00a0\u00a0Return type mismatch: base method returns type \"CoroutineType[Any, Any, tuple[WriteTransport, _ProtocolT@connect_write_pipe]]\", override returns type \"CoroutineType[Any, Any, tuple[WritePipeTransport, _ProtocolT@connect_write_pipe]]\" \u00a0\u00a0\u00a0\u00a0\"CoroutineType[Any, Any, tuple[WritePipeTransport, _ProtocolT@connect_write_pipe]]\" is not assignable to \"CoroutineType[Any, Any, tuple[WriteTransport, _ProtocolT@connect_write_pipe]]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Type parameter \"_ReturnT_nd_co@CoroutineType\" is covariant, but \"tuple[WritePipeTransport, _ProtocolT@connect_write_pipe]\" is not a subtype of \"tuple[WriteTransport, _ProtocolT@connect_write_pipe]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"tuple[WritePipeTransport, _ProtocolT@connect_write_pipe]\" is not assignable to \"tuple[WriteTransport, _ProtocolT@connect_write_pipe]\" \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Tuple entry 1 is incorrect type\n        async def connect_write_pipe(self, protocol_factory: Callable[[], _ProtocolT], pipe: _PipeFile) -> tuple[WritePipeTransport, _ProtocolT]:\n    line 3030 [reportIncompatibleMethodOverride] Method \"set_default_executor\" overrides class \"AbstractEventLoop\" in an incompatible manner \u00a0\u00a0Parameter 2 type mismatch: base parameter is type \"Executor\", override parameter is type \"ThreadPoolExecutor\" \u00a0\u00a0\u00a0\u00a0\"Executor\" is not assignable to \"ThreadPoolExecutor\"\n        def set_default_executor(self, executor: concurrent.futures.ThreadPoolExecutor) -> None:\nTOTAL: 37 new errors, 0 untyped/Any items\n",
+    "limit": "Existing source diagnostics remain, without new positions; no whole-module consistency claim."
+  },
+  "fixture_repair": {
+    "failure_run": "run-70235217e6a5455c87feab16a731332c",
+    "boundary": "fixture expected SDK is_closed flag reflects effective close method",
+    "native_result": "All real metadata/default identity, descriptor/socket closure, task drain and scene/context gates passed; is_closed false after close returned",
+    "source_explanation": "HoudiniEventLoop defines close twice; effective later close only calls _close, whereas is_closed reads _closed and earlier shadowed close sets it. No SDK changes or private flag assignment authorized/performed.",
+    "refined_gate": "Actual close returns, loop no longer running, all owned descriptors/tasks closed and normal isolated child disposal; retain actual false is_closed field as evidence limit",
+    "next_action": "Review refined finite cleanup boundary before changed bounded native rerun"
+  },
+  "purpose": "One previously Any-returning metadata/default boundary now requires object narrowing, including existing-key override of a typed default; no repeat provider/transport dependency credit."
+}
