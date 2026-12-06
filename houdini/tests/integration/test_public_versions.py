@@ -138,6 +138,37 @@ class PublicVersionsTest(unittest.TestCase):
             self.assertEqual(aliases['hou.Unknown'], 'Missing')
             self.assertIsNone(resolve('hou.CycleA.read', declarations, aliases, stars))
 
+    def test_edge_groups_count_unique_methods_and_keep_donors_separate(self):
+        root = Path(__file__).resolve().parents[2]
+        evidence = json.loads((root / 'tests/integration/edge-groups-evidence.json').read_text())
+        expected = {'hou.Geometry.' + name for name in ('createEdgeGroup', 'findEdgeGroup', 'edgeGroups')}
+        expected.update('hou.EdgeGroup.' + name for name in (
+            'geometry', 'name', 'iterEdges', 'edges', 'contains', 'add', 'remove',
+            'clear', 'destroy', 'edgeCount', 'count'))
+        self.assertEqual(set(evidence['functions']), expected)
+        self.assertEqual(len(evidence['functions']), 14)
+        native = evidence['native']
+        methods = {row['historical_identity']: row for row in native['methods']}
+        self.assertEqual(set(methods), expected)
+        self.assertEqual(len(native['methods']), 14)
+        self.assertTrue(all(row['gate_passed'] for row in methods.values()))
+        self.assertTrue(native['donor_preserved'])
+        self.assertTrue(native['owned_topology_preserved'])
+        self.assertFalse(methods['hou.EdgeGroup.edges']['observed']['order_assumed'])
+        self.assertTrue(methods['hou.EdgeGroup.clear']['observed']['nonempty_to_empty'])
+        self.assertFalse(methods['hou.EdgeGroup.destroy']['observed']['post_destroy_handle_calls'])
+        self.assertEqual(native['observations']['members']['endpoint_pairs'], [[0, 1], [0, 2], [1, 2]])
+        for field in ('newly_typed', 'existing_signature_improvements', 'property_annotation_improvements'):
+            self.assertEqual(evidence[field], 0)
+        self.assertEqual(evidence['native_usage_delta'], 14)
+        installed_ref = evidence['installed_static']['evidence_ref']
+        installed = json.loads((root / installed_ref['file']).read_text())
+        self.assertEqual(set(installed['functions']), expected)
+        self.assertEqual(installed['installed_usage_delta'], 14)
+        self.assertFalse(installed['installed_static']['source_shadow'])
+        for ref in [evidence['exercise_ref'], installed_ref, *evidence['caller_refs'], *evidence['priority_basis']]:
+            self.assertEqual(ref['sha256'], hashlib.sha256((root / ref['file']).read_bytes()).hexdigest())
+
     def test_pdg_patterns_separate_properties_and_preserve_partial_mapping_result(self):
         root = Path(__file__).resolve().parents[2]
         evidence = json.loads((root / 'tests/integration/pdg-patterns-evidence.json').read_text())
