@@ -138,6 +138,41 @@ class PublicVersionsTest(unittest.TestCase):
             self.assertEqual(aliases['hou.Unknown'], 'Missing')
             self.assertIsNone(resolve('hou.CycleA.read', declarations, aliases, stars))
 
+    def test_vertex_groups_distinguish_linear_numbers_and_insertion_order(self):
+        root = Path(__file__).resolve().parents[2]
+        evidence = json.loads((root / 'tests/integration/vertex-groups-evidence.json').read_text())
+        expected = {'hou.Geometry.' + name for name in ('createVertexGroup', 'findVertexGroup', 'vertexGroups')}
+        expected.update('hou.VertexGroup.' + name for name in (
+            'geometry', 'name', 'isOrdered', 'vertices', 'iterVertices', 'contains',
+            'containsNumber', 'add', 'remove', 'clear', 'destroy', 'vertexCount', 'count'))
+        self.assertEqual(set(evidence['functions']), expected)
+        self.assertEqual(len(evidence['functions']), 16)
+        native = evidence['native']
+        methods = {row['historical_identity']: row for row in native['methods']}
+        self.assertEqual(set(methods), expected)
+        self.assertEqual(len(native['methods']), 16)
+        self.assertTrue(all(row['gate_passed'] for row in methods.values()))
+        self.assertTrue(native['vertex_mapping_preserved'])
+        self.assertTrue(native['owned_geometry_elements_preserved'])
+        self.assertEqual(native['donors_preserved'], ['Vertex'])
+        order = methods['hou.VertexGroup.add']['observed']['ordered_numbers']
+        self.assertEqual(order, [3, 0, 4, 1, 2, 5])
+        self.assertNotEqual(order, sorted(order))
+        self.assertEqual(native['vertex_mapping']['3'][1], native['vertex_mapping']['0'][1])
+        self.assertNotEqual(native['vertex_mapping']['3'][0], native['vertex_mapping']['0'][0])
+        self.assertTrue(methods['hou.VertexGroup.containsNumber']['observed']['existing_selected'])
+        self.assertFalse(methods['hou.VertexGroup.destroy']['observed']['post_destroy_calls'])
+        for field in ('newly_typed', 'existing_signature_improvements', 'property_annotation_improvements'):
+            self.assertEqual(evidence[field], 0)
+        self.assertEqual(evidence['native_usage_delta'], 16)
+        installed_ref = evidence['installed_static']['evidence_ref']
+        installed = json.loads((root / installed_ref['file']).read_text())
+        self.assertEqual(set(installed['functions']), expected)
+        self.assertEqual(installed['installed_usage_delta'], 16)
+        self.assertFalse(installed['installed_static']['source_shadow'])
+        for ref in [evidence['exercise_ref'], installed_ref, *evidence['caller_refs'], *evidence['priority_basis']]:
+            self.assertEqual(ref['sha256'], hashlib.sha256((root / ref['file']).read_bytes()).hexdigest())
+
     def test_ramps_preserve_value_modes_and_finite_comparison_cases(self):
         root = Path(__file__).resolve().parents[2]
         evidence = json.loads((root / 'tests/integration/ramps-evidence.json').read_text())
