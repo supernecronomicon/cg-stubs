@@ -612,6 +612,50 @@
       "remaining_matched_annotation_gaps": 0,
       "remaining_new_target_annotation_gaps": 0,
       "next_action": "Inspect source correspondence and actual defining owners of remaining 33 non-special names before usage-only work"
+    },
+    {
+      "status": "Static metadata outcomes852/852 complete; no automatic declaration/mapping changes",
+      "remaining_unresolved": 852,
+      "classification_counts": {
+        "other_missing_package_declaration": 774,
+        "explicitly_omitted_iterator": 18,
+        "existing_package_declaration": 18,
+        "non_class_parent": 22,
+        "external_standard_library_owner": 20
+      },
+      "newly_typed_delta": 0,
+      "existing_signature_improvements": 0,
+      "property_annotation_improvements": 0,
+      "native_usage_delta": 0,
+      "installed_usage_delta": 0,
+      "priorities": [
+        {
+          "priority": 1,
+          "scope": "18 explicitly omitted SwigPyIterator historical methods, including nine ordinary methods",
+          "action": "Review removal of the exact generator exclusion and source-driven bounded annotations; opaque values require object and narrowing. Constructor is abstract. Prove source/generation/installed behavior before typing credit.",
+          "prerequisites": "No UI or dependency prerequisite for source/static repair. An actual usable native iterator and invocation proof remain separate; do not construct the abstract class."
+        },
+        {
+          "priority": 2,
+          "scope": "18 candidate names with existing package function declarations; FeedbackBegin.topNode callable-variable owner; 20 standard-library inherited owners",
+          "action": "Review correspondence/index representation before mapping. Existing typed inherited signatures earn zero typing credit. No automatic alias update from this audit.",
+          "prerequisites": "No UI prerequisite for source/static correspondence. Standard-library typing is external to the current declaration index."
+        },
+        {
+          "priority": 3,
+          "scope": "774 other missing package function declarations and 22 non-class parents, predominantly special methods",
+          "action": "Review shared SWIG repr helpers, existing inherited object contracts, enum serialization and callable-variable representation before concrete repairs. Missing index entries are not necessarily missing typing.",
+          "prerequisites": "Source/static work can proceed now. Contract-specific runtime behavior may require safely obtainable instances; this metadata audit does not supply them."
+        },
+        {
+          "priority": 4,
+          "scope": "Previously recorded live Qt/NetworkEditor, Tractor and shell callback runtime gates",
+          "action": "Keep open with explicit limits; do not block independent annotation work or rerun failed native subprocess evidence without a new justified repair.",
+          "prerequisites": "Live UI unavailable; external Tractor author dependency unavailable; shell callback timeout cause remains unproved."
+        }
+      ],
+      "usage_only_selection": "No usage-only batch selected: concrete iterator annotation omissions and owner correspondence work can proceed without UI or third-party dependencies. Reassess only after those repairs.",
+      "next_action": "Review and implement missing SwigPyIterator declarations before usage-only work"
     }
   ]
 }
