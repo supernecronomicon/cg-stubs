@@ -55,9 +55,22 @@ def source_bindings(text, module, *, package=False, max_nodes=200000):
                 decorators = [ast.unparse(item) for item in node.decorator_list]
                 is_property = any(item == 'property' or item.endswith(('.setter', '.getter', '.deleter'))
                                   for item in decorators)
+                registrations = []
+                for decorator in node.decorator_list:
+                    callee = decorator.func if isinstance(decorator, ast.Call) else decorator
+                    if isinstance(callee, ast.Name) and callee.id in (
+                            '_addMethod', '_addStaticMethod', '_addFunction'):
+                        shape = (isinstance(decorator, ast.Call) and len(decorator.args) == 1
+                                 and not decorator.keywords)
+                        target = dotted_name(decorator.args[0]) if shape else None
+                        registrations.append({'helper': callee.id, 'target': target,
+                                              'supported_shape': bool(target and (target == 'hou' or target.startswith('hou.'))),
+                                              'expression': ast.unparse(decorator)})
                 add(node.name, 'property' if is_property else 'function', node, scope,
                     list(conditions), overload=any(item.endswith('overload') for item in decorators),
-                    asynchronous=isinstance(node, ast.AsyncFunctionDef))
+                    asynchronous=isinstance(node, ast.AsyncFunctionDef),
+                    decorators=decorators, registration_decorators=registrations,
+                    lexical_scope=scope)
                 # Function bodies contain local closures, not module/class API members.
             elif isinstance(node, ast.Import):
                 for item in node.names:
@@ -101,7 +114,94 @@ def source_bindings(text, module, *, package=False, max_nodes=200000):
                 for case in node.cases:
                     walk(case.body, scope, conditions + ('Match:' + str(node.lineno),))
     walk(tree.body)
+    # These names determine projection safety. Store/delete forms such as loop
+    # targets, destructuring, with/except aliases and named expressions must not
+    # escape the ordinary lexical binding records. Do not inspect local bodies.
+    reserved = {'hou', '_addMethod', '_addStaticMethod', '_addFunction'}
+    def check_mutations(node):
+        if isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef, ast.Lambda)):
+            for field, value in ast.iter_fields(node):
+                if field != 'body':
+                    for child in value if isinstance(value, list) else [value]:
+                        if isinstance(child, ast.AST):
+                            check_mutations(child)
+            return
+        names = set()
+        if isinstance(node, ast.Name) and isinstance(node.ctx, (ast.Store, ast.Del)):
+            names.add(node.id)
+        if isinstance(node, ast.ExceptHandler) and node.name:
+            names.add(node.name)
+        if isinstance(node, (ast.MatchAs, ast.MatchStar)) and node.name:
+            names.add(node.name)
+        if isinstance(node, ast.MatchMapping) and node.rest:
+            names.add(node.rest)
+        for name in names & reserved:
+            add(name, 'projection_binding_mutation', node, '', [])
+        for child in ast.iter_child_nodes(node):
+            check_mutations(child)
+    check_mutations(tree)
     return sorted(records.values(), key=lambda row: (row['identity'], row['kind']))
+
+
+def companion_registrations(bindings, declarations, aliases, stars):
+    """Project literal registration candidates, never execute decorators.
+
+    Both helper and target-root bindings must be unique unconditional imports.
+    Any star or rebound name is conservatively unsupported; selected source files
+    need not be imported or reachable in the runtime.
+    """
+    by_identity = {}
+    for row in bindings:
+        by_identity.setdefault(row['identity'], []).append(row)
+
+    def direct_import(identity, origin):
+        rows = by_identity.get(identity, [])
+        return (len(rows) == 1 and rows[0]['kind'] == 'import'
+                and len(rows[0]['locations']) == 1
+                and rows[0]['locations'][0].get('origin') == origin
+                and not rows[0]['locations'][0]['conditional_containers'])
+
+    candidates = []
+    for row in bindings:
+        if row['kind'] not in ('function', 'property'):
+            continue
+        # Companion modules are source providers, not public hou namespaces.
+        module, name = row['identity'].rsplit('.', 1)
+        for location in row['locations']:
+            for registration in location.get('registration_decorators', []):
+                helper = registration['helper']
+                star_ambiguity = module + '.*' in by_identity
+                helper_ok = direct_import(module + '.' + helper,
+                                          'houpythonportion.__utils__.' + helper)
+                root_ok = direct_import(module + '.hou', 'hou')
+                # Verified method decorators return the original function. Other
+                # stacks may replace it or change its name before registration.
+                registrations = location['registration_decorators']
+                stack_ok = (len(location['decorators']) == 1 or
+                            len(registrations) == len(location['decorators']) and
+                            all(item['helper'] == '_addMethod' and item['supported_shape']
+                                for item in registrations))
+                supported = (registration['supported_shape'] and helper_ok
+                             and root_ok and not star_ambiguity and stack_ok
+                             and not location['lexical_scope'])
+                target = registration['target']
+                identity = target + '.' + name if target else None
+                resolved = resolve(identity, declarations, aliases, stars) if supported else None
+                candidates.append({'source_identity': row['identity'], 'kind': row['kind'],
+                                   'source_location': location, 'registration': registration,
+                                   'helper_binding_supported': helper_ok,
+                                   'target_root_binding_supported': root_ok,
+                                   'star_import_ambiguity': star_ambiguity,
+                                   'decorator_stack_supported': stack_ok,
+                                   'module_scope_supported': not location['lexical_scope'],
+                                   'supported_source_mapping': supported,
+                                   'projected_identity': identity,
+                                   'public_projected_identity': bool(identity and public(identity)),
+                                   'target_identity': resolved,
+                                   'annotation_status': declarations[resolved]['annotation_status']
+                                       if resolved else 'unresolved_index' if supported else 'unsupported_source_binding',
+                                   'runtime_reachability_established': False})
+    return candidates
 
 
 CLASS_ROOTS = ('pdg', '_pdg', 'pdgutils', '_pdgutils')
