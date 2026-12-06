@@ -178,16 +178,24 @@ def pinned_json(path, expected):
 
 
 def verified_method_aliases(evidence, declarations):
-    """Accept only the four inspected CHOP descriptors, never infer inheritance."""
-    if not evidence.get('complete') or evidence.get('runtime_version') != '22.0.508':
+    """Accept only six inspected descriptor aliases, never infer inheritance."""
+    if (not isinstance(evidence, dict) or evidence.get('complete') is not True
+            or evidence.get('runtime_version') != '22.0.508'
+            or not isinstance(evidence.get('methods'), list)):
         return {}
+    pairs = [('hou.ChopNode.' + name, 'hou.OpNode.' + name, 'hou.OpNode')
+             for name in ('inputsAsData', 'outputsAsData',
+                          'setInputsFromData', 'setOutputsFromData')]
+    pairs += [('hou.ApexNode.' + name, 'hou.Node.' + name, 'hou.Node')
+              for name in ('inputsWithIndices', 'outputsWithIndices')]
     aliases = {}
-    for row in evidence.get('methods', []):
-        for name in ('inputsAsData', 'outputsAsData', 'setInputsFromData', 'setOutputsFromData'):
-            identity, target = 'hou.ChopNode.' + name, 'hou.OpNode.' + name
+    for row in evidence['methods']:
+        if not isinstance(row, dict):
+            continue
+        for identity, target, defining_class in pairs:
             if (row.get('historical_identity') == identity and row.get('target_identity') == target
                     and row.get('exists') is True and row.get('same_descriptor') is True
-                    and row.get('verified') is True and row.get('defining_class') == 'hou.OpNode'
+                    and row.get('verified') is True and row.get('defining_class') == defining_class
                     and target in declarations):
                 aliases[identity] = target
     return aliases
@@ -201,7 +209,7 @@ def main():
     parser.add_argument('--inventory-sha256', required=True)
     parser.add_argument('--source-revision', required=True)
     parser.add_argument('--stubs', type=Path, default=HOUDINI / 'stubs')
-    parser.add_argument('--method-evidence', type=Path, help='Optional four-method CHOP descriptor record')
+    parser.add_argument('--method-evidence', type=Path, help='Optional reviewed CHOP/Apex descriptor record')
     parser.add_argument('--method-evidence-sha256', help='Required digest when method evidence is supplied')
     parser.add_argument('--output', type=Path, required=True)
     args = parser.parse_args()

@@ -101,6 +101,32 @@ class PublicVersionsTest(unittest.TestCase):
         evidence['complete'] = False
         self.assertEqual(verified_method_aliases(evidence, declarations), {})
 
+    def test_apex_aliases_require_exact_descriptor_evidence(self):
+        names = ('inputsWithIndices', 'outputsWithIndices')
+        declarations = {'hou.Node.' + name: {'annotation_status': 'annotated_by_existing_check'}
+                        for name in names}
+        methods = [{'historical_identity': 'hou.ApexNode.' + name,
+                    'target_identity': 'hou.Node.' + name, 'exists': True,
+                    'same_descriptor': True, 'verified': True, 'defining_class': 'hou.Node'}
+                   for name in names]
+        evidence = {'complete': True, 'runtime_version': '22.0.508', 'methods': methods}
+        self.assertEqual(verified_method_aliases(evidence, declarations),
+                         {'hou.ApexNode.' + name: 'hou.Node.' + name for name in names})
+        for field, value in [('exists', False), ('same_descriptor', False),
+                             ('verified', False), ('defining_class', 'hou.UniNode'),
+                             ('target_identity', 'hou.UniNode.inputsWithIndices')]:
+            with self.subTest(field=field):
+                changed = dict(methods[0], **{field: value})
+                self.assertEqual(verified_method_aliases(dict(evidence, methods=[changed]), declarations), {})
+        self.assertEqual(verified_method_aliases(evidence, {}), {})
+        for invalid in [None, {}, dict(evidence, methods=None),
+                        dict(evidence, methods=[None, 'invalid', {}]),
+                        dict(evidence, complete=1), dict(evidence, runtime_version='22.0.429')]:
+            self.assertEqual(verified_method_aliases(invalid, declarations), {})
+        # An unreviewed method never becomes an alias just because a record claims identity.
+        invented = dict(methods[0], historical_identity='hou.ApexNode.other')
+        self.assertEqual(verified_method_aliases(dict(evidence, methods=[invented]), declarations), {})
+
     def test_versions_do_not_share_validation_credit(self):
         records = [{'id': 'hou.' + name, 'signature_typed': True,
                     'validation_status': 'finite_evidence_recorded',
