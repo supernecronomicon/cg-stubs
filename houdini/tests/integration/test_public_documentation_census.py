@@ -1,0 +1,91 @@
+"""Discriminating fixtures for the deliberately narrow documentation scanner."""
+from pathlib import Path
+import tempfile
+import unittest
+import warnings
+from zipfile import ZipFile
+
+from public_documentation_census import DocumentationLimit, documentation_records, page_records
+
+
+class DocumentationTests(unittest.TestCase):
+    def test_section_and_role_separation(self):
+        page = page_records('= hou.Example =\n#type: homclass\n@methods\n::`read(self)` -> int\n@properties\n::`value`\n@values\n:: Enum\n', 'hou/Example.txt')
+        self.assertEqual([(x['name'], x['kind']) for x in page['member_records']], [('read', 'method'), ('value', 'property')])
+        self.assertEqual(len(page['unsupported_headings']), 1)
+
+    def test_examples_and_unrelated_sections(self):
+        page = page_records('= hou.example =\n#type: hommodule\n@functions\n{{{\n::`fake()`\n}}}\n::`real()`\n@related\n::`other()`', 'hou/example.txt')
+        self.assertEqual([x['name'] for x in page['member_records']], ['real'])
+        self.assertEqual(page['example_headings_excluded'], 1)
+        self.assertEqual(len(page['unsupported_headings']), 1)
+
+    def test_nested_examples_do_not_reenable_headings(self):
+        page = page_records('= hou.F =\n#type: homclass\n@methods\n{{{\n{{{\n}}}\n::`fake()`\n}}}\n::`real()`', 'hou/F.txt')
+        self.assertEqual([x['name'] for x in page['member_records']], ['real'])
+
+    def test_code_closing_delimiter_on_content_line(self):
+        page = page_records('= hou.F =\n#type: homclass\n@methods\n{{{\nprint(1)}}}\n::`real()`', 'hou/F.txt')
+        self.assertEqual(page['status'], 'recognized_page')
+        self.assertEqual([x['name'] for x in page['member_records']], ['real'])
+
+    def test_malformed_heading_delimiters_remain_unsupported(self):
+        page = page_records('= hou.F =\n#type: homclass\n@methods\n::`fake(\n@properties\n::`opening\n::closing`', 'hou/F.txt')
+        self.assertFalse(page['member_records'])
+        self.assertEqual(len(page['unsupported_headings']), 3)
+
+    def test_metadata_must_match_and_be_unique(self):
+        for text in ('= hou.Wrong =\n#type: homclass', '= hou.Example =\n#type: homclass\n#type: hommodule', '= hou.Example =\n#type: unknown'):
+            self.assertEqual(page_records(text, 'hou/Example.txt')['status'], 'unsupported_metadata')
+        self.assertEqual(page_records('= hou.qt =\n#type: pypackage', 'hou/qt/index.txt')['identity'], 'hou.qt')
+
+    def test_enum_and_unknown_signature_forms(self):
+        page = page_records('= hou.flags =\n#type: hommodule\n@values\n:: One\n::`Two`\n@functions\n:: not_a_signature\n::`f()`', 'hou/flags.txt')
+        self.assertEqual([x['kind'] for x in page['member_records']], ['enum_value', 'enum_value', 'function'])
+        self.assertEqual(len(page['unsupported_headings']), 1)
+
+    def test_unterminated_example_is_explicit(self):
+        page = page_records('= hou.F =\n#type: homclass\n@methods\n{{{\n::`fake()`', 'hou/F.txt')
+        self.assertEqual(page['status'], 'unterminated_example')
+        self.assertFalse(page['member_records'])
+
+    def make_zip(self, root, entries):
+        path = root / 'docs.zip'
+        with warnings.catch_warnings():
+            warnings.simplefilter('ignore', UserWarning)
+            with ZipFile(path, 'w') as archive:
+                for name, text in entries:
+                    archive.writestr(name, text)
+        return path
+
+    def test_duplicate_and_unsafe_paths(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            for entries in ([('hou/F.txt', ''), ('hou/F.txt', '')], [('../hou/F.txt', '')], [('/hou/F.txt', '')], [('hou\\F.txt', '')]):
+                with self.assertRaises(DocumentationLimit):
+                    documentation_records(self.make_zip(root, entries))
+
+    def test_every_resource_cap_and_encoding(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            path = self.make_zip(root, [('hou/F.txt', '= hou.F =\n#type: homfunction')])
+            for key in ('max_archive_bytes', 'max_members', 'max_member_bytes', 'max_total_bytes'):
+                with self.assertRaises(DocumentationLimit):
+                    documentation_records(path, **{key: 0})
+            with self.assertRaises(DocumentationLimit):
+                documentation_records(self.make_zip(root, [('hou/F.txt', b'\xff')]))
+
+    def test_finite_archive_dispositions_without_extraction(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            path = self.make_zip(root, [('hou/F.txt', '= hou.F =\n#type: homfunction'), ('notes.txt', 'ignored')])
+            result = documentation_records(path)
+            self.assertEqual(result['archive_member_count'], 2)
+            self.assertEqual(len(result['selected_pages']), 1)
+            self.assertFalse(result['extracted'])
+            self.assertFalse(result['runtime_owner_claim'])
+            self.assertEqual([x.name for x in root.iterdir()], ['docs.zip'])
+
+
+if __name__ == '__main__':
+    unittest.main()
