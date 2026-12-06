@@ -1,3 +1,4 @@
+from pdgutils import mqGetError as mqGetError
 import subprocess
 import threading
 from collections.abc import Iterator, Mapping, MutableMapping, Sequence

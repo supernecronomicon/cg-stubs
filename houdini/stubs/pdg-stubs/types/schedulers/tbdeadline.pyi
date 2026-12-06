@@ -1,3 +1,5 @@
+from pdgutils import mqGetError as mqGetError
+from pdgutils import mqCreateMessage as mqCreateMessage
 import _pdg
 import datetime
 from _typeshed import SupportsWrite
