@@ -67076,7 +67076,7 @@ class NetworkEditor(PathBasedPaneTab):
 
 
         """
-    def pushEventContext(self, module: str, data: dict[str, Any]) -> bool:
+    def pushEventContext(self, module: str, data: dict[str, object]) -> bool:
         """
 
         eventContextData(self) -> dict
@@ -67091,7 +67091,7 @@ class NetworkEditor(PathBasedPaneTab):
 
 
         """
-    def eventContextData(self) -> dict[str, Any]: ...
+    def eventContextData(self) -> dict[str, object]: ...
     def parmPythonPanelInterfaceRootWidget(self) -> QtWidgets.QWidget | None:
         """
 
