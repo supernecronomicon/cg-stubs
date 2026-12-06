@@ -550,61 +550,101 @@ UNTYPED_INIT = re.compile(r"(\s*def __init__\()self, \*args, \*\*kwargs(\) -> No
 NO_CONSTRUCTOR_INIT = r"\1self, *, no_constructor: Never\2"
 
 
-def hou_runtime_class(name: str) -> object:
-    """The hou class a top-level stub class stands for."""
-    import hou
-
-    if hasattr(hou, name):
-        return getattr(hou, name)
-    # Classes of submodules are stubbed as `_<module>_<class>`, e.g. `_ik_Joint`.
-    module, _, cls = name[1:].partition("_")
-    return getattr(getattr(hou, module, None), cls, None)
-
-
 @lru_cache(maxsize=None)
-def source_classes_without_constructor() -> frozenset[str]:
-    """The classes in hou.py whose `__init__` raises SWIG's "No constructor defined"."""
-    import hou
+def source_classes_without_constructor(source_path: str | None = None) -> frozenset[str]:
+    """Source classes with SWIG's sole immediate constructor rejection.
 
-    with open(hou.__file__) as f:
+    This is a stub-generation policy, not proof of runtime binding or allocation safety.
+    In particular, hou.py's wildcard imports and runtime customization remain unresolved.
+    An explicit source path permits replay without importing the SDK.
+    """
+    if source_path is None:
+        import hou
+
+        source_path = hou.__file__
+    with open(source_path) as f:
         tree = ast.parse(f.read())
-    found = set()
+    classes: dict[str, list[ast.ClassDef]] = {}
     for node in tree.body:
-        if not isinstance(node, ast.ClassDef):
-            continue
-        for func in node.body:
-            if isinstance(func, ast.FunctionDef) and func.name == "__init__":
-                raised = [n.exc for n in ast.walk(func) if isinstance(n, ast.Raise)]
-                if any(
-                    isinstance(exc, ast.Call)
-                    and ast.unparse(exc.func) == "AttributeError"
-                    and exc.args
-                    and isinstance(exc.args[0], ast.Constant)
-                    and str(exc.args[0].value).startswith("No constructor defined")
-                    for exc in raised
+        if isinstance(node, ast.ClassDef):
+            classes.setdefault(node.name, []).append(node)
+    def bound_names(statement: ast.stmt) -> set[str]:
+        # Inspect explicit bindings in this lexical scope, including compound
+        # statements and evaluated definition headers, without entering locals.
+        def scoped_nodes(node: ast.AST):
+            yield node
+            for field, value in ast.iter_fields(node):
+                if field == "body" and isinstance(
+                    node, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef, ast.Lambda)
                 ):
-                    found.add(node.name)
+                    continue
+                for child in value if isinstance(value, list) else [value]:
+                    if isinstance(child, ast.AST):
+                        yield from scoped_nodes(child)
+
+        names = set()
+        for node in scoped_nodes(statement):
+            if isinstance(node, ast.Name) and isinstance(node.ctx, (ast.Store, ast.Del)):
+                names.add(node.id)
+            elif isinstance(node, ast.alias):
+                names.add(node.asname or node.name.split(".")[0])
+            elif isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef,
+                                   ast.ExceptHandler, ast.MatchAs, ast.MatchStar)) and node.name:
+                names.add(node.name)
+            elif isinstance(node, ast.MatchMapping) and node.rest:
+                names.add(node.rest)
+            elif (isinstance(node, ast.Attribute) and node.attr == "__init__"
+                  and isinstance(node.ctx, (ast.Store, ast.Del)) and isinstance(node.value, ast.Name)):
+                names.add(node.value.id)
+        return names
+
+    module_bindings: dict[str, int] = {}
+    for statement in tree.body:
+        for name in bound_names(statement):
+            module_bindings[name] = module_bindings.get(name, 0) + 1
+    found = set()
+    for name, definitions in classes.items():
+        if len(definitions) != 1 or definitions[0].decorator_list:
+            continue
+        initializers = [
+            node for node in definitions[0].body
+            if isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef)) and node.name == "__init__"
+        ]
+        if len(initializers) != 1:
+            continue
+        function = initializers[0]
+        if not isinstance(function, ast.FunctionDef) or function.decorator_list:
+            continue
+        if module_bindings.get(name) != 1:
+            continue
+        if any("__init__" in bound_names(node) for node in definitions[0].body if node is not function):
+            continue
+        body = function.body
+        if (body and isinstance(body[0], ast.Expr) and isinstance(body[0].value, ast.Constant)
+                and isinstance(body[0].value.value, str)):
+            body = body[1:]
+        if len(body) != 1 or not isinstance(body[0], ast.Raise):
+            continue
+        raised = body[0]
+        exc = raised.exc
+        if (
+            raised.cause is None
+            and isinstance(exc, ast.Call)
+            and isinstance(exc.func, ast.Name)
+            and exc.func.id == "AttributeError"
+            and len(exc.args) == 1
+            and not exc.keywords
+            and isinstance(exc.args[0], ast.Constant)
+            and isinstance(exc.args[0].value, str)
+            and exc.args[0].value.startswith("No constructor defined")
+        ):
+            found.add(name)
     return frozenset(found)
 
 
-def has_no_constructor(name: str) -> bool:
-    """Whether a stub class's SWIG class raises "No constructor defined" when called.
-
-    hou's submodules (`hou.anim`, `hou.hipFile`, ...), which the stub writes as classes, are
-    instances of such classes; those that only exist in a graphical session (`hou.ui`) are
-    checked in hou.py's source instead.
-    """
-    runtime = hou_runtime_class(name)
-    if runtime is None:
-        return name in source_classes_without_constructor()
-    cls = runtime if isinstance(runtime, type) else type(runtime)
-    try:
-        cls()
-    except AttributeError as exc:
-        return str(exc).startswith("No constructor defined")
-    except Exception:
-        return False
-    return False
+def has_no_constructor(name: str, *, source_path: str | None = None) -> bool:
+    """Whether the source generation policy supplies a rejection contract for this name."""
+    return name in source_classes_without_constructor(source_path)
 
 
 def untyped_constructors(text: str) -> list[tuple[ast.ClassDef, int]]:
@@ -624,9 +664,10 @@ def untyped_constructors(text: str) -> list[tuple[ast.ClassDef, int]]:
     return found
 
 
-def type_unconstructible_classes(path: str) -> None:
-    """Make constructing a class that SWIG gives no constructor a type error.
+def type_unconstructible_classes(path: str, *, source_path: str | None = None) -> None:
+    """Generate existing rejection contracts from exact SWIG source forms, without calls.
 
+    This source policy does not establish runtime class identity or constructor safety.
     SWIG writes `def __init__(self, *args, **kwargs): raise AttributeError("No constructor
     defined")` for the classes whose objects only Houdini creates. The constructors of the
     others have signatures, from the docs or the overlay (see `report_untyped_constructors`).
@@ -637,7 +678,7 @@ def type_unconstructible_classes(path: str) -> None:
     text = stub.read_text()
     lines = text.split("\n")
     for node, lineno in untyped_constructors(text):
-        if has_no_constructor(node.name):
+        if has_no_constructor(node.name, source_path=source_path):
             lines[lineno] = UNTYPED_INIT.sub(NO_CONSTRUCTOR_INIT, lines[lineno])
     stub.write_text("\n".join(lines))
 
@@ -732,14 +773,14 @@ def take_float_sequences(path: str) -> None:
 
 
 def report_untyped_constructors(path: str) -> None:
-    """List the untyped constructors left, which hython does not reject."""
+    """List constructors still generic after source classification and overlay merging."""
     import pathlib
 
     untyped = [
         node.name for node, _ in untyped_constructors(pathlib.Path(path).read_text())
     ]
     if untyped:
-        print(f"Untyped constructors that hython does not reject: {', '.join(untyped)}")
+        print(f"Constructors still without precise annotations: {', '.join(untyped)}")
 
 
 def main(outdir: str):
