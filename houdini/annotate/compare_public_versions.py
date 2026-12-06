@@ -189,9 +189,9 @@ def pinned_json(path, expected):
 def reconcile_loaded_owners(records, declarations, aliases, stars, owned_provider):
     """Account for a frozen loaded cohort without treating bindings as owners.
 
-    The collector records defining classes for methods, but not original function
-    names. Function routes therefore remain route-only, even when indexed. The
-    provider is reconstructed from the recorded class spelling, not re-observed.
+    Legacy inputs lack function names and reconstruct defining providers from
+    class spellings. New metadata is explicit, but mutable function names establish
+    metadata/index correspondence only, outside established method-owner totals.
     This neither expands class aliases nor establishes a public denominator.
     """
     callables, properties, seen = [], [], set()
@@ -204,8 +204,12 @@ def reconcile_loaded_owners(records, declarations, aliases, stars, owned_provide
         seen.add(identity)
         member = identity.rsplit('.', 1)[-1]
         owner = source.get('owner')
-        provider = (owner.rsplit('.', 1)[0] if owner and '.' in owner
-                    else source.get('provider'))
+        if 'owner_provider' in source:
+            provider, provider_basis = source['owner_provider'], 'recorded_owner_provider'
+        elif owner and '.' in owner:
+            provider, provider_basis = owner.rsplit('.', 1)[0], 'reconstructed_owner_spelling'
+        else:
+            provider, provider_basis = source.get('provider'), 'recorded_function_provider'
         sdk = owned_provider(provider, identity.split('.')[0]) if provider else False
         declared = source.get('declared_here')
         if kind == 'function':
@@ -218,22 +222,37 @@ def reconcile_loaded_owners(records, declarations, aliases, stars, owned_provide
         else:
             provenance = 'unresolved'
         owner_identity = owner + '.' + member if owner else None
+        function_metadata_usable = False
+        if kind == 'function':
+            name, qualified = source.get('function_name'), source.get('function_qualname')
+            function_metadata_usable = (type(name) is str and type(qualified) is str
+                and name == qualified.rsplit('.', 1)[-1]
+                and all(part.isidentifier() for part in qualified.split('.')))
+            if provider and function_metadata_usable:
+                owner_identity = provider + '.' + qualified
         route_target = resolve(identity, declarations, aliases, stars)
         owner_target = (resolve(owner_identity, declarations, aliases, stars)
                         if owner_identity else None)
         conflict = bool(route_target and owner_target and route_target != owner_target)
-        # Foreign contracts and functions lacking their original name stay outside
-        # the established SDK owner count, even if an exposed stub route resolves.
-        established = owner_target if sdk and not conflict else None
+        # Mutable function metadata is not independent ownership proof. It stays
+        # separate even where both the exposed route and metadata candidate agree.
+        established = owner_target if sdk and kind != 'function' and not conflict else None
         status = ('conflicting_targets' if conflict else 'resolved_sdk_owner'
-                  if established else 'foreign_contract' if provenance.startswith('foreign_')
+                  if established else 'metadata_index_correspondence'
+                  if sdk and kind == 'function' and owner_target
+                  else 'foreign_contract' if provenance.startswith('foreign_')
                   else 'route_only' if route_target else 'unresolved')
         row = {**source, 'member_name': member, 'defining_provider': provider,
+               'defining_provider_basis': provider_basis,
                'provenance': provenance, 'defining_owner_identity': owner_identity,
                'route_target': route_target, 'defining_owner_target': owner_target,
                'reconciliation_status': status, 'established_sdk_owner': established,
                'annotation_status': declarations[established]['annotation_status']
                    if established else 'unknown'}
+        if kind == 'function':
+            row['function_metadata_usable'] = function_metadata_usable
+            row['metadata_candidate_annotation_status'] = (
+                declarations[owner_target]['annotation_status'] if owner_target else 'unknown')
         (properties if kind == 'property' else callables).append(row)
     owners = sorted({row['established_sdk_owner'] for row in callables
                      if row['established_sdk_owner']})
@@ -249,7 +268,8 @@ def reconcile_loaded_owners(records, declarations, aliases, stars, owned_provide
                             bool(r['established_sdk_owner']) and not r['route_target']
                             for r in callables),
                         'functions_without_recorded_original_name': sum(
-                            r['kind'] == 'function' for r in callables),
+                            r['kind'] == 'function' and not r['function_metadata_usable']
+                            for r in callables),
                         'resolved_sdk_declaration_owners': len(owners)},
             'resolved_sdk_declaration_owners': owners,
             'full_public_denominator_known': False}

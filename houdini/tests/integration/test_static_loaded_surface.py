@@ -2,6 +2,7 @@
 from pathlib import Path
 import hashlib
 import json
+import subprocess
 import sys
 from types import ModuleType, SimpleNamespace
 import unittest
@@ -126,6 +127,61 @@ class StaticSurfaceTest(unittest.TestCase):
             collect({'hou': module}, self.helpers(), missing, namespace_instances=('hou.absent',))
         self.assertNotIn('traversal_finished', missing)
 
+    def test_fixed_metadata_does_not_expand_dictionary_based_admission(self):
+        touched = []
+        class Meta(type):
+            def __getattribute__(self, name):
+                touched.append(name)
+                raise AssertionError('metaclass lookup')
+        class Owned(metaclass=Meta):
+            __module__ = 'hou'
+            def work(self):
+                raise AssertionError('target invoked')
+        module = ModuleType('hou')
+        module.Owned, module.MissingModule = Owned, int
+        helpers = self.helpers()
+        # An accidental switch to fixed-provider admission would now admit int.
+        helpers.owned_provider = lambda provider, root: provider in ('hou', 'builtins')
+        result = {'rows': []}
+        collect({'hou': module}, helpers, result)
+        rows = {row['identity']: row for row in result['rows']}
+        self.assertEqual(touched, [])
+        self.assertEqual(rows['hou.Owned.work']['owner_provider'], 'hou')
+        self.assertEqual(rows['hou.Owned.__dir__']['owner_provider'], 'builtins')
+        self.assertEqual(rows['hou.Owned.__dir__']['owner'], 'builtins.object')
+        self.assertEqual(rows['hou.MissingModule']['kind'], 'excluded_foreign_class')
+        self.assertNotIn('hou.MissingModule.__dir__', rows)
+        self.assertEqual(result['classes_inspected'], 1)
+
+    def test_function_metadata_keeps_aliases_without_invocation_or_formatting(self):
+        class Explosive:
+            def __str__(self):
+                raise AssertionError('metadata formatted')
+            __repr__ = __str__
+        class BadModule:
+            __module__ = Explosive()
+            def inherited(self):
+                raise AssertionError('target invoked')
+        class Accepted(BadModule):
+            __module__ = 'hou'
+        def original():
+            raise AssertionError('function invoked')
+        original.__module__ = 'hou'
+        original.__qualname__ = 'original'
+        module = ModuleType('hou')
+        module.Alias, module.OtherAlias, module.builtin = original, original, len
+        module.BadModule = BadModule
+        module.Accepted = Accepted
+        result = {'rows': []}
+        collect({'hou': module}, self.helpers(), result)
+        rows = {row['identity']: row for row in result['rows']}
+        self.assertEqual(rows['hou.Alias']['function_name'], 'original')
+        self.assertEqual(rows['hou.OtherAlias']['function_qualname'], 'original')
+        self.assertEqual(rows['hou.Alias']['canonical_binding'], rows['hou.OtherAlias']['canonical_binding'])
+        self.assertEqual(rows['hou.builtin']['function_qualname'], 'len')
+        self.assertEqual(rows['hou.BadModule']['provider'], '')
+        self.assertEqual(rows['hou.Accepted.inherited']['owner_provider'], '')
+
     def test_saved_metadata_scope_and_zero_credit(self):
         root = Path(__file__).resolve().parents[2]
         evidence = json.loads((root / 'tests/integration/static-loaded-surface-evidence.json').read_text())
@@ -182,9 +238,13 @@ class StaticSurfaceTest(unittest.TestCase):
         for field in ('newly_typed', 'existing_signature_improvements',
                       'property_annotation_improvements', 'native_usage_delta', 'installed_usage_delta'):
             self.assertEqual(evidence[field], 0)
-        for field in ('exercise_ref', 'collector_ref', 'typing_exercise_ref'):
+        for field in ('exercise_ref', 'typing_exercise_ref'):
             ref = evidence[field]
             self.assertEqual(ref['sha256'], hashlib.sha256((root / ref['file']).read_bytes()).hexdigest())
+        frozen = evidence['collector_ref']
+        self.assertNotIn('file', frozen)
+        old = subprocess.check_output(['git', 'show', frozen['source_revision'] + ':houdini/' + frozen['path']], cwd=root)
+        self.assertEqual(hashlib.sha256(old).hexdigest(), frozen['sha256'])
         historical = json.loads((root / 'tests/integration/static-loaded-surface-evidence.json').read_text())
         fingerprint = historical['collector_ref']
         self.assertNotIn('file', fingerprint)

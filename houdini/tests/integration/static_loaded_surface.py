@@ -7,7 +7,12 @@ from types import (BuiltinFunctionType, FunctionType, GetSetDescriptorType,
 _TYPE_DICT = type.__dict__['__dict__']
 _TYPE_MRO = type.__dict__['__mro__']
 _TYPE_NAME = type.__dict__['__qualname__']
+_TYPE_MODULE = type.__dict__['__module__']
 _MODULE_DICT = ModuleType.__dict__['__dict__']
+_FUNCTION_METADATA = {
+    kind: {name: kind.__dict__[name] for name in ('__name__', '__qualname__')}
+    for kind in (FunctionType, BuiltinFunctionType)
+}
 
 
 def class_namespace(value):
@@ -16,6 +21,20 @@ def class_namespace(value):
 
 def class_name(value):
     return _TYPE_NAME.__get__(value)
+
+
+def defining_provider(value):
+    """Additional provenance only; never use this to admit traversal."""
+    provider = _TYPE_MODULE.__get__(value)
+    return provider if type(provider) is str else ''
+
+
+def function_metadata(value):
+    """Known concrete CPython function types only, without invoking the function."""
+    descriptors = _FUNCTION_METADATA[type(value)]
+    values = {name: descriptor.__get__(value) for name, descriptor in descriptors.items()}
+    return {'function_name': values['__name__'] if type(values['__name__']) is str else '',
+            'function_qualname': values['__qualname__'] if type(values['__qualname__']) is str else ''}
 
 
 def stored_type_is(value, *expected):
@@ -80,10 +99,12 @@ def collect(roots, helpers, result, *, max_namespaces=128, max_classes=2048,
                                                    MemberDescriptorType) else (
                 'callable' if callable(raw) or stored_type_is(raw, staticmethod, classmethod)
                 else 'constant_or_unbound_descriptor')
+            owner_provider = defining_provider(owner)
             append({'identity': path, 'kind': kind,
                     'descriptor_kind': class_name(type(raw)),
                     'canonical_binding': bindings.canonical(path, raw),
-                    'owner': origin(owner) + '.' + class_name(owner),
+                    'owner': owner_provider + '.' + class_name(owner),
+                    'owner_provider': owner_provider,
                     'declared_here': owner is cls})
 
     while pending:
@@ -116,6 +137,7 @@ def collect(roots, helpers, result, *, max_namespaces=128, max_classes=2048,
                 provider = raw.__module__
                 append({'identity': path, 'kind': 'function',
                         'provider': provider if type(provider) is str else '',
+                        **function_metadata(raw),
                         'canonical_binding': bindings.canonical(path, raw)})
             elif path in namespace_instances:
                 # Never read an instance attribute: inspect only its fixed type metadata.
