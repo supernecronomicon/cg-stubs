@@ -3,6 +3,7 @@ from pathlib import Path
 from collections import Counter
 import hashlib
 import json
+import subprocess
 import sys
 import unittest
 
@@ -76,6 +77,29 @@ class LoadedOwnerReconciliationTest(unittest.TestCase):
         self.assertEqual(result['resolved_sdk_declaration_owners'], ['_pdg.A.work'])
         self.assertFalse(result['full_public_denominator_known'])
 
+    def test_explicit_provider_and_mutable_function_names_remain_candidates(self):
+        rows = [self.method('hou.Child.work', 'wrong.Base', False, owner_provider='hou'),
+                {'identity': 'hou.alias', 'kind': 'function', 'provider': 'hou',
+                 'function_name': 'original', 'function_qualname': 'original'},
+                {'identity': 'hou.conflict', 'kind': 'function', 'provider': 'hou',
+                 'function_name': 'original', 'function_qualname': 'original'},
+                {'identity': 'hou.local', 'kind': 'function', 'provider': 'hou',
+                 'function_name': 'original', 'function_qualname': 'outer.<locals>.original'},
+                {'identity': 'hou.disagree', 'kind': 'function', 'provider': 'hou',
+                 'function_name': 'other', 'function_qualname': 'original'}]
+        result = self.compare(rows, ['hou.original', 'hou.conflict'], {'hou.alias': 'hou.original'})
+        by_name = {row['identity']: row for row in result['callables']}
+        self.assertEqual(by_name['hou.Child.work']['defining_provider'], 'hou')
+        self.assertEqual(by_name['hou.Child.work']['defining_provider_basis'], 'recorded_owner_provider')
+        self.assertEqual(by_name['hou.alias']['reconciliation_status'], 'metadata_index_correspondence')
+        self.assertIsNone(by_name['hou.alias']['established_sdk_owner'])
+        self.assertEqual(by_name['hou.alias']['defining_owner_target'], 'hou.original')
+        self.assertEqual(by_name['hou.conflict']['reconciliation_status'], 'conflicting_targets')
+        self.assertEqual(by_name['hou.local']['reconciliation_status'], 'unresolved')
+        self.assertFalse(by_name['hou.disagree']['function_metadata_usable'])
+        self.assertEqual(result['resolved_sdk_declaration_owners'], [])
+        self.assertEqual(result['summary']['functions_without_recorded_original_name'], 2)
+
     def test_saved_cohort_accounts_for_every_exposure_without_new_credit(self):
         root = Path(__file__).resolve().parents[2]
         evidence = json.loads((root / 'tests/integration/loaded-owner-reconciliation-evidence.json').read_text())
@@ -106,7 +130,9 @@ class LoadedOwnerReconciliationTest(unittest.TestCase):
         self.assertFalse(evidence['full_public_denominator_known'])
         for ref in ('resolver_ref', 'test_ref', 'discovery_basis_ref'):
             item = evidence[ref]
-            self.assertEqual(hashlib.sha256((root / item['file']).read_bytes()).hexdigest(), item['sha256'])
+            source = ((root / item['file']).read_bytes() if 'file' in item else
+                      subprocess.check_output(['git', 'show', item['source_revision'] + ':houdini/' + item['path']], cwd=root))
+            self.assertEqual(hashlib.sha256(source).hexdigest(), item['sha256'])
         for relative, digest in evidence['stub_fingerprints'].items():
             self.assertEqual(hashlib.sha256((root / 'stubs' / relative).read_bytes()).hexdigest(), digest)
 
