@@ -1589,7 +1589,7 @@ class AttributePyObject(AttributePyObjectBase):
         Makes a query against the nested array/dictionary stored in the
         Python object, and returns a float value
         """
-    def queryP(self, arg0: str) -> Any:
+    def queryP(self, arg0: str) -> builtins.object:
         """queryP(self: _pdg.AttributePyObject, arg0: str) -> object
 
         Makes a query against the nested array/dictionary stored in the
