@@ -5970,7 +5970,7 @@ class SchedulerBase(TypeInstance, NodeInterface, EventEmitter):
 
         Returns the MQ polling client for this scheduler, if applicable
         """
-    def getSharedServerInfo(self, arg0: str) -> _SharedServerInfo | None:
+    def getSharedServerInfo(self, arg0: str) -> dict[str, object] | None:
         """getSharedServerInfo(self: _pdg.SchedulerBase, arg0: str) -> PDG_ValueArgs
 
         Gets the meta data for an existing sharedserver instance
