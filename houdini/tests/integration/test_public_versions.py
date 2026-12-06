@@ -138,6 +138,51 @@ class PublicVersionsTest(unittest.TestCase):
             self.assertEqual(aliases['hou.Unknown'], 'Missing')
             self.assertIsNone(resolve('hou.CycleA.read', declarations, aliases, stars))
 
+    def test_ramps_preserve_value_modes_and_finite_comparison_cases(self):
+        root = Path(__file__).resolve().parents[2]
+        evidence = json.loads((root / 'tests/integration/ramps-evidence.json').read_text())
+        expected = {'hou.Ramp.' + name for name in (
+            '__init__', '__eq__', '__ne__', 'basis', 'colorType', 'isColor',
+            'keys', 'lookup', 'setColorType', 'values')}
+        self.assertEqual(set(evidence['functions']), expected)
+        self.assertEqual(len(evidence['functions']), 10)
+        native = evidence['native']
+        self.assertEqual({row['historical_identity'] for row in native['methods']}, expected)
+        self.assertEqual(len(native['methods']), 10)
+        self.assertTrue(all(row['gate_passed'] for row in native['methods']))
+        self.assertTrue(native['owned_values_preserved'])
+        observations = native['observations']
+        self.assertEqual(observations['scalar_lookup_0.5'], {'type': 'float', 'value': 3.5})
+        color = observations['color_lookup_0.5']
+        self.assertEqual(color['type'], 'tuple')
+        for actual, wanted in zip(color['value'], [0.5, 0.0, 0.1]):
+            self.assertAlmostEqual(actual, wanted, places=6)
+        changes = observations['color_type_changes']
+        self.assertEqual([row['target'] for row in changes], ['HSV', 'RGB'])
+        self.assertEqual([row['actual'] for row in changes], ['HSV', 'RGB'])
+        self.assertTrue(all(row['return_type'] == 'NoneType' for row in changes))
+        comparisons = observations['comparisons']
+        self.assertEqual({row['case'] for row in comparisons},
+                         {'scalar_equal', 'scalar_changed', 'color_equal', 'color_changed'})
+        self.assertEqual(len(comparisons), 4)
+        for row in comparisons:
+            self.assertEqual(row['types'], ['bool'] * 4)
+            equal = row['case'].endswith('_equal')
+            self.assertIs(row['direct_eq'], equal)
+            self.assertIs(row['operator_eq'], equal)
+            self.assertIs(row['direct_ne'], not equal)
+            self.assertIs(row['operator_ne'], not equal)
+        for field in ('newly_typed', 'existing_signature_improvements', 'property_annotation_improvements'):
+            self.assertEqual(evidence[field], 0)
+        self.assertEqual(evidence['native_usage_delta'], 10)
+        installed_ref = evidence['installed_static']['evidence_ref']
+        installed = json.loads((root / installed_ref['file']).read_text())
+        self.assertEqual(set(installed['functions']), expected)
+        self.assertEqual(installed['installed_usage_delta'], 10)
+        self.assertFalse(installed['installed_static']['source_shadow'])
+        for ref in [evidence['exercise_ref'], installed_ref, *evidence['caller_refs'], *evidence['priority_basis']]:
+            self.assertEqual(ref['sha256'], hashlib.sha256((root / ref['file']).read_bytes()).hexdigest())
+
     def test_edge_groups_count_unique_methods_and_keep_donors_separate(self):
         root = Path(__file__).resolve().parents[2]
         evidence = json.loads((root / 'tests/integration/edge-groups-evidence.json').read_text())

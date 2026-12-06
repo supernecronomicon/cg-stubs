@@ -1,0 +1,485 @@
+{
+  "version": "22.0.508",
+  "functions": [
+    "hou.Ramp.__init__",
+    "hou.Ramp.basis",
+    "hou.Ramp.keys",
+    "hou.Ramp.values",
+    "hou.Ramp.isColor",
+    "hou.Ramp.lookup",
+    "hou.Ramp.colorType",
+    "hou.Ramp.setColorType",
+    "hou.Ramp.__eq__",
+    "hou.Ramp.__ne__"
+  ],
+  "newly_typed": 0,
+  "existing_signature_improvements": 0,
+  "property_annotation_improvements": 0,
+  "native_usage_delta": 10,
+  "installed_usage_delta": 10,
+  "native": {
+    "complete": true,
+    "runtime_version": "22.0.508",
+    "exercise_sha256": "e5a91e779377f41bd268fcf833f5beec326cce75a4108fb761071b4149fab975",
+    "methods": [
+      {
+        "historical_identity": "hou.Ramp.__init__",
+        "gate_passed": true,
+        "observed": {
+          "default_type_only": true,
+          "scalar_and_color_literal_forms": true
+        }
+      },
+      {
+        "historical_identity": "hou.Ramp.basis",
+        "gate_passed": true,
+        "observed": {
+          "scalar_and_color_linear_pairs": true
+        }
+      },
+      {
+        "historical_identity": "hou.Ramp.keys",
+        "gate_passed": true,
+        "observed": {
+          "scalar_and_color": [
+            0.0,
+            1.0
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Ramp.values",
+        "gate_passed": true,
+        "observed": {
+          "scalar": [
+            2.5,
+            4.5
+          ],
+          "color": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.2
+            ]
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Ramp.isColor",
+        "gate_passed": true,
+        "observed": {
+          "scalar": false,
+          "color": true
+        }
+      },
+      {
+        "historical_identity": "hou.Ramp.lookup",
+        "gate_passed": true,
+        "observed": {
+          "finite_linear_samples": [
+            {
+              "position": 0.0,
+              "scalar": 2.5,
+              "color": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            {
+              "position": 0.5,
+              "scalar": 3.5,
+              "color": [
+                0.5,
+                0.0,
+                0.10000000149011612
+              ]
+            },
+            {
+              "position": 1.0,
+              "scalar": 4.5,
+              "color": [
+                1.0,
+                0.0,
+                0.20000000298023224
+              ]
+            }
+          ],
+          "tolerance": 1e-06
+        }
+      },
+      {
+        "historical_identity": "hou.Ramp.colorType",
+        "gate_passed": true,
+        "observed": {
+          "default": "RGB"
+        }
+      },
+      {
+        "historical_identity": "hou.Ramp.setColorType",
+        "gate_passed": true,
+        "observed": {
+          "round_trip": [
+            {
+              "target": "HSV",
+              "actual": "HSV",
+              "return_type": "NoneType"
+            },
+            {
+              "target": "RGB",
+              "actual": "RGB",
+              "return_type": "NoneType"
+            }
+          ],
+          "stored_values_and_scalar_preserved": true
+        }
+      },
+      {
+        "historical_identity": "hou.Ramp.__eq__",
+        "gate_passed": true,
+        "observed": {
+          "four_finite_direct_operator_cases": [
+            {
+              "case": "scalar_equal",
+              "direct_eq": true,
+              "operator_eq": true,
+              "direct_ne": false,
+              "operator_ne": false,
+              "types": [
+                "bool",
+                "bool",
+                "bool",
+                "bool"
+              ]
+            },
+            {
+              "case": "scalar_changed",
+              "direct_eq": false,
+              "operator_eq": false,
+              "direct_ne": true,
+              "operator_ne": true,
+              "types": [
+                "bool",
+                "bool",
+                "bool",
+                "bool"
+              ]
+            },
+            {
+              "case": "color_equal",
+              "direct_eq": true,
+              "operator_eq": true,
+              "direct_ne": false,
+              "operator_ne": false,
+              "types": [
+                "bool",
+                "bool",
+                "bool",
+                "bool"
+              ]
+            },
+            {
+              "case": "color_changed",
+              "direct_eq": false,
+              "operator_eq": false,
+              "direct_ne": true,
+              "operator_ne": true,
+              "types": [
+                "bool",
+                "bool",
+                "bool",
+                "bool"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Ramp.__ne__",
+        "gate_passed": true,
+        "observed": {
+          "four_finite_direct_operator_cases": [
+            {
+              "case": "scalar_equal",
+              "direct_eq": true,
+              "operator_eq": true,
+              "direct_ne": false,
+              "operator_ne": false,
+              "types": [
+                "bool",
+                "bool",
+                "bool",
+                "bool"
+              ]
+            },
+            {
+              "case": "scalar_changed",
+              "direct_eq": false,
+              "operator_eq": false,
+              "direct_ne": true,
+              "operator_ne": true,
+              "types": [
+                "bool",
+                "bool",
+                "bool",
+                "bool"
+              ]
+            },
+            {
+              "case": "color_equal",
+              "direct_eq": true,
+              "operator_eq": true,
+              "direct_ne": false,
+              "operator_ne": false,
+              "types": [
+                "bool",
+                "bool",
+                "bool",
+                "bool"
+              ]
+            },
+            {
+              "case": "color_changed",
+              "direct_eq": false,
+              "operator_eq": false,
+              "direct_ne": true,
+              "operator_ne": true,
+              "types": [
+                "bool",
+                "bool",
+                "bool",
+                "bool"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "observations": {
+      "scalar_basis": {
+        "type": "tuple",
+        "names": [
+          "Linear",
+          "Linear"
+        ]
+      },
+      "scalar_keys": {
+        "type": "tuple",
+        "value": [
+          0.0,
+          1.0
+        ]
+      },
+      "scalar_values": {
+        "type": "tuple",
+        "value": [
+          2.5,
+          4.5
+        ]
+      },
+      "scalar_is_color": {
+        "type": "bool",
+        "value": false
+      },
+      "color_basis": {
+        "type": "tuple",
+        "names": [
+          "Linear",
+          "Linear"
+        ]
+      },
+      "color_keys": {
+        "type": "tuple",
+        "value": [
+          0.0,
+          1.0
+        ]
+      },
+      "color_values": {
+        "type": "tuple",
+        "value": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.20000000298023224
+          ]
+        ]
+      },
+      "color_is_color": {
+        "type": "bool",
+        "value": true
+      },
+      "scalar_lookup_0.0": {
+        "type": "float",
+        "value": 2.5
+      },
+      "color_lookup_0.0": {
+        "type": "tuple",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "scalar_lookup_0.5": {
+        "type": "float",
+        "value": 3.5
+      },
+      "color_lookup_0.5": {
+        "type": "tuple",
+        "value": [
+          0.5,
+          0.0,
+          0.10000000149011612
+        ]
+      },
+      "scalar_lookup_1.0": {
+        "type": "float",
+        "value": 4.5
+      },
+      "color_lookup_1.0": {
+        "type": "tuple",
+        "value": [
+          1.0,
+          0.0,
+          0.20000000298023224
+        ]
+      },
+      "default_color_type": "RGB",
+      "color_type_changes": [
+        {
+          "target": "HSV",
+          "actual": "HSV",
+          "return_type": "NoneType"
+        },
+        {
+          "target": "RGB",
+          "actual": "RGB",
+          "return_type": "NoneType"
+        }
+      ],
+      "comparisons": [
+        {
+          "case": "scalar_equal",
+          "direct_eq": true,
+          "operator_eq": true,
+          "direct_ne": false,
+          "operator_ne": false,
+          "types": [
+            "bool",
+            "bool",
+            "bool",
+            "bool"
+          ]
+        },
+        {
+          "case": "scalar_changed",
+          "direct_eq": false,
+          "operator_eq": false,
+          "direct_ne": true,
+          "operator_ne": true,
+          "types": [
+            "bool",
+            "bool",
+            "bool",
+            "bool"
+          ]
+        },
+        {
+          "case": "color_equal",
+          "direct_eq": true,
+          "operator_eq": true,
+          "direct_ne": false,
+          "operator_ne": false,
+          "types": [
+            "bool",
+            "bool",
+            "bool",
+            "bool"
+          ]
+        },
+        {
+          "case": "color_changed",
+          "direct_eq": false,
+          "operator_eq": false,
+          "direct_ne": true,
+          "operator_ne": true,
+          "types": [
+            "bool",
+            "bool",
+            "bool",
+            "bool"
+          ]
+        }
+      ]
+    },
+    "newly_typed": 0,
+    "existing_signature_improvements": 0,
+    "property_annotation_improvements": 0,
+    "target_invocation_gates_total": 10,
+    "owned_values_preserved": true,
+    "target_invocation_gates_passed": 10,
+    "cleanup_preserved_scene": true,
+    "cleanup_preserved_contexts": true
+  },
+  "native_run_id": "run-c2a503cced184bdba74b0b76893925c6",
+  "native_seconds": 12.713353307917714,
+  "native_result_sha256": "a8f5b7ae04d46793fb9771f0a43dbc3dd0d09eb988649ee806bf85caa6eae49d",
+  "native_receipt_sha256": "1486efd06805af1ac4af0c62c27a66810afe97192575c1cccf6c1e7380ad73bd",
+  "native_source_preserved": true,
+  "exercise_ref": {
+    "file": "tests/integration/ramps_native.py",
+    "sha256": "e5a91e779377f41bd268fcf833f5beec326cce75a4108fb761071b4149fab975"
+  },
+  "caller_refs": [
+    {
+      "file": "tests/integration/ramps_positive.py",
+      "sha256": "357d2e18919965a4560fd0c87f03988e986c48ae710fb034e6cf897d65df8abd"
+    },
+    {
+      "file": "tests/integration/ramps_negative.py",
+      "sha256": "129a9d54496668bd68ff7b3ae6f183acb0cb080bb46d3ab271aec7ec5d39a300"
+    }
+  ],
+  "installed_static": {
+    "passed": true,
+    "evidence_ref": {
+      "file": "tests/integration/ramps-installed-evidence.json",
+      "sha256": "264e0405cfd34264574f1c579fa0fae7fe41ef7e2bec0825747c23650f709a08",
+      "version": "22.0.508",
+      "section": "installed_static"
+    }
+  },
+  "priority_basis": [
+    {
+      "file": "tests/integration/remaining-typing-priority-evidence.json",
+      "sha256": "13700fb687ce12427b1b5bfeee4ebd1dc0f33098cdd0c2b5258a3f97e71c2a2c"
+    },
+    {
+      "file": "tests/integration/static-loaded-surface-evidence.json",
+      "sha256": "8a71af4683ff22fbaf5cd72dc50657e807c1c3bce965d0bce770fa25f9c4322d"
+    },
+    {
+      "file": "tests/integration/scheduler-exports-evidence.json",
+      "sha256": "63dc4f910c82c8a9e20de1e9d220625786f206d5a475c65093231f678ac565ef"
+    }
+  ],
+  "limits": [
+    "Ten existing typed unique Ramp methods receive usage evidence. Zero new typing, existing-signature/property improvements, inherited or setup credit.",
+    "Only owned scalar/color ramps with two Linear keys. Default constructor has type acceptance only. Finite scalar/color endpoint and midpoint lookup samples use 1e-6 relative/absolute tolerance and exact built-in return/container/item types. No general basis, malformed input, out-of-domain or empty lookup guarantee.",
+    "Stored keys, values and basis are read independently; scalar/color flags and enum default RGB are checked. Color mode round-trips HSV then RGB without changing stored inputs or scalar controls. No HSV/LAB interpolation algorithm or external color configuration is established.",
+    "Four separately constructed equal/changed scalar/color pairs check direct equality/inequality and operators, exact boolean results, and independent stored-data expectations. No representation, hash consistency or mutable key safety claim.",
+    "Owned values, scene, graph contexts and protected source are preserved. No nodes, parameters, UI, network, files, jobs or scheduler work. The unchanged installed wheel needs no build, installation or added dependency; source shadows earn no installed credit.",
+    "Annotation inspection covered all 499 unresolved historical attributes and 571 representation candidates; four concrete export defects were repaired first. No demonstrated unblocked annotation defect remains in those inspected cohorts. Full public discovery and denominator remain unknown; UI, Tractor, usable iterator and shell callback prerequisites remain separate."
+  ]
+}
