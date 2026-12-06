@@ -1523,3 +1523,13 @@ Defining providers are reconstructed from recorded class spellings. For 16,260 c
 The next bounded priority is inspecting those 60 conflicts through existing source/stub owners and assessing the missing-provenance metadata gap, before another usage-only slice. This static exercise used the digest-pinned frozen native report and current stub fingerprints. It imported no SDK, ran no Hython, installed no wheel and reused unchanged native/installed evidence. Zero newly typed owners, signature/property improvements or API-call usage links are added.
 
 The historical map remains 657 native-linked rows, 696 installed-linked rows, 166 cumulative unique newly typed owners and 499 unresolved identities across 9,744 historical rows. Full public discovery/unique denominator remains unknown. UI, Tractor, usable iterator runtime 0/18 and shell callback prerequisites remain open.
+
+### Existing inherited-method specializations
+
+All 60 conflicting declaration routes from the frozen owner comparison were inspected against their complete indexed declaration sets and existing canonical overlays. Each has one explicit pre-existing `type_check_only` subclass declaration whose parameter and return shapes match the shipped stub. All 60 are classified as deliberate source specializations, including 31 `parent`/`creator` routes and three forwarded PDG indexing results. None is established as a defect by differing owner names alone.
+
+The evidence retains both declaration targets, complete signature/decorator metadata, overlay locations and file fingerprints. Normalization preserves parameter kinds, optional/default expressions, annotation spellings and decorators; it does not infer type equivalence. This establishes source intent, not runtime signature correctness or installed call behavior. The earlier owner comparison retains its 60 conflicts; no declaration, resolver mapping or owner count is silently changed.
+
+The next concrete discovery gap is missing defining-provider metadata for 16,260 exposures and missing original names for 454 module functions. Review a small change to the existing safe collector and adversarial fixtures before a single bounded metadata child. Continue discovery before another usage-only slice.
+
+This static review ran no SDK, Hython, installed caller or wheel installation. It adds zero newly typed owners, signature/property improvements or native/installed API-call usage links. Historical counts remain 657 native-linked rows, 696 installed-linked rows, 166 cumulative unique newly typed owners and 499 unresolved identities across 9,744 historical rows. Full public inventory/unique denominator remains unknown; UI, Tractor, usable iterator runtime 0/18 and shell callback prerequisites remain open.
