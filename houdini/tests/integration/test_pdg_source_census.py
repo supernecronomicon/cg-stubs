@@ -1,5 +1,8 @@
 """Nonexecuting discovery must preserve provenance and generator source selection."""
 from pathlib import Path
+from collections import Counter
+import hashlib
+import json
 import tempfile
 import unittest
 
@@ -7,6 +10,111 @@ from pdg_source_census import CensusLimit, census, class_route_inventory, module
 
 
 class PdgSourceCensusTest(unittest.TestCase):
+    def test_saved_primary_hou_census_retains_ui_and_alias_limits(self):
+        root = Path(__file__).resolve().parents[2]
+        evidence = json.loads((root / 'tests/integration/hou-source-census-evidence.json').read_text())
+        self.assertTrue(evidence['complete'])
+        self.assertEqual(evidence['source_file_count'], 1)
+        self.assertEqual([r['logical_path'] for r in evidence['source_modules']], ['hou.py'])
+        self.assertLessEqual(evidence['source_ast_nodes'], evidence['source_selection_limits']['max_ast_nodes_per_file'])
+        functions = [r for r in evidence['bindings'] if r['public'] and r['kind'] == 'function']
+        comparison = evidence['name_comparison']
+        self.assertEqual(len(functions), 6725)
+        self.assertEqual({r['identity'] for r in functions}, {r['identity'] for r in comparison})
+        self.assertEqual(len({r['identity'] for r in comparison}), len(comparison))
+        self.assertEqual(dict(Counter(r['status'] for r in functions)), evidence['candidate_status_counts'])
+        self.assertEqual(evidence['candidate_status_counts'],
+                         {'annotated_by_existing_check': 6396, 'unresolved_index': 329})
+        self.assertTrue(all(r['identity'].endswith(('__repr__', '__str__'))
+                            for r in functions if r['status'] == 'unresolved_index'))
+        absent = {r['identity'] for r in comparison if not r['observed_exposure']}
+        self.assertEqual(len(absent), 234)
+        groups = evidence['absent_name_groups']
+        grouped = [name for group in groups for name in group['identities']]
+        self.assertEqual(len(grouped), len(set(grouped)))
+        self.assertEqual(set(grouped), absent)
+        self.assertEqual(sum(g['candidate_count'] for g in groups), len(absent))
+        for group in groups:
+            self.assertEqual(group['candidate_count'], len(group['identities']))
+            if group['classification'] == 'source_ui_prerequisite':
+                self.assertIsNone(group['parent_observation'])
+                self.assertIn(group['parent'].removeprefix('hou.'), group['source_gate']['deleted_namespace_names'])
+            else:
+                self.assertEqual(group['classification'], 'unexpanded_observed_class_alias')
+                self.assertEqual(group['parent_observation']['canonical_binding'], 'hou.InvalidNodeName')
+        self.assertEqual(evidence['source_ui_prerequisite_candidates'], 229)
+        self.assertEqual(evidence['unexpanded_class_alias_candidates'], 5)
+        for field in ('adapter_ref', 'resolver_ref', 'metadata_basis_ref'):
+            ref = evidence[field]
+            self.assertEqual(hashlib.sha256((root / ref['file']).read_bytes()).hexdigest(), ref['sha256'])
+        for key in ('newly_typed', 'existing_signature_improvements', 'property_annotation_improvements',
+                    'native_usage_delta', 'installed_usage_delta'):
+            self.assertEqual(evidence[key], 0)
+        self.assertFalse(evidence['full_public_denominator_known'])
+
+    def test_explicit_source_selection_is_bounded_and_preserves_default_pdg(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            libs = root / 'hfs/houdini/python3.13libs'
+            libs.mkdir(parents=True)
+            (libs / 'pdg').mkdir()
+            (libs / 'pdg/__init__.py').write_text('def existing(): ...\n')
+            (libs / 'hou.py').write_text('#' + 'x' * (2 * 1024 * 1024) + '\n'
+                                        'raise AssertionError("must never execute")\ndef outside(): ...\n')
+            stubs = root / 'stubs'
+            (stubs / 'hou-stubs').mkdir(parents=True)
+            (stubs / 'hou-stubs/__init__.pyi').write_text('def outside() -> int: ...\n')
+            default = census(libs, stubs, {'pdg'})
+            self.assertTrue(default['complete'])
+            self.assertEqual([r['logical_path'] for r in default['source_modules']], ['pdg/__init__.py'])
+            self.assertFalse(census(libs, stubs, set(), logical_paths=('hou.py',))['complete'])
+            selected = census(libs, stubs, set(), logical_paths=('hou.py',),
+                              max_files=1, max_file_bytes=8 * 1024 * 1024)
+            self.assertTrue(selected['complete'])
+            self.assertEqual(selected['source_file_count'], 1)
+            self.assertEqual(selected['public_function_candidates'], 1)
+            self.assertEqual(selected['candidate_status_counts'], {'annotated_by_existing_check': 1})
+            for paths in ((), ('missing.py',), ('hou.py', 'hou.py')):
+                result = census(libs, stubs, set(), logical_paths=paths)
+                self.assertFalse(result['complete'])
+                self.assertIn('limit', result)
+            for limits in ({'max_files': 0}, {'max_nodes': 1}, {'max_total_bytes': 1}):
+                result = census(libs, stubs, set(), logical_paths=('hou.py',),
+                                max_file_bytes=8 * 1024 * 1024, **limits)
+                self.assertFalse(result['complete'])
+            (libs / 'hou.py').write_text('this is not valid Python!')
+            self.assertFalse(census(libs, stubs, set(), logical_paths=('hou.py',))['complete'])
+
+    def test_source_candidates_retain_shadowing_conditions_and_annotation_limits(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            libs = root / 'libs'
+            libs.mkdir()
+            (libs / 'hou.py').write_text('''
+raise AssertionError('must not execute')
+class Namespace:
+    def typed(self): ...
+    def loose(self): ...
+    @property
+    def value(self): ...
+if condition:
+    def conditional(): ...
+Namespace = make_namespace()
+''')
+            stubs = root / 'stubs/hou-stubs'
+            stubs.mkdir(parents=True)
+            (stubs / '__init__.pyi').write_text('class Namespace:\n def typed(self) -> int: ...\n def loose(self): ...\n')
+            result = census(libs, root / 'stubs', {'hou'}, logical_paths=('hou.py',))
+            self.assertTrue(result['complete'])
+            self.assertEqual(result['public_function_candidates'], 3)
+            self.assertEqual(result['candidate_status_counts'],
+                             {'unresolved_index': 1, 'needs_annotation': 1, 'annotated_by_existing_check': 1})
+            self.assertEqual(result['public_property_candidates'], 1)
+            self.assertEqual({r['kind'] for r in result['bindings'] if r['identity'] == 'hou.Namespace'},
+                             {'class', 'dynamic_or_value_assignment'})
+            conditional = next(r for r in result['bindings'] if r['identity'] == 'hou.conditional')
+            self.assertTrue(conditional['locations'][0]['conditional_containers'])
+
     def test_functions_deduplicate_with_conditional_overload_locations(self):
         rows = source_bindings('''
 if condition:
