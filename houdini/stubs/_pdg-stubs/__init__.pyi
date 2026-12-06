@@ -1581,7 +1581,7 @@ class AttributePattern(BasePattern):
         """
 
 class AttributePyObject(AttributePyObjectBase):
-    object: Any
+    object: builtins.object
     def __init__(self, *, no_constructor: Never) -> None: ...
     def queryF(self, arg0: str, arg1: int) -> float:
         """queryF(self: _pdg.AttributePyObject, arg0: str, arg1: int) -> float
