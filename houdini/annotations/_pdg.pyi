@@ -1,3 +1,4 @@
+import typing
 import builtins
 from collections.abc import Callable, Iterable, Iterator, Mapping, Sequence
 from types import ModuleType
@@ -149,6 +150,9 @@ class _WorkItemPythonDict(TypedDict):
     files: _WorkItemFilesDict
 
 class AttributeDictionary:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     def description(self, pretty_print: bool = ...) -> str: ...
     def description(self, index: int = ..., pretty_print: bool = ...) -> str: ...
     def mergeValue(self, dict: Dictionary, index: int = ...) -> None: ...
@@ -162,6 +166,9 @@ class AttributeDictionary:
     def values(self) -> list[Dictionary]: ...
 
 class AttributeFile:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     def value(self, index: int = ...) -> File | None: ...
     def valueForTag(self, index: int = ..., tag: str = ...) -> File | None: ...
     def valuesForTag(self, tag: str = ...) -> list[File]: ...
@@ -169,25 +176,40 @@ class AttributeFile:
     def __iter__(self) -> Iterator[File]: ...
 
 class AttributeFloat:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     def value(self, index: int = ...) -> float | None: ...
     def __getitem__(self, index: int) -> float: ...
     def __iter__(self) -> Iterator[float]: ...
 
 class AttributeGeometry:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     geometry: hou.Geometry
 
 class AttributeInt:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     def asWorkItems(self, graph: Graph, include_none: bool = ...) -> list[WorkItem | None]: ...
     def value(self, index: int = ...) -> int | None: ...
     def __getitem__(self, index: int) -> int: ...
     def __iter__(self) -> Iterator[int]: ...
 
 class AttributeString:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     def value(self, index: int = ...) -> str | None: ...
     def __getitem__(self, index: int) -> str: ...
     def __iter__(self) -> Iterator[str]: ...
 
 class AttributePyObject:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     object: builtins.object
     def queryP(self, arg0: str) -> builtins.object: ...
     # The class also has an `object` attribute; name the built-in type explicitly.
@@ -196,6 +218,9 @@ class AttributePyObject:
     def values(self) -> builtins.object: ...
 
 class AttributeOwner:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     def addAttrib(
         self,
         name: str,
@@ -271,6 +296,9 @@ class AttributePattern:
     def multiMatch(self, input_names: Sequence[str] = ..., keep_plain: bool = ...) -> list[str]: ...
 
 class AttributeSplit:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     @staticmethod
     def batchByFrame(arg0: Sequence[WorkItem]) -> tuple[list[list[WorkItem]], list[WorkItem]]: ...
     @staticmethod
@@ -291,10 +319,16 @@ class AttributeSplit:
     ) -> tuple[dict[str, list[WorkItem]], list[WorkItem], list[str]]: ...
 
 class Command:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     @property
     def description(self) -> str: ...
 
 class ConstWorkItemList:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     def pop(self, index: int = ...) -> WorkItem: ...
     # The default of None is rejected at runtime: a key is required.
     def sort(
@@ -307,6 +341,9 @@ class WorkItemOptions:
     parent: WorkItem | None
 
 class WorkItemList:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     def pop(self, index: int = ...) -> WorkItem: ...
     def sort(
         self, key: Callable[[WorkItem], SupportsRichComparison] = ..., reverse: bool = ...
@@ -355,12 +392,21 @@ class Dictionary:
     def __iter__(self) -> _DictionaryKeyIter: ...
 
 class _DictionaryItemIter:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     def __next__(self) -> tuple[str, _DictValue]: ...
 
 class _DictionaryValueIter:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     def __next__(self) -> _DictValue: ...
 
 class EvaluationContext:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     @staticmethod
     def builtinFunctions() -> list[str]: ...
     # Evaluates an arbitrary Python expression.
@@ -378,10 +424,16 @@ class EvaluationContext:
     def workItemDep() -> WorkItem | None: ...
 
 class Event:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     @property
     def node(self) -> Node | None: ...
 
 class EventEmitter:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     def addEventHandler(self, handler: _EventCallback, pass_handler: bool = ...) -> PyEventHandler: ...
     def addEventHandler(
         self, handler: _EventCallback, filter: EventType, pass_handler: bool = ...
@@ -392,10 +444,16 @@ class EventEmitter:
     def hasEventHandler(self, arg0: _EventCallback) -> bool: ...
 
 class EventHandler:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     @property
     def emitters(self) -> list[EventEmitter]: ...
 
 class PyEventHandler:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     @property
     def callback(self) -> _EventCallback: ...
 
@@ -410,6 +468,9 @@ class File:
     def __lt__(self, other: File | str) -> bool: ...
 
 class FrameUtils:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     @staticmethod
     def batchByFrame(arg0: Sequence[WorkItem]) -> tuple[list[list[WorkItem]], list[WorkItem]]: ...
     # The binding also accepts a list of frame values in place of the work items.
@@ -419,10 +480,16 @@ class FrameUtils:
     ) -> tuple[float, float, float] | None: ...
 
 class Dependency:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     @property
     def nodes(self) -> list[Node | PyNode]: ...
 
 class Graph:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     def boundAttributeWorkItem(self, arg0: str) -> WorkItem | None: ...
     def dependencyForKey(self, arg0: str) -> Dependency | None: ...
     def dependencyGraph(
@@ -500,6 +567,9 @@ class GraphContext:
 class Node:
     # The methods pdg/node.py adds. connect and disconnect take port names: they pass the ports
     # through str(), which for a Port gives `node.port`, not a name the node has.
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     @type_check_only
     def addDependency(self, type_name: str, dep_key: str) -> Dependency: ...
     @type_check_only
@@ -535,6 +605,9 @@ class Node:
     def workItems(self) -> WorkItemList: ...
 
 class NodeInterface:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     topNode: ClassVar[Callable[[NodeInterface], hou.TopNode | None]]
     def default(self, arg0: str) -> _PortValue | None: ...
     def input(self, arg0) -> Port | None: ...
@@ -559,6 +632,9 @@ class NodeInterface:
     def parameterNames(self) -> list[str]: ...
 
 class NodeOptions:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     stateFilter: list[workItemState]
     # The C++ takes an int, which pybind11 converts an attribOrigin to.
     def setInputAttrib(self, arg0: str, arg1: attribOrigin | int) -> None: ...
@@ -567,13 +643,22 @@ class NodeOptions:
     def setOutputAttribDefault(self, arg0: attribOrigin | int) -> None: ...
 
 class NodeStats:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     def stateCount(self, arg0: workItemState) -> int: ...
 
 class PathMapEntry:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     @property
     def matchType(self) -> pathMapMatchType: ...
 
 class Port:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     def evaluate(self, work_item: WorkItem | None = ...) -> _PortValue: ...
     def evaluateBool(self, work_item: WorkItem | None = ...) -> bool | tuple[bool, ...]: ...
     def evaluateBool(self, arg0: WorkItem, arg1: int) -> bool: ...
@@ -598,25 +683,40 @@ class Port:
     def value(self) -> _PortValue: ...
 
 class Processor:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     @property
     def cookType(self) -> workItemCookType: ...
     @property
     def staticWorkItems(self) -> WorkItemList: ...
 
 class PyDependencyType:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     @property
     def typeObject(self) -> type[PyDependency]: ...
 
 class PyNodeCallbackType:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     def setCustomCallback(self, arg0: str, arg1: Callable[..., object]) -> None: ...
     @property
     def typeObject(self) -> type[PyNode]: ...
 
 class PySchedulerType:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     @property
     def typeObject(self) -> type[PyScheduler]: ...
 
 class PyWorkItemDataType:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     @property
     def typeObject(self) -> type[PyWorkItem]: ...
 
@@ -624,6 +724,9 @@ class SchedulerBase:
     # pdg/__init__.py's. The other arguments go to the function; waiting gives its result, or None
     # if the cook is canceled first. A `work_item` keyword is taken out of them, so those
     # overloads can't check them against the function (a ParamSpec can't leave out a keyword).
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     @type_check_only
     @overload
     def runOnMainThread(self, wait: Literal[True], function: Callable[..., _R], *args: object, work_item: WorkItem | None, **kwargs: object) -> _R | None: ...
@@ -660,6 +763,9 @@ class SchedulerBase:
     def setSharedServerInfo(self, arg0: str, arg1: dict[str, _T] | _SharedServerInfo) -> str: ...
 
 class Service:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     def addClients(self, scheduler: SchedulerBase | None = ...) -> ServiceAddClientsBlock: ...
     def client(self, arg0: str) -> ServiceClientInfo | None: ...
     def getCommandArgs(self, arg0: str, arg1: int, arg2: int) -> list[str]: ...
@@ -668,6 +774,9 @@ class Service:
     def runningScheduler(self) -> SchedulerBase | None: ...
 
 class ServiceManager:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     def resumeService(self, name: str, context: GraphContext | None = ...) -> bool: ...
     def startService(
         self,
@@ -679,6 +788,9 @@ class ServiceManager:
     def getService(self, arg0: str) -> Service | None: ...
 
 class TypeRegistry:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     def extToTag(self, arg0: str, arg1: str) -> str: ...
     def filteredTags(self, arg0: str) -> list[str]: ...
     @staticmethod
@@ -759,6 +871,9 @@ class ValuePattern:
     def containsRange(self, value, inclusive) -> list[float] | None: ...
 
 class WorkItem:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     class Serialization:
         environment: dict[str, _EnvValue]
 
@@ -788,6 +903,9 @@ class WorkItem:
     def partitionItems(self) -> ConstWorkItemList: ...
 
 class WorkItemData:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     def data(self, arg0: str, arg1: int) -> int | float | str | None: ...
     def dataArray(self, arg0: str) -> list[int] | list[float] | list[str] | None: ...
     def floatData(self, arg0: str, arg1: int) -> float | None: ...
@@ -806,6 +924,9 @@ class WorkItemData:
     def stringDataMap(self) -> dict[str, list[str]]: ...
 
 class WorkItemDirty:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     @property
     def deleteSet(self) -> list[WorkItem]: ...
     @property
@@ -818,6 +939,9 @@ class WorkItemDirty:
 class WorkItemHolder:
     # pdg/__init__.py's. Each option set (not None) overrides the field of the WorkItemOptions;
     # the extra arguments go to the python work item type.
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     @type_check_only
     def addWorkItem(
         self,
@@ -876,6 +1000,9 @@ class WorkItemHolder:
     def workItems(self) -> list[WorkItem]: ...
 
 class debugging:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     @staticmethod
     def logLevel(arg0: debugLogType) -> _DebugLevel: ...
     @staticmethod
@@ -1100,6 +1227,9 @@ class workItemType:
 # The handle of runOnMainThread(False, function, ...): waiting gives the function's result, or None
 # if the cook is canceled first.
 class PyDeferredTask(DeferredTask, Generic[_R_co]):
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
     def wait(self) -> _R_co | None: ...
     @property
     def result(self) -> _R_co | None: ...
@@ -1735,3 +1865,310 @@ class workItemType:
     def __getstate__(self) -> object: ...
     @type_check_only
     def __setstate__(self, state: object, /) -> None: ...
+
+# Preserve observed original-class rejection signatures without probing construction.
+
+class ActiveItemBlock:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class AddDependencyResult:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class AddNodeResult:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class AddParameterResult:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class AddSchedulerResult:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class AttributeConfig:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class AttributeDictionaryBase:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class AttributeFileBase:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class AttributeFloatBase:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class AttributeGeometryBase:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class AttributeInfo:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class AttributeIntBase:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class AttributePyObjectBase:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class AttributeStringBase:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class AttributeUtils:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class BasePattern:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class BaseType:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class BaseTypeRegistry:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class BatchWorkItem:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class CommandChunk:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class ConnectResult:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class DeferredTask:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class DeleteResult:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class DependencyHolder:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class DependencyType:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class DisconnectResult:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class EvaluationOptions:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class FeedbackBegin:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class FileDependency:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class IgnoreAttributeWarningsBlock:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class InjectBlock:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class JobScriptInfo:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class LockAttributesBlock:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class Mapper:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class MemoryInfo:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class NodeCallbackType:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class PartitionHolder:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class Partitioner:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class PathMap:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class PathMapEditBlock:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class PyBaseObject:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class PyWorkItemData:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class RemoveDependencyResult:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class RenameNodeResult:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class Scheduler:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class SchedulerType:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class ScriptWorkItemData:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class ServiceAddClientsBlock:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class ServiceClientInfo:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class ServiceType:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class SetDefaultSchedulerResult:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class SetExpressionResult:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class SetSchedulerResult:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class SetValueResult:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class TypeInstance:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class WorkItemDataType:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class WorkItemStats:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class _DictionaryItemView:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class _DictionaryKeyIter:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class _DictionaryKeyView:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
+
+class _DictionaryValueView:
+    @replace
+    def __init__(self, *, no_constructor: Never) -> None:
+        ...
