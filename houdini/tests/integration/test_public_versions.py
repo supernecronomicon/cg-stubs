@@ -138,6 +138,50 @@ class PublicVersionsTest(unittest.TestCase):
             self.assertEqual(aliases['hou.Unknown'], 'Missing')
             self.assertIsNone(resolve('hou.CycleA.read', declarations, aliases, stars))
 
+    def test_pdg_patterns_separate_properties_and_preserve_partial_mapping_result(self):
+        root = Path(__file__).resolve().parents[2]
+        evidence = json.loads((root / 'tests/integration/pdg-patterns-evidence.json').read_text())
+        expected = {'pdg.AttributePattern.' + name for name in (
+            '__init__', 'components', 'contains', 'isValidName', 'makeValidName',
+            'multiComponents', 'multiMatch')}
+        expected.update('pdg.ValuePattern.' + name for name in (
+            '__init__', 'componentRange', 'componentStep', 'contains', 'containsRange',
+            'floatArray', 'floatArrayMap', 'intArray', 'intArrayMap', 'stringArray', 'stringArrayMap'))
+        properties = {'pdg.ValuePattern.' + name for name in
+                      ('hasVariableStep', 'isNumeric', 'minimumStep')}
+        self.assertEqual(set(evidence['functions']), expected)
+        self.assertEqual(len(evidence['functions']), 18)
+        self.assertEqual(set(evidence['properties']), properties)
+        self.assertTrue(expected.isdisjoint(properties))
+        native = evidence['native']
+        self.assertEqual({row['historical_identity'] for row in native['methods']}, expected)
+        self.assertEqual(len(native['methods']), 18)
+        self.assertTrue(all(row['gate_passed'] for row in native['methods']))
+        self.assertEqual({row['identity'] for row in native['properties']}, properties)
+        self.assertEqual(len(native['properties']), 3)
+        self.assertTrue(all(row['gate_passed'] and row['annotation_improvement'] == 0
+                            for row in native['properties']))
+        self.assertTrue(native['owned_patterns_preserved'])
+        observed = native['observations']['multi_components']
+        self.assertEqual(observed['type'], 'dict')
+        self.assertEqual(observed['value']['unmatched'], ['', '', ''])
+        first = evidence['preserved_partial_run']
+        self.assertEqual((first['methods_passed'], first['method_total']), (5, 18))
+        self.assertEqual((first['properties_passed'], first['property_total']), (0, 3))
+        for field in ('newly_typed', 'existing_signature_improvements', 'property_annotation_improvements'):
+            self.assertEqual(evidence[field], 0)
+        self.assertEqual(evidence['native_usage_delta'], 18)
+        self.assertEqual(evidence['native_property_usage_delta'], 3)
+        installed_ref = evidence['installed_static']['evidence_ref']
+        installed = json.loads((root / installed_ref['file']).read_text())
+        self.assertEqual(set(installed['functions']), expected)
+        self.assertEqual(set(installed['properties']), properties)
+        self.assertEqual(installed['installed_usage_delta'], 18)
+        self.assertEqual(installed['installed_property_usage_delta'], 3)
+        self.assertFalse(installed['installed_static']['source_shadow'])
+        for ref in [evidence['exercise_ref'], installed_ref, *evidence['caller_refs'], *evidence['priority_basis']]:
+            self.assertEqual(ref['sha256'], hashlib.sha256((root / ref['file']).read_bytes()).hexdigest())
+
     def test_geometry_query_usage_preserves_empty_shape_observations(self):
         root = Path(__file__).resolve().parents[2]
         evidence = json.loads((root / 'tests/integration/geometry-queries-evidence.json').read_text())
