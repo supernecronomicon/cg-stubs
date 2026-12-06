@@ -1,3 +1,4 @@
+from pdg import CookError as CookError
 from pdgjob.pdgmq import *
 import threading
 from collections.abc import Mapping, Sequence
