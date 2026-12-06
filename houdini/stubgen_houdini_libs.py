@@ -737,17 +737,18 @@ def package_stubs(
         else:
             text = fix_source_annotations(remove_undefined_private_decorators(text))
             source = staging / rel.with_suffix(".py")
+            overlay = annotation_overlays.overlay_path(str(rel.with_suffix(".py")))
+            overlay_text = overlay.read_text() if overlay.exists() else None
             if source.exists():
                 source_text = source.read_text(errors="replace")
-                text = restore_type_definitions(text, source_text)
+                text = restore_type_definitions(text, source_text, overlay_text=overlay_text)
                 text = restore_state_getters(text, source_text)
                 text = restore_enum_auto_values(text, source_text)
             text = fix_class_bodies(text)
             if module_name == "pdgjob.pdgmq":
                 text = declare_record_getnewargs(text)
-            overlay = annotation_overlays.overlay_path(str(rel.with_suffix(".py")))
-            if overlay.exists():
-                text = apply_overlay_type_ignores(text, overlay.read_text())
+            if overlay_text is not None:
+                text = apply_overlay_type_ignores(text, overlay_text)
             if rel.name == "__init__.pyi":
                 text = import_all_submodules(text, staging / rel.parent)
             text = unexport_houtypes(text)
@@ -828,7 +829,94 @@ def is_type_expression(node: ast.expr) -> bool:
     return isinstance(node, ast.Name) and node.id in BUILTIN_TYPES
 
 
-def restore_type_definitions(stub: str, source: str) -> str:
+def overlay_import_aliases(stub: ast.Module, overlay: ast.Module) -> list[str]:
+    """Keep explicit overlay aliases that source stubgen reduces to Incomplete.
+
+    This preserves the annotation contract, not the final SDK runtime namespace.
+    Only one absolute import and one public/private name assignment are supported.
+    """
+    def mentions(
+        statement: ast.stmt, names: set[str], *, bindings_only: bool = False
+    ) -> bool:
+        # Inspect module-level compound statements and evaluated definition
+        # headers, but do not treat function/class locals as module bindings.
+        def scoped_nodes(node: ast.AST):
+            yield node
+            for field, value in ast.iter_fields(node):
+                if field == "body" and isinstance(
+                    node, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef)
+                ):
+                    continue
+                for child in value if isinstance(value, list) else [value]:
+                    if isinstance(child, ast.AST):
+                        yield from scoped_nodes(child)
+
+        return any(
+            isinstance(node, ast.Name) and node.id in names
+            and (not bindings_only or isinstance(node.ctx, (ast.Store, ast.Del)))
+            or isinstance(node, ast.alias) and (node.asname or node.name.split(".")[0]) in names
+            or isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef,
+                                 ast.ExceptHandler, ast.MatchAs, ast.MatchStar)) and node.name in names
+            or isinstance(node, ast.MatchMapping) and node.rest in names
+            for node in scoped_nodes(statement)
+        )
+
+    def import_binding(statement: ast.stmt, name: str) -> tuple[str, str, str | None] | None:
+        if isinstance(statement, ast.ImportFrom) and statement.module and not statement.level:
+            bindings = [alias for alias in statement.names
+                        if (alias.asname or alias.name) == name and alias.name != "*"]
+            if len(bindings) == 1:
+                alias = bindings[0]
+                return statement.module, alias.name, alias.asname
+        return None
+
+    codes = []
+    placeholder = [node for node in stub.body
+                   if import_binding(node, "Incomplete") == ("_typeshed", "Incomplete", None)]
+    if len(placeholder) != 1 or any(
+        mentions(node, {"Incomplete"}, bindings_only=True)
+        for node in stub.body if node is not placeholder[0]
+    ):
+        return codes
+    if any(isinstance(node, ast.ImportFrom) and any(alias.name == "*" for alias in node.names)
+           for tree in (stub, overlay) for node in ast.walk(tree)):
+        return codes
+    for assignment in overlay.body:
+        if not (isinstance(assignment, ast.Assign) and len(assignment.targets) == 1
+                and isinstance(assignment.targets[0], ast.Name)
+                and isinstance(assignment.value, ast.Name)):
+            continue
+        public, private = assignment.targets[0].id, assignment.value.id
+        if public.startswith("_") or not private.startswith("_"):
+            continue
+        imports = [node for node in overlay.body[:overlay.body.index(assignment)]
+                   if import_binding(node, private) is not None]
+        if len(imports) != 1 or any(
+            mentions(node, {public, private}) for node in overlay.body
+            if node is not assignment and node is not imports[0]
+        ):
+            continue
+        if mentions(imports[0], {public}):
+            continue
+        generated = [node for node in stub.body if mentions(node, {public})]
+        if len(generated) != 1:
+            continue
+        node = generated[0]
+        if not (isinstance(node, ast.AnnAssign) and isinstance(node.target, ast.Name)
+                and node.target.id == public and node.value is None
+                and isinstance(node.annotation, ast.Name) and node.annotation.id == "Incomplete"):
+            continue
+        existing = [node for node in stub.body if mentions(node, {private})]
+        if existing and (len(existing) != 1 or
+                         import_binding(existing[0], private) != import_binding(imports[0], private)):
+            continue
+        codes.append(ast.unparse(assignment))
+    return codes
+
+
+def restore_type_definitions(
+    stub: str, source: str, *, overlay_text: str | None = None
+) -> str:
     """Restore the module-level type definitions that stubgen drops or empties.
 
     stubgen leaves out private TypeVars and ParamSpecs (`_T = TypeVar("_T")`), and reduces
@@ -839,6 +927,16 @@ def restore_type_definitions(stub: str, source: str) -> str:
     except SyntaxError:
         return stub
     definitions = []
+    alias_codes: list[str] = []
+    alias_context = None
+    if overlay_text is not None:
+        try:
+            alias_context = ast.parse(overlay_text)
+            alias_codes = overlay_import_aliases(ast.parse(stub), alias_context)
+        except SyntaxError:
+            pass
+    definitions += [(ast.parse(code).body[0].targets[0].id, code, None)
+                    for code in alias_codes]
     for node in tree.body:
         if isinstance(node, ast.Assign) and isinstance(node.value, ast.Call):
             func = node.value.func
@@ -905,8 +1003,14 @@ def restore_type_definitions(stub: str, source: str) -> str:
     imports = sorted(
         {f"from typing import {kind}" for _, _, kind in definitions if kind}
     )
+    alias_imports = (
+        source_imports_for(alias_codes, "\n".join(lines), alias_context)
+        if alias_context is not None else []
+    )
+    imports += alias_imports
     imports += source_imports_for(
-        [c for _, c, _ in definitions] + helpers, "\n".join(lines), tree
+        [c for _, c, _ in definitions if c not in alias_codes] + helpers,
+        "\n".join([*alias_imports, *lines]), tree
     )
     body = "\n".join(lines)
     insert = "\n".join([*imports, *(code for _, code, _ in definitions)])
