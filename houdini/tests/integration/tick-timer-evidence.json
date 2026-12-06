@@ -1,0 +1,803 @@
+{
+  "version": "22.0.508",
+  "functions": [
+    "pdg.utils.TickTimer.__init__"
+  ],
+  "newly_typed": 1,
+  "existing_signature_improvements": 0,
+  "native": {
+    "complete": true,
+    "runtime_version": "22.0.508",
+    "exercise_sha256": "2b0ce5cb84353b67f669f7741eb0714535a557f51916e7b96f08c8c666dfecf3",
+    "observations": [
+      {
+        "case": "synchronous callback",
+        "calls": 1,
+        "arguments_forwarded": true,
+        "argument_identities_preserved": true,
+        "daemon": true,
+        "finished": true
+      }
+    ],
+    "negative_observations": [
+      {
+        "case": "missing function",
+        "exception": "TypeError",
+        "message": "Timer.__init__() missing 1 required positional argument: 'function'"
+      },
+      {
+        "case": "unknown keyword",
+        "exception": "TypeError",
+        "message": "Timer.__init__() got an unexpected keyword argument 'unexpected'"
+      }
+    ],
+    "newly_typed": 0,
+    "worker_thread_started": false,
+    "base_signature": "(self, interval, function, args=None, kwargs=None)",
+    "cleanup_all_timers_cancelled": true,
+    "cleanup_preserved_threads": true,
+    "cleanup_preserved_scene": true,
+    "cleanup_preserved_contexts": true
+  },
+  "native_result_sha256": "b4be47a1957276bf4f1e54412a4157feaced0dc2d870c0e9adbfab0e57689ead",
+  "native_receipt_sha256": "636370481ddf594621a21be04ceb83ae9dba5afe7671b84c578d2eae12730e2e",
+  "baseline": {
+    "wheel_sha256": "b08d3ec85fc83fa942611dd45231381d5e0adafa0b6d1b26ce11fd6da6394b39",
+    "annotation_checker_need": [
+      "def TickTimer.__init__  (*args: Any; **kwargs: Any)"
+    ],
+    "returncode": 0,
+    "stdout": "Success: no issues found in 1 source file\n"
+  },
+  "source_static": {
+    "passed": true,
+    "scope": "source shadow checks only; NOT installed candidate validation",
+    "returncode": 1,
+    "diagnostics": {
+      "positive.py": [],
+      "negative.py": [
+        [
+          8,
+          45,
+          "assignment"
+        ],
+        [
+          10,
+          5,
+          "union-attr"
+        ],
+        [
+          12,
+          29,
+          "assignment"
+        ],
+        [
+          13,
+          33,
+          "arg-type"
+        ],
+        [
+          14,
+          24,
+          "arg-type"
+        ],
+        [
+          14,
+          29,
+          "arg-type"
+        ],
+        [
+          18,
+          15,
+          "arg-type"
+        ],
+        [
+          19,
+          29,
+          "list-item"
+        ],
+        [
+          20,
+          31,
+          "arg-type"
+        ]
+      ],
+      "scalar_positive.py": [],
+      "scalar_negative.py": [
+        [
+          6,
+          54,
+          "arg-type"
+        ],
+        [
+          7,
+          46,
+          "arg-type"
+        ]
+      ],
+      "scheduler_positive.py": [],
+      "scheduler_negative.py": [
+        [
+          8,
+          27,
+          "override"
+        ],
+        [
+          13,
+          41,
+          "override"
+        ],
+        [
+          18,
+          27,
+          "arg-type"
+        ],
+        [
+          19,
+          35,
+          "list-item"
+        ]
+      ],
+      "cached_positive.py": [],
+      "cached_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "pdg_scalar_positive.py": [],
+      "pdg_scalar_negative.py": [
+        [
+          5,
+          22,
+          "arg-type"
+        ],
+        [
+          6,
+          33,
+          "arg-type"
+        ]
+      ],
+      "work_item_positive.py": [],
+      "work_item_negative.py": [
+        [
+          5,
+          52,
+          "arg-type"
+        ]
+      ],
+      "scheduler_static_positive.py": [],
+      "scheduler_static_negative.py": [
+        [
+          8,
+          27,
+          "override"
+        ],
+        [
+          13,
+          41,
+          "override"
+        ],
+        [
+          18,
+          27,
+          "arg-type"
+        ],
+        [
+          19,
+          34,
+          "list-item"
+        ]
+      ],
+      "geometry_tuple_positive.py": [],
+      "geometry_tuple_negative.py": [
+        [
+          5,
+          54,
+          "arg-type"
+        ],
+        [
+          6,
+          46,
+          "arg-type"
+        ]
+      ],
+      "chop_roundtrip_positive.py": [],
+      "chop_roundtrip_negative.py": [
+        [
+          5,
+          28,
+          "arg-type"
+        ],
+        [
+          6,
+          31,
+          "arg-type"
+        ]
+      ],
+      "pdg_object_positive.py": [],
+      "pdg_object_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ],
+        [
+          7,
+          5,
+          "attr-defined"
+        ],
+        [
+          8,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "expression_globals_positive.py": [],
+      "expression_globals_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "data_search_positive.py": [],
+      "data_search_negative.py": [
+        [
+          6,
+          5,
+          "attr-defined"
+        ],
+        [
+          7,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "evaluation_results_positive.py": [],
+      "evaluation_results_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          8,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "iterable_elements_positive.py": [],
+      "iterable_elements_negative.py": [
+        [
+          7,
+          13,
+          "attr-defined"
+        ]
+      ],
+      "loaded_object_positive.py": [],
+      "loaded_object_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "expression_kwargs_positive.py": [],
+      "expression_kwargs_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          8,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "expression_attrib_positive.py": [],
+      "expression_attrib_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "active_expression_attrib_positive.py": [],
+      "active_expression_attrib_negative.py": [
+        [
+          6,
+          44,
+          "arg-type"
+        ]
+      ],
+      "query_object_positive.py": [],
+      "query_object_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "object_property_positive.py": [],
+      "object_property_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "evaluation_dictionary_positive.py": [],
+      "evaluation_dictionary_negative.py": [
+        [
+          6,
+          35,
+          "arg-type"
+        ],
+        [
+          7,
+          35,
+          "arg-type"
+        ]
+      ],
+      "tick_timer_positive.py": [],
+      "tick_timer_negative.py": [
+        [
+          5,
+          5,
+          "call-overload"
+        ],
+        [
+          6,
+          5,
+          "call-overload"
+        ]
+      ]
+    },
+    "expected_diagnostics": {
+      "positive.py": [],
+      "negative.py": [
+        [
+          8,
+          45,
+          "assignment"
+        ],
+        [
+          10,
+          5,
+          "union-attr"
+        ],
+        [
+          12,
+          29,
+          "assignment"
+        ],
+        [
+          13,
+          33,
+          "arg-type"
+        ],
+        [
+          14,
+          24,
+          "arg-type"
+        ],
+        [
+          14,
+          29,
+          "arg-type"
+        ],
+        [
+          18,
+          15,
+          "arg-type"
+        ],
+        [
+          19,
+          29,
+          "list-item"
+        ],
+        [
+          20,
+          31,
+          "arg-type"
+        ]
+      ],
+      "scalar_positive.py": [],
+      "scalar_negative.py": [
+        [
+          6,
+          54,
+          "arg-type"
+        ],
+        [
+          7,
+          46,
+          "arg-type"
+        ]
+      ],
+      "scheduler_positive.py": [],
+      "scheduler_negative.py": [
+        [
+          8,
+          27,
+          "override"
+        ],
+        [
+          13,
+          41,
+          "override"
+        ],
+        [
+          18,
+          27,
+          "arg-type"
+        ],
+        [
+          19,
+          35,
+          "list-item"
+        ]
+      ],
+      "cached_positive.py": [],
+      "cached_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "pdg_scalar_positive.py": [],
+      "pdg_scalar_negative.py": [
+        [
+          5,
+          22,
+          "arg-type"
+        ],
+        [
+          6,
+          33,
+          "arg-type"
+        ]
+      ],
+      "work_item_positive.py": [],
+      "work_item_negative.py": [
+        [
+          5,
+          52,
+          "arg-type"
+        ]
+      ],
+      "scheduler_static_positive.py": [],
+      "scheduler_static_negative.py": [
+        [
+          8,
+          27,
+          "override"
+        ],
+        [
+          13,
+          41,
+          "override"
+        ],
+        [
+          18,
+          27,
+          "arg-type"
+        ],
+        [
+          19,
+          34,
+          "list-item"
+        ]
+      ],
+      "geometry_tuple_positive.py": [],
+      "geometry_tuple_negative.py": [
+        [
+          5,
+          54,
+          "arg-type"
+        ],
+        [
+          6,
+          46,
+          "arg-type"
+        ]
+      ],
+      "chop_roundtrip_positive.py": [],
+      "chop_roundtrip_negative.py": [
+        [
+          5,
+          28,
+          "arg-type"
+        ],
+        [
+          6,
+          31,
+          "arg-type"
+        ]
+      ],
+      "pdg_object_positive.py": [],
+      "pdg_object_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ],
+        [
+          7,
+          5,
+          "attr-defined"
+        ],
+        [
+          8,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "expression_globals_positive.py": [],
+      "expression_globals_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "data_search_positive.py": [],
+      "data_search_negative.py": [
+        [
+          6,
+          5,
+          "attr-defined"
+        ],
+        [
+          7,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "evaluation_results_positive.py": [],
+      "evaluation_results_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          8,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "iterable_elements_positive.py": [],
+      "iterable_elements_negative.py": [
+        [
+          7,
+          13,
+          "attr-defined"
+        ]
+      ],
+      "loaded_object_positive.py": [],
+      "loaded_object_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "expression_kwargs_positive.py": [],
+      "expression_kwargs_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          8,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "expression_attrib_positive.py": [],
+      "expression_attrib_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "active_expression_attrib_positive.py": [],
+      "active_expression_attrib_negative.py": [
+        [
+          6,
+          44,
+          "arg-type"
+        ]
+      ],
+      "query_object_positive.py": [],
+      "query_object_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "object_property_positive.py": [],
+      "object_property_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "evaluation_dictionary_positive.py": [],
+      "evaluation_dictionary_negative.py": [
+        [
+          6,
+          35,
+          "arg-type"
+        ],
+        [
+          7,
+          35,
+          "arg-type"
+        ]
+      ],
+      "tick_timer_positive.py": [],
+      "tick_timer_negative.py": [
+        [
+          5,
+          5,
+          "call-overload"
+        ],
+        [
+          6,
+          5,
+          "call-overload"
+        ]
+      ]
+    },
+    "fixture_sha256": {
+      "positive.py": "07be008edb7bce7180259ed459d7e3125c83bfee090da503e6e17185c4244419",
+      "negative.py": "3b99863dbb0785bf6e829bb955dfadfea1820b565e12bee9b5401ef3f1da56ce",
+      "scalar_positive.py": "07e3f3a4e43a66a4639daab44dde3646eb9040c4a853de5f8c3d62345db6af9c",
+      "scalar_negative.py": "3588bc8d4fbf6ec3f7033f61331bfa5d6ede4f8cdee677a50bd0c93380455325",
+      "scheduler_positive.py": "bad51399738b3bbd6e5f3ebc263000a0dd1fa3eb545a94aa0d9814cfcae856d2",
+      "scheduler_negative.py": "44a62913c005fd863a5a654bf061ee05603541ce643c2c2a0eb7865ac340b75f",
+      "cached_positive.py": "796b8c1955f3f3c054ba635ee349c96aea1c76fc17095ff4220b6c0f68f635e2",
+      "cached_negative.py": "f9650d2c0bb048878b5ddee2decb896a7b959c290132e81a48cce3fcc994fe8f",
+      "pdg_scalar_positive.py": "cef8bd621011819514f25c4369bf5bfbc95f2b683da63c9650cb764f393ebd55",
+      "pdg_scalar_negative.py": "bc4806528ccce7ce8ab5bf2bd5009394f9f319a5a99b4f730334951ded85d051",
+      "work_item_positive.py": "1245906fff2cba8018af586bff6385ffa2a3f7bd4999bac4856d6bdf045ec897",
+      "work_item_negative.py": "181007402edfe80cd87351267e058333a9613ad5265e7211d2cafb3b47ac7258",
+      "scheduler_static_positive.py": "7f8945b31e7d495abf06eb760858afad6af60bde90f4c341b1a76dfdc3b02264",
+      "scheduler_static_negative.py": "2d5d7f04bb2bac669704cf1600f6c616b9fa47acd2ade5e1f7af28d5acda672b",
+      "geometry_tuple_positive.py": "f83ad06779af86e4208067652fa42330218bce994413d2cc376054346b2426df",
+      "geometry_tuple_negative.py": "aa249a6b4053c5765c52aa92503c4ce107bf825e46c0e450f1b7028ed9934ede",
+      "chop_roundtrip_positive.py": "20b4a7e4a0abe4ffb3559ce0423e6f7c495e0f58ec52c11006d5a02d0397fbcd",
+      "chop_roundtrip_negative.py": "958e654bb44554cd9582734b145c3fa34f6378130a74c7501bcb89c163531000",
+      "pdg_object_positive.py": "514dddea7cbca5e21fc8c2d92a2c03e29d9a1879d276f499da5ebaa5d2cd4b1d",
+      "pdg_object_negative.py": "45d6b625ee7c0c78d597c0e7c5b2f255c8998282339ca3c326f8b728881bb202",
+      "expression_globals_positive.py": "f615aaf71cf46edadf0f8f8254950a043cb602a02c8e53308ac8ca2b5f558ff3",
+      "expression_globals_negative.py": "727964c169529cc35eed1764bb7292f0e5ed02461d05ae25a2a90e5f11797abb",
+      "data_search_positive.py": "d1abfad403d6d2f0d190479efe75f2da150d9100aebf5a7059d757068149c04a",
+      "data_search_negative.py": "fb62dfc35ba2d71293b731b3ff88c7e3ca9513c4233e9d1b1de53c514cf88f36",
+      "evaluation_results_positive.py": "e49d2036d54f88b8762b4f5076be1af133989580135b98c738ec3894d6b12f44",
+      "evaluation_results_negative.py": "98fe5691a058d836923fb54081f75ac55e07ee055f93d8e95f905a26b3ff613c",
+      "iterable_elements_positive.py": "c27c386f524cccc2d41f9d845a49a0980d4ff7d8d5a277cb24c74d6a5c59ac8d",
+      "iterable_elements_negative.py": "50e3714a6ae1d53637ec9b1d4d2326fad944b112ca6441435a66caa911a24c4e",
+      "loaded_object_positive.py": "fbaec15c545e128c7e7b864b63e0cae1fe2fd72bcf429bc1e8fe90a9194d249c",
+      "loaded_object_negative.py": "f16940e84da5325012854aed7c3a6ae353ddbdc68590bc54480c40e810ae7a1a",
+      "expression_kwargs_positive.py": "1fd4f1e31db482ae6164544c317e8a26712cc38db66c24c1b8a1a498988159b7",
+      "expression_kwargs_negative.py": "3812488b3cf93dced5e5636e6b8ab917493b851ad742fed04c72c08ad550e71a",
+      "expression_attrib_positive.py": "4031a547258623f50fdd236b1908674e61e2e13a38d61dc51129b7274eb56a2b",
+      "expression_attrib_negative.py": "7b66ffa0ad5c772834930bafd79f3de889f916c40667e04b872da9d7ba8313ae",
+      "active_expression_attrib_positive.py": "3559aa09c4284ab93b1fb12b2a75e806ede908c3c2fe1e409c627268b4b3bf2a",
+      "active_expression_attrib_negative.py": "a83e2bb4800025198d4cdce8027872a09802194b4c3ad188bea7f845622ef467",
+      "query_object_positive.py": "008d7fa380d60c35424e06214aa8fa53139100aa04c80fe6c7e917d06669654a",
+      "query_object_negative.py": "eec0bd617de662e43c29327aacaf6261f126adf20e0cfb5b2c2cd8d6b6da9497",
+      "object_property_positive.py": "fc6b654304a720f6ca080fd2d586e46f15bd7292dfdba16f74a8124ec9bc5d1e",
+      "object_property_negative.py": "f720a3bef328ce71b63180b274658926346b9447cd20c77976ea211f67dc33d1",
+      "evaluation_dictionary_positive.py": "fe163b27f5a15c52854631369cc0aabad573dfdfda071e27925da51d99084141",
+      "evaluation_dictionary_negative.py": "322c3061f5b298a426ca8851f8ae852e94dd98d13c139ea3ac8a3b0fa8992ba2",
+      "tick_timer_positive.py": "807c273c2ba5243f913f6804291f80c8f1ae3c1340dbeccfc8314cb28d458cc4",
+      "tick_timer_negative.py": "843d03f4d22d59b6894e1dee1ec72bafcd75314e3ad17238047eca6ac4a3c177"
+    },
+    "shadow_sha256": {
+      "hou-stubs/__init__.pyi": "b57911ece345f5f27cd76ec069b842a25c26f6700a7d167485990d417cb175d7",
+      "_pdg-stubs/__init__.pyi": "e9d7b3593946661579aebfa9978d985bce7220a535d6cb9c9562e7cfdbd20cd3",
+      "pdg-stubs/__init__.pyi": "42ef34e027905e8cddcec15a8b8826e763fd4e1f0e6a86122a12c02d865bd089",
+      "pdg-stubs/utils/__init__.pyi": "c5d57aee64b809ec7e70471f21c5ea163dfcb7fb87f6ba4318292b4dc18b4ba3"
+    },
+    "report_sha256": "7dd4aa4cea5bcedcac0c05005eba19fb790a415176fc849c862ba2a3760fd17d"
+  },
+  "installed_static": {
+    "passed": false,
+    "status": "Not executed for changed candidate; combine with successive in-scope source corrections into a meaningful wheel candidate; generated local wheel installation is standing-approved in the isolated uv-managed test environment; verify hash/destination and use offline/no-deps."
+  },
+  "limits": [
+    "Finite native cases only; other usage branches stay unvalidated.",
+    "Source shadow checks are not installed-package proof.",
+    "No new dependency installation or merge.",
+    "No worker thread started; synchronous one-callback exercise does not prove recurrence, scheduling or thread safety.",
+    "Callable ellipsis leaves callback argument matching unchecked.",
+    "Whole utility module is not error-free: previous and candidate overlays each produce the same four diagnostics, three beyond the raw-source baseline. No new timer diagnostics."
+  ],
+  "overlay_source_comparison": {
+    "passed": true,
+    "scope": "Same environment, same staged source dependencies and current stub providers; full utility module diagnostics identical with old and candidate overlays. Three errors from broad unannotated-source comparison are pre-existing, not introduced by timer constructor.",
+    "source_sha256": "408dc591e01a41b9d5f1333e93285d49169699698fb4941615f4d9407d61d5fb",
+    "previous_overlay_sha256": "f1d7c55dc3d32a306708283795fcf8b8b8189e8d61e895732df264d22a87165e",
+    "candidate_overlay_sha256": "13e7a4a46aa4ce252976626957ea05bc5f8e986ae78ff4fda8647cc072293e75",
+    "diagnostics": {
+      "previous_overlay": [
+        [
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"clear\" for class \"AttributeGeometry\"\n\u00a0\u00a0Attribute \"clear\" is unknown",
+          "the_attrib.clear()"
+        ],
+        [
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"clear\" for class \"AttributePyObject\"\n\u00a0\u00a0Attribute \"clear\" is unknown",
+          "the_attrib.clear()"
+        ],
+        [
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"decode\" for class \"str\"\n\u00a0\u00a0Attribute \"decode\" is unknown",
+          "hip_path = os.environ['HIP'].decode(sys.getfilesystemencoding())"
+        ],
+        [
+          "reportOperatorIssue",
+          "Operator \"-\" not supported for types \"float\" and \"float | None\"\n\u00a0\u00a0Operator \"-\" not supported for types \"float\" and \"None\" when expected type is \"float | None\"",
+          "self.interval = time.time() - self.start"
+        ]
+      ],
+      "candidate_overlay": [
+        [
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"clear\" for class \"AttributeGeometry\"\n\u00a0\u00a0Attribute \"clear\" is unknown",
+          "the_attrib.clear()"
+        ],
+        [
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"clear\" for class \"AttributePyObject\"\n\u00a0\u00a0Attribute \"clear\" is unknown",
+          "the_attrib.clear()"
+        ],
+        [
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"decode\" for class \"str\"\n\u00a0\u00a0Attribute \"decode\" is unknown",
+          "hip_path = os.environ['HIP'].decode(sys.getfilesystemencoding())"
+        ],
+        [
+          "reportOperatorIssue",
+          "Operator \"-\" not supported for types \"float\" and \"float | None\"\n\u00a0\u00a0Operator \"-\" not supported for types \"float\" and \"None\" when expected type is \"float | None\"",
+          "self.interval = time.time() - self.start"
+        ]
+      ]
+    },
+    "new_diagnostics_from_timer": 0,
+    "report_sha256": "fa5f3b3a4507d122014d4b978fc6e0ec4eb7118853369baf467d5f4a27405830"
+  }
+}

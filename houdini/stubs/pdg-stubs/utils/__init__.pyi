@@ -1,3 +1,4 @@
+import typing
 import _houfs
 import _pdg
 import re
@@ -38,7 +39,10 @@ class TickTimer(timer_base_cls):
     """
     Utility class for a recurring timer.
     """
-    def __init__(self, *args: Any, **kwargs: Any) -> None: ...
+    @typing.overload
+    def __init__(self, interval: float, /, function: Callable[..., object], args: Iterable[object] | None = ..., kwargs: Mapping[str, object] | None = ...) -> None: ...
+    @typing.overload
+    def __init__(self, *, interval: float, function: Callable[..., object], args: Iterable[object] | None = ..., kwargs: Mapping[str, object] | None = ...) -> None: ...
     def run(self) -> None: ...
 
 class TimerScope:
