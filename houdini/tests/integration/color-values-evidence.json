@@ -1,0 +1,627 @@
+{
+  "version": "22.0.508",
+  "functions": [
+    "hou.Color.__init__",
+    "hou.Color.rgb",
+    "hou.Color.hsv",
+    "hou.Color.hsl",
+    "hou.Color.xyz",
+    "hou.Color.lab",
+    "hou.Color.tmi",
+    "hou.Color.setRGB",
+    "hou.Color.setHSV",
+    "hou.Color.setHSL",
+    "hou.Color.setXYZ",
+    "hou.Color.setLAB",
+    "hou.Color.setTMI"
+  ],
+  "newly_typed": 0,
+  "existing_signature_improvements": 0,
+  "property_annotation_improvements": 0,
+  "native_usage_delta": 13,
+  "installed_usage_delta": 13,
+  "native": {
+    "complete": true,
+    "runtime_version": "22.0.508",
+    "exercise_sha256": "a585e68bcc42cfd4c716cb9b0366cb8c91207720bc7c6b1cece0236b34e08e7c",
+    "methods": [
+      {
+        "historical_identity": "hou.Color.__init__",
+        "gate_passed": true,
+        "observed": {
+          "default_sequence_three_scalars": true,
+          "rgb_readback_tolerance": 1e-06
+        }
+      },
+      {
+        "historical_identity": "hou.Color.rgb",
+        "gate_passed": true,
+        "observed": {
+          "exact_three_float_tuple": [
+            0.25,
+            0.5,
+            0.75
+          ],
+          "finite": true
+        }
+      },
+      {
+        "historical_identity": "hou.Color.hsv",
+        "gate_passed": true,
+        "observed": {
+          "exact_three_float_tuple": [
+            210.0,
+            0.6666666865348816,
+            0.75
+          ],
+          "finite": true
+        }
+      },
+      {
+        "historical_identity": "hou.Color.hsl",
+        "gate_passed": true,
+        "observed": {
+          "exact_three_float_tuple": [
+            210.0,
+            0.5,
+            0.5
+          ],
+          "finite": true
+        }
+      },
+      {
+        "historical_identity": "hou.Color.xyz",
+        "gate_passed": true,
+        "observed": {
+          "exact_three_float_tuple": [
+            0.38873428106307983,
+            0.45389196276664734,
+            0.8702160716056824
+          ],
+          "finite": true
+        }
+      },
+      {
+        "historical_identity": "hou.Color.lab",
+        "gate_passed": true,
+        "observed": {
+          "exact_three_float_tuple": [
+            73.14743041992188,
+            -16.971328735351562,
+            -26.873809814453125
+          ],
+          "finite": true
+        }
+      },
+      {
+        "historical_identity": "hou.Color.tmi",
+        "gate_passed": true,
+        "observed": {
+          "exact_three_float_tuple": [
+            0.5,
+            0.0,
+            0.5
+          ],
+          "finite": true
+        }
+      },
+      {
+        "historical_identity": "hou.Color.setRGB",
+        "gate_passed": true,
+        "observed": {
+          "literal_rgb_cases": [
+            {
+              "input": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "initial": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "actual": [
+                1.0,
+                0.0,
+                0.0
+              ],
+              "return_type": "NoneType"
+            },
+            {
+              "input": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "initial": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "actual": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "return_type": "NoneType"
+            }
+          ],
+          "tolerance": 1e-06
+        }
+      },
+      {
+        "historical_identity": "hou.Color.setHSV",
+        "gate_passed": true,
+        "observed": {
+          "finite_roundtrip": true,
+          "input": [
+            210.0,
+            0.6666666865348816,
+            0.75
+          ],
+          "actual_rgb": [
+            0.2499999850988388,
+            0.5,
+            0.75
+          ],
+          "tolerance": 0.0001,
+          "independent_algorithm_accuracy": false,
+          "initial_differs_from_expected": true
+        }
+      },
+      {
+        "historical_identity": "hou.Color.setHSL",
+        "gate_passed": true,
+        "observed": {
+          "finite_roundtrip": true,
+          "input": [
+            210.0,
+            0.5,
+            0.5
+          ],
+          "actual_rgb": [
+            0.25,
+            0.5,
+            0.75
+          ],
+          "tolerance": 0.0001,
+          "independent_algorithm_accuracy": false,
+          "initial_differs_from_expected": true
+        }
+      },
+      {
+        "historical_identity": "hou.Color.setXYZ",
+        "gate_passed": true,
+        "observed": {
+          "finite_roundtrip": true,
+          "input": [
+            0.38873428106307983,
+            0.45389196276664734,
+            0.8702160716056824
+          ],
+          "actual_rgb": [
+            0.25000011920928955,
+            0.49999988079071045,
+            0.75
+          ],
+          "tolerance": 0.0001,
+          "independent_algorithm_accuracy": false,
+          "initial_differs_from_expected": true
+        }
+      },
+      {
+        "historical_identity": "hou.Color.setLAB",
+        "gate_passed": true,
+        "observed": {
+          "finite_roundtrip": true,
+          "input": [
+            73.14743041992188,
+            -16.971328735351562,
+            -26.873809814453125
+          ],
+          "actual_rgb": [
+            0.25000014901161194,
+            0.49999988079071045,
+            0.7500000596046448
+          ],
+          "tolerance": 0.0001,
+          "independent_algorithm_accuracy": false,
+          "initial_differs_from_expected": true
+        }
+      },
+      {
+        "historical_identity": "hou.Color.setTMI",
+        "gate_passed": true,
+        "observed": {
+          "finite_roundtrip": true,
+          "input": [
+            0.5,
+            0.0,
+            0.5
+          ],
+          "actual_rgb": [
+            0.25,
+            0.5,
+            0.75
+          ],
+          "tolerance": 0.0001,
+          "independent_algorithm_accuracy": false,
+          "initial_differs_from_expected": true
+        }
+      }
+    ],
+    "observations": {
+      "constructor_default": {
+        "type": "tuple",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "constructor_sequence": {
+        "type": "tuple",
+        "value": [
+          0.25,
+          0.5,
+          0.75
+        ]
+      },
+      "constructor_scalars": {
+        "type": "tuple",
+        "value": [
+          0.25,
+          0.5,
+          0.75
+        ]
+      },
+      "getter_rgb": {
+        "type": "tuple",
+        "value": [
+          0.25,
+          0.5,
+          0.75
+        ]
+      },
+      "getter_hsv": {
+        "type": "tuple",
+        "value": [
+          210.0,
+          0.6666666865348816,
+          0.75
+        ]
+      },
+      "getter_hsl": {
+        "type": "tuple",
+        "value": [
+          210.0,
+          0.5,
+          0.5
+        ]
+      },
+      "getter_xyz": {
+        "type": "tuple",
+        "value": [
+          0.38873428106307983,
+          0.45389196276664734,
+          0.8702160716056824
+        ]
+      },
+      "getter_lab": {
+        "type": "tuple",
+        "value": [
+          73.14743041992188,
+          -16.971328735351562,
+          -26.873809814453125
+        ]
+      },
+      "getter_tmi": {
+        "type": "tuple",
+        "value": [
+          0.5,
+          0.0,
+          0.5
+        ]
+      },
+      "rgb_setter_initial_0": {
+        "type": "tuple",
+        "value": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "rgb_setter_actual_0": {
+        "type": "tuple",
+        "value": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "rgb_setter_cases": [
+        {
+          "input": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "initial": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "actual": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "return_type": "NoneType"
+        },
+        {
+          "input": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "initial": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "actual": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "return_type": "NoneType"
+        }
+      ],
+      "rgb_setter_initial_1": {
+        "type": "tuple",
+        "value": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "rgb_setter_actual_1": {
+        "type": "tuple",
+        "value": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "setHSV_initial": {
+        "type": "tuple",
+        "value": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "setHSV_actual_rgb": {
+        "type": "tuple",
+        "value": [
+          0.2499999850988388,
+          0.5,
+          0.75
+        ]
+      },
+      "setHSV_roundtrip": {
+        "converted_input": [
+          210.0,
+          0.6666666865348816,
+          0.75
+        ],
+        "initial_rgb": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "actual_rgb": [
+          0.2499999850988388,
+          0.5,
+          0.75
+        ],
+        "return_type": "NoneType"
+      },
+      "setHSL_initial": {
+        "type": "tuple",
+        "value": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "setHSL_actual_rgb": {
+        "type": "tuple",
+        "value": [
+          0.25,
+          0.5,
+          0.75
+        ]
+      },
+      "setHSL_roundtrip": {
+        "converted_input": [
+          210.0,
+          0.5,
+          0.5
+        ],
+        "initial_rgb": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "actual_rgb": [
+          0.25,
+          0.5,
+          0.75
+        ],
+        "return_type": "NoneType"
+      },
+      "setXYZ_initial": {
+        "type": "tuple",
+        "value": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "setXYZ_actual_rgb": {
+        "type": "tuple",
+        "value": [
+          0.25000011920928955,
+          0.49999988079071045,
+          0.75
+        ]
+      },
+      "setXYZ_roundtrip": {
+        "converted_input": [
+          0.38873428106307983,
+          0.45389196276664734,
+          0.8702160716056824
+        ],
+        "initial_rgb": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "actual_rgb": [
+          0.25000011920928955,
+          0.49999988079071045,
+          0.75
+        ],
+        "return_type": "NoneType"
+      },
+      "setLAB_initial": {
+        "type": "tuple",
+        "value": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "setLAB_actual_rgb": {
+        "type": "tuple",
+        "value": [
+          0.25000014901161194,
+          0.49999988079071045,
+          0.7500000596046448
+        ]
+      },
+      "setLAB_roundtrip": {
+        "converted_input": [
+          73.14743041992188,
+          -16.971328735351562,
+          -26.873809814453125
+        ],
+        "initial_rgb": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "actual_rgb": [
+          0.25000014901161194,
+          0.49999988079071045,
+          0.7500000596046448
+        ],
+        "return_type": "NoneType"
+      },
+      "setTMI_initial": {
+        "type": "tuple",
+        "value": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "setTMI_actual_rgb": {
+        "type": "tuple",
+        "value": [
+          0.25,
+          0.5,
+          0.75
+        ]
+      },
+      "setTMI_roundtrip": {
+        "converted_input": [
+          0.5,
+          0.0,
+          0.5
+        ],
+        "initial_rgb": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "actual_rgb": [
+          0.25,
+          0.5,
+          0.75
+        ],
+        "return_type": "NoneType"
+      }
+    },
+    "newly_typed": 0,
+    "existing_signature_improvements": 0,
+    "property_annotation_improvements": 0,
+    "target_invocation_gates_total": 13,
+    "owned_values_preserved": true,
+    "target_invocation_gates_passed": 13,
+    "cleanup_preserved_scene": true,
+    "cleanup_preserved_contexts": true
+  },
+  "native_run_id": "run-18895b6fb4a34b5bab9fe5977d795d1f",
+  "native_seconds": 12.72734932799358,
+  "native_result_sha256": "6cc7c09dfbd4fdb59142e06d7a071ff5eb5ee33e26e4d114f31f2b0e08ec938d",
+  "native_receipt_sha256": "b783ebec83dd533624a469f2f1604d5a60307a1b0d12ce67ed766133c8cd2d60",
+  "native_source_preserved": true,
+  "exercise_ref": {
+    "file": "tests/integration/color_values_native.py",
+    "sha256": "a585e68bcc42cfd4c716cb9b0366cb8c91207720bc7c6b1cece0236b34e08e7c"
+  },
+  "caller_refs": [
+    {
+      "file": "tests/integration/color_values_positive.py",
+      "sha256": "b8469015a01feafc57333e57da080a77f088e4f842b62d84a78382d38b015ad1"
+    },
+    {
+      "file": "tests/integration/color_values_negative.py",
+      "sha256": "b38a38ed65b58b08263d090674d62435dedc17faa2835b758ffab12ebd173da7"
+    }
+  ],
+  "installed_static": {
+    "passed": true,
+    "evidence_ref": {
+      "file": "tests/integration/color-values-installed-evidence.json",
+      "sha256": "964179b557995b37faf41c267bb70cbc80256a47ac02f7fa96bd6ef6afb3e72d",
+      "version": "22.0.508",
+      "section": "installed_static"
+    }
+  },
+  "priority_basis": [
+    {
+      "file": "tests/integration/remaining-typing-priority-evidence.json",
+      "sha256": "13700fb687ce12427b1b5bfeee4ebd1dc0f33098cdd0c2b5258a3f97e71c2a2c"
+    },
+    {
+      "file": "tests/integration/static-loaded-surface-evidence.json",
+      "sha256": "8a71af4683ff22fbaf5cd72dc50657e807c1c3bce965d0bce770fa25f9c4322d"
+    },
+    {
+      "file": "tests/integration/scheduler-exports-evidence.json",
+      "sha256": "63dc4f910c82c8a9e20de1e9d220625786f206d5a475c65093231f678ac565ef"
+    }
+  ],
+  "limits": [
+    "Thirteen existing typed unique Color methods have finite native/installed proof. Zero new typing,existing-signature/property improvements,inherited or setup credit;constructor overloads count once.",
+    "Default,sequence and three-scalar constructors have finite RGB readbacks. Six getters return exact finite three-float tuples. RGB setter uses independent literal red/green cases and1e-6 tolerance;each target begins different from its expected result,so a no-op cannot pass.",
+    "HSV/HSL/XYZ/LAB/TMI getter outputs feed setters on fresh targets initially distinct from the literal RGB baseline. Result RGB matches that baseline within1e-4;this proves finite round-trip consistency,not independent conversion-algorithm accuracy. Inputs,results and return types precede assertions;source and independent control stay unchanged.",
+    "No OCIO settings/transforms,color-configuration correctness,node parameters,invalid runtime inputs,comparison/hash or UI claims. Owned values,scene,contexts and protected source are preserved. Actual installed70positive523diagnostics18providers2165bytes use unchanged isolated uv consumer,no build/install/dependency or source-shadow credit.",
+    "An independent detail-reader native follow-up on this child adds eight native links using unchanged source after authenticated licensing checks. Its installed proof is reused. Preserve original license denial as zero-gate history;its exact cause remains unproved,not missing-credential evidence.",
+    "Annotation inspection covered all499 unresolved historical attributes and571 representation candidates,four concrete exports repaired first. No demonstrated unblocked annotation defect remains in inspected cohorts. Full public discovery/denominator remain unknown;UI,Tractor,usable iterator and shell callback prerequisites remain separate."
+  ]
+}

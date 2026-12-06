@@ -138,7 +138,46 @@ class PublicVersionsTest(unittest.TestCase):
             self.assertEqual(aliases['hou.Unknown'], 'Missing')
             self.assertIsNone(resolve('hou.CycleA.read', declarations, aliases, stars))
 
-    def test_detail_readers_do_not_grant_native_credit_for_license_denial(self):
+    def test_color_values_keep_roundtrip_claims_and_noop_controls_explicit(self):
+        root = Path(__file__).resolve().parents[2]
+        evidence = json.loads((root / 'tests/integration/color-values-evidence.json').read_text())
+        expected = {'hou.Color.' + name for name in (
+            '__init__', 'rgb', 'hsv', 'hsl', 'xyz', 'lab', 'tmi',
+            'setRGB', 'setHSV', 'setHSL', 'setXYZ', 'setLAB', 'setTMI')}
+        self.assertEqual(set(evidence['functions']), expected)
+        self.assertEqual(len(evidence['functions']), 13)
+        native = evidence['native']
+        methods = {row['historical_identity']: row for row in native['methods']}
+        self.assertEqual(set(methods), expected)
+        self.assertEqual(len(native['methods']), 13)
+        self.assertTrue(all(row['gate_passed'] for row in methods.values()))
+        self.assertTrue(native['owned_values_preserved'])
+        observations = native['observations']
+        for getter in ('rgb', 'hsv', 'hsl', 'xyz', 'lab', 'tmi'):
+            value = observations['getter_' + getter]
+            self.assertEqual(value['type'], 'tuple')
+            self.assertEqual(len(value['value']), 3)
+        for setter in ('setHSV', 'setHSL', 'setXYZ', 'setLAB', 'setTMI'):
+            observed = methods['hou.Color.' + setter]['observed']
+            self.assertTrue(observed['initial_differs_from_expected'])
+            self.assertFalse(observed['independent_algorithm_accuracy'])
+            self.assertEqual(observed['tolerance'], 1e-4)
+            self.assertEqual(observations[setter + '_roundtrip']['return_type'], 'NoneType')
+        for case in observations['rgb_setter_cases']:
+            self.assertNotEqual(case['initial'], case['input'])
+            self.assertEqual(case['actual'], case['input'])
+        for field in ('newly_typed', 'existing_signature_improvements', 'property_annotation_improvements'):
+            self.assertEqual(evidence[field], 0)
+        self.assertEqual(evidence['native_usage_delta'], 13)
+        installed_ref = evidence['installed_static']['evidence_ref']
+        installed = json.loads((root / installed_ref['file']).read_text())
+        self.assertEqual(set(installed['functions']), expected)
+        self.assertEqual(installed['installed_usage_delta'], 13)
+        self.assertFalse(installed['installed_static']['source_shadow'])
+        for ref in [evidence['exercise_ref'], installed_ref, *evidence['caller_refs'], *evidence['priority_basis']]:
+            self.assertEqual(ref['sha256'], hashlib.sha256((root / ref['file']).read_bytes()).hexdigest())
+
+    def test_detail_readers_keep_license_denial_separate_from_verified_followup(self):
         root = Path(__file__).resolve().parents[2]
         evidence = json.loads((root / 'tests/integration/detail-attributes-evidence.json').read_text())
         expected = {'hou.Geometry.' + name for name in (
@@ -146,19 +185,28 @@ class PublicVersionsTest(unittest.TestCase):
             'stringAttribValue', 'stringListAttribValue', 'dictAttribValue', 'dictListAttribValue')}
         self.assertEqual(set(evidence['functions']), expected)
         self.assertEqual(len(evidence['functions']), 8)
-        native = evidence['native']
+        denial = evidence['preserved_license_denial']
+        native = denial['native']
         self.assertFalse(native['complete'])
         self.assertFalse(native['native_child_executed'])
         self.assertEqual(native['status'], 'not_started_license_unavailable')
         self.assertEqual(native['methods'], [])
         self.assertEqual(native['target_invocation_gates_passed'], 0)
         self.assertEqual(native['target_invocation_gates_total'], 8)
-        self.assertNotIn('native_result_sha256', evidence)
-        self.assertEqual(evidence['native_usage_delta'], 0)
+        self.assertNotIn('native_result_sha256', denial)
+        successful = evidence['native']
+        self.assertTrue(successful['complete'])
+        self.assertEqual(successful['target_invocation_gates_passed'], 8)
+        self.assertEqual({row['historical_identity'] for row in successful['methods']}, expected)
+        self.assertTrue(successful['controls_preserved'])
+        self.assertTrue(successful['owned_topology_preserved'])
+        self.assertTrue(evidence['licensing_prerequisite_check']['vault_and_oauth'])
+        self.assertTrue(evidence['licensing_prerequisite_check']['server_selection_readback'])
+        self.assertEqual(evidence['native_usage_delta'], 8)
         mapping = json.loads((root / 'annotate/public-integration-map.json').read_text())
         by_identity = {row['historical_identity']: row for row in mapping['rows']}
         for name in expected:
-            self.assertIsNone(by_identity[name]['target_native_evidence_ref'])
+            self.assertIsNotNone(by_identity[name]['target_native_evidence_ref'])
             self.assertIsNotNone(by_identity[name]['target_static_evidence_ref'])
         for field in ('newly_typed', 'existing_signature_improvements', 'property_annotation_improvements'):
             self.assertEqual(evidence[field], 0)
