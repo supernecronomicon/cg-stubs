@@ -157,7 +157,7 @@ def collectDirectResultData(item: WorkItem | Iterable[WorkItem], tag: str, local
     tag         tag to search for
     localized   True means localize the results, False to return as-is
     """
-def findData(item: WorkItem, name: str) -> Any:
+def findData(item: WorkItem, name: str) -> object:
     """
     Does a breadth-first search for item data by name all the way to the static
     ancestors
@@ -166,7 +166,7 @@ def findData(item: WorkItem, name: str) -> Any:
     item        item to search
     name        name to search for
     """
-def findDirectData(item: WorkItem, name: str) -> Any:
+def findDirectData(item: WorkItem, name: str) -> object:
     """
     Does a breadth-first search for item data by name but stops search at partitions.
     Returns the matching value.
