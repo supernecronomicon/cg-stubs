@@ -312,7 +312,7 @@ class ASTStubGenerator(mypy.stubgen.ASTStubGenerator):
     def visit_class_def(self, o) -> None:
         # filter _*Tuple classes, they are not used (See to_python_id).
         if (
-            o.name in ("SwigPyIterator", "_AgentDefnMap", "_StringMapMat4")
+            o.name in ("_AgentDefnMap", "_StringMapMat4")
             or tupleTypeRegex.match(o.name)
             or tupleGenTypeRegex.match(o.name)
         ):
