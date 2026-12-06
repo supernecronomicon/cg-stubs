@@ -134,7 +134,9 @@ class LoadedOwnerReconciliationTest(unittest.TestCase):
         self.assertFalse(evidence['full_public_denominator_known'])
         for key in ('resolver_ref', 'test_ref', 'metadata_basis_ref'):
             item = evidence[key]
-            self.assertEqual(hashlib.sha256((root / item['file']).read_bytes()).hexdigest(), item['sha256'])
+            content = ((root / item['file']).read_bytes() if 'file' in item else
+                       subprocess.check_output(['git', 'show', item['source_revision'] + ':houdini/' + item['path']], cwd=root))
+            self.assertEqual(hashlib.sha256(content).hexdigest(), item['sha256'])
 
     def compare(self, rows, names=(), aliases=None, stars=None):
         return reconcile_loaded_owners(
