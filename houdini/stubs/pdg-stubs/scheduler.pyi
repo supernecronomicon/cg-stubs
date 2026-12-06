@@ -214,7 +214,7 @@ class PyScheduler(PythonCallback):
 
         work_item   _pdg.WorkItem
         """
-    def submitAsJob(self, graph_file: str, node_path: str) -> str | tuple[str | None, Any]:
+    def submitAsJob(self, graph_file: str, node_path: str) -> str | tuple[str | None, object]:
         """
         [virtual] Called when the scheduler should cook the entire TOP Network as
         a standalone job.  Returns the status URI for the submitted job.
