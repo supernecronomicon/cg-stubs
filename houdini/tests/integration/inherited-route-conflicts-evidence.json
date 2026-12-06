@@ -1,0 +1,4201 @@
+{
+  "version": "22.0.508",
+  "functions": [],
+  "newly_typed": 0,
+  "existing_signature_improvements": 0,
+  "property_annotation_improvements": 0,
+  "native_usage_delta": 0,
+  "installed_usage_delta": 0,
+  "full_public_denominator_known": false,
+  "comparison_basis_ref": {
+    "file": "tests/integration/loaded-owner-reconciliation-evidence.json",
+    "sha256": "f6eb2e9962c226eee416f99a784957aafbaec24da8edefc8cd09c24cb220482c"
+  },
+  "source_revision": "5c7b2bf4318b06c7f59353d37b21996ff68c1efb",
+  "merger_ref": {
+    "file": "annotation_overlays.py",
+    "sha256": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1"
+  },
+  "normalization": "ast.unparse of arguments, returns and decorators; parameter kinds, default expressions, annotation names and overload/decorator sets preserved. No alias/type equivalence inferred.",
+  "classification_counts": {
+    "deliberate_specialization": 60
+  },
+  "rows": [
+    {
+      "identity": "hou.ChopNode.creator",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.creator",
+      "route_target": "hou.ChopNode.creator",
+      "defining_owner_target": "hou.Node.creator",
+      "defining_owner_identity": "hou.Node.creator",
+      "exposed": {
+        "identity": "hou.ChopNode.creator",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 28517,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3874,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.creator",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 11739,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3819,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ]
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3874; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Node | None. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.ChopNode.parent",
+      "owner": "hou.NetworkMovableItem",
+      "canonical_binding": "hou.ApexNode.parent",
+      "route_target": "hou.ChopNode.parent",
+      "defining_owner_target": "hou.NetworkMovableItem.parent",
+      "defining_owner_identity": "hou.NetworkMovableItem.parent",
+      "exposed": {
+        "identity": "hou.ChopNode.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 28518,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3876,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.NetworkMovableItem.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 10036,
+            "parameters": "self",
+            "returns": "Optional[Node]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3876; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Optional[Node]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.Cop2Node.creator",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.creator",
+      "route_target": "hou.Cop2Node.creator",
+      "defining_owner_target": "hou.Node.creator",
+      "defining_owner_identity": "hou.Node.creator",
+      "exposed": {
+        "identity": "hou.Cop2Node.creator",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 31955,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3868,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.creator",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 11739,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3819,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ]
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3868; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Node | None. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.Cop2Node.parent",
+      "owner": "hou.NetworkMovableItem",
+      "canonical_binding": "hou.ApexNode.parent",
+      "route_target": "hou.Cop2Node.parent",
+      "defining_owner_target": "hou.NetworkMovableItem.parent",
+      "defining_owner_identity": "hou.NetworkMovableItem.parent",
+      "exposed": {
+        "identity": "hou.Cop2Node.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 31956,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3870,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.NetworkMovableItem.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 10036,
+            "parameters": "self",
+            "returns": "Optional[Node]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3870; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Optional[Node]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.CopNode.creator",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.creator",
+      "route_target": "hou.CopNode.creator",
+      "defining_owner_target": "hou.Node.creator",
+      "defining_owner_identity": "hou.Node.creator",
+      "exposed": {
+        "identity": "hou.CopNode.creator",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 31292,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3862,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.creator",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 11739,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3819,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ]
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3862; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Node | None. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.CopNode.parent",
+      "owner": "hou.NetworkMovableItem",
+      "canonical_binding": "hou.ApexNode.parent",
+      "route_target": "hou.CopNode.parent",
+      "defining_owner_target": "hou.NetworkMovableItem.parent",
+      "defining_owner_identity": "hou.NetworkMovableItem.parent",
+      "exposed": {
+        "identity": "hou.CopNode.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 31293,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3864,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.NetworkMovableItem.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 10036,
+            "parameters": "self",
+            "returns": "Optional[Node]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3864; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Optional[Node]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.DopNode.creator",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.creator",
+      "route_target": "hou.DopNode.creator",
+      "defining_owner_target": "hou.Node.creator",
+      "defining_owner_identity": "hou.Node.creator",
+      "exposed": {
+        "identity": "hou.DopNode.creator",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 33658,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3856,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.creator",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 11739,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3819,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ]
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3856; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Node | None. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.DopNode.parent",
+      "owner": "hou.NetworkMovableItem",
+      "canonical_binding": "hou.ApexNode.parent",
+      "route_target": "hou.DopNode.parent",
+      "defining_owner_target": "hou.NetworkMovableItem.parent",
+      "defining_owner_identity": "hou.NetworkMovableItem.parent",
+      "exposed": {
+        "identity": "hou.DopNode.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 33659,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3858,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.NetworkMovableItem.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 10036,
+            "parameters": "self",
+            "returns": "Optional[Node]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3858; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Optional[Node]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.IndirectInput.parent",
+      "owner": "hou.NetworkMovableItem",
+      "canonical_binding": "hou.ApexNode.parent",
+      "route_target": "hou.IndirectInput.parent",
+      "defining_owner_target": "hou.NetworkMovableItem.parent",
+      "defining_owner_identity": "hou.NetworkMovableItem.parent",
+      "exposed": {
+        "identity": "hou.IndirectInput.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 57686,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 4086,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.NetworkMovableItem.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 10036,
+            "parameters": "self",
+            "returns": "Optional[Node]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 4086; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Optional[Node]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.LopNetwork.creator",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.creator",
+      "route_target": "hou.LopNetwork.creator",
+      "defining_owner_target": "hou.Node.creator",
+      "defining_owner_identity": "hou.Node.creator",
+      "exposed": {
+        "identity": "hou.LopNetwork.creator",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 60582,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3842,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.creator",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 11739,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3819,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ]
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3842; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Node | None. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.LopNetwork.parent",
+      "owner": "hou.NetworkMovableItem",
+      "canonical_binding": "hou.ApexNode.parent",
+      "route_target": "hou.LopNetwork.parent",
+      "defining_owner_target": "hou.NetworkMovableItem.parent",
+      "defining_owner_identity": "hou.NetworkMovableItem.parent",
+      "exposed": {
+        "identity": "hou.LopNetwork.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 60583,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3844,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.NetworkMovableItem.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 10036,
+            "parameters": "self",
+            "returns": "Optional[Node]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3844; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Optional[Node]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.LopNode.creator",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.creator",
+      "route_target": "hou.LopNode.creator",
+      "defining_owner_target": "hou.Node.creator",
+      "defining_owner_identity": "hou.Node.creator",
+      "exposed": {
+        "identity": "hou.LopNode.creator",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 61341,
+            "parameters": "self",
+            "returns": "LopNetwork",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3850,
+            "parameters": "self",
+            "returns": "LopNetwork",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.creator",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 11739,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3819,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ]
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3850; the shipped subclass contract matches its parameter and return shapes. It returns LopNetwork while the runtime defining-class declaration returns Node | None. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.LopNode.network",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.network",
+      "route_target": "hou.LopNode.network",
+      "defining_owner_target": "hou.Node.network",
+      "defining_owner_identity": "hou.Node.network",
+      "exposed": {
+        "identity": "hou.LopNode.network",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 61340,
+            "parameters": "self",
+            "returns": "LopNetwork",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 1642,
+            "parameters": "self",
+            "returns": "LopNetwork",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.network",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 11754,
+            "parameters": "self",
+            "returns": "Optional[Node]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 1642; the shipped subclass contract matches its parameter and return shapes. It returns LopNetwork while the runtime defining-class declaration returns Optional[Node]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.LopNode.parent",
+      "owner": "hou.NetworkMovableItem",
+      "canonical_binding": "hou.ApexNode.parent",
+      "route_target": "hou.LopNode.parent",
+      "defining_owner_target": "hou.NetworkMovableItem.parent",
+      "defining_owner_identity": "hou.NetworkMovableItem.parent",
+      "exposed": {
+        "identity": "hou.LopNode.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 61342,
+            "parameters": "self",
+            "returns": "LopNetwork | LopNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3852,
+            "parameters": "self",
+            "returns": "LopNetwork | LopNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.NetworkMovableItem.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 10036,
+            "parameters": "self",
+            "returns": "Optional[Node]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3852; the shipped subclass contract matches its parameter and return shapes. It returns LopNetwork | LopNode while the runtime defining-class declaration returns Optional[Node]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.NetworkBox.parent",
+      "owner": "hou.NetworkMovableItem",
+      "canonical_binding": "hou.ApexNode.parent",
+      "route_target": "hou.NetworkBox.parent",
+      "defining_owner_target": "hou.NetworkMovableItem.parent",
+      "defining_owner_identity": "hou.NetworkMovableItem.parent",
+      "exposed": {
+        "identity": "hou.NetworkBox.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 10463,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 4090,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.NetworkMovableItem.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 10036,
+            "parameters": "self",
+            "returns": "Optional[Node]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 4090; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Optional[Node]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.ObjNode.creator",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.creator",
+      "route_target": "hou.ObjNode.creator",
+      "defining_owner_target": "hou.Node.creator",
+      "defining_owner_identity": "hou.Node.creator",
+      "exposed": {
+        "identity": "hou.ObjNode.creator",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 15321,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3828,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.creator",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 11739,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3819,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ]
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3828; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Node | None. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.ObjNode.parent",
+      "owner": "hou.NetworkMovableItem",
+      "canonical_binding": "hou.ApexNode.parent",
+      "route_target": "hou.ObjNode.parent",
+      "defining_owner_target": "hou.NetworkMovableItem.parent",
+      "defining_owner_identity": "hou.NetworkMovableItem.parent",
+      "exposed": {
+        "identity": "hou.ObjNode.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 15322,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3830,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.NetworkMovableItem.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 10036,
+            "parameters": "self",
+            "returns": "Optional[Node]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3830; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Optional[Node]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.OpNode.allSubChildren",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.allSubChildren",
+      "route_target": "hou.OpNode.allSubChildren",
+      "defining_owner_target": "hou.Node.allSubChildren",
+      "defining_owner_identity": "hou.Node.allSubChildren",
+      "exposed": {
+        "identity": "hou.OpNode.allSubChildren",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 14267,
+            "parameters": "self, top_down: bool=..., recurse_in_locked_nodes: bool=..., sync_delayed_definition: bool=...",
+            "returns": "tuple[OpNode, ...]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 2329,
+            "parameters": "self, top_down: bool=..., recurse_in_locked_nodes: bool=..., sync_delayed_definition: bool=...",
+            "returns": "tuple[OpNode, ...]",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.allSubChildren",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 11496,
+            "parameters": "self, top_down: bool=True, recurse_in_locked_nodes: bool=True, sync_delayed_definition: bool=False",
+            "returns": "Tuple[Node, ...]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 2329; the shipped subclass contract matches its parameter and return shapes. It returns tuple[OpNode, ...] while the runtime defining-class declaration returns Tuple[Node, ...]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.OpNode.children",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.children",
+      "route_target": "hou.OpNode.children",
+      "defining_owner_target": "hou.Node.children",
+      "defining_owner_identity": "hou.Node.children",
+      "exposed": {
+        "identity": "hou.OpNode.children",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 14291,
+            "parameters": "self",
+            "returns": "Tuple[OpNode, ...]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 2405,
+            "parameters": "self",
+            "returns": "Tuple[OpNode, ...]",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.children",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 11464,
+            "parameters": "self",
+            "returns": "Tuple[Node, ...]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 2405; the shipped subclass contract matches its parameter and return shapes. It returns Tuple[OpNode, ...] while the runtime defining-class declaration returns Tuple[Node, ...]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.OpNode.collapseIntoSubnet",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.collapseIntoSubnet",
+      "route_target": "hou.OpNode.collapseIntoSubnet",
+      "defining_owner_target": "hou.Node.collapseIntoSubnet",
+      "defining_owner_identity": "hou.Node.collapseIntoSubnet",
+      "exposed": {
+        "identity": "hou.OpNode.collapseIntoSubnet",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 14269,
+            "parameters": "self, child_items: Sequence[NetworkMovableItem], subnet_name: str | None=..., subnet_type: str | None=...",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 2333,
+            "parameters": "self, child_items: Sequence[NetworkMovableItem], subnet_name: str | None=..., subnet_type: str | None=...",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.collapseIntoSubnet",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 11987,
+            "parameters": "self, child_items: Sequence[NetworkMovableItem], subnet_name: Optional[str]=None, subnet_type: Optional[str]=None",
+            "returns": "Node",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 896,
+            "parameters": "self, child_items: Sequence[NetworkMovableItem], subnet_name: Optional[str]=..., subnet_type: Optional[str]=...",
+            "returns": "Node",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ]
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 2333; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Node. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.OpNode.createNode",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.createNode",
+      "route_target": "hou.OpNode.createNode",
+      "defining_owner_target": "hou.Node.createNode",
+      "defining_owner_identity": "hou.Node.createNode",
+      "exposed": {
+        "identity": "hou.OpNode.createNode",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 14294,
+            "parameters": "self, node_type_name: str, node_name: str | None=None, run_init_scripts: bool=True, load_contents: bool=True, exact_type_name: bool=False, force_valid_node_name: bool=False",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 2411,
+            "parameters": "self, node_type_name: str, node_name: str | None=None, run_init_scripts: bool=True, load_contents: bool=True, exact_type_name: bool=False, force_valid_node_name: bool=False",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.createNode",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 11002,
+            "parameters": "self, node_type_name: str, node_name: Optional[str]=None, run_init_scripts: bool=True, load_contents: bool=True, exact_type_name: bool=False, force_valid_node_name: bool=False",
+            "returns": "Node",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 874,
+            "parameters": "self, node_type_name: str, node_name: Optional[str]=..., run_init_scripts: bool=..., load_contents: bool=..., exact_type_name: bool=..., force_valid_node_name: bool=...",
+            "returns": "Node",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ]
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 2411; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Node. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.OpNode.creator",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.creator",
+      "route_target": "hou.OpNode.creator",
+      "defining_owner_target": "hou.Node.creator",
+      "defining_owner_identity": "hou.Node.creator",
+      "exposed": {
+        "identity": "hou.OpNode.creator",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 14321,
+            "parameters": "self",
+            "returns": "OpNode | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3823,
+            "parameters": "self",
+            "returns": "OpNode | None",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.creator",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 11739,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3819,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ]
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3823; the shipped subclass contract matches its parameter and return shapes. It returns OpNode | None while the runtime defining-class declaration returns Node | None. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.OpNode.glob",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.glob",
+      "route_target": "hou.OpNode.glob",
+      "defining_owner_target": "hou.Node.glob",
+      "defining_owner_identity": "hou.Node.glob",
+      "exposed": {
+        "identity": "hou.OpNode.glob",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 14265,
+            "parameters": "self, pattern: str, ignore_case: bool=...",
+            "returns": "tuple[OpNode, ...]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 2325,
+            "parameters": "self, pattern: str, ignore_case: bool=...",
+            "returns": "tuple[OpNode, ...]",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.glob",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 10912,
+            "parameters": "self, pattern: str, ignore_case: bool=False",
+            "returns": "Tuple[Node, ...]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 2325; the shipped subclass contract matches its parameter and return shapes. It returns tuple[OpNode, ...] while the runtime defining-class declaration returns Tuple[Node, ...]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.OpNode.inputAncestors",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.inputAncestors",
+      "route_target": "hou.OpNode.inputAncestors",
+      "defining_owner_target": "hou.Node.inputAncestors",
+      "defining_owner_identity": "hou.Node.inputAncestors",
+      "exposed": {
+        "identity": "hou.OpNode.inputAncestors",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 14270,
+            "parameters": "self, include_ref_inputs: bool=..., follow_subnets: bool=..., only_used_inputs: bool=...",
+            "returns": "tuple[OpNode, ...]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 2335,
+            "parameters": "self, include_ref_inputs: bool=..., follow_subnets: bool=..., only_used_inputs: bool=...",
+            "returns": "tuple[OpNode, ...]",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.inputAncestors",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 11328,
+            "parameters": "self, include_ref_inputs: bool=True, follow_subnets: bool=False, only_used_inputs: bool=False",
+            "returns": "Tuple[Node, ...]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 2335; the shipped subclass contract matches its parameter and return shapes. It returns tuple[OpNode, ...] while the runtime defining-class declaration returns Tuple[Node, ...]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.OpNode.inputConnections",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.inputConnections",
+      "route_target": "hou.OpNode.inputConnections",
+      "defining_owner_target": "hou.Node.inputConnections",
+      "defining_owner_identity": "hou.Node.inputConnections",
+      "exposed": {
+        "identity": "hou.OpNode.inputConnections",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 14297,
+            "parameters": "self",
+            "returns": "Tuple[OpNodeConnection, ...]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 2417,
+            "parameters": "self",
+            "returns": "Tuple[OpNodeConnection, ...]",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.inputConnections",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 11287,
+            "parameters": "self",
+            "returns": "Tuple[NodeConnection, ...]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 2417; the shipped subclass contract matches its parameter and return shapes. It returns Tuple[OpNodeConnection, ...] while the runtime defining-class declaration returns Tuple[NodeConnection, ...]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.OpNode.network",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.network",
+      "route_target": "hou.OpNode.network",
+      "defining_owner_target": "hou.Node.network",
+      "defining_owner_identity": "hou.Node.network",
+      "exposed": {
+        "identity": "hou.OpNode.network",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 14264,
+            "parameters": "self",
+            "returns": "OpNode | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 2323,
+            "parameters": "self",
+            "returns": "OpNode | None",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.network",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 11754,
+            "parameters": "self",
+            "returns": "Optional[Node]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 2323; the shipped subclass contract matches its parameter and return shapes. It returns OpNode | None while the runtime defining-class declaration returns Optional[Node]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.OpNode.node",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.node",
+      "route_target": "hou.OpNode.node",
+      "defining_owner_target": "hou.Node.node",
+      "defining_owner_identity": "hou.Node.node",
+      "exposed": {
+        "identity": "hou.OpNode.node",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 14302,
+            "parameters": "self, node_path: str",
+            "returns": "OpNode | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 2427,
+            "parameters": "self, node_path: str",
+            "returns": "OpNode | None",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.node",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 10846,
+            "parameters": "self, node_path: str",
+            "returns": "Optional[Node]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 2427; the shipped subclass contract matches its parameter and return shapes. It returns OpNode | None while the runtime defining-class declaration returns Optional[Node]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.OpNode.outputConnections",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.outputConnections",
+      "route_target": "hou.OpNode.outputConnections",
+      "defining_owner_target": "hou.Node.outputConnections",
+      "defining_owner_identity": "hou.Node.outputConnections",
+      "exposed": {
+        "identity": "hou.OpNode.outputConnections",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 14303,
+            "parameters": "self",
+            "returns": "Tuple[OpNodeConnection, ...]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 2429,
+            "parameters": "self",
+            "returns": "Tuple[OpNodeConnection, ...]",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.outputConnections",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 11395,
+            "parameters": "self",
+            "returns": "Tuple[NodeConnection, ...]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 2429; the shipped subclass contract matches its parameter and return shapes. It returns Tuple[OpNodeConnection, ...] while the runtime defining-class declaration returns Tuple[NodeConnection, ...]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.OpNode.parent",
+      "owner": "hou.NetworkMovableItem",
+      "canonical_binding": "hou.ApexNode.parent",
+      "route_target": "hou.OpNode.parent",
+      "defining_owner_target": "hou.NetworkMovableItem.parent",
+      "defining_owner_identity": "hou.NetworkMovableItem.parent",
+      "exposed": {
+        "identity": "hou.OpNode.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 14263,
+            "parameters": "self",
+            "returns": "OpNode | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 2321,
+            "parameters": "self",
+            "returns": "OpNode | None",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.NetworkMovableItem.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 10036,
+            "parameters": "self",
+            "returns": "Optional[Node]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 2321; the shipped subclass contract matches its parameter and return shapes. It returns OpNode | None while the runtime defining-class declaration returns Optional[Node]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.OpNode.recursiveGlob",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.recursiveGlob",
+      "route_target": "hou.OpNode.recursiveGlob",
+      "defining_owner_target": "hou.Node.recursiveGlob",
+      "defining_owner_identity": "hou.Node.recursiveGlob",
+      "exposed": {
+        "identity": "hou.OpNode.recursiveGlob",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 14266,
+            "parameters": "self, pattern: str, filter: EnumValue[nodeTypeFilter]=..., include_subnets: bool=..., ignore_case: bool=...",
+            "returns": "tuple[OpNode, ...]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 2327,
+            "parameters": "self, pattern: str, filter: EnumValue[nodeTypeFilter]=..., include_subnets: bool=..., ignore_case: bool=...",
+            "returns": "tuple[OpNode, ...]",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.recursiveGlob",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 10958,
+            "parameters": "self, pattern: str, filter: EnumValue[nodeTypeFilter]=..., include_subnets: bool=..., ignore_case: bool=...",
+            "returns": "Tuple[Node, ...]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 873,
+            "parameters": "self, pattern: str, filter: EnumValue[nodeTypeFilter]=..., include_subnets: bool=..., ignore_case: bool=...",
+            "returns": "Tuple[Node, ...]",
+            "decorators": [
+              "replace"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 2327; the shipped subclass contract matches its parameter and return shapes. It returns tuple[OpNode, ...] while the runtime defining-class declaration returns Tuple[Node, ...]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.OpNode.selectedChildren",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.selectedChildren",
+      "route_target": "hou.OpNode.selectedChildren",
+      "defining_owner_target": "hou.Node.selectedChildren",
+      "defining_owner_identity": "hou.Node.selectedChildren",
+      "exposed": {
+        "identity": "hou.OpNode.selectedChildren",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 14268,
+            "parameters": "self, include_hidden: bool=..., include_hidden_support_nodes: bool=...",
+            "returns": "tuple[OpNode, ...]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 2331,
+            "parameters": "self, include_hidden: bool=..., include_hidden_support_nodes: bool=...",
+            "returns": "tuple[OpNode, ...]",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.selectedChildren",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 11559,
+            "parameters": "self, include_hidden: bool=False, include_hidden_support_nodes: bool=False",
+            "returns": "Tuple[Node, ...]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 2331; the shipped subclass contract matches its parameter and return shapes. It returns tuple[OpNode, ...] while the runtime defining-class declaration returns Tuple[Node, ...]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.OpNode.subnetOutputs",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.subnetOutputs",
+      "route_target": "hou.OpNode.subnetOutputs",
+      "defining_owner_target": "hou.Node.subnetOutputs",
+      "defining_owner_identity": "hou.Node.subnetOutputs",
+      "exposed": {
+        "identity": "hou.OpNode.subnetOutputs",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 14318,
+            "parameters": "self",
+            "returns": "Tuple[OpNode, ...]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 2459,
+            "parameters": "self",
+            "returns": "Tuple[OpNode, ...]",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.subnetOutputs",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 12046,
+            "parameters": "self",
+            "returns": "Tuple[Node, ...]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 2459; the shipped subclass contract matches its parameter and return shapes. It returns Tuple[OpNode, ...] while the runtime defining-class declaration returns Tuple[Node, ...]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.OpNode.type",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.type",
+      "route_target": "hou.OpNode.type",
+      "defining_owner_target": "hou.Node.type",
+      "defining_owner_identity": "hou.Node.type",
+      "exposed": {
+        "identity": "hou.OpNode.type",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 14319,
+            "parameters": "self",
+            "returns": "OpNodeType",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 2461,
+            "parameters": "self",
+            "returns": "OpNodeType",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.type",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 10737,
+            "parameters": "self",
+            "returns": "NodeType",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 869,
+            "parameters": "self",
+            "returns": "NodeType",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ]
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 2461; the shipped subclass contract matches its parameter and return shapes. It returns OpNodeType while the runtime defining-class declaration returns NodeType. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.OpNodeConnection.inputNode",
+      "owner": "hou.NodeConnection",
+      "canonical_binding": "hou.ApexNodeConnection.inputNode",
+      "route_target": "hou.OpNodeConnection.inputNode",
+      "defining_owner_target": "hou.NodeConnection.inputNode",
+      "defining_owner_identity": "hou.NodeConnection.inputNode",
+      "exposed": {
+        "identity": "hou.OpNodeConnection.inputNode",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 68358,
+            "parameters": "self",
+            "returns": "OpNode | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 978,
+            "parameters": "self",
+            "returns": "OpNode | None",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.NodeConnection.inputNode",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 68164,
+            "parameters": "self",
+            "returns": "Optional[Node]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 978; the shipped subclass contract matches its parameter and return shapes. It returns OpNode | None while the runtime defining-class declaration returns Optional[Node]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.OpNodeConnection.outputNode",
+      "owner": "hou.NodeConnection",
+      "canonical_binding": "hou.ApexNodeConnection.outputNode",
+      "route_target": "hou.OpNodeConnection.outputNode",
+      "defining_owner_target": "hou.NodeConnection.outputNode",
+      "defining_owner_identity": "hou.NodeConnection.outputNode",
+      "exposed": {
+        "identity": "hou.OpNodeConnection.outputNode",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 68359,
+            "parameters": "self",
+            "returns": "OpNode | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 980,
+            "parameters": "self",
+            "returns": "OpNode | None",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.NodeConnection.outputNode",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 68131,
+            "parameters": "self",
+            "returns": "Optional[Node]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 980; the shipped subclass contract matches its parameter and return shapes. It returns OpNode | None while the runtime defining-class declaration returns Optional[Node]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.OpNodeType.category",
+      "owner": "hou.NodeType",
+      "canonical_binding": "hou.ApexNodeType.category",
+      "route_target": "hou.OpNodeType.category",
+      "defining_owner_target": "hou.NodeType.category",
+      "defining_owner_identity": "hou.NodeType.category",
+      "exposed": {
+        "identity": "hou.OpNodeType.category",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 17275,
+            "parameters": "self",
+            "returns": "OpNodeTypeCategory",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3587,
+            "parameters": "self",
+            "returns": "OpNodeTypeCategory",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.NodeType.category",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 16527,
+            "parameters": "self",
+            "returns": "NodeTypeCategory",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3587; the shipped subclass contract matches its parameter and return shapes. It returns OpNodeTypeCategory while the runtime defining-class declaration returns NodeTypeCategory. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.OpNodeTypeCategory.nodeType",
+      "owner": "hou.NodeTypeCategory",
+      "canonical_binding": "hou.ApexNodeTypeCategory.nodeType",
+      "route_target": "hou.OpNodeTypeCategory.nodeType",
+      "defining_owner_target": "hou.NodeTypeCategory.nodeType",
+      "defining_owner_identity": "hou.NodeTypeCategory.nodeType",
+      "exposed": {
+        "identity": "hou.OpNodeTypeCategory.nodeType",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 17589,
+            "parameters": "self, type_name: str",
+            "returns": "Optional[OpNodeType]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 1256,
+            "parameters": "self, type_name: str",
+            "returns": "Optional[OpNodeType]",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.NodeTypeCategory.nodeType",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 17388,
+            "parameters": "self, type_name: str",
+            "returns": "Optional[NodeType]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 1256; the shipped subclass contract matches its parameter and return shapes. It returns Optional[OpNodeType] while the runtime defining-class declaration returns Optional[NodeType]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.OpNodeTypeCategory.nodeTypes",
+      "owner": "hou.NodeTypeCategory",
+      "canonical_binding": "hou.ApexNodeTypeCategory.nodeTypes",
+      "route_target": "hou.OpNodeTypeCategory.nodeTypes",
+      "defining_owner_target": "hou.NodeTypeCategory.nodeTypes",
+      "defining_owner_identity": "hou.NodeTypeCategory.nodeTypes",
+      "exposed": {
+        "identity": "hou.OpNodeTypeCategory.nodeTypes",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 17588,
+            "parameters": "self",
+            "returns": "dict[str, OpNodeType]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 1254,
+            "parameters": "self",
+            "returns": "dict[str, OpNodeType]",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.NodeTypeCategory.nodeTypes",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 17357,
+            "parameters": "self",
+            "returns": "dict[str, NodeType]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 1254; the shipped subclass contract matches its parameter and return shapes. It returns dict[str, OpNodeType] while the runtime defining-class declaration returns dict[str, NodeType]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.OpStickyNote.parent",
+      "owner": "hou.NetworkMovableItem",
+      "canonical_binding": "hou.ApexNode.parent",
+      "route_target": "hou.OpStickyNote.parent",
+      "defining_owner_target": "hou.NetworkMovableItem.parent",
+      "defining_owner_identity": "hou.NetworkMovableItem.parent",
+      "exposed": {
+        "identity": "hou.OpStickyNote.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 10697,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 4094,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.NetworkMovableItem.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 10036,
+            "parameters": "self",
+            "returns": "Optional[Node]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 4094; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Optional[Node]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.RopNode.creator",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.creator",
+      "route_target": "hou.RopNode.creator",
+      "defining_owner_target": "hou.Node.creator",
+      "defining_owner_identity": "hou.Node.creator",
+      "exposed": {
+        "identity": "hou.RopNode.creator",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 77742,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3880,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.creator",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 11739,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3819,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ]
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3880; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Node | None. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.RopNode.parent",
+      "owner": "hou.NetworkMovableItem",
+      "canonical_binding": "hou.ApexNode.parent",
+      "route_target": "hou.RopNode.parent",
+      "defining_owner_target": "hou.NetworkMovableItem.parent",
+      "defining_owner_identity": "hou.NetworkMovableItem.parent",
+      "exposed": {
+        "identity": "hou.RopNode.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 77743,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3882,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.NetworkMovableItem.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 10036,
+            "parameters": "self",
+            "returns": "Optional[Node]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3882; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Optional[Node]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.SceneViewer.pwd",
+      "owner": "hou.PathBasedPaneTab",
+      "canonical_binding": "hou.AssetBrowser.pwd",
+      "route_target": "hou.SceneViewer.pwd",
+      "defining_owner_target": "hou.PathBasedPaneTab.pwd",
+      "defining_owner_identity": "hou.PathBasedPaneTab.pwd",
+      "exposed": {
+        "identity": "hou.SceneViewer.pwd",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 80885,
+            "parameters": "self",
+            "returns": "OpNode | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 2483,
+            "parameters": "self",
+            "returns": "OpNode | None",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.PathBasedPaneTab.pwd",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 19464,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 4100,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ]
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 2483; the shipped subclass contract matches its parameter and return shapes. It returns OpNode | None while the runtime defining-class declaration returns Node | None. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.ShopNode.creator",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.creator",
+      "route_target": "hou.ShopNode.creator",
+      "defining_owner_target": "hou.Node.creator",
+      "defining_owner_identity": "hou.Node.creator",
+      "exposed": {
+        "identity": "hou.ShopNode.creator",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 82168,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3886,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.creator",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 11739,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3819,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ]
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3886; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Node | None. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.ShopNode.parent",
+      "owner": "hou.NetworkMovableItem",
+      "canonical_binding": "hou.ApexNode.parent",
+      "route_target": "hou.ShopNode.parent",
+      "defining_owner_target": "hou.NetworkMovableItem.parent",
+      "defining_owner_identity": "hou.NetworkMovableItem.parent",
+      "exposed": {
+        "identity": "hou.ShopNode.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 82169,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3888,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.NetworkMovableItem.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 10036,
+            "parameters": "self",
+            "returns": "Optional[Node]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3888; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Optional[Node]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.SopNode.creator",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.creator",
+      "route_target": "hou.SopNode.creator",
+      "defining_owner_target": "hou.Node.creator",
+      "defining_owner_identity": "hou.Node.creator",
+      "exposed": {
+        "identity": "hou.SopNode.creator",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 82795,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3834,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.creator",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 11739,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3819,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ]
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3834; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Node | None. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.SopNode.inputAncestors",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.inputAncestors",
+      "route_target": "hou.SopNode.inputAncestors",
+      "defining_owner_target": "hou.Node.inputAncestors",
+      "defining_owner_identity": "hou.Node.inputAncestors",
+      "exposed": {
+        "identity": "hou.SopNode.inputAncestors",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 82791,
+            "parameters": "self, include_ref_inputs: bool=..., follow_subnets: bool=..., only_used_inputs: bool=...",
+            "returns": "tuple[SopNode, ...]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3009,
+            "parameters": "self, include_ref_inputs: bool=..., follow_subnets: bool=..., only_used_inputs: bool=...",
+            "returns": "tuple[SopNode, ...]",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.inputAncestors",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 11328,
+            "parameters": "self, include_ref_inputs: bool=True, follow_subnets: bool=False, only_used_inputs: bool=False",
+            "returns": "Tuple[Node, ...]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3009; the shipped subclass contract matches its parameter and return shapes. It returns tuple[SopNode, ...] while the runtime defining-class declaration returns Tuple[Node, ...]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.SopNode.parent",
+      "owner": "hou.NetworkMovableItem",
+      "canonical_binding": "hou.ApexNode.parent",
+      "route_target": "hou.SopNode.parent",
+      "defining_owner_target": "hou.NetworkMovableItem.parent",
+      "defining_owner_identity": "hou.NetworkMovableItem.parent",
+      "exposed": {
+        "identity": "hou.SopNode.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 82796,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3836,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.NetworkMovableItem.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 10036,
+            "parameters": "self",
+            "returns": "Optional[Node]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3836; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Optional[Node]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.SopNode.type",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.type",
+      "route_target": "hou.SopNode.type",
+      "defining_owner_target": "hou.Node.type",
+      "defining_owner_identity": "hou.Node.type",
+      "exposed": {
+        "identity": "hou.SopNode.type",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 82797,
+            "parameters": "self",
+            "returns": "SopNodeType",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3838,
+            "parameters": "self",
+            "returns": "SopNodeType",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.type",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 10737,
+            "parameters": "self",
+            "returns": "NodeType",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 869,
+            "parameters": "self",
+            "returns": "NodeType",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ]
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3838; the shipped subclass contract matches its parameter and return shapes. It returns SopNodeType while the runtime defining-class declaration returns NodeType. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.TopNode.creator",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.creator",
+      "route_target": "hou.TopNode.creator",
+      "defining_owner_target": "hou.Node.creator",
+      "defining_owner_identity": "hou.Node.creator",
+      "exposed": {
+        "identity": "hou.TopNode.creator",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 86027,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3896,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.creator",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 11739,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3819,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ]
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3896; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Node | None. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.TopNode.parent",
+      "owner": "hou.NetworkMovableItem",
+      "canonical_binding": "hou.ApexNode.parent",
+      "route_target": "hou.TopNode.parent",
+      "defining_owner_target": "hou.NetworkMovableItem.parent",
+      "defining_owner_identity": "hou.NetworkMovableItem.parent",
+      "exposed": {
+        "identity": "hou.TopNode.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 86028,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3898,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.NetworkMovableItem.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 10036,
+            "parameters": "self",
+            "returns": "Optional[Node]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3898; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Optional[Node]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.VopNetNode.creator",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.creator",
+      "route_target": "hou.VopNetNode.creator",
+      "defining_owner_target": "hou.Node.creator",
+      "defining_owner_identity": "hou.Node.creator",
+      "exposed": {
+        "identity": "hou.VopNetNode.creator",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 97654,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3902,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.creator",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 11739,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3819,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ]
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3902; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Node | None. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.VopNetNode.parent",
+      "owner": "hou.NetworkMovableItem",
+      "canonical_binding": "hou.ApexNode.parent",
+      "route_target": "hou.VopNetNode.parent",
+      "defining_owner_target": "hou.NetworkMovableItem.parent",
+      "defining_owner_identity": "hou.NetworkMovableItem.parent",
+      "exposed": {
+        "identity": "hou.VopNetNode.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 97655,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3904,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.NetworkMovableItem.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 10036,
+            "parameters": "self",
+            "returns": "Optional[Node]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3904; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Optional[Node]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.VopNode.children",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.children",
+      "route_target": "hou.VopNode.children",
+      "defining_owner_target": "hou.Node.children",
+      "defining_owner_identity": "hou.Node.children",
+      "exposed": {
+        "identity": "hou.VopNode.children",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 98219,
+            "parameters": "self",
+            "returns": "tuple[VopNode, ...]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3917,
+            "parameters": "self",
+            "returns": "tuple[VopNode, ...]",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.children",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 11464,
+            "parameters": "self",
+            "returns": "Tuple[Node, ...]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3917; the shipped subclass contract matches its parameter and return shapes. It returns tuple[VopNode, ...] while the runtime defining-class declaration returns Tuple[Node, ...]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.VopNode.createNode",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.createNode",
+      "route_target": "hou.VopNode.createNode",
+      "defining_owner_target": "hou.Node.createNode",
+      "defining_owner_identity": "hou.Node.createNode",
+      "exposed": {
+        "identity": "hou.VopNode.createNode",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 98220,
+            "parameters": "self, node_type_name: str, node_name: str | None=..., run_init_scripts: bool=..., load_contents: bool=..., exact_type_name: bool=..., force_valid_node_name: bool=...",
+            "returns": "VopNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3919,
+            "parameters": "self, node_type_name: str, node_name: str | None=..., run_init_scripts: bool=..., load_contents: bool=..., exact_type_name: bool=..., force_valid_node_name: bool=...",
+            "returns": "VopNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.createNode",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 11002,
+            "parameters": "self, node_type_name: str, node_name: Optional[str]=None, run_init_scripts: bool=True, load_contents: bool=True, exact_type_name: bool=False, force_valid_node_name: bool=False",
+            "returns": "Node",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 874,
+            "parameters": "self, node_type_name: str, node_name: Optional[str]=..., run_init_scripts: bool=..., load_contents: bool=..., exact_type_name: bool=..., force_valid_node_name: bool=...",
+            "returns": "Node",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ]
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3919; the shipped subclass contract matches its parameter and return shapes. It returns VopNode while the runtime defining-class declaration returns Node. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.VopNode.creator",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.creator",
+      "route_target": "hou.VopNode.creator",
+      "defining_owner_target": "hou.Node.creator",
+      "defining_owner_identity": "hou.Node.creator",
+      "exposed": {
+        "identity": "hou.VopNode.creator",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 98216,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3911,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.creator",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 11739,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3819,
+            "parameters": "self",
+            "returns": "Node | None",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ]
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3911; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Node | None. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.VopNode.parent",
+      "owner": "hou.NetworkMovableItem",
+      "canonical_binding": "hou.ApexNode.parent",
+      "route_target": "hou.VopNode.parent",
+      "defining_owner_target": "hou.NetworkMovableItem.parent",
+      "defining_owner_identity": "hou.NetworkMovableItem.parent",
+      "exposed": {
+        "identity": "hou.VopNode.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 98217,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3913,
+            "parameters": "self",
+            "returns": "OpNode",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.NetworkMovableItem.parent",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 10036,
+            "parameters": "self",
+            "returns": "Optional[Node]",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": []
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3913; the shipped subclass contract matches its parameter and return shapes. It returns OpNode while the runtime defining-class declaration returns Optional[Node]. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "hou.VopNode.type",
+      "owner": "hou.Node",
+      "canonical_binding": "hou.ApexNode.type",
+      "route_target": "hou.VopNode.type",
+      "defining_owner_target": "hou.Node.type",
+      "defining_owner_identity": "hou.Node.type",
+      "exposed": {
+        "identity": "hou.VopNode.type",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 98218,
+            "parameters": "self",
+            "returns": "VopNodeType",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 3915,
+            "parameters": "self",
+            "returns": "VopNodeType",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "hou.Node.type",
+        "declaration_ref": {
+          "file": "stubs/hou-stubs/__init__.pyi",
+          "sha256": "cd6cb51f096d7280781944c8c67b38fe2ce9472e6614921c375dfe6ddbaebdbf"
+        },
+        "contracts": [
+          {
+            "line": 10737,
+            "parameters": "self",
+            "returns": "NodeType",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/hou.pyi",
+        "overlay_ref": {
+          "file": "annotations/hou.pyi",
+          "sha256": "3775b6f82421470c3563b11c56ae79d2d677206f124dfaf4c161edbb42e62d73"
+        },
+        "overlay_declarations": [
+          {
+            "line": 869,
+            "parameters": "self",
+            "returns": "NodeType",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ]
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 3915; the shipped subclass contract matches its parameter and return shapes. It returns VopNodeType while the runtime defining-class declaration returns NodeType. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "pdg.PyScheduler.__getitem__",
+      "owner": "pdg.callback.PythonCallback",
+      "canonical_binding": "pdg.PyDependency.__getitem__",
+      "route_target": "pdg.scheduler.PyScheduler.__getitem__",
+      "defining_owner_target": "pdg.callback.PythonCallback.__getitem__",
+      "defining_owner_identity": "pdg.callback.PythonCallback.__getitem__",
+      "exposed": {
+        "identity": "pdg.scheduler.PyScheduler.__getitem__",
+        "declaration_ref": {
+          "file": "stubs/pdg-stubs/scheduler.pyi",
+          "sha256": "7b20782f5839b62b3d1308b7a7d42c46c655ed84c532c2eb8df14ca243890969"
+        },
+        "contracts": [
+          {
+            "line": 310,
+            "parameters": "self, key: str",
+            "returns": "_pdg.Port",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/pdg/scheduler.pyi",
+        "overlay_ref": {
+          "file": "annotations/pdg/scheduler.pyi",
+          "sha256": "3fc33c2fcdda580d7589c66c1a9bdb0681d55a201cd958de8b98e33003fd3434"
+        },
+        "overlay_declarations": [
+          {
+            "line": 18,
+            "parameters": "self, key: str",
+            "returns": "_pdg.Port",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "pdg.callback.PythonCallback.__getitem__",
+        "declaration_ref": {
+          "file": "stubs/pdg-stubs/callback.pyi",
+          "sha256": "761b37c4beb972113345053af502c7f824b01d7e997a6fbcdea0903029e85cc6"
+        },
+        "contracts": [
+          {
+            "line": 20,
+            "parameters": "self, key: str",
+            "returns": "_pdg.Port | _pdg._Attribute",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/pdg/callback.pyi",
+        "overlay_ref": {
+          "file": "annotations/pdg/callback.pyi",
+          "sha256": "82a47cd6405e595f4cda450f91463f7521b65ed12c38607260d6773863dc22c5"
+        },
+        "overlay_declarations": [
+          {
+            "line": 13,
+            "parameters": "self, key: str",
+            "returns": "_pdg.Port | _pdg._Attribute",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ]
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 18; the shipped subclass contract matches its parameter and return shapes. It returns _pdg.Port while the runtime defining-class declaration returns _pdg.Port | _pdg._Attribute. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "pdg.PyWorkItem.__getitem__",
+      "owner": "pdg.callback.PythonCallback",
+      "canonical_binding": "pdg.PyDependency.__getitem__",
+      "route_target": "pdg.workitem.PyWorkItem.__getitem__",
+      "defining_owner_target": "pdg.callback.PythonCallback.__getitem__",
+      "defining_owner_identity": "pdg.callback.PythonCallback.__getitem__",
+      "exposed": {
+        "identity": "pdg.workitem.PyWorkItem.__getitem__",
+        "declaration_ref": {
+          "file": "stubs/pdg-stubs/workitem.pyi",
+          "sha256": "74bac2507aa59611f55636dc8d8283a0c9849554c7e7343a38c5c7d7950e70a1"
+        },
+        "contracts": [
+          {
+            "line": 53,
+            "parameters": "self, key: str",
+            "returns": "_pdg._Attribute",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/pdg/workitem.pyi",
+        "overlay_ref": {
+          "file": "annotations/pdg/workitem.pyi",
+          "sha256": "bfd24b12a74229dd8fa8ed43f3909f967c2a9836107264921232884b3f56d186"
+        },
+        "overlay_declarations": [
+          {
+            "line": 9,
+            "parameters": "self, key: str",
+            "returns": "_pdg._Attribute",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "pdg.callback.PythonCallback.__getitem__",
+        "declaration_ref": {
+          "file": "stubs/pdg-stubs/callback.pyi",
+          "sha256": "761b37c4beb972113345053af502c7f824b01d7e997a6fbcdea0903029e85cc6"
+        },
+        "contracts": [
+          {
+            "line": 20,
+            "parameters": "self, key: str",
+            "returns": "_pdg.Port | _pdg._Attribute",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/pdg/callback.pyi",
+        "overlay_ref": {
+          "file": "annotations/pdg/callback.pyi",
+          "sha256": "82a47cd6405e595f4cda450f91463f7521b65ed12c38607260d6773863dc22c5"
+        },
+        "overlay_declarations": [
+          {
+            "line": 13,
+            "parameters": "self, key: str",
+            "returns": "_pdg.Port | _pdg._Attribute",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ]
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 9; the shipped subclass contract matches its parameter and return shapes. It returns _pdg._Attribute while the runtime defining-class declaration returns _pdg.Port | _pdg._Attribute. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    },
+    {
+      "identity": "pdg.mapper.PyNode.__getitem__",
+      "owner": "pdg.callback.PythonCallback",
+      "canonical_binding": "pdg.PyDependency.__getitem__",
+      "route_target": "pdg.node.PyNode.__getitem__",
+      "defining_owner_target": "pdg.callback.PythonCallback.__getitem__",
+      "defining_owner_identity": "pdg.callback.PythonCallback.__getitem__",
+      "exposed": {
+        "identity": "pdg.node.PyNode.__getitem__",
+        "declaration_ref": {
+          "file": "stubs/pdg-stubs/node.pyi",
+          "sha256": "a8aa1cd8af6684392193055af98923a416cfb1d2c4d477a838fa54013ca2af5e"
+        },
+        "contracts": [
+          {
+            "line": 18,
+            "parameters": "self, key: str",
+            "returns": "_pdg.Port",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/pdg/node.pyi",
+        "overlay_ref": {
+          "file": "annotations/pdg/node.pyi",
+          "sha256": "7562391cb19f36756ca816f6af5e2831120129d473fa957990a4c4aa5eb6d10e"
+        },
+        "overlay_declarations": [
+          {
+            "line": 11,
+            "parameters": "self, key: str",
+            "returns": "_pdg.Port",
+            "decorators": [
+              "type_check_only"
+            ],
+            "asynchronous": false
+          }
+        ]
+      },
+      "defining": {
+        "identity": "pdg.callback.PythonCallback.__getitem__",
+        "declaration_ref": {
+          "file": "stubs/pdg-stubs/callback.pyi",
+          "sha256": "761b37c4beb972113345053af502c7f824b01d7e997a6fbcdea0903029e85cc6"
+        },
+        "contracts": [
+          {
+            "line": 20,
+            "parameters": "self, key: str",
+            "returns": "_pdg.Port | _pdg._Attribute",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ],
+        "correction_owner": "annotations/pdg/callback.pyi",
+        "overlay_ref": {
+          "file": "annotations/pdg/callback.pyi",
+          "sha256": "82a47cd6405e595f4cda450f91463f7521b65ed12c38607260d6773863dc22c5"
+        },
+        "overlay_declarations": [
+          {
+            "line": 13,
+            "parameters": "self, key: str",
+            "returns": "_pdg.Port | _pdg._Attribute",
+            "decorators": [],
+            "asynchronous": false
+          }
+        ]
+      },
+      "classification": "deliberate_specialization",
+      "rationale": "The existing canonical overlay explicitly declares this subclass route with @type_check_only at line 11; the shipped subclass contract matches its parameter and return shapes. It returns _pdg.Port while the runtime defining-class declaration returns _pdg.Port | _pdg._Attribute. The existing merger deliberately adds the subclass declaration without changing runtime inheritance. This establishes source intent, not native correctness or installed call behavior.",
+      "intent_evidence": "Explicit existing type_check_only subclass declaration; identical overlay/shipped contract shape.",
+      "runtime_signature_correctness": "not revalidated"
+    }
+  ],
+  "completed_ratios": {
+    "conflicting_targets_reviewed": "60/60",
+    "explicit_overlay_specializations": "60/60",
+    "unresolved_dispositions": "0/60"
+  },
+  "limits": [
+    "All 60 rows are deliberate existing source specializations, not 60 demonstrated defects. Explicit type_check_only directives and matching shipped contracts establish authoring intent only; runtime input/return behavior is not revalidated.",
+    "Complete indexed function declaration sets and all matching overlay declarations were inspected; every selected set contains one declaration. AST normalization preserves exact parameter kinds/default expressions, annotation spellings, async flags and decorator names; no optionality/container/alias equivalence is inferred.",
+    "Both runtime defining-owner and exposed subclass targets remain recorded. The earlier comparison remains frozen with its 60 conflicts; this disposition adds no automatic resolver aliases, declaration edits, canonical-owner count changes or progress credit.",
+    "This is static source/stub review only: no SDK import, Hython, target invocation, installed caller or wheel installation. Existing native/installed proofs are reused unchanged, not replaced by source checks.",
+    "Full public hou+pdg discovery and unique denominator remain unknown. Missing defining-provider metadata on 16,260 exposures and absent original names for 454 module functions are the next discovery gap; class aliases are not re-expanded and unloaded/lazy/UI surfaces remain outside the frozen cohort.",
+    "Historical map remains 657 native-linked / 696 installed-linked rows, 166 cumulative newly typed owners and 499 unresolved identities across 9,744 historical rows; four new-target owners remain separately accounted. UI, Tractor, usable iterator runtime 0/18 and shell callback prerequisites remain open."
+  ],
+  "next_action": "Review a bounded collector metadata change to record defining providers through fixed CPython type metadata and original function names through fixed function descriptors; retain all exposures/binding groups and review adversarial fixtures before one resource-gated child."
+}
