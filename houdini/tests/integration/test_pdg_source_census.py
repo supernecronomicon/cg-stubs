@@ -3,7 +3,7 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from pdg_source_census import CensusLimit, census, module_name, source_bindings
+from pdg_source_census import CensusLimit, census, class_route_inventory, module_name, source_bindings
 
 
 class PdgSourceCensusTest(unittest.TestCase):
@@ -58,6 +58,43 @@ Dynamic = factory()
         self.assertEqual(by_name['pdg.types.feature.*']['kind'], 'star_import')
         self.assertEqual(by_name['pdg.types.feature.Alias']['kind'], 'assignment_alias')
         self.assertEqual(by_name['pdg.types.feature.Dynamic']['kind'], 'dynamic_or_value_assignment')
+
+    def test_class_routes_require_same_owner_and_retain_unclassified_origins(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            folder = root / '_pdg-stubs'
+            folder.mkdir()
+            (folder / '__init__.pyi').write_text(
+                'class A:\n class Nested: ...\nclass B: ...\nif condition:\n class Conditional: ...\n')
+            bindings = source_bindings(
+                'from _pdg import A as Good, A as Wrong, A as Missing\n'
+                'from pdgjob import Unresolved\nfrom _pdg import A as ViaStar, A as Ambiguous, A as Cycle, Conditional\n'
+                'from _pdg.A import Nested\n', 'pdg.sample')
+            for row in bindings:
+                row['logical_path'] = 'pdg/sample.py'
+            aliases = {'pdg.sample.Good': '_pdg.A', 'pdg.sample.Wrong': '_pdg.B',
+                       'pdg.fallback.ViaStar': '_pdg.A', 'pdg.fallback.Ambiguous': '_pdg.A',
+                       'pdg.second.Ambiguous': '_pdg.B',
+                       'pdg.sample.Cycle': 'pdg.cyclic.Cycle',
+                       'pdg.cyclic.Cycle': 'pdg.sample.Cycle',
+                       'pdg.sample.Conditional': '_pdg.Conditional',
+                       'pdg.sample.Nested': '_pdg.A.Nested'}
+            result = class_route_inventory(root, bindings, aliases,
+                                           {'pdg.sample': ['pdg.fallback', 'pdg.second']}, {})
+            self.assertEqual(result['indexed_classes'], 4)
+            rows = {row['identity']: row for row in result['imported_class_routes']}
+            self.assertEqual(rows['pdg.sample.Good']['status'], 'matches_origin')
+            self.assertEqual(rows['pdg.sample.Wrong']['status'], 'different_class')
+            self.assertEqual(rows['pdg.sample.Missing']['status'], 'unresolved_route')
+            self.assertEqual(rows['pdg.sample.ViaStar']['status'], 'matches_origin')
+            self.assertEqual(rows['pdg.sample.Ambiguous']['status'], 'unresolved_route')
+            self.assertEqual(rows['pdg.sample.Cycle']['status'], 'unresolved_route')
+            self.assertEqual(rows['pdg.sample.Nested']['status'], 'matches_origin')
+            self.assertTrue(rows['pdg.sample.Conditional']['origin_declaration']['locations'][0]['conditional_containers'])
+            self.assertEqual(result['unclassified_import_origins'][0]['origin'], 'pdgjob.Unresolved')
+            self.assertFalse(result['unclassified_import_origins'][0]['origin_root_selected'])
+            with self.assertRaises(CensusLimit):
+                class_route_inventory(root, bindings, aliases, {}, {}, max_file_bytes=1)
 
     def test_existing_extra_root_precedence_and_shipped_annotation_status(self):
         with tempfile.TemporaryDirectory() as temporary:
