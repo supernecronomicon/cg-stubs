@@ -1,3 +1,4 @@
+from pdgutils import mqGetError as mqGetError
 import _pdg
 import subprocess
 import threading

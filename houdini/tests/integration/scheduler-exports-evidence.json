@@ -1,0 +1,3598 @@
+{
+  "version": "22.0.508",
+  "functions": [
+    "pdg.utils.mq.mqCreateMessage",
+    "pdg.utils.mq.mqGetError"
+  ],
+  "public_routes": [
+    "pdg.types.houdini.hqueue.mqGetError",
+    "pdg.types.schedulers.local.mqGetError",
+    "pdg.types.schedulers.tbdeadline.mqGetError",
+    "pdg.types.schedulers.tbdeadline.mqCreateMessage"
+  ],
+  "newly_typed": 0,
+  "existing_signature_improvements": 0,
+  "property_annotation_improvements": 0,
+  "native_usage_delta": 0,
+  "installed_usage_delta": 0,
+  "source_refs": [
+    {
+      "file": "annotate/compare_public_versions.py",
+      "sha256": "bcb9c816a3e69705a88f08c36e636259f6d2753b9af2d8f5a7202f1bceed6264"
+    },
+    {
+      "file": "annotations/pdg/types/houdini/hqueue.pyi",
+      "sha256": "a14eff9b19484d11e0445e198b233b7d2dce02bf779fb5f2bd3511cea3be3e20"
+    },
+    {
+      "file": "annotations/pdg/types/schedulers/local.pyi",
+      "sha256": "6de06eb1bd2b32c0f3df8daa8989e9e9aeef78bb68e995326ce5cca3f0930b7b"
+    },
+    {
+      "file": "annotations/pdg/types/schedulers/tbdeadline.pyi",
+      "sha256": "558c123f86fad6811b902721598dccd169cb5460a2d35e3426004120f346a269"
+    },
+    {
+      "file": "stubs/pdg-stubs/types/houdini/hqueue.pyi",
+      "sha256": "2fcf379c11f421c91546d285dc5af6a74c97d13a0d5941d76fe563c33accab0e"
+    },
+    {
+      "file": "stubs/pdg-stubs/types/schedulers/local.pyi",
+      "sha256": "45d1884e987828d2ce6fb93f3fada0a2bf9ffbf691f23156a69ab066accd5852"
+    },
+    {
+      "file": "stubs/pdg-stubs/types/schedulers/tbdeadline.pyi",
+      "sha256": "129e58d970ca540904d7a60798ef73cd7c43c8bc11caf5168739eb8439547753"
+    },
+    {
+      "file": "tests/integration/check_installed.py",
+      "sha256": "c18ca1bdd3b9933a79b25ba44bfbe9696e65bb599fcbbc475b4d962c05047a88"
+    },
+    {
+      "file": "tests/integration/scheduler_exports_positive.py",
+      "sha256": "f0491405849f1e2e744e204ff5a5e5f1895218ad528e898b7c9cd473203920b7"
+    },
+    {
+      "file": "tests/integration/scheduler_exports_negative.py",
+      "sha256": "9d0c388bdb1bdfb48a2b733378d1335a0d370c3ac67ebe51b22312358f865731"
+    }
+  ],
+  "binding_metadata_ref": {
+    "file": "tests/integration/static-loaded-surface-evidence.json",
+    "sha256": "8a71af4683ff22fbaf5cd72dc50657e807c1c3bce965d0bce770fa25f9c4322d"
+  },
+  "source_generation": {
+    "passed": true,
+    "generated_same_name_exports": {
+      "pdg/types/houdini/hqueue.py": [
+        [
+          "pdgutils",
+          "mqGetError",
+          "mqGetError"
+        ]
+      ],
+      "pdg/types/schedulers/local.py": [
+        [
+          "pdgutils",
+          "mqGetError",
+          "mqGetError"
+        ]
+      ],
+      "pdg/types/schedulers/tbdeadline.py": [
+        [
+          "pdgutils",
+          "mqCreateMessage",
+          "mqCreateMessage"
+        ],
+        [
+          "pdgutils",
+          "mqGetError",
+          "mqGetError"
+        ]
+      ]
+    },
+    "introduced_source_consumer_diagnostics": {
+      "pdg/types/houdini/hqueue.py": [],
+      "pdg/types/schedulers/local.py": [],
+      "pdg/types/schedulers/tbdeadline.py": []
+    },
+    "remaining_source_consumer_counts": {
+      "pdg/types/houdini/hqueue.py": 316,
+      "pdg/types/schedulers/local.py": 112,
+      "pdg/types/schedulers/tbdeadline.py": 169
+    },
+    "limits": [
+      "Focused actual SDK overlay/stub generation and source consumer comparison only; not installed validation or runtimebehavior.",
+      "Fourpublicaliases,twoexistingcanonicalfunctions;zero newtyping/signature credit."
+    ]
+  },
+  "baseline_installed": {
+    "returncode": 1,
+    "stdout": "scheduler_exports_positive.py:8:5: error: Expression is of type \"Any\", not \"str\"  [assert-type]\nscheduler_exports_positive.py:8:17: error: Module has no attribute \"mqGetError\"  [attr-defined]\nscheduler_exports_positive.py:9:5: error: Expression is of type \"Any\", not \"str\"  [assert-type]\nscheduler_exports_positive.py:9:17: error: Module has no attribute \"mqGetError\"  [attr-defined]\nscheduler_exports_positive.py:10:5: error: Expression is of type \"Any\", not \"str\"  [assert-type]\nscheduler_exports_positive.py:10:17: error: Module has no attribute \"mqGetError\"  [attr-defined]\nscheduler_exports_positive.py:11:5: error: Expression is of type \"Any\", not \"PDGNMessage\"  [assert-type]\nscheduler_exports_positive.py:11:17: error: Module has no attribute \"mqCreateMessage\"  [attr-defined]\nFound 8 errors in 1 file (checked 1 source file)\n",
+    "stderr": "",
+    "missing_exports": 4,
+    "wheel_sha256": "e2b2040f4b2dc58469c527f8be1f1ff06a94d3057989f404542e65cc03f5e395",
+    "fixture_sha256": "f0491405849f1e2e744e204ff5a5e5f1895218ad528e898b7c9cd473203920b7",
+    "scope": "Actual unchanged installed candidate;fourpublicroutes missing,canonicalsignatures alreadytyped;zero API calls/newtyping"
+  },
+  "source_static": {
+    "passed": true,
+    "scope": "Source shadows only,notinstalled validation",
+    "diagnostics": {
+      "positive.py": [],
+      "negative.py": [
+        [
+          8,
+          45,
+          "assignment"
+        ],
+        [
+          10,
+          5,
+          "union-attr"
+        ],
+        [
+          12,
+          29,
+          "assignment"
+        ],
+        [
+          13,
+          33,
+          "arg-type"
+        ],
+        [
+          14,
+          24,
+          "arg-type"
+        ],
+        [
+          14,
+          29,
+          "arg-type"
+        ],
+        [
+          18,
+          15,
+          "arg-type"
+        ],
+        [
+          19,
+          29,
+          "list-item"
+        ],
+        [
+          20,
+          31,
+          "arg-type"
+        ]
+      ],
+      "scalar_positive.py": [],
+      "scalar_negative.py": [
+        [
+          6,
+          54,
+          "arg-type"
+        ],
+        [
+          7,
+          46,
+          "arg-type"
+        ]
+      ],
+      "scheduler_positive.py": [],
+      "scheduler_negative.py": [
+        [
+          8,
+          27,
+          "override"
+        ],
+        [
+          13,
+          41,
+          "override"
+        ],
+        [
+          18,
+          27,
+          "arg-type"
+        ],
+        [
+          19,
+          35,
+          "list-item"
+        ]
+      ],
+      "cached_positive.py": [],
+      "cached_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "pdg_scalar_positive.py": [],
+      "pdg_scalar_negative.py": [
+        [
+          5,
+          22,
+          "arg-type"
+        ],
+        [
+          6,
+          33,
+          "arg-type"
+        ]
+      ],
+      "work_item_positive.py": [],
+      "work_item_negative.py": [
+        [
+          5,
+          52,
+          "arg-type"
+        ]
+      ],
+      "scheduler_static_positive.py": [],
+      "scheduler_static_negative.py": [
+        [
+          8,
+          27,
+          "override"
+        ],
+        [
+          13,
+          41,
+          "override"
+        ],
+        [
+          18,
+          27,
+          "arg-type"
+        ],
+        [
+          19,
+          34,
+          "list-item"
+        ]
+      ],
+      "geometry_tuple_positive.py": [],
+      "geometry_tuple_negative.py": [
+        [
+          5,
+          54,
+          "arg-type"
+        ],
+        [
+          6,
+          46,
+          "arg-type"
+        ]
+      ],
+      "chop_roundtrip_positive.py": [],
+      "chop_roundtrip_negative.py": [
+        [
+          5,
+          28,
+          "arg-type"
+        ],
+        [
+          6,
+          31,
+          "arg-type"
+        ]
+      ],
+      "pdg_object_positive.py": [],
+      "pdg_object_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ],
+        [
+          7,
+          5,
+          "attr-defined"
+        ],
+        [
+          8,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "expression_globals_positive.py": [],
+      "expression_globals_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "data_search_positive.py": [],
+      "data_search_negative.py": [
+        [
+          6,
+          5,
+          "attr-defined"
+        ],
+        [
+          7,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "evaluation_results_positive.py": [],
+      "evaluation_results_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          8,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "iterable_elements_positive.py": [],
+      "iterable_elements_negative.py": [
+        [
+          7,
+          13,
+          "attr-defined"
+        ]
+      ],
+      "loaded_object_positive.py": [],
+      "loaded_object_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "expression_kwargs_positive.py": [],
+      "expression_kwargs_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          8,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "expression_attrib_positive.py": [],
+      "expression_attrib_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "active_expression_attrib_positive.py": [],
+      "active_expression_attrib_negative.py": [
+        [
+          6,
+          44,
+          "arg-type"
+        ]
+      ],
+      "query_object_positive.py": [],
+      "query_object_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "object_property_positive.py": [],
+      "object_property_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "evaluation_dictionary_positive.py": [],
+      "evaluation_dictionary_negative.py": [
+        [
+          6,
+          35,
+          "arg-type"
+        ],
+        [
+          7,
+          35,
+          "arg-type"
+        ]
+      ],
+      "tick_timer_positive.py": [],
+      "tick_timer_negative.py": [
+        [
+          5,
+          5,
+          "call-overload"
+        ],
+        [
+          6,
+          5,
+          "call-overload"
+        ]
+      ],
+      "sql_tag_positive.py": [],
+      "sql_tag_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "callback_lookup_positive.py": [],
+      "callback_lookup_negative.py": [
+        [
+          6,
+          5,
+          "attr-defined"
+        ],
+        [
+          7,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "hda_module_positive.py": [],
+      "hda_module_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "shared_server_positive.py": [],
+      "shared_server_negative.py": [
+        [
+          6,
+          44,
+          "arg-type"
+        ],
+        [
+          7,
+          44,
+          "arg-type"
+        ]
+      ],
+      "shared_metadata_read_positive.py": [],
+      "shared_metadata_read_negative.py": [
+        [
+          7,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "viewer_module_values_positive.py": [],
+      "viewer_module_values_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ],
+        [
+          7,
+          5,
+          "attr-defined"
+        ],
+        [
+          8,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "context_metadata_positive.py": [],
+      "context_metadata_negative.py": [
+        [
+          7,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "point_positions_positive.py": [],
+      "point_positions_negative.py": [
+        [
+          5,
+          23,
+          "arg-type"
+        ],
+        [
+          6,
+          28,
+          "list-item"
+        ]
+      ],
+      "bounding_box_positive.py": [],
+      "bounding_box_negative.py": [
+        [
+          5,
+          15,
+          "arg-type"
+        ],
+        [
+          6,
+          18,
+          "arg-type"
+        ],
+        [
+          7,
+          26,
+          "arg-type"
+        ]
+      ],
+      "box_format_positive.py": [],
+      "box_format_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "vector_coordinates_positive.py": [],
+      "vector_coordinates_negative.py": [
+        [
+          5,
+          14,
+          "operator"
+        ],
+        [
+          6,
+          17,
+          "assignment"
+        ]
+      ],
+      "wrapped_evaluation_positive.py": [],
+      "wrapped_evaluation_negative.py": [
+        [
+          6,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "hda_state_registration_positive.py": [],
+      "hda_state_registration_negative.py": [
+        [
+          5,
+          35,
+          "arg-type"
+        ]
+      ],
+      "scheduler_job_id_positive.py": [],
+      "scheduler_job_id_negative.py": [
+        [
+          8,
+          9,
+          "attr-defined"
+        ],
+        [
+          11,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "transport_extra_values_positive.py": [],
+      "transport_extra_values_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "graph_job_identity_positive.py": [],
+      "graph_job_identity_negative.py": [
+        [
+          8,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "main_thread_forwarding_positive.py": [],
+      "main_thread_forwarding_negative.py": [
+        [
+          9,
+          5,
+          "call-overload"
+        ],
+        [
+          10,
+          5,
+          "call-arg"
+        ],
+        [
+          13,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "graph_construction_positive.py": [],
+      "graph_construction_negative.py": [
+        [
+          5,
+          22,
+          "assignment"
+        ],
+        [
+          6,
+          36,
+          "assignment"
+        ]
+      ],
+      "graph_dependency_positive.py": [],
+      "graph_dependency_negative.py": [
+        [
+          5,
+          27,
+          "arg-type"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ],
+        [
+          7,
+          29,
+          "assignment"
+        ]
+      ],
+      "work_item_forwarding_positive.py": [],
+      "work_item_forwarding_negative.py": [
+        [
+          5,
+          30,
+          "arg-type"
+        ]
+      ],
+      "subprocess_descriptors_positive.py": [],
+      "subprocess_descriptors_negative.py": [
+        [
+          6,
+          77,
+          "arg-type"
+        ],
+        [
+          7,
+          11,
+          "call-arg"
+        ]
+      ],
+      "generic_contract_positive.py": [],
+      "generic_contract_negative.py": [
+        [
+          5,
+          15,
+          "var-annotated"
+        ]
+      ],
+      "network_context_positive.py": [],
+      "network_context_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          46,
+          "arg-type"
+        ]
+      ],
+      "qt_context_positive.py": [],
+      "qt_context_negative.py": [
+        [
+          5,
+          25,
+          "arg-type"
+        ],
+        [
+          6,
+          32,
+          "arg-type"
+        ],
+        [
+          7,
+          64,
+          "attr-defined"
+        ]
+      ],
+      "tractor_result_positive.py": [],
+      "tractor_result_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "pdg_exports_positive.py": [],
+      "pdg_exports_negative.py": [
+        [
+          6,
+          19,
+          "arg-type"
+        ],
+        [
+          7,
+          24,
+          "arg-type"
+        ],
+        [
+          8,
+          26,
+          "arg-type"
+        ]
+      ],
+      "iterator_positive.py": [],
+      "iterator_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          19,
+          "arg-type"
+        ],
+        [
+          7,
+          23,
+          "arg-type"
+        ],
+        [
+          8,
+          20,
+          "arg-type"
+        ],
+        [
+          9,
+          5,
+          "attr-defined"
+        ],
+        [
+          10,
+          5,
+          "call-arg"
+        ]
+      ],
+      "pdg_enums_positive.py": [],
+      "pdg_enums_negative.py": [
+        [
+          4,
+          23,
+          "arg-type"
+        ],
+        [
+          5,
+          22,
+          "arg-type"
+        ],
+        [
+          6,
+          32,
+          "assignment"
+        ]
+      ],
+      "enum_state_positive.py": [],
+      "enum_state_negative.py": [
+        [
+          6,
+          1,
+          "call-arg"
+        ],
+        [
+          7,
+          1,
+          "call-arg"
+        ],
+        [
+          8,
+          1,
+          "attr-defined"
+        ],
+        [
+          9,
+          1,
+          "attr-defined"
+        ]
+      ],
+      "geometry_state_positive.py": [],
+      "geometry_state_negative.py": [
+        [
+          3,
+          33,
+          "arg-type"
+        ],
+        [
+          4,
+          28,
+          "arg-type"
+        ],
+        [
+          5,
+          28,
+          "arg-type"
+        ],
+        [
+          6,
+          28,
+          "arg-type"
+        ],
+        [
+          7,
+          28,
+          "arg-type"
+        ],
+        [
+          8,
+          28,
+          "arg-type"
+        ],
+        [
+          9,
+          28,
+          "arg-type"
+        ],
+        [
+          10,
+          1,
+          "attr-defined"
+        ],
+        [
+          11,
+          1,
+          "attr-defined"
+        ]
+      ],
+      "pdg_enum_state_positive.py": [],
+      "pdg_enum_state_negative.py": [
+        [
+          3,
+          1,
+          "call-arg"
+        ],
+        [
+          4,
+          1,
+          "attr-defined"
+        ],
+        [
+          5,
+          1,
+          "call-arg"
+        ],
+        [
+          6,
+          1,
+          "attr-defined"
+        ],
+        [
+          7,
+          1,
+          "call-arg"
+        ],
+        [
+          8,
+          1,
+          "attr-defined"
+        ],
+        [
+          9,
+          1,
+          "call-arg"
+        ],
+        [
+          10,
+          1,
+          "attr-defined"
+        ],
+        [
+          11,
+          1,
+          "call-arg"
+        ],
+        [
+          12,
+          1,
+          "attr-defined"
+        ],
+        [
+          13,
+          1,
+          "call-arg"
+        ],
+        [
+          14,
+          1,
+          "attr-defined"
+        ],
+        [
+          15,
+          1,
+          "call-arg"
+        ],
+        [
+          16,
+          1,
+          "attr-defined"
+        ],
+        [
+          17,
+          1,
+          "call-arg"
+        ],
+        [
+          18,
+          1,
+          "attr-defined"
+        ],
+        [
+          19,
+          1,
+          "call-arg"
+        ],
+        [
+          20,
+          1,
+          "attr-defined"
+        ],
+        [
+          21,
+          1,
+          "call-arg"
+        ],
+        [
+          22,
+          1,
+          "attr-defined"
+        ],
+        [
+          23,
+          1,
+          "call-arg"
+        ],
+        [
+          24,
+          1,
+          "attr-defined"
+        ],
+        [
+          25,
+          1,
+          "call-arg"
+        ],
+        [
+          26,
+          1,
+          "attr-defined"
+        ],
+        [
+          27,
+          1,
+          "call-arg"
+        ],
+        [
+          28,
+          1,
+          "attr-defined"
+        ],
+        [
+          29,
+          1,
+          "call-arg"
+        ],
+        [
+          30,
+          1,
+          "attr-defined"
+        ],
+        [
+          31,
+          1,
+          "call-arg"
+        ],
+        [
+          32,
+          1,
+          "attr-defined"
+        ],
+        [
+          33,
+          1,
+          "call-arg"
+        ],
+        [
+          34,
+          1,
+          "attr-defined"
+        ],
+        [
+          35,
+          1,
+          "call-arg"
+        ],
+        [
+          36,
+          1,
+          "attr-defined"
+        ],
+        [
+          37,
+          1,
+          "call-arg"
+        ],
+        [
+          38,
+          1,
+          "attr-defined"
+        ],
+        [
+          39,
+          1,
+          "call-arg"
+        ],
+        [
+          40,
+          1,
+          "attr-defined"
+        ],
+        [
+          41,
+          1,
+          "call-arg"
+        ],
+        [
+          42,
+          1,
+          "attr-defined"
+        ],
+        [
+          43,
+          1,
+          "call-arg"
+        ],
+        [
+          44,
+          1,
+          "attr-defined"
+        ],
+        [
+          45,
+          1,
+          "call-arg"
+        ],
+        [
+          46,
+          1,
+          "attr-defined"
+        ],
+        [
+          47,
+          1,
+          "call-arg"
+        ],
+        [
+          48,
+          1,
+          "attr-defined"
+        ],
+        [
+          49,
+          1,
+          "call-arg"
+        ],
+        [
+          50,
+          1,
+          "attr-defined"
+        ],
+        [
+          51,
+          1,
+          "call-arg"
+        ],
+        [
+          52,
+          1,
+          "attr-defined"
+        ],
+        [
+          53,
+          1,
+          "call-arg"
+        ],
+        [
+          54,
+          1,
+          "attr-defined"
+        ],
+        [
+          55,
+          1,
+          "call-arg"
+        ],
+        [
+          56,
+          1,
+          "attr-defined"
+        ],
+        [
+          57,
+          1,
+          "call-arg"
+        ],
+        [
+          58,
+          1,
+          "attr-defined"
+        ],
+        [
+          59,
+          1,
+          "call-arg"
+        ],
+        [
+          60,
+          1,
+          "attr-defined"
+        ],
+        [
+          61,
+          1,
+          "call-arg"
+        ],
+        [
+          62,
+          1,
+          "attr-defined"
+        ],
+        [
+          63,
+          1,
+          "call-arg"
+        ],
+        [
+          64,
+          1,
+          "attr-defined"
+        ],
+        [
+          65,
+          1,
+          "call-arg"
+        ],
+        [
+          66,
+          1,
+          "attr-defined"
+        ],
+        [
+          67,
+          1,
+          "call-arg"
+        ],
+        [
+          68,
+          1,
+          "attr-defined"
+        ],
+        [
+          69,
+          1,
+          "call-arg"
+        ],
+        [
+          70,
+          1,
+          "attr-defined"
+        ],
+        [
+          71,
+          1,
+          "call-arg"
+        ],
+        [
+          72,
+          1,
+          "attr-defined"
+        ],
+        [
+          73,
+          1,
+          "call-arg"
+        ],
+        [
+          74,
+          1,
+          "attr-defined"
+        ],
+        [
+          75,
+          1,
+          "call-arg"
+        ],
+        [
+          76,
+          1,
+          "attr-defined"
+        ],
+        [
+          77,
+          1,
+          "call-arg"
+        ],
+        [
+          78,
+          1,
+          "attr-defined"
+        ],
+        [
+          79,
+          1,
+          "call-arg"
+        ],
+        [
+          80,
+          1,
+          "attr-defined"
+        ],
+        [
+          81,
+          1,
+          "call-arg"
+        ],
+        [
+          82,
+          1,
+          "attr-defined"
+        ],
+        [
+          83,
+          1,
+          "call-arg"
+        ],
+        [
+          84,
+          1,
+          "attr-defined"
+        ],
+        [
+          85,
+          1,
+          "call-arg"
+        ],
+        [
+          86,
+          1,
+          "attr-defined"
+        ],
+        [
+          87,
+          1,
+          "call-arg"
+        ],
+        [
+          88,
+          1,
+          "attr-defined"
+        ],
+        [
+          89,
+          1,
+          "call-arg"
+        ],
+        [
+          90,
+          1,
+          "attr-defined"
+        ],
+        [
+          91,
+          1,
+          "call-arg"
+        ],
+        [
+          92,
+          1,
+          "attr-defined"
+        ],
+        [
+          93,
+          1,
+          "call-arg"
+        ],
+        [
+          94,
+          1,
+          "attr-defined"
+        ],
+        [
+          95,
+          1,
+          "call-arg"
+        ],
+        [
+          96,
+          1,
+          "attr-defined"
+        ],
+        [
+          97,
+          1,
+          "call-arg"
+        ],
+        [
+          98,
+          1,
+          "attr-defined"
+        ],
+        [
+          99,
+          1,
+          "call-arg"
+        ],
+        [
+          100,
+          1,
+          "attr-defined"
+        ],
+        [
+          101,
+          1,
+          "call-arg"
+        ],
+        [
+          102,
+          1,
+          "attr-defined"
+        ],
+        [
+          103,
+          1,
+          "call-arg"
+        ],
+        [
+          104,
+          1,
+          "attr-defined"
+        ],
+        [
+          105,
+          1,
+          "call-arg"
+        ],
+        [
+          106,
+          1,
+          "attr-defined"
+        ],
+        [
+          107,
+          1,
+          "call-arg"
+        ],
+        [
+          108,
+          1,
+          "attr-defined"
+        ],
+        [
+          109,
+          1,
+          "call-arg"
+        ],
+        [
+          110,
+          1,
+          "attr-defined"
+        ],
+        [
+          111,
+          1,
+          "call-arg"
+        ],
+        [
+          112,
+          1,
+          "attr-defined"
+        ],
+        [
+          113,
+          1,
+          "call-arg"
+        ],
+        [
+          114,
+          1,
+          "attr-defined"
+        ],
+        [
+          115,
+          1,
+          "call-arg"
+        ],
+        [
+          116,
+          1,
+          "attr-defined"
+        ],
+        [
+          117,
+          1,
+          "call-arg"
+        ],
+        [
+          118,
+          1,
+          "attr-defined"
+        ],
+        [
+          119,
+          1,
+          "call-arg"
+        ],
+        [
+          120,
+          1,
+          "attr-defined"
+        ],
+        [
+          121,
+          1,
+          "call-arg"
+        ],
+        [
+          122,
+          1,
+          "attr-defined"
+        ],
+        [
+          123,
+          1,
+          "call-arg"
+        ],
+        [
+          124,
+          1,
+          "attr-defined"
+        ],
+        [
+          125,
+          1,
+          "call-arg"
+        ],
+        [
+          126,
+          1,
+          "attr-defined"
+        ],
+        [
+          127,
+          1,
+          "call-arg"
+        ],
+        [
+          128,
+          1,
+          "attr-defined"
+        ]
+      ],
+      "web_enum_state_positive.py": [],
+      "web_enum_state_negative.py": [
+        [
+          3,
+          1,
+          "call-arg"
+        ],
+        [
+          4,
+          1,
+          "attr-defined"
+        ],
+        [
+          5,
+          1,
+          "call-arg"
+        ],
+        [
+          6,
+          1,
+          "attr-defined"
+        ],
+        [
+          7,
+          1,
+          "call-arg"
+        ],
+        [
+          8,
+          1,
+          "attr-defined"
+        ]
+      ],
+      "socket_state_positive.py": [],
+      "socket_state_negative.py": [
+        [
+          4,
+          5,
+          "call-arg"
+        ],
+        [
+          7,
+          5,
+          "call-arg"
+        ]
+      ],
+      "record_getters_positive.py": [],
+      "record_getters_negative.py": [
+        [
+          4,
+          5,
+          "call-arg"
+        ],
+        [
+          7,
+          5,
+          "call-arg"
+        ],
+        [
+          10,
+          5,
+          "call-arg"
+        ],
+        [
+          13,
+          5,
+          "call-arg"
+        ],
+        [
+          16,
+          5,
+          "call-arg"
+        ],
+        [
+          19,
+          5,
+          "call-arg"
+        ],
+        [
+          22,
+          5,
+          "call-arg"
+        ],
+        [
+          25,
+          5,
+          "call-arg"
+        ],
+        [
+          28,
+          5,
+          "call-arg"
+        ],
+        [
+          31,
+          5,
+          "call-arg"
+        ],
+        [
+          34,
+          5,
+          "call-arg"
+        ],
+        [
+          37,
+          5,
+          "call-arg"
+        ],
+        [
+          40,
+          5,
+          "call-arg"
+        ],
+        [
+          43,
+          5,
+          "call-arg"
+        ],
+        [
+          46,
+          5,
+          "call-arg"
+        ],
+        [
+          49,
+          5,
+          "call-arg"
+        ],
+        [
+          52,
+          5,
+          "call-arg"
+        ],
+        [
+          55,
+          5,
+          "call-arg"
+        ],
+        [
+          58,
+          5,
+          "call-arg"
+        ],
+        [
+          61,
+          5,
+          "call-arg"
+        ],
+        [
+          64,
+          5,
+          "call-arg"
+        ],
+        [
+          67,
+          5,
+          "call-arg"
+        ],
+        [
+          70,
+          5,
+          "call-arg"
+        ],
+        [
+          73,
+          5,
+          "call-arg"
+        ],
+        [
+          76,
+          5,
+          "call-arg"
+        ],
+        [
+          79,
+          5,
+          "call-arg"
+        ],
+        [
+          82,
+          5,
+          "call-arg"
+        ],
+        [
+          85,
+          5,
+          "call-arg"
+        ],
+        [
+          88,
+          5,
+          "call-arg"
+        ],
+        [
+          91,
+          5,
+          "call-arg"
+        ]
+      ],
+      "scheduler_exports_positive.py": [],
+      "scheduler_exports_negative.py": [
+        [
+          5,
+          19,
+          "arg-type"
+        ],
+        [
+          6,
+          18,
+          "arg-type"
+        ],
+        [
+          7,
+          21,
+          "arg-type"
+        ],
+        [
+          8,
+          26,
+          "arg-type"
+        ]
+      ]
+    },
+    "expected_diagnostics": {
+      "positive.py": [],
+      "negative.py": [
+        [
+          8,
+          45,
+          "assignment"
+        ],
+        [
+          10,
+          5,
+          "union-attr"
+        ],
+        [
+          12,
+          29,
+          "assignment"
+        ],
+        [
+          13,
+          33,
+          "arg-type"
+        ],
+        [
+          14,
+          24,
+          "arg-type"
+        ],
+        [
+          14,
+          29,
+          "arg-type"
+        ],
+        [
+          18,
+          15,
+          "arg-type"
+        ],
+        [
+          19,
+          29,
+          "list-item"
+        ],
+        [
+          20,
+          31,
+          "arg-type"
+        ]
+      ],
+      "scalar_positive.py": [],
+      "scalar_negative.py": [
+        [
+          6,
+          54,
+          "arg-type"
+        ],
+        [
+          7,
+          46,
+          "arg-type"
+        ]
+      ],
+      "scheduler_positive.py": [],
+      "scheduler_negative.py": [
+        [
+          8,
+          27,
+          "override"
+        ],
+        [
+          13,
+          41,
+          "override"
+        ],
+        [
+          18,
+          27,
+          "arg-type"
+        ],
+        [
+          19,
+          35,
+          "list-item"
+        ]
+      ],
+      "cached_positive.py": [],
+      "cached_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "pdg_scalar_positive.py": [],
+      "pdg_scalar_negative.py": [
+        [
+          5,
+          22,
+          "arg-type"
+        ],
+        [
+          6,
+          33,
+          "arg-type"
+        ]
+      ],
+      "work_item_positive.py": [],
+      "work_item_negative.py": [
+        [
+          5,
+          52,
+          "arg-type"
+        ]
+      ],
+      "scheduler_static_positive.py": [],
+      "scheduler_static_negative.py": [
+        [
+          8,
+          27,
+          "override"
+        ],
+        [
+          13,
+          41,
+          "override"
+        ],
+        [
+          18,
+          27,
+          "arg-type"
+        ],
+        [
+          19,
+          34,
+          "list-item"
+        ]
+      ],
+      "geometry_tuple_positive.py": [],
+      "geometry_tuple_negative.py": [
+        [
+          5,
+          54,
+          "arg-type"
+        ],
+        [
+          6,
+          46,
+          "arg-type"
+        ]
+      ],
+      "chop_roundtrip_positive.py": [],
+      "chop_roundtrip_negative.py": [
+        [
+          5,
+          28,
+          "arg-type"
+        ],
+        [
+          6,
+          31,
+          "arg-type"
+        ]
+      ],
+      "pdg_object_positive.py": [],
+      "pdg_object_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ],
+        [
+          7,
+          5,
+          "attr-defined"
+        ],
+        [
+          8,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "expression_globals_positive.py": [],
+      "expression_globals_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "data_search_positive.py": [],
+      "data_search_negative.py": [
+        [
+          6,
+          5,
+          "attr-defined"
+        ],
+        [
+          7,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "evaluation_results_positive.py": [],
+      "evaluation_results_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          8,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "iterable_elements_positive.py": [],
+      "iterable_elements_negative.py": [
+        [
+          7,
+          13,
+          "attr-defined"
+        ]
+      ],
+      "loaded_object_positive.py": [],
+      "loaded_object_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "expression_kwargs_positive.py": [],
+      "expression_kwargs_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          8,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "expression_attrib_positive.py": [],
+      "expression_attrib_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "active_expression_attrib_positive.py": [],
+      "active_expression_attrib_negative.py": [
+        [
+          6,
+          44,
+          "arg-type"
+        ]
+      ],
+      "query_object_positive.py": [],
+      "query_object_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "object_property_positive.py": [],
+      "object_property_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "evaluation_dictionary_positive.py": [],
+      "evaluation_dictionary_negative.py": [
+        [
+          6,
+          35,
+          "arg-type"
+        ],
+        [
+          7,
+          35,
+          "arg-type"
+        ]
+      ],
+      "tick_timer_positive.py": [],
+      "tick_timer_negative.py": [
+        [
+          5,
+          5,
+          "call-overload"
+        ],
+        [
+          6,
+          5,
+          "call-overload"
+        ]
+      ],
+      "sql_tag_positive.py": [],
+      "sql_tag_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "callback_lookup_positive.py": [],
+      "callback_lookup_negative.py": [
+        [
+          6,
+          5,
+          "attr-defined"
+        ],
+        [
+          7,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "hda_module_positive.py": [],
+      "hda_module_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "shared_server_positive.py": [],
+      "shared_server_negative.py": [
+        [
+          6,
+          44,
+          "arg-type"
+        ],
+        [
+          7,
+          44,
+          "arg-type"
+        ]
+      ],
+      "shared_metadata_read_positive.py": [],
+      "shared_metadata_read_negative.py": [
+        [
+          7,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "viewer_module_values_positive.py": [],
+      "viewer_module_values_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ],
+        [
+          7,
+          5,
+          "attr-defined"
+        ],
+        [
+          8,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "context_metadata_positive.py": [],
+      "context_metadata_negative.py": [
+        [
+          7,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "point_positions_positive.py": [],
+      "point_positions_negative.py": [
+        [
+          5,
+          23,
+          "arg-type"
+        ],
+        [
+          6,
+          28,
+          "list-item"
+        ]
+      ],
+      "bounding_box_positive.py": [],
+      "bounding_box_negative.py": [
+        [
+          5,
+          15,
+          "arg-type"
+        ],
+        [
+          6,
+          18,
+          "arg-type"
+        ],
+        [
+          7,
+          26,
+          "arg-type"
+        ]
+      ],
+      "box_format_positive.py": [],
+      "box_format_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "vector_coordinates_positive.py": [],
+      "vector_coordinates_negative.py": [
+        [
+          5,
+          14,
+          "operator"
+        ],
+        [
+          6,
+          17,
+          "assignment"
+        ]
+      ],
+      "wrapped_evaluation_positive.py": [],
+      "wrapped_evaluation_negative.py": [
+        [
+          6,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "hda_state_registration_positive.py": [],
+      "hda_state_registration_negative.py": [
+        [
+          5,
+          35,
+          "arg-type"
+        ]
+      ],
+      "scheduler_job_id_positive.py": [],
+      "scheduler_job_id_negative.py": [
+        [
+          8,
+          9,
+          "attr-defined"
+        ],
+        [
+          11,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "transport_extra_values_positive.py": [],
+      "transport_extra_values_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "graph_job_identity_positive.py": [],
+      "graph_job_identity_negative.py": [
+        [
+          8,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "main_thread_forwarding_positive.py": [],
+      "main_thread_forwarding_negative.py": [
+        [
+          9,
+          5,
+          "call-overload"
+        ],
+        [
+          10,
+          5,
+          "call-arg"
+        ],
+        [
+          13,
+          9,
+          "attr-defined"
+        ]
+      ],
+      "graph_construction_positive.py": [],
+      "graph_construction_negative.py": [
+        [
+          5,
+          22,
+          "assignment"
+        ],
+        [
+          6,
+          36,
+          "assignment"
+        ]
+      ],
+      "graph_dependency_positive.py": [],
+      "graph_dependency_negative.py": [
+        [
+          5,
+          27,
+          "arg-type"
+        ],
+        [
+          6,
+          5,
+          "attr-defined"
+        ],
+        [
+          7,
+          29,
+          "assignment"
+        ]
+      ],
+      "work_item_forwarding_positive.py": [],
+      "work_item_forwarding_negative.py": [
+        [
+          5,
+          30,
+          "arg-type"
+        ]
+      ],
+      "subprocess_descriptors_positive.py": [],
+      "subprocess_descriptors_negative.py": [
+        [
+          6,
+          77,
+          "arg-type"
+        ],
+        [
+          7,
+          11,
+          "call-arg"
+        ]
+      ],
+      "generic_contract_positive.py": [],
+      "generic_contract_negative.py": [
+        [
+          5,
+          15,
+          "var-annotated"
+        ]
+      ],
+      "network_context_positive.py": [],
+      "network_context_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          46,
+          "arg-type"
+        ]
+      ],
+      "qt_context_positive.py": [],
+      "qt_context_negative.py": [
+        [
+          5,
+          25,
+          "arg-type"
+        ],
+        [
+          6,
+          32,
+          "arg-type"
+        ],
+        [
+          7,
+          64,
+          "attr-defined"
+        ]
+      ],
+      "tractor_result_positive.py": [],
+      "tractor_result_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ]
+      ],
+      "pdg_exports_positive.py": [],
+      "pdg_exports_negative.py": [
+        [
+          6,
+          19,
+          "arg-type"
+        ],
+        [
+          7,
+          24,
+          "arg-type"
+        ],
+        [
+          8,
+          26,
+          "arg-type"
+        ]
+      ],
+      "iterator_positive.py": [],
+      "iterator_negative.py": [
+        [
+          5,
+          5,
+          "attr-defined"
+        ],
+        [
+          6,
+          19,
+          "arg-type"
+        ],
+        [
+          7,
+          23,
+          "arg-type"
+        ],
+        [
+          8,
+          20,
+          "arg-type"
+        ],
+        [
+          9,
+          5,
+          "attr-defined"
+        ],
+        [
+          10,
+          5,
+          "call-arg"
+        ]
+      ],
+      "pdg_enums_positive.py": [],
+      "pdg_enums_negative.py": [
+        [
+          4,
+          23,
+          "arg-type"
+        ],
+        [
+          5,
+          22,
+          "arg-type"
+        ],
+        [
+          6,
+          32,
+          "assignment"
+        ]
+      ],
+      "enum_state_positive.py": [],
+      "enum_state_negative.py": [
+        [
+          6,
+          1,
+          "call-arg"
+        ],
+        [
+          7,
+          1,
+          "call-arg"
+        ],
+        [
+          8,
+          1,
+          "attr-defined"
+        ],
+        [
+          9,
+          1,
+          "attr-defined"
+        ]
+      ],
+      "geometry_state_positive.py": [],
+      "geometry_state_negative.py": [
+        [
+          3,
+          33,
+          "arg-type"
+        ],
+        [
+          4,
+          28,
+          "arg-type"
+        ],
+        [
+          5,
+          28,
+          "arg-type"
+        ],
+        [
+          6,
+          28,
+          "arg-type"
+        ],
+        [
+          7,
+          28,
+          "arg-type"
+        ],
+        [
+          8,
+          28,
+          "arg-type"
+        ],
+        [
+          9,
+          28,
+          "arg-type"
+        ],
+        [
+          10,
+          1,
+          "attr-defined"
+        ],
+        [
+          11,
+          1,
+          "attr-defined"
+        ]
+      ],
+      "pdg_enum_state_positive.py": [],
+      "pdg_enum_state_negative.py": [
+        [
+          3,
+          1,
+          "call-arg"
+        ],
+        [
+          4,
+          1,
+          "attr-defined"
+        ],
+        [
+          5,
+          1,
+          "call-arg"
+        ],
+        [
+          6,
+          1,
+          "attr-defined"
+        ],
+        [
+          7,
+          1,
+          "call-arg"
+        ],
+        [
+          8,
+          1,
+          "attr-defined"
+        ],
+        [
+          9,
+          1,
+          "call-arg"
+        ],
+        [
+          10,
+          1,
+          "attr-defined"
+        ],
+        [
+          11,
+          1,
+          "call-arg"
+        ],
+        [
+          12,
+          1,
+          "attr-defined"
+        ],
+        [
+          13,
+          1,
+          "call-arg"
+        ],
+        [
+          14,
+          1,
+          "attr-defined"
+        ],
+        [
+          15,
+          1,
+          "call-arg"
+        ],
+        [
+          16,
+          1,
+          "attr-defined"
+        ],
+        [
+          17,
+          1,
+          "call-arg"
+        ],
+        [
+          18,
+          1,
+          "attr-defined"
+        ],
+        [
+          19,
+          1,
+          "call-arg"
+        ],
+        [
+          20,
+          1,
+          "attr-defined"
+        ],
+        [
+          21,
+          1,
+          "call-arg"
+        ],
+        [
+          22,
+          1,
+          "attr-defined"
+        ],
+        [
+          23,
+          1,
+          "call-arg"
+        ],
+        [
+          24,
+          1,
+          "attr-defined"
+        ],
+        [
+          25,
+          1,
+          "call-arg"
+        ],
+        [
+          26,
+          1,
+          "attr-defined"
+        ],
+        [
+          27,
+          1,
+          "call-arg"
+        ],
+        [
+          28,
+          1,
+          "attr-defined"
+        ],
+        [
+          29,
+          1,
+          "call-arg"
+        ],
+        [
+          30,
+          1,
+          "attr-defined"
+        ],
+        [
+          31,
+          1,
+          "call-arg"
+        ],
+        [
+          32,
+          1,
+          "attr-defined"
+        ],
+        [
+          33,
+          1,
+          "call-arg"
+        ],
+        [
+          34,
+          1,
+          "attr-defined"
+        ],
+        [
+          35,
+          1,
+          "call-arg"
+        ],
+        [
+          36,
+          1,
+          "attr-defined"
+        ],
+        [
+          37,
+          1,
+          "call-arg"
+        ],
+        [
+          38,
+          1,
+          "attr-defined"
+        ],
+        [
+          39,
+          1,
+          "call-arg"
+        ],
+        [
+          40,
+          1,
+          "attr-defined"
+        ],
+        [
+          41,
+          1,
+          "call-arg"
+        ],
+        [
+          42,
+          1,
+          "attr-defined"
+        ],
+        [
+          43,
+          1,
+          "call-arg"
+        ],
+        [
+          44,
+          1,
+          "attr-defined"
+        ],
+        [
+          45,
+          1,
+          "call-arg"
+        ],
+        [
+          46,
+          1,
+          "attr-defined"
+        ],
+        [
+          47,
+          1,
+          "call-arg"
+        ],
+        [
+          48,
+          1,
+          "attr-defined"
+        ],
+        [
+          49,
+          1,
+          "call-arg"
+        ],
+        [
+          50,
+          1,
+          "attr-defined"
+        ],
+        [
+          51,
+          1,
+          "call-arg"
+        ],
+        [
+          52,
+          1,
+          "attr-defined"
+        ],
+        [
+          53,
+          1,
+          "call-arg"
+        ],
+        [
+          54,
+          1,
+          "attr-defined"
+        ],
+        [
+          55,
+          1,
+          "call-arg"
+        ],
+        [
+          56,
+          1,
+          "attr-defined"
+        ],
+        [
+          57,
+          1,
+          "call-arg"
+        ],
+        [
+          58,
+          1,
+          "attr-defined"
+        ],
+        [
+          59,
+          1,
+          "call-arg"
+        ],
+        [
+          60,
+          1,
+          "attr-defined"
+        ],
+        [
+          61,
+          1,
+          "call-arg"
+        ],
+        [
+          62,
+          1,
+          "attr-defined"
+        ],
+        [
+          63,
+          1,
+          "call-arg"
+        ],
+        [
+          64,
+          1,
+          "attr-defined"
+        ],
+        [
+          65,
+          1,
+          "call-arg"
+        ],
+        [
+          66,
+          1,
+          "attr-defined"
+        ],
+        [
+          67,
+          1,
+          "call-arg"
+        ],
+        [
+          68,
+          1,
+          "attr-defined"
+        ],
+        [
+          69,
+          1,
+          "call-arg"
+        ],
+        [
+          70,
+          1,
+          "attr-defined"
+        ],
+        [
+          71,
+          1,
+          "call-arg"
+        ],
+        [
+          72,
+          1,
+          "attr-defined"
+        ],
+        [
+          73,
+          1,
+          "call-arg"
+        ],
+        [
+          74,
+          1,
+          "attr-defined"
+        ],
+        [
+          75,
+          1,
+          "call-arg"
+        ],
+        [
+          76,
+          1,
+          "attr-defined"
+        ],
+        [
+          77,
+          1,
+          "call-arg"
+        ],
+        [
+          78,
+          1,
+          "attr-defined"
+        ],
+        [
+          79,
+          1,
+          "call-arg"
+        ],
+        [
+          80,
+          1,
+          "attr-defined"
+        ],
+        [
+          81,
+          1,
+          "call-arg"
+        ],
+        [
+          82,
+          1,
+          "attr-defined"
+        ],
+        [
+          83,
+          1,
+          "call-arg"
+        ],
+        [
+          84,
+          1,
+          "attr-defined"
+        ],
+        [
+          85,
+          1,
+          "call-arg"
+        ],
+        [
+          86,
+          1,
+          "attr-defined"
+        ],
+        [
+          87,
+          1,
+          "call-arg"
+        ],
+        [
+          88,
+          1,
+          "attr-defined"
+        ],
+        [
+          89,
+          1,
+          "call-arg"
+        ],
+        [
+          90,
+          1,
+          "attr-defined"
+        ],
+        [
+          91,
+          1,
+          "call-arg"
+        ],
+        [
+          92,
+          1,
+          "attr-defined"
+        ],
+        [
+          93,
+          1,
+          "call-arg"
+        ],
+        [
+          94,
+          1,
+          "attr-defined"
+        ],
+        [
+          95,
+          1,
+          "call-arg"
+        ],
+        [
+          96,
+          1,
+          "attr-defined"
+        ],
+        [
+          97,
+          1,
+          "call-arg"
+        ],
+        [
+          98,
+          1,
+          "attr-defined"
+        ],
+        [
+          99,
+          1,
+          "call-arg"
+        ],
+        [
+          100,
+          1,
+          "attr-defined"
+        ],
+        [
+          101,
+          1,
+          "call-arg"
+        ],
+        [
+          102,
+          1,
+          "attr-defined"
+        ],
+        [
+          103,
+          1,
+          "call-arg"
+        ],
+        [
+          104,
+          1,
+          "attr-defined"
+        ],
+        [
+          105,
+          1,
+          "call-arg"
+        ],
+        [
+          106,
+          1,
+          "attr-defined"
+        ],
+        [
+          107,
+          1,
+          "call-arg"
+        ],
+        [
+          108,
+          1,
+          "attr-defined"
+        ],
+        [
+          109,
+          1,
+          "call-arg"
+        ],
+        [
+          110,
+          1,
+          "attr-defined"
+        ],
+        [
+          111,
+          1,
+          "call-arg"
+        ],
+        [
+          112,
+          1,
+          "attr-defined"
+        ],
+        [
+          113,
+          1,
+          "call-arg"
+        ],
+        [
+          114,
+          1,
+          "attr-defined"
+        ],
+        [
+          115,
+          1,
+          "call-arg"
+        ],
+        [
+          116,
+          1,
+          "attr-defined"
+        ],
+        [
+          117,
+          1,
+          "call-arg"
+        ],
+        [
+          118,
+          1,
+          "attr-defined"
+        ],
+        [
+          119,
+          1,
+          "call-arg"
+        ],
+        [
+          120,
+          1,
+          "attr-defined"
+        ],
+        [
+          121,
+          1,
+          "call-arg"
+        ],
+        [
+          122,
+          1,
+          "attr-defined"
+        ],
+        [
+          123,
+          1,
+          "call-arg"
+        ],
+        [
+          124,
+          1,
+          "attr-defined"
+        ],
+        [
+          125,
+          1,
+          "call-arg"
+        ],
+        [
+          126,
+          1,
+          "attr-defined"
+        ],
+        [
+          127,
+          1,
+          "call-arg"
+        ],
+        [
+          128,
+          1,
+          "attr-defined"
+        ]
+      ],
+      "web_enum_state_positive.py": [],
+      "web_enum_state_negative.py": [
+        [
+          3,
+          1,
+          "call-arg"
+        ],
+        [
+          4,
+          1,
+          "attr-defined"
+        ],
+        [
+          5,
+          1,
+          "call-arg"
+        ],
+        [
+          6,
+          1,
+          "attr-defined"
+        ],
+        [
+          7,
+          1,
+          "call-arg"
+        ],
+        [
+          8,
+          1,
+          "attr-defined"
+        ]
+      ],
+      "socket_state_positive.py": [],
+      "socket_state_negative.py": [
+        [
+          4,
+          5,
+          "call-arg"
+        ],
+        [
+          7,
+          5,
+          "call-arg"
+        ]
+      ],
+      "record_getters_positive.py": [],
+      "record_getters_negative.py": [
+        [
+          4,
+          5,
+          "call-arg"
+        ],
+        [
+          7,
+          5,
+          "call-arg"
+        ],
+        [
+          10,
+          5,
+          "call-arg"
+        ],
+        [
+          13,
+          5,
+          "call-arg"
+        ],
+        [
+          16,
+          5,
+          "call-arg"
+        ],
+        [
+          19,
+          5,
+          "call-arg"
+        ],
+        [
+          22,
+          5,
+          "call-arg"
+        ],
+        [
+          25,
+          5,
+          "call-arg"
+        ],
+        [
+          28,
+          5,
+          "call-arg"
+        ],
+        [
+          31,
+          5,
+          "call-arg"
+        ],
+        [
+          34,
+          5,
+          "call-arg"
+        ],
+        [
+          37,
+          5,
+          "call-arg"
+        ],
+        [
+          40,
+          5,
+          "call-arg"
+        ],
+        [
+          43,
+          5,
+          "call-arg"
+        ],
+        [
+          46,
+          5,
+          "call-arg"
+        ],
+        [
+          49,
+          5,
+          "call-arg"
+        ],
+        [
+          52,
+          5,
+          "call-arg"
+        ],
+        [
+          55,
+          5,
+          "call-arg"
+        ],
+        [
+          58,
+          5,
+          "call-arg"
+        ],
+        [
+          61,
+          5,
+          "call-arg"
+        ],
+        [
+          64,
+          5,
+          "call-arg"
+        ],
+        [
+          67,
+          5,
+          "call-arg"
+        ],
+        [
+          70,
+          5,
+          "call-arg"
+        ],
+        [
+          73,
+          5,
+          "call-arg"
+        ],
+        [
+          76,
+          5,
+          "call-arg"
+        ],
+        [
+          79,
+          5,
+          "call-arg"
+        ],
+        [
+          82,
+          5,
+          "call-arg"
+        ],
+        [
+          85,
+          5,
+          "call-arg"
+        ],
+        [
+          88,
+          5,
+          "call-arg"
+        ],
+        [
+          91,
+          5,
+          "call-arg"
+        ]
+      ],
+      "scheduler_exports_positive.py": [],
+      "scheduler_exports_negative.py": [
+        [
+          5,
+          19,
+          "arg-type"
+        ],
+        [
+          6,
+          18,
+          "arg-type"
+        ],
+        [
+          7,
+          21,
+          "arg-type"
+        ],
+        [
+          8,
+          26,
+          "arg-type"
+        ]
+      ]
+    },
+    "fixture_sha256": {
+      "positive.py": "07be008edb7bce7180259ed459d7e3125c83bfee090da503e6e17185c4244419",
+      "negative.py": "3b99863dbb0785bf6e829bb955dfadfea1820b565e12bee9b5401ef3f1da56ce",
+      "scalar_positive.py": "07e3f3a4e43a66a4639daab44dde3646eb9040c4a853de5f8c3d62345db6af9c",
+      "scalar_negative.py": "3588bc8d4fbf6ec3f7033f61331bfa5d6ede4f8cdee677a50bd0c93380455325",
+      "scheduler_positive.py": "bad51399738b3bbd6e5f3ebc263000a0dd1fa3eb545a94aa0d9814cfcae856d2",
+      "scheduler_negative.py": "44a62913c005fd863a5a654bf061ee05603541ce643c2c2a0eb7865ac340b75f",
+      "cached_positive.py": "796b8c1955f3f3c054ba635ee349c96aea1c76fc17095ff4220b6c0f68f635e2",
+      "cached_negative.py": "f9650d2c0bb048878b5ddee2decb896a7b959c290132e81a48cce3fcc994fe8f",
+      "pdg_scalar_positive.py": "cef8bd621011819514f25c4369bf5bfbc95f2b683da63c9650cb764f393ebd55",
+      "pdg_scalar_negative.py": "bc4806528ccce7ce8ab5bf2bd5009394f9f319a5a99b4f730334951ded85d051",
+      "work_item_positive.py": "1245906fff2cba8018af586bff6385ffa2a3f7bd4999bac4856d6bdf045ec897",
+      "work_item_negative.py": "181007402edfe80cd87351267e058333a9613ad5265e7211d2cafb3b47ac7258",
+      "scheduler_static_positive.py": "7f8945b31e7d495abf06eb760858afad6af60bde90f4c341b1a76dfdc3b02264",
+      "scheduler_static_negative.py": "2d5d7f04bb2bac669704cf1600f6c616b9fa47acd2ade5e1f7af28d5acda672b",
+      "geometry_tuple_positive.py": "f83ad06779af86e4208067652fa42330218bce994413d2cc376054346b2426df",
+      "geometry_tuple_negative.py": "aa249a6b4053c5765c52aa92503c4ce107bf825e46c0e450f1b7028ed9934ede",
+      "chop_roundtrip_positive.py": "20b4a7e4a0abe4ffb3559ce0423e6f7c495e0f58ec52c11006d5a02d0397fbcd",
+      "chop_roundtrip_negative.py": "958e654bb44554cd9582734b145c3fa34f6378130a74c7501bcb89c163531000",
+      "pdg_object_positive.py": "514dddea7cbca5e21fc8c2d92a2c03e29d9a1879d276f499da5ebaa5d2cd4b1d",
+      "pdg_object_negative.py": "45d6b625ee7c0c78d597c0e7c5b2f255c8998282339ca3c326f8b728881bb202",
+      "expression_globals_positive.py": "f615aaf71cf46edadf0f8f8254950a043cb602a02c8e53308ac8ca2b5f558ff3",
+      "expression_globals_negative.py": "727964c169529cc35eed1764bb7292f0e5ed02461d05ae25a2a90e5f11797abb",
+      "data_search_positive.py": "d1abfad403d6d2f0d190479efe75f2da150d9100aebf5a7059d757068149c04a",
+      "data_search_negative.py": "fb62dfc35ba2d71293b731b3ff88c7e3ca9513c4233e9d1b1de53c514cf88f36",
+      "evaluation_results_positive.py": "e49d2036d54f88b8762b4f5076be1af133989580135b98c738ec3894d6b12f44",
+      "evaluation_results_negative.py": "98fe5691a058d836923fb54081f75ac55e07ee055f93d8e95f905a26b3ff613c",
+      "iterable_elements_positive.py": "c27c386f524cccc2d41f9d845a49a0980d4ff7d8d5a277cb24c74d6a5c59ac8d",
+      "iterable_elements_negative.py": "50e3714a6ae1d53637ec9b1d4d2326fad944b112ca6441435a66caa911a24c4e",
+      "loaded_object_positive.py": "fbaec15c545e128c7e7b864b63e0cae1fe2fd72bcf429bc1e8fe90a9194d249c",
+      "loaded_object_negative.py": "f16940e84da5325012854aed7c3a6ae353ddbdc68590bc54480c40e810ae7a1a",
+      "expression_kwargs_positive.py": "1fd4f1e31db482ae6164544c317e8a26712cc38db66c24c1b8a1a498988159b7",
+      "expression_kwargs_negative.py": "3812488b3cf93dced5e5636e6b8ab917493b851ad742fed04c72c08ad550e71a",
+      "expression_attrib_positive.py": "4031a547258623f50fdd236b1908674e61e2e13a38d61dc51129b7274eb56a2b",
+      "expression_attrib_negative.py": "7b66ffa0ad5c772834930bafd79f3de889f916c40667e04b872da9d7ba8313ae",
+      "active_expression_attrib_positive.py": "3559aa09c4284ab93b1fb12b2a75e806ede908c3c2fe1e409c627268b4b3bf2a",
+      "active_expression_attrib_negative.py": "a83e2bb4800025198d4cdce8027872a09802194b4c3ad188bea7f845622ef467",
+      "query_object_positive.py": "008d7fa380d60c35424e06214aa8fa53139100aa04c80fe6c7e917d06669654a",
+      "query_object_negative.py": "eec0bd617de662e43c29327aacaf6261f126adf20e0cfb5b2c2cd8d6b6da9497",
+      "object_property_positive.py": "fc6b654304a720f6ca080fd2d586e46f15bd7292dfdba16f74a8124ec9bc5d1e",
+      "object_property_negative.py": "f720a3bef328ce71b63180b274658926346b9447cd20c77976ea211f67dc33d1",
+      "evaluation_dictionary_positive.py": "fe163b27f5a15c52854631369cc0aabad573dfdfda071e27925da51d99084141",
+      "evaluation_dictionary_negative.py": "322c3061f5b298a426ca8851f8ae852e94dd98d13c139ea3ac8a3b0fa8992ba2",
+      "tick_timer_positive.py": "807c273c2ba5243f913f6804291f80c8f1ae3c1340dbeccfc8314cb28d458cc4",
+      "tick_timer_negative.py": "843d03f4d22d59b6894e1dee1ec72bafcd75314e3ad17238047eca6ac4a3c177",
+      "sql_tag_positive.py": "3c77b935d99bd89fd780c12c9ba48787e68a2ac8db65acda99aee620e65f93e0",
+      "sql_tag_negative.py": "a9830cbe38e8b4e58c091f6004a328f0b88f3393e0171656ef21cbfdb122d176",
+      "callback_lookup_positive.py": "0f290a27f5b3e8eba0756133ec75c0c964292f4c965c18d4918a8dc893c9462d",
+      "callback_lookup_negative.py": "b0a34ed690dfc888f340898775005244779a2375b9e0c2da94c3ed827bbb2d01",
+      "hda_module_positive.py": "14d8f2d331d8813534f16b5a8d5bde581d7be6a05d956a3bb83b9b9847b5d7e4",
+      "hda_module_negative.py": "03c4a745f7911d70b03b65124d3158ac2d84f10da8dfb2288e45339c3457e8ed",
+      "shared_server_positive.py": "1b84bde729cbc7fe338a3425d031a4925dbc876e5aa9377df2f6de30057a4cd6",
+      "shared_server_negative.py": "943d1d69580aa9e749222eaa68da72e1dafe8af8f2cd678517633bed8d5a8884",
+      "shared_metadata_read_positive.py": "5edff2253141b9feccf0adf8667dd37e3b1da9b8e53523ac205a3df2a023c896",
+      "shared_metadata_read_negative.py": "d444c32b290358b7a21aa44b3e8a139e5439fb7fcf2df4282316c8dc8d05dabd",
+      "viewer_module_values_positive.py": "e3fd87c84dd043b8391298e5ae749ea51d07b279855449219878197beb23e510",
+      "viewer_module_values_negative.py": "bd890a0497536334f66a578f169a2024f5752f6d24e46f55dbee27c6725856a1",
+      "context_metadata_positive.py": "47091d289fdef947624024825f48bfd9a75b06305a71d04fae6a1ba984fbf7cc",
+      "context_metadata_negative.py": "774f21e18b82299a01c77a73c017c8a7e14bfc6d319a0648d1e4d5983c9ccf33",
+      "point_positions_positive.py": "66392e06c7314a426a4f499f331f817d1cb2873a0753d656c6dcf20f349fe026",
+      "point_positions_negative.py": "a9bdc109ca61c128ed8fd9c39436b3e083ec12a866e81fffb9eaeec83bf3b9b5",
+      "bounding_box_positive.py": "5e09edde14543297de79328a94277743099b3cea5ee506c325dc5ebdf289a099",
+      "bounding_box_negative.py": "3e8a6c9ee918824816327370c284a5d94dd1458337b721ac26330a0b16e03907",
+      "box_format_positive.py": "a7fee4e12aaea610ffeb9b04d959a9cb0a4f2942bde332da5f2623188f083968",
+      "box_format_negative.py": "85e2c50f163a0b38ce858690ef85e3838566dc72b6418c96c964f9f2e2727268",
+      "vector_coordinates_positive.py": "d13a89cba24d1345bbb23d8a3e7896352dda6b3b662532f6704bd20684f68306",
+      "vector_coordinates_negative.py": "c5128d7e84fc6c15385ff6b5596c8a9eef65b7e5de5d456956aee08f935615b0",
+      "wrapped_evaluation_positive.py": "b903249a2b9249f7c1808d7af0c8ec7f038e972cb54997f07446d10aa38b73b8",
+      "wrapped_evaluation_negative.py": "d56e3856c71218bcace3427cf518498756c29e6338529a8cbce1d74c07188b2d",
+      "hda_state_registration_positive.py": "df26de572538f89e7710cf7b7352cb5de7d9882277c0176b7fb8a1af8abfe8b2",
+      "hda_state_registration_negative.py": "7ea593c5cdbf0f9bae31607e61e29934fb5eaf352b8ce17784e03976c8aecd4e",
+      "scheduler_job_id_positive.py": "cdb7be6c4c39758ae4b46a56e45a9b2c1347f8f5db0598362376f756c0e97b93",
+      "scheduler_job_id_negative.py": "c1792c164e115a5f9b006de150dc6db5f3da94d374db8d8aaacee2d344d536a9",
+      "transport_extra_values_positive.py": "5b68300c198e5c41a833e52611749d4e08565b43894a85e31bc1ae85c37bad5a",
+      "transport_extra_values_negative.py": "074af85f899ae4e839516ca9dc7f744bd78376c7845879848638836ea77ee5e0",
+      "graph_job_identity_positive.py": "f8246f4862e299d9432469b03735a5b932cbc6141907e092c948d0985bc7d2ea",
+      "graph_job_identity_negative.py": "9f85b6fd30ab0711dbc5ad1f87a439de80fa53c5ac63e355c823f49a593f3e27",
+      "main_thread_forwarding_positive.py": "a63b1c2a80e9401e0a9c1a5830ae0c04e37eac72b53cd592cb1f847c31deb1ba",
+      "main_thread_forwarding_negative.py": "782a7a2d506bb5f31b5f86d4d280d738f96a46297fbbbbb9c6b36bc5f84c888c",
+      "graph_construction_positive.py": "373425ef31c86f35efb0cf95bfb9a75bfbd345a356f7d9df4162ceb5934f1c03",
+      "graph_construction_negative.py": "b9d9fa42725efa7bad03cb4f790011ab207e799f4bbf49b2e4a9a6ea27be4e3a",
+      "graph_dependency_positive.py": "53022162a78246ee505f43ae1855feb827b695da8501fe5da3d001e7a2b66052",
+      "graph_dependency_negative.py": "cfdd2fb5ef1abb506deb6823842c96f11a162f46283602887a060ec9e3b11a05",
+      "work_item_forwarding_positive.py": "59f591e4f2f52ee5ffba3dc53a593c592a4e85f61499482cf67547b825cff55d",
+      "work_item_forwarding_negative.py": "5995b1edfc091a968aac3259df0dd2f426a09ef4444f667fee7246375f37c9fc",
+      "subprocess_descriptors_positive.py": "050cd6c80c82339ac732a3a36227e429356be907c379bb4e420f98698fc0c547",
+      "subprocess_descriptors_negative.py": "674e0989d784a9ff6d1fa547acd9c452d11dad7499dd04ed93a6cff4cb8bcaa3",
+      "generic_contract_positive.py": "0c5fcd04f2842961f215a0fd0a83763a5b482adf8c42b153497976a3934deea6",
+      "generic_contract_negative.py": "b7c9eba423cb387bb470d6d0cfc85cf6d48e3cc9b26d30a0c9fc9c779971080f",
+      "network_context_positive.py": "0b4adf1b8023879bb18328483d671ab266544f2897d1636b65aaca14caccf1b2",
+      "network_context_negative.py": "cc85a3e3a288a5a84a86c4233d6a0da93c6e42de2f96f15b05496e5d6407d6f4",
+      "qt_context_positive.py": "10df898ad7a3f74a45f2eb38b7d1064aeac9c652bfacdf87897255bde05950a8",
+      "qt_context_negative.py": "bbcf6303734d36fbb5551406a90438d984405f8ce5af966771be64a6046e002d",
+      "tractor_result_positive.py": "541545ceab273062fde64ce3c0039d367b675af85e814748b33a07fc85656572",
+      "tractor_result_negative.py": "0c2c5154e982e3200c8e362fb4aba9cec54924abeefacc7fde9c5bef97bebca2",
+      "pdg_exports_positive.py": "e08ce09f367f9df348675d10856eab495d6cb201749b5d079205155fb589a068",
+      "pdg_exports_negative.py": "a6568763ec605957e60a6dd299d3cfdcf582361e6803a82009972360058bfb70",
+      "iterator_positive.py": "c087f41f9fad85348ee3fd195d79becefaa765f5a4b69957e88eaf4394cb9b98",
+      "iterator_negative.py": "2df915069ba4d54dcfc634768987c537e0ac3a54528f32ca20d03c9b4065e1ec",
+      "pdg_enums_positive.py": "1935c35a63a8ac7964b179c9851785485c2a9cf2350e00a7c9ca876f0f769c6a",
+      "pdg_enums_negative.py": "9e2bc841516bd3287a45cd20c6ce1debe2bbf874082721fa0c5d092b5f6fde6e",
+      "enum_state_positive.py": "defb6163f2b36ce73aa8dab98b9bc82772a17fe1f8592847ff9504db7e6fefeb",
+      "enum_state_negative.py": "db69a8b147cb0a8046f870425d7efa72f1982b13f942e08010127e8aab64f787",
+      "geometry_state_positive.py": "d6548c8ca8130f9baf8eaece11bc3d141e70cd8a66b017d438a7ddb23fb5e41d",
+      "geometry_state_negative.py": "a7c27f7aecb60f95cce24960fe19fa27ce01e30c4cfa3a621cfd372fe3bfa004",
+      "pdg_enum_state_positive.py": "d961676e1b15494f848ab5460470e8d1f7a01ff3565773f0468a9d89ba16a221",
+      "pdg_enum_state_negative.py": "c520eca27f7eb47dd029f1014dca3e5ad6845e6aa9a7b66373dab6ca366b7ed3",
+      "web_enum_state_positive.py": "d3f01a6c9a0c27e68e6d4473cf6974eb10b89839065dac774f459b2e75084d0a",
+      "web_enum_state_negative.py": "d30453f1d49abbc94744ad142591717e71c81486a509de462ccbcface9752bc6",
+      "socket_state_positive.py": "7283b6421d619d0694efd5c267533b752c0b783fa22b7a4ef0d8375317069df3",
+      "socket_state_negative.py": "37d627ec9669b6ac35b369a259e88d3cf2db6dfad4ede4e69632cb271307de22",
+      "record_getters_positive.py": "187bd219e320f1c119dd5b2fceb140802ad54b21b0dc9cf44389f910783c6f93",
+      "record_getters_negative.py": "c4fc8594f57ac377c85563b74249c481721c68c809c2b0661d9dd5ba6a0cbdee",
+      "scheduler_exports_positive.py": "f0491405849f1e2e744e204ff5a5e5f1895218ad528e898b7c9cd473203920b7",
+      "scheduler_exports_negative.py": "9d0c388bdb1bdfb48a2b733378d1335a0d370c3ac67ebe51b22312358f865731"
+    },
+    "shadow_sha256": {
+      "pdg-stubs/types/houdini/hqueue.pyi": "2fcf379c11f421c91546d285dc5af6a74c97d13a0d5941d76fe563c33accab0e",
+      "pdg-stubs/types/schedulers/local.pyi": "45d1884e987828d2ce6fb93f3fada0a2bf9ffbf691f23156a69ab066accd5852",
+      "pdg-stubs/types/schedulers/tbdeadline.pyi": "129e58d970ca540904d7a60798ef73cd7c43c8bc11caf5168739eb8439547753"
+    }
+  },
+  "installed_static": {
+    "passed": true,
+    "evidence_ref": {
+      "file": "tests/integration/scheduler-exports-installed-evidence.json",
+      "sha256": "8f2c484e38cb740b33d2cc6a76ea0d0749e4c5040c432bec5e3b6d35a8a091cd",
+      "version": "22.0.508",
+      "section": "installed_static"
+    }
+  },
+  "alias_correspondence": {
+    "changes": [
+      {
+        "historical_identity": "hou.InvalidNodeName.__init__",
+        "exposure": "hou.InvalidNodeName.__init__",
+        "target": "hou.OperationFailed.__init__",
+        "previous_target": "hou.OperationFailed.__init__"
+      },
+      {
+        "historical_identity": "hou.InvalidNodeName.description",
+        "exposure": "hou.InvalidNodeName.description",
+        "target": "hou.OperationFailed.description",
+        "previous_target": "hou.OperationFailed.description"
+      },
+      {
+        "historical_identity": "hou.InvalidNodeName.exceptionTypeName",
+        "exposure": "hou.InvalidNodeName.exceptionTypeName",
+        "target": "hou.OperationFailed.exceptionTypeName",
+        "previous_target": "hou.OperationFailed.exceptionTypeName"
+      },
+      {
+        "historical_identity": "hou.webServer.ASGIWebSocket.accept",
+        "exposure": "hou.webServer.PyWebSocket.accept",
+        "target": "_hwebserver.PyWebSocket.accept",
+        "previous_target": "_hwebserver.PyWebSocket.accept"
+      },
+      {
+        "historical_identity": "hou.webServer.ASGIWebSocket.close",
+        "exposure": "hou.webServer.PyWebSocket.close",
+        "target": "_hwebserver.PyWebSocket.close",
+        "previous_target": "_hwebserver.PyWebSocket.close"
+      },
+      {
+        "historical_identity": "hou.webServer.ASGIWebSocket.send",
+        "exposure": "hou.webServer.PyWebSocket.send",
+        "target": "_hwebserver.PyWebSocket.send",
+        "previous_target": "_hwebserver.PyWebSocket.send"
+      },
+      {
+        "historical_identity": "hou.webServer.haio.AsyncioHandle.cancelled",
+        "exposure": "hou.webServer.haio.PyAsyncioHandle.cancelled",
+        "target": "_haio.PyAsyncioHandle.cancelled",
+        "previous_target": "_haio.PyAsyncioHandle.cancelled"
+      },
+      {
+        "historical_identity": "hou.webServer.haio.AsyncioTimer.cancel",
+        "exposure": "hou.webServer.haio.PyAsyncioTimer.cancel",
+        "target": "_haio.PyAsyncioTimer.cancel",
+        "previous_target": "_haio.PyAsyncioTimer.cancel"
+      },
+      {
+        "historical_identity": "hou.webServer.haio.AsyncioTimer.when",
+        "exposure": "hou.webServer.haio.PyAsyncioTimer.when",
+        "target": "_haio.PyAsyncioTimer.when",
+        "previous_target": "_haio.PyAsyncioTimer.when"
+      },
+      {
+        "historical_identity": "pdg.utils.mq.mqCreateMessage",
+        "exposure": "pdg.types.schedulers.tbdeadline.mqCreateMessage",
+        "target": "_pdgutils.mqCreateMessage",
+        "previous_target": "_pdgutils.mqCreateMessage"
+      },
+      {
+        "historical_identity": "pdg.utils.mq.mqGetError",
+        "exposure": "pdg.types.houdini.hqueue.mqGetError",
+        "target": "_pdgutils.mqGetError",
+        "previous_target": "_pdgutils.mqGetError"
+      },
+      {
+        "historical_identity": "pdg.utils.mq.mqGetError",
+        "exposure": "pdg.types.schedulers.local.mqGetError",
+        "target": "_pdgutils.mqGetError",
+        "previous_target": "_pdgutils.mqGetError"
+      },
+      {
+        "historical_identity": "pdg.utils.mq.mqGetError",
+        "exposure": "pdg.types.schedulers.tbdeadline.mqGetError",
+        "target": "_pdgutils.mqGetError",
+        "previous_target": "_pdgutils.mqGetError"
+      }
+    ],
+    "conflicts": [],
+    "existing_exception_alias": {
+      "__init__": "hou.OperationFailed.__init__",
+      "description": "hou.OperationFailed.description",
+      "exceptionTypeName": "hou.OperationFailed.exceptionTypeName"
+    },
+    "previous_adapter_results": {
+      "hou.InvalidNodeName.__init__": null,
+      "hou.InvalidNodeName.description": null,
+      "hou.InvalidNodeName.exceptionTypeName": null,
+      "hou.webServer.PyWebSocket.accept": "_hwebserver.PyWebSocket.accept",
+      "hou.webServer.PyWebSocket.close": "_hwebserver.PyWebSocket.close",
+      "hou.webServer.PyWebSocket.send": "_hwebserver.PyWebSocket.send",
+      "hou.webServer.haio.PyAsyncioHandle.cancelled": "_haio.PyAsyncioHandle.cancelled",
+      "hou.webServer.haio.PyAsyncioTimer.cancel": "_haio.PyAsyncioTimer.cancel",
+      "hou.webServer.haio.PyAsyncioTimer.when": "_haio.PyAsyncioTimer.when",
+      "pdg.types.schedulers.tbdeadline.mqCreateMessage": "_pdgutils.mqCreateMessage",
+      "pdg.types.houdini.hqueue.mqGetError": "_pdgutils.mqGetError",
+      "pdg.types.schedulers.local.mqGetError": "_pdgutils.mqGetError",
+      "pdg.types.schedulers.tbdeadline.mqGetError": "_pdgutils.mqGetError"
+    }
+  },
+  "limits": [
+    "Four restored public exports share two existing typed canonical functions; zero new unique typing/signature/property or duplicate installed-owner credit.",
+    "Source shadows and actual installed checks are distinct. Fresh three-file SDK overlay/stub generation preserves all4exports; no introduced diagnostics,597existing source-consumer diagnostics retained.",
+    "Actual metadata identity observation from PR132 is reused; no helper/scheduler/job/network call or freshHython. Native call-usage delta0; no behavior inference.",
+    "Aliasadapter qualifies only declared local class/function names or existing explicit importaliases; unknown names/external qualified names/cycles are not guessed.",
+    "Fullpublicdenominator unknown; inherited/generated/index limits and actualUI/Tractor/iterator0/18/shellcallback prerequisites remain."
+  ]
+}

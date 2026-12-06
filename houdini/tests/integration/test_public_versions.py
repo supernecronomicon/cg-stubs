@@ -115,6 +115,29 @@ class PublicVersionsTest(unittest.TestCase):
                        if line.startswith('reveal_type(')]
         self.assertEqual(expressions, [row['identity'] for row in rows])
 
+    def test_local_class_aliases_keep_module_scope_without_guessing_unknowns(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            hou = root / 'hou-stubs'
+            pdg = root / '_pdg-stubs'
+            hou.mkdir()
+            pdg.mkdir()
+            (pdg / '__init__.pyi').write_text('class External:\n def read(self) -> str: ...\n')
+            (hou / '__init__.pyi').write_text(
+                'from _pdg import External as Imported\n'
+                'class Target:\n def read(self) -> str: ...\n'
+                'Alias = Target\nForward = Later\n'
+                'class Later:\n def read(self) -> int: ...\n'
+                'ImportAlias = Imported\nExternalAlias = _pdg.External\n'
+                'Unknown = Missing\nCycleA = CycleB\nCycleB = CycleA\n')
+            declarations, aliases, stars, _ = declaration_index(root)
+            self.assertEqual(resolve('hou.Alias.read', declarations, aliases, stars), 'hou.Target.read')
+            self.assertEqual(resolve('hou.Forward.read', declarations, aliases, stars), 'hou.Later.read')
+            self.assertEqual(resolve('hou.ImportAlias.read', declarations, aliases, stars), '_pdg.External.read')
+            self.assertEqual(resolve('hou.ExternalAlias.read', declarations, aliases, stars), '_pdg.External.read')
+            self.assertEqual(aliases['hou.Unknown'], 'Missing')
+            self.assertIsNone(resolve('hou.CycleA.read', declarations, aliases, stars))
+
     def test_only_verified_chop_descriptors_resolve(self):
         names = ('inputsAsData', 'outputsAsData', 'setInputsFromData', 'setOutputsFromData')
         records = [{'id': 'hou.ChopNode.' + name} for name in names]

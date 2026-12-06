@@ -72,6 +72,8 @@ def declaration_index(stubs):
                         declarations.setdefault(identity, owner)
             tree = ast.parse(text)
             walk(tree.body)
+            local_declarations = {node.name for node in tree.body
+                                  if isinstance(node, (ast.ClassDef, ast.FunctionDef, ast.AsyncFunctionDef))}
             for node in tree.body:
                 if isinstance(node, ast.Import):
                     for alias in node.names:
@@ -93,7 +95,12 @@ def declaration_index(stubs):
                     for target in node.targets:
                         if isinstance(target, ast.Name):
                             value = ast.unparse(node.value)
-                            aliases[module + '.' + target.id] = aliases.get(module + '.' + value, value)
+                            local = module + '.' + value
+                            if local in aliases:
+                                value = aliases[local]
+                            elif isinstance(node.value, ast.Name) and value in local_declarations:
+                                value = local
+                            aliases[module + '.' + target.id] = value
     return declarations, aliases, stars, fingerprints
 
 

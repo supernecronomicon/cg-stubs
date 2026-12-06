@@ -1,3 +1,5 @@
+from pdgutils import mqGetError as mqGetError
+from pdgutils import mqCreateMessage as mqCreateMessage
 import datetime
 from collections import deque
 from collections.abc import Mapping, Sequence
