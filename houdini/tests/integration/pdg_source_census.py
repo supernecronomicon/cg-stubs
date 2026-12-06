@@ -23,11 +23,25 @@ def module_name(relative):
     return '.'.join(parts)
 
 
-def source_bindings(text, module, *, package=False, max_nodes=200000):
+def source_bindings(text, module, *, package=False, max_nodes=200000, initializer=None):
     """Potential lexical bindings, not an import or runtime availability claim."""
     tree = ast.parse(text)
     if sum(1 for _ in ast.walk(tree)) > max_nodes:
         raise CensusLimit('AST node cap reached')
+    body, global_names = tree.body, set()
+    if initializer is not None:
+        matches = [node for node in tree.body
+                   if isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef)) and node.name == initializer]
+        if len(matches) != 1:
+            raise CensusLimit('initializer selection is missing or duplicated')
+        body = matches[0].body
+        def declared_globals(nodes):
+            for node in nodes:
+                if isinstance(node, ast.Global):
+                    global_names.update(node.names)
+                if not isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef, ast.Lambda)):
+                    declared_globals(ast.iter_child_nodes(node))
+        declared_globals(body)
     records = {}
 
     def dotted_name(value):
@@ -43,14 +57,34 @@ def source_bindings(text, module, *, package=False, max_nodes=200000):
         key = (identity, kind)
         row = records.setdefault(key, {'identity': identity, 'kind': kind,
                                        'public': public(identity), 'locations': []})
+        if initializer is not None:
+            row['initializer'] = initializer
+            row['initializer_binding_scope'] = (
+                'attribute_reference' if kind in ('attribute_mutation', 'attribute_deletion', 'unsupported_mutation')
+                else 'opaque_effect' if kind == 'opaque_call'
+                else 'declared_global' if name in global_names else 'local')
         row['locations'].append({'line': node.lineno, 'conditional_containers': conditions,
                                  **extra})
+
+    def effect(kind, node, conditions, target=None, value=None):
+        # Preserve bounded expression structure, not SDK function bodies/docstrings.
+        metadata = {'target': dotted_name(target) if target else None,
+                    'target_kind': type(target).__name__ if target else None,
+                    'value_kind': type(value).__name__ if value else None}
+        if isinstance(value, ast.Call):
+            metadata.update(callee=dotted_name(value.func),
+                            argument_kinds=[type(arg).__name__ for arg in value.args],
+                            keyword_names=[kw.arg for kw in value.keywords])
+        add('__initializer_effect_' + str(node.lineno) + '_' + str(len(records)),
+            kind, node, '', list(conditions), **metadata)
+
 
     def walk(body, scope='', conditions=()):
         for node in body:
             if isinstance(node, ast.ClassDef):
                 add(node.name, 'class', node, scope, list(conditions))
-                walk(node.body, scope + node.name + '.', conditions)
+                if initializer is None:
+                    walk(node.body, scope + node.name + '.', conditions)
             elif isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef)):
                 decorators = [ast.unparse(item) for item in node.decorator_list]
                 is_property = any(item == 'property' or item.endswith(('.setter', '.getter', '.deleter'))
@@ -97,7 +131,23 @@ def source_bindings(text, module, *, package=False, max_nodes=200000):
                         simple = origin is not None
                         add(target.id, 'assignment_alias' if simple else 'dynamic_or_value_assignment',
                             node, scope, list(conditions),
-                            origin=origin)
+                            origin=origin, **({'value_kind': type(node.value).__name__,
+                                'value_callee': dotted_name(node.value.func) if isinstance(node.value, ast.Call) else None}
+                                if initializer is not None else {}))
+                    elif initializer is not None:
+                        effect('attribute_mutation' if isinstance(target, ast.Attribute) else 'unsupported_mutation',
+                               node, conditions, target, node.value)
+            elif initializer is not None and isinstance(node, ast.Global):
+                for name in node.names:
+                    add(name, 'global_declaration', node, scope, list(conditions))
+            elif initializer is not None and isinstance(node, ast.Delete):
+                for target in node.targets:
+                    if isinstance(target, ast.Name):
+                        add(target.id, 'deletion', node, scope, list(conditions))
+                    else:
+                        effect('attribute_deletion', node, conditions, target)
+            elif initializer is not None and isinstance(node, ast.Expr) and isinstance(node.value, ast.Call):
+                effect('opaque_call', node, conditions, value=node.value)
             elif isinstance(node, (ast.If, ast.For, ast.AsyncFor, ast.While)):
                 tag = conditions + (type(node).__name__ + ':' + str(node.lineno),)
                 walk(node.body, scope, tag + ('body',))
@@ -113,7 +163,7 @@ def source_bindings(text, module, *, package=False, max_nodes=200000):
             elif isinstance(node, ast.Match):
                 for case in node.cases:
                     walk(case.body, scope, conditions + ('Match:' + str(node.lineno),))
-    walk(tree.body)
+    walk(body)
     # These names determine projection safety. Store/delete forms such as loop
     # targets, destructuring, with/except aliases and named expressions must not
     # escape the ordinary lexical binding records. Do not inspect local bodies.
@@ -139,7 +189,8 @@ def source_bindings(text, module, *, package=False, max_nodes=200000):
             add(name, 'projection_binding_mutation', node, '', [])
         for child in ast.iter_child_nodes(node):
             check_mutations(child)
-    check_mutations(tree)
+    if initializer is None:
+        check_mutations(tree)
     return sorted(records.values(), key=lambda row: (row['identity'], row['kind']))
 
 

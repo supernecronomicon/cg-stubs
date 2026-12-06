@@ -11,6 +11,88 @@ from pdg_source_census import CensusLimit, census, class_route_inventory, compan
 
 
 class PdgSourceCensusTest(unittest.TestCase):
+    def test_explicit_initializer_selection_preserves_globals_locals_and_effects(self):
+        text = """
+def finish():
+    global public, gone, Node
+    import helper as local_helper
+    local = factory()
+    public = source.Public
+    if available():
+        gone = construct()
+    else:
+        del gone
+    Node.read = deprecated(Node.read)
+    Node.dynamic = factory().method
+    extend_native()
+    atexit.register(cleanup)
+    def nested():
+        global hidden
+        hidden = factory()
+        nested_effect()
+    class Local:
+        class_effect()
+"""
+        default = source_bindings(text, 'hou')
+        self.assertEqual([r['identity'] for r in default], ['hou.finish'])
+        rows = source_bindings(text, 'hou', initializer='finish')
+        self.assertEqual({r['identity'] for r in rows if r['kind'] == 'global_declaration'},
+                         {'hou.public', 'hou.gone', 'hou.Node'})
+        self.assertFalse(any('hidden' in r['identity'] for r in rows))
+        public = next(r for r in rows if r['identity'] == 'hou.public' and r['kind'] == 'assignment_alias')
+        self.assertEqual(public['initializer_binding_scope'], 'declared_global')
+        self.assertEqual(public['locations'][0]['origin'], 'source.Public')
+        local = next(r for r in rows if r['identity'] == 'hou.local')
+        self.assertEqual(local['initializer_binding_scope'], 'local')
+        self.assertEqual(local['locations'][0]['value_callee'], 'factory')
+        deleted = next(r for r in rows if r['kind'] == 'deletion')
+        self.assertEqual(deleted['identity'], 'hou.gone')
+        self.assertTrue(deleted['locations'][0]['conditional_containers'])
+        mutations = [r for r in rows if r['kind'] == 'attribute_mutation']
+        self.assertEqual(len(mutations), 2)
+        self.assertTrue(all(r['initializer_binding_scope'] == 'attribute_reference' for r in mutations))
+        calls = [r for r in rows if r['kind'] == 'opaque_call']
+        self.assertEqual({r['locations'][0]['callee'] for r in calls}, {'extend_native', 'atexit.register'})
+        self.assertTrue(all(r['initializer_binding_scope'] == 'opaque_effect' for r in calls))
+        for bad in ('missing',):
+            with self.assertRaises(CensusLimit):
+                source_bindings(text, 'hou', initializer=bad)
+        with self.assertRaises(CensusLimit):
+            source_bindings(text + '\ndef finish(): pass\n', 'hou', initializer='finish')
+        with self.assertRaises(CensusLimit):
+            source_bindings(text, 'hou', initializer='finish', max_nodes=1)
+
+    def test_saved_initializer_discovery_keeps_effects_and_alias_candidates_separate(self):
+        root = Path(__file__).resolve().parents[2]
+        evidence = json.loads((root / 'tests/integration/initializer-discovery-evidence.json').read_text())
+        self.assertTrue(evidence['complete'])
+        rows = evidence['bindings']
+        self.assertEqual(evidence['kind_counts'], dict(Counter(r['kind'] for r in rows)))
+        self.assertEqual(sum(r['kind'] == 'global_declaration' for r in rows), 96)
+        self.assertEqual(len(evidence['public_global_assignment_candidates']), 45)
+        self.assertTrue(all(not r['runtime_effect_established'] for r in evidence['public_global_assignment_candidates']))
+        calls = [r for r in rows if r['kind'] == 'opaque_call']
+        self.assertEqual({r['locations'][0]['callee'] for r in calls}, {'atexit.register', '__extendHOMWithDSOCode'})
+        self.assertTrue(all(r['initializer_binding_scope'] == 'opaque_effect' for r in calls))
+        aliases = evidence['module_aliases']
+        self.assertEqual(len(aliases), 36)
+        self.assertEqual(evidence['module_alias_classifications'],
+                         {'ancestor_back_reference': 32, 'ordinary_module_alias': 4})
+        self.assertTrue(all(r['representative_module_observed'] for r in aliases))
+        self.assertTrue(all(not r['direct_members'] for r in aliases if r['classification'] == 'ancestor_back_reference'))
+        functions = [m for r in aliases for m in r['direct_members'] if m['kind'] == 'function']
+        self.assertEqual(len(functions), 34)
+        self.assertEqual(sum(r['alias_target'] is None for r in functions), 26)
+        self.assertEqual(sum(bool(r['alias_target']) and r['alias_target'] == r['representative_target']
+                             for r in functions), 8)
+        for field in ('newly_typed', 'existing_signature_improvements', 'property_annotation_improvements',
+                      'native_usage_delta', 'installed_usage_delta'):
+            self.assertEqual(evidence[field], 0)
+        self.assertFalse(evidence['full_public_denominator_known'])
+        for key in ('adapter_ref', 'test_ref', 'metadata_basis_ref', 'primary_source_basis_ref'):
+            ref = evidence[key]
+            self.assertEqual(hashlib.sha256((root / ref['file']).read_bytes()).hexdigest(), ref['sha256'])
+
     def test_companion_registration_projection_keeps_source_and_public_routes_separate(self):
         text = """
 import hou
@@ -114,7 +196,9 @@ class Local:
         self.assertTrue(all(r['observed_exposure'] for r in public if r['annotation_status'] == 'unresolved_index'))
         for key in ('adapter_ref', 'test_ref', 'metadata_basis_ref', 'class_alias_basis_ref', 'primary_source_basis_ref'):
             ref = evidence[key]
-            self.assertEqual(hashlib.sha256((root / ref['file']).read_bytes()).hexdigest(), ref['sha256'])
+            content = ((root / ref['file']).read_bytes() if 'file' in ref else
+                       subprocess.check_output(['git', 'show', ref['source_revision'] + ':houdini/' + ref['path']], cwd=root))
+            self.assertEqual(hashlib.sha256(content).hexdigest(), ref['sha256'])
         for key in ('newly_typed', 'existing_signature_improvements', 'property_annotation_improvements',
                     'native_usage_delta', 'installed_usage_delta'):
             self.assertEqual(evidence[key], 0)
