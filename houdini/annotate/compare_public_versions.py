@@ -180,7 +180,7 @@ def pinned_json(path, expected):
 
 
 def verified_method_aliases(evidence, declarations):
-    """Accept only six inspected descriptor aliases, never infer inheritance."""
+    """Accept only twelve inspected descriptor aliases, never infer inheritance."""
     if (not isinstance(evidence, dict) or evidence.get('complete') is not True
             or evidence.get('runtime_version') != '22.0.508'
             or not isinstance(evidence.get('methods'), list)):
@@ -190,6 +190,12 @@ def verified_method_aliases(evidence, declarations):
                           'setInputsFromData', 'setOutputsFromData')]
     pairs += [('hou.ApexNode.' + name, 'hou.Node.' + name, 'hou.Node')
               for name in ('inputsWithIndices', 'outputsWithIndices')]
+    pairs += [('hou.webServer.ASGIWebSocket.' + name, '_hwebserver.PyWebSocket.' + name,
+               '_hwebserver.PyWebSocket') for name in ('accept', 'close', 'send')]
+    pairs += [('hou.webServer.haio.AsyncioHandle.cancelled', '_haio.PyAsyncioHandle.cancelled',
+               '_haio.PyAsyncioHandle')]
+    pairs += [('hou.webServer.haio.AsyncioTimer.' + name, '_haio.PyAsyncioTimer.' + name,
+               '_haio.PyAsyncioTimer') for name in ('cancel', 'when')]
     aliases = {}
     for row in evidence['methods']:
         if not isinstance(row, dict):

@@ -164,6 +164,34 @@ class PublicVersionsTest(unittest.TestCase):
         invented = dict(methods[0], historical_identity='hou.ApexNode.other')
         self.assertEqual(verified_method_aliases(dict(evidence, methods=[invented]), declarations), {})
 
+    def test_web_async_aliases_require_exact_owner_evidence(self):
+        pairs = [('hou.webServer.ASGIWebSocket.' + name, '_hwebserver.PyWebSocket.' + name,
+                  '_hwebserver.PyWebSocket') for name in ('accept', 'close', 'send')]
+        pairs += [('hou.webServer.haio.AsyncioHandle.cancelled', '_haio.PyAsyncioHandle.cancelled',
+                   '_haio.PyAsyncioHandle')]
+        pairs += [('hou.webServer.haio.AsyncioTimer.' + name, '_haio.PyAsyncioTimer.' + name,
+                   '_haio.PyAsyncioTimer') for name in ('cancel', 'when')]
+        declarations = {target: {'annotation_status': 'annotated_by_existing_check'}
+                        for _, target, _ in pairs}
+        methods = [{'historical_identity': identity, 'target_identity': target,
+                    'exists': True, 'same_descriptor': True, 'verified': True,
+                    'defining_class': owner} for identity, target, owner in pairs]
+        evidence = {'complete': True, 'runtime_version': '22.0.508', 'methods': methods}
+        self.assertEqual(verified_method_aliases(evidence, declarations),
+                         {identity: target for identity, target, _ in pairs})
+        for method in methods:
+            for field, value in [('exists', False), ('same_descriptor', False), ('verified', False),
+                                 ('defining_class', 'object'), ('target_identity', 'object.close'),
+                                 ('historical_identity', 'hou.webServer.WebSocket.other')]:
+                with self.subTest(identity=method['historical_identity'], field=field):
+                    changed = dict(method, **{field: value})
+                    self.assertEqual(verified_method_aliases(dict(evidence, methods=[changed]), declarations), {})
+        self.assertEqual(verified_method_aliases(evidence, {}), {})
+        for invalid in [None, {}, dict(evidence, methods=None),
+                        dict(evidence, methods=[None, 'invalid', {}]),
+                        dict(evidence, complete=1), dict(evidence, runtime_version='22.0.429')]:
+            self.assertEqual(verified_method_aliases(invalid, declarations), {})
+
     def test_versions_do_not_share_validation_credit(self):
         records = [{'id': 'hou.' + name, 'signature_typed': True,
                     'validation_status': 'finite_evidence_recorded',
