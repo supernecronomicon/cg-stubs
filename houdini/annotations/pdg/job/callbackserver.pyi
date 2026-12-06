@@ -1,3 +1,4 @@
+from pdg import CookError as CookError
 import threading
 from collections.abc import Mapping, Sequence
 from typing import Protocol, TypeAlias, TypedDict, Unpack

@@ -1,3 +1,4 @@
+from pdg import CookError as CookError, TypeRegistry as TypeRegistry
 from pdgjob.pdgmq import *
 from collections import Counter
 
