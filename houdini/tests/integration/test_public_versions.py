@@ -138,6 +138,40 @@ class PublicVersionsTest(unittest.TestCase):
             self.assertEqual(aliases['hou.Unknown'], 'Missing')
             self.assertIsNone(resolve('hou.CycleA.read', declarations, aliases, stars))
 
+    def test_rectangle_usage_counts_overloads_once(self):
+        root = Path(__file__).resolve().parents[2]
+        evidence = json.loads((root / 'tests/integration/bounding-rect-evidence.json').read_text())
+        expected = {'hou.BoundingRect.' + name for name in (
+            '__init__', 'isAlmostEqual', 'isValid', 'setTo', 'translate', 'scale',
+            'expand', 'min', 'max', 'size', 'center', 'getOffsetToAvoid',
+            'enlargeToContain', 'intersect', 'intersects', 'contains', 'closestPoint')}
+        self.assertEqual(set(evidence['functions']), expected)
+        self.assertEqual(len(evidence['functions']), 17)
+        native = evidence['native']
+        self.assertEqual({row['historical_identity'] for row in native['methods']}, expected)
+        self.assertEqual(len(native['methods']), 17)
+        self.assertTrue(all(row['gate_passed'] for row in native['methods']))
+        self.assertTrue(native['owned_operands_preserved'])
+        self.assertEqual(native['target_invocation_gates_passed'], 17)
+        by_name = {row['historical_identity'].rsplit('.', 1)[1]: row['observed']
+                   for row in native['methods']}
+        self.assertEqual(by_name['__init__']['forms'],
+                         ['empty', 'scalar_bounds', 'vector_corners', 'copy'])
+        self.assertTrue(by_name['__init__']['copy_independent'])
+        self.assertTrue(by_name['intersects']['rectangle_line_triangle'])
+        self.assertTrue(by_name['intersects']['each_true_false'])
+        self.assertEqual(by_name['setTo']['post_exception_state'], 'not inspected')
+        for field in ('newly_typed', 'existing_signature_improvements', 'property_annotation_improvements'):
+            self.assertEqual(evidence[field], 0)
+        installed_ref = evidence['installed_static']['evidence_ref']
+        installed = json.loads((root / installed_ref['file']).read_text())
+        self.assertEqual(set(installed['functions']), expected)
+        self.assertEqual(evidence['native_usage_delta'], 17)
+        self.assertEqual(installed['installed_usage_delta'], 17)
+        self.assertFalse(installed['installed_static']['source_shadow'])
+        for ref in [evidence['exercise_ref'], installed_ref, *evidence['caller_refs'], *evidence['priority_basis']]:
+            self.assertEqual(ref['sha256'], hashlib.sha256((root / ref['file']).read_bytes()).hexdigest())
+
     def test_adjacency_usage_counts_only_fourteen_existing_owners(self):
         root = Path(__file__).resolve().parents[2]
         evidence = json.loads((root / 'tests/integration/geometry-adjacency-evidence.json').read_text())
