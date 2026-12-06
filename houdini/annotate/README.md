@@ -1757,3 +1757,11 @@ All six FileTypeInfo, HandleType and NodeBundle spellings have selected-source d
 No declarations are added from documentation alone. The 23 UI annotation/prerequisite candidates remain separate, with no unchanged renderer retry. Next disposition the remaining 55 unparsed headings: 21 explicit enum/value candidates and 34 navigation references, preserving their separate roles rather than treating each as an API owner gap.
 
 New typing/signature/property and native/installed API-call deltas are zero. Cumulative newly typed remains 166, historical native links 657, installed links 696 and unresolved historical identities 499; full unique public denominator remains unknown. No SDK import, native/UI retry, stub/scanner change, wheel, installation, dependency or merge.
+
+### Final documentation heading shapes
+
+All 55 previously unparsed headings now have dispositions: 34 navigation references under related/subtopics sections and 21 explicit value-name candidates. Navigation references do not create owning API declarations. All 21 value names match existing annotated fields; 12 have stored opaque constant/unbound-descriptor records and nine Qt names remain outside frozen names with UI native prerequisites open. Documentation syntax does not establish runtime types or roles.
+
+The current 894 unsupported headings (443 hou plus 451 PDG) now have disposition accounting through the separate finite reports, while accepted scanner grammar and all unsupported statuses remain unchanged. This is not public API completeness or a canonical unique-owner denominator. No new owners, typing/signature/property improvements or native/installed API-call credit are claimed.
+
+Cumulative newly typed remains 166, historical native links 657, installed links 696 and unresolved historical identities 499; full public unique denominator remains unknown. Next reassess current PDG imported-class/source route gaps using existing mechanisms before another usage-only slice. No SDK import, native/UI retry, stub/scanner change, wheel, installation, dependency or merge.
