@@ -1,0 +1,21 @@
+import hou
+
+def check(a: hou.Vector2, b: hou.Vector3, c: hou.Vector4) -> None:
+    a.normalized(0)
+    wrong_a_normalized: str = a.normalized()
+    a.length(0)
+    wrong_a_length: str = a.length()
+    a.lengthSquared(0)
+    wrong_a_lengthSquared: str = a.lengthSquared()
+    b.normalized(0)
+    wrong_b_normalized: str = b.normalized()
+    b.length(0)
+    wrong_b_length: str = b.length()
+    b.lengthSquared(0)
+    wrong_b_lengthSquared: str = b.lengthSquared()
+    c.normalized(0)
+    wrong_c_normalized: str = c.normalized()
+    c.length(0)
+    wrong_c_length: str = c.length()
+    c.lengthSquared(0)
+    wrong_c_lengthSquared: str = c.lengthSquared()
