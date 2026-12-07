@@ -54435,7 +54435,7 @@ class hmath:
 
         """
     @staticmethod
-    def buildRotate(rx: float | _FloatSequence, ry: float = ..., rz: float = ..., order: str = ...) -> Matrix4:
+    def buildRotate(rx: float | _FloatSequence, ry: float = ..., rz: float = ..., order: Literal["xyz", "xzy", "yxz", "yzx", "zxy", "zyx"] = ...) -> Matrix4:
         '''
 
         buildRotate(rx, ry, rz, order=\\"xyz\\") -> hou.Matrix4
