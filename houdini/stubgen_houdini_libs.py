@@ -3325,7 +3325,11 @@ def export_imports(text: str, tree: ast.Module, names: set[str]) -> str:
 def remove_unused_imports(
     text: str, module: str, is_package: bool, names: set[tuple[str, str]]
 ) -> str:
-    """Remove the given `from origin import name`s from a stub, where the stub does not use them."""
+    """Remove unused unresolved imports, preserving explicit same-name exports.
+
+    A same-name alias declares an intentional export even when origin resolution
+    cannot find it. Retaining that declaration does not validate its runtime presence.
+    """
     tree = ast.parse(text)
     code = strip_strings_and_comments(text)
     lines = text.splitlines()
@@ -3338,6 +3342,7 @@ def remove_unused_imports(
             alias
             for alias in node.names
             if (origin, alias.name) in names
+            and alias.asname != alias.name
             and len(re.findall(rf"(?<![\w.]){alias.asname or alias.name}\b", code))
             == len(re.findall(rf"(?<![\w.]){alias.asname or alias.name}\b", statement))
         ]
