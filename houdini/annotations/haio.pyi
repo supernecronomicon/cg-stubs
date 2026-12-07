@@ -167,13 +167,13 @@ class ReadPipeTransport(BasePipeTransport):
 class WritePipeTransport(BasePipeTransport):
     def __init__(
         self,
-        loop: "HoudiniEventLoop",
+        loop: 'HoudiniEventLoop',
         f: _PipeFile,
         protocol: asyncio.BaseProtocol,
         waiter: asyncio.Future[None] | None = ...,
         extra: MutableMapping[str, object] | None = ...,
-        server: "AsyncioServer | None" = ...,
-    ) -> None: ...
+        server: 'AsyncioServer | None' = ...,
+    ) -> NoReturn: ...
     def writelines(self, list_of_data: Iterable[_Buffer]) -> None: ...
     def write(self, data: _Buffer) -> None: ...
     def can_write_eof(self) -> bool: ...
