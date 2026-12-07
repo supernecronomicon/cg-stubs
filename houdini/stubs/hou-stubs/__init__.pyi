@@ -31935,7 +31935,7 @@ class Cop2Node(OpNode):
 
 
         """
-    def setPixelsOfCookingPlaneFromString(self, values: bytes, component: str|None = ..., interleaved: bool = ..., depth: EnumValue[imageDepth]|None = ..., flip_vertically: bool = ...) -> None:
+    def setPixelsOfCookingPlaneFromString(self, values: Buffer | str, component: str|None = ..., interleaved: bool = ..., depth: EnumValue[imageDepth]|None = ..., flip_vertically: bool = ...) -> None:
         """
 
         setPixelsOfCookingPlaneFromString(self, values, component=None,
