@@ -2723,3 +2723,23 @@ Four milestones remain open: versioned unique public inventory/aliases/exclusion
 Completed: 4/4 documented native results in 14.24 seconds; 1/1 existing signature improved through 2/2 input refinements; 2/2 actual installed profiles, each 5/5 assertions and 4/4 checker-only rejections; 2165/2165 files and 2168/2168 RECORD. Wheel a0330f4ea6223586daf496c5f13200cbc3275b297b61d2af63e60ffe4c8e0895. One own build/install, zero unsupported selector or repeated native calls.
 
 Next: Assess the exact saved Qt factory/type-registration static correspondence as a new bounded discovery prerequisite before another unrelated usage slice; preserve actual runtime/UI admission limits and continue safe precision work. Full public goal remains open.
+
+### Record the conditional construction of the Qt namespace
+
+This pinned SDK-default static trace establishes one conditional factory-registration-construction edge for the known public Qt root. The factory and registration load the same typeinfo pointer slot, registration retains the source class, and the displayed normal wrapping path reaches that class through tp_new. This is new prerequisite evidence, not a new public owner or observed GUI alias.
+
+The result assumes successful original registration, unchanged class/clientdata, nonnull native return, ordinary class allocation and successful attribute attachment. Null-pointer and missing-clientdata alternatives remain explicit. Only selected normal paths are classified; unsaved cold exception regions, allocator/error branches and indirect Python operations prevent exhaustive failure or safety claims.
+
+Graphical startup imports companion code before the final Qt factory assignment. Selected explicit source assignments do not exclude transitive imports, compiled initialization, dynamic mutation, replacement registration or later changes. Actual public instance/class identity, patched-member availability and nonnull factory return remain unmeasured.
+
+Exactly five symbol records, five selected Python source files and the SDK CPython header support this bounded result. No Qt/Houdini import, native/GUI execution, new disassembly sweep, declarations, wheel or installation is part of this delivery. The previous 32-route crosswalk is preserved as a rejected duplicate accounting pass; routes are not recounted.
+
+Zero newly typed public functions/methods, existing signature/property improvements, discovered unique owners or native/installed usage links. Historical counts remain 775 native / 797 installed linked rows, 166 cumulative newly typed and 499 unresolved historical identities; new-target rows have 5 installed / 0 native links. Full unique public denominator remains unknown. Source shadows and static construction are not installed or native usage proof.
+
+Four completion milestones remain open: versioned unique public inventory/aliases/exclusions; per-owner annotation precision with properties separate; independent native/actual installed usage; reproducible whole hou+pdg generation/package. Arbitrary unsupplied custom configuration is not required for a pinned SDK-default denominator; the real shipped graphical branch cannot be omitted because headless startup deletes it.
+
+This single bounded evidence update outranks another unrelated usage-only sample because it resolves a previously unexamined binding prerequisite. Once recorded, it does not justify repeated static bookkeeping or unchanged GUI retries. Later runtime alias admission requires an independently admitted graphical initialization/provider boundary.
+
+Completed: 5/5 selected symbol records, 5/5 selected source files, 1/1 conditional construction edge; actual graphical binding 0/1. Existing source/native/installed evidence is retained under original scope.
+
+Next: Have the sole medium reviewer choose the next concrete discovery input or demonstrated precision/usage gap after this conditional edge is durable. Do not replay this trace, duplicate route accounting or unchanged graphical startup.
