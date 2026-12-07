@@ -54996,7 +54996,7 @@ class hmath:
 
         """
     @staticmethod
-    def combineLocalTransform(local: Matrix4, world: Matrix4, parent_local: Matrix4|None = ..., mode: EnumValue[scaleInheritanceMode] = ...) -> Matrix4:
+    def combineLocalTransform(local: Matrix4, parent_world: Matrix4, parent_local: Matrix4, mode: EnumValue[scaleInheritanceMode] = ...) -> Matrix4:
         """
 
         combineLocalTransform(local, world, parent_local=None,
@@ -55008,7 +55008,7 @@ class hmath:
 
         """
     @staticmethod
-    def extractLocalTransform(local: Matrix4, world: Matrix4, parent_local: Matrix4, mode: EnumValue[scaleInheritanceMode] = ..., effective_local: Matrix4|None = ...) -> Matrix4:
+    def extractLocalTransform(world: Matrix4, target_parent_world: Matrix4, target_parent_local: Matrix4, mode: EnumValue[scaleInheritanceMode] = ..., effective_local: Matrix4|None = ...) -> Matrix4:
         """
 
         extractLocalTransform(world, parent_world, parent_local,

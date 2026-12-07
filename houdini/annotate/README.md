@@ -2677,3 +2677,25 @@ The existing sole reviewer admitted no ready precision defect or new public-disc
 Completed: 12/12 fixed native predicate sign results in 13.55 seconds; 2/2 actual installed profiles, 12/12 result assertions and 4/4 wrong str-assignment rejections per profile; 2165/2165 package files and 2168/2168 RECORD entries. Wheel 15260ce8f156fd571d0ab975ab089017794d5ac1a158517fd8500b15265279c2 reused; zero builds or installations.
 
 Next: Continue sole review of the next concrete precision or admitted public-discovery boundary; if none ready, select bounded independent usage without claiming discovery. Do not repeat unchanged prerequisites or merge. Full public goal remains open.
+
+### Match local-transform keyword arguments to the native API
+
+Two existing signatures corrected, zero newly typed unique public functions/methods, property/return improvements or discovered owners. combineLocalTransform uses parent_world and requires non-None Matrix4 parent_local. extractLocalTransform uses world/target_parent_world/target_parent_local. Existing mode/effective_local, static method status, returns, docs and unrelated declarations preserved.
+
+One child measured thirteen forms: four positional/header returns match all sixteen finite float components of independently fixed translation matrices; nine rejected forms retain actual exception module/name/qualname without claiming exact builtin class identity. Each extract alternate name was separately substituted against a passing header control. Pure translations/default inheritance do not prove noncommuting matrix order, all mixed keyword combinations, nondefault modes or mutable effective_local behavior.
+
+Original installed baseline reporting failed on declaration-location notes; that failure and missing durable mypy subprocess exit code remain explicit. Ten actual saved errors/ten notes were recovered offline with provider/hash checks and a metadata-only destination recapture, without native or mypy rerun. This baseline is not corrected installed admission.
+
+Existing annotation merger and float-sequence normalizer produce byte-stable focused reapplication; only two selected argument lists change in the canonical overlay and shipped hou stub. A raw SDK focused merge preserves all unrelated AST; no fresh full frontend or full generation promotion.
+
+One combined own wheel installed offline/no-dependencies in the existing uv-managed consumer with disabled system packages, exact hash and destination identities verified. Both actual SDK/default profiles pass four supported-form assertions and seven isolated invalid-name/default rejections plus the listed geometric/scalar/identity/matrix/scheduler/polling/MQ callers and original checker fixtures. This is the retained command cohort, not every historical matrix fixture or exhaustive regression coverage. Twenty-six actual providers include hrecipes.rtypes; all 2165 source/wheel/installed files and 2168 RECORD entries match. Source shadow is not installed proof.
+
+One licensed two-core child with at least 8 GiB available, exact providers/version/source/input custody, deadlines, partial immediate /obj/named-context preservation, owned process cleanup and endpoint restoration. Thirty-nine direct Matrix4 fixture constructions and four readbacks earn no usage/typing credit; no unchanged native replay.
+
+Two first native and two first installed historical links yield 774 native / 796 installed. Cumulative newly typed 166, unresolved historical 499, new-target 5 installed / 0 native remain separate. Full public unique denominator is unknown. Public inventory, precise annotations, independent usage and reproducible whole generation remain four open milestones; original matrix/oriented-bounds/current-PDG/polling gates remain failed.
+
+This concrete signature discrepancy was prioritized over unrelated usage-only work. External Qt dependency inspection is not discovery of a public hou/pdg owner. Next discovery requires one exact active public exposure absent from the map with canonical owner relevance, then bounded loader/provider admission. No disposed census or unchanged UI/Tractor retry; six Tractor exports remain unresolved.
+
+Completed: 13/13 native forms in 13.55 seconds, 4/4 fixed returns and 9/9 rejected forms; 2/2 existing signatures improved; 2/2 actual installed profiles with 4/4 supported assertions and 7/7 invalid argument forms each; 2165/2165 files and 2168/2168 RECORD. Wheel a27ca8bbf5a0d757eaff521963a631bec88ffd968030b2aff9c78eab92ff8fff. One own build/install; no additional native run.
+
+Next: Review next concrete precision or owner-producing public discovery boundary; continue bounded independent work without replaying unchanged prerequisites or merging. Full public goal remains open.
