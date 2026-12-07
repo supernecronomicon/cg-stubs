@@ -1,0 +1,28 @@
+from typing import assert_type
+import hou
+
+def check(node: hou.Node, dot: hou.NetworkDot, dynamic: bool) -> None:
+    assert_type(node.inputsWithIndices(), list[tuple[hou.NetworkMovableItem, int, int]])
+    assert_type(node.inputsWithIndices(use_names=False), list[tuple[hou.NetworkMovableItem, int, int]])
+    assert_type(node.inputsWithIndices(False, False, False), list[tuple[hou.NetworkMovableItem, int, int]])
+    assert_type(node.inputsWithIndices(use_names=True), list[tuple[hou.NetworkMovableItem, str, str]])
+    assert_type(node.inputsWithIndices(False, False, True), list[tuple[hou.NetworkMovableItem, str, str]])
+    assert_type(node.inputsWithIndices(use_names=dynamic), list[tuple[hou.NetworkMovableItem, int, int]] | list[tuple[hou.NetworkMovableItem, str, str]])
+    assert_type(node.outputsWithIndices(), list[tuple[hou.NetworkMovableItem, int, int]])
+    assert_type(node.outputsWithIndices(use_names=False), list[tuple[hou.NetworkMovableItem, int, int]])
+    assert_type(node.outputsWithIndices(False, False), list[tuple[hou.NetworkMovableItem, int, int]])
+    assert_type(node.outputsWithIndices(use_names=True), list[tuple[hou.NetworkMovableItem, str, str]])
+    assert_type(node.outputsWithIndices(False, True), list[tuple[hou.NetworkMovableItem, str, str]])
+    assert_type(node.outputsWithIndices(use_names=dynamic), list[tuple[hou.NetworkMovableItem, int, int]] | list[tuple[hou.NetworkMovableItem, str, str]])
+    assert_type(dot.inputsWithIndices(), list[tuple[hou.NetworkMovableItem, int, int]])
+    assert_type(dot.inputsWithIndices(use_names=False), list[tuple[hou.NetworkMovableItem, int, int]])
+    assert_type(dot.inputsWithIndices(False, False, False), list[tuple[hou.NetworkMovableItem, int, int]])
+    assert_type(dot.inputsWithIndices(use_names=True), list[tuple[hou.NetworkMovableItem, str, str]])
+    assert_type(dot.inputsWithIndices(False, False, True), list[tuple[hou.NetworkMovableItem, str, str]])
+    assert_type(dot.inputsWithIndices(use_names=dynamic), list[tuple[hou.NetworkMovableItem, int, int]] | list[tuple[hou.NetworkMovableItem, str, str]])
+    assert_type(dot.outputsWithIndices(), list[tuple[hou.NetworkMovableItem, int, int]])
+    assert_type(dot.outputsWithIndices(use_names=False), list[tuple[hou.NetworkMovableItem, int, int]])
+    assert_type(dot.outputsWithIndices(False, False), list[tuple[hou.NetworkMovableItem, int, int]])
+    assert_type(dot.outputsWithIndices(use_names=True), list[tuple[hou.NetworkMovableItem, str, str]])
+    assert_type(dot.outputsWithIndices(False, True), list[tuple[hou.NetworkMovableItem, str, str]])
+    assert_type(dot.outputsWithIndices(use_names=dynamic), list[tuple[hou.NetworkMovableItem, int, int]] | list[tuple[hou.NetworkMovableItem, str, str]])
