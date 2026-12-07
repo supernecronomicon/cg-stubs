@@ -16,7 +16,7 @@ import _pdg
 from pdg.job.callbackserver import CallbackServerAPI
 from pdg.types.schedulers.tbdeadline_utils import DeadlineCmdInteractive
 from pdg.utils.mq import MQInfo
-from pdgutils import PDGNetMQRelay
+from pdgutils import PDGNetMQRelay as PDGNetMQRelay
 
 # The task file's JSON, which the PDGDeadline plugin reads to run a work item.
 class _TaskJSON(TypedDict):
