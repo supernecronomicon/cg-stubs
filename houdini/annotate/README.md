@@ -3219,3 +3219,13 @@ One native child passed 6/6 cases with exact None returns or ValueError, unchang
 Historical native links 846, installed links 868; cumulative newly typed 166, unresolved historical 499. New-target installed 5/native 0 stays separate. Full unique public denominator remains unknown. Canonical discovery, annotation precision, independent usage and fresh whole hou+pdg generation remain open milestones.
 
 Next: Continue sole-reviewer selection of the next specific public discovery or annotation gap. Smallest owner discovery is normal public hou.qt class/member/MRO/alias correspondence; it needs an evidenced supported changed bootstrap or compatible graphical device. No unchanged UI/prefix/Tractor retry or automatic usage-only priority.
+
+### Require checks before using transport socket addresses
+
+The transport socket wrapper accepts socket-like inputs without restricting their address family. Actual Unix socket getters return strings, which contradicted the old IP-tuple-only result types. Both getters now return object, so callers must check the value before using its shape. The shared IP alias and other methods remain unchanged. Two existing signature corrections; zero newly typed owners.
+
+One native child passed 6/6 fresh/cached reads: four Unix empty strings and two IPv4 tuples. All three owned sockets remained valid and independently closed; SDK-free controls passed 32/32. The actual installed pre-edit baseline reproduced two result-type mismatches. Both corrected actual installed profiles pass 2/2, with two object-boundary assertions, four narrowed-usage assertions and two rejected unchecked result uses. All preserved callers, 26 providers including hrecipes.rtypes, stub bytes 2165/2165 and RECORD 2168/2168 pass.
+
+Historical native links 848, installed links 870; cumulative newly typed 166, unresolved historical 499. New-target installed 5/native 0 stays separate. Full unique public denominator remains unknown. Canonical discovery, annotation precision, independent usage and fresh whole hou+pdg generation remain open milestones.
+
+Next: Continue sole-reviewer selection of the next specific public discovery or annotation gap. Smallest owner discovery is normal public hou.qt class/member/MRO/alias correspondence; it needs an evidenced supported changed bootstrap or compatible graphical device. No unchanged UI/prefix/Tractor retry or automatic usage-only priority.
