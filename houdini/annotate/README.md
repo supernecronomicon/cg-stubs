@@ -3181,3 +3181,19 @@ Newly typed public functions/methods, existing-signature/property improvements, 
 Completed: hou groups 19/19 and cleanup 5/5; PDG sources 59/59, selected modules 60/60 and packaging outputs 2/2; declarations 10,196/10,196 and 4,571/4,571; unchanged distributed files 2,165/2,165. Original failed gates remain failed.
 
 Next: After this current-generation checkpoint, sole-review the next concrete public-discovery or annotation prerequisite before selecting further usage-only work. Keep unresolved Qt initializer/graphical and six Tractor export prerequisites explicit; do not replay unchanged frontends or successful native/installed cases.
+
+### Keep connection indices and names distinct in type checks
+
+Default and false connection reads now expose integer port indices; true reads expose string names. Dynamic booleans retain a sound union of the two homogeneous list types. Four existing public declaration contracts are refined on Node and NetworkDot; these share two SDK function implementations. Newly typed unique owners, properties and public discoveries remain zero.
+
+One reviewed native child passed 16/16 calls across four public spellings in 13.73 seconds on an owned node/dot chain. Live code/provider/default/global bindings, returned values and native handle identity were checked; cleanup and endpoint restoration passed. No Apex instance, VOP/COP label, subnet or fanout behavior is claimed.
+
+Both actual installed profiles pass with 63 additional caller keys plus two baseline keys: 24 precise-result assertions, four inherited Apex assertions, four read-only Sequence assignments and 12 new checker-only rejections each. All 2,165 source/wheel/consumer files match, with actual providers including hrecipes.rtypes. The unchanged historical Apex fixture retains two expected exact-type assertion differences; broad mutable-list assignment compatibility is not preserved or claimed.
+
+The single own wheel was installed offline without dependencies in the existing isolated uv consumer. Its SHA256 is 9dea0c48ff8445adfb071b678d111ca689fb793ceff3b6ac44d40c396cba381a. Only the hou stub changed. Original preparation NoGos and the unexecuted object-identity packet remain recorded; no native retry occurred. SDK-free observer controls pass 23/23.
+
+Only two historical rows concern Apex aliases. They gain installed evidence, while their actual Apex native receiver gap stays open. Historical links are 842 native/866 installed; cumulative newly typed stays 166, unresolved identities 499, and the separate new-target cohort remains five installed/zero native. Full unique denominator is unknown. All four completion milestones remain open; focused generator continuity does not establish fresh whole generation.
+
+Completed: declaration groups 4/4; finite native calls 16/16; installed profiles 2/2; distributed bytes 2,165/2,165; observer controls 23/23. New typing delta 0; existing-signature improvements 4.
+
+Next: Continue sole-reviewed public discovery or concrete annotation prerequisites before another usage-only slice. Full canonical public denominator remains unknown; preserve unresolved graphical initializer/provider and Tractor export boundaries without unchanged native retries.
