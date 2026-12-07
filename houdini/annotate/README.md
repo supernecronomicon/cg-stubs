@@ -2659,3 +2659,21 @@ The existing sole reviewer admitted no ready precision defect or new public-disc
 Completed: 36/36 fixed native scalar results in 13.47 seconds; 2/2 actual installed profiles, 36/36 result assertions and 10/10 wrong str-assignment rejections per profile; 2165/2165 package files and 2168/2168 RECORD entries. Wheel 15260ce8f156fd571d0ab975ab089017794d5ac1a158517fd8500b15265279c2 reused; zero builds or installations.
 
 Next: Continue sole review of the next concrete precision or admitted public-discovery boundary; if none ready, select bounded independent usage without claiming discovery. Do not repeat unchanged prerequisites or merge. Full public goal remains open.
+
+### Check sidedness and containment predicate results
+
+Finite usage for four existing typed geometric predicate functions only. Zero newly typed functions/methods, existing-signature/input/return/property improvements or discovered unique owners. Inherited declarations earn zero new typing credit.
+
+Twelve fixed calls cover sidedness and circle/sphere containment for listed orientations. Exact finite float type with predeclared sign or exact boundary zero required. Rational determinant magnitude is rationale only. No arbitrary orientation, near-degenerate robustness or full-domain proof. Original pre-execution magnitude NoGo remains archived; corrected before publication or observation.
+
+One reviewed licensed child, two cores and at least 8 GiB available memory; direct SDK bindings/providers/version, source/input custody, deadlines, partial immediate /obj/named-context preservation, process cleanup and endpoint restoration pass. Scalar setup/readback helpers receive no credit. Raw judgments remain pending; separate outcome review admits each owner independently.
+
+The unchanged reviewed wheel is reused with zero builds/installations. Both actual SDK/default profiles pass 12 float assertions and 4 wrong str-assignment rejections plus all prior identity/matrix/scheduler/polling/MQ/original callers. Actual loaded providers include hrecipes.rtypes; 2165 source/wheel/installed files and 2168 RECORD entries match. Source shadow is not installed proof.
+
+Four first native and four first installed historical links yield 772 native/794 installed. Newly typed remains 166; 499 historical identities unresolved; new-target 5 installed/0 native. Full public unique denominator remains unknown. Inventory, annotation precision, independent usage and reproducible whole generation remain four open milestones. Earlier failed gates stay failed.
+
+The existing sole reviewer admitted no ready precision defect or new public-discovery cohort in this assessed boundary. This finite fallback is not discovery or global completeness. A concrete newly active package/configuration root or selected asset with bounded source/loader admission outranks unrelated usage. No repeat 829-source census, unchanged Qt/UI/Tractor retry or new dependency. Six Tractor export decisions remain unresolved and full generation promotion stays false.
+
+Completed: 12/12 fixed native predicate sign results in 13.55 seconds; 2/2 actual installed profiles, 12/12 result assertions and 4/4 wrong str-assignment rejections per profile; 2165/2165 package files and 2168/2168 RECORD entries. Wheel 15260ce8f156fd571d0ab975ab089017794d5ac1a158517fd8500b15265279c2 reused; zero builds or installations.
+
+Next: Continue sole review of the next concrete precision or admitted public-discovery boundary; if none ready, select bounded independent usage without claiming discovery. Do not repeat unchanged prerequisites or merge. Full public goal remains open.
