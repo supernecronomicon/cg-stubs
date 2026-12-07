@@ -54399,8 +54399,31 @@ class hmath:
           > forward_x = hou.hmath.buildTranslate(hou.Vector3(1, 0, 0))
 
         """
+    @typing.overload
     @staticmethod
-    def buildScale(sx: float | _FloatSequence, sy: float = ..., sz: float = ...) -> Matrix4:
+    def buildScale(sx: float, sy: float, sz: float, /) -> Matrix4:
+        """
+
+        buildScale(sx, sy, sz) -> hou.Matrix4
+
+            Returns a transformation matrix containing only a scale. You can
+            build more complex transformations by multiplying this with another
+            transform matrix.
+
+            You can supply three float values for x, y, and z, or a sequence of
+            three floats, or a hou.Vector3. To apply a uniform scale, use the
+            same value for x, y, and z, or use hou.hmath.buildUniformScale.
+
+          > stretch = hou.hmath.buildScale(2, 1, 1)
+          > uniform = hou.hmath.buildScale(hou.Vector3(2, 2, 2))
+
+            See hou.Geometry.createNURBSSurface for an example.
+
+
+        """
+    @typing.overload
+    @staticmethod
+    def buildScale(sx: _FloatSequence, /) -> Matrix4:
         """
 
         buildScale(sx, sy, sz) -> hou.Matrix4
@@ -54436,8 +54459,27 @@ class hmath:
           > stretch = hou.hmath.buildUniformScale(1.1 * scale_factor)
 
         """
+    @typing.overload
     @staticmethod
-    def buildShear(shearx: float | _FloatSequence, sheary: float = ..., shearz: float = ...) -> Matrix4:
+    def buildShear(shearx: float, sheary: float, shearz: float, /) -> Matrix4:
+        """
+
+        buildShear(shearx, sheary, shearz) -> hou.Matrix4
+
+            Returns a transformation matrix containing only a shear. You can
+            build more complex transformations by multiplying this with another
+            transform matrix.
+
+            You can supply three float values for x, y, and z, or a sequence of
+            three floats, or a hou.Vector3.
+
+            See Wikipedia's shear matrix page for more information.
+
+
+        """
+    @typing.overload
+    @staticmethod
+    def buildShear(shearx: _FloatSequence, /) -> Matrix4:
         """
 
         buildShear(shearx, sheary, shearz) -> hou.Matrix4
