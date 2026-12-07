@@ -3209,3 +3209,13 @@ Both prior actual installed profiles are reused after 75 input pins, 2,165 sourc
 Completed: actual Apex owners 2/2; finite calls 8/8; known owned IDs absent 3/3; lifecycle controls 61/61; prior actual installed profiles reused 2/2; unchanged files 2,165/2,165. Historical unresolved 499 and separate new-target installed 5/native 0 remain visible. Full unique SDK-default denominator is unknown. Canonical inventory, per-owner annotation precision, independent usage and fresh whole hou+pdg generation/package remain open.
 
 Next: Assess the next concrete public discovery or annotation prerequisite with the sole reviewer; no automatic usage slice or unchanged graphical/Tractor probe. Full unique denominator remains unknown.
+
+### Describe transport socket calls that cannot return
+
+The transport wrapper rejects blocking mode and an unlimited timeout. Literal True for setblocking and None for settimeout now tell the checker that the call cannot return normally. False/zero and dynamic bool/float/optional callers remain accepted. Both methods were already typed: two existing-signature improvements, zero newly typed owners.
+
+One native child passed 6/6 cases with exact None returns or ValueError, unchanged socket state and owned descriptor cleanup; SDK-free controls 25/25. The installed pre-edit baseline reproduced 4 implicit-return errors; the corrected own wheel passes both actual installed profiles 2/2, four control-flow functions, eight compatibility assertions and four invalid-call rejections. Actual provider paths, including hrecipes.rtypes, package bytes 2165/2165 and RECORD 2168/2168 pass; preserved regressions retain their explicit expected diagnostics. No source-shadow installed claim.
+
+Historical native links 846, installed links 868; cumulative newly typed 166, unresolved historical 499. New-target installed 5/native 0 stays separate. Full unique public denominator remains unknown. Canonical discovery, annotation precision, independent usage and fresh whole hou+pdg generation remain open milestones.
+
+Next: Continue sole-reviewer selection of the next specific public discovery or annotation gap. Smallest owner discovery is normal public hou.qt class/member/MRO/alias correspondence; it needs an evidenced supported changed bootstrap or compatible graphical device. No unchanged UI/prefix/Tractor retry or automatic usage-only priority.
