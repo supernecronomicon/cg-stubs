@@ -54363,8 +54363,27 @@ class hmath:
 
 
         """
+    @typing.overload
     @staticmethod
-    def buildTranslate(tx: float | _FloatSequence, ty: float = ..., tz: float = ...) -> Matrix4:
+    def buildTranslate(tx: float, ty: float, tz: float, /) -> Matrix4:
+        """
+
+        buildTranslate(tx, ty, tz) -> hou.Matrix4
+
+            Returns a transformation matrix containing only a translation. You
+            can build more complex transformations by multiplying this with
+            another transform matrix.
+
+            You can supply three float values for x, y, and z, or a sequence of
+            three floats, or a hou.Vector3.
+
+          > forward_z = hou.hmath.buildTranslate(0, 0, 1)
+          > forward_x = hou.hmath.buildTranslate(hou.Vector3(1, 0, 0))
+
+        """
+    @typing.overload
+    @staticmethod
+    def buildTranslate(tx: _FloatSequence, /) -> Matrix4:
         """
 
         buildTranslate(tx, ty, tz) -> hou.Matrix4
