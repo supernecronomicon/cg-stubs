@@ -54434,8 +54434,34 @@ class hmath:
 
 
         """
+    @typing.overload
     @staticmethod
-    def buildRotate(rx: float | _FloatSequence, ry: float = ..., rz: float = ..., order: Literal["xyz", "xzy", "yxz", "yzx", "zxy", "zyx"] = ...) -> Matrix4:
+    def buildRotate(rx: float, ry: float, rz: float, order: Literal["xyz", "xzy", "yxz", "yzx", "zxy", "zyx"] = ..., /) -> Matrix4:
+        '''
+
+        buildRotate(rx, ry, rz, order=\\"xyz\\") -> hou.Matrix4
+
+            Returns a transformation matrix containing only a rotation, given
+            Euler angles in degrees. You can build more complex transformations
+            by multiplying this with another transform matrix.
+
+            You can supply three float values for x, y, and z, or a sequence of
+            three floats, or a hou.Vector3.
+
+          > xform1 = hou.hmath.buildRotate(45, 45, 0)
+          > xform2 = hou.hmath.buildRotate(hou.Vector3(90, 0, 90))
+
+            order
+                A string containing a permutation of the letters x, y, and z
+                that controls the order of rotations.
+
+            See Wikipedia\'s Euler angles page for more information.
+
+
+        '''
+    @typing.overload
+    @staticmethod
+    def buildRotate(rx: _FloatSequence, order: Literal["xyz", "xzy", "yxz", "yzx", "zxy", "zyx"] = ..., /) -> Matrix4:
         '''
 
         buildRotate(rx, ry, rz, order=\\"xyz\\") -> hou.Matrix4
