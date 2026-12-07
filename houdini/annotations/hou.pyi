@@ -16,6 +16,7 @@ import pdg
 from hrecipes import rtypes
 from hrecipes.api import Ref
 from houtypes import JSONValue, RadialMenuKwargs, ViewerHandleInitKwargs
+import typing
 import typing_extensions
 from typing_extensions import ReadOnly
 
@@ -2840,6 +2841,8 @@ class hmath:
     def combineLocalTransform(local: Matrix4, parent_world: Matrix4, parent_local: Matrix4, mode: EnumValue[scaleInheritanceMode] = ...) -> Matrix4: ...
     @replace
     def extractLocalTransform(world: Matrix4, target_parent_world: Matrix4, target_parent_local: Matrix4, mode: EnumValue[scaleInheritanceMode] = ..., effective_local: Matrix4|None = ...) -> Matrix4: ...
+    @replace
+    def slerpTransforms(xforms: typing.Iterable[Matrix4], input_weights: Sequence[float], normalize_weigths: bool = True, slerp_method: Literal[0, 1] | bool = 1, slerp_flip_mehtod: Literal[0, 1] | bool = 1) -> Matrix4: ...
 
 class Geometry:
     @type_check_only

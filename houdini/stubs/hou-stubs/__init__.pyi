@@ -55023,7 +55023,7 @@ class hmath:
 
         """
     @staticmethod
-    def slerpTransforms(xforms: typing.Iterable[Matrix4], input_weights: _FloatSequence, normalize_weigths: bool = True, slerp_method: int = 1, slerp_flip_mehtod: int = 1) -> Matrix4:
+    def slerpTransforms(xforms: typing.Iterable[Matrix4], input_weights: _FloatSequence, normalize_weigths: bool = True, slerp_method: Literal[0, 1] | bool = 1, slerp_flip_mehtod: Literal[0, 1] | bool = 1) -> Matrix4:
         """
 
         slerpTransforms( xforms, input_weights, normalize_weights, slerp_method,
