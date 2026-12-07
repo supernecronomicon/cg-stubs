@@ -2587,3 +2587,21 @@ Zero newly typed public functions/methods, existing-signature refinements, prope
 Completed: two runtime membership routes, two export corrections, both actual installed profiles, two canonical-return assertions and two public-import rejections per profile; 2,165/2,165 package bytes and 2,168/2,168 RECORD entries. Wheel 4498f6aed0b2ba83b3e7c205807a2ed2fbaa607ec729bf810b51d28c19bfe11e.
 
 Next priority: sole-review the concrete packaging loss of seven existing public class exports before selecting more usage-only work. Full goal remains open; no merge.
+
+### Keep explicit class exports during stub packaging
+
+The existing unresolved-import cleanup now preserves exact same-name export aliases. It continues removing unused unresolved implicit imports and renamed aliases; used imports and unrelated origins retain existing behavior. Private self-aliases also remain intentional declarations. This does not prove that an export exists at runtime.
+
+The original exact helper fails six of eleven controls, including seven real MQ exports. The changed helper passes eleven of eleven. Portable retained controls reproduce both states with failing/passing exit status. No new resolver, module-specific exception or export framework is added.
+
+Two actual guarded packaging passes complete over 59 retained source frontends and a reused processed compiled artifact. Corrected qualified MQ dependency artifacts are reused; no new frontend, SDK import, Hython, constructor or compiled cleanup occurs. Each 62-file output is deterministic and retains seven measured class exports, three relay exports and both qualified getter results without false polling exports. This is a finite packaging correction, not a fresh complete pipeline.
+
+All 4,571 declaration groups and 60 non-import ASTs match current shipped stubs, with only the previously exact checked callback docstring/field ordering accounted for. Twenty byte differences and 24 import-binding differences across eleven modules remain recorded. Eight public export differences (two relay routes and six Tractor scheduler class routes) remain unresolved; typing support import differences are also unpromoted. Full generation promotion stays false. Earlier failed gates are unchanged.
+
+No shipped stub bytes changed. Exact current wheel/source/installed 2,165-file equality and both prior actual provider reports are rehashed; twenty provider paths per profile include hrecipes.rtypes. Prior native class identity proof is retained. This is reuse of actual installed evidence, not a new checker run, provider observation, generated-candidate installation or source-shadow validation. Zero new wheels or installations.
+
+Zero newly typed public functions/methods, existing-signature or property improvements, discovered owners or native/installed API usage rows. Newly typed remains 166, historical links 756 native/778 installed, unresolved historical identities 499, new target 5 installed/0 native. Full public unique denominator remains unknown. Public inventory, annotation precision, independent usage and reproducible whole generation remain four open milestones.
+
+Completed: helper controls 11/11, finite packaging passes 2/2, files 62/62 per pass, seven class exports and three relay exports per pass, 60/60 non-import ASTs and 4,571/4,571 declaration groups. Both exact existing installed profiles are reused; no new native, frontend, checker, build or installation.
+
+Next priority: Sole-review exact stored relay memberships in already admitted HQueue/local modules; retain six Tractor-dependent routes and other import differences separately. No unchanged native or source census replay. Full public goal remains open; no merge.
