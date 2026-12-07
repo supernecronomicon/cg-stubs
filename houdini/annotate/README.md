@@ -2743,3 +2743,23 @@ This single bounded evidence update outranks another unrelated usage-only sample
 Completed: 5/5 selected symbol records, 5/5 selected source files, 1/1 conditional construction edge; actual graphical binding 0/1. Existing source/native/installed evidence is retained under original scope.
 
 Next: Have the sole medium reviewer choose the next concrete discovery input or demonstrated precision/usage gap after this conditional edge is durable. Do not replay this trace, duplicate route accounting or unchanged graphical startup.
+
+### Check plane intersections and component-built transforms
+
+Two existing typed owners receive finite usage evidence: hou.hmath.intersectPlane returns two fixed axis-plane intersections, including a point behind the line origin; hou.hmath.buildTransform returns the complete fixed matrices for pure translation and diagonal scale from complete six-key component mappings. All 38 finite float components matched independent literal expectations at absolute tolerance 1e-10 and relative tolerance zero.
+
+Four native calls, eight Vector3 input constructions and four bounded returned-value snapshots were made in one licensed two-core child. Setup and readback helpers earn no owner or typing credit. No degenerate plane, zero line direction, invalid component mapping, rotation/shear/pivot interaction or general transform-order semantics is established. Native plane calls are positional; the installed keyword form is static proof only.
+
+The original launch retention gate failed before any Hython execution because rejected readbacks would discard safe failure observations. That NoGo and original packet remain immutable and original_retention_gate_passed stays false. Corrected snapshots preserve bounded component counts, types, primitive values and nonfinite/unknown tags. Twenty-two pure controls cover both owners, wrong values/shapes/types, nonfinite/opaque components, later-form survival and deadlines; fake controls are not SDK evidence.
+
+Both actual installed SDK/default profiles pass four positive assertions and reject four checker-only invalid forms. All 26 actual own providers include hrecipes.rtypes; 2165 source/wheel/installed files and 2168 RECORD entries match unchanged wheel a0330f4ea6223586daf496c5f13200cbc3275b297b61d2af63e60ffe4c8e0895. No package build or installation occurred. The prior named caller cohort is retained, not every historical fixture or the default full-provider obligation. Source shadow is not installed proof, and checker-only invalid forms never execute in Houdini.
+
+Exact native providers/version, source/input custody, two-core affinity, at least 8 GiB available-memory admission, process deadlines/cleanup and licensed endpoint restoration passed. Immediate /obj children and named PDG contexts were preserved; this is partial preservation, not a whole-scene snapshot. The native run was not repeated.
+
+Zero newly typed unique public functions/methods, existing-signature improvements, property refinements or discovered unique owners. Two first native and two first installed historical links yield 777 native / 799 installed linked rows. Cumulative newly typed remains 166, unresolved historical identities 499, and new-target links 5 installed / 0 native. Full unique public denominator remains unknown; loaded cohorts are not the full target.
+
+Four completion milestones remain open: a versioned unique SDK-default public inventory with aliases/exclusions and configuration bounds; per-owner annotation precision with properties separate; independent native/actual installed usage; reproducible whole hou+pdg generation/package. The independently reviewed conditional Qt construction edge is durable in the preceding delivery but actual graphical binding remains unmeasured. Do not replay the 32-route accounting, five-symbol static trace, unchanged UI or Tractor prerequisites. Arbitrary unsupplied custom configuration is not required for a pinned SDK-default denominator. Original failed matrix, oriented-bounds, current-PDG, polling and local-transform reporting gates remain explicit under original inputs.
+
+Completed: 4/4 fixed native results in 13.84 seconds; 2/2 actual installed profiles, each 4/4 assertions and 4/4 checker-only rejections; 2165/2165 files and 2168/2168 RECORD. New unique typing 0; existing signatures improved 0; new native/installed owner links 2/2 each.
+
+Next: Continue the full public goal through the next concrete missing discovery input or demonstrated precision/usage gap, selected with the existing sole medium reviewer; no replay of durable Qt static evidence or unchanged UI/Tractor prerequisites. Full public goal remains open.
