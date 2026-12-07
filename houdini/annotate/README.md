@@ -3165,3 +3165,19 @@ All four full-goal milestones remain open: canonical SDK-default public owners/a
 Completed: native owners 4/4 and calls 8/8; prior actual installed profiles reused 2/2; source/wheel/installed files 2165/2165 and RECORD entries 2168/2168. New typing, signature/property improvements and discovered-owner credit are all zero.
 
 Next: At the next safe checkpoint, reassess a concrete annotation defect or coherent owner-producing public discovery barrier before selecting further usage-only work; retain unknown full denominator and all four milestones. Do not replay unchanged Qt/UI/Tractor or successful native comparisons. Full public goal remains open.
+
+### Validate current hou and PDG typing changes through generation
+
+The current corrections survive their selected generation steps: all 19 changed hou annotation groups and all 10,196 shipped declaration groups match after five cleanup steps from the verified retained pre-overlay artifact. One guarded cleanup child completed in 54.28 seconds, with eight builtin metadata queries, zero target SDK API calls and no constructor probes. Native frontends and unchanged prefix phases were reused.
+
+One source-only PDG frontend pass refreshed all 59 modules together in 28.76 seconds. Exactly five staged/raw files changed; the other 54 raw outputs matched. Two packaging passes in one 13.07-second process produced identical 62-file outputs using the verified retained compiled cleanup artifact. All 4,571 declaration groups and 60 non-import ASTs match shipped contracts. Seven class exports, three relay exports, both private polling results and both private scheduler dependencies survive.
+
+Fourteen previously reviewed typing-support import differences and six unresolved Tractor exports remain unpromoted; both sides of their earlier byte comparisons still match. Hou retains recorded declaration ordering and duplicate/unused import differences. Whole-file promotion and fresh whole hou+pdg generation remain false. The 149 raw-SDK merge diagnostics are phase differences, not 149 demonstrated generation defects.
+
+Shipped stubs, the current wheel and all 2,165 installed files are unchanged. Both prior actual installed profiles are reused with their original limits: 59 additional caller keys plus two baseline keys and 26 providers including hrecipes.rtypes per profile. No new wheel, installation or checker run; the generated candidates were not installed.
+
+Newly typed public functions/methods, existing-signature/property improvements, discovered unique owners and native/installed usage deltas are zero. Cumulative newly typed remains 166; historical links 842 native/864 installed, unresolved historical identities 499, and new-target links five installed/zero native. The full public unique denominator is unknown. Inventory, annotation precision, independent usage and reproducible whole generation remain four open milestones. The stale audit selection checkpoint is reconciled with this result; the prior checkpoint remains historical.
+
+Completed: hou groups 19/19 and cleanup 5/5; PDG sources 59/59, selected modules 60/60 and packaging outputs 2/2; declarations 10,196/10,196 and 4,571/4,571; unchanged distributed files 2,165/2,165. Original failed gates remain failed.
+
+Next: After this current-generation checkpoint, sole-review the next concrete public-discovery or annotation prerequisite before selecting further usage-only work. Keep unresolved Qt initializer/graphical and six Tractor export prerequisites explicit; do not replay unchanged frontends or successful native/installed cases.
