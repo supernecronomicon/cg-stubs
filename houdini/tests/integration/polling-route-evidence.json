@@ -1,0 +1,1304 @@
+{
+  "schema": 1,
+  "version": "22.0.508",
+  "passed": true,
+  "task": "Check whether MQ modules expose the polling-client class",
+  "source_revision_before_change": "d221e9bee38ae7bdeb838c5dbddc678e5eebeb6e",
+  "routes": [
+    "pdg.utils.mq.PDGNPollingClient",
+    "pdg.utils.simple_mq.PDGNPollingClient"
+  ],
+  "exercise_refs": [
+    {
+      "file": "tests/integration/polling_route_native.py",
+      "sha256": "c7552d05729cdebffee5c6c6257ca88922a090fc6523984ddb7aa837723c83a0"
+    }
+  ],
+  "caller_refs": [
+    {
+      "file": "tests/integration/polling_route_positive.py",
+      "sha256": "5d3c5b46dfa6fb6e2568c8cc75187e9e05028705cb8847b8d188686978d87085"
+    },
+    {
+      "file": "tests/integration/polling_route_negative.py",
+      "sha256": "b7a1249da0db114634e3e89616a9ef84355c05e10fa6678bc66b2ef1a7ae08b8"
+    },
+    {
+      "file": "tests/integration/polling-route-expected-diagnostics.json",
+      "sha256": "a7af3eb3aa8443f926aafde0a952e5e1454285fd38b812e087268fc2b18233b9"
+    }
+  ],
+  "overlay_refs": [
+    {
+      "file": "annotations/pdg/utils/mq.pyi",
+      "sha256": "9597e81416165b0f507ca7909ddf2d894e7f43802395c771993531618d1c8eaa"
+    },
+    {
+      "file": "annotations/pdg/utils/simple_mq.pyi",
+      "sha256": "39ffcaf321d2aaa81517b922d6bfd3dfa7df1515cf48ee885c8a8d55c93c14a0"
+    }
+  ],
+  "shipped_refs": [
+    {
+      "file": "stubs/pdg-stubs/utils/mq.pyi",
+      "sha256": "555fa8e7b627bfce31c10f1dd4857e792840c15f2272733fcc762cb09593c58c"
+    },
+    {
+      "file": "stubs/pdg-stubs/utils/simple_mq.pyi",
+      "sha256": "eb2d3d13f9177b848238b2d6b35776e56985a969393c06854bc932fef39d065f"
+    }
+  ],
+  "raw_report_fingerprints": {
+    "polling-route-proposal-20261207.md": "3204c853fca143cdc060b0bfbdc8705b6c7d6a4a83014a5b861124094008bdfe",
+    "polling-route-proposal-review-20261207.json": "feb9a75c5e55b9ec9fece04345de421cb993baf82be9ce3407ed65dfec45e629",
+    "polling-route-retained-provenance-20261207.json": "3428be17b195b50471ac3317729f615049ea0d4344865518f5c231e9a746b6d5",
+    "after-uniform-axis-priority-assessment-20261207.json": "b17446692857c737d22da0d33f6afb921d75b83c971561ec21997d0793715f69",
+    "polling-route-original-cleanup-failure-20261207.json": "2fdc31e92a600adab6fe4ec34a57f8c1b51bb5c16a536f22bc1f6e5a60e0bb73",
+    "polling-route-original-preserve-control-20261207.json": "db0fd0e3f826c9b240bff87f5aa78332618761077e352665418a83a120ad7248",
+    "polling-route-controls-20261207.json": "cb64a7e306a23ff427361129e6c6808f20faaf04d19990e2aee7de71e095c6bf",
+    "control_polling_route.py": "e484e80903227c847fb3d15f566b68e73148d756a82911eb8de0d5450d8294a1",
+    "polling-route-inputs-20261207.json": "af437d3b3ebe18b6aa9f32ae6252c5385f1b852c93dee4c26384961a1adaf050",
+    "polling-route-launch-review-20261207.json": "7646be303f9c720575cbf2d54d143d64f0c4b96763d64faa8001761cfe078507",
+    "polling-route-native-run-result-20261207.json": "68c2ec9baff773b5f631c45c8286eaec6995cd57db2f47d792d2ca15a01a8ba7",
+    "polling-route-native-outcome-review-20261207.json": "58c9c624c35bbe0a7040209be26b307ff8eb675a5a63f5a3ce118d9200e5e5af",
+    "polling-route-correction-plan-20261207.json": "63552751883385272f12449e29deaba1057fafc6fbf55276ca71f8280eeced93",
+    "polling-route-frontend-inputs-20261207.json": "df990c2c5f7de4dbe59b2968b4692fae0e180ea3019f5e2a61836de06e5d00b1",
+    "polling-route-frontend-execution-review-20261207.json": "0a465733b4ae137fb015d90a6b08f9906f179ae779446dff87974b6d3f58c299",
+    "polling-route-frontend-run-result-20261207.json": "a8e9fcbb7bb62d1a040d70029153005b3b8b57004a414be1bd40802a0a937630",
+    "polling-route-generation-20261207.json": "d245f20d9bfc2490861cccddff2b768dea0da0d36df3a99870e5e060025990da",
+    "polling-route-wheel-checks-20261207.json": "f3e91abb578d6bad154fa2a6eb52fdccd0b3c80b3299d7f233cfc36057b1f411",
+    "polling-route-wheel-install-review-20261207.json": "28dc9ed0c16b8e8a7514ef60d3c93301e6a07798b64cd0eb817ac69b82715182",
+    "polling-route-install-20261207.json": "676dc3a91144789b1e38856346bcb43c3a50edf534b9d441a88ffd9dbf52d7a5",
+    "polling-route-baseline-installed-20261207/report.json": "d938945f707d7c692f5a5fa489fa8327c2e7cbe047dfa66ad0afed20da8265fc",
+    "polling-route-baseline-20261207.json": "3438a8ae87047b9d22f3cb7a68aa54ca43792bb77a1aaf6a7afba5cea193d538",
+    "polling_route_baseline_positive.py": "8ffaafb985cca0aaf26ef9e42e5df84112c10f42bb36dfbaa6d7287f294c4ad8",
+    "mq-reexport-pruning-localization-20261207.json": "7cfb54de3072ba5333d0a0863e6e9a658e4478cdcfffe49177ba4d89f9f1d564",
+    "mq-reexport-pruning-trace-20261207.json": "22e0071e103164112dccd7058d11f710165ae9a9540a367219056145b9c303b3",
+    "polling-route-3477b6ea6d22462ab7c4b51a8baaddf6/native.json": "d6901ce7c66bf80fde181edcd966cd00dee0b31fa758f534025137d2c5a9048a",
+    "polling-route-3477b6ea6d22462ab7c4b51a8baaddf6/receipt.json": "70dec8fec7c69eaa859bf95537e6a18eac02ec907fe37c1b9a26697b00c0466a",
+    "polling-route-3477b6ea6d22462ab7c4b51a8baaddf6/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "polling-route-final-installed-20261207/report.json": "d98e8db404604f9025126e4ba1988b190775a4cfb7f538ad4a14a730136284a9",
+    "polling-route-default-installed-20261207/report.json": "513887112a31682459f17137dd331528f600ddb7ad6d448eb227c4418f756745"
+  },
+  "original_failed_attempt": {
+    "passed": false,
+    "original_measurement_gate_passed": false,
+    "native_result_present": false,
+    "failure": "KeyError cleanup in reused preserve helper: metadata rows lacked required cleanup mapping; helper threw before result serialization.",
+    "root": "external-evidence/polling-route-884ad931b14443c99c7bd41b0049e090",
+    "seconds": 13.172969392966479,
+    "input_pins_unchanged": true,
+    "licensed_endpoint_restored": true,
+    "no_children_remaining": true,
+    "admitted_routes": [],
+    "newly_typed_delta": 0,
+    "native_usage_delta": 0,
+    "source_changes": 0,
+    "next_action": "Pure fake integration against actual preservation helper, repair metadata row schema and guarantee failed preservation still writes raw result; separate changed-packet review before any new native attempt.",
+    "fingerprints": {
+      "polling_route_native.py": "8c9c34be1fff509bf376d56f3a6d7e6e66e19b83c9b9d99da51343dbbcec205a",
+      "polling-route-inputs-20261207.json": "d94d08c54d4b3b9292af11634f0ff005418014ff774d598214d96d3b483fe953",
+      "run_polling_route_native.py": "056beb28d55270b1c2cb9d8e4ce87a2cafdf1c0488ffe773156ecb47352c3ed9",
+      "polling-route-controls-20261207.json": "eec5764092b3f11ad844a82772967552aa04ffb462bb9b9c12da91a8116ccffb",
+      "control_polling_route.py": "6b888a06c4ffe078ae2d431c7953235a81f8e0d1ba4b78f93d330af4fc8be648",
+      "polling-route-launch-review-20261207.json": "e936c56972b96cfdc5eca836f02d5ebe26bad6202213391fa6c1e285c7026a37",
+      "polling-route-native-run-result-20261207.json": "6431b9ee77cc8aac2d6303ad3028ae6b83eaa7ead540e65b35e2ecbab94a4b0f"
+    },
+    "log_sha256": "cfd397d8932d85e307d358189970906c2c8fe37951d4abd4c5c3446e9c355096",
+    "receipt_sha256": "9f50b867d7674a83318ce45faf73cdb25b5d5d85c6adfc4df7318851a6a1355d"
+  },
+  "process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 13.263720866991207,
+    "plan_sha256": "af437d3b3ebe18b6aa9f32ae6252c5385f1b852c93dee4c26384961a1adaf050",
+    "source_revision": "d221e9bee38ae7bdeb838c5dbddc678e5eebeb6e",
+    "root": "external-evidence/polling-route-3477b6ea6d22462ab7c4b51a8baaddf6",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "056beb28d55270b1c2cb9d8e4ce87a2cafdf1c0488ffe773156ecb47352c3ed9",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "70dec8fec7c69eaa859bf95537e6a18eac02ec907fe37c1b9a26697b00c0466a",
+    "source_input_custody_unchanged": true
+  },
+  "native_observations": {
+    "complete": true,
+    "measurement_only": true,
+    "domain_judgment": "pending_separate_review",
+    "observations": [
+      {
+        "route": "pdg.utils.mq.PDGNPollingClient",
+        "ordinary_module": true,
+        "domain_judgment": "pending_separate_review",
+        "cleanup": {
+          "needed": false,
+          "completed": true,
+          "reason": "Stored metadata only; no owned SDK instance or scene mutation."
+        },
+        "stored_dynamic_lookup_hook": false,
+        "stored_member_present": false,
+        "stored_absence_without_dynamic_lookup": true,
+        "disposition": "stored_absence"
+      },
+      {
+        "route": "pdg.utils.simple_mq.PDGNPollingClient",
+        "ordinary_module": true,
+        "domain_judgment": "pending_separate_review",
+        "cleanup": {
+          "needed": false,
+          "completed": true,
+          "reason": "Stored metadata only; no owned SDK instance or scene mutation."
+        },
+        "stored_dynamic_lookup_hook": false,
+        "stored_member_present": false,
+        "stored_absence_without_dynamic_lookup": true,
+        "disposition": "stored_absence"
+      }
+    ],
+    "target_method_attempts": 0,
+    "target_method_invocations": 0,
+    "measured_exceptions": 0,
+    "helper_readbacks": 0,
+    "setup_calls": {
+      "Vector3": 0
+    },
+    "newly_typed": 0,
+    "existing_signature_improvements": 0,
+    "exercise_sha256": "c7552d05729cdebffee5c6c6257ca88922a090fc6523984ddb7aa837723c83a0",
+    "reused_unchanged_valid_cases": 0,
+    "metadata_limit": "Two stored module memberships only; no callable owners, signatures, construction, polling or API-usage proof. Import-time TLS default initialization uncredited.",
+    "preservation_limit": "Only immediate /obj children and named PDG contexts, not whole-scene snapshot.",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      },
+      "_pdgutils": {
+        "path": "HFS/houdini/python3.13libs/_pdgutils.so",
+        "sha256": "2fa14f6e5b4fca0afb22f05a2262141b175ac5c07a7ce9a62828be517fc0e9e9"
+      }
+    },
+    "affinity": [
+      2,
+      3
+    ],
+    "runtime_version": "22.0.508",
+    "dependency_preflight": {
+      "pdg": true,
+      "_pdg": true,
+      "pdgutils": true,
+      "_pdgutils": true,
+      "pdg.utils.mq": true,
+      "pdg.job.callbackserver": true,
+      "pdg.job.eventdispatch": true
+    },
+    "new_modules": [
+      "pdg.utils.simple_mq"
+    ],
+    "module_sources": {
+      "pdg.utils.mq": {
+        "path": "HFS/houdini/python3.13libs/pdg/utils/mq.py",
+        "sha256": "91e44333ae9de7cdf4eb2e0ba8224221ac29d187d4d02282563d69c1b6cac450"
+      },
+      "pdg.utils.simple_mq": {
+        "path": "HFS/houdini/python3.13libs/pdg/utils/simple_mq.py",
+        "sha256": "5ab03789d381f6cd2ed4d257917470dffa1bd0ce6d00a407368d74384fe04ed1"
+      }
+    },
+    "canonical_dependency": {
+      "stored_class": true,
+      "namespace": "_pdgutils",
+      "name": "PDGNPollingClient"
+    },
+    "cleanup_preserved_scene": true,
+    "cleanup_preserved_contexts": true
+  },
+  "separate_outcome_judgment": {
+    "verdict": "Go",
+    "judgment": "Both measured public polling-client exports are unsupported on the pinned SDK; a bounded annotation-dependency correction is justified independently for each route.",
+    "native_result_sha256": "d6901ce7c66bf80fde181edcd966cd00dee0b31fa758f534025137d2c5a9048a",
+    "run_result_sha256": "68c2ec9baff773b5f631c45c8286eaec6995cd57db2f47d792d2ca15a01a8ba7",
+    "plan_sha256": "af437d3b3ebe18b6aa9f32ae6252c5385f1b852c93dee4c26384961a1adaf050",
+    "child_sha256": "c7552d05729cdebffee5c6c6257ca88922a090fc6523984ddb7aa837723c83a0",
+    "launcher_sha256": "056beb28d55270b1c2cb9d8e4ce87a2cafdf1c0488ffe773156ecb47352c3ed9",
+    "source_revision": "d221e9bee38ae7bdeb838c5dbddc678e5eebeb6e",
+    "per_route": [
+      {
+        "route": "pdg.utils.mq.PDGNPollingClient",
+        "stored_absence_admitted": true,
+        "public_export_correction_justified": true,
+        "source_correspondence": "Exact pinned ordinary source module matched; reviewed source has no namespace adaptation.",
+        "correction": "Remove public PDGNPollingClient alias; preserve qualified canonical _pdgutils getter dependency.",
+        "usage_credit": 0
+      },
+      {
+        "route": "pdg.utils.simple_mq.PDGNPollingClient",
+        "stored_absence_admitted": true,
+        "public_export_correction_justified": true,
+        "source_correspondence": "Exact pinned ordinary source module matched; reviewed source has no namespace adaptation.",
+        "correction": "Remove public PDGNPollingClient alias; preserve qualified canonical _pdgutils getter dependency.",
+        "usage_credit": 0
+      }
+    ],
+    "source_corrections_authorized": [
+      "pdg.utils.mq.PDGNPollingClient public export removal with qualified private getter dependency",
+      "pdg.utils.simple_mq.PDGNPollingClient public export removal with qualified private getter dependency"
+    ],
+    "native_row_admission_authorized": [],
+    "native_usage_delta": 0,
+    "installed_API_usage_delta": 0,
+    "newly_typed_delta": 0,
+    "new_public_owner_delta": 0,
+    "existing_signature_improvements": 0,
+    "original_failed_attempt": {
+      "passed": false,
+      "native_result_present": false,
+      "admitted_routes": [],
+      "failure_report_sha256": "2fdc31e92a600adab6fe4ec34a57f8c1b51bb5c16a536f22bc1f6e5a60e0bb73",
+      "rewritten": false
+    },
+    "checks": [
+      "Raw child, plan and run hashes agree; current 34 input pins match.",
+      "Exact four compiled/wrapper providers and both source modules match plan.",
+      "Only simple_mq newly loaded; required dependencies already loaded; canonical _pdgutils.PDGNPollingClient stored class exists.",
+      "Return 0; no timeout/interrupt/remaining children or cleanup errors; source/input custody and endpoint restoration pass; immediate scene/context preservation true."
+    ],
+    "smallest_correction": {
+      "owner": "Two existing canonical annotation overlays, their getter return references, and focused generated shipped counterparts. No global export policy or merger rewrite.",
+      "shape": "Replace the unqualified PDGNPollingClient dependency with import _pdgutils and qualify only each existing getPollingClient return as _pdgutils.PDGNPollingClient | None. Retain PDGNetTLSConfig and every unrelated declaration/import.",
+      "prospective_proof": "Review a pure existing-owner merge/normalization projection against each current shipped stub. Admit only the dependency import/qualification change and removal of the two false explicit aliases. Preserve exact seven existing PDG reexports and relay aliases, all other AST and semantically identical getter result origin. Stop on any extra import/declaration drift. Then one meaningful combined own wheel and actual SDK/default installed checks, including rejection of both removed public routes and preserved canonical getter typing and seven existing class exports.",
+      "avoid": "Do not promote complete fresh MQ files, run unchanged frontends/native, add an alias-preservation framework, or fix unrelated pruning as part of this bounded correction."
+    },
+    "pruning_trace_assessment": {
+      "report_sha256": "22e0071e103164112dccd7058d11f710165ae9a9540a367219056145b9c303b3",
+      "finding": "The retained reconstructed fixture identifies existing add_reexports/remove_unused_imports pruning four mq and three simple_mq PDG class imports. This makes whole-file promotion unsuitable; it does not refute the independent polling-route absence.",
+      "limit": "Reconstructed retained boundary, not an original full pipeline trace. Simple_mq matches retained packaged bytes as reported; mq has other differences. No whole-pipeline closure or general pruning repair inferred."
+    },
+    "limits": [
+      "Absence is for the exact pinned module instances/build and reviewed source, not every future configuration or monkeypatched process.",
+      "No polling-client construction, methods, signatures, API usage or new callable-owner discovery established. Import-time TLS default initialization remains uncredited.",
+      "Existing installed baseline acceptance proves a stub false export, not runtime presence. Installed correction admission remains pending exact wheel and checker results.",
+      "Public unique denominator remains unknown; 166 newly typed and four incomplete full-goal milestones remain separate.",
+      "The first reporting failure remains failed. This review neither rewrites raw pending judgments nor turns metadata observations into native usage rows.",
+      "Reviewer ran no SDK imports/native/tests/install and made no source changes."
+    ],
+    "source_plan_review": {
+      "verdict": "Go",
+      "plan_sha256": "63552751883385272f12449e29deaba1057fafc6fbf55276ca71f8280eeced93",
+      "simplest_design": "Existing two overlays and a focused generated projection preserve existing owner behavior without a new export policy/helper.",
+      "bounds": "Only import dependency spelling and equivalent canonical getter return references may change; all seven PDG public class aliases and relay aliases stay exact. Whole-file promotion and full-generation closure remain unauthorized.",
+      "execution_limit": "Source-plan Go permits preparing this bounded correction. Exact prospective frontend/projection implementation still needs review before execution; exact wheel/install and installed outcome admission remain separate.",
+      "proof_outline": "Compare generated import/return nodes, unrelated full AST and unchanged bytes outside selected lines. Actual SDK/default installed checks must reject both false public routes and preserve canonical getter results and existing public exports.",
+      "credits": "At most two export-visibility corrections, zero API usage/new typing/signature/owner credit."
+    }
+  },
+  "generation": {
+    "passed": true,
+    "frontend_run_sha256": "a8e9fcbb7bb62d1a040d70029153005b3b8b57004a414be1bd40802a0a937630",
+    "projection_script_sha256": "62aa419d6b25784f994b73ecf42d0b6655d926b80a52ee80ee467875004ccc2b",
+    "files": {
+      "stubs/pdg-stubs/utils/mq.pyi": {
+        "before_sha256": "cbb1f2f73269091b9567bcc8681f8113926932d2885a273e144f030f5048b2cf",
+        "after_sha256": "555fa8e7b627bfce31c10f1dd4857e792840c15f2272733fcc762cb09593c58c",
+        "raw_sha256": "003d0f8f5054ab191019221c2cdc105252379bfacd9aa96c9f9719a213c02189",
+        "candidate": "external-evidence/polling-route-projected-20261207/mq.pyi",
+        "generated_import": "import _pdgutils",
+        "generated_return": "    def getPollingClient(self) -> _pdgutils.PDGNPollingClient | None: ...",
+        "all_other_AST_unchanged": true,
+        "all_other_bytes_unchanged": true,
+        "public_pdg_and_pdgutils_aliases_unchanged": true
+      },
+      "stubs/pdg-stubs/utils/simple_mq.pyi": {
+        "before_sha256": "6ba26681d4f5994d17d691e6adf5175917be34f46a3cba74acddf6e818ec4573",
+        "after_sha256": "eb2d3d13f9177b848238b2d6b35776e56985a969393c06854bc932fef39d065f",
+        "raw_sha256": "1f9ba43bd353e7f5ac753cf38c656bf20abce243a41ef24c181e376af4960ae0",
+        "candidate": "external-evidence/polling-route-projected-20261207/simple_mq.pyi",
+        "generated_import": "import _pdgutils",
+        "generated_return": "    def getPollingClient(self) -> _pdgutils.PDGNPollingClient | None: ...",
+        "all_other_AST_unchanged": true,
+        "all_other_bytes_unchanged": true,
+        "public_pdg_and_pdgutils_aliases_unchanged": true
+      }
+    },
+    "whole_file_frontend_promotion": false,
+    "full_packaging_equivalence": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "API_usage_delta": 0,
+    "export_visibility_corrections": 2
+  },
+  "wheel_checks": {
+    "passed": true,
+    "build_environment": {
+      "executable": "managed-build-environment/bin/python",
+      "prefix": "managed-build-environment",
+      "base_prefix": "managed-cpython/cpython-3.14.8-linux-x86_64-gnu",
+      "include_system_site_packages": false
+    },
+    "wheel": "external-evidence/polling-route-wheel-20261207/types_houdini-22.0.508.2-py3-none-any.whl",
+    "wheel_sha256": "4498f6aed0b2ba83b3e7c205807a2ed2fbaa607ec729bf810b51d28c19bfe11e",
+    "previous_wheel_sha256": "d7008136cdb7a091553c3c08d4a279a3ae80204296e860421dbc7279acf691a5",
+    "packaged_files": 2165,
+    "all_changed_members": [
+      "pdg-stubs/utils/mq.pyi",
+      "pdg-stubs/utils/simple_mq.pyi",
+      "types_houdini-22.0.508.2.dist-info/RECORD"
+    ],
+    "RECORD_entries_verified": 2168,
+    "all_package_bytes_match_source": true,
+    "generation_report_sha256": "d245f20d9bfc2490861cccddff2b768dea0da0d36df3a99870e5e060025990da",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0
+  },
+  "installed_validation": {
+    "status": "installed",
+    "operator_text": "You should not ever have to ask me to install the packages that you produce a dynamic environment tool.",
+    "authority": "Standing authorization for own generated local stubs in managed test environments. No third-party dependency approval inferred.",
+    "wheel": "external-evidence/polling-route-wheel-20261207/types_houdini-22.0.508.2-py3-none-any.whl",
+    "wheel_sha256": "4498f6aed0b2ba83b3e7c205807a2ed2fbaa607ec729bf810b51d28c19bfe11e",
+    "managed_interpreter": "external-evidence/candidate/houdini/.venv/bin/python",
+    "environment_root": "external-evidence/candidate/houdini/.venv",
+    "include_system_site_packages": false,
+    "before": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "configuration": "home = managed-cpython/cpython-3.13-linux-x86_64-gnu/bin\nimplementation = CPython\nuv = 0.12.13\nversion_info = 3.13\ninclude-system-site-packages = false\nprompt = types-houdini\n",
+      "distribution_root": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages",
+      "distribution_name": "types-houdini",
+      "version": "22.0.508.2"
+    },
+    "command": [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--offline",
+      "--no-deps",
+      "--no-python-downloads",
+      "--reinstall-package",
+      "types-houdini",
+      "external-evidence/polling-route-wheel-20261207/types_houdini-22.0.508.2-py3-none-any.whl"
+    ],
+    "next_action": "Record two export visibility corrections, zero typing/signature/API usage deltas; sole final review and linear stacked delivery.",
+    "returncode": 0,
+    "wheel_hash_unchanged": true,
+    "after": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "configuration": "home = managed-cpython/cpython-3.13-linux-x86_64-gnu/bin\nimplementation = CPython\nuv = 0.12.13\nversion_info = 3.13\ninclude-system-site-packages = false\nprompt = types-houdini\n",
+      "distribution_root": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages",
+      "distribution_name": "types-houdini",
+      "version": "22.0.508.2"
+    },
+    "destination_identity_unchanged": true,
+    "validation_status": "both_actual_installed_profiles_passed",
+    "validation_profiles": {
+      "final": {
+        "passed": true,
+        "report_sha256": "d98e8db404604f9025126e4ba1988b190775a4cfb7f538ad4a14a730136284a9",
+        "package_files": 2165,
+        "provider_count": 20,
+        "canonical_getter_assertions": 2,
+        "false_public_alias_import_rejections": 2
+      },
+      "default": {
+        "passed": true,
+        "report_sha256": "513887112a31682459f17137dd331528f600ddb7ad6d448eb227c4418f756745",
+        "package_files": 2165,
+        "provider_count": 20,
+        "canonical_getter_assertions": 2,
+        "false_public_alias_import_rejections": 2
+      }
+    }
+  },
+  "actual_installed_profiles": {
+    "final": {
+      "passed": true,
+      "checks": [
+        {
+          "label": "distribution",
+          "command": [
+            "external-evidence/candidate/houdini/.venv/bin/python",
+            "-I",
+            "-c",
+            "import importlib.metadata as m, json, sys\nfrom pathlib import Path\nd=m.distribution('types-houdini')\nprint(json.dumps({'python':sys.version,'mypy':m.version('mypy'),'types-houdini':d.version,\n 'files':{str(f):str(Path(d.locate_file(f)).absolute()) for f in d.files or [] if '-stubs/' in str(f)}}))\n"
+          ],
+          "seconds": 0.14945529599208385,
+          "returncode": 0
+        },
+        {
+          "label": "installed-callers",
+          "command": [
+            "external-evidence/candidate/houdini/.venv/bin/python",
+            "-I",
+            "-m",
+            "mypy",
+            "--config-file",
+            "/tmp/houdini-installed-check-dzknlow7/sdk-qt.ini",
+            "--strict",
+            "--follow-imports=silent",
+            "--no-incremental",
+            "--cache-dir",
+            "/tmp/houdini-installed-check-dzknlow7/cache",
+            "--show-column-numbers",
+            "--show-error-codes",
+            "--no-pretty",
+            "--no-error-summary",
+            "--verbose",
+            "houdini/tests/integration/positive.py",
+            "houdini/tests/integration/negative.py",
+            "external-evidence/polling_route_positive.py",
+            "external-evidence/polling_route_negative.py",
+            "houdini/tests/integration/uniform_axis_positive.py",
+            "houdini/tests/integration/uniform_axis_negative.py",
+            "houdini/tests/integration/scale_shear_positive.py",
+            "houdini/tests/integration/scale_shear_negative.py",
+            "houdini/tests/integration/hmath_translate_positive.py",
+            "houdini/tests/integration/hmath_translate_negative.py",
+            "houdini/tests/integration/mq_callback_class_exports_positive.py",
+            "houdini/tests/integration/mq_callback_class_exports_negative.py",
+            "houdini/tests/integration/mq_relay_exports_positive.py"
+          ],
+          "seconds": 24.197505275020376,
+          "returncode": 1
+        },
+        {
+          "label": "generator-versions",
+          "command": [
+            "houdini/.venv/bin/python",
+            "-I",
+            "-c",
+            "import sys,importlib.metadata as m,json;print(json.dumps({'python':sys.version,'mypy':m.version('mypy'),'libcst':m.version('libcst')}))"
+          ],
+          "seconds": 0.07822306407615542,
+          "returncode": 0
+        },
+        {
+          "label": "module-export-candidate",
+          "command": [
+            "houdini/.venv/bin/python",
+            "-I",
+            "-c",
+            "import sys;sys.path.insert(0,sys.argv[1]);import stubgen_houdini_libs as g;g.run_stubgen(['--no-import','-o',sys.argv[2],sys.argv[3]])",
+            "houdini",
+            "/tmp/houdini-installed-check-dzknlow7/candidate",
+            "houdini/tests/integration/module_reexports.py"
+          ],
+          "seconds": 4.862829939927906,
+          "returncode": 0
+        }
+      ],
+      "limitation": "Static caller and export checks only. No new native evidence or whole-API validation.",
+      "dependency_profile": {
+        "label": "installed own stubs plus SDK dependency types",
+        "sdk_types_root": "HFS/python/lib/python3.13/site-packages-forced",
+        "config": "[mypy]\n# Intentionally independent of the upstream generator's follow_imports=skip config.\n\nmypy_path = HFS/python/lib/python3.13/site-packages-forced\n\n[mypy-PySide6,PySide6.*]\nignore_errors = True\n",
+        "config_sha256": "1d3b390a27b964ea1bb76407a79189a9d9df4a899857a14ee96ded1a5008b81a",
+        "py_typed_sha256": "154d2b3a1255946ec4511a7952fdb07cfbe01a6ee9c7c6eae5dfabd460c833c1",
+        "suppressed_dependency_modules": [
+          "PySide6",
+          "PySide6.*"
+        ],
+        "limitation": "Does not prove candidate PySide6 installation, dependency stub cleanliness or native/UI behavior."
+      },
+      "versions": {
+        "python": "3.13.15 (main, Sep  1 2026, 14:18:08) [Clang 22.1.3 ]",
+        "mypy": "1.16.1",
+        "types-houdini": "22.0.508.2"
+      },
+      "wheel_sha256": "4498f6aed0b2ba83b3e7c205807a2ed2fbaa607ec729bf810b51d28c19bfe11e",
+      "wheel_matches_installed_stub_files": 2165,
+      "fixture_sha256": {
+        "check_installed.py": "9183bda254a465b18b5a26f44881d71ac1ea885414593c10ad9ad0cb434d060f",
+        "positive.py": "da567f22e246d7f419063639590ebfc1792c99a8a37ecccea897f05ed866b4d2",
+        "negative.py": "3b99863dbb0785bf6e829bb955dfadfea1820b565e12bee9b5401ef3f1da56ce",
+        "mypy.ini": "96f4588a1bd3b8f50e2a71713b6348703c223b1535de13ab0fad2d8b36f772bc",
+        "expected-diagnostics.json": "8d19a0e4db3c15d1e06148bd7fc029b54fe7580e9c03feed1d231135e4849ac8",
+        "module_reexports.py": "60aeb276dec428dcb3e1403bd3ce64b0c1d99beb9a9b0326db34281ee62bfaf1"
+      },
+      "additional_fixture_sha256": {
+        "polling_route_positive.py": "5d3c5b46dfa6fb6e2568c8cc75187e9e05028705cb8847b8d188686978d87085",
+        "polling_route_negative.py": "b7a1249da0db114634e3e89616a9ef84355c05e10fa6678bc66b2ef1a7ae08b8",
+        "uniform_axis_positive.py": "42850e771039f4190bec47c8c8a594efa7ae7cf529a30400c39f2096c6d197d9",
+        "uniform_axis_negative.py": "e75320d103beb4d21fb6789192015c27fb7e7966f919f5725e9118905d8de31f",
+        "scale_shear_positive.py": "233d9df99fabf2cf2ceaafc142c820c45782cabb36133fc14f8ea34ee43ba1db",
+        "scale_shear_negative.py": "fa6c66a39a8c08e0effd401e00f5fbd385f010c91b56fd64fad6bb451fc590bd",
+        "hmath_translate_positive.py": "0ac79a4a359618fe574dff7a9c883884f248bc5545efd78af53bf367b75b2a43",
+        "hmath_translate_negative.py": "6726acc22b7b2485427fbab174a8b29074b67d26b25fd59575d8d45a06301174",
+        "mq_callback_class_exports_positive.py": "ee8552dd94be9d78666a60892be70db3df3c044c26f15aa4e70b940902d3b3da",
+        "mq_callback_class_exports_negative.py": "e357ebfd7aa7b0f30191cc3312c56c634d0379eed1f04944e1357a867b829b03",
+        "mq_relay_exports_positive.py": "b06ee7c8693b2f398135387c66121fb3149da013e59469a194edc845fc2ad743",
+        "polling-route-expected-diagnostics-20261207.json": "a7af3eb3aa8443f926aafde0a952e5e1454285fd38b812e087268fc2b18233b9"
+      },
+      "notes": [
+        "houdini/tests/integration/hmath_translate_negative.py:2:1: note: Possible overload variants:",
+        "houdini/tests/integration/hmath_translate_negative.py:2:1: note:     def buildTranslate(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/hmath_translate_negative.py:2:1: note:     def buildTranslate(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/hmath_translate_negative.py:3:1: note: Possible overload variants:",
+        "houdini/tests/integration/hmath_translate_negative.py:3:1: note:     def buildTranslate(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/hmath_translate_negative.py:3:1: note:     def buildTranslate(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/hmath_translate_negative.py:4:1: note: Possible overload variants:",
+        "houdini/tests/integration/hmath_translate_negative.py:4:1: note:     def buildTranslate(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/hmath_translate_negative.py:4:1: note:     def buildTranslate(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:2:1: note: Possible overload variants:",
+        "houdini/tests/integration/scale_shear_negative.py:2:1: note:     def buildScale(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:2:1: note:     def buildScale(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:3:1: note: Possible overload variants:",
+        "houdini/tests/integration/scale_shear_negative.py:3:1: note:     def buildScale(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:3:1: note:     def buildScale(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:4:1: note: Possible overload variants:",
+        "houdini/tests/integration/scale_shear_negative.py:4:1: note:     def buildScale(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:4:1: note:     def buildScale(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:5:1: note: Possible overload variants:",
+        "houdini/tests/integration/scale_shear_negative.py:5:1: note:     def buildShear(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:5:1: note:     def buildShear(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:6:1: note: Possible overload variants:",
+        "houdini/tests/integration/scale_shear_negative.py:6:1: note:     def buildShear(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:6:1: note:     def buildShear(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:7:1: note: Possible overload variants:",
+        "houdini/tests/integration/scale_shear_negative.py:7:1: note:     def buildShear(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:7:1: note:     def buildShear(_FloatSequence, /) -> Matrix4"
+      ],
+      "diagnostics": {
+        "positive.py": [],
+        "negative.py": [
+          [
+            8,
+            45,
+            "assignment"
+          ],
+          [
+            10,
+            5,
+            "union-attr"
+          ],
+          [
+            12,
+            29,
+            "assignment"
+          ],
+          [
+            13,
+            33,
+            "arg-type"
+          ],
+          [
+            14,
+            24,
+            "arg-type"
+          ],
+          [
+            14,
+            29,
+            "arg-type"
+          ],
+          [
+            18,
+            15,
+            "arg-type"
+          ],
+          [
+            19,
+            29,
+            "list-item"
+          ],
+          [
+            20,
+            31,
+            "arg-type"
+          ]
+        ],
+        "hmath_translate_positive.py": [],
+        "hmath_translate_negative.py": [
+          [
+            2,
+            1,
+            "call-overload"
+          ],
+          [
+            3,
+            1,
+            "call-overload"
+          ],
+          [
+            4,
+            1,
+            "call-overload"
+          ]
+        ],
+        "scale_shear_positive.py": [],
+        "scale_shear_negative.py": [
+          [
+            2,
+            1,
+            "call-overload"
+          ],
+          [
+            3,
+            1,
+            "call-overload"
+          ],
+          [
+            4,
+            1,
+            "call-overload"
+          ],
+          [
+            5,
+            1,
+            "call-overload"
+          ],
+          [
+            6,
+            1,
+            "call-overload"
+          ],
+          [
+            7,
+            1,
+            "call-overload"
+          ]
+        ],
+        "uniform_axis_positive.py": [],
+        "uniform_axis_negative.py": [
+          [
+            2,
+            23,
+            "assignment"
+          ],
+          [
+            3,
+            26,
+            "assignment"
+          ]
+        ],
+        "mq_callback_class_exports_positive.py": [],
+        "mq_callback_class_exports_negative.py": [
+          [
+            19,
+            10,
+            "assignment"
+          ],
+          [
+            20,
+            10,
+            "assignment"
+          ],
+          [
+            21,
+            10,
+            "assignment"
+          ],
+          [
+            22,
+            10,
+            "assignment"
+          ],
+          [
+            23,
+            10,
+            "assignment"
+          ],
+          [
+            24,
+            10,
+            "assignment"
+          ],
+          [
+            25,
+            10,
+            "assignment"
+          ],
+          [
+            26,
+            10,
+            "assignment"
+          ],
+          [
+            27,
+            10,
+            "assignment"
+          ],
+          [
+            28,
+            10,
+            "assignment"
+          ]
+        ],
+        "mq_relay_exports_positive.py": [],
+        "polling_route_positive.py": [],
+        "polling_route_negative.py": [
+          [
+            1,
+            1,
+            "attr-defined"
+          ],
+          [
+            2,
+            1,
+            "attr-defined"
+          ]
+        ]
+      },
+      "providers": {
+        "hou": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "pdg": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/__init__.pyi",
+        "_pdg": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdg-stubs/__init__.pyi",
+        "_pdgutils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdgutils-stubs/__init__.pyi",
+        "hwebserver": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hwebserver-stubs/__init__.pyi",
+        "haio": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/haio-stubs/__init__.pyi",
+        "hrecipes.rtypes": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "pdg.callback": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/callback.pyi",
+        "pdg.scheduler": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/scheduler.pyi",
+        "pdg.utils.mq": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/utils/mq.pyi",
+        "pdg.utils.simple_mq": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/utils/simple_mq.pyi",
+        "pdgutils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdgutils-stubs/__init__.pyi",
+        "pdg.job.callbackserver": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/callbackserver.pyi",
+        "pdg.job.eventdispatch": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/eventdispatch.pyi",
+        "pdgjob.pdgmq": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdgjob-stubs/pdgmq.pyi",
+        "pdg.utils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/utils/__init__.pyi",
+        "pdg.hda.ropconfig": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/hda/ropconfig.pyi",
+        "pdg.parms": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/parms.pyi",
+        "pdg.hda.ropwrapper": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/hda/ropwrapper.pyi",
+        "pdg.job.mqrelay": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/mqrelay.pyi"
+      },
+      "provider_scope": {
+        "requested": "loaded",
+        "mandatory": [
+          "_pdg",
+          "_pdgutils",
+          "haio",
+          "hou",
+          "hrecipes.rtypes",
+          "hwebserver",
+          "pdg"
+        ],
+        "validated": [
+          "_pdg",
+          "_pdgutils",
+          "haio",
+          "hou",
+          "hrecipes.rtypes",
+          "hwebserver",
+          "pdg",
+          "pdg.callback",
+          "pdg.hda.ropconfig",
+          "pdg.hda.ropwrapper",
+          "pdg.job.callbackserver",
+          "pdg.job.eventdispatch",
+          "pdg.job.mqrelay",
+          "pdg.parms",
+          "pdg.scheduler",
+          "pdg.utils",
+          "pdg.utils.mq",
+          "pdg.utils.simple_mq",
+          "pdgjob.pdgmq",
+          "pdgutils"
+        ],
+        "known_but_not_loaded": [
+          "pdg.types.utils.sql",
+          "pdg.types.utils.usdfile",
+          "pdg.types.utils.genericfile",
+          "pdg.types.utils.attribute",
+          "pdg.types.schedulers.pythonscheduler",
+          "pdg.types.schedulers.prtractor",
+          "pdg.types.houdini.hqueue",
+          "pdg.types.schedulers.local",
+          "pdg.types.schedulers.tbdeadline",
+          "pdg.types.schedulers.tbdeadline_utils",
+          "pdg.hda.savehda",
+          "hutil.Qt",
+          "hutil.Qt.QtCore",
+          "hutil.Qt.QtWidgets"
+        ],
+        "limitation": "Focused caller cohort only; omitted providers retain prior evidence, not new validation."
+      },
+      "dependency_providers": {
+        "PySide6.QtCore": {
+          "path": "HFS/python/lib/python3.13/site-packages-forced/PySide6/QtCore.pyi",
+          "sha256": "69eb5a7173256453c10c8c43457041b13b54a105194ed92e0e1837de9ddfa0b3"
+        },
+        "PySide6.QtWidgets": {
+          "path": "HFS/python/lib/python3.13/site-packages-forced/PySide6/QtWidgets.pyi",
+          "sha256": "c3a7ee5d1c290d9a0c0d825c1427e4923b22f003ee261e31257944e08c08f435"
+        }
+      },
+      "generator_versions": {
+        "python": "3.13.15 (main, Sep  1 2026, 14:18:08) [Clang 22.1.3 ]",
+        "mypy": "1.16.1",
+        "libcst": "1.9.0"
+      },
+      "generator_candidate": {
+        "source_sha256": {
+          "stubgen_houdini_libs.py": "6ab47e59005d89f2e6c96cbe4b463a1907eb0a533486b06e76ef9bdacffba146",
+          "annotation_overlays.py": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1"
+        },
+        "aliases": [
+          [
+            "haio",
+            "haio"
+          ]
+        ]
+      }
+    },
+    "default": {
+      "passed": true,
+      "checks": [
+        {
+          "label": "distribution",
+          "command": [
+            "external-evidence/candidate/houdini/.venv/bin/python",
+            "-I",
+            "-c",
+            "import importlib.metadata as m, json, sys\nfrom pathlib import Path\nd=m.distribution('types-houdini')\nprint(json.dumps({'python':sys.version,'mypy':m.version('mypy'),'types-houdini':d.version,\n 'files':{str(f):str(Path(d.locate_file(f)).absolute()) for f in d.files or [] if '-stubs/' in str(f)}}))\n"
+          ],
+          "seconds": 0.16024297894909978,
+          "returncode": 0
+        },
+        {
+          "label": "installed-callers",
+          "command": [
+            "external-evidence/candidate/houdini/.venv/bin/python",
+            "-I",
+            "-m",
+            "mypy",
+            "--config-file",
+            "houdini/tests/integration/mypy.ini",
+            "--strict",
+            "--follow-imports=silent",
+            "--no-incremental",
+            "--cache-dir",
+            "/tmp/houdini-installed-check-rcbxrwri/cache",
+            "--show-column-numbers",
+            "--show-error-codes",
+            "--no-pretty",
+            "--no-error-summary",
+            "--verbose",
+            "houdini/tests/integration/positive.py",
+            "houdini/tests/integration/negative.py",
+            "external-evidence/polling_route_positive.py",
+            "external-evidence/polling_route_negative.py",
+            "houdini/tests/integration/uniform_axis_positive.py",
+            "houdini/tests/integration/uniform_axis_negative.py",
+            "houdini/tests/integration/scale_shear_positive.py",
+            "houdini/tests/integration/scale_shear_negative.py",
+            "houdini/tests/integration/hmath_translate_positive.py",
+            "houdini/tests/integration/hmath_translate_negative.py",
+            "houdini/tests/integration/mq_callback_class_exports_positive.py",
+            "houdini/tests/integration/mq_callback_class_exports_negative.py",
+            "houdini/tests/integration/mq_relay_exports_positive.py"
+          ],
+          "seconds": 15.611467518028803,
+          "returncode": 1
+        },
+        {
+          "label": "generator-versions",
+          "command": [
+            "houdini/.venv/bin/python",
+            "-I",
+            "-c",
+            "import sys,importlib.metadata as m,json;print(json.dumps({'python':sys.version,'mypy':m.version('mypy'),'libcst':m.version('libcst')}))"
+          ],
+          "seconds": 0.07952127396129072,
+          "returncode": 0
+        },
+        {
+          "label": "module-export-candidate",
+          "command": [
+            "houdini/.venv/bin/python",
+            "-I",
+            "-c",
+            "import sys;sys.path.insert(0,sys.argv[1]);import stubgen_houdini_libs as g;g.run_stubgen(['--no-import','-o',sys.argv[2],sys.argv[3]])",
+            "houdini",
+            "/tmp/houdini-installed-check-rcbxrwri/candidate",
+            "houdini/tests/integration/module_reexports.py"
+          ],
+          "seconds": 4.9641819190001115,
+          "returncode": 0
+        }
+      ],
+      "limitation": "Static caller and export checks only. No new native evidence or whole-API validation.",
+      "versions": {
+        "python": "3.13.15 (main, Sep  1 2026, 14:18:08) [Clang 22.1.3 ]",
+        "mypy": "1.16.1",
+        "types-houdini": "22.0.508.2"
+      },
+      "wheel_sha256": "4498f6aed0b2ba83b3e7c205807a2ed2fbaa607ec729bf810b51d28c19bfe11e",
+      "wheel_matches_installed_stub_files": 2165,
+      "fixture_sha256": {
+        "check_installed.py": "9183bda254a465b18b5a26f44881d71ac1ea885414593c10ad9ad0cb434d060f",
+        "positive.py": "da567f22e246d7f419063639590ebfc1792c99a8a37ecccea897f05ed866b4d2",
+        "negative.py": "3b99863dbb0785bf6e829bb955dfadfea1820b565e12bee9b5401ef3f1da56ce",
+        "mypy.ini": "96f4588a1bd3b8f50e2a71713b6348703c223b1535de13ab0fad2d8b36f772bc",
+        "expected-diagnostics.json": "8d19a0e4db3c15d1e06148bd7fc029b54fe7580e9c03feed1d231135e4849ac8",
+        "module_reexports.py": "60aeb276dec428dcb3e1403bd3ce64b0c1d99beb9a9b0326db34281ee62bfaf1"
+      },
+      "additional_fixture_sha256": {
+        "polling_route_positive.py": "5d3c5b46dfa6fb6e2568c8cc75187e9e05028705cb8847b8d188686978d87085",
+        "polling_route_negative.py": "b7a1249da0db114634e3e89616a9ef84355c05e10fa6678bc66b2ef1a7ae08b8",
+        "uniform_axis_positive.py": "42850e771039f4190bec47c8c8a594efa7ae7cf529a30400c39f2096c6d197d9",
+        "uniform_axis_negative.py": "e75320d103beb4d21fb6789192015c27fb7e7966f919f5725e9118905d8de31f",
+        "scale_shear_positive.py": "233d9df99fabf2cf2ceaafc142c820c45782cabb36133fc14f8ea34ee43ba1db",
+        "scale_shear_negative.py": "fa6c66a39a8c08e0effd401e00f5fbd385f010c91b56fd64fad6bb451fc590bd",
+        "hmath_translate_positive.py": "0ac79a4a359618fe574dff7a9c883884f248bc5545efd78af53bf367b75b2a43",
+        "hmath_translate_negative.py": "6726acc22b7b2485427fbab174a8b29074b67d26b25fd59575d8d45a06301174",
+        "mq_callback_class_exports_positive.py": "ee8552dd94be9d78666a60892be70db3df3c044c26f15aa4e70b940902d3b3da",
+        "mq_callback_class_exports_negative.py": "e357ebfd7aa7b0f30191cc3312c56c634d0379eed1f04944e1357a867b829b03",
+        "mq_relay_exports_positive.py": "b06ee7c8693b2f398135387c66121fb3149da013e59469a194edc845fc2ad743",
+        "polling-route-expected-diagnostics-20261207.json": "a7af3eb3aa8443f926aafde0a952e5e1454285fd38b812e087268fc2b18233b9"
+      },
+      "notes": [
+        "houdini/tests/integration/hmath_translate_negative.py:2:1: note: Possible overload variants:",
+        "houdini/tests/integration/hmath_translate_negative.py:2:1: note:     def buildTranslate(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/hmath_translate_negative.py:2:1: note:     def buildTranslate(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/hmath_translate_negative.py:3:1: note: Possible overload variants:",
+        "houdini/tests/integration/hmath_translate_negative.py:3:1: note:     def buildTranslate(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/hmath_translate_negative.py:3:1: note:     def buildTranslate(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/hmath_translate_negative.py:4:1: note: Possible overload variants:",
+        "houdini/tests/integration/hmath_translate_negative.py:4:1: note:     def buildTranslate(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/hmath_translate_negative.py:4:1: note:     def buildTranslate(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:2:1: note: Possible overload variants:",
+        "houdini/tests/integration/scale_shear_negative.py:2:1: note:     def buildScale(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:2:1: note:     def buildScale(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:3:1: note: Possible overload variants:",
+        "houdini/tests/integration/scale_shear_negative.py:3:1: note:     def buildScale(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:3:1: note:     def buildScale(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:4:1: note: Possible overload variants:",
+        "houdini/tests/integration/scale_shear_negative.py:4:1: note:     def buildScale(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:4:1: note:     def buildScale(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:5:1: note: Possible overload variants:",
+        "houdini/tests/integration/scale_shear_negative.py:5:1: note:     def buildShear(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:5:1: note:     def buildShear(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:6:1: note: Possible overload variants:",
+        "houdini/tests/integration/scale_shear_negative.py:6:1: note:     def buildShear(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:6:1: note:     def buildShear(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:7:1: note: Possible overload variants:",
+        "houdini/tests/integration/scale_shear_negative.py:7:1: note:     def buildShear(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:7:1: note:     def buildShear(_FloatSequence, /) -> Matrix4"
+      ],
+      "diagnostics": {
+        "positive.py": [],
+        "negative.py": [
+          [
+            8,
+            45,
+            "assignment"
+          ],
+          [
+            10,
+            5,
+            "union-attr"
+          ],
+          [
+            12,
+            29,
+            "assignment"
+          ],
+          [
+            13,
+            33,
+            "arg-type"
+          ],
+          [
+            14,
+            24,
+            "arg-type"
+          ],
+          [
+            14,
+            29,
+            "arg-type"
+          ],
+          [
+            18,
+            15,
+            "arg-type"
+          ],
+          [
+            19,
+            29,
+            "list-item"
+          ],
+          [
+            20,
+            31,
+            "arg-type"
+          ]
+        ],
+        "hmath_translate_positive.py": [],
+        "hmath_translate_negative.py": [
+          [
+            2,
+            1,
+            "call-overload"
+          ],
+          [
+            3,
+            1,
+            "call-overload"
+          ],
+          [
+            4,
+            1,
+            "call-overload"
+          ]
+        ],
+        "scale_shear_positive.py": [],
+        "scale_shear_negative.py": [
+          [
+            2,
+            1,
+            "call-overload"
+          ],
+          [
+            3,
+            1,
+            "call-overload"
+          ],
+          [
+            4,
+            1,
+            "call-overload"
+          ],
+          [
+            5,
+            1,
+            "call-overload"
+          ],
+          [
+            6,
+            1,
+            "call-overload"
+          ],
+          [
+            7,
+            1,
+            "call-overload"
+          ]
+        ],
+        "uniform_axis_positive.py": [],
+        "uniform_axis_negative.py": [
+          [
+            2,
+            23,
+            "assignment"
+          ],
+          [
+            3,
+            26,
+            "assignment"
+          ]
+        ],
+        "mq_callback_class_exports_positive.py": [],
+        "mq_callback_class_exports_negative.py": [
+          [
+            19,
+            10,
+            "assignment"
+          ],
+          [
+            20,
+            10,
+            "assignment"
+          ],
+          [
+            21,
+            10,
+            "assignment"
+          ],
+          [
+            22,
+            10,
+            "assignment"
+          ],
+          [
+            23,
+            10,
+            "assignment"
+          ],
+          [
+            24,
+            10,
+            "assignment"
+          ],
+          [
+            25,
+            10,
+            "assignment"
+          ],
+          [
+            26,
+            10,
+            "assignment"
+          ],
+          [
+            27,
+            10,
+            "assignment"
+          ],
+          [
+            28,
+            10,
+            "assignment"
+          ]
+        ],
+        "mq_relay_exports_positive.py": [],
+        "polling_route_positive.py": [],
+        "polling_route_negative.py": [
+          [
+            1,
+            1,
+            "attr-defined"
+          ],
+          [
+            2,
+            1,
+            "attr-defined"
+          ]
+        ]
+      },
+      "providers": {
+        "hou": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "pdg": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/__init__.pyi",
+        "_pdg": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdg-stubs/__init__.pyi",
+        "_pdgutils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdgutils-stubs/__init__.pyi",
+        "hwebserver": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hwebserver-stubs/__init__.pyi",
+        "haio": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/haio-stubs/__init__.pyi",
+        "hrecipes.rtypes": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "pdg.callback": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/callback.pyi",
+        "pdg.scheduler": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/scheduler.pyi",
+        "pdg.utils.mq": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/utils/mq.pyi",
+        "pdg.utils.simple_mq": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/utils/simple_mq.pyi",
+        "pdgutils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdgutils-stubs/__init__.pyi",
+        "pdg.job.callbackserver": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/callbackserver.pyi",
+        "pdg.job.eventdispatch": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/eventdispatch.pyi",
+        "pdgjob.pdgmq": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdgjob-stubs/pdgmq.pyi",
+        "pdg.utils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/utils/__init__.pyi",
+        "pdg.hda.ropconfig": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/hda/ropconfig.pyi",
+        "pdg.parms": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/parms.pyi",
+        "pdg.hda.ropwrapper": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/hda/ropwrapper.pyi",
+        "pdg.job.mqrelay": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/mqrelay.pyi"
+      },
+      "provider_scope": {
+        "requested": "loaded",
+        "mandatory": [
+          "_pdg",
+          "_pdgutils",
+          "haio",
+          "hou",
+          "hrecipes.rtypes",
+          "hwebserver",
+          "pdg"
+        ],
+        "validated": [
+          "_pdg",
+          "_pdgutils",
+          "haio",
+          "hou",
+          "hrecipes.rtypes",
+          "hwebserver",
+          "pdg",
+          "pdg.callback",
+          "pdg.hda.ropconfig",
+          "pdg.hda.ropwrapper",
+          "pdg.job.callbackserver",
+          "pdg.job.eventdispatch",
+          "pdg.job.mqrelay",
+          "pdg.parms",
+          "pdg.scheduler",
+          "pdg.utils",
+          "pdg.utils.mq",
+          "pdg.utils.simple_mq",
+          "pdgjob.pdgmq",
+          "pdgutils"
+        ],
+        "known_but_not_loaded": [
+          "pdg.types.utils.sql",
+          "pdg.types.utils.usdfile",
+          "pdg.types.utils.genericfile",
+          "pdg.types.utils.attribute",
+          "pdg.types.schedulers.pythonscheduler",
+          "pdg.types.schedulers.prtractor",
+          "pdg.types.houdini.hqueue",
+          "pdg.types.schedulers.local",
+          "pdg.types.schedulers.tbdeadline",
+          "pdg.types.schedulers.tbdeadline_utils"
+        ],
+        "limitation": "Focused caller cohort only; omitted providers retain prior evidence, not new validation."
+      },
+      "generator_versions": {
+        "python": "3.13.15 (main, Sep  1 2026, 14:18:08) [Clang 22.1.3 ]",
+        "mypy": "1.16.1",
+        "libcst": "1.9.0"
+      },
+      "generator_candidate": {
+        "source_sha256": {
+          "stubgen_houdini_libs.py": "6ab47e59005d89f2e6c96cbe4b463a1907eb0a533486b06e76ef9bdacffba146",
+          "annotation_overlays.py": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1"
+        },
+        "aliases": [
+          [
+            "haio",
+            "haio"
+          ]
+        ]
+      }
+    }
+  },
+  "completed_ratios": {
+    "runtime_membership_routes": "2/2",
+    "public_export_corrections": "2/2",
+    "actual_installed_profiles": "2/2",
+    "canonical_getter_assertions_per_profile": "2/2",
+    "false_public_import_rejections_per_profile": "2/2",
+    "source_wheel_installed_files": "2165/2165",
+    "RECORD_entries": "2168/2168",
+    "whole_hou_pdg_generation": "0/1"
+  },
+  "native_runs": 2,
+  "native_measurement_successes": 1,
+  "original_native_gate_passed": false,
+  "package_builds": 1,
+  "package_installations": 1,
+  "installed_checker_runs": 3,
+  "export_visibility_corrections": 2,
+  "newly_typed_delta": 0,
+  "existing_signature_improvements": 0,
+  "property_annotation_improvements": 0,
+  "new_public_unique_owners": 0,
+  "historical_native_row_delta": 0,
+  "historical_installed_row_delta": 0,
+  "historical_native_rows": 756,
+  "historical_installed_rows": 778,
+  "cumulative_newly_typed": 166,
+  "unresolved_historical_identities": 499,
+  "full_public_unique_denominator_known": false,
+  "limits": [
+    "Two exact ordinary MQ module namespaces on pinned SDK 22.0.508 lack PDGNPollingClient with no stored dynamic lookup hook and matching reviewed source. Canonical _pdgutils class exists. This is finite export membership evidence, not polling construction or API usage, callable owner discovery or a full inventory.",
+    "First native metadata attempt failed in reporting cleanup before serialization; no rows were admitted. Original gate stays failed. Pure actual-helper before/after controls discriminate the schema repair. Changed separately reviewed attempt completes; one child/two cores/8 GiB, pinned providers and source/input custody, deadlines, preservation of the measured scene and contexts, cleanup and endpoint restoration pass.",
+    "Two existing overlays use a private module dependency and equivalent qualified getter return. Actual guarded no-import frontend regenerates both; only exact import/return projection promoted, preserving all other bytes/AST and seven existing PDG class exports. Whole-file promotion and whole-generation gates remain failed. Reconstructed pruning trace identifies a separate seven-export loss in existing packaging; no general packaging repair or full pipeline closure claimed.",
+    "One combined own wheel installed offline without dependencies in prepared uv-managed consumer under standing authorization. Actual SDK/default profiles reject 2/2 false public imports and accept 2/2 canonical getter returns. Ten prior callback-class assignments, relay exports, uniform-axis 4/2, scale/shear 6/6, translation 3/3 and original callers retained. Actual providers, 2,165 package files and 2,168 RECORD entries checks pass; source shadow earns no installed credit.",
+    "Zero newly typed public functions/methods, existing-signature refinements, property improvements, new owners, native usage rows or installed usage rows. Cumulative newly typed 166; historical 756 native/778 installed and 499 unresolved; new target 5 installed/0 native; full public unique denominator unknown. Inventory, precision, usage and reproducible whole generation remain four open completion milestones."
+  ]
+}

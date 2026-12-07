@@ -5,7 +5,8 @@ from collections.abc import Callable
 from typing import TypeVar
 
 from _pdg import BaseType, Service, _DictValue
-from _pdgutils import PDGNetTLSConfig, PDGNPollingClient
+import _pdgutils
+from _pdgutils import PDGNetTLSConfig
 from pdg.scheduler import PyScheduler
 from pdg.job.callbackserver import CallbackServerAPI
 from pdgutils import PDGNetMQRelay as PDGNetMQRelay
@@ -159,5 +160,5 @@ class MQSchedulerMixin:
     mqrelay: PDGNetMQRelay[CallbackServerAPI] | None
     @staticmethod
     def getMQServiceName(mqusage: int) -> str | None: ...
-    def getPollingClient(self) -> PDGNPollingClient | None: ...
+    def getPollingClient(self) -> _pdgutils.PDGNPollingClient | None: ...
     def getMQService(self) -> Service | None: ...

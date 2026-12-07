@@ -2,7 +2,7 @@ from pdg import CookError as CookError, Dictionary as Dictionary, ServiceManager
 from pdgutils import PDGNetMessageType as PDGNetMessageType
 from pdgutils import mqGetError as mqGetError, mqCreateMessage as mqCreateMessage
 from _pdg import BaseType as BaseType, Service as Service, _DictValue
-from _pdgutils import PDGNPollingClient as PDGNPollingClient
+import _pdgutils
 from collections.abc import Callable as Callable
 from pdg.job.callbackserver import CallbackServerAPI as CallbackServerAPI
 from pdg.scheduler import PyScheduler as PyScheduler
@@ -169,7 +169,7 @@ class MQSchedulerMixin:
         """
         Returns the service name based on mqusage (farm or local)
         """
-    def getPollingClient(self) -> PDGNPollingClient | None: ...
+    def getPollingClient(self) -> _pdgutils.PDGNPollingClient | None: ...
     def getMQService(self) -> Service | None:
         """
         Returns the MQ service used by this scheduler.
