@@ -5,7 +5,7 @@ from collections.abc import Callable
 
 from _pdgutils import PDGNetTLSConfig, PDGNPollingClient
 from pdg.job.callbackserver import CallbackServerAPI
-from pdgutils import PDGNetMQRelay
+from pdgutils import PDGNetMQRelay as PDGNetMQRelay
 
 class MQState:
     NONE: int

@@ -8,7 +8,7 @@ from _pdg import BaseType, Service, _DictValue
 from _pdgutils import PDGNetTLSConfig, PDGNPollingClient
 from pdg.scheduler import PyScheduler
 from pdg.job.callbackserver import CallbackServerAPI
-from pdgutils import PDGNetMQRelay
+from pdgutils import PDGNetMQRelay as PDGNetMQRelay
 
 _T = TypeVar("_T")
 

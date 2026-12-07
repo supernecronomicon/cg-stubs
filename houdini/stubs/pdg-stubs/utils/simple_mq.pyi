@@ -4,7 +4,7 @@ from pdgutils import PDGNetMessageType as PDGNetMessageType, PDGNetLogLevel as P
 from _pdgutils import PDGNPollingClient as PDGNPollingClient
 from collections.abc import Callable as Callable
 from pdg.job.callbackserver import CallbackServerAPI as CallbackServerAPI
-from pdgutils import PDGNetMQRelay, PDGNetTLSConfig
+from pdgutils import PDGNetMQRelay as PDGNetMQRelay, PDGNetTLSConfig
 
 class MQState:
     NONE: int
