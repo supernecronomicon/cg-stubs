@@ -2623,3 +2623,21 @@ Zero newly typed public functions/methods, existing-signature refinements, prope
 Completed: two runtime memberships, two false fresh exports prevented, both actual installed profiles, two canonical-field assertions and two existing public-import rejections per profile; 2165/2165 package files,2168/2168 RECORD entries, two deterministic 62-file packaging passes,60/60 non-import ASTs,4571/4571 declaration groups. Wheel 15260ce8f156fd571d0ab975ab089017794d5ac1a158517fd8500b15265279c2.
 
 Next priority: Assess the remaining exact typing-support import differences as a finite generation prerequisite before more usage-only slices. Six Tractor class routes stay pending adapter admission; no unavailable adapter import, unchanged UI/native retry or repeated census. A new public-discovery pass needs one concrete changed active root/configuration, not the already counted 829 source candidates. Full public goal remains open; no merge.
+
+### Check identity and z-axis rotation matrices
+
+Known-owner usage only: zero newly typed public functions/methods, signature/input/return/property improvements or discovered unique owners. Inherited annotations earn no new typing credit.
+
+One identityTransform result and a unit-Z buildRotateZToAxis result match all sixteen finite float identity components exactly. Unit-X z-axis rotation matches a fixed row-vector quarter-turn matrix with predeclared absolute tolerance 1e-12 and zero relative tolerance. No arbitrary axis, normalization or composition proof.
+
+One licensed owned child, two cores and at least 8 GiB available memory; SDK providers/version, source/input custody, deadlines, partial immediate /obj/named-context preservation, process cleanup and endpoint restoration pass. Two Vector3 setups and three matrix readbacks receive no target credit. Raw judgments remain pending and separate independent outcome review admits both finite owners.
+
+The unchanged reviewed scheduler-relay wheel is reused without a build or installation. Both actual SDK/default installed profiles pass three Matrix4 assertions and two wrong scalar-assignment rejections, plus scheduler canonical fields/public rejections, polling, MQ class/relay, uniform-axis, scale/shear, translation and original callers. Actual loaded providers include hrecipes.rtypes; all 2165 package files and 2168 RECORD entries match. No source-shadow validation credit.
+
+Two first native and two first installed links yield 758 native/780 installed historical rows. Newly typed remains 166; 499 historical identities remain unresolved. New-target evidence stays 5 installed/0 native. Full public unique denominator remains unknown. Inventory, annotation precision, independent usage and reproducible whole generation remain four open milestones. Prior failed gates stay failed.
+
+The sole reviewer classified fourteen finite typing-support import differences as unused implicit bindings or identical duplicates. No source cleanup or promotion follows; six Tractor public export decisions remain unresolved. No admitted owner-producing discovery root or ready precision defect was established by the assessed boundary; this does not prove global completeness. A concrete newly active root or selected public asset with bounded source/loader admission outranks unrelated usage. Do not replay the 829-candidate census or unchanged Qt/UI/Tractor prerequisites.
+
+Completed: 3/3 fixed native Matrix4 results in 13.25 seconds; 2/2 actual installed profiles, 3/3 result assertions and 2/2 wrong scalar rejections per profile; 2165/2165 package files and 2168/2168 RECORD entries. Wheel 15260ce8f156fd571d0ab975ab089017794d5ac1a158517fd8500b15265279c2 reused; zero builds or installations.
+
+Next: Continue sole review of the next concrete precision or admitted public-discovery boundary; if none ready, select bounded independent usage without claiming discovery. Do not repeat unchanged prerequisites or merge. Full public goal remains open.
