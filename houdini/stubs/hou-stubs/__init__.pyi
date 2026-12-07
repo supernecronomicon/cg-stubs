@@ -63881,7 +63881,7 @@ class Matrix2:
 
 
         """
-    def setTo(self, value: _FloatSequence, /) -> None:
+    def setTo(self, value: _FloatSequence | Sequence[_FloatSequence], /) -> None:
         """
 
         setTo(self, tuple)
@@ -64111,7 +64111,7 @@ class Matrix3:
 
 
         """
-    def setTo(self, value: _FloatSequence, /) -> None:
+    def setTo(self, value: _FloatSequence | Sequence[_FloatSequence], /) -> None:
         """
 
         setTo(self, tuple)
@@ -64466,7 +64466,7 @@ class Matrix4:
 
 
         """
-    def setTo(self, value: _FloatSequence, /) -> None:
+    def setTo(self, value: _FloatSequence | Sequence[_FloatSequence], /) -> None:
         """
 
         setTo(self, sequence)
