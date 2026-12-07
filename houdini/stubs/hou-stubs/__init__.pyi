@@ -55844,7 +55844,7 @@ class _ik_Joint:
 
         """
     def setParent(self, parent: _ik_Joint) -> None: ...
-    def rotationOrder(self) -> str:
+    def rotationOrder(self) -> Literal["xyz", "xzy", "yxz", "yzx", "zxy", "zyx"]:
         """
 
         rotationOrder() -> str
@@ -55854,7 +55854,7 @@ class _ik_Joint:
 
 
         """
-    def setRotationOrder(self, rotate_order: str) -> None:
+    def setRotationOrder(self, rotate_order: Literal["xyz", "xzy", "yxz", "yzx", "zxy", "zyx"]) -> None:
         """
 
         setRotationOrder(rotate_order)
