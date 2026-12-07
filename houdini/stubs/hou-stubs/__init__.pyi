@@ -33256,7 +33256,7 @@ class DetachedAttrib:
 
 
         """
-    def setFromRawDetachedAttrib(self, values: Buffer) -> None: ...
+    def setFromRawDetachedAttrib(self, values: Buffer | str) -> None: ...
 
 class Dialog:
     """
