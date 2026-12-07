@@ -13,7 +13,7 @@ from pdg.job.eventdispatch import EventDispatchMixin as EventDispatchMixin, _Eve
 from pdg.scheduler import PyScheduler as PyScheduler, convertEnvMapToUTF8 as convertEnvMapToUTF8
 from pdg.utils import parseEnvironmentFile as parseEnvironmentFile
 from pdg.utils.mq import MQInfo as MQInfo, MQSchedulerMixin as MQSchedulerMixin, MQState as MQState, MQUsage as MQUsage, MQUtility as MQUtility
-from pdgutils import PDGNetMQRelay
+import pdgutils.pdgnetmqrelay as _mqrelay
 from typing import TypedDict
 
 class _PlatformCommands(TypedDict):
@@ -82,7 +82,7 @@ class HQueueScheduler(EventDispatchMixin, MQSchedulerMixin, PyScheduler):
     rpc_lock: threading.Lock
     root_id: int
     mqinfo: MQInfo
-    mqrelay: PDGNetMQRelay[CallbackServerAPI] | None
+    mqrelay: _mqrelay.PDGNetMQRelay[CallbackServerAPI] | None
     node_id: dict[str, int]
     workitem_ids: dict[int, int]
     waiting_ids: set[int]

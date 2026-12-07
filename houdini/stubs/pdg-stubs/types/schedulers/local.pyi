@@ -11,7 +11,7 @@ from pdg.scheduler import PyScheduler as PyScheduler, convertEnvMapToUTF8 as con
 from pdg.staticcook import StaticCookMixin as StaticCookMixin
 from pdg.utils import expand_vars as expand_vars, parseEnvironmentFile as parseEnvironmentFile
 from pdg.utils.mq import MQInfo as MQInfo, MQSchedulerMixin as MQSchedulerMixin, MQState as MQState, MQUsage as MQUsage, MQUtility as MQUtility
-from pdgutils import PDGNetMQRelay
+import pdgutils.pdgnetmqrelay as _mqrelay
 from typing import TextIO, TypedDict
 
 class _ProcessOptions(TypedDict, total=False):
@@ -81,7 +81,7 @@ class LocalScheduler(CallbackServerMixin, StaticCookMixin, MQSchedulerMixin, PyS
     file_env: dict[str, str]
     running_services: dict[str, dict[int, RunItem]]
     mqinfo: MQInfo
-    mqrelay: PDGNetMQRelay[CallbackServerAPI] | None
+    mqrelay: _mqrelay.PDGNetMQRelay[CallbackServerAPI] | None
     running_single: bool
     static_cook: bool
     cook_id: str

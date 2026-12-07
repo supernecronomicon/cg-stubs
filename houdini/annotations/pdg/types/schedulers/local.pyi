@@ -10,7 +10,7 @@ from pdg.node import PyNode
 from pdg.job.callbackserver import CallbackServerAPI
 from pdg.job.eventdispatch import _Event
 from pdg.utils.mq import MQInfo
-from pdgutils import PDGNetMQRelay
+import pdgutils.pdgnetmqrelay as _mqrelay
 
 # The extra process options that onSchedule() passes to start_async().
 class _ProcessOptions(TypedDict, total=False):
@@ -86,7 +86,7 @@ class LocalScheduler:
     # Service name -> client pid -> the client's process.
     running_services: dict[str, dict[int, RunItem]]
     mqinfo: MQInfo
-    mqrelay: PDGNetMQRelay[CallbackServerAPI] | None
+    mqrelay: _mqrelay.PDGNetMQRelay[CallbackServerAPI] | None
     def __init__(self, scheduler: _pdg.Scheduler, name: str) -> None: ...
     @classmethod
     def templateName(cls) -> str: ...

@@ -14,7 +14,7 @@ import _pdg
 from pdg.job.callbackserver import CallbackServerAPI
 from pdg.job.eventdispatch import _Event
 from pdg.utils.mq import MQInfo
-from pdgutils import PDGNetMQRelay
+import pdgutils.pdgnetmqrelay as _mqrelay
 
 # A job's command for each platform HQueue runs it on.
 class _PlatformCommands(TypedDict):
@@ -63,7 +63,7 @@ class HQueueScheduler:
     # The root job's ID; -1 while it has not been created, 0 when creating it failed.
     root_id: int
     mqinfo: MQInfo
-    mqrelay: PDGNetMQRelay[CallbackServerAPI] | None
+    mqrelay: _mqrelay.PDGNetMQRelay[CallbackServerAPI] | None
     # Node or service client name -> its container job's ID.
     node_id: dict[str, int]
     # Work item ID -> its job's ID.
