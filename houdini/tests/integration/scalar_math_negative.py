@@ -1,0 +1,11 @@
+import hou
+degToRad_result: str = hou.hmath.degToRad(0.0)
+radToDeg_result: str = hou.hmath.radToDeg(0.0)
+fit_result: str = hou.hmath.fit(3.0, 1.0, 4.0, 5.0, 20.0)
+fit01_result: str = hou.hmath.fit01(0.25, 4.0, 12.0)
+fit10_result: str = hou.hmath.fit10(1.0, 4.0, 12.0)
+fit11_result: str = hou.hmath.fit11(-1.0, 4.0, 12.0)
+sign_result: str = hou.hmath.sign(-2.0)
+clamp_result: str = hou.hmath.clamp(-1.0, 0.0, 2.0)
+smooth_result: str = hou.hmath.smooth(5.0, 0.0, 20.0)
+wrap_result: str = hou.hmath.wrap(0.5, 0.0, 2.0)

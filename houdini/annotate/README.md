@@ -2641,3 +2641,21 @@ The sole reviewer classified fourteen finite typing-support import differences a
 Completed: 3/3 fixed native Matrix4 results in 13.25 seconds; 2/2 actual installed profiles, 3/3 result assertions and 2/2 wrong scalar rejections per profile; 2165/2165 package files and 2168/2168 RECORD entries. Wheel 15260ce8f156fd571d0ab975ab089017794d5ac1a158517fd8500b15265279c2 reused; zero builds or installations.
 
 Next: Continue sole review of the next concrete precision or admitted public-discovery boundary; if none ready, select bounded independent usage without claiming discovery. Do not repeat unchanged prerequisites or merge. Full public goal remains open.
+
+### Check angle conversion and scalar range helpers
+
+Finite usage for ten existing typed scalar hmath functions only. Zero newly typed functions/methods, existing-signature/input/return/property improvements or discovered unique owners. Inherited declarations earn zero new typing credit.
+
+Thirty-six fixed finite float calls cover angle conversion, four range mappers, sign, clamp, smooth and wrap. Exact float type and finite value required; radians absolute tolerance 1e-12, degrees 1e-10, relative tolerance 0; rational range results exact. No nonfinite inputs, degenerate ranges, random/noise results or full-domain proof.
+
+One reviewed licensed child, two cores and at least 8 GiB available memory; direct SDK bindings/providers/version, source/input custody, deadlines, partial immediate /obj/named-context preservation, process cleanup and endpoint restoration pass. Scalar setup/readback helpers receive no credit. Raw judgments remain pending; separate outcome review admits each owner independently.
+
+The unchanged reviewed wheel is reused with zero builds/installations. Both actual SDK/default profiles pass 36 float assertions and 10 wrong str-assignment rejections plus all prior identity/matrix/scheduler/polling/MQ/original callers. Actual loaded providers include hrecipes.rtypes; 2165 source/wheel/installed files and 2168 RECORD entries match. Source shadow is not installed proof.
+
+Ten first native and ten first installed historical links yield 768 native/790 installed. Newly typed remains 166; 499 historical identities unresolved; new-target 5 installed/0 native. Full public unique denominator remains unknown. Inventory, annotation precision, independent usage and reproducible whole generation remain four open milestones. Earlier failed gates stay failed.
+
+The existing sole reviewer admitted no ready precision defect or new public-discovery cohort in this assessed boundary. This finite fallback is not discovery or global completeness. A concrete newly active package/configuration root or selected asset with bounded source/loader admission outranks unrelated usage. No repeat 829-source census, unchanged Qt/UI/Tractor retry or new dependency. Six Tractor export decisions remain unresolved and full generation promotion stays false.
+
+Completed: 36/36 fixed native scalar results in 13.47 seconds; 2/2 actual installed profiles, 36/36 result assertions and 10/10 wrong str-assignment rejections per profile; 2165/2165 package files and 2168/2168 RECORD entries. Wheel 15260ce8f156fd571d0ab975ab089017794d5ac1a158517fd8500b15265279c2 reused; zero builds or installations.
+
+Next: Continue sole review of the next concrete precision or admitted public-discovery boundary; if none ready, select bounded independent usage without claiming discovery. Do not repeat unchanged prerequisites or merge. Full public goal remains open.
