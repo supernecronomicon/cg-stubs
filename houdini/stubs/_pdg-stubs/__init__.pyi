@@ -6878,11 +6878,6 @@ class TypeRegistry(BaseTypeRegistry):
 
         Register PDG types from a shared library
         """
-    def registerDirtyHandler(self, handler: Callable[..., object], handler_type: dirtyHandlerType = ..., scheduler_filter: Sequence[str] = ..., node_filter: Sequence[str] = ..., requires_outputs: bool = ..., is_global: bool = ...) -> None:
-        """registerDirtyHandler(self: _pdg.TypeRegistry, handler: object, handler_type: _pdg.dirtyHandlerType = <dirtyHandlerType.Any: 0>, scheduler_filter: UT_Set[str] = [], node_filter: UT_Set[str] = [], requires_outputs: bool = False, is_global: bool = False) -> None
-
-        Registers a custom Python delete handler function
-        """
     def registerHashHandler(self, arg0: str, arg1: Callable[[str, File, WorkItem], int]) -> None:
         """registerHashHandler(self: _pdg.TypeRegistry, arg0: str, arg1: object) -> None
 
@@ -6997,6 +6992,34 @@ class TypeRegistry(BaseTypeRegistry):
     def pySerializationModule(self) -> str: ...
     @property
     def tags(self) -> list[str]: ...
+    @overload
+    def registerDirtyHandler(
+        self, handler: Callable[[WorkItem, list[File]], object],
+        handler_type: dirtyHandlerType = ..., scheduler_filter: Sequence[str] = ...,
+        node_filter: Sequence[str] = ..., requires_outputs: bool = ...,
+        is_global: Literal[False] = ...,
+    ) -> None: ...
+    @overload
+    def registerDirtyHandler(
+        self, handler: Callable[[None, list[File]], object],
+        handler_type: dirtyHandlerType, scheduler_filter: Sequence[str],
+        node_filter: Sequence[str], requires_outputs: bool,
+        is_global: Literal[True],
+    ) -> None: ...
+    @overload
+    def registerDirtyHandler(
+        self, handler: Callable[[None, list[File]], object],
+        handler_type: dirtyHandlerType = ..., scheduler_filter: Sequence[str] = ...,
+        node_filter: Sequence[str] = ..., requires_outputs: bool = ..., *,
+        is_global: Literal[True],
+    ) -> None: ...
+    @overload
+    def registerDirtyHandler(
+        self, handler: Callable[[WorkItem | None, list[File]], object],
+        handler_type: dirtyHandlerType = ..., scheduler_filter: Sequence[str] = ...,
+        node_filter: Sequence[str] = ..., requires_outputs: bool = ...,
+        is_global: bool = ...,
+    ) -> None: ...
 
 class ValuePattern(BasePattern):
     def __init__(self, pattern: str, delimiter: str = ...) -> None:

@@ -812,13 +812,36 @@ class TypeRegistry:
     def registerCacheHandler(
         self, arg0: str, arg1: Callable[[str, File, WorkItem], cacheResult]
     ) -> None: ...
+    @type_check_only
+    @overload
     def registerDirtyHandler(
-        self,
-        handler: Callable[..., object],
-        handler_type: dirtyHandlerType = ...,
-        scheduler_filter: Sequence[str] = ...,
-        node_filter: Sequence[str] = ...,
-        requires_outputs: bool = ...,
+        self, handler: Callable[[WorkItem, list[File]], object],
+        handler_type: dirtyHandlerType = ..., scheduler_filter: Sequence[str] = ...,
+        node_filter: Sequence[str] = ..., requires_outputs: bool = ...,
+        is_global: Literal[False] = ...,
+    ) -> None: ...
+    @type_check_only
+    @overload
+    def registerDirtyHandler(
+        self, handler: Callable[[None, list[File]], object],
+        handler_type: dirtyHandlerType, scheduler_filter: Sequence[str],
+        node_filter: Sequence[str], requires_outputs: bool,
+        is_global: Literal[True],
+    ) -> None: ...
+    @type_check_only
+    @overload
+    def registerDirtyHandler(
+        self, handler: Callable[[None, list[File]], object],
+        handler_type: dirtyHandlerType = ..., scheduler_filter: Sequence[str] = ...,
+        node_filter: Sequence[str] = ..., requires_outputs: bool = ..., *,
+        is_global: Literal[True],
+    ) -> None: ...
+    @type_check_only
+    @overload
+    def registerDirtyHandler(
+        self, handler: Callable[[WorkItem | None, list[File]], object],
+        handler_type: dirtyHandlerType = ..., scheduler_filter: Sequence[str] = ...,
+        node_filter: Sequence[str] = ..., requires_outputs: bool = ...,
         is_global: bool = ...,
     ) -> None: ...
     def registerHashHandler(self, arg0: str, arg1: Callable[[str, File, WorkItem], int]) -> None: ...
