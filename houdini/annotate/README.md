@@ -2605,3 +2605,21 @@ Zero newly typed public functions/methods, existing-signature or property improv
 Completed: helper controls 11/11, finite packaging passes 2/2, files 62/62 per pass, seven class exports and three relay exports per pass, 60/60 non-import ASTs and 4,571/4,571 declaration groups. Both exact existing installed profiles are reused; no new native, frontend, checker, build or installation.
 
 Next priority: Sole-review exact stored relay memberships in already admitted HQueue/local modules; retain six Tractor-dependent routes and other import differences separately. No unchanged native or source census replay. Full public goal remains open; no merge.
+
+### Keep scheduler relay dependencies private in generated stubs
+
+Two exact ordinary scheduler namespaces on pinned SDK 22.0.508 lack a stored PDGNetMQRelay member and dynamic lookup hook. Canonical Python class pdgutils.pdgnetmqrelay.PDGNetMQRelay exists in its pinned source module; no new modules loaded during observation. This is finite build-specific membership evidence, not relay construction, scheduler usage or a complete public inventory.
+
+Existing installed stubs already reject both public alias imports. Private canonical module imports and equivalent qualified generic mqrelay fields prevent two false exports in fresh generation while preserving shipped visibility and field types. No property precision, callable signature or newly typed owner is added. Actual guarded frontend and focused generated projection preserve every unrelated byte and AST.
+
+One combined own wheel installed offline without dependencies in the existing uv-managed consumer with disabled system packages. SDK/default profiles pass two canonical generic field assertions and two existing public import rejections each, previous polling, MQ class/relay, uniform-axis, scale/shear, translation and original callers. Twenty-six actual providers per profile include hrecipes.rtypes; 2165 package bytes and 2168 RECORD entries match. No source shadow is counted as installed proof.
+
+Two guarded finite packaging passes reuse retained source frontends and processed compiled output, with no SDK import or new Hython in packaging. Both 62-file outputs agree, preserve seven MQ class exports and three relay exports, exclude both false polling aliases and both false scheduler relay aliases, and preserve canonical generic fields. All 4571 declaration groups and 60 non-import ASTs match shipped output with the existing exact callback docstring/field-order exception. Twenty import-binding deltas in nine modules remain: six Tractor scheduler class exports and typing support differences. These are unpromoted. Whole-generation promotion remains false; earlier failed gates remain unchanged.
+
+The first comparison execution review rejected a stale launcher filename before execution. That NoGo remains archived. The corrected filename was separately reviewed and bound before the single pure comparison. No failed comparison was recast as passing.
+
+Zero newly typed public functions/methods, existing-signature refinements, property improvements, new unique owners, native API usage rows, installed API usage rows or shipped public-visibility improvements. Cumulative newly typed 166; historical 756 native/778 installed; 499 unresolved identities; new target 5 installed/0 native. Full public unique denominator remains unknown. Public inventory, precise annotations, independent usage and reproducible whole generation remain four open completion milestones.
+
+Completed: two runtime memberships, two false fresh exports prevented, both actual installed profiles, two canonical-field assertions and two existing public-import rejections per profile; 2165/2165 package files,2168/2168 RECORD entries, two deterministic 62-file packaging passes,60/60 non-import ASTs,4571/4571 declaration groups. Wheel 15260ce8f156fd571d0ab975ab089017794d5ac1a158517fd8500b15265279c2.
+
+Next priority: Assess the remaining exact typing-support import differences as a finite generation prerequisite before more usage-only slices. Six Tractor class routes stay pending adapter admission; no unavailable adapter import, unchanged UI/native retry or repeated census. A new public-discovery pass needs one concrete changed active root/configuration, not the already counted 829 source candidates. Full public goal remains open; no merge.
