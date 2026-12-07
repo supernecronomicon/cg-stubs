@@ -735,6 +735,9 @@ class SchedulerBase:
     def runOnMainThread(self, wait: Literal[False], function: Callable[..., _R], *args: object, work_item: WorkItem | None, **kwargs: object) -> PyDeferredTask[_R]: ...
     @type_check_only
     @overload
+    def runOnMainThread(self, wait: bool, function: Callable[..., _R], *args: object, work_item: WorkItem | None, **kwargs: object) -> _R | PyDeferredTask[_R] | None: ...
+    @type_check_only
+    @overload
     def runOnMainThread(self, wait: Literal[True], function: Callable[_P, _R], *args: _P.args, **kwargs: _P.kwargs) -> _R | None: ...
     @type_check_only
     @overload
