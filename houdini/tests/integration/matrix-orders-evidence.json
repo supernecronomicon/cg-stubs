@@ -1,0 +1,2603 @@
+{
+  "schema": 1,
+  "version": "22.0.508",
+  "passed": false,
+  "source_corrections_passed": true,
+  "installed_static_passed": true,
+  "continuation_measurement_passed": true,
+  "original26_call_gate_passed": false,
+  "task": "Catch invalid matrix rotation and transform orders",
+  "identities": [
+    "hou.Matrix3.extractRotates",
+    "hou.Matrix4.explode",
+    "hou.Matrix4.extractRotates"
+  ],
+  "native_admitted_identities": [
+    "hou.Matrix4.explode",
+    "hou.Matrix4.extractRotates"
+  ],
+  "native_not_admitted_identities": [
+    "hou.Matrix3.extractRotates"
+  ],
+  "source_revision_before_change": "401946821f18237eb833d5db67cd427c9eeac263",
+  "exercise_refs": [
+    {
+      "file": "tests/integration/matrix_orders_native.py",
+      "sha256": "45a5de9be7afa2d183f491ecaf73ecbf02918f440e8b844f614ec865dd4b0009"
+    },
+    {
+      "file": "tests/integration/matrix4_orders_continuation_native.py",
+      "sha256": "1192299703c3c29d6dceb5b27b17f4a7fd6f60b6e120180f63b7a4698a6963d2"
+    }
+  ],
+  "helper_ref": {
+    "file": "tests/integration/oriented_bounds_native.py",
+    "sha256": "76a91566eba8ce5af1773e9fe5bf1c244bbec7f3e81cc6327589c552d619fc2f"
+  },
+  "caller_refs": [
+    {
+      "file": "tests/integration/matrix_orders_positive.py",
+      "sha256": "b382e79795719e2610ff1e7e6158d128cb60588c8af7c56e0985e4b847330616"
+    },
+    {
+      "file": "tests/integration/matrix_orders_negative.py",
+      "sha256": "175cda8d20008064e8be835d21a7939840fe4ef7db7412498619ef4161a46a22"
+    },
+    {
+      "file": "tests/integration/matrix-orders-expected-diagnostics.json",
+      "sha256": "3161eac5fdffa571ce2d6095205997094d476c666d8741c4b258daa52f2b0cb2"
+    }
+  ],
+  "overlay_ref": {
+    "file": "annotations/hou.pyi",
+    "sha256": "ab6db451512b5cd28baf741445ab2566358f1c93e5ee2871bdee3954c9748a58"
+  },
+  "shipped_ref": {
+    "file": "stubs/hou-stubs/__init__.pyi",
+    "sha256": "0cf50c00c649961956682ac636fc5db1e52634d2645bd2387e618b2601d00fa1"
+  },
+  "generator_ref": {
+    "file": "stubgen_houdini.py",
+    "sha256": "ae586a8bdb8194eb696177aadfefde29c264f932d497f4b7b9b1993b0930f4e8"
+  },
+  "merger_ref": {
+    "file": "annotation_overlays.py",
+    "sha256": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1"
+  },
+  "basis_refs": [
+    {
+      "file": "tests/integration/matrix-nested-setto-evidence.json",
+      "sha256": "83954c40d73f54c68ae5799ea5f20dc42828a86c25a07555dc5a371907df30c4"
+    }
+  ],
+  "raw_report_fingerprints": {
+    "matrix-orders-proposal-20261207.md": "c16cd5eec8ed80d1db5fb3d4e3f4a8523f98c64355825ed0238eddafc8c9dcad",
+    "matrix-orders-proposal-review-20261207.json": "49b139ad7c8671947ae3da09038e549f310f8ae8bc3c56909948a4f52b60dbc7",
+    "matrix-orders-candidate-grounding-20261207.json": "d1b9e74dc0db03c254a34ce7e29e7cf21b8ae80966acbda8396907a9d7948a9a",
+    "matrix-orders-baseline-command-20261207.json": "b1f31422c0ee9cc594e1931f4c560c54b93d4ef0c368e5837cd2df3aca14d941",
+    "matrix-orders-baseline-installed-20261207/report.json": "dc843245adcc472bcba9333e29ca9b6d2b385c44d39ac3dbadb6b8baa9923052",
+    "matrix-orders-baseline-red-20261207.json": "4846f1d38207dc7cdf0be4e76e70e9fc6fe66652aed0d81b5a0f42f98f590241",
+    "matrix-orders-cases-20261207.json": "f854727f4802d60d99b2aaede138e2be061773b96bd9171062470071a9b2bc72",
+    "matrix-orders-controls-20261207.json": "24e1e0c30e96f43e9cde6f299d2b82be7c87bb6ffb579cca8d43c036c0088dfa",
+    "control_matrix_orders.py": "e365019985d46dc863088f9ebc36ed2bde53d955e0781c9eaeff07ee15dafe01",
+    "matrix-orders-inputs-20261207.json": "922252aa19c2816b10d3916052e9cf621b3e60f158733014ea05e72d473e8f42",
+    "matrix-orders-launch-review-20261207.json": "453e3413a24edcc670645e3443793d3bc26ce483bb7c296e268c1e768e057baa",
+    "matrix-orders-native-run-result-20261207.json": "89ef14616dd1281811b6f843e7cf8f005945678c80296149e9f699f20240b183",
+    "matrix-orders-native-outcome-review-20261207.json": "bdaa393aab261f74a7f954013e836c3701eeab7dde3bf08a3c84f86b59cd3481",
+    "matrix_orders_native.py": "45a5de9be7afa2d183f491ecaf73ecbf02918f440e8b844f614ec865dd4b0009",
+    "run_matrix_orders_native.py": "2dbb8566186fde4510d6bd22ba558164217212eaa4689221e6e6bdd64335ed73",
+    "matrix-orders-measurement-amendment-20261207.md": "73b26da2c1273725bf5b326a078ddbf37130bdf88a71b1ba4949ff737e0e442c",
+    "issue373-measurement-amendment-readback-20261207.json": "fa36d3e523c5914df7e00ac5ca43667866c5e3a2835db0500ba93e6f2f40448d",
+    "matrix4-orders-continuation-cases-20261207.json": "f658e7e8585c4b4ddc735c9cbfdd9484f38853ce1ba5b726684bc35c3ca73082",
+    "matrix4-orders-continuation-controls-20261207.json": "137773e1fbedda6ddc06d437681f7b924f5ec9d13c552bacf55a8f9ffe8450b2",
+    "control_matrix4_orders_continuation.py": "2e8bcae10e9287529947e70c6ad3489a70a00bde3f6c4388bcbcf33a4211d003",
+    "matrix4-orders-continuation-inputs-20261207.json": "bc83531dbcae5230739b4fa1d5ac3a451c14a35d489765a840265895880b76d4",
+    "matrix4-orders-continuation-launch-review-20261207.json": "78ac76425591eabab78d4d8c865f35dc644e8ad4ba97dc58627e511f9a230dc0",
+    "matrix4-orders-continuation-native-run-result-20261207.json": "721c2bd714644b228e1932a722f3eab15eda6bb35447233881ea242f3fafbf93",
+    "matrix4-orders-continuation-outcome-review-20261207.json": "f8b75ff518ff647a128dbb388b2e4cb975ae4053a0a0c0a52d0bc0a7e2c217da",
+    "matrix4_orders_continuation_native.py": "1192299703c3c29d6dceb5b27b17f4a7fd6f60b6e120180f63b7a4698a6963d2",
+    "run_matrix4_orders_continuation_native.py": "8597bb5fc56a5391876ca3e046f2598a6a8ce1a7085f0271d535c0f7f2cd4b70",
+    "matrix-orders-generation-20261207.json": "f7ac214e81c396bce1de52169278b349d82d6237b494d81aab50c5a88bd83f22",
+    "generate_matrix_orders.py": "987c51b0aa1f0690745e02223d53ec2d28b638c75fd0240a0106f8489551a029",
+    "matrix-orders-wheel-checks-20261207.json": "dc80d14a7b562b984464e8c89bbedc60986fd500a8415a230a14bf700ca76f73",
+    "build_matrix_orders.py": "9d422af7b49b15ee018f6535209fa365ab61fb74aefccf336565ff0a5a526568",
+    "matrix-orders-wheel-install-review-20261207.json": "40760a6efc2e5ef3d927945765791e45dfa362850aab8c58582c8d7cc6afc7af",
+    "install_matrix_orders_wheel.py": "eb5e6ad66bf594b86b1458dce80de37987c120d540727c07cb8625920ef9ebad",
+    "matrix-orders-install-20261207.json": "a57264144627d025a10a06f146471975459d26a588ea382d051ab997c304dc1a",
+    "matrix-orders-db051a913f084c9bb6aaf35cba28e035/native.json": "6759fa5eb5c1d12276479d3310ee76844affe872c8cc6d7e7d09e30d54583493",
+    "matrix-orders-db051a913f084c9bb6aaf35cba28e035/receipt.json": "24115268fe978ee4ca98897dcf3d5f94f68fbe23da7faa1c3ef62e9603426c47",
+    "matrix-orders-db051a913f084c9bb6aaf35cba28e035/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "matrix4-orders-continuation-3aec90b1a69e4194b175a7793eaaa229/native.json": "1b4da20eec1664906262306e50e567ba608aa8525743378e985280394975cf7d",
+    "matrix4-orders-continuation-3aec90b1a69e4194b175a7793eaaa229/receipt.json": "9c67afbf9ccb5bf0d7880f2e2edffea4024e9e26819d95bb21695082bf67ce82",
+    "matrix4-orders-continuation-3aec90b1a69e4194b175a7793eaaa229/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "matrix-orders-final-command-20261207.json": "aa7d7cb8003eeaca4cdd3af3f7acae68bc92aa95bcf35fd74db5ec4248ac23d3",
+    "matrix-orders-default-command-20261207.json": "57e55e8fb8d633c7dd5b4e95ee9a7ca4b1c4b5d8b3085da0c4e47281dc5eb8ea",
+    "matrix-orders-final-installed-20261207/report.json": "ad2e8ac1961ce81791dc7c5bebea0f2e8254f84b767eea1a57d52448f1634adc",
+    "matrix-orders-default-installed-20261207/report.json": "533b7fc7955a9e50dc6ce0c0646f857f5cc151c600cc05c15f1c561cb5433ab7"
+  },
+  "baseline_red": {
+    "red_reproduced": true,
+    "symptom": "All five SDK-invalid order literals are accepted by current installed annotations; no new native proof yet.",
+    "invalid_order_literals_accepted": 5,
+    "valid_assertions": 21,
+    "report_sha256": "dc843245adcc472bcba9333e29ca9b6d2b385c44d39ac3dbadb6b8baa9923052",
+    "wheel_sha256": "d1ada5e4f06e095209408444a2c35fdc304c8cc07d63c3e81090d65b78a00c24",
+    "actual_provider_count": 15,
+    "wheel_files": 2165,
+    "existing_regression_pairs": 2,
+    "newly_typed": 0
+  },
+  "original_failed_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 1,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 13.555850591976196,
+    "plan_sha256": "922252aa19c2816b10d3916052e9cf621b3e60f158733014ea05e72d473e8f42",
+    "source_revision": "401946821f18237eb833d5db67cd427c9eeac263",
+    "root": "external-evidence/matrix-orders-db051a913f084c9bb6aaf35cba28e035",
+    "complete": false,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "2dbb8566186fde4510d6bd22ba558164217212eaa4689221e6e6bdd64335ed73",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "24115268fe978ee4ca98897dcf3d5f94f68fbe23da7faa1c3ef62e9603426c47",
+    "source_input_custody_unchanged": true
+  },
+  "original_failed_native_observations": {
+    "complete": false,
+    "observations": [
+      {
+        "identity": "hou.Matrix3.extractRotates",
+        "passed": false,
+        "calls": [
+          {
+            "method": "hou.Matrix3.extractRotates",
+            "attempted": true,
+            "completed": true,
+            "actual_type": "Vector3",
+            "contents_uninspected": true,
+            "readback_type": "tuple",
+            "component_count": 3,
+            "components_truncated": false,
+            "component_types": [
+              "float",
+              "float",
+              "float"
+            ],
+            "components": [
+              0.0,
+              -0.0,
+              0.0
+            ]
+          },
+          {
+            "method": "hou.Matrix3.extractRotates",
+            "attempted": true,
+            "completed": true,
+            "actual_type": "Vector3",
+            "contents_uninspected": true,
+            "readback_type": "tuple",
+            "component_count": 3,
+            "components_truncated": false,
+            "component_types": [
+              "float",
+              "float",
+              "float"
+            ],
+            "components": [
+              0.0,
+              -0.0,
+              0.0
+            ]
+          },
+          {
+            "method": "hou.Matrix3.extractRotates",
+            "attempted": true,
+            "completed": true,
+            "actual_type": "Vector3",
+            "contents_uninspected": true,
+            "readback_type": "tuple",
+            "component_count": 3,
+            "components_truncated": false,
+            "component_types": [
+              "float",
+              "float",
+              "float"
+            ],
+            "components": [
+              -0.0,
+              -0.0,
+              0.0
+            ]
+          },
+          {
+            "method": "hou.Matrix3.extractRotates",
+            "attempted": true,
+            "completed": true,
+            "actual_type": "Vector3",
+            "contents_uninspected": true,
+            "readback_type": "tuple",
+            "component_count": 3,
+            "components_truncated": false,
+            "component_types": [
+              "float",
+              "float",
+              "float"
+            ],
+            "components": [
+              0.0,
+              -0.0,
+              -0.0
+            ]
+          },
+          {
+            "method": "hou.Matrix3.extractRotates",
+            "attempted": true,
+            "completed": true,
+            "actual_type": "Vector3",
+            "contents_uninspected": true,
+            "readback_type": "tuple",
+            "component_count": 3,
+            "components_truncated": false,
+            "component_types": [
+              "float",
+              "float",
+              "float"
+            ],
+            "components": [
+              0.0,
+              0.0,
+              -0.0
+            ]
+          },
+          {
+            "method": "hou.Matrix3.extractRotates",
+            "attempted": true,
+            "completed": true,
+            "actual_type": "Vector3",
+            "contents_uninspected": true,
+            "readback_type": "tuple",
+            "component_count": 3,
+            "components_truncated": false,
+            "component_types": [
+              "float",
+              "float",
+              "float"
+            ],
+            "components": [
+              -0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "method": "hou.Matrix3.extractRotates",
+            "attempted": true,
+            "completed": true,
+            "actual_type": "Vector3",
+            "contents_uninspected": true,
+            "readback_type": "tuple",
+            "component_count": 3,
+            "components_truncated": false,
+            "component_types": [
+              "float",
+              "float",
+              "float"
+            ],
+            "components": [
+              -0.0,
+              0.0,
+              -0.0
+            ]
+          },
+          {
+            "method": "hou.Matrix3.extractRotates",
+            "attempted": true,
+            "completed": false,
+            "error_type": "ValueError"
+          }
+        ],
+        "attempted_inputs": [
+          {
+            "args": [],
+            "expected_exception": false
+          },
+          {
+            "args": [
+              "xyz"
+            ],
+            "expected_exception": false
+          },
+          {
+            "args": [
+              "xzy"
+            ],
+            "expected_exception": false
+          },
+          {
+            "args": [
+              "yxz"
+            ],
+            "expected_exception": false
+          },
+          {
+            "args": [
+              "yzx"
+            ],
+            "expected_exception": false
+          },
+          {
+            "args": [
+              "zxy"
+            ],
+            "expected_exception": false
+          },
+          {
+            "args": [
+              "zyx"
+            ],
+            "expected_exception": false
+          },
+          {
+            "args": [
+              "invalid"
+            ],
+            "expected_exception": true
+          }
+        ],
+        "cleanup": {
+          "needed": false,
+          "completed": true,
+          "reason": "Owned numeric matrices only; no scene mutation."
+        }
+      }
+    ],
+    "target_method_attempts": 8,
+    "target_method_invocations": 7,
+    "validated_valid_calls": 7,
+    "expected_exceptions": 0,
+    "setup_calls": {
+      "Matrix3": 1,
+      "Matrix4": 1
+    },
+    "helper_readbacks": 7,
+    "newly_typed": 0,
+    "existing_signature_improvements": 0,
+    "exercise_sha256": "45a5de9be7afa2d183f491ecaf73ecbf02918f440e8b844f614ec865dd4b0009",
+    "preservation_limit": "Only /obj immediate children and named PDG contexts; not whole-scene snapshot.",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "affinity": [
+      2,
+      3
+    ],
+    "runtime_version": "22.0.508",
+    "fatal_type": "ValueError",
+    "traceback": "Traceback (most recent call last):\n  File \"external-evidence/matrix_orders_native.py\", line 79, in main\n    exercise(hou,result,cases['cases'])\n    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"external-evidence/matrix_orders_native.py\", line 47, in exercise\n    try:value,row=invoke(result,obs,case['identity'],lambda:method(*args),expected)\n                  ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"external-evidence/oriented_bounds_native.py\", line 28, in invoke\n    value=call()\n  File \"external-evidence/matrix_orders_native.py\", line 47, in <lambda>\n    try:value,row=invoke(result,obs,case['identity'],lambda:method(*args),expected)\n                                                            ~~~~~~^^^^^^^\n  File \"HFS/houdini/python3.13libs/hou.py\", line 77189, in extractRotates\n    return _hou.Matrix3_extractRotates(self, *args, **kwargs)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Invalid rotate order\n",
+    "cleanup_preserved_scene": true,
+    "cleanup_preserved_contexts": true
+  },
+  "original_outcome_review": {
+    "verdict": "NoGo",
+    "disposition": "Partial measured outcome; original26-call acceptance gate failed and remains unchanged. No source narrowing, wheel or native row-link credit on this receipt.",
+    "result_sha256": "89ef14616dd1281811b6f843e7cf8f005945678c80296149e9f699f20240b183",
+    "native_sha256": "6759fa5eb5c1d12276479d3310ee76844affe872c8cc6d7e7d09e30d54583493",
+    "child_sha256": "45a5de9be7afa2d183f491ecaf73ecbf02918f440e8b844f614ec865dd4b0009",
+    "findings": [
+      {
+        "claim": "All five invalid orders raise exact hou.OperationFailed.",
+        "breaking_case": "Matrix3.extractRotates(\"invalid\") stopped the run at attempted call8; retained row error_type and fatal_type are ValueError, with traceback message Invalid rotate order.",
+        "consequence": "SDK exception documentation is contradicted for this input; this does not contradict rejection of invalid order strings or the proposed allowed-value domain."
+      },
+      {
+        "claim": "The recorded failure proves exact builtin ValueError identity.",
+        "breaking_case": "The original child stores type(error).__name__ and traceback, but has no exact type(error) is ValueError comparison for this uncaught path.",
+        "consequence": "Describe this as a captured exception named ValueError, not exact builtin identity proof. Do not modify the archived raw result to strengthen that claim."
+      },
+      {
+        "claim": "Both matrices were component-preserved after the attempted calls.",
+        "breaking_case": "The final preserved_matrix_components loop was never reached when call8 raised.",
+        "consequence": "Scene/context/process/source/license restoration passed; numeric matrix final-state comparison is unexecuted and must remain explicitly unmeasured for this failed run."
+      }
+    ],
+    "measured_counts": {
+      "attempted_calls": 8,
+      "successful_returns": 7,
+      "validated_valid_calls": 7,
+      "observed_rejection_paths": 1,
+      "accepted_expected_OperationFailed": 0,
+      "Matrix4_calls": 0,
+      "unexecuted_calls": 18,
+      "helper_readbacks": 7,
+      "setup_constructors": 2,
+      "whole_original_native_gate_passed": false
+    },
+    "next_action": {
+      "recommendation": "Amend the measurement criterion to separate allowed-domain behavior from exception-class documentation, then separately review a child for only the18previously unexecuted Matrix4 calls.",
+      "principle": "The typing correction concerns supported order strings, not a promised exception class. The discovered discrepancy justifies measuring exceptions independently rather than substituting another guessed class. Original failed criterion/result remain historical evidence.",
+      "scope": "Matrix4.extractRotates and Matrix4.explode only:2defaults+12pairedallowed calls+4invalidpositions=18calls, one owned identityMatrix4 sufficient. No Matrix3 replay, no repeated invalid Matrix3 input, no new permutation/pivot/singular scope.",
+      "capture": "Record attempted args and completed return or thrown exception before assertions. For each negative result capture exception type module/qualname and explicit identity checks against builtins.ValueError and hou.OperationFailed where available; retain bounded primitive information without arbitrary repr/str dispatch. Do not preclassify all4asValueError. A normal return on an invalid string contradicts domain rejection and blocks that input refinement. Process deadline/interruption exceptions must escape as failures, never count as domain rejection.",
+      "acceptance": "Valid returns retain the existing exact type/component/key hypotheses. Independently assess observed negative exception classes after capture; documented-vs-actual exception discrepancy is its own result. Preserve final Matrix4 components and all prior resource/provider/custody/cleanup gates.",
+      "reuse": "Archive first child/plan/cases/review/result/log/receipt/control bytes immutably. Reuse its7actual Matrix3 valid results and one observed rejection as finite evidence with missing final matrix-preservation check explicit; do not report the original26gatepassed or its one owner rowcomplete. Combine only distinct observations with exact artifact identities, not successful rewritten original counts.",
+      "stop_rules": "No native retry without exact changed packet review. Unexpected negative return or valid result blocks affected correction. No exception-only annotation change, no speculative arbitrary str support, no fullusage/fullgeneration/discovery credit."
+    },
+    "priority": "Continue this bounded input-precision task because the invalid string was rejected and all seven executed valid inputs returned the documented value. The falsified exception hypothesis is a concrete amendable measurement issue, not a reason for unrelated usage work or another broad inventory. Full unique denominator remains unknown and cumulative newlytyped166 unchanged."
+  },
+  "continuation_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 13.436517827096395,
+    "plan_sha256": "bc83531dbcae5230739b4fa1d5ac3a451c14a35d489765a840265895880b76d4",
+    "source_revision": "401946821f18237eb833d5db67cd427c9eeac263",
+    "root": "external-evidence/matrix4-orders-continuation-3aec90b1a69e4194b175a7793eaaa229",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "8597bb5fc56a5391876ca3e046f2598a6a8ce1a7085f0271d535c0f7f2cd4b70",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "9c67afbf9ccb5bf0d7880f2e2edffea4024e9e26819d95bb21695082bf67ce82",
+    "source_input_custody_unchanged": true
+  },
+  "continuation_native_observations": {
+    "complete": true,
+    "observations": [
+      {
+        "identity": "hou.Matrix4.extractRotates",
+        "passed": true,
+        "calls": [
+          {
+            "method": "hou.Matrix4.extractRotates",
+            "attempted": true,
+            "completed": true,
+            "actual_type": "Vector3",
+            "contents_uninspected": true,
+            "readback_type": "tuple",
+            "component_count": 3,
+            "components_truncated": false,
+            "component_types": [
+              "float",
+              "float",
+              "float"
+            ],
+            "components": [
+              0.0,
+              -0.0,
+              0.0
+            ]
+          },
+          {
+            "method": "hou.Matrix4.extractRotates",
+            "attempted": true,
+            "completed": true,
+            "actual_type": "Vector3",
+            "contents_uninspected": true,
+            "readback_type": "tuple",
+            "component_count": 3,
+            "components_truncated": false,
+            "component_types": [
+              "float",
+              "float",
+              "float"
+            ],
+            "components": [
+              0.0,
+              -0.0,
+              0.0
+            ]
+          },
+          {
+            "method": "hou.Matrix4.extractRotates",
+            "attempted": true,
+            "completed": true,
+            "actual_type": "Vector3",
+            "contents_uninspected": true,
+            "readback_type": "tuple",
+            "component_count": 3,
+            "components_truncated": false,
+            "component_types": [
+              "float",
+              "float",
+              "float"
+            ],
+            "components": [
+              -0.0,
+              -0.0,
+              0.0
+            ]
+          },
+          {
+            "method": "hou.Matrix4.extractRotates",
+            "attempted": true,
+            "completed": true,
+            "actual_type": "Vector3",
+            "contents_uninspected": true,
+            "readback_type": "tuple",
+            "component_count": 3,
+            "components_truncated": false,
+            "component_types": [
+              "float",
+              "float",
+              "float"
+            ],
+            "components": [
+              0.0,
+              -0.0,
+              -0.0
+            ]
+          },
+          {
+            "method": "hou.Matrix4.extractRotates",
+            "attempted": true,
+            "completed": true,
+            "actual_type": "Vector3",
+            "contents_uninspected": true,
+            "readback_type": "tuple",
+            "component_count": 3,
+            "components_truncated": false,
+            "component_types": [
+              "float",
+              "float",
+              "float"
+            ],
+            "components": [
+              0.0,
+              0.0,
+              -0.0
+            ]
+          },
+          {
+            "method": "hou.Matrix4.extractRotates",
+            "attempted": true,
+            "completed": true,
+            "actual_type": "Vector3",
+            "contents_uninspected": true,
+            "readback_type": "tuple",
+            "component_count": 3,
+            "components_truncated": false,
+            "component_types": [
+              "float",
+              "float",
+              "float"
+            ],
+            "components": [
+              -0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "method": "hou.Matrix4.extractRotates",
+            "attempted": true,
+            "completed": true,
+            "actual_type": "Vector3",
+            "contents_uninspected": true,
+            "readback_type": "tuple",
+            "component_count": 3,
+            "components_truncated": false,
+            "component_types": [
+              "float",
+              "float",
+              "float"
+            ],
+            "components": [
+              -0.0,
+              0.0,
+              -0.0
+            ]
+          },
+          {
+            "method": "hou.Matrix4.extractRotates",
+            "attempted": true,
+            "completed": false,
+            "exception_domain_judgment": "pending_separate_review",
+            "error_type": "ValueError",
+            "error_module": "builtins",
+            "error_qualname": "ValueError",
+            "exact_builtin_ValueError": true,
+            "exact_hou_OperationFailed": false
+          },
+          {
+            "method": "hou.Matrix4.extractRotates",
+            "attempted": true,
+            "completed": false,
+            "exception_domain_judgment": "pending_separate_review",
+            "error_type": "ValueError",
+            "error_module": "builtins",
+            "error_qualname": "ValueError",
+            "exact_builtin_ValueError": true,
+            "exact_hou_OperationFailed": false
+          }
+        ],
+        "attempted_inputs": [
+          {
+            "args": [],
+            "invalid_input": false
+          },
+          {
+            "args": [
+              "srt",
+              "xyz"
+            ],
+            "invalid_input": false
+          },
+          {
+            "args": [
+              "str",
+              "xzy"
+            ],
+            "invalid_input": false
+          },
+          {
+            "args": [
+              "rst",
+              "yxz"
+            ],
+            "invalid_input": false
+          },
+          {
+            "args": [
+              "rts",
+              "yzx"
+            ],
+            "invalid_input": false
+          },
+          {
+            "args": [
+              "tsr",
+              "zxy"
+            ],
+            "invalid_input": false
+          },
+          {
+            "args": [
+              "trs",
+              "zyx"
+            ],
+            "invalid_input": false
+          },
+          {
+            "args": [
+              "invalid",
+              "xyz"
+            ],
+            "invalid_input": true
+          },
+          {
+            "args": [
+              "srt",
+              "invalid"
+            ],
+            "invalid_input": true
+          }
+        ],
+        "cleanup": {
+          "needed": false,
+          "completed": true,
+          "reason": "Owned numeric matrix only; no scene mutation."
+        }
+      },
+      {
+        "identity": "hou.Matrix4.explode",
+        "passed": true,
+        "calls": [
+          {
+            "method": "hou.Matrix4.explode",
+            "attempted": true,
+            "completed": true,
+            "actual_type": "dict",
+            "contents_uninspected": true,
+            "key_count": 4,
+            "keys_truncated": false,
+            "keys": [
+              "rotate",
+              "scale",
+              "shear",
+              "translate"
+            ],
+            "entries": [
+              {
+                "key": "rotate",
+                "actual_type": "Vector3",
+                "readback_type": "tuple",
+                "component_count": 3,
+                "components_truncated": false,
+                "component_types": [
+                  "float",
+                  "float",
+                  "float"
+                ],
+                "components": [
+                  0.0,
+                  -0.0,
+                  0.0
+                ]
+              },
+              {
+                "key": "scale",
+                "actual_type": "Vector3",
+                "readback_type": "tuple",
+                "component_count": 3,
+                "components_truncated": false,
+                "component_types": [
+                  "float",
+                  "float",
+                  "float"
+                ],
+                "components": [
+                  1.0,
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "key": "shear",
+                "actual_type": "Vector3",
+                "readback_type": "tuple",
+                "component_count": 3,
+                "components_truncated": false,
+                "component_types": [
+                  "float",
+                  "float",
+                  "float"
+                ],
+                "components": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "key": "translate",
+                "actual_type": "Vector3",
+                "readback_type": "tuple",
+                "component_count": 3,
+                "components_truncated": false,
+                "component_types": [
+                  "float",
+                  "float",
+                  "float"
+                ],
+                "components": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "method": "hou.Matrix4.explode",
+            "attempted": true,
+            "completed": true,
+            "actual_type": "dict",
+            "contents_uninspected": true,
+            "key_count": 4,
+            "keys_truncated": false,
+            "keys": [
+              "rotate",
+              "scale",
+              "shear",
+              "translate"
+            ],
+            "entries": [
+              {
+                "key": "rotate",
+                "actual_type": "Vector3",
+                "readback_type": "tuple",
+                "component_count": 3,
+                "components_truncated": false,
+                "component_types": [
+                  "float",
+                  "float",
+                  "float"
+                ],
+                "components": [
+                  0.0,
+                  -0.0,
+                  0.0
+                ]
+              },
+              {
+                "key": "scale",
+                "actual_type": "Vector3",
+                "readback_type": "tuple",
+                "component_count": 3,
+                "components_truncated": false,
+                "component_types": [
+                  "float",
+                  "float",
+                  "float"
+                ],
+                "components": [
+                  1.0,
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "key": "shear",
+                "actual_type": "Vector3",
+                "readback_type": "tuple",
+                "component_count": 3,
+                "components_truncated": false,
+                "component_types": [
+                  "float",
+                  "float",
+                  "float"
+                ],
+                "components": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "key": "translate",
+                "actual_type": "Vector3",
+                "readback_type": "tuple",
+                "component_count": 3,
+                "components_truncated": false,
+                "component_types": [
+                  "float",
+                  "float",
+                  "float"
+                ],
+                "components": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "method": "hou.Matrix4.explode",
+            "attempted": true,
+            "completed": true,
+            "actual_type": "dict",
+            "contents_uninspected": true,
+            "key_count": 4,
+            "keys_truncated": false,
+            "keys": [
+              "rotate",
+              "scale",
+              "shear",
+              "translate"
+            ],
+            "entries": [
+              {
+                "key": "rotate",
+                "actual_type": "Vector3",
+                "readback_type": "tuple",
+                "component_count": 3,
+                "components_truncated": false,
+                "component_types": [
+                  "float",
+                  "float",
+                  "float"
+                ],
+                "components": [
+                  -0.0,
+                  -0.0,
+                  0.0
+                ]
+              },
+              {
+                "key": "scale",
+                "actual_type": "Vector3",
+                "readback_type": "tuple",
+                "component_count": 3,
+                "components_truncated": false,
+                "component_types": [
+                  "float",
+                  "float",
+                  "float"
+                ],
+                "components": [
+                  1.0,
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "key": "shear",
+                "actual_type": "Vector3",
+                "readback_type": "tuple",
+                "component_count": 3,
+                "components_truncated": false,
+                "component_types": [
+                  "float",
+                  "float",
+                  "float"
+                ],
+                "components": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "key": "translate",
+                "actual_type": "Vector3",
+                "readback_type": "tuple",
+                "component_count": 3,
+                "components_truncated": false,
+                "component_types": [
+                  "float",
+                  "float",
+                  "float"
+                ],
+                "components": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "method": "hou.Matrix4.explode",
+            "attempted": true,
+            "completed": true,
+            "actual_type": "dict",
+            "contents_uninspected": true,
+            "key_count": 4,
+            "keys_truncated": false,
+            "keys": [
+              "rotate",
+              "scale",
+              "shear",
+              "translate"
+            ],
+            "entries": [
+              {
+                "key": "rotate",
+                "actual_type": "Vector3",
+                "readback_type": "tuple",
+                "component_count": 3,
+                "components_truncated": false,
+                "component_types": [
+                  "float",
+                  "float",
+                  "float"
+                ],
+                "components": [
+                  0.0,
+                  -0.0,
+                  -0.0
+                ]
+              },
+              {
+                "key": "scale",
+                "actual_type": "Vector3",
+                "readback_type": "tuple",
+                "component_count": 3,
+                "components_truncated": false,
+                "component_types": [
+                  "float",
+                  "float",
+                  "float"
+                ],
+                "components": [
+                  1.0,
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "key": "shear",
+                "actual_type": "Vector3",
+                "readback_type": "tuple",
+                "component_count": 3,
+                "components_truncated": false,
+                "component_types": [
+                  "float",
+                  "float",
+                  "float"
+                ],
+                "components": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "key": "translate",
+                "actual_type": "Vector3",
+                "readback_type": "tuple",
+                "component_count": 3,
+                "components_truncated": false,
+                "component_types": [
+                  "float",
+                  "float",
+                  "float"
+                ],
+                "components": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "method": "hou.Matrix4.explode",
+            "attempted": true,
+            "completed": true,
+            "actual_type": "dict",
+            "contents_uninspected": true,
+            "key_count": 4,
+            "keys_truncated": false,
+            "keys": [
+              "rotate",
+              "scale",
+              "shear",
+              "translate"
+            ],
+            "entries": [
+              {
+                "key": "rotate",
+                "actual_type": "Vector3",
+                "readback_type": "tuple",
+                "component_count": 3,
+                "components_truncated": false,
+                "component_types": [
+                  "float",
+                  "float",
+                  "float"
+                ],
+                "components": [
+                  0.0,
+                  0.0,
+                  -0.0
+                ]
+              },
+              {
+                "key": "scale",
+                "actual_type": "Vector3",
+                "readback_type": "tuple",
+                "component_count": 3,
+                "components_truncated": false,
+                "component_types": [
+                  "float",
+                  "float",
+                  "float"
+                ],
+                "components": [
+                  1.0,
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "key": "shear",
+                "actual_type": "Vector3",
+                "readback_type": "tuple",
+                "component_count": 3,
+                "components_truncated": false,
+                "component_types": [
+                  "float",
+                  "float",
+                  "float"
+                ],
+                "components": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "key": "translate",
+                "actual_type": "Vector3",
+                "readback_type": "tuple",
+                "component_count": 3,
+                "components_truncated": false,
+                "component_types": [
+                  "float",
+                  "float",
+                  "float"
+                ],
+                "components": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "method": "hou.Matrix4.explode",
+            "attempted": true,
+            "completed": true,
+            "actual_type": "dict",
+            "contents_uninspected": true,
+            "key_count": 4,
+            "keys_truncated": false,
+            "keys": [
+              "rotate",
+              "scale",
+              "shear",
+              "translate"
+            ],
+            "entries": [
+              {
+                "key": "rotate",
+                "actual_type": "Vector3",
+                "readback_type": "tuple",
+                "component_count": 3,
+                "components_truncated": false,
+                "component_types": [
+                  "float",
+                  "float",
+                  "float"
+                ],
+                "components": [
+                  -0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "key": "scale",
+                "actual_type": "Vector3",
+                "readback_type": "tuple",
+                "component_count": 3,
+                "components_truncated": false,
+                "component_types": [
+                  "float",
+                  "float",
+                  "float"
+                ],
+                "components": [
+                  1.0,
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "key": "shear",
+                "actual_type": "Vector3",
+                "readback_type": "tuple",
+                "component_count": 3,
+                "components_truncated": false,
+                "component_types": [
+                  "float",
+                  "float",
+                  "float"
+                ],
+                "components": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "key": "translate",
+                "actual_type": "Vector3",
+                "readback_type": "tuple",
+                "component_count": 3,
+                "components_truncated": false,
+                "component_types": [
+                  "float",
+                  "float",
+                  "float"
+                ],
+                "components": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "method": "hou.Matrix4.explode",
+            "attempted": true,
+            "completed": true,
+            "actual_type": "dict",
+            "contents_uninspected": true,
+            "key_count": 4,
+            "keys_truncated": false,
+            "keys": [
+              "rotate",
+              "scale",
+              "shear",
+              "translate"
+            ],
+            "entries": [
+              {
+                "key": "rotate",
+                "actual_type": "Vector3",
+                "readback_type": "tuple",
+                "component_count": 3,
+                "components_truncated": false,
+                "component_types": [
+                  "float",
+                  "float",
+                  "float"
+                ],
+                "components": [
+                  -0.0,
+                  0.0,
+                  -0.0
+                ]
+              },
+              {
+                "key": "scale",
+                "actual_type": "Vector3",
+                "readback_type": "tuple",
+                "component_count": 3,
+                "components_truncated": false,
+                "component_types": [
+                  "float",
+                  "float",
+                  "float"
+                ],
+                "components": [
+                  1.0,
+                  1.0,
+                  1.0
+                ]
+              },
+              {
+                "key": "shear",
+                "actual_type": "Vector3",
+                "readback_type": "tuple",
+                "component_count": 3,
+                "components_truncated": false,
+                "component_types": [
+                  "float",
+                  "float",
+                  "float"
+                ],
+                "components": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "key": "translate",
+                "actual_type": "Vector3",
+                "readback_type": "tuple",
+                "component_count": 3,
+                "components_truncated": false,
+                "component_types": [
+                  "float",
+                  "float",
+                  "float"
+                ],
+                "components": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            ]
+          },
+          {
+            "method": "hou.Matrix4.explode",
+            "attempted": true,
+            "completed": false,
+            "exception_domain_judgment": "pending_separate_review",
+            "error_type": "ValueError",
+            "error_module": "builtins",
+            "error_qualname": "ValueError",
+            "exact_builtin_ValueError": true,
+            "exact_hou_OperationFailed": false
+          },
+          {
+            "method": "hou.Matrix4.explode",
+            "attempted": true,
+            "completed": false,
+            "exception_domain_judgment": "pending_separate_review",
+            "error_type": "ValueError",
+            "error_module": "builtins",
+            "error_qualname": "ValueError",
+            "exact_builtin_ValueError": true,
+            "exact_hou_OperationFailed": false
+          }
+        ],
+        "attempted_inputs": [
+          {
+            "args": [],
+            "invalid_input": false
+          },
+          {
+            "args": [
+              "srt",
+              "xyz"
+            ],
+            "invalid_input": false
+          },
+          {
+            "args": [
+              "str",
+              "xzy"
+            ],
+            "invalid_input": false
+          },
+          {
+            "args": [
+              "rst",
+              "yxz"
+            ],
+            "invalid_input": false
+          },
+          {
+            "args": [
+              "rts",
+              "yzx"
+            ],
+            "invalid_input": false
+          },
+          {
+            "args": [
+              "tsr",
+              "zxy"
+            ],
+            "invalid_input": false
+          },
+          {
+            "args": [
+              "trs",
+              "zyx"
+            ],
+            "invalid_input": false
+          },
+          {
+            "args": [
+              "invalid",
+              "xyz"
+            ],
+            "invalid_input": true
+          },
+          {
+            "args": [
+              "srt",
+              "invalid"
+            ],
+            "invalid_input": true
+          }
+        ],
+        "cleanup": {
+          "needed": false,
+          "completed": true,
+          "reason": "Owned numeric matrix only; no scene mutation."
+        }
+      }
+    ],
+    "target_method_attempts": 18,
+    "target_method_invocations": 14,
+    "validated_valid_calls": 14,
+    "measured_negative_exceptions": 4,
+    "exception_domain_judgment": "pending_separate_review",
+    "original26_call_gate_passed": false,
+    "setup_calls": {
+      "Matrix4": 1
+    },
+    "helper_readbacks": 36,
+    "newly_typed": 0,
+    "existing_signature_improvements": 0,
+    "exercise_sha256": "1192299703c3c29d6dceb5b27b17f4a7fd6f60b6e120180f63b7a4698a6963d2",
+    "preservation_limit": "Only /obj immediate children and named PDG contexts; not whole-scene snapshot.",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "affinity": [
+      2,
+      3
+    ],
+    "runtime_version": "22.0.508",
+    "preserved_matrix_components": [
+      {
+        "matrix_dimension": 4,
+        "actual_type": "tuple",
+        "component_count": 16,
+        "types": [
+          "float",
+          "float",
+          "float",
+          "float",
+          "float",
+          "float",
+          "float",
+          "float",
+          "float",
+          "float",
+          "float",
+          "float",
+          "float",
+          "float",
+          "float",
+          "float"
+        ],
+        "values": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    ],
+    "cleanup_preserved_scene": true,
+    "cleanup_preserved_contexts": true
+  },
+  "separate_outcome_judgment": {
+    "verdict": "Go",
+    "source_corrections_authorized": [
+      "hou.Matrix3.extractRotates",
+      "hou.Matrix4.explode",
+      "hou.Matrix4.extractRotates"
+    ],
+    "native_row_admission_authorized": [
+      "hou.Matrix4.extractRotates",
+      "hou.Matrix4.explode"
+    ],
+    "native_row_admission_not_authorized": [
+      "hou.Matrix3.extractRotates"
+    ],
+    "source_input_refinements": 5,
+    "existing_signature_improvements": 3,
+    "newly_typed_delta": 0,
+    "native_row_delta_maximum": 2,
+    "installed_row_admission": "Pending exact new generated wheel and actual installed SDK/default proof; no current static credit from this receipt.",
+    "result_sha256": "721c2bd714644b228e1932a722f3eab15eda6bb35447233881ea242f3fafbf93",
+    "native_sha256": "1b4da20eec1664906262306e50e567ba608aa8525743378e985280394975cf7d",
+    "original_result_sha256": "89ef14616dd1281811b6f843e7cf8f005945678c80296149e9f699f20240b183",
+    "generator_script_sha256": "987c51b0aa1f0690745e02223d53ec2d28b638c75fd0240a0106f8489551a029",
+    "findings": [],
+    "judgment": [
+      "All14valid Matrix4 returns meet retained exact identity-oracle types, zero rotation and four-key decomposition values. Four bad-order positions raise exact builtin ValueError with explicit identity booleans; these are domain rejection observations, not arbitrary failures. Final16Matrix4floatcomponents equal identity. Provider/custody/process/license and partial scene/context checks passed.",
+      "Matrix3 input refinement is warranted independently of row completion: SDK explicitly describes exactly six rotation permutations; all six plus default returned documented zeroVector3 on the retained actual run, and invalid was rejected by captured ValueError name. Missing final numeric preservation and exact exception identity do not negate that input-domain evidence, but remain limits. No Matrix3 native row admission is justified under its failed original gate.",
+      "Three methods receive five Literal input refinements, not five owner improvements. Existing neighboring Literal convention supplies the source design. Dictionary return, defaults/pivot arguments/parameter kinds stay unchanged. Dynamic unchecked str callers become statically rejected, as intended by this documented supported-domain contract.",
+      "Prepared generation script uses existing annotation_overlays.merge, requires actual baseline/review gates, preserves whole AST except exactly five selected annotations, checks rawSDK focused three-method correspondence and repeated merge bytes. It does not execute SDK source or run a fresh frontend. No parallel correction mechanism introduced."
+    ],
+    "original26_call_gate_passed": false,
+    "limitations": [
+      "Original failure/raw result and seven Matrix3 returns plus named rejection remain immutable. Do not reinterpret raw pending_separate_review fields or complete=false as changed; this receipt is the separate later judgment.",
+      "Only finite identity-matrix cases and paired permutations; not every order combination, arbitrary decompositions, singular matrices, nonzero pivots or invalid values generally.",
+      "Two first native links require evidence exposing original/continuation distinctions and Matrix3 failed boundary. Three installed links require forthcoming actual installed proof. No precision/discovery/fullgeneration completion or new unique owners."
+    ],
+    "next_step": "Run reviewed pure focused generator, inspect exact diff/byte-stable result, build one meaningful own wheel and request exact wheel/install review. No additional native replay justified."
+  },
+  "generation": {
+    "passed": true,
+    "source_revision_before_change": "401946821f18237eb833d5db67cd427c9eeac263",
+    "overlay_merger_sha256": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1",
+    "generator_sha256": "ae586a8bdb8194eb696177aadfefde29c264f932d497f4b7b9b1993b0930f4e8",
+    "source_documentation_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+    "files": {
+      "annotations/hou.pyi": {
+        "before_sha256": "ae44c0c38d2686b15fa3cd92fd908865dd17d46ef9bf3d5dee47fbbad6cfcdd8",
+        "after_sha256": "ab6db451512b5cd28baf741445ab2566358f1c93e5ee2871bdee3954c9748a58",
+        "only_five_order_inputs_changed": true
+      },
+      "stubs/hou-stubs/__init__.pyi": {
+        "before_sha256": "0611e6a801f2052d9268a69570c6808b0c49414aac2ccd4615bb1600bd7ffab5",
+        "after_sha256": "0cf50c00c649961956682ac636fc5db1e52634d2645bd2387e618b2601d00fa1",
+        "only_five_order_inputs_changed": true
+      }
+    },
+    "focused_generation_reapplication_byte_stable": true,
+    "raw_SDK_focused_merge_only_three_method_signatures_changed": true,
+    "actual_existing_owners": [
+      "annotation_overlays.merge"
+    ],
+    "existing_signature_improvements": 3,
+    "input_parameter_refinements": 5,
+    "newly_typed_unique_owners": 0,
+    "original26_call_gate_passed": false,
+    "original_failed_attempt_and_distinct_continuation": true,
+    "limits": [
+      "Original26call gate remains failed. Seven Matrix3 valid calls and one named rejection are reused with final numeric preservation unmeasured; distinct Matrix4 continuation supplies14valid and4measured exceptions. Source corrections judged separately; no Matrix3 native-row admission.",
+      "Only order-input refinements on existing methods. Dictionary return and all other arguments/defaults/parameter kinds unchanged. Literal convention rejects unchecked dynamic strings; no fallback that re-admits invalid literals.",
+      "Focused existing merger, no full fresh SDK/frontend replay. Native input scope is identity matrices, default and six paired orders, five invalid positions; not arbitrary decomposition or every order combination."
+    ]
+  },
+  "wheel_checks": {
+    "passed": true,
+    "build_environment": {
+      "executable": "managed-build-environment/bin/python",
+      "prefix": "managed-build-environment",
+      "base_prefix": "managed-cpython/cpython-3.14.8-linux-x86_64-gnu",
+      "include_system_site_packages": false
+    },
+    "wheel": "external-evidence/matrix-orders-wheel-20261207/types_houdini-22.0.508.2-py3-none-any.whl",
+    "wheel_sha256": "b39277af7a4480292aadc7ac64dc70a4d23c2ea68eb3e7aba349f2625cc63478",
+    "previous_wheel_sha256": "d1ada5e4f06e095209408444a2c35fdc304c8cc07d63c3e81090d65b78a00c24",
+    "packaged_files": 2165,
+    "all_changed_members": [
+      "hou-stubs/__init__.pyi",
+      "types_houdini-22.0.508.2.dist-info/RECORD"
+    ],
+    "RECORD_entries_verified": 2168,
+    "all_package_bytes_match_source": true,
+    "generation_report_sha256": "f7ac214e81c396bce1de52169278b349d82d6237b494d81aab50c5a88bd83f22",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 3
+  },
+  "install_receipt": {
+    "status": "installed",
+    "operator_text": "You should not ever have to ask me to install the packages that you produce a dynamic environment tool.",
+    "authority": "Standing authorization for own generated local stubs in managed test environments. No third-party dependency approval inferred.",
+    "wheel": "external-evidence/matrix-orders-wheel-20261207/types_houdini-22.0.508.2-py3-none-any.whl",
+    "wheel_sha256": "b39277af7a4480292aadc7ac64dc70a4d23c2ea68eb3e7aba349f2625cc63478",
+    "managed_interpreter": "external-evidence/candidate/houdini/.venv/bin/python",
+    "environment_root": "external-evidence/candidate/houdini/.venv",
+    "include_system_site_packages": false,
+    "before": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "configuration": "home = managed-cpython/cpython-3.13-linux-x86_64-gnu/bin\nimplementation = CPython\nuv = 0.12.13\nversion_info = 3.13\ninclude-system-site-packages = false\nprompt = types-houdini\n",
+      "distribution_root": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages",
+      "distribution_name": "types-houdini",
+      "version": "22.0.508.2"
+    },
+    "command": [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--offline",
+      "--no-deps",
+      "--no-python-downloads",
+      "--reinstall-package",
+      "types-houdini",
+      "external-evidence/matrix-orders-wheel-20261207/types_houdini-22.0.508.2-py3-none-any.whl"
+    ],
+    "next_action": "Record reviewed source corrections and distinct original-failed/continuation evidence, deterministically verify map, finalreview and deliver child abovePR372.",
+    "returncode": 0,
+    "wheel_hash_unchanged": true,
+    "after": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "configuration": "home = managed-cpython/cpython-3.13-linux-x86_64-gnu/bin\nimplementation = CPython\nuv = 0.12.13\nversion_info = 3.13\ninclude-system-site-packages = false\nprompt = types-houdini\n",
+      "distribution_root": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages",
+      "distribution_name": "types-houdini",
+      "version": "22.0.508.2"
+    },
+    "destination_identity_unchanged": true,
+    "validation_status": "both_actual_installed_profiles_passed",
+    "validation_profiles": {
+      "final": {
+        "passed": true,
+        "report_sha256": "ad2e8ac1961ce81791dc7c5bebea0f2e8254f84b767eea1a57d52448f1634adc",
+        "package_files": 2165,
+        "provider_count": 15,
+        "affected_positive_diagnostics": [],
+        "affected_rejections": 5
+      },
+      "default": {
+        "passed": true,
+        "report_sha256": "533b7fc7955a9e50dc6ce0c0646f857f5cc151c600cc05c15f1c561cb5433ab7",
+        "package_files": 2165,
+        "provider_count": 15,
+        "affected_positive_diagnostics": [],
+        "affected_rejections": 5
+      }
+    }
+  },
+  "actual_installed_profiles": {
+    "final": {
+      "passed": true,
+      "checks": [
+        {
+          "label": "distribution",
+          "command": [
+            "external-evidence/candidate/houdini/.venv/bin/python",
+            "-I",
+            "-c",
+            "import importlib.metadata as m, json, sys\nfrom pathlib import Path\nd=m.distribution('types-houdini')\nprint(json.dumps({'python':sys.version,'mypy':m.version('mypy'),'types-houdini':d.version,\n 'files':{str(f):str(Path(d.locate_file(f)).absolute()) for f in d.files or [] if '-stubs/' in str(f)}}))\n"
+          ],
+          "seconds": 0.19807740999385715,
+          "returncode": 0
+        },
+        {
+          "label": "installed-callers",
+          "command": [
+            "external-evidence/candidate/houdini/.venv/bin/python",
+            "-I",
+            "-m",
+            "mypy",
+            "--config-file",
+            "/tmp/houdini-installed-check-ektgppec/sdk-qt.ini",
+            "--strict",
+            "--follow-imports=silent",
+            "--no-incremental",
+            "--cache-dir",
+            "/tmp/houdini-installed-check-ektgppec/cache",
+            "--show-column-numbers",
+            "--show-error-codes",
+            "--no-pretty",
+            "--no-error-summary",
+            "--verbose",
+            "houdini/tests/integration/positive.py",
+            "houdini/tests/integration/negative.py",
+            "external-evidence/matrix_orders_positive.py",
+            "external-evidence/matrix_orders_negative.py",
+            "houdini/tests/integration/matrix_nested_setto_positive.py",
+            "houdini/tests/integration/matrix_nested_setto_negative.py",
+            "houdini/tests/integration/matrix_access_positive.py",
+            "houdini/tests/integration/matrix_access_negative.py"
+          ],
+          "seconds": 25.468995749019086,
+          "returncode": 1
+        },
+        {
+          "label": "generator-versions",
+          "command": [
+            "houdini/.venv/bin/python",
+            "-I",
+            "-c",
+            "import sys,importlib.metadata as m,json;print(json.dumps({'python':sys.version,'mypy':m.version('mypy'),'libcst':m.version('libcst')}))"
+          ],
+          "seconds": 0.09311434905976057,
+          "returncode": 0
+        },
+        {
+          "label": "module-export-candidate",
+          "command": [
+            "houdini/.venv/bin/python",
+            "-I",
+            "-c",
+            "import sys;sys.path.insert(0,sys.argv[1]);import stubgen_houdini_libs as g;g.run_stubgen(['--no-import','-o',sys.argv[2],sys.argv[3]])",
+            "houdini",
+            "/tmp/houdini-installed-check-ektgppec/candidate",
+            "houdini/tests/integration/module_reexports.py"
+          ],
+          "seconds": 5.619633803959005,
+          "returncode": 0
+        }
+      ],
+      "limitation": "Static caller and export checks only. No new native evidence or whole-API validation.",
+      "dependency_profile": {
+        "label": "installed own stubs plus SDK dependency types",
+        "sdk_types_root": "HFS/python/lib/python3.13/site-packages-forced",
+        "config": "[mypy]\n# Intentionally independent of the upstream generator's follow_imports=skip config.\n\nmypy_path = HFS/python/lib/python3.13/site-packages-forced\n\n[mypy-PySide6,PySide6.*]\nignore_errors = True\n",
+        "config_sha256": "1d3b390a27b964ea1bb76407a79189a9d9df4a899857a14ee96ded1a5008b81a",
+        "py_typed_sha256": "154d2b3a1255946ec4511a7952fdb07cfbe01a6ee9c7c6eae5dfabd460c833c1",
+        "suppressed_dependency_modules": [
+          "PySide6",
+          "PySide6.*"
+        ],
+        "limitation": "Does not prove candidate PySide6 installation, dependency stub cleanliness or native/UI behavior."
+      },
+      "versions": {
+        "python": "3.13.15 (main, Sep  1 2026, 14:18:08) [Clang 22.1.3 ]",
+        "mypy": "1.16.1",
+        "types-houdini": "22.0.508.2"
+      },
+      "wheel_sha256": "b39277af7a4480292aadc7ac64dc70a4d23c2ea68eb3e7aba349f2625cc63478",
+      "wheel_matches_installed_stub_files": 2165,
+      "fixture_sha256": {
+        "check_installed.py": "9183bda254a465b18b5a26f44881d71ac1ea885414593c10ad9ad0cb434d060f",
+        "positive.py": "da567f22e246d7f419063639590ebfc1792c99a8a37ecccea897f05ed866b4d2",
+        "negative.py": "3b99863dbb0785bf6e829bb955dfadfea1820b565e12bee9b5401ef3f1da56ce",
+        "mypy.ini": "96f4588a1bd3b8f50e2a71713b6348703c223b1535de13ab0fad2d8b36f772bc",
+        "expected-diagnostics.json": "8d19a0e4db3c15d1e06148bd7fc029b54fe7580e9c03feed1d231135e4849ac8",
+        "module_reexports.py": "60aeb276dec428dcb3e1403bd3ce64b0c1d99beb9a9b0326db34281ee62bfaf1"
+      },
+      "additional_fixture_sha256": {
+        "matrix_orders_positive.py": "b382e79795719e2610ff1e7e6158d128cb60588c8af7c56e0985e4b847330616",
+        "matrix_orders_negative.py": "175cda8d20008064e8be835d21a7939840fe4ef7db7412498619ef4161a46a22",
+        "matrix_nested_setto_positive.py": "8164dfba0128d0796e617aa709bf4f3f48aeb10f918bb6b4986d4b22ba73bb70",
+        "matrix_nested_setto_negative.py": "a4346d74bfabcf845db6efc819bd8af725f336ff24094c3a4c1f5ff95b9fbddf",
+        "matrix_access_positive.py": "cc0c0e27b804c64f1a4ff0260877654a41301e8c269e91312c20d8cfb1c8fb01",
+        "matrix_access_negative.py": "4b91d84a4cc4adb173211863a50e5ba10b430a21f3116469655e0128025cc30f",
+        "matrix-orders-final-diagnostics-20261207.json": "3161eac5fdffa571ce2d6095205997094d476c666d8741c4b258daa52f2b0cb2"
+      },
+      "notes": [
+        "houdini/tests/integration/matrix_nested_setto_negative.py:9:14: note: Following member(s) of \"list[list[str]]\" have conflicts:",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:9:14: note:     Expected:",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:9:14: note:         def __getitem__(self, int, /) -> float",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:9:14: note:     Got:",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:9:14: note:         @overload",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:9:14: note:         def __getitem__(self, SupportsIndex, /) -> list[str]",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:9:14: note:         @overload",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:9:14: note:         def __getitem__(self, slice[Any, Any, Any], /) -> list[list[str]]",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:10:14: note: Following member(s) of \"list[list[str]]\" have conflicts:",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:10:14: note:     Expected:",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:10:14: note:         def __getitem__(self, int, /) -> float",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:10:14: note:     Got:",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:10:14: note:         @overload",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:10:14: note:         def __getitem__(self, SupportsIndex, /) -> list[str]",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:10:14: note:         @overload",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:10:14: note:         def __getitem__(self, slice[Any, Any, Any], /) -> list[list[str]]",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:11:14: note: Following member(s) of \"list[list[str]]\" have conflicts:",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:11:14: note:     Expected:",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:11:14: note:         def __getitem__(self, int, /) -> float",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:11:14: note:     Got:",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:11:14: note:         @overload",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:11:14: note:         def __getitem__(self, SupportsIndex, /) -> list[str]",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:11:14: note:         @overload",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:11:14: note:         def __getitem__(self, slice[Any, Any, Any], /) -> list[list[str]]"
+      ],
+      "diagnostics": {
+        "positive.py": [],
+        "negative.py": [
+          [
+            8,
+            45,
+            "assignment"
+          ],
+          [
+            10,
+            5,
+            "union-attr"
+          ],
+          [
+            12,
+            29,
+            "assignment"
+          ],
+          [
+            13,
+            33,
+            "arg-type"
+          ],
+          [
+            14,
+            24,
+            "arg-type"
+          ],
+          [
+            14,
+            29,
+            "arg-type"
+          ],
+          [
+            18,
+            15,
+            "arg-type"
+          ],
+          [
+            19,
+            29,
+            "list-item"
+          ],
+          [
+            20,
+            31,
+            "arg-type"
+          ]
+        ],
+        "matrix_nested_setto_positive.py": [],
+        "matrix_nested_setto_negative.py": [
+          [
+            6,
+            14,
+            "arg-type"
+          ],
+          [
+            7,
+            14,
+            "arg-type"
+          ],
+          [
+            8,
+            14,
+            "arg-type"
+          ],
+          [
+            9,
+            14,
+            "arg-type"
+          ],
+          [
+            10,
+            14,
+            "arg-type"
+          ],
+          [
+            11,
+            14,
+            "arg-type"
+          ]
+        ],
+        "matrix_access_positive.py": [],
+        "matrix_access_negative.py": [
+          [
+            4,
+            10,
+            "arg-type"
+          ],
+          [
+            5,
+            13,
+            "arg-type"
+          ],
+          [
+            6,
+            19,
+            "arg-type"
+          ],
+          [
+            7,
+            5,
+            "call-arg"
+          ],
+          [
+            8,
+            5,
+            "call-arg"
+          ],
+          [
+            9,
+            10,
+            "arg-type"
+          ],
+          [
+            10,
+            13,
+            "arg-type"
+          ],
+          [
+            11,
+            19,
+            "arg-type"
+          ],
+          [
+            12,
+            5,
+            "call-arg"
+          ],
+          [
+            13,
+            5,
+            "call-arg"
+          ],
+          [
+            14,
+            10,
+            "arg-type"
+          ],
+          [
+            15,
+            13,
+            "arg-type"
+          ],
+          [
+            16,
+            19,
+            "arg-type"
+          ],
+          [
+            17,
+            5,
+            "call-arg"
+          ],
+          [
+            18,
+            5,
+            "call-arg"
+          ]
+        ],
+        "matrix_orders_positive.py": [],
+        "matrix_orders_negative.py": [
+          [
+            4,
+            19,
+            "arg-type"
+          ],
+          [
+            5,
+            19,
+            "arg-type"
+          ],
+          [
+            6,
+            26,
+            "arg-type"
+          ],
+          [
+            7,
+            12,
+            "arg-type"
+          ],
+          [
+            8,
+            19,
+            "arg-type"
+          ]
+        ]
+      },
+      "providers": {
+        "hou": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "pdg": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/__init__.pyi",
+        "_pdg": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdg-stubs/__init__.pyi",
+        "_pdgutils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdgutils-stubs/__init__.pyi",
+        "hwebserver": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hwebserver-stubs/__init__.pyi",
+        "haio": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/haio-stubs/__init__.pyi",
+        "hrecipes.rtypes": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "pdg.callback": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/callback.pyi",
+        "pdg.scheduler": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/scheduler.pyi",
+        "pdg.job.eventdispatch": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/eventdispatch.pyi",
+        "pdgjob.pdgmq": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdgjob-stubs/pdgmq.pyi",
+        "pdg.hda.ropconfig": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/hda/ropconfig.pyi",
+        "pdg.parms": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/parms.pyi",
+        "pdg.hda.ropwrapper": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/hda/ropwrapper.pyi",
+        "pdg.job.mqrelay": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/mqrelay.pyi"
+      },
+      "provider_scope": {
+        "requested": "loaded",
+        "mandatory": [
+          "_pdg",
+          "_pdgutils",
+          "haio",
+          "hou",
+          "hrecipes.rtypes",
+          "hwebserver",
+          "pdg"
+        ],
+        "validated": [
+          "_pdg",
+          "_pdgutils",
+          "haio",
+          "hou",
+          "hrecipes.rtypes",
+          "hwebserver",
+          "pdg",
+          "pdg.callback",
+          "pdg.hda.ropconfig",
+          "pdg.hda.ropwrapper",
+          "pdg.job.eventdispatch",
+          "pdg.job.mqrelay",
+          "pdg.parms",
+          "pdg.scheduler",
+          "pdgjob.pdgmq"
+        ],
+        "known_but_not_loaded": [
+          "pdg.types.utils.sql",
+          "pdg.types.utils.usdfile",
+          "pdg.types.utils.genericfile",
+          "pdg.types.utils.attribute",
+          "pdg.types.schedulers.pythonscheduler",
+          "pdg.types.schedulers.prtractor",
+          "pdg.utils.mq",
+          "pdg.utils.simple_mq",
+          "pdgutils",
+          "pdg.types.houdini.hqueue",
+          "pdg.job.callbackserver",
+          "pdg.types.schedulers.local",
+          "pdg.types.schedulers.tbdeadline",
+          "pdg.types.schedulers.tbdeadline_utils",
+          "pdg.utils",
+          "pdg.hda.savehda",
+          "hutil.Qt",
+          "hutil.Qt.QtCore",
+          "hutil.Qt.QtWidgets"
+        ],
+        "limitation": "Focused caller cohort only; omitted providers retain prior evidence, not new validation."
+      },
+      "dependency_providers": {
+        "PySide6.QtCore": {
+          "path": "HFS/python/lib/python3.13/site-packages-forced/PySide6/QtCore.pyi",
+          "sha256": "69eb5a7173256453c10c8c43457041b13b54a105194ed92e0e1837de9ddfa0b3"
+        },
+        "PySide6.QtWidgets": {
+          "path": "HFS/python/lib/python3.13/site-packages-forced/PySide6/QtWidgets.pyi",
+          "sha256": "c3a7ee5d1c290d9a0c0d825c1427e4923b22f003ee261e31257944e08c08f435"
+        }
+      },
+      "generator_versions": {
+        "python": "3.13.15 (main, Sep  1 2026, 14:18:08) [Clang 22.1.3 ]",
+        "mypy": "1.16.1",
+        "libcst": "1.9.0"
+      },
+      "generator_candidate": {
+        "source_sha256": {
+          "stubgen_houdini_libs.py": "6ab47e59005d89f2e6c96cbe4b463a1907eb0a533486b06e76ef9bdacffba146",
+          "annotation_overlays.py": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1"
+        },
+        "aliases": [
+          [
+            "haio",
+            "haio"
+          ]
+        ]
+      }
+    },
+    "default": {
+      "passed": true,
+      "checks": [
+        {
+          "label": "distribution",
+          "command": [
+            "external-evidence/candidate/houdini/.venv/bin/python",
+            "-I",
+            "-c",
+            "import importlib.metadata as m, json, sys\nfrom pathlib import Path\nd=m.distribution('types-houdini')\nprint(json.dumps({'python':sys.version,'mypy':m.version('mypy'),'types-houdini':d.version,\n 'files':{str(f):str(Path(d.locate_file(f)).absolute()) for f in d.files or [] if '-stubs/' in str(f)}}))\n"
+          ],
+          "seconds": 0.16931705095339566,
+          "returncode": 0
+        },
+        {
+          "label": "installed-callers",
+          "command": [
+            "external-evidence/candidate/houdini/.venv/bin/python",
+            "-I",
+            "-m",
+            "mypy",
+            "--config-file",
+            "houdini/tests/integration/mypy.ini",
+            "--strict",
+            "--follow-imports=silent",
+            "--no-incremental",
+            "--cache-dir",
+            "/tmp/houdini-installed-check-711ccvo7/cache",
+            "--show-column-numbers",
+            "--show-error-codes",
+            "--no-pretty",
+            "--no-error-summary",
+            "--verbose",
+            "houdini/tests/integration/positive.py",
+            "houdini/tests/integration/negative.py",
+            "external-evidence/matrix_orders_positive.py",
+            "external-evidence/matrix_orders_negative.py",
+            "houdini/tests/integration/matrix_nested_setto_positive.py",
+            "houdini/tests/integration/matrix_nested_setto_negative.py",
+            "houdini/tests/integration/matrix_access_positive.py",
+            "houdini/tests/integration/matrix_access_negative.py"
+          ],
+          "seconds": 16.48909128201194,
+          "returncode": 1
+        },
+        {
+          "label": "generator-versions",
+          "command": [
+            "houdini/.venv/bin/python",
+            "-I",
+            "-c",
+            "import sys,importlib.metadata as m,json;print(json.dumps({'python':sys.version,'mypy':m.version('mypy'),'libcst':m.version('libcst')}))"
+          ],
+          "seconds": 0.08628331299405545,
+          "returncode": 0
+        },
+        {
+          "label": "module-export-candidate",
+          "command": [
+            "houdini/.venv/bin/python",
+            "-I",
+            "-c",
+            "import sys;sys.path.insert(0,sys.argv[1]);import stubgen_houdini_libs as g;g.run_stubgen(['--no-import','-o',sys.argv[2],sys.argv[3]])",
+            "houdini",
+            "/tmp/houdini-installed-check-711ccvo7/candidate",
+            "houdini/tests/integration/module_reexports.py"
+          ],
+          "seconds": 5.939201237051748,
+          "returncode": 0
+        }
+      ],
+      "limitation": "Static caller and export checks only. No new native evidence or whole-API validation.",
+      "versions": {
+        "python": "3.13.15 (main, Sep  1 2026, 14:18:08) [Clang 22.1.3 ]",
+        "mypy": "1.16.1",
+        "types-houdini": "22.0.508.2"
+      },
+      "wheel_sha256": "b39277af7a4480292aadc7ac64dc70a4d23c2ea68eb3e7aba349f2625cc63478",
+      "wheel_matches_installed_stub_files": 2165,
+      "fixture_sha256": {
+        "check_installed.py": "9183bda254a465b18b5a26f44881d71ac1ea885414593c10ad9ad0cb434d060f",
+        "positive.py": "da567f22e246d7f419063639590ebfc1792c99a8a37ecccea897f05ed866b4d2",
+        "negative.py": "3b99863dbb0785bf6e829bb955dfadfea1820b565e12bee9b5401ef3f1da56ce",
+        "mypy.ini": "96f4588a1bd3b8f50e2a71713b6348703c223b1535de13ab0fad2d8b36f772bc",
+        "expected-diagnostics.json": "8d19a0e4db3c15d1e06148bd7fc029b54fe7580e9c03feed1d231135e4849ac8",
+        "module_reexports.py": "60aeb276dec428dcb3e1403bd3ce64b0c1d99beb9a9b0326db34281ee62bfaf1"
+      },
+      "additional_fixture_sha256": {
+        "matrix_orders_positive.py": "b382e79795719e2610ff1e7e6158d128cb60588c8af7c56e0985e4b847330616",
+        "matrix_orders_negative.py": "175cda8d20008064e8be835d21a7939840fe4ef7db7412498619ef4161a46a22",
+        "matrix_nested_setto_positive.py": "8164dfba0128d0796e617aa709bf4f3f48aeb10f918bb6b4986d4b22ba73bb70",
+        "matrix_nested_setto_negative.py": "a4346d74bfabcf845db6efc819bd8af725f336ff24094c3a4c1f5ff95b9fbddf",
+        "matrix_access_positive.py": "cc0c0e27b804c64f1a4ff0260877654a41301e8c269e91312c20d8cfb1c8fb01",
+        "matrix_access_negative.py": "4b91d84a4cc4adb173211863a50e5ba10b430a21f3116469655e0128025cc30f",
+        "matrix-orders-final-diagnostics-20261207.json": "3161eac5fdffa571ce2d6095205997094d476c666d8741c4b258daa52f2b0cb2"
+      },
+      "notes": [
+        "houdini/tests/integration/matrix_nested_setto_negative.py:9:14: note: Following member(s) of \"list[list[str]]\" have conflicts:",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:9:14: note:     Expected:",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:9:14: note:         def __getitem__(self, int, /) -> float",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:9:14: note:     Got:",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:9:14: note:         @overload",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:9:14: note:         def __getitem__(self, SupportsIndex, /) -> list[str]",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:9:14: note:         @overload",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:9:14: note:         def __getitem__(self, slice[Any, Any, Any], /) -> list[list[str]]",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:10:14: note: Following member(s) of \"list[list[str]]\" have conflicts:",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:10:14: note:     Expected:",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:10:14: note:         def __getitem__(self, int, /) -> float",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:10:14: note:     Got:",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:10:14: note:         @overload",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:10:14: note:         def __getitem__(self, SupportsIndex, /) -> list[str]",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:10:14: note:         @overload",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:10:14: note:         def __getitem__(self, slice[Any, Any, Any], /) -> list[list[str]]",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:11:14: note: Following member(s) of \"list[list[str]]\" have conflicts:",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:11:14: note:     Expected:",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:11:14: note:         def __getitem__(self, int, /) -> float",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:11:14: note:     Got:",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:11:14: note:         @overload",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:11:14: note:         def __getitem__(self, SupportsIndex, /) -> list[str]",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:11:14: note:         @overload",
+        "houdini/tests/integration/matrix_nested_setto_negative.py:11:14: note:         def __getitem__(self, slice[Any, Any, Any], /) -> list[list[str]]"
+      ],
+      "diagnostics": {
+        "positive.py": [],
+        "negative.py": [
+          [
+            8,
+            45,
+            "assignment"
+          ],
+          [
+            10,
+            5,
+            "union-attr"
+          ],
+          [
+            12,
+            29,
+            "assignment"
+          ],
+          [
+            13,
+            33,
+            "arg-type"
+          ],
+          [
+            14,
+            24,
+            "arg-type"
+          ],
+          [
+            14,
+            29,
+            "arg-type"
+          ],
+          [
+            18,
+            15,
+            "arg-type"
+          ],
+          [
+            19,
+            29,
+            "list-item"
+          ],
+          [
+            20,
+            31,
+            "arg-type"
+          ]
+        ],
+        "matrix_nested_setto_positive.py": [],
+        "matrix_nested_setto_negative.py": [
+          [
+            6,
+            14,
+            "arg-type"
+          ],
+          [
+            7,
+            14,
+            "arg-type"
+          ],
+          [
+            8,
+            14,
+            "arg-type"
+          ],
+          [
+            9,
+            14,
+            "arg-type"
+          ],
+          [
+            10,
+            14,
+            "arg-type"
+          ],
+          [
+            11,
+            14,
+            "arg-type"
+          ]
+        ],
+        "matrix_access_positive.py": [],
+        "matrix_access_negative.py": [
+          [
+            4,
+            10,
+            "arg-type"
+          ],
+          [
+            5,
+            13,
+            "arg-type"
+          ],
+          [
+            6,
+            19,
+            "arg-type"
+          ],
+          [
+            7,
+            5,
+            "call-arg"
+          ],
+          [
+            8,
+            5,
+            "call-arg"
+          ],
+          [
+            9,
+            10,
+            "arg-type"
+          ],
+          [
+            10,
+            13,
+            "arg-type"
+          ],
+          [
+            11,
+            19,
+            "arg-type"
+          ],
+          [
+            12,
+            5,
+            "call-arg"
+          ],
+          [
+            13,
+            5,
+            "call-arg"
+          ],
+          [
+            14,
+            10,
+            "arg-type"
+          ],
+          [
+            15,
+            13,
+            "arg-type"
+          ],
+          [
+            16,
+            19,
+            "arg-type"
+          ],
+          [
+            17,
+            5,
+            "call-arg"
+          ],
+          [
+            18,
+            5,
+            "call-arg"
+          ]
+        ],
+        "matrix_orders_positive.py": [],
+        "matrix_orders_negative.py": [
+          [
+            4,
+            19,
+            "arg-type"
+          ],
+          [
+            5,
+            19,
+            "arg-type"
+          ],
+          [
+            6,
+            26,
+            "arg-type"
+          ],
+          [
+            7,
+            12,
+            "arg-type"
+          ],
+          [
+            8,
+            19,
+            "arg-type"
+          ]
+        ]
+      },
+      "providers": {
+        "hou": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "pdg": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/__init__.pyi",
+        "_pdg": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdg-stubs/__init__.pyi",
+        "_pdgutils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdgutils-stubs/__init__.pyi",
+        "hwebserver": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hwebserver-stubs/__init__.pyi",
+        "haio": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/haio-stubs/__init__.pyi",
+        "hrecipes.rtypes": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "pdg.callback": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/callback.pyi",
+        "pdg.scheduler": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/scheduler.pyi",
+        "pdg.job.eventdispatch": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/eventdispatch.pyi",
+        "pdgjob.pdgmq": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdgjob-stubs/pdgmq.pyi",
+        "pdg.hda.ropconfig": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/hda/ropconfig.pyi",
+        "pdg.parms": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/parms.pyi",
+        "pdg.hda.ropwrapper": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/hda/ropwrapper.pyi",
+        "pdg.job.mqrelay": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/mqrelay.pyi"
+      },
+      "provider_scope": {
+        "requested": "loaded",
+        "mandatory": [
+          "_pdg",
+          "_pdgutils",
+          "haio",
+          "hou",
+          "hrecipes.rtypes",
+          "hwebserver",
+          "pdg"
+        ],
+        "validated": [
+          "_pdg",
+          "_pdgutils",
+          "haio",
+          "hou",
+          "hrecipes.rtypes",
+          "hwebserver",
+          "pdg",
+          "pdg.callback",
+          "pdg.hda.ropconfig",
+          "pdg.hda.ropwrapper",
+          "pdg.job.eventdispatch",
+          "pdg.job.mqrelay",
+          "pdg.parms",
+          "pdg.scheduler",
+          "pdgjob.pdgmq"
+        ],
+        "known_but_not_loaded": [
+          "pdg.types.utils.sql",
+          "pdg.types.utils.usdfile",
+          "pdg.types.utils.genericfile",
+          "pdg.types.utils.attribute",
+          "pdg.types.schedulers.pythonscheduler",
+          "pdg.types.schedulers.prtractor",
+          "pdg.utils.mq",
+          "pdg.utils.simple_mq",
+          "pdgutils",
+          "pdg.types.houdini.hqueue",
+          "pdg.job.callbackserver",
+          "pdg.types.schedulers.local",
+          "pdg.types.schedulers.tbdeadline",
+          "pdg.types.schedulers.tbdeadline_utils",
+          "pdg.utils"
+        ],
+        "limitation": "Focused caller cohort only; omitted providers retain prior evidence, not new validation."
+      },
+      "generator_versions": {
+        "python": "3.13.15 (main, Sep  1 2026, 14:18:08) [Clang 22.1.3 ]",
+        "mypy": "1.16.1",
+        "libcst": "1.9.0"
+      },
+      "generator_candidate": {
+        "source_sha256": {
+          "stubgen_houdini_libs.py": "6ab47e59005d89f2e6c96cbe4b463a1907eb0a533486b06e76ef9bdacffba146",
+          "annotation_overlays.py": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1"
+        },
+        "aliases": [
+          [
+            "haio",
+            "haio"
+          ]
+        ]
+      }
+    }
+  },
+  "current_stub_fingerprints": {
+    "hou-stubs/__init__.pyi": "0cf50c00c649961956682ac636fc5db1e52634d2645bd2387e618b2601d00fa1",
+    "pdg-stubs/__init__.pyi": "42ef34e027905e8cddcec15a8b8826e763fd4e1f0e6a86122a12c02d865bd089",
+    "pdg-stubs/callback.pyi": "761b37c4beb972113345053af502c7f824b01d7e997a6fbcdea0903029e85cc6",
+    "pdg-stubs/context.pyi": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "pdg-stubs/dependency.pyi": "f5c65cfba5d0fe5921ec6695ca7befc317c5a4fd4e9ce26f0926928298c893e8",
+    "pdg-stubs/feedback.pyi": "01a2d084df7fc8f4b21e5877a3d04b5343c50846e53959577a07c2384d47f0cb",
+    "pdg-stubs/hda/__init__.pyi": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "pdg-stubs/hda/ropconfig.pyi": "7bae839e92e46cb5fa5554a9ef5306d6a83ef19ba884cfe6d707222c659e9b45",
+    "pdg-stubs/hda/ropwrapper.pyi": "fb5da7f483c06af8c864ced07d0372bcadb5cc440ecde1d1668b4500db5a0016",
+    "pdg-stubs/hda/savehda.pyi": "641a1d64375097122ac87ecb4d3e6849f6cdab2749b744e79286c8008b597934",
+    "pdg-stubs/job/__init__.pyi": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "pdg-stubs/job/callbackserver.pyi": "e7c1c858cf124a63f5390587768b3c5189e3dabf277e93ef74580c7d2457c939",
+    "pdg-stubs/job/eventdispatch.pyi": "53cc18335a608581242cc5425d16bcd4a721d1772b7e3986cb32fc79321cd213",
+    "pdg-stubs/job/mqrelay.pyi": "232dd95d39ddd96c2585cb21630bedca69200919d659161a95a24811b750ed19",
+    "pdg-stubs/mapper.pyi": "210e34dc885aaa5f4857cc75c3137fea68f2028797875e75f7c24d89e0a06d00",
+    "pdg-stubs/node.pyi": "a8aa1cd8af6684392193055af98923a416cfb1d2c4d477a838fa54013ca2af5e",
+    "pdg-stubs/parms.pyi": "ee5d720a6ee9ff0c46f26a88c943fc4dabdd20a90a399a764eb56793ace88a6b",
+    "pdg-stubs/partitioner.pyi": "035e0957137d6c44ee0a777a6cff3277c9f69876209b9f677c861dc906bd0e9c",
+    "pdg-stubs/processor.pyi": "5689f59ed9eba3d21fc3bb8bcbf3d0fa3d75c990e028e1741e828c7a635a8a78",
+    "pdg-stubs/scheduler.pyi": "7b20782f5839b62b3d1308b7a7d42c46c655ed84c532c2eb8df14ca243890969",
+    "pdg-stubs/staticcook.pyi": "d4797f3a54465a2235c92b8a307ecc00b61f9ec347e172ee32478f2092db26aa",
+    "pdg-stubs/toplevel.pyi": "2a14eeee069c1687704ebc416a88106243b3b5fa4d1f3df685f8728b1b284667",
+    "pdg-stubs/types/__init__.pyi": "16b20ded10aec41213f9dbd3d708704c004350a2bd8fe11673d99241665ca2f5",
+    "pdg-stubs/types/houdini/__init__.pyi": "52d48884a0e79ed772f8d04b4e4fc24d3e08245ff875855a937e6b149bd414d6",
+    "pdg-stubs/types/houdini/hqueue.pyi": "db3bf06e0ad295eadef69772f0c496014ef41efc4a4676fb3f4fcda55d5cd16c",
+    "pdg-stubs/types/mapper.pyi": "52d500c25c0be80348b74a7a71c5eaf2fc11270689deb944a1c92906c469fa06",
+    "pdg-stubs/types/partitioner.pyi": "063a7d33459d1776457db85a7cd0948e2b872a070e422c803ca1a43c9e739db9",
+    "pdg-stubs/types/partitioners/__init__.pyi": "e6d2b16ad4c9fe987caaca0098ad2badaa8e13cd44253e6176d04e074e9a1fcd",
+    "pdg-stubs/types/partitioners/attribute.pyi": "666fec50869c4bac8cef52bf714b3886e99aa06cf4416c4a7dd2519409b3f59b",
+    "pdg-stubs/types/processor.pyi": "fcd1e891bafbe830e60e450e98a09f11b0af1d3b6992deb9842336e9471f35a0",
+    "pdg-stubs/types/schedulers/__init__.pyi": "16a4ab83488f43c96c4dc6bf0a1de1fa4092f6737d1ca70ba6223d8747b84be4",
+    "pdg-stubs/types/schedulers/local.pyi": "188a191df4bdb066bd1537828d3f355d159759173f76678acb52c2c2bb1a3d00",
+    "pdg-stubs/types/schedulers/prtractor.pyi": "ab53dbf51a22229f68a1c7358e5976213d0a8ee05cf69353a4aa63351ee7eaf1",
+    "pdg-stubs/types/schedulers/pythonscheduler.pyi": "4150b6cb82e5adeb7e968a2b3096b50e3443cfe991d1bb03477b540611bf87b5",
+    "pdg-stubs/types/schedulers/tbdeadline.pyi": "de6494e208385618d11c45319e3c8f8764e47e6b652f72c41f9d093721104a13",
+    "pdg-stubs/types/schedulers/tbdeadline_utils.pyi": "09035a049618d3c1a2ea86ae82258a8ab5df67707179baa49fa42d0391035f0a",
+    "pdg-stubs/types/utils/__init__.pyi": "8f499821107ed956291407781979526cd1bc6f760b7c91e78f1bcc5c3e1ff7bc",
+    "pdg-stubs/types/utils/attribute.pyi": "e0d18d2af235c3a0eb836a9f74b9e9e6f61e0017e5e03ee24414328a1e850631",
+    "pdg-stubs/types/utils/commandchain.pyi": "e2069408d0e7c8f7b88630f61db9492c466903bcf423284108bc3af77e74fa67",
+    "pdg-stubs/types/utils/compressfile.pyi": "2c5c5f9181a6d04c3558236df487ce5ef2230a50e9a20088e3e7d0d7f39ec2d3",
+    "pdg-stubs/types/utils/csvfile.pyi": "d81e8346ca4a525e1f8ab439034a2368cbc9159c9aae1a7014b581afe08b2a6b",
+    "pdg-stubs/types/utils/feedback.pyi": "825094832ed181363275d4a20f93182eeaa8642fdf9f654a949731257def901c",
+    "pdg-stubs/types/utils/ffmpeg.pyi": "65c6873c7bac3e5b0bf66398f535d3a37c61df5b8085152bc4ce857b22170de6",
+    "pdg-stubs/types/utils/genericfile.pyi": "3d20b7f231c197733557bdce18c165e8c1d00821b52138fc5b347fb25d12ca7c",
+    "pdg-stubs/types/utils/imagemagick.pyi": "f1d8ed3c097c9bd9237440b9c4265b642a6c05c095669a72d9eb97a347c0dac2",
+    "pdg-stubs/types/utils/jsondata.pyi": "160fa03bae335f0803403850bd1b8e9264227085f30000eb3bb4d2bda8220e50",
+    "pdg-stubs/types/utils/nodepattern.pyi": "8b503b16480e347ead6f067582ca5437fda4aa1ce649cb9352f48550ac60633a",
+    "pdg-stubs/types/utils/openimageio.pyi": "96446b3374f9cde4e02b2517d4dbeb8fc3b8c4cf125222ae1f083a662bb65b72",
+    "pdg-stubs/types/utils/perforce.pyi": "f734a00673f52ea840c75fc6b56209572375d133a7965ce53c4acebb40fd8715",
+    "pdg-stubs/types/utils/sendemail.pyi": "4279d4c748e22788fee839c3605442425b0b9c27396ce7e1aec1b3a7606c1ca4",
+    "pdg-stubs/types/utils/shotgun.pyi": "9820f94b757ddd1943079e27f89346b64af022485326b062bc565eac5d556377",
+    "pdg-stubs/types/utils/sql.pyi": "27c583f50ff6838b1aeaee4537547c73c952253f077d5880dc33d1d6e7484741",
+    "pdg-stubs/types/utils/urlrequest.pyi": "4527c73c8cedad2cbdd8f1ccdc5c54557faffbaa2514ec5ea63317af3160c72f",
+    "pdg-stubs/types/utils/usdfile.pyi": "0e2a907c2b4b61d38c2aa6117f4bd2b7718713324b04981b23a81f7dae70e230",
+    "pdg-stubs/types/utils/wedge.pyi": "745a6ea50bf5b8c0523501257e30f0b21a51c60b32c10f3a7b6847da6ba4dcf7",
+    "pdg-stubs/types/utils/xmlfile.pyi": "94650b6d8c17a2c22623f504fa209dae60de2bb35522e34e33e7ce2257395040",
+    "pdg-stubs/utils/__init__.pyi": "c5d57aee64b809ec7e70471f21c5ea163dfcb7fb87f6ba4318292b4dc18b4ba3",
+    "pdg-stubs/utils/mq.pyi": "cbb1f2f73269091b9567bcc8681f8113926932d2885a273e144f030f5048b2cf",
+    "pdg-stubs/utils/simple_mq.pyi": "6ba26681d4f5994d17d691e6adf5175917be34f46a3cba74acddf6e818ec4573",
+    "pdg-stubs/workitem.pyi": "74bac2507aa59611f55636dc8d8283a0c9849554c7e7343a38c5c7d7950e70a1",
+    "_pdg-stubs/__init__.pyi": "05d3d4bcababf86066daef7639b3fe5c4452b28d4738961ffb1299a6983dbdf2",
+    "_pdgutils-stubs/__init__.pyi": "6d16cef626b6122b93a56505eebb030da299069248759b31c5e976988209b5a7",
+    "hwebserver-stubs/__init__.pyi": "09b4cb2b71d7edc9eb701757b02bf1dc369d9d7742a0a24cf91b06e99b4f586a",
+    "haio-stubs/__init__.pyi": "3df56239926c965d169bfe8b8c3bb9846b93c782c6ae7e278acccd90ccbc2ae6",
+    "_houfs-stubs/__init__.pyi": "1795b4fdf93c040420d61fa2d5bf04061e6b6c7af87c8068c44f6358e6b0f10f",
+    "houshfs-stubs/__init__.pyi": "524e577aa377e49fdbb85ef100c1d6d70849a09f073a799fcb7f06ae32119f4e",
+    "_hwebserver-stubs/__init__.pyi": "d5afb417adeb5718222c2b990eaf88cb2f6f13553ce1d68ed90c0d7aebc889cc",
+    "_haio-stubs/__init__.pyi": "4d1ed7d807520073b58084743b735b1e79eb2f5c0055974df1a7aa5e9832c270",
+    "_houshfs-stubs/__init__.pyi": "e4a7c19cb5e231cb74c34e81a9edde542907b887f0de9007f0ebcd81643706a3",
+    "pdgutils-stubs/__init__.pyi": "dc58ab6a0072875a64b06186413a4e2070fa7569b2fc1de24e3fa49ad0696464",
+    "pdgutils-stubs/pdgnetmqrelay.pyi": "9f8718af6a882c105656f3b677e08d59ce929f0465b8922b4808f17572acf0df",
+    "pdgjob-stubs/__init__.pyi": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "pdgjob-stubs/compressfile.pyi": "066fcb866a6b0bddad31603ab0f18f818b46353b91eb5de06139cefd8bc0e224",
+    "pdgjob-stubs/copyfile.pyi": "947f0001983cf7ed514398047b5cfc00ab314a11b9f8f28317358f9c4a5625d7",
+    "pdgjob-stubs/extractfile.pyi": "7d0f189f1f3a3d3de656130b724eba697d12f74ebbc5c08b416954803c372b19",
+    "pdgjob-stubs/ffmpeg.pyi": "6e2b79609d5aea40a966942503da1cdf026093fd202dbe70d4dc6528576b5a4d",
+    "pdgjob-stubs/genericclient.pyi": "827c50a818bc4b3ee053c956188269dcb9ec6e1107ef33a14fc7fed47a91f643",
+    "pdgjob-stubs/genericrpc.pyi": "4cc2b7fa25f43faa7c61c8654c125a9e7cf2987a5b222350acd1c18185a41821",
+    "pdgjob-stubs/genericservice.pyi": "d0e627a2ffc53c7a5952b29145369bb0c3dc609d9e7d0bf9e480f158984eb872",
+    "pdgjob-stubs/hdaprocessor.pyi": "0dc1715950fa2f94691fab5bfcf06fcb4c105c558c62959aa2cdc6b54a497bc0",
+    "pdgjob-stubs/imagemagick.pyi": "c209485adcbf3297c6f7aa606888bc43a2bff83c0f655d08b76d5f9fd25677a0",
+    "pdgjob-stubs/mantrafilter.pyi": "db73eddb476e86a3d8d30aece4b517e2269a22106eefd730f2b156264a9cbb93",
+    "pdgjob-stubs/mayaclient.pyi": "827c50a818bc4b3ee053c956188269dcb9ec6e1107ef33a14fc7fed47a91f643",
+    "pdgjob-stubs/mayarpc.pyi": "473721f7ca3c06305bfed0037eb1fb9d25aeeaf282be47103faea6a0fa4288c0",
+    "pdgjob-stubs/nukeclient.pyi": "827c50a818bc4b3ee053c956188269dcb9ec6e1107ef33a14fc7fed47a91f643",
+    "pdgjob-stubs/nukerpc.pyi": "14e07e8e17251bde5999ffce94dcdec85cab7df712d2b0cc7c0b2bb7a1d0e87d",
+    "pdgjob-stubs/openimageio.pyi": "96b9eb3b911eac1da1fa4e1d3153db95912bbbedffd1279f88610a1cc943a731",
+    "pdgjob-stubs/p4_wrapper.pyi": "7d06d526619849f2d4f9cd2bdc3582e2975e6f97ba23f73185e4061768dd1b9a",
+    "pdgjob-stubs/pdgcmd.pyi": "6ee8f68aa0e182a154700290736612273dc833f711cd3333e01476798315d6e4",
+    "pdgjob-stubs/pdgjobcmd.pyi": "002340e7ba6b64d6e40a5f5f0a47fef6b4d1b8397eee7154deae4bae490d663e",
+    "pdgjob-stubs/pdgjson.pyi": "e99f2b50c52e4dbf392d664a93b8d256ebdcd17f4c7e897577d0982ed2dd777c",
+    "pdgjob-stubs/pdgmq.pyi": "5adede66a8174c5efed43c3c5de8a8bc93222ba0dee9bbb0b0e7376c8377c058",
+    "pdgjob-stubs/pdgnetjson.pyi": "64b96a3bc59f87240a7cf8e45c6eef038033f1d38454f4f06cfe357095b157a0",
+    "pdgjob-stubs/pdgnetrpc.pyi": "438afd7ed3904cfb4ddf9b20b1a78cca26f763f666da564f4b55890eb7c3edfa",
+    "pdgjob-stubs/pythonscript.pyi": "0feeecc13971e4b1d434866eba0265a3aeca5b81043bd4748c4627be7689056c",
+    "pdgjob-stubs/pythonvenv.pyi": "14940d4e0ab88cfbb0a546426484eaaf2b2c36e69e41488fb1d7a91e8c97d80d",
+    "pdgjob-stubs/renamefile.pyi": "eae76b2f83677b7bfbdfad70631f9f3f1dc30ec935c123b59d01c0085aed935e",
+    "pdgjob-stubs/renderifd.pyi": "883aec131bc59eb26bc234c4cda839aa1318e707f91b0af04bf0e8edc4953c7d",
+    "pdgjob-stubs/rop.pyi": "f846cfa545abbf41df8f14901a851b45adf86420dc7b7a5402d049425113d194",
+    "pdgjob-stubs/sharedserver.pyi": "e9a4619ff3eb308355412b0150dc69ea5898e74e7b4ef489b36cebfbf46ad92b",
+    "pdgjob-stubs/shotgunrpc.pyi": "d8513a120d40ae7b316529a080af8b9e6912a80284356e29d3acd7835403def9",
+    "pdgjob-stubs/topcook.pyi": "92b0e8c30d1fbb8b3dd1b01cb2389c20f282ee12ff053a8a197475323ed3b9f0",
+    "pdgjob-stubs/tracker.pyi": "eb2062e45d1943b36e36e4bc240a8c1aced545d0d2bcb47743b63686d09d435e",
+    "pdgjob-stubs/usdrender.pyi": "fa137f4320b02e9abff5a7d04bde30e7a50159acb65ffa9f06e2e0ee8b47f6a3",
+    "_houqt-stubs/__init__.pyi": "74aaa03be93ad61b232b663b3afef05885531dc91e8f32f897a536a96e5a80a5"
+  },
+  "wheel_sha256": "b39277af7a4480292aadc7ac64dc70a4d23c2ea68eb3e7aba349f2625cc63478",
+  "completed_ratios": {
+    "invalid_literals_accepted_before_fix": "5/5",
+    "original_gate_passed": "0/1",
+    "original_attempted_calls": "8/26",
+    "original_valid_returns": "7/21",
+    "original_exact_documented_exceptions": "0/5",
+    "distinct_continuation_calls": "18/18",
+    "continuation_valid_returns": "14/14",
+    "continuation_exact_builtin_ValueError_rejections": "4/4",
+    "signature_improvements": "3/3",
+    "order_parameter_refinements": "5/5",
+    "admitted_native_owners": "2/3",
+    "actual_installed_profiles": "2/2",
+    "affected_positive_assertions_per_profile": "21/21",
+    "affected_rejections_per_profile": "5/5",
+    "preserved_regression_pairs_per_profile": "2/2",
+    "wheel_source_installed_files": "2165/2165",
+    "RECORD_entries": "2168/2168",
+    "scoped_fingerprints": "105/105",
+    "whole_hou_pdg_generation": "0/1"
+  },
+  "native_runs": 2,
+  "package_installations": 1,
+  "installed_checker_runs": 3,
+  "successful_final_installed_profiles": 2,
+  "newly_typed_delta": 0,
+  "existing_signature_improvements": 3,
+  "input_parameter_refinements": 5,
+  "property_annotation_improvements": 0,
+  "new_public_unique_owners": 0,
+  "historical_native_row_delta": 2,
+  "historical_installed_row_delta": 3,
+  "historical_native_rows": 748,
+  "historical_installed_rows": 770,
+  "cumulative_newly_typed": 166,
+  "unresolved_historical_identities": 499,
+  "full_public_unique_denominator_known": false,
+  "limits": [
+    "Original26-call gate remains failed: seven Matrix3 valid returns then an exception named ValueError instead of the documented OperationFailed. Exact builtin identity and final numeric matrix preservation were not measured on that original failed path. No Matrix3 native row admission or raw pending-field rewrite.",
+    "Distinct reviewed continuation ran only18previously unexecuted Matrix4 calls. Four negative cases capture exact builtin ValueError identities independently; later review admits them as actual invalid-order rejection, while raw exception judgments remain pending. One owned identity Matrix4 and final components preserved. No unchanged Matrix3 replay.",
+    "Three existing method signatures receive five order input refinements. Unchecked dynamic str callers must use a known allowed Literal union or prior validation. Dictionary return, defaults, pivot arguments and parameter kinds unchanged. Finite identity examples/paired permutations do not establish arbitrary decomposition, every combination, singular or nonzero-pivot behavior.",
+    "Source correction justified separately from native row completion. Focused existing overlay merger only; all unrelated ASTs preserved and repeated focused merge byte-stable. Raw SDK parsed/merged without executing source; no full fresh generator/frontend replay.",
+    "Exact own wheel installed offline/no-dependencies in existing isolated uv consumer under standing authority. Both actual installed SDK/default profiles verify actual loaded providers including hrecipes.rtypes and2165source/wheel/installed files; all2168RECORDentries verified. Twenty-one affected positives/five bad-order rejects plus matrix-setTo/matrix-access pairs and original callers preserved. No third-party install or merge.",
+    "Two native row links and three actual installed links; three signature improvements and zero newly typed owners/property improvements/discoveries. Full public unique denominator unknown; four completion milestones open. Older oriented-bounds and polling export promotion gates remain failed."
+  ]
+}

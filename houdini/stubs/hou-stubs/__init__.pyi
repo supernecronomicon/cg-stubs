@@ -64234,7 +64234,7 @@ class Matrix3:
 
 
         """
-    def extractRotates(self, rotate_order: str = ...) -> Vector3:
+    def extractRotates(self, rotate_order: Literal['xyz','xzy','yxz','yzx','zxy','zyx'] = ...) -> Vector3:
         '''
 
         extractRotates(self, rotate_order=\\"xyz\\") -> hou.Vector3
@@ -64599,7 +64599,7 @@ class Matrix4:
 
 
         """
-    def explode(self, transform_order: str = ..., rotate_order: str = ..., pivot: Vector3 = ..., pivot_rotate: Vector3 = ...) -> dict[str, Vector3]:
+    def explode(self, transform_order: Literal['srt','str','rst','rts','tsr','trs'] = ..., rotate_order: Literal['xyz','xzy','yxz','yzx','zxy','zyx'] = ..., pivot: Vector3 = ..., pivot_rotate: Vector3 = ...) -> dict[str, Vector3]:
         """
 
         explode(self, transform_order='srt', rotate_order='xyz',
@@ -64675,7 +64675,7 @@ class Matrix4:
           > <hou.Vector3 [0.707107, 0.707107, 0]>
 
         """
-    def extractRotates(self, transform_order: str = ..., rotate_order: str = ..., pivot: Vector3 = ..., pivot_rotate: Vector3 = ...) -> Vector3:
+    def extractRotates(self, transform_order: Literal['srt','str','rst','rts','tsr','trs'] = ..., rotate_order: Literal['xyz','xzy','yxz','yzx','zxy','zyx'] = ..., pivot: Vector3 = ..., pivot_rotate: Vector3 = ...) -> Vector3:
         """
 
         extractRotates(self, transform_order='srt', rotate_order='xyz',
