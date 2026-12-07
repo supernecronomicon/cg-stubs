@@ -4794,7 +4794,7 @@ class GalleryEntry:
 
 class GeometryDelta:
     @replace
-    def setPointPositionsFromString(self, positions: bytes, float_type: EnumValue[numericData] = ..., /) -> None: ...
+    def setPointPositionsFromString(self, positions: Buffer | str, float_type: EnumValue[numericData] = ..., /) -> None: ...
 
 
 class GeometryDrawable:
