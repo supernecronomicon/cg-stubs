@@ -42853,7 +42853,7 @@ class GeometryDelta:
     """
     thisown: bool
     def __init__(self, *, no_constructor: Never) -> None: ...
-    def setPointPositionsFromString(self, positions: bytes, float_type: EnumValue[numericData] = ..., /) -> None:
+    def setPointPositionsFromString(self, positions: Buffer | str, float_type: EnumValue[numericData] = ..., /) -> None:
         """
 
         setPointPositionsFromString(self, positions)
