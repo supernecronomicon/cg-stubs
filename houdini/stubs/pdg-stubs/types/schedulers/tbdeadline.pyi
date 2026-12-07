@@ -16,7 +16,7 @@ from pdg.scheduler import PyScheduler as PyScheduler
 from pdg.types.schedulers.tbdeadline_utils import DeadlineCmdInteractive as DeadlineCmdInteractive
 from pdg.utils import parseEnvironmentFile as parseEnvironmentFile
 from pdg.utils.mq import MQInfo as MQInfo, MQSchedulerMixin as MQSchedulerMixin, MQState as MQState, MQUsage as MQUsage, MQUtility as MQUtility
-from pdgutils import PDGNetMQRelay
+from pdgutils import PDGNetMQRelay as PDGNetMQRelay
 from threading import Thread as Thread
 from typing import NotRequired, TypedDict
 

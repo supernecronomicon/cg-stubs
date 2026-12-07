@@ -1,0 +1,3955 @@
+{
+  "schema": 1,
+  "passed": true,
+  "version": "22.0.508",
+  "task": "Check the Deadline relay class export in the installed package",
+  "public_route": "pdg.types.schedulers.tbdeadline.PDGNetMQRelay",
+  "canonical_type": "pdgutils.pdgnetmqrelay.PDGNetMQRelay[CallbackServerAPI]",
+  "source_policy": {
+    "public_route": "pdg.types.schedulers.tbdeadline.PDGNetMQRelay",
+    "native_basis_refs": [
+      "tests/integration/static-loaded-surface-evidence.json",
+      "tests/integration/current-pdg-import-origin-dispositions-evidence.json"
+    ],
+    "source_import": {
+      "line": 65,
+      "text": "from pdgutils import PDGNetMQRelay, mqGetError, mqCreateMessage, PDGNetMessageType",
+      "__all___assignment_present": false
+    },
+    "overlay_import": "from pdgutils import PDGNetMQRelay",
+    "shipped_import": "from pdgutils import PDGNetMQRelay",
+    "input_sha256": {
+      "HFS/houdini/pdg/types/schedulers/tbdeadline.py": "4a5c123a006dcc281f4dc556e0d31006dcf0c3db8f5ab1c4574d5e5572c86968",
+      "houdini/annotations/pdg/types/schedulers/tbdeadline.pyi": "ca2da0daf55d23c53c1e2063d88782897e6884dd66a9474e541bdcfd7555cd18",
+      "houdini/stubs/pdg-stubs/types/schedulers/tbdeadline.pyi": "66715195c625a62a3a11d48ed063d2c8621d9ed3a53b1cd104d5a0a174802f72",
+      "houdini/tests/integration/check_installed.py": "9183bda254a465b18b5a26f44881d71ac1ea885414593c10ad9ad0cb434d060f",
+      "external-evidence/tbdeadline_export_positive.py": "983dfde4b1a745ddb2f93ee6e5ecc6e35061951137c9b95ab683d53c7513fb99",
+      "external-evidence/tbdeadline-export-baseline-command-20261207.json": "ef79ef7f1c857cba4c8976891b44d38c412c357cafc4ef11088ce227a26befbb"
+    },
+    "baseline_review": "existingsolemedium Go; emptyexpectednewdiagnostics todiscriminateactualvisibility, no construction/APIcalls",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0
+  },
+  "baseline": {
+    "actual_report_passed": false,
+    "new_caller_diagnostics": [
+      [
+        2,
+        1,
+        "attr-defined"
+      ]
+    ],
+    "original_negative_diagnostics": 9,
+    "wheel_bytes": 2165,
+    "provider_readback": {
+      "passed": true,
+      "scope": "Post-failure deterministic provider readback of retained actual mypy log/distribution metadata; checker report remains failed at intended caller gate. No mypy or SDK execution repeated.",
+      "diagnostic": "Exactlyone missingexplicitexport at line2,column1;original9diagnosticsunchanged;2canonicaltypeassertions noothererrors",
+      "providers": {
+        "hou": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "pdg": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/__init__.pyi",
+        "_pdg": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdg-stubs/__init__.pyi",
+        "_pdgutils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdgutils-stubs/__init__.pyi",
+        "hwebserver": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hwebserver-stubs/__init__.pyi",
+        "haio": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/haio-stubs/__init__.pyi",
+        "hrecipes.rtypes": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "pdg.callback": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/callback.pyi",
+        "pdg.types.schedulers.pythonscheduler": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/schedulers/pythonscheduler.pyi",
+        "pdg.scheduler": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/scheduler.pyi",
+        "pdg.types.schedulers.prtractor": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/schedulers/prtractor.pyi",
+        "pdg.utils.mq": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/utils/mq.pyi",
+        "pdgutils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdgutils-stubs/__init__.pyi",
+        "pdg.job.callbackserver": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/callbackserver.pyi",
+        "pdg.job.eventdispatch": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/eventdispatch.pyi",
+        "pdgjob.pdgmq": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdgjob-stubs/pdgmq.pyi",
+        "pdg.types.schedulers.local": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/schedulers/local.pyi",
+        "pdg.types.schedulers.tbdeadline": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/schedulers/tbdeadline.pyi",
+        "pdg.types.schedulers.tbdeadline_utils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/schedulers/tbdeadline_utils.pyi",
+        "pdg.utils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/utils/__init__.pyi",
+        "pdg.hda.ropconfig": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/hda/ropconfig.pyi",
+        "pdg.parms": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/parms.pyi",
+        "pdg.hda.ropwrapper": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/hda/ropwrapper.pyi",
+        "pdg.job.mqrelay": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/mqrelay.pyi"
+      },
+      "known_but_not_loaded": [
+        "pdg.types.utils.sql",
+        "pdg.types.utils.usdfile",
+        "pdg.types.utils.genericfile",
+        "pdg.types.utils.attribute",
+        "pdg.utils.simple_mq",
+        "pdg.types.houdini.hqueue",
+        "pdg.hda.savehda",
+        "hutil.Qt",
+        "hutil.Qt.QtCore",
+        "hutil.Qt.QtWidgets"
+      ],
+      "SDK_dependency_providers": {
+        "PySide6.QtCore": {
+          "path": "HFS/python/lib/python3.13/site-packages-forced/PySide6/QtCore.pyi",
+          "sha256": "69eb5a7173256453c10c8c43457041b13b54a105194ed92e0e1837de9ddfa0b3"
+        },
+        "PySide6.QtWidgets": {
+          "path": "HFS/python/lib/python3.13/site-packages-forced/PySide6/QtWidgets.pyi",
+          "sha256": "c3a7ee5d1c290d9a0c0d825c1427e4923b22f003ee261e31257944e08c08f435"
+        },
+        "PySide6.QtGui": {
+          "path": "HFS/python/lib/python3.13/site-packages-forced/PySide6/QtGui.pyi",
+          "sha256": "3e99fe63c3690f78e1d2b9714dfbae13de9d5b4b71db15518f478b69791fe23a"
+        }
+      },
+      "source_policy_sha256": "e2d2a450d0b30ee5b0d5af592315784b80147e5dd6137bf1dc5547a2c81a276c",
+      "report_sha256": "fad1c6fba73cd8e8249a674cc65713d496db378a4a81164613ecffc80c7ebc9f"
+    }
+  },
+  "actual_export_owner_result": {
+    "complete": true,
+    "exercise_sha256": "d00e5ed7f050e675ebf5c64ad51c7e84cc8b1a4ac165261a7ac7e5fb894d7da6",
+    "plan_sha256": "67a31b6b0d92ec143675b4e0d8948f4e6a852991d40e2b7c3cd203c349e70be6",
+    "decisions": [],
+    "providers": {
+      "mypy": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/__init__.py",
+        "sha256": "e32a78dea340659d15881a559f9e8173b300e07d943177b459354f7643833fa9"
+      },
+      "mypy.state": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/state.py",
+        "sha256": "c867d3752b5123d049dcca45bd94bcf6ebd538bbaa5b1372f43098f920c7c1cc"
+      },
+      "mypy_extensions": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy_extensions.py",
+        "sha256": "198ee22e5da53ea6cb0fdd0f4e6d94fd2c40e0c6afbf0bf3a4cf0c112620a919"
+      },
+      "mypy.errorcodes": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/errorcodes.py",
+        "sha256": "e6880791489157bf82f540f6d3fe3536ed9109b8174d1c49bfe634e00e4e0d8a"
+      },
+      "mypy.defaults": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/defaults.py",
+        "sha256": "76f38ef9464cfc4b4393d95d4e1f1e2450b098d640c0db867efd2b596bb46dc5"
+      },
+      "mypy.util": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/util.py",
+        "sha256": "bd27d80994453a27a2f3cf8a7a2bf30ee76d75b5b5554108569ea0607cd3ebab"
+      },
+      "mypy.options": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/options.py",
+        "sha256": "6de870e0ec2c08575609ba520b3fe87fd11fc98121cabf7aedc886b6e26f4400"
+      },
+      "mypy.visitor": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/visitor.py",
+        "sha256": "0f89b668ab0a4a486f5fbde10f9e5f3c040efee37387bcf5200152cac3f1fa20"
+      },
+      "mypy.strconv": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/strconv.py",
+        "sha256": "f3f8a501dc9d95838f6eae7d73cb1398169af17db8ed8a9a5a2f9e9393c442e9"
+      },
+      "mypy.nodes": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/nodes.py",
+        "sha256": "e6b4832d611c1b52d8280285c2853d1da74f375d3b5d23dfb08cc15fede7c7b6"
+      },
+      "mypy.bogus_type": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/bogus_type.py",
+        "sha256": "c371abb16a23e4529b7c452c73cece5453bcd761c2f41be75a749a5764f8bb57"
+      },
+      "mypy.type_visitor": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/type_visitor.py",
+        "sha256": "aaa569892e60c95f990a0f3c305e41dda546d9c7b671ef29667808bd9f874913"
+      },
+      "mypy.typetraverser": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/typetraverser.py",
+        "sha256": "8b720353f43d8cfb2d44b7200c4a41887262557dadd9909e98d38ccb35c08b0e"
+      },
+      "mypy.typevartuples": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/typevartuples.py",
+        "sha256": "8e8e85d69bb7f6f71aa21237f016e456182d9af4b2fb66a80371fc5985f37c92"
+      },
+      "mypy.expandtype": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/expandtype.py",
+        "sha256": "22e2bc17386dac9b45fc5c6738cc59afcb91e736d0cf5fe55c8facd5cf5c627d"
+      },
+      "mypy.types": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/types.py",
+        "sha256": "0105f503cc4778beebab035b8c8f1a37240b39d64127b0b2ca54bd8989f92c20"
+      },
+      "mypy.copytype": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/copytype.py",
+        "sha256": "1abf85c42afb4ac4275a7b7ba2800ae3237288c563d06192774ec39ca7f68c3d"
+      },
+      "mypy.maptype": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/maptype.py",
+        "sha256": "512120dcdff82c27ac7a439538b870168abae6eae1711e42a2d4a4a6b70995e5"
+      },
+      "mypy.erasetype": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/erasetype.py",
+        "sha256": "4e355b935afc56f43584049a489edf4d0fc2a341f85c6106230e9cf74e446dff"
+      },
+      "mypy.typevars": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/typevars.py",
+        "sha256": "f2ac399007c268a9b986493965ed3c1c7f72333b134993a305e9e3c9d4f0e4e0"
+      },
+      "mypy.typeops": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/typeops.py",
+        "sha256": "1154740e1ad2e9398ff016bd5f419e004af66e8f2f4bd70515fe02611d58057d"
+      },
+      "mypy.argmap": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/argmap.py",
+        "sha256": "67319d0226de7b4ba3fd75497059b299ee41ce3ff80b1b5d204148e7dc2e41cb"
+      },
+      "mypy.types_utils": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/types_utils.py",
+        "sha256": "e2d89b517e58b0b2d55977d65f584af439f694b472d2f1b9416a930360b8871a"
+      },
+      "mypy.server": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/server/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "mypy.server.trigger": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/server/trigger.py",
+        "sha256": "aafa38b422f2ae1238f283d37c33bf9d639565f8cc7188e831d1a05aca1c10a8"
+      },
+      "mypy.typestate": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/typestate.py",
+        "sha256": "3f51a62e709d9e1b4edb5411d406d7e77b44f5afab2141120a2ad0df25f0eeaa"
+      },
+      "mypy.constraints": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/constraints.py",
+        "sha256": "9471b268df3151554e2ef41b958e2fad81b7c3d684177b57ce5728c5c8418862"
+      },
+      "mypy.subtypes": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/subtypes.py",
+        "sha256": "12d7a68c4387fd7ca205468a21a5c3bae50fe35c2ffecfe280572a82360e601d"
+      },
+      "mypy.applytype": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/applytype.py",
+        "sha256": "5e2680b5d420b743984a7234e7f02b3656c7edd0c1243951229c9f1c7f801781"
+      },
+      "mypy.join": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/join.py",
+        "sha256": "c2b78d9f4118a6771a2d517dc2e3454e37b07dfdfef2c6d7e1298c3c7da0a875"
+      },
+      "mypy.message_registry": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/message_registry.py",
+        "sha256": "921d47c1d7c792419b65f41c2e88aa16e787c0681ec22c09cb63302b5ec4a2d2"
+      },
+      "mypy.operators": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/operators.py",
+        "sha256": "04769faf610d6583e6532b4480a398312d46c0f28579b581b39a6793ca72664f"
+      },
+      "mypy.error_formatter": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/error_formatter.py",
+        "sha256": "21c65b66bebb81fef3474f03c43d8ae2b2d5fc46f7eddb7aa32ecb412ab96a2e"
+      },
+      "mypy.scope": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/scope.py",
+        "sha256": "7248897bbccf951c772069b0eea81aed53ab0aaf1fed2886bc9d164da03cf2f1"
+      },
+      "mypy.version": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/version.py",
+        "sha256": "be109590ea4fe3d43086faad203a7023db3261b9b17bbd97d8bdfb90f79819aa"
+      },
+      "mypy.errors": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/errors.py",
+        "sha256": "bc880524874d245dbfc7b852140c165f0df1bcb58d7cba581bb4a898720cb2d1"
+      },
+      "mypy.lookup": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/lookup.py",
+        "sha256": "b2993ee1eea12b0260a1d9bd0ebf5033bfd7aad5f615e716009805839ea6750d"
+      },
+      "mypy.messages": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/messages.py",
+        "sha256": "9ffc0378b0b93a2a11b8c9952d2bc6ba632afbfcfcd54c3e6216e6e74a6caa1a"
+      },
+      "mypy.tvar_scope": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/tvar_scope.py",
+        "sha256": "3ef93464d56e824baf0ba069b26dee2588e81bec8508673096404088a3e49103"
+      },
+      "mypy.plugin": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/plugin.py",
+        "sha256": "8196dc4fe3744aff6be93ba2c85b6d17050954fea7224389d95b97cd6793ca66"
+      },
+      "mypy.checker_shared": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/checker_shared.py",
+        "sha256": "7325cb7eb3495fe4d2f680bce0d2c19aedd9dcdd79b9a61cb78238db71f5c442"
+      },
+      "mypy.checkmember": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/checkmember.py",
+        "sha256": "920e17478671c96635b6f323fddcb65e9eb2fe6e9e132198c888d1730a8d2d71"
+      },
+      "mypy.parse": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/parse.py",
+        "sha256": "8e3ed1a985f01b3502794eacf729ccb52ae4eaaecf49609b06182dfd423a6bc5"
+      },
+      "mypy.checkstrformat": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/checkstrformat.py",
+        "sha256": "94f962ec4dc38d5ee95e497540593f19cb6a07883fee647e8a377d5981a41dce"
+      },
+      "mypy.graph_utils": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/graph_utils.py",
+        "sha256": "5b871354971e587cc66406cebbe71ea8c7c11bdb2ce8a19ce616aa717d021c44"
+      },
+      "mypy.meet": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/meet.py",
+        "sha256": "cff49475830ff9be3aa3d9b136b6564023f9a9b78c161e2c458d935cec223ba1"
+      },
+      "mypy.solve": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/solve.py",
+        "sha256": "2392c8a658e1d541c3978097a02d23f8377a85cd38aac8dbcf6126c70479b624"
+      },
+      "mypy.infer": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/infer.py",
+        "sha256": "27c6dc0a36055fb559e148dacdb602f529804762c0f1e733b0bbe1d40cb5e18c"
+      },
+      "mypy.literals": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/literals.py",
+        "sha256": "9da5789f9260ee899a490b5b8ffb410b1a2d4acddd6c366bf0656a0417b40e7d"
+      },
+      "mypy.semanal_shared": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_shared.py",
+        "sha256": "8c23fa319715484b3f97582dcdeb7a0438662cc62750910951466d74da96ebb9"
+      },
+      "mypy.semanal_enum": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_enum.py",
+        "sha256": "35f1de5bbae51eed2acee5ce3961640ab213087b0d70c2716436f9f213686c2c"
+      },
+      "mypy.patterns": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/patterns.py",
+        "sha256": "7a94bf47d16fe669d2006b1ce84b54c6d9a8df8fc30f5949e417af4dd327f009"
+      },
+      "mypy.traverser": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/traverser.py",
+        "sha256": "8184e36781b1a183c70f73fe38f676689e05c4af8ea513b8338b9222536e7138"
+      },
+      "mypy.typeanal": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/typeanal.py",
+        "sha256": "212635613688d7be9a347f129df6b7dd4546f5be8001162317a056985f9a38e9"
+      },
+      "mypy.checkexpr": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/checkexpr.py",
+        "sha256": "b56960811d2fd7c189c19f14971d4c49b3a386fa9c51c8094fef49295a32e840"
+      },
+      "mypy.binder": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/binder.py",
+        "sha256": "433334fbe7f9215eba9c447c14a4998991ec2cac975bbb73cd7ba18ee02f818e"
+      },
+      "mypy.checkpattern": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/checkpattern.py",
+        "sha256": "5557117cf12cebfaa9711739682809d9e10f951ce0747e456ebc222a95df4d07"
+      },
+      "mypy.mro": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/mro.py",
+        "sha256": "323ffa29ee96facda8add7a82d64be2c0c9adfe2d4353bfea7688715ccb11750"
+      },
+      "mypy.plugins": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/plugins/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "mypy.fixup": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/fixup.py",
+        "sha256": "1e4a68dd858ed43254e0c5be0a775abf1e9d54dfa1dc1abc7b507f2327a785e2"
+      },
+      "mypy.plugins.common": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/plugins/common.py",
+        "sha256": "2d69e234d894eb19af741b249e1fc5b90d214b0f51573b54508411707355c88e"
+      },
+      "mypy.plugins.dataclasses": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/plugins/dataclasses.py",
+        "sha256": "a1ffc7b93715da9adae583d2fa5673feb8688b5ae7717de845421754c0924502"
+      },
+      "mypy.constant_fold": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/constant_fold.py",
+        "sha256": "b4092f97db2f2c238a3116509e750a74c5215396c40599ad04af3d76dacf2a6a"
+      },
+      "mypy.reachability": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/reachability.py",
+        "sha256": "e1919ed7247d40de618f9eb4db3f9c62f2ab62b9b9132e416f70040bcc999a92"
+      },
+      "mypy.sharedparse": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/sharedparse.py",
+        "sha256": "7c36962723b7ed3e6fe953d1f2efc7c3ed6c146a1f2b5794c7d475ecca03b285"
+      },
+      "mypy.fastparse": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/fastparse.py",
+        "sha256": "9f2abe037df29388e0542bd61a8561d658e5d8a850cd1ac09509bef4c2637b53"
+      },
+      "mypy.exprtotype": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/exprtotype.py",
+        "sha256": "e4891539f5e3d09997ffa1ce63c9b01b9d2ed30668da250dcc18e17c1ecb7fe1"
+      },
+      "mypy.semanal_namedtuple": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_namedtuple.py",
+        "sha256": "68edca758991eb01bb1d7a526155fbfc142b9b1c1ff989b8e5aebf60ae1efa1d"
+      },
+      "mypy.semanal_newtype": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_newtype.py",
+        "sha256": "fa429dcdb62f4ee52946a28c37d1a915206a90a199a8520329fe7ba64a2c714b"
+      },
+      "mypy.semanal_typeddict": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_typeddict.py",
+        "sha256": "75b8a420a38df184369b0aaf25f5facee2d117dbd7539467246503835e95ea33"
+      },
+      "mypy.semanal": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal.py",
+        "sha256": "4cbc1817aca03218c4b7b91fb0992519f253270edbb8c658271f08fbc159bf10"
+      },
+      "mypy.treetransform": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/treetransform.py",
+        "sha256": "9acfdfad4bf9460ecdf569b8be9486a84b922c10faa408153fd38b7af5d06446"
+      },
+      "mypy.checker": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/checker.py",
+        "sha256": "f97dccf13a6d05e49f8722ce6bbe28ee495d4c6ef784b795ab9d6bc1fc37b30d"
+      },
+      "mypy.semanal_classprop": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_classprop.py",
+        "sha256": "f350a5475280dbb4c3108974e2f3777292cf4d5304269845886a789fcee44636"
+      },
+      "mypy.semanal_infer": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_infer.py",
+        "sha256": "d398bf1f6d23c15704097b455d7a1601598102a5cde427b673999d8c29f2d350"
+      },
+      "mypy.mixedtraverser": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/mixedtraverser.py",
+        "sha256": "d73f8c3cca785fe66016a50a2bda7260049dea44d2f1fec05aa55ba8bb06d815"
+      },
+      "mypy.semanal_typeargs": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_typeargs.py",
+        "sha256": "fc0139415d098a65144393aac4feb2d7eb033bd12d16bb0e151580444a73b36f"
+      },
+      "mypy.server.aststrip": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/server/aststrip.py",
+        "sha256": "82f1f1b6e371f007866ccb583f46d484f6a20f83b31be305d43c0fcb1e215271"
+      },
+      "mypy.semanal_main": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_main.py",
+        "sha256": "4763561610e7ce4d2f5c4be19b3927181a75c5f165619447432bf3339bce58a1"
+      },
+      "mypy.indirection": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/indirection.py",
+        "sha256": "8c79ee39ebabbcd9b7da22519006c32bec3e3869a9d3b70d223ed361961b3d4b"
+      },
+      "mypy.partially_defined": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/partially_defined.py",
+        "sha256": "332f1638a28dc71068feb8872cb9e9a32a75ccfa2cbeddcf6a9e628287ae6081"
+      },
+      "mypy.semanal_pass1": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_pass1.py",
+        "sha256": "c7f3eab85cf8ead3a548ec7fd1ba9a978ea4cc41d828fd2940729ab62c3a7952"
+      },
+      "mypy.config_parser": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/config_parser.py",
+        "sha256": "fd0326276aceeaaccc5269a75e31c2c478bc1f5d605a9ec0fa7e038daf91bafc"
+      },
+      "mypy.freetree": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/freetree.py",
+        "sha256": "cb3e3f654abc25af3dd7bea76c310088193e12dda73fbe3f297c8271a5b88a70"
+      },
+      "mypy.fscache": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/fscache.py",
+        "sha256": "5ba0b03e85d6b6ba24cfc2a4b6812503006fdc06dacdc0847f8788ba5fb87986"
+      },
+      "mypy.metastore": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/metastore.py",
+        "sha256": "6551c68e22f2f1e0da3690509ae6d40b9d20e38be6bbeec6da690ac0ef335adb"
+      },
+      "mypy.pyinfo": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/pyinfo.py",
+        "sha256": "511b4c42ae05c4f92b3d60768ddf304060de81916822f3bc8ccfc05936b23a26"
+      },
+      "mypy.stubinfo": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/stubinfo.py",
+        "sha256": "0141b8ebb097539ee628db5f2368292b870d91d1b73a48a1c2ef80ee832442fb"
+      },
+      "mypy.modulefinder": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/modulefinder.py",
+        "sha256": "56aab359ef0deaa96f337aba9c8cf38cf81417f4386feff91e0ef4f311fadb82"
+      },
+      "mypy.plugins.default": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/plugins/default.py",
+        "sha256": "00939319056d29ad9151cd37c07758c28320b8d7294b18fd16bb09fe1f4b23d6"
+      },
+      "mypy.renaming": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/renaming.py",
+        "sha256": "f89bb734aa549c9caf53c152cd947e2a08a9500229461acb888544db7f79355a"
+      },
+      "mypy.stats": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/stats.py",
+        "sha256": "00498db9d73c56a80102de01a7aa78847e04e891eddfc200c05a9e4fd6265546"
+      },
+      "mypy.build": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/build.py",
+        "sha256": "e1ad8bef735c2d430e80da5763dd9170c2879832a2c93bed43fa43f39b4921d3"
+      },
+      "mypy.find_sources": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/find_sources.py",
+        "sha256": "3cb6aa306daa6c313f0ba5cf0c9338deed499581938740cd03957f42bb5b7e95"
+      },
+      "mypy.moduleinspect": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/moduleinspect.py",
+        "sha256": "1c2108ef25bad4e90c345a94aa3b91074f477130e96a5726b550588e559fc72a"
+      },
+      "mypy.stubdoc": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/stubdoc.py",
+        "sha256": "23bd4907bc5e666ed312a8f7f080a49a39147339d2ebd214c58cbf19fae79611"
+      },
+      "mypy.stubutil": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/stubutil.py",
+        "sha256": "1ebe0fda4b7bdb33b94ed3c01b4bdfb2b487b536dcb030493cb94a11668f591e"
+      },
+      "mypy.stubgenc": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/stubgenc.py",
+        "sha256": "4ce79c6a850027ebb942f657103aa4c05c2f3c8fbb7e80cadcd7d5f5f02c978b"
+      },
+      "mypy.stubgen": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/stubgen.py",
+        "sha256": "2a5664be4c6226da78872ed44a1ab23a03d3489969d87b40748dd86413d1ba13"
+      },
+      "libcst._metadata_dependent": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_metadata_dependent.py",
+        "sha256": "46fc5d4adb776366193f6914aa5cfd6e808d298facbbd3d47bf5e850d3cfddcc"
+      },
+      "libcst._types": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_types.py",
+        "sha256": "9bb673539bd19f8742b2eb869f75c2d7dbea5657f19b2ee258d70a56ea48e9d2"
+      },
+      "libcst._flatten_sentinel": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_flatten_sentinel.py",
+        "sha256": "000eac4ae0ebee8267ff98b92427fc9e53b7cfb9f74a3e104b26cd3cefe34308"
+      },
+      "libcst._maybe_sentinel": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_maybe_sentinel.py",
+        "sha256": "6038ab1a18507ef00352b006920d12433c539a91973cdbb3aeb2eb57166430d0"
+      },
+      "libcst._removal_sentinel": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_removal_sentinel.py",
+        "sha256": "164f41f1b4ae34f2e9e1a347bde7d96d08b66e0ee085613e178ee18bba5ad88a"
+      },
+      "libcst._typed_visitor_base": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_typed_visitor_base.py",
+        "sha256": "c2314a740965ad56d86943deaf85b52c9d29e129834b95f5b75c7975315d6963"
+      },
+      "libcst._typed_visitor": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_typed_visitor.py",
+        "sha256": "d19588bb255381e106f45074b05005673942c310f59c561f4f438dcb3305ddb3"
+      },
+      "libcst._visitors": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_visitors.py",
+        "sha256": "7096f3d3b0c9a6bfc628a48bc4debd264994cace26b73afbafd879905acd1fbf"
+      },
+      "libcst._batched_visitor": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_batched_visitor.py",
+        "sha256": "a1339f382fc31b9043496cbcf8fd907cdbf4eaf61d40627442a04f5c858e74f1"
+      },
+      "libcst._tabs": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_tabs.py",
+        "sha256": "f867b9eed1768f8b1e2d53b9e4dd7d9123a65799204c843183b0c7f8bc4de797"
+      },
+      "libcst._exceptions": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_exceptions.py",
+        "sha256": "c4aa9d2628b07c04fea3f97979f7bd6fd958e1610068802f1ab3fa2050471b6e"
+      },
+      "libcst._nodes": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_nodes/__init__.py",
+        "sha256": "8ca40394148f73e0ec88b8356598e7b2bc555ac2287790ea563c5811ef514094"
+      },
+      "libcst._add_slots": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_add_slots.py",
+        "sha256": "998938ec1641a1b8b01f2c9990511623c9be86838423f0f1a21a5c7981f62f14"
+      },
+      "libcst._nodes.internal": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_nodes/internal.py",
+        "sha256": "02c5969a0843e108920ee29e8e98ad93260ce55d2d484c19d1633f99b9876575"
+      },
+      "libcst._type_enforce": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_type_enforce.py",
+        "sha256": "66ca7b863df7236bbb2dd2cf233236085827ecd5e57a94f30726b15a8cf3f3fe"
+      },
+      "libcst._nodes.base": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_nodes/base.py",
+        "sha256": "059bd6137ad3b909833afaa470034879b2f440d1ae59c269011d0f089da9c570"
+      },
+      "libcst._nodes.whitespace": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_nodes/whitespace.py",
+        "sha256": "303aac732df68b0c8dcd8c5bf946bdf3e0f2d5177583be74ffcb299c3e4015b3"
+      },
+      "libcst._nodes.op": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_nodes/op.py",
+        "sha256": "bb37092db674cf0d6a9efb7d117dc96fc19a0ce01582c6eee450de35bad05029"
+      },
+      "libcst._nodes.expression": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_nodes/expression.py",
+        "sha256": "52ad4be58e34683d06ab783e594c961f9be3d737f3f03ba980407b8ae3f15082"
+      },
+      "libcst._nodes.statement": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_nodes/statement.py",
+        "sha256": "508b4e8e663d0fa7c9e2c2b2b3a39cc679eb93420ae27c0c3f7cda3d70556328"
+      },
+      "libcst._nodes.module": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_nodes/module.py",
+        "sha256": "a93ef9b8546c402d23cedbe532da4330ec8b6e9047d7d8621fbe080c755cbe8c"
+      },
+      "libcst._parser": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/__init__.py",
+        "sha256": "0fd102b1aa74f2b714b47c9a475d759d38c0ae52a45234303fcbac5f05c00154"
+      },
+      "libcst._parser.parso": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/parso/__init__.py",
+        "sha256": "0fd102b1aa74f2b714b47c9a475d759d38c0ae52a45234303fcbac5f05c00154"
+      },
+      "libcst._parser.parso.python": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/parso/python/__init__.py",
+        "sha256": "0fd102b1aa74f2b714b47c9a475d759d38c0ae52a45234303fcbac5f05c00154"
+      },
+      "libcst._parser.parso.python.py_token": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/parso/python/py_token.py",
+        "sha256": "63203f68c8e7f32dd8813d928ac2bb847a9f2d63c0513d16dc902f310f7af7e5"
+      },
+      "libcst._parser.parso.python.token": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/parso/python/token.py",
+        "sha256": "a60fdf55ccee54bdd21f66b0317f07364b9fe5763c70783da00ab3a58f5cef43"
+      },
+      "libcst._parser.parso.utils": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/parso/utils.py",
+        "sha256": "9a1c2c58b1f560cd521ad4d5f84b188e8755e6036115ca5613a3ad2961d75ccb"
+      },
+      "libcst._parser.types": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/types/__init__.py",
+        "sha256": "0fd102b1aa74f2b714b47c9a475d759d38c0ae52a45234303fcbac5f05c00154"
+      },
+      "libcst._parser.types.py_config": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/types/py_config.py",
+        "sha256": "9cb8071246647c7bf8c0fbd114b86f1ca1177ca3ccce94119fe9cb75c38c7082"
+      },
+      "libcst._parser.types.config": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/types/config.py",
+        "sha256": "8df5d67ac690d48b58709609c9a7cb24376d732fbf4b34560978617cda84a87f"
+      },
+      "libcst._parser.types.py_whitespace_state": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/types/py_whitespace_state.py",
+        "sha256": "ff232e11ffa3a39fd395b5bbad501e442ece5de4a68204ae42f90f0d7a027990"
+      },
+      "libcst._parser.types.whitespace_state": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/types/whitespace_state.py",
+        "sha256": "d003f9da318338f37c0219798e23acdaf437735304d1a92aaa2a8bfafb8ed760"
+      },
+      "libcst._parser.types.py_token": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/types/py_token.py",
+        "sha256": "84bc85e5cc990e327b1c773e8d7078dbb7cc46821d421f507af6a6dc56ab7ef7"
+      },
+      "libcst._parser.types.token": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/types/token.py",
+        "sha256": "54c94ccd04559ea83df6c50143639e928e1f73021e97a127de0f6d619a56bf6e"
+      },
+      "libcst._parser.parso.python.tokenize": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/parso/python/tokenize.py",
+        "sha256": "fce8d500a2496ae359a44282c9db83a5f64da2763dd19055e598dfd3f2c206da"
+      },
+      "libcst._parser.wrapped_tokenize": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/wrapped_tokenize.py",
+        "sha256": "8062dec6b808ff4d177269c2f3546a680ba18cfa74c96f56a683a7ed5ecdafc8"
+      },
+      "libcst._parser.detect_config": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/detect_config.py",
+        "sha256": "a6f7737bdf56ed0fe77d692a68d435b0c8605a0481a183673878ded1186aadaf"
+      },
+      "libcst._parser.entrypoints": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/entrypoints.py",
+        "sha256": "7344fa47a4bd7091cf090d8e20c9682f69242d14092bb02705f6307c1dd4f30e"
+      },
+      "libcst._version": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_version.py",
+        "sha256": "f0d2a8e895f4f804a193c296afb7c84ed0294f6917e9ea348ecf83e2dc1e0fb6"
+      },
+      "libcst.helpers.common": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/helpers/common.py",
+        "sha256": "c4ff518968b84d3f2cc6fa21cd43f634ee5414bb28ca995185e2be38d6493d8d"
+      },
+      "libcst.helpers._template": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/helpers/_template.py",
+        "sha256": "5e8288aa4c66bf1632c4f1d333045c2be3847ea3ef43108ca888d66e770199ae"
+      },
+      "libcst.helpers.expression": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/helpers/expression.py",
+        "sha256": "a4c588fd096120a4c8027004153dc3125059d0cce6c6ed91d188c2d4559d8f56"
+      },
+      "libcst.helpers.module": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/helpers/module.py",
+        "sha256": "40d407e3ebf38fa5c34980ef6ac06103fc39e3fa6b45c5b4665890a707d58eaf"
+      },
+      "libcst._nodes.deep_equals": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_nodes/deep_equals.py",
+        "sha256": "0cc894803a9a9b984dca5c3db2819ab7b485fb02dd562a70935fe3ae0b9c5b61"
+      },
+      "libcst.helpers.node_fields": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/helpers/node_fields.py",
+        "sha256": "d1f5ddfde1b768e54b71a7dc44a5caa22272031ba90ae645b171a7d9084bb036"
+      },
+      "libcst.helpers": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/helpers/__init__.py",
+        "sha256": "907a44a4dab62333697d9679783371aac33dec20aada78c34d8968c392b05547"
+      },
+      "libcst._position": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_position.py",
+        "sha256": "3349d3bc882c1e7a959c751ea35f32f6e59f84a1673ef4167d2917eecf5773a2"
+      },
+      "libcst.metadata.base_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/base_provider.py",
+        "sha256": "8c96741a3304d792f42b499b8171a2e3cd81f4c5ed63122835a7b148cb0e9541"
+      },
+      "libcst.metadata.accessor_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/accessor_provider.py",
+        "sha256": "d26e6225ce03bf38eb213bbce0ad99b7e8f254ffdb2e5dca87390a2a58fa4504"
+      },
+      "libcst.metadata.expression_context_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/expression_context_provider.py",
+        "sha256": "d9a5253911a047ee1aab733f8f51c2eebb5bda73897d96ebff835806d5c21728"
+      },
+      "libcst.metadata.file_path_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/file_path_provider.py",
+        "sha256": "003d5b5e31b3cd6a5f64c254b75fe43936112d63efa209038b48bb7ed5ffcaeb"
+      },
+      "libcst.metadata.wrapper": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/wrapper.py",
+        "sha256": "d2f53565660ce71ac9f78c65a2c46055e49062dadf9beb4f251acf5f3549d1be"
+      },
+      "libcst.metadata.full_repo_manager": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/full_repo_manager.py",
+        "sha256": "543cd1436156efca8ba57a438988113930527ffce506e301953fce08be80da7a"
+      },
+      "libcst.metadata.scope_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/scope_provider.py",
+        "sha256": "584576c59019c498c80d903639b577d96192ccbdeed2958d21721f5d89783394"
+      },
+      "libcst.metadata.name_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/name_provider.py",
+        "sha256": "688149498e29816c8dd45fcc27f122f0a95645da8d0c553c56275d9388aa4ffe"
+      },
+      "libcst.metadata.parent_node_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/parent_node_provider.py",
+        "sha256": "11551771f0c9b34857054da3514b3ccf090f69f4eb07d350121b9f7e9a20e6c4"
+      },
+      "libcst.metadata.position_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/position_provider.py",
+        "sha256": "d2cac99439e237bdca7b4c026a8b5068a8fce34e44ec0b431ae2301b10162866"
+      },
+      "libcst.metadata.reentrant_codegen": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/reentrant_codegen.py",
+        "sha256": "38cba584afa7e10778645320cd58027cca460895324b4943b78b3183caf9c12c"
+      },
+      "libcst.metadata.span_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/span_provider.py",
+        "sha256": "196c85607a65251884f0bc3cbc222df3fc2809a547f22a05855fd82bec8ceef4"
+      },
+      "libcst.metadata.type_inference_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/type_inference_provider.py",
+        "sha256": "5a78ddf6663bff48c4540b644f75afb2b2e582728836a41498959d54af3bd1b6"
+      },
+      "libcst.metadata": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/__init__.py",
+        "sha256": "c0e5df024b91a58b411f60260d953422b7fde21d23f438ed4b2b7d490767e1bd"
+      },
+      "libcst": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/__init__.py",
+        "sha256": "e207a29546d61442a9ab52955736b6e73cbcebc5f30b1ad68cc652b7e1976512"
+      },
+      "annotation_overlays": {
+        "path": "houdini/annotation_overlays.py",
+        "sha256": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1"
+      },
+      "stubgenlib": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/stubgenlib/__init__.py",
+        "sha256": "3fdefa7c1d1e683ea29d6675f4271780a5a5a8e429a7f6a795d858c6aa49aabc"
+      },
+      "stubgenlib.siggen.advanced": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/stubgenlib/siggen/advanced.py",
+        "sha256": "2c0f7ea8fd639a7d0c67ad2991bf7b74ff149f5cf7de81c714083c2f3f5dff7c"
+      },
+      "stubgenlib.siggen.boost": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/stubgenlib/siggen/boost.py",
+        "sha256": "e95cad369b46942410aa236ddada6ed4de5814d990ccc94770e217b585b0ae46"
+      },
+      "stubgenlib.siggen.default": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/stubgenlib/siggen/default.py",
+        "sha256": "a4c5d8d18ff0644120fac5dd657fb47f43257d7c3494bd82e9d56b0dc8853e82"
+      },
+      "stubgenlib.siggen.docstring": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/stubgenlib/siggen/docstring.py",
+        "sha256": "8986f0b135c4179cb64788d5664bab086873c989e80322b7d979310e9a56c645"
+      },
+      "stubgenlib.utils": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/stubgenlib/utils.py",
+        "sha256": "c44c7c36c29e24ed077518c1d43244b69adcc2202b9bdede71ad5f9c2c174826"
+      },
+      "stubgenlib.siggen.sigfixer": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/stubgenlib/siggen/sigfixer.py",
+        "sha256": "1a80e5a148bda157d2ef4060762d00b9ef1fd91b06a2f5948aab289e822eb9aa"
+      },
+      "stubgenlib.siggen": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/stubgenlib/siggen/__init__.py",
+        "sha256": "57917d93599a42b867511c56c9a5be6ca9c61041c0eb744153453c55bb19a7f3"
+      },
+      "stubgen_houdini_libs": {
+        "path": "houdini/stubgen_houdini_libs.py",
+        "sha256": "6ab47e59005d89f2e6c96cbe4b463a1907eb0a533486b06e76ef9bdacffba146"
+      }
+    },
+    "Hython_runs": 0,
+    "newly_typed": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "native_usage_delta": 0,
+    "installed_usage_delta": 0,
+    "providers_before_generator": {
+      "mypy": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/__init__.py",
+        "sha256": "e32a78dea340659d15881a559f9e8173b300e07d943177b459354f7643833fa9"
+      },
+      "mypy.state": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/state.py",
+        "sha256": "c867d3752b5123d049dcca45bd94bcf6ebd538bbaa5b1372f43098f920c7c1cc"
+      },
+      "mypy_extensions": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy_extensions.py",
+        "sha256": "198ee22e5da53ea6cb0fdd0f4e6d94fd2c40e0c6afbf0bf3a4cf0c112620a919"
+      },
+      "mypy.errorcodes": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/errorcodes.py",
+        "sha256": "e6880791489157bf82f540f6d3fe3536ed9109b8174d1c49bfe634e00e4e0d8a"
+      },
+      "mypy.defaults": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/defaults.py",
+        "sha256": "76f38ef9464cfc4b4393d95d4e1f1e2450b098d640c0db867efd2b596bb46dc5"
+      },
+      "mypy.util": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/util.py",
+        "sha256": "bd27d80994453a27a2f3cf8a7a2bf30ee76d75b5b5554108569ea0607cd3ebab"
+      },
+      "mypy.options": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/options.py",
+        "sha256": "6de870e0ec2c08575609ba520b3fe87fd11fc98121cabf7aedc886b6e26f4400"
+      },
+      "mypy.visitor": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/visitor.py",
+        "sha256": "0f89b668ab0a4a486f5fbde10f9e5f3c040efee37387bcf5200152cac3f1fa20"
+      },
+      "mypy.strconv": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/strconv.py",
+        "sha256": "f3f8a501dc9d95838f6eae7d73cb1398169af17db8ed8a9a5a2f9e9393c442e9"
+      },
+      "mypy.nodes": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/nodes.py",
+        "sha256": "e6b4832d611c1b52d8280285c2853d1da74f375d3b5d23dfb08cc15fede7c7b6"
+      },
+      "mypy.bogus_type": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/bogus_type.py",
+        "sha256": "c371abb16a23e4529b7c452c73cece5453bcd761c2f41be75a749a5764f8bb57"
+      },
+      "mypy.type_visitor": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/type_visitor.py",
+        "sha256": "aaa569892e60c95f990a0f3c305e41dda546d9c7b671ef29667808bd9f874913"
+      },
+      "mypy.typetraverser": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/typetraverser.py",
+        "sha256": "8b720353f43d8cfb2d44b7200c4a41887262557dadd9909e98d38ccb35c08b0e"
+      },
+      "mypy.typevartuples": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/typevartuples.py",
+        "sha256": "8e8e85d69bb7f6f71aa21237f016e456182d9af4b2fb66a80371fc5985f37c92"
+      },
+      "mypy.expandtype": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/expandtype.py",
+        "sha256": "22e2bc17386dac9b45fc5c6738cc59afcb91e736d0cf5fe55c8facd5cf5c627d"
+      },
+      "mypy.types": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/types.py",
+        "sha256": "0105f503cc4778beebab035b8c8f1a37240b39d64127b0b2ca54bd8989f92c20"
+      },
+      "mypy.copytype": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/copytype.py",
+        "sha256": "1abf85c42afb4ac4275a7b7ba2800ae3237288c563d06192774ec39ca7f68c3d"
+      },
+      "mypy.maptype": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/maptype.py",
+        "sha256": "512120dcdff82c27ac7a439538b870168abae6eae1711e42a2d4a4a6b70995e5"
+      },
+      "mypy.erasetype": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/erasetype.py",
+        "sha256": "4e355b935afc56f43584049a489edf4d0fc2a341f85c6106230e9cf74e446dff"
+      },
+      "mypy.typevars": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/typevars.py",
+        "sha256": "f2ac399007c268a9b986493965ed3c1c7f72333b134993a305e9e3c9d4f0e4e0"
+      },
+      "mypy.typeops": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/typeops.py",
+        "sha256": "1154740e1ad2e9398ff016bd5f419e004af66e8f2f4bd70515fe02611d58057d"
+      },
+      "mypy.argmap": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/argmap.py",
+        "sha256": "67319d0226de7b4ba3fd75497059b299ee41ce3ff80b1b5d204148e7dc2e41cb"
+      },
+      "mypy.types_utils": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/types_utils.py",
+        "sha256": "e2d89b517e58b0b2d55977d65f584af439f694b472d2f1b9416a930360b8871a"
+      },
+      "mypy.server": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/server/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "mypy.server.trigger": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/server/trigger.py",
+        "sha256": "aafa38b422f2ae1238f283d37c33bf9d639565f8cc7188e831d1a05aca1c10a8"
+      },
+      "mypy.typestate": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/typestate.py",
+        "sha256": "3f51a62e709d9e1b4edb5411d406d7e77b44f5afab2141120a2ad0df25f0eeaa"
+      },
+      "mypy.constraints": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/constraints.py",
+        "sha256": "9471b268df3151554e2ef41b958e2fad81b7c3d684177b57ce5728c5c8418862"
+      },
+      "mypy.subtypes": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/subtypes.py",
+        "sha256": "12d7a68c4387fd7ca205468a21a5c3bae50fe35c2ffecfe280572a82360e601d"
+      },
+      "mypy.applytype": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/applytype.py",
+        "sha256": "5e2680b5d420b743984a7234e7f02b3656c7edd0c1243951229c9f1c7f801781"
+      },
+      "mypy.join": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/join.py",
+        "sha256": "c2b78d9f4118a6771a2d517dc2e3454e37b07dfdfef2c6d7e1298c3c7da0a875"
+      },
+      "mypy.message_registry": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/message_registry.py",
+        "sha256": "921d47c1d7c792419b65f41c2e88aa16e787c0681ec22c09cb63302b5ec4a2d2"
+      },
+      "mypy.operators": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/operators.py",
+        "sha256": "04769faf610d6583e6532b4480a398312d46c0f28579b581b39a6793ca72664f"
+      },
+      "mypy.error_formatter": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/error_formatter.py",
+        "sha256": "21c65b66bebb81fef3474f03c43d8ae2b2d5fc46f7eddb7aa32ecb412ab96a2e"
+      },
+      "mypy.scope": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/scope.py",
+        "sha256": "7248897bbccf951c772069b0eea81aed53ab0aaf1fed2886bc9d164da03cf2f1"
+      },
+      "mypy.version": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/version.py",
+        "sha256": "be109590ea4fe3d43086faad203a7023db3261b9b17bbd97d8bdfb90f79819aa"
+      },
+      "mypy.errors": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/errors.py",
+        "sha256": "bc880524874d245dbfc7b852140c165f0df1bcb58d7cba581bb4a898720cb2d1"
+      },
+      "mypy.lookup": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/lookup.py",
+        "sha256": "b2993ee1eea12b0260a1d9bd0ebf5033bfd7aad5f615e716009805839ea6750d"
+      },
+      "mypy.messages": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/messages.py",
+        "sha256": "9ffc0378b0b93a2a11b8c9952d2bc6ba632afbfcfcd54c3e6216e6e74a6caa1a"
+      },
+      "mypy.tvar_scope": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/tvar_scope.py",
+        "sha256": "3ef93464d56e824baf0ba069b26dee2588e81bec8508673096404088a3e49103"
+      },
+      "mypy.plugin": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/plugin.py",
+        "sha256": "8196dc4fe3744aff6be93ba2c85b6d17050954fea7224389d95b97cd6793ca66"
+      },
+      "mypy.checker_shared": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/checker_shared.py",
+        "sha256": "7325cb7eb3495fe4d2f680bce0d2c19aedd9dcdd79b9a61cb78238db71f5c442"
+      },
+      "mypy.checkmember": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/checkmember.py",
+        "sha256": "920e17478671c96635b6f323fddcb65e9eb2fe6e9e132198c888d1730a8d2d71"
+      },
+      "mypy.parse": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/parse.py",
+        "sha256": "8e3ed1a985f01b3502794eacf729ccb52ae4eaaecf49609b06182dfd423a6bc5"
+      },
+      "mypy.checkstrformat": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/checkstrformat.py",
+        "sha256": "94f962ec4dc38d5ee95e497540593f19cb6a07883fee647e8a377d5981a41dce"
+      },
+      "mypy.graph_utils": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/graph_utils.py",
+        "sha256": "5b871354971e587cc66406cebbe71ea8c7c11bdb2ce8a19ce616aa717d021c44"
+      },
+      "mypy.meet": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/meet.py",
+        "sha256": "cff49475830ff9be3aa3d9b136b6564023f9a9b78c161e2c458d935cec223ba1"
+      },
+      "mypy.solve": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/solve.py",
+        "sha256": "2392c8a658e1d541c3978097a02d23f8377a85cd38aac8dbcf6126c70479b624"
+      },
+      "mypy.infer": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/infer.py",
+        "sha256": "27c6dc0a36055fb559e148dacdb602f529804762c0f1e733b0bbe1d40cb5e18c"
+      },
+      "mypy.literals": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/literals.py",
+        "sha256": "9da5789f9260ee899a490b5b8ffb410b1a2d4acddd6c366bf0656a0417b40e7d"
+      },
+      "mypy.semanal_shared": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_shared.py",
+        "sha256": "8c23fa319715484b3f97582dcdeb7a0438662cc62750910951466d74da96ebb9"
+      },
+      "mypy.semanal_enum": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_enum.py",
+        "sha256": "35f1de5bbae51eed2acee5ce3961640ab213087b0d70c2716436f9f213686c2c"
+      },
+      "mypy.patterns": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/patterns.py",
+        "sha256": "7a94bf47d16fe669d2006b1ce84b54c6d9a8df8fc30f5949e417af4dd327f009"
+      },
+      "mypy.traverser": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/traverser.py",
+        "sha256": "8184e36781b1a183c70f73fe38f676689e05c4af8ea513b8338b9222536e7138"
+      },
+      "mypy.typeanal": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/typeanal.py",
+        "sha256": "212635613688d7be9a347f129df6b7dd4546f5be8001162317a056985f9a38e9"
+      },
+      "mypy.checkexpr": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/checkexpr.py",
+        "sha256": "b56960811d2fd7c189c19f14971d4c49b3a386fa9c51c8094fef49295a32e840"
+      },
+      "mypy.binder": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/binder.py",
+        "sha256": "433334fbe7f9215eba9c447c14a4998991ec2cac975bbb73cd7ba18ee02f818e"
+      },
+      "mypy.checkpattern": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/checkpattern.py",
+        "sha256": "5557117cf12cebfaa9711739682809d9e10f951ce0747e456ebc222a95df4d07"
+      },
+      "mypy.mro": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/mro.py",
+        "sha256": "323ffa29ee96facda8add7a82d64be2c0c9adfe2d4353bfea7688715ccb11750"
+      },
+      "mypy.plugins": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/plugins/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "mypy.fixup": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/fixup.py",
+        "sha256": "1e4a68dd858ed43254e0c5be0a775abf1e9d54dfa1dc1abc7b507f2327a785e2"
+      },
+      "mypy.plugins.common": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/plugins/common.py",
+        "sha256": "2d69e234d894eb19af741b249e1fc5b90d214b0f51573b54508411707355c88e"
+      },
+      "mypy.plugins.dataclasses": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/plugins/dataclasses.py",
+        "sha256": "a1ffc7b93715da9adae583d2fa5673feb8688b5ae7717de845421754c0924502"
+      },
+      "mypy.constant_fold": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/constant_fold.py",
+        "sha256": "b4092f97db2f2c238a3116509e750a74c5215396c40599ad04af3d76dacf2a6a"
+      },
+      "mypy.reachability": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/reachability.py",
+        "sha256": "e1919ed7247d40de618f9eb4db3f9c62f2ab62b9b9132e416f70040bcc999a92"
+      },
+      "mypy.sharedparse": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/sharedparse.py",
+        "sha256": "7c36962723b7ed3e6fe953d1f2efc7c3ed6c146a1f2b5794c7d475ecca03b285"
+      },
+      "mypy.fastparse": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/fastparse.py",
+        "sha256": "9f2abe037df29388e0542bd61a8561d658e5d8a850cd1ac09509bef4c2637b53"
+      },
+      "mypy.exprtotype": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/exprtotype.py",
+        "sha256": "e4891539f5e3d09997ffa1ce63c9b01b9d2ed30668da250dcc18e17c1ecb7fe1"
+      },
+      "mypy.semanal_namedtuple": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_namedtuple.py",
+        "sha256": "68edca758991eb01bb1d7a526155fbfc142b9b1c1ff989b8e5aebf60ae1efa1d"
+      },
+      "mypy.semanal_newtype": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_newtype.py",
+        "sha256": "fa429dcdb62f4ee52946a28c37d1a915206a90a199a8520329fe7ba64a2c714b"
+      },
+      "mypy.semanal_typeddict": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_typeddict.py",
+        "sha256": "75b8a420a38df184369b0aaf25f5facee2d117dbd7539467246503835e95ea33"
+      },
+      "mypy.semanal": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal.py",
+        "sha256": "4cbc1817aca03218c4b7b91fb0992519f253270edbb8c658271f08fbc159bf10"
+      },
+      "mypy.treetransform": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/treetransform.py",
+        "sha256": "9acfdfad4bf9460ecdf569b8be9486a84b922c10faa408153fd38b7af5d06446"
+      },
+      "mypy.checker": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/checker.py",
+        "sha256": "f97dccf13a6d05e49f8722ce6bbe28ee495d4c6ef784b795ab9d6bc1fc37b30d"
+      },
+      "mypy.semanal_classprop": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_classprop.py",
+        "sha256": "f350a5475280dbb4c3108974e2f3777292cf4d5304269845886a789fcee44636"
+      },
+      "mypy.semanal_infer": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_infer.py",
+        "sha256": "d398bf1f6d23c15704097b455d7a1601598102a5cde427b673999d8c29f2d350"
+      },
+      "mypy.mixedtraverser": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/mixedtraverser.py",
+        "sha256": "d73f8c3cca785fe66016a50a2bda7260049dea44d2f1fec05aa55ba8bb06d815"
+      },
+      "mypy.semanal_typeargs": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_typeargs.py",
+        "sha256": "fc0139415d098a65144393aac4feb2d7eb033bd12d16bb0e151580444a73b36f"
+      },
+      "mypy.server.aststrip": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/server/aststrip.py",
+        "sha256": "82f1f1b6e371f007866ccb583f46d484f6a20f83b31be305d43c0fcb1e215271"
+      },
+      "mypy.semanal_main": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_main.py",
+        "sha256": "4763561610e7ce4d2f5c4be19b3927181a75c5f165619447432bf3339bce58a1"
+      },
+      "mypy.indirection": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/indirection.py",
+        "sha256": "8c79ee39ebabbcd9b7da22519006c32bec3e3869a9d3b70d223ed361961b3d4b"
+      },
+      "mypy.partially_defined": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/partially_defined.py",
+        "sha256": "332f1638a28dc71068feb8872cb9e9a32a75ccfa2cbeddcf6a9e628287ae6081"
+      },
+      "mypy.semanal_pass1": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_pass1.py",
+        "sha256": "c7f3eab85cf8ead3a548ec7fd1ba9a978ea4cc41d828fd2940729ab62c3a7952"
+      },
+      "mypy.config_parser": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/config_parser.py",
+        "sha256": "fd0326276aceeaaccc5269a75e31c2c478bc1f5d605a9ec0fa7e038daf91bafc"
+      },
+      "mypy.freetree": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/freetree.py",
+        "sha256": "cb3e3f654abc25af3dd7bea76c310088193e12dda73fbe3f297c8271a5b88a70"
+      },
+      "mypy.fscache": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/fscache.py",
+        "sha256": "5ba0b03e85d6b6ba24cfc2a4b6812503006fdc06dacdc0847f8788ba5fb87986"
+      },
+      "mypy.metastore": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/metastore.py",
+        "sha256": "6551c68e22f2f1e0da3690509ae6d40b9d20e38be6bbeec6da690ac0ef335adb"
+      },
+      "mypy.pyinfo": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/pyinfo.py",
+        "sha256": "511b4c42ae05c4f92b3d60768ddf304060de81916822f3bc8ccfc05936b23a26"
+      },
+      "mypy.stubinfo": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/stubinfo.py",
+        "sha256": "0141b8ebb097539ee628db5f2368292b870d91d1b73a48a1c2ef80ee832442fb"
+      },
+      "mypy.modulefinder": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/modulefinder.py",
+        "sha256": "56aab359ef0deaa96f337aba9c8cf38cf81417f4386feff91e0ef4f311fadb82"
+      },
+      "mypy.plugins.default": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/plugins/default.py",
+        "sha256": "00939319056d29ad9151cd37c07758c28320b8d7294b18fd16bb09fe1f4b23d6"
+      },
+      "mypy.renaming": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/renaming.py",
+        "sha256": "f89bb734aa549c9caf53c152cd947e2a08a9500229461acb888544db7f79355a"
+      },
+      "mypy.stats": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/stats.py",
+        "sha256": "00498db9d73c56a80102de01a7aa78847e04e891eddfc200c05a9e4fd6265546"
+      },
+      "mypy.build": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/build.py",
+        "sha256": "e1ad8bef735c2d430e80da5763dd9170c2879832a2c93bed43fa43f39b4921d3"
+      },
+      "mypy.find_sources": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/find_sources.py",
+        "sha256": "3cb6aa306daa6c313f0ba5cf0c9338deed499581938740cd03957f42bb5b7e95"
+      },
+      "mypy.moduleinspect": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/moduleinspect.py",
+        "sha256": "1c2108ef25bad4e90c345a94aa3b91074f477130e96a5726b550588e559fc72a"
+      },
+      "mypy.stubdoc": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/stubdoc.py",
+        "sha256": "23bd4907bc5e666ed312a8f7f080a49a39147339d2ebd214c58cbf19fae79611"
+      },
+      "mypy.stubutil": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/stubutil.py",
+        "sha256": "1ebe0fda4b7bdb33b94ed3c01b4bdfb2b487b536dcb030493cb94a11668f591e"
+      },
+      "mypy.stubgenc": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/stubgenc.py",
+        "sha256": "4ce79c6a850027ebb942f657103aa4c05c2f3c8fbb7e80cadcd7d5f5f02c978b"
+      },
+      "mypy.stubgen": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/stubgen.py",
+        "sha256": "2a5664be4c6226da78872ed44a1ab23a03d3489969d87b40748dd86413d1ba13"
+      }
+    },
+    "import_guard_control": true,
+    "execution_guard_control": true,
+    "reapplication_stable": true,
+    "prospective_frontend_sha256": "93e5b19c8082b8250b0f73e22c817178302537bfe9d237d932d54e9261e03fd7",
+    "generation_owner": "stubgen_houdini_libs.export_imports (called by add_reexports)",
+    "frontend_runs": 0,
+    "packaging_runs": 0,
+    "export_helper_runs": 1,
+    "packaged_outputs": {
+      "pdg-stubs/types/schedulers/tbdeadline.pyi": "de6494e208385618d11c45319e3c8f8764e47e6b652f72c41f9d093721104a13"
+    },
+    "singleton_package_scope": "Existing export helper applied to pinned shipped stub; no frontend or full package reproducibility claim.",
+    "acceptance": {
+      "actual_sha256": "de6494e208385618d11c45319e3c8f8764e47e6b652f72c41f9d093721104a13",
+      "expected_sha256": "de6494e208385618d11c45319e3c8f8764e47e6b652f72c41f9d093721104a13",
+      "only_same_name_import_changed": true,
+      "class_and_function_AST_unchanged": true
+    },
+    "providers_after_frontend": {
+      "mypy": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/__init__.py",
+        "sha256": "e32a78dea340659d15881a559f9e8173b300e07d943177b459354f7643833fa9"
+      },
+      "mypy.state": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/state.py",
+        "sha256": "c867d3752b5123d049dcca45bd94bcf6ebd538bbaa5b1372f43098f920c7c1cc"
+      },
+      "mypy_extensions": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy_extensions.py",
+        "sha256": "198ee22e5da53ea6cb0fdd0f4e6d94fd2c40e0c6afbf0bf3a4cf0c112620a919"
+      },
+      "mypy.errorcodes": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/errorcodes.py",
+        "sha256": "e6880791489157bf82f540f6d3fe3536ed9109b8174d1c49bfe634e00e4e0d8a"
+      },
+      "mypy.defaults": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/defaults.py",
+        "sha256": "76f38ef9464cfc4b4393d95d4e1f1e2450b098d640c0db867efd2b596bb46dc5"
+      },
+      "mypy.util": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/util.py",
+        "sha256": "bd27d80994453a27a2f3cf8a7a2bf30ee76d75b5b5554108569ea0607cd3ebab"
+      },
+      "mypy.options": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/options.py",
+        "sha256": "6de870e0ec2c08575609ba520b3fe87fd11fc98121cabf7aedc886b6e26f4400"
+      },
+      "mypy.visitor": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/visitor.py",
+        "sha256": "0f89b668ab0a4a486f5fbde10f9e5f3c040efee37387bcf5200152cac3f1fa20"
+      },
+      "mypy.strconv": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/strconv.py",
+        "sha256": "f3f8a501dc9d95838f6eae7d73cb1398169af17db8ed8a9a5a2f9e9393c442e9"
+      },
+      "mypy.nodes": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/nodes.py",
+        "sha256": "e6b4832d611c1b52d8280285c2853d1da74f375d3b5d23dfb08cc15fede7c7b6"
+      },
+      "mypy.bogus_type": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/bogus_type.py",
+        "sha256": "c371abb16a23e4529b7c452c73cece5453bcd761c2f41be75a749a5764f8bb57"
+      },
+      "mypy.type_visitor": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/type_visitor.py",
+        "sha256": "aaa569892e60c95f990a0f3c305e41dda546d9c7b671ef29667808bd9f874913"
+      },
+      "mypy.typetraverser": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/typetraverser.py",
+        "sha256": "8b720353f43d8cfb2d44b7200c4a41887262557dadd9909e98d38ccb35c08b0e"
+      },
+      "mypy.typevartuples": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/typevartuples.py",
+        "sha256": "8e8e85d69bb7f6f71aa21237f016e456182d9af4b2fb66a80371fc5985f37c92"
+      },
+      "mypy.expandtype": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/expandtype.py",
+        "sha256": "22e2bc17386dac9b45fc5c6738cc59afcb91e736d0cf5fe55c8facd5cf5c627d"
+      },
+      "mypy.types": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/types.py",
+        "sha256": "0105f503cc4778beebab035b8c8f1a37240b39d64127b0b2ca54bd8989f92c20"
+      },
+      "mypy.copytype": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/copytype.py",
+        "sha256": "1abf85c42afb4ac4275a7b7ba2800ae3237288c563d06192774ec39ca7f68c3d"
+      },
+      "mypy.maptype": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/maptype.py",
+        "sha256": "512120dcdff82c27ac7a439538b870168abae6eae1711e42a2d4a4a6b70995e5"
+      },
+      "mypy.erasetype": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/erasetype.py",
+        "sha256": "4e355b935afc56f43584049a489edf4d0fc2a341f85c6106230e9cf74e446dff"
+      },
+      "mypy.typevars": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/typevars.py",
+        "sha256": "f2ac399007c268a9b986493965ed3c1c7f72333b134993a305e9e3c9d4f0e4e0"
+      },
+      "mypy.typeops": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/typeops.py",
+        "sha256": "1154740e1ad2e9398ff016bd5f419e004af66e8f2f4bd70515fe02611d58057d"
+      },
+      "mypy.argmap": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/argmap.py",
+        "sha256": "67319d0226de7b4ba3fd75497059b299ee41ce3ff80b1b5d204148e7dc2e41cb"
+      },
+      "mypy.types_utils": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/types_utils.py",
+        "sha256": "e2d89b517e58b0b2d55977d65f584af439f694b472d2f1b9416a930360b8871a"
+      },
+      "mypy.server": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/server/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "mypy.server.trigger": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/server/trigger.py",
+        "sha256": "aafa38b422f2ae1238f283d37c33bf9d639565f8cc7188e831d1a05aca1c10a8"
+      },
+      "mypy.typestate": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/typestate.py",
+        "sha256": "3f51a62e709d9e1b4edb5411d406d7e77b44f5afab2141120a2ad0df25f0eeaa"
+      },
+      "mypy.constraints": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/constraints.py",
+        "sha256": "9471b268df3151554e2ef41b958e2fad81b7c3d684177b57ce5728c5c8418862"
+      },
+      "mypy.subtypes": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/subtypes.py",
+        "sha256": "12d7a68c4387fd7ca205468a21a5c3bae50fe35c2ffecfe280572a82360e601d"
+      },
+      "mypy.applytype": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/applytype.py",
+        "sha256": "5e2680b5d420b743984a7234e7f02b3656c7edd0c1243951229c9f1c7f801781"
+      },
+      "mypy.join": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/join.py",
+        "sha256": "c2b78d9f4118a6771a2d517dc2e3454e37b07dfdfef2c6d7e1298c3c7da0a875"
+      },
+      "mypy.message_registry": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/message_registry.py",
+        "sha256": "921d47c1d7c792419b65f41c2e88aa16e787c0681ec22c09cb63302b5ec4a2d2"
+      },
+      "mypy.operators": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/operators.py",
+        "sha256": "04769faf610d6583e6532b4480a398312d46c0f28579b581b39a6793ca72664f"
+      },
+      "mypy.error_formatter": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/error_formatter.py",
+        "sha256": "21c65b66bebb81fef3474f03c43d8ae2b2d5fc46f7eddb7aa32ecb412ab96a2e"
+      },
+      "mypy.scope": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/scope.py",
+        "sha256": "7248897bbccf951c772069b0eea81aed53ab0aaf1fed2886bc9d164da03cf2f1"
+      },
+      "mypy.version": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/version.py",
+        "sha256": "be109590ea4fe3d43086faad203a7023db3261b9b17bbd97d8bdfb90f79819aa"
+      },
+      "mypy.errors": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/errors.py",
+        "sha256": "bc880524874d245dbfc7b852140c165f0df1bcb58d7cba581bb4a898720cb2d1"
+      },
+      "mypy.lookup": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/lookup.py",
+        "sha256": "b2993ee1eea12b0260a1d9bd0ebf5033bfd7aad5f615e716009805839ea6750d"
+      },
+      "mypy.messages": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/messages.py",
+        "sha256": "9ffc0378b0b93a2a11b8c9952d2bc6ba632afbfcfcd54c3e6216e6e74a6caa1a"
+      },
+      "mypy.tvar_scope": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/tvar_scope.py",
+        "sha256": "3ef93464d56e824baf0ba069b26dee2588e81bec8508673096404088a3e49103"
+      },
+      "mypy.plugin": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/plugin.py",
+        "sha256": "8196dc4fe3744aff6be93ba2c85b6d17050954fea7224389d95b97cd6793ca66"
+      },
+      "mypy.checker_shared": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/checker_shared.py",
+        "sha256": "7325cb7eb3495fe4d2f680bce0d2c19aedd9dcdd79b9a61cb78238db71f5c442"
+      },
+      "mypy.checkmember": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/checkmember.py",
+        "sha256": "920e17478671c96635b6f323fddcb65e9eb2fe6e9e132198c888d1730a8d2d71"
+      },
+      "mypy.parse": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/parse.py",
+        "sha256": "8e3ed1a985f01b3502794eacf729ccb52ae4eaaecf49609b06182dfd423a6bc5"
+      },
+      "mypy.checkstrformat": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/checkstrformat.py",
+        "sha256": "94f962ec4dc38d5ee95e497540593f19cb6a07883fee647e8a377d5981a41dce"
+      },
+      "mypy.graph_utils": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/graph_utils.py",
+        "sha256": "5b871354971e587cc66406cebbe71ea8c7c11bdb2ce8a19ce616aa717d021c44"
+      },
+      "mypy.meet": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/meet.py",
+        "sha256": "cff49475830ff9be3aa3d9b136b6564023f9a9b78c161e2c458d935cec223ba1"
+      },
+      "mypy.solve": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/solve.py",
+        "sha256": "2392c8a658e1d541c3978097a02d23f8377a85cd38aac8dbcf6126c70479b624"
+      },
+      "mypy.infer": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/infer.py",
+        "sha256": "27c6dc0a36055fb559e148dacdb602f529804762c0f1e733b0bbe1d40cb5e18c"
+      },
+      "mypy.literals": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/literals.py",
+        "sha256": "9da5789f9260ee899a490b5b8ffb410b1a2d4acddd6c366bf0656a0417b40e7d"
+      },
+      "mypy.semanal_shared": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_shared.py",
+        "sha256": "8c23fa319715484b3f97582dcdeb7a0438662cc62750910951466d74da96ebb9"
+      },
+      "mypy.semanal_enum": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_enum.py",
+        "sha256": "35f1de5bbae51eed2acee5ce3961640ab213087b0d70c2716436f9f213686c2c"
+      },
+      "mypy.patterns": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/patterns.py",
+        "sha256": "7a94bf47d16fe669d2006b1ce84b54c6d9a8df8fc30f5949e417af4dd327f009"
+      },
+      "mypy.traverser": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/traverser.py",
+        "sha256": "8184e36781b1a183c70f73fe38f676689e05c4af8ea513b8338b9222536e7138"
+      },
+      "mypy.typeanal": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/typeanal.py",
+        "sha256": "212635613688d7be9a347f129df6b7dd4546f5be8001162317a056985f9a38e9"
+      },
+      "mypy.checkexpr": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/checkexpr.py",
+        "sha256": "b56960811d2fd7c189c19f14971d4c49b3a386fa9c51c8094fef49295a32e840"
+      },
+      "mypy.binder": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/binder.py",
+        "sha256": "433334fbe7f9215eba9c447c14a4998991ec2cac975bbb73cd7ba18ee02f818e"
+      },
+      "mypy.checkpattern": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/checkpattern.py",
+        "sha256": "5557117cf12cebfaa9711739682809d9e10f951ce0747e456ebc222a95df4d07"
+      },
+      "mypy.mro": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/mro.py",
+        "sha256": "323ffa29ee96facda8add7a82d64be2c0c9adfe2d4353bfea7688715ccb11750"
+      },
+      "mypy.plugins": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/plugins/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "mypy.fixup": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/fixup.py",
+        "sha256": "1e4a68dd858ed43254e0c5be0a775abf1e9d54dfa1dc1abc7b507f2327a785e2"
+      },
+      "mypy.plugins.common": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/plugins/common.py",
+        "sha256": "2d69e234d894eb19af741b249e1fc5b90d214b0f51573b54508411707355c88e"
+      },
+      "mypy.plugins.dataclasses": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/plugins/dataclasses.py",
+        "sha256": "a1ffc7b93715da9adae583d2fa5673feb8688b5ae7717de845421754c0924502"
+      },
+      "mypy.constant_fold": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/constant_fold.py",
+        "sha256": "b4092f97db2f2c238a3116509e750a74c5215396c40599ad04af3d76dacf2a6a"
+      },
+      "mypy.reachability": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/reachability.py",
+        "sha256": "e1919ed7247d40de618f9eb4db3f9c62f2ab62b9b9132e416f70040bcc999a92"
+      },
+      "mypy.sharedparse": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/sharedparse.py",
+        "sha256": "7c36962723b7ed3e6fe953d1f2efc7c3ed6c146a1f2b5794c7d475ecca03b285"
+      },
+      "mypy.fastparse": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/fastparse.py",
+        "sha256": "9f2abe037df29388e0542bd61a8561d658e5d8a850cd1ac09509bef4c2637b53"
+      },
+      "mypy.exprtotype": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/exprtotype.py",
+        "sha256": "e4891539f5e3d09997ffa1ce63c9b01b9d2ed30668da250dcc18e17c1ecb7fe1"
+      },
+      "mypy.semanal_namedtuple": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_namedtuple.py",
+        "sha256": "68edca758991eb01bb1d7a526155fbfc142b9b1c1ff989b8e5aebf60ae1efa1d"
+      },
+      "mypy.semanal_newtype": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_newtype.py",
+        "sha256": "fa429dcdb62f4ee52946a28c37d1a915206a90a199a8520329fe7ba64a2c714b"
+      },
+      "mypy.semanal_typeddict": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_typeddict.py",
+        "sha256": "75b8a420a38df184369b0aaf25f5facee2d117dbd7539467246503835e95ea33"
+      },
+      "mypy.semanal": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal.py",
+        "sha256": "4cbc1817aca03218c4b7b91fb0992519f253270edbb8c658271f08fbc159bf10"
+      },
+      "mypy.treetransform": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/treetransform.py",
+        "sha256": "9acfdfad4bf9460ecdf569b8be9486a84b922c10faa408153fd38b7af5d06446"
+      },
+      "mypy.checker": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/checker.py",
+        "sha256": "f97dccf13a6d05e49f8722ce6bbe28ee495d4c6ef784b795ab9d6bc1fc37b30d"
+      },
+      "mypy.semanal_classprop": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_classprop.py",
+        "sha256": "f350a5475280dbb4c3108974e2f3777292cf4d5304269845886a789fcee44636"
+      },
+      "mypy.semanal_infer": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_infer.py",
+        "sha256": "d398bf1f6d23c15704097b455d7a1601598102a5cde427b673999d8c29f2d350"
+      },
+      "mypy.mixedtraverser": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/mixedtraverser.py",
+        "sha256": "d73f8c3cca785fe66016a50a2bda7260049dea44d2f1fec05aa55ba8bb06d815"
+      },
+      "mypy.semanal_typeargs": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_typeargs.py",
+        "sha256": "fc0139415d098a65144393aac4feb2d7eb033bd12d16bb0e151580444a73b36f"
+      },
+      "mypy.server.aststrip": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/server/aststrip.py",
+        "sha256": "82f1f1b6e371f007866ccb583f46d484f6a20f83b31be305d43c0fcb1e215271"
+      },
+      "mypy.semanal_main": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_main.py",
+        "sha256": "4763561610e7ce4d2f5c4be19b3927181a75c5f165619447432bf3339bce58a1"
+      },
+      "mypy.indirection": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/indirection.py",
+        "sha256": "8c79ee39ebabbcd9b7da22519006c32bec3e3869a9d3b70d223ed361961b3d4b"
+      },
+      "mypy.partially_defined": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/partially_defined.py",
+        "sha256": "332f1638a28dc71068feb8872cb9e9a32a75ccfa2cbeddcf6a9e628287ae6081"
+      },
+      "mypy.semanal_pass1": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_pass1.py",
+        "sha256": "c7f3eab85cf8ead3a548ec7fd1ba9a978ea4cc41d828fd2940729ab62c3a7952"
+      },
+      "mypy.config_parser": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/config_parser.py",
+        "sha256": "fd0326276aceeaaccc5269a75e31c2c478bc1f5d605a9ec0fa7e038daf91bafc"
+      },
+      "mypy.freetree": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/freetree.py",
+        "sha256": "cb3e3f654abc25af3dd7bea76c310088193e12dda73fbe3f297c8271a5b88a70"
+      },
+      "mypy.fscache": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/fscache.py",
+        "sha256": "5ba0b03e85d6b6ba24cfc2a4b6812503006fdc06dacdc0847f8788ba5fb87986"
+      },
+      "mypy.metastore": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/metastore.py",
+        "sha256": "6551c68e22f2f1e0da3690509ae6d40b9d20e38be6bbeec6da690ac0ef335adb"
+      },
+      "mypy.pyinfo": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/pyinfo.py",
+        "sha256": "511b4c42ae05c4f92b3d60768ddf304060de81916822f3bc8ccfc05936b23a26"
+      },
+      "mypy.stubinfo": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/stubinfo.py",
+        "sha256": "0141b8ebb097539ee628db5f2368292b870d91d1b73a48a1c2ef80ee832442fb"
+      },
+      "mypy.modulefinder": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/modulefinder.py",
+        "sha256": "56aab359ef0deaa96f337aba9c8cf38cf81417f4386feff91e0ef4f311fadb82"
+      },
+      "mypy.plugins.default": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/plugins/default.py",
+        "sha256": "00939319056d29ad9151cd37c07758c28320b8d7294b18fd16bb09fe1f4b23d6"
+      },
+      "mypy.renaming": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/renaming.py",
+        "sha256": "f89bb734aa549c9caf53c152cd947e2a08a9500229461acb888544db7f79355a"
+      },
+      "mypy.stats": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/stats.py",
+        "sha256": "00498db9d73c56a80102de01a7aa78847e04e891eddfc200c05a9e4fd6265546"
+      },
+      "mypy.build": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/build.py",
+        "sha256": "e1ad8bef735c2d430e80da5763dd9170c2879832a2c93bed43fa43f39b4921d3"
+      },
+      "mypy.find_sources": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/find_sources.py",
+        "sha256": "3cb6aa306daa6c313f0ba5cf0c9338deed499581938740cd03957f42bb5b7e95"
+      },
+      "mypy.moduleinspect": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/moduleinspect.py",
+        "sha256": "1c2108ef25bad4e90c345a94aa3b91074f477130e96a5726b550588e559fc72a"
+      },
+      "mypy.stubdoc": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/stubdoc.py",
+        "sha256": "23bd4907bc5e666ed312a8f7f080a49a39147339d2ebd214c58cbf19fae79611"
+      },
+      "mypy.stubutil": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/stubutil.py",
+        "sha256": "1ebe0fda4b7bdb33b94ed3c01b4bdfb2b487b536dcb030493cb94a11668f591e"
+      },
+      "mypy.stubgenc": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/stubgenc.py",
+        "sha256": "4ce79c6a850027ebb942f657103aa4c05c2f3c8fbb7e80cadcd7d5f5f02c978b"
+      },
+      "mypy.stubgen": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/stubgen.py",
+        "sha256": "2a5664be4c6226da78872ed44a1ab23a03d3489969d87b40748dd86413d1ba13"
+      },
+      "libcst._metadata_dependent": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_metadata_dependent.py",
+        "sha256": "46fc5d4adb776366193f6914aa5cfd6e808d298facbbd3d47bf5e850d3cfddcc"
+      },
+      "libcst._types": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_types.py",
+        "sha256": "9bb673539bd19f8742b2eb869f75c2d7dbea5657f19b2ee258d70a56ea48e9d2"
+      },
+      "libcst._flatten_sentinel": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_flatten_sentinel.py",
+        "sha256": "000eac4ae0ebee8267ff98b92427fc9e53b7cfb9f74a3e104b26cd3cefe34308"
+      },
+      "libcst._maybe_sentinel": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_maybe_sentinel.py",
+        "sha256": "6038ab1a18507ef00352b006920d12433c539a91973cdbb3aeb2eb57166430d0"
+      },
+      "libcst._removal_sentinel": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_removal_sentinel.py",
+        "sha256": "164f41f1b4ae34f2e9e1a347bde7d96d08b66e0ee085613e178ee18bba5ad88a"
+      },
+      "libcst._typed_visitor_base": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_typed_visitor_base.py",
+        "sha256": "c2314a740965ad56d86943deaf85b52c9d29e129834b95f5b75c7975315d6963"
+      },
+      "libcst._typed_visitor": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_typed_visitor.py",
+        "sha256": "d19588bb255381e106f45074b05005673942c310f59c561f4f438dcb3305ddb3"
+      },
+      "libcst._visitors": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_visitors.py",
+        "sha256": "7096f3d3b0c9a6bfc628a48bc4debd264994cace26b73afbafd879905acd1fbf"
+      },
+      "libcst._batched_visitor": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_batched_visitor.py",
+        "sha256": "a1339f382fc31b9043496cbcf8fd907cdbf4eaf61d40627442a04f5c858e74f1"
+      },
+      "libcst._tabs": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_tabs.py",
+        "sha256": "f867b9eed1768f8b1e2d53b9e4dd7d9123a65799204c843183b0c7f8bc4de797"
+      },
+      "libcst._exceptions": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_exceptions.py",
+        "sha256": "c4aa9d2628b07c04fea3f97979f7bd6fd958e1610068802f1ab3fa2050471b6e"
+      },
+      "libcst._nodes": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_nodes/__init__.py",
+        "sha256": "8ca40394148f73e0ec88b8356598e7b2bc555ac2287790ea563c5811ef514094"
+      },
+      "libcst._add_slots": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_add_slots.py",
+        "sha256": "998938ec1641a1b8b01f2c9990511623c9be86838423f0f1a21a5c7981f62f14"
+      },
+      "libcst._nodes.internal": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_nodes/internal.py",
+        "sha256": "02c5969a0843e108920ee29e8e98ad93260ce55d2d484c19d1633f99b9876575"
+      },
+      "libcst._type_enforce": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_type_enforce.py",
+        "sha256": "66ca7b863df7236bbb2dd2cf233236085827ecd5e57a94f30726b15a8cf3f3fe"
+      },
+      "libcst._nodes.base": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_nodes/base.py",
+        "sha256": "059bd6137ad3b909833afaa470034879b2f440d1ae59c269011d0f089da9c570"
+      },
+      "libcst._nodes.whitespace": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_nodes/whitespace.py",
+        "sha256": "303aac732df68b0c8dcd8c5bf946bdf3e0f2d5177583be74ffcb299c3e4015b3"
+      },
+      "libcst._nodes.op": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_nodes/op.py",
+        "sha256": "bb37092db674cf0d6a9efb7d117dc96fc19a0ce01582c6eee450de35bad05029"
+      },
+      "libcst._nodes.expression": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_nodes/expression.py",
+        "sha256": "52ad4be58e34683d06ab783e594c961f9be3d737f3f03ba980407b8ae3f15082"
+      },
+      "libcst._nodes.statement": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_nodes/statement.py",
+        "sha256": "508b4e8e663d0fa7c9e2c2b2b3a39cc679eb93420ae27c0c3f7cda3d70556328"
+      },
+      "libcst._nodes.module": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_nodes/module.py",
+        "sha256": "a93ef9b8546c402d23cedbe532da4330ec8b6e9047d7d8621fbe080c755cbe8c"
+      },
+      "libcst._parser": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/__init__.py",
+        "sha256": "0fd102b1aa74f2b714b47c9a475d759d38c0ae52a45234303fcbac5f05c00154"
+      },
+      "libcst._parser.parso": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/parso/__init__.py",
+        "sha256": "0fd102b1aa74f2b714b47c9a475d759d38c0ae52a45234303fcbac5f05c00154"
+      },
+      "libcst._parser.parso.python": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/parso/python/__init__.py",
+        "sha256": "0fd102b1aa74f2b714b47c9a475d759d38c0ae52a45234303fcbac5f05c00154"
+      },
+      "libcst._parser.parso.python.py_token": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/parso/python/py_token.py",
+        "sha256": "63203f68c8e7f32dd8813d928ac2bb847a9f2d63c0513d16dc902f310f7af7e5"
+      },
+      "libcst._parser.parso.python.token": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/parso/python/token.py",
+        "sha256": "a60fdf55ccee54bdd21f66b0317f07364b9fe5763c70783da00ab3a58f5cef43"
+      },
+      "libcst._parser.parso.utils": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/parso/utils.py",
+        "sha256": "9a1c2c58b1f560cd521ad4d5f84b188e8755e6036115ca5613a3ad2961d75ccb"
+      },
+      "libcst._parser.types": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/types/__init__.py",
+        "sha256": "0fd102b1aa74f2b714b47c9a475d759d38c0ae52a45234303fcbac5f05c00154"
+      },
+      "libcst._parser.types.py_config": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/types/py_config.py",
+        "sha256": "9cb8071246647c7bf8c0fbd114b86f1ca1177ca3ccce94119fe9cb75c38c7082"
+      },
+      "libcst._parser.types.config": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/types/config.py",
+        "sha256": "8df5d67ac690d48b58709609c9a7cb24376d732fbf4b34560978617cda84a87f"
+      },
+      "libcst._parser.types.py_whitespace_state": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/types/py_whitespace_state.py",
+        "sha256": "ff232e11ffa3a39fd395b5bbad501e442ece5de4a68204ae42f90f0d7a027990"
+      },
+      "libcst._parser.types.whitespace_state": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/types/whitespace_state.py",
+        "sha256": "d003f9da318338f37c0219798e23acdaf437735304d1a92aaa2a8bfafb8ed760"
+      },
+      "libcst._parser.types.py_token": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/types/py_token.py",
+        "sha256": "84bc85e5cc990e327b1c773e8d7078dbb7cc46821d421f507af6a6dc56ab7ef7"
+      },
+      "libcst._parser.types.token": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/types/token.py",
+        "sha256": "54c94ccd04559ea83df6c50143639e928e1f73021e97a127de0f6d619a56bf6e"
+      },
+      "libcst._parser.parso.python.tokenize": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/parso/python/tokenize.py",
+        "sha256": "fce8d500a2496ae359a44282c9db83a5f64da2763dd19055e598dfd3f2c206da"
+      },
+      "libcst._parser.wrapped_tokenize": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/wrapped_tokenize.py",
+        "sha256": "8062dec6b808ff4d177269c2f3546a680ba18cfa74c96f56a683a7ed5ecdafc8"
+      },
+      "libcst._parser.detect_config": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/detect_config.py",
+        "sha256": "a6f7737bdf56ed0fe77d692a68d435b0c8605a0481a183673878ded1186aadaf"
+      },
+      "libcst._parser.entrypoints": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/entrypoints.py",
+        "sha256": "7344fa47a4bd7091cf090d8e20c9682f69242d14092bb02705f6307c1dd4f30e"
+      },
+      "libcst._version": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_version.py",
+        "sha256": "f0d2a8e895f4f804a193c296afb7c84ed0294f6917e9ea348ecf83e2dc1e0fb6"
+      },
+      "libcst.helpers.common": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/helpers/common.py",
+        "sha256": "c4ff518968b84d3f2cc6fa21cd43f634ee5414bb28ca995185e2be38d6493d8d"
+      },
+      "libcst.helpers._template": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/helpers/_template.py",
+        "sha256": "5e8288aa4c66bf1632c4f1d333045c2be3847ea3ef43108ca888d66e770199ae"
+      },
+      "libcst.helpers.expression": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/helpers/expression.py",
+        "sha256": "a4c588fd096120a4c8027004153dc3125059d0cce6c6ed91d188c2d4559d8f56"
+      },
+      "libcst.helpers.module": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/helpers/module.py",
+        "sha256": "40d407e3ebf38fa5c34980ef6ac06103fc39e3fa6b45c5b4665890a707d58eaf"
+      },
+      "libcst._nodes.deep_equals": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_nodes/deep_equals.py",
+        "sha256": "0cc894803a9a9b984dca5c3db2819ab7b485fb02dd562a70935fe3ae0b9c5b61"
+      },
+      "libcst.helpers.node_fields": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/helpers/node_fields.py",
+        "sha256": "d1f5ddfde1b768e54b71a7dc44a5caa22272031ba90ae645b171a7d9084bb036"
+      },
+      "libcst.helpers": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/helpers/__init__.py",
+        "sha256": "907a44a4dab62333697d9679783371aac33dec20aada78c34d8968c392b05547"
+      },
+      "libcst._position": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_position.py",
+        "sha256": "3349d3bc882c1e7a959c751ea35f32f6e59f84a1673ef4167d2917eecf5773a2"
+      },
+      "libcst.metadata.base_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/base_provider.py",
+        "sha256": "8c96741a3304d792f42b499b8171a2e3cd81f4c5ed63122835a7b148cb0e9541"
+      },
+      "libcst.metadata.accessor_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/accessor_provider.py",
+        "sha256": "d26e6225ce03bf38eb213bbce0ad99b7e8f254ffdb2e5dca87390a2a58fa4504"
+      },
+      "libcst.metadata.expression_context_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/expression_context_provider.py",
+        "sha256": "d9a5253911a047ee1aab733f8f51c2eebb5bda73897d96ebff835806d5c21728"
+      },
+      "libcst.metadata.file_path_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/file_path_provider.py",
+        "sha256": "003d5b5e31b3cd6a5f64c254b75fe43936112d63efa209038b48bb7ed5ffcaeb"
+      },
+      "libcst.metadata.wrapper": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/wrapper.py",
+        "sha256": "d2f53565660ce71ac9f78c65a2c46055e49062dadf9beb4f251acf5f3549d1be"
+      },
+      "libcst.metadata.full_repo_manager": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/full_repo_manager.py",
+        "sha256": "543cd1436156efca8ba57a438988113930527ffce506e301953fce08be80da7a"
+      },
+      "libcst.metadata.scope_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/scope_provider.py",
+        "sha256": "584576c59019c498c80d903639b577d96192ccbdeed2958d21721f5d89783394"
+      },
+      "libcst.metadata.name_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/name_provider.py",
+        "sha256": "688149498e29816c8dd45fcc27f122f0a95645da8d0c553c56275d9388aa4ffe"
+      },
+      "libcst.metadata.parent_node_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/parent_node_provider.py",
+        "sha256": "11551771f0c9b34857054da3514b3ccf090f69f4eb07d350121b9f7e9a20e6c4"
+      },
+      "libcst.metadata.position_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/position_provider.py",
+        "sha256": "d2cac99439e237bdca7b4c026a8b5068a8fce34e44ec0b431ae2301b10162866"
+      },
+      "libcst.metadata.reentrant_codegen": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/reentrant_codegen.py",
+        "sha256": "38cba584afa7e10778645320cd58027cca460895324b4943b78b3183caf9c12c"
+      },
+      "libcst.metadata.span_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/span_provider.py",
+        "sha256": "196c85607a65251884f0bc3cbc222df3fc2809a547f22a05855fd82bec8ceef4"
+      },
+      "libcst.metadata.type_inference_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/type_inference_provider.py",
+        "sha256": "5a78ddf6663bff48c4540b644f75afb2b2e582728836a41498959d54af3bd1b6"
+      },
+      "libcst.metadata": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/__init__.py",
+        "sha256": "c0e5df024b91a58b411f60260d953422b7fde21d23f438ed4b2b7d490767e1bd"
+      },
+      "libcst": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/__init__.py",
+        "sha256": "e207a29546d61442a9ab52955736b6e73cbcebc5f30b1ad68cc652b7e1976512"
+      },
+      "annotation_overlays": {
+        "path": "houdini/annotation_overlays.py",
+        "sha256": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1"
+      },
+      "stubgenlib": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/stubgenlib/__init__.py",
+        "sha256": "3fdefa7c1d1e683ea29d6675f4271780a5a5a8e429a7f6a795d858c6aa49aabc"
+      },
+      "stubgenlib.siggen.advanced": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/stubgenlib/siggen/advanced.py",
+        "sha256": "2c0f7ea8fd639a7d0c67ad2991bf7b74ff149f5cf7de81c714083c2f3f5dff7c"
+      },
+      "stubgenlib.siggen.boost": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/stubgenlib/siggen/boost.py",
+        "sha256": "e95cad369b46942410aa236ddada6ed4de5814d990ccc94770e217b585b0ae46"
+      },
+      "stubgenlib.siggen.default": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/stubgenlib/siggen/default.py",
+        "sha256": "a4c5d8d18ff0644120fac5dd657fb47f43257d7c3494bd82e9d56b0dc8853e82"
+      },
+      "stubgenlib.siggen.docstring": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/stubgenlib/siggen/docstring.py",
+        "sha256": "8986f0b135c4179cb64788d5664bab086873c989e80322b7d979310e9a56c645"
+      },
+      "stubgenlib.utils": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/stubgenlib/utils.py",
+        "sha256": "c44c7c36c29e24ed077518c1d43244b69adcc2202b9bdede71ad5f9c2c174826"
+      },
+      "stubgenlib.siggen.sigfixer": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/stubgenlib/siggen/sigfixer.py",
+        "sha256": "1a80e5a148bda157d2ef4060762d00b9ef1fd91b06a2f5948aab289e822eb9aa"
+      },
+      "stubgenlib.siggen": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/stubgenlib/siggen/__init__.py",
+        "sha256": "57917d93599a42b867511c56c9a5be6ca9c61041c0eb744153453c55bb19a7f3"
+      },
+      "stubgen_houdini_libs": {
+        "path": "houdini/stubgen_houdini_libs.py",
+        "sha256": "6ab47e59005d89f2e6c96cbe4b463a1907eb0a533486b06e76ef9bdacffba146"
+      }
+    },
+    "package_globals_restored": true,
+    "inspection_patches_restored": true,
+    "alarm_handler_restored": true,
+    "tracer_restored": true,
+    "import_time_patches_restored": true,
+    "providers_at_exit": {
+      "mypy": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/__init__.py",
+        "sha256": "e32a78dea340659d15881a559f9e8173b300e07d943177b459354f7643833fa9"
+      },
+      "mypy.state": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/state.py",
+        "sha256": "c867d3752b5123d049dcca45bd94bcf6ebd538bbaa5b1372f43098f920c7c1cc"
+      },
+      "mypy_extensions": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy_extensions.py",
+        "sha256": "198ee22e5da53ea6cb0fdd0f4e6d94fd2c40e0c6afbf0bf3a4cf0c112620a919"
+      },
+      "mypy.errorcodes": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/errorcodes.py",
+        "sha256": "e6880791489157bf82f540f6d3fe3536ed9109b8174d1c49bfe634e00e4e0d8a"
+      },
+      "mypy.defaults": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/defaults.py",
+        "sha256": "76f38ef9464cfc4b4393d95d4e1f1e2450b098d640c0db867efd2b596bb46dc5"
+      },
+      "mypy.util": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/util.py",
+        "sha256": "bd27d80994453a27a2f3cf8a7a2bf30ee76d75b5b5554108569ea0607cd3ebab"
+      },
+      "mypy.options": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/options.py",
+        "sha256": "6de870e0ec2c08575609ba520b3fe87fd11fc98121cabf7aedc886b6e26f4400"
+      },
+      "mypy.visitor": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/visitor.py",
+        "sha256": "0f89b668ab0a4a486f5fbde10f9e5f3c040efee37387bcf5200152cac3f1fa20"
+      },
+      "mypy.strconv": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/strconv.py",
+        "sha256": "f3f8a501dc9d95838f6eae7d73cb1398169af17db8ed8a9a5a2f9e9393c442e9"
+      },
+      "mypy.nodes": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/nodes.py",
+        "sha256": "e6b4832d611c1b52d8280285c2853d1da74f375d3b5d23dfb08cc15fede7c7b6"
+      },
+      "mypy.bogus_type": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/bogus_type.py",
+        "sha256": "c371abb16a23e4529b7c452c73cece5453bcd761c2f41be75a749a5764f8bb57"
+      },
+      "mypy.type_visitor": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/type_visitor.py",
+        "sha256": "aaa569892e60c95f990a0f3c305e41dda546d9c7b671ef29667808bd9f874913"
+      },
+      "mypy.typetraverser": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/typetraverser.py",
+        "sha256": "8b720353f43d8cfb2d44b7200c4a41887262557dadd9909e98d38ccb35c08b0e"
+      },
+      "mypy.typevartuples": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/typevartuples.py",
+        "sha256": "8e8e85d69bb7f6f71aa21237f016e456182d9af4b2fb66a80371fc5985f37c92"
+      },
+      "mypy.expandtype": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/expandtype.py",
+        "sha256": "22e2bc17386dac9b45fc5c6738cc59afcb91e736d0cf5fe55c8facd5cf5c627d"
+      },
+      "mypy.types": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/types.py",
+        "sha256": "0105f503cc4778beebab035b8c8f1a37240b39d64127b0b2ca54bd8989f92c20"
+      },
+      "mypy.copytype": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/copytype.py",
+        "sha256": "1abf85c42afb4ac4275a7b7ba2800ae3237288c563d06192774ec39ca7f68c3d"
+      },
+      "mypy.maptype": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/maptype.py",
+        "sha256": "512120dcdff82c27ac7a439538b870168abae6eae1711e42a2d4a4a6b70995e5"
+      },
+      "mypy.erasetype": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/erasetype.py",
+        "sha256": "4e355b935afc56f43584049a489edf4d0fc2a341f85c6106230e9cf74e446dff"
+      },
+      "mypy.typevars": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/typevars.py",
+        "sha256": "f2ac399007c268a9b986493965ed3c1c7f72333b134993a305e9e3c9d4f0e4e0"
+      },
+      "mypy.typeops": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/typeops.py",
+        "sha256": "1154740e1ad2e9398ff016bd5f419e004af66e8f2f4bd70515fe02611d58057d"
+      },
+      "mypy.argmap": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/argmap.py",
+        "sha256": "67319d0226de7b4ba3fd75497059b299ee41ce3ff80b1b5d204148e7dc2e41cb"
+      },
+      "mypy.types_utils": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/types_utils.py",
+        "sha256": "e2d89b517e58b0b2d55977d65f584af439f694b472d2f1b9416a930360b8871a"
+      },
+      "mypy.server": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/server/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "mypy.server.trigger": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/server/trigger.py",
+        "sha256": "aafa38b422f2ae1238f283d37c33bf9d639565f8cc7188e831d1a05aca1c10a8"
+      },
+      "mypy.typestate": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/typestate.py",
+        "sha256": "3f51a62e709d9e1b4edb5411d406d7e77b44f5afab2141120a2ad0df25f0eeaa"
+      },
+      "mypy.constraints": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/constraints.py",
+        "sha256": "9471b268df3151554e2ef41b958e2fad81b7c3d684177b57ce5728c5c8418862"
+      },
+      "mypy.subtypes": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/subtypes.py",
+        "sha256": "12d7a68c4387fd7ca205468a21a5c3bae50fe35c2ffecfe280572a82360e601d"
+      },
+      "mypy.applytype": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/applytype.py",
+        "sha256": "5e2680b5d420b743984a7234e7f02b3656c7edd0c1243951229c9f1c7f801781"
+      },
+      "mypy.join": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/join.py",
+        "sha256": "c2b78d9f4118a6771a2d517dc2e3454e37b07dfdfef2c6d7e1298c3c7da0a875"
+      },
+      "mypy.message_registry": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/message_registry.py",
+        "sha256": "921d47c1d7c792419b65f41c2e88aa16e787c0681ec22c09cb63302b5ec4a2d2"
+      },
+      "mypy.operators": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/operators.py",
+        "sha256": "04769faf610d6583e6532b4480a398312d46c0f28579b581b39a6793ca72664f"
+      },
+      "mypy.error_formatter": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/error_formatter.py",
+        "sha256": "21c65b66bebb81fef3474f03c43d8ae2b2d5fc46f7eddb7aa32ecb412ab96a2e"
+      },
+      "mypy.scope": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/scope.py",
+        "sha256": "7248897bbccf951c772069b0eea81aed53ab0aaf1fed2886bc9d164da03cf2f1"
+      },
+      "mypy.version": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/version.py",
+        "sha256": "be109590ea4fe3d43086faad203a7023db3261b9b17bbd97d8bdfb90f79819aa"
+      },
+      "mypy.errors": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/errors.py",
+        "sha256": "bc880524874d245dbfc7b852140c165f0df1bcb58d7cba581bb4a898720cb2d1"
+      },
+      "mypy.lookup": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/lookup.py",
+        "sha256": "b2993ee1eea12b0260a1d9bd0ebf5033bfd7aad5f615e716009805839ea6750d"
+      },
+      "mypy.messages": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/messages.py",
+        "sha256": "9ffc0378b0b93a2a11b8c9952d2bc6ba632afbfcfcd54c3e6216e6e74a6caa1a"
+      },
+      "mypy.tvar_scope": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/tvar_scope.py",
+        "sha256": "3ef93464d56e824baf0ba069b26dee2588e81bec8508673096404088a3e49103"
+      },
+      "mypy.plugin": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/plugin.py",
+        "sha256": "8196dc4fe3744aff6be93ba2c85b6d17050954fea7224389d95b97cd6793ca66"
+      },
+      "mypy.checker_shared": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/checker_shared.py",
+        "sha256": "7325cb7eb3495fe4d2f680bce0d2c19aedd9dcdd79b9a61cb78238db71f5c442"
+      },
+      "mypy.checkmember": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/checkmember.py",
+        "sha256": "920e17478671c96635b6f323fddcb65e9eb2fe6e9e132198c888d1730a8d2d71"
+      },
+      "mypy.parse": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/parse.py",
+        "sha256": "8e3ed1a985f01b3502794eacf729ccb52ae4eaaecf49609b06182dfd423a6bc5"
+      },
+      "mypy.checkstrformat": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/checkstrformat.py",
+        "sha256": "94f962ec4dc38d5ee95e497540593f19cb6a07883fee647e8a377d5981a41dce"
+      },
+      "mypy.graph_utils": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/graph_utils.py",
+        "sha256": "5b871354971e587cc66406cebbe71ea8c7c11bdb2ce8a19ce616aa717d021c44"
+      },
+      "mypy.meet": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/meet.py",
+        "sha256": "cff49475830ff9be3aa3d9b136b6564023f9a9b78c161e2c458d935cec223ba1"
+      },
+      "mypy.solve": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/solve.py",
+        "sha256": "2392c8a658e1d541c3978097a02d23f8377a85cd38aac8dbcf6126c70479b624"
+      },
+      "mypy.infer": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/infer.py",
+        "sha256": "27c6dc0a36055fb559e148dacdb602f529804762c0f1e733b0bbe1d40cb5e18c"
+      },
+      "mypy.literals": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/literals.py",
+        "sha256": "9da5789f9260ee899a490b5b8ffb410b1a2d4acddd6c366bf0656a0417b40e7d"
+      },
+      "mypy.semanal_shared": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_shared.py",
+        "sha256": "8c23fa319715484b3f97582dcdeb7a0438662cc62750910951466d74da96ebb9"
+      },
+      "mypy.semanal_enum": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_enum.py",
+        "sha256": "35f1de5bbae51eed2acee5ce3961640ab213087b0d70c2716436f9f213686c2c"
+      },
+      "mypy.patterns": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/patterns.py",
+        "sha256": "7a94bf47d16fe669d2006b1ce84b54c6d9a8df8fc30f5949e417af4dd327f009"
+      },
+      "mypy.traverser": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/traverser.py",
+        "sha256": "8184e36781b1a183c70f73fe38f676689e05c4af8ea513b8338b9222536e7138"
+      },
+      "mypy.typeanal": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/typeanal.py",
+        "sha256": "212635613688d7be9a347f129df6b7dd4546f5be8001162317a056985f9a38e9"
+      },
+      "mypy.checkexpr": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/checkexpr.py",
+        "sha256": "b56960811d2fd7c189c19f14971d4c49b3a386fa9c51c8094fef49295a32e840"
+      },
+      "mypy.binder": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/binder.py",
+        "sha256": "433334fbe7f9215eba9c447c14a4998991ec2cac975bbb73cd7ba18ee02f818e"
+      },
+      "mypy.checkpattern": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/checkpattern.py",
+        "sha256": "5557117cf12cebfaa9711739682809d9e10f951ce0747e456ebc222a95df4d07"
+      },
+      "mypy.mro": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/mro.py",
+        "sha256": "323ffa29ee96facda8add7a82d64be2c0c9adfe2d4353bfea7688715ccb11750"
+      },
+      "mypy.plugins": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/plugins/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "mypy.fixup": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/fixup.py",
+        "sha256": "1e4a68dd858ed43254e0c5be0a775abf1e9d54dfa1dc1abc7b507f2327a785e2"
+      },
+      "mypy.plugins.common": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/plugins/common.py",
+        "sha256": "2d69e234d894eb19af741b249e1fc5b90d214b0f51573b54508411707355c88e"
+      },
+      "mypy.plugins.dataclasses": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/plugins/dataclasses.py",
+        "sha256": "a1ffc7b93715da9adae583d2fa5673feb8688b5ae7717de845421754c0924502"
+      },
+      "mypy.constant_fold": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/constant_fold.py",
+        "sha256": "b4092f97db2f2c238a3116509e750a74c5215396c40599ad04af3d76dacf2a6a"
+      },
+      "mypy.reachability": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/reachability.py",
+        "sha256": "e1919ed7247d40de618f9eb4db3f9c62f2ab62b9b9132e416f70040bcc999a92"
+      },
+      "mypy.sharedparse": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/sharedparse.py",
+        "sha256": "7c36962723b7ed3e6fe953d1f2efc7c3ed6c146a1f2b5794c7d475ecca03b285"
+      },
+      "mypy.fastparse": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/fastparse.py",
+        "sha256": "9f2abe037df29388e0542bd61a8561d658e5d8a850cd1ac09509bef4c2637b53"
+      },
+      "mypy.exprtotype": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/exprtotype.py",
+        "sha256": "e4891539f5e3d09997ffa1ce63c9b01b9d2ed30668da250dcc18e17c1ecb7fe1"
+      },
+      "mypy.semanal_namedtuple": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_namedtuple.py",
+        "sha256": "68edca758991eb01bb1d7a526155fbfc142b9b1c1ff989b8e5aebf60ae1efa1d"
+      },
+      "mypy.semanal_newtype": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_newtype.py",
+        "sha256": "fa429dcdb62f4ee52946a28c37d1a915206a90a199a8520329fe7ba64a2c714b"
+      },
+      "mypy.semanal_typeddict": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_typeddict.py",
+        "sha256": "75b8a420a38df184369b0aaf25f5facee2d117dbd7539467246503835e95ea33"
+      },
+      "mypy.semanal": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal.py",
+        "sha256": "4cbc1817aca03218c4b7b91fb0992519f253270edbb8c658271f08fbc159bf10"
+      },
+      "mypy.treetransform": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/treetransform.py",
+        "sha256": "9acfdfad4bf9460ecdf569b8be9486a84b922c10faa408153fd38b7af5d06446"
+      },
+      "mypy.checker": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/checker.py",
+        "sha256": "f97dccf13a6d05e49f8722ce6bbe28ee495d4c6ef784b795ab9d6bc1fc37b30d"
+      },
+      "mypy.semanal_classprop": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_classprop.py",
+        "sha256": "f350a5475280dbb4c3108974e2f3777292cf4d5304269845886a789fcee44636"
+      },
+      "mypy.semanal_infer": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_infer.py",
+        "sha256": "d398bf1f6d23c15704097b455d7a1601598102a5cde427b673999d8c29f2d350"
+      },
+      "mypy.mixedtraverser": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/mixedtraverser.py",
+        "sha256": "d73f8c3cca785fe66016a50a2bda7260049dea44d2f1fec05aa55ba8bb06d815"
+      },
+      "mypy.semanal_typeargs": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_typeargs.py",
+        "sha256": "fc0139415d098a65144393aac4feb2d7eb033bd12d16bb0e151580444a73b36f"
+      },
+      "mypy.server.aststrip": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/server/aststrip.py",
+        "sha256": "82f1f1b6e371f007866ccb583f46d484f6a20f83b31be305d43c0fcb1e215271"
+      },
+      "mypy.semanal_main": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_main.py",
+        "sha256": "4763561610e7ce4d2f5c4be19b3927181a75c5f165619447432bf3339bce58a1"
+      },
+      "mypy.indirection": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/indirection.py",
+        "sha256": "8c79ee39ebabbcd9b7da22519006c32bec3e3869a9d3b70d223ed361961b3d4b"
+      },
+      "mypy.partially_defined": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/partially_defined.py",
+        "sha256": "332f1638a28dc71068feb8872cb9e9a32a75ccfa2cbeddcf6a9e628287ae6081"
+      },
+      "mypy.semanal_pass1": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/semanal_pass1.py",
+        "sha256": "c7f3eab85cf8ead3a548ec7fd1ba9a978ea4cc41d828fd2940729ab62c3a7952"
+      },
+      "mypy.config_parser": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/config_parser.py",
+        "sha256": "fd0326276aceeaaccc5269a75e31c2c478bc1f5d605a9ec0fa7e038daf91bafc"
+      },
+      "mypy.freetree": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/freetree.py",
+        "sha256": "cb3e3f654abc25af3dd7bea76c310088193e12dda73fbe3f297c8271a5b88a70"
+      },
+      "mypy.fscache": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/fscache.py",
+        "sha256": "5ba0b03e85d6b6ba24cfc2a4b6812503006fdc06dacdc0847f8788ba5fb87986"
+      },
+      "mypy.metastore": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/metastore.py",
+        "sha256": "6551c68e22f2f1e0da3690509ae6d40b9d20e38be6bbeec6da690ac0ef335adb"
+      },
+      "mypy.pyinfo": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/pyinfo.py",
+        "sha256": "511b4c42ae05c4f92b3d60768ddf304060de81916822f3bc8ccfc05936b23a26"
+      },
+      "mypy.stubinfo": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/stubinfo.py",
+        "sha256": "0141b8ebb097539ee628db5f2368292b870d91d1b73a48a1c2ef80ee832442fb"
+      },
+      "mypy.modulefinder": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/modulefinder.py",
+        "sha256": "56aab359ef0deaa96f337aba9c8cf38cf81417f4386feff91e0ef4f311fadb82"
+      },
+      "mypy.plugins.default": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/plugins/default.py",
+        "sha256": "00939319056d29ad9151cd37c07758c28320b8d7294b18fd16bb09fe1f4b23d6"
+      },
+      "mypy.renaming": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/renaming.py",
+        "sha256": "f89bb734aa549c9caf53c152cd947e2a08a9500229461acb888544db7f79355a"
+      },
+      "mypy.stats": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/stats.py",
+        "sha256": "00498db9d73c56a80102de01a7aa78847e04e891eddfc200c05a9e4fd6265546"
+      },
+      "mypy.build": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/build.py",
+        "sha256": "e1ad8bef735c2d430e80da5763dd9170c2879832a2c93bed43fa43f39b4921d3"
+      },
+      "mypy.find_sources": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/find_sources.py",
+        "sha256": "3cb6aa306daa6c313f0ba5cf0c9338deed499581938740cd03957f42bb5b7e95"
+      },
+      "mypy.moduleinspect": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/moduleinspect.py",
+        "sha256": "1c2108ef25bad4e90c345a94aa3b91074f477130e96a5726b550588e559fc72a"
+      },
+      "mypy.stubdoc": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/stubdoc.py",
+        "sha256": "23bd4907bc5e666ed312a8f7f080a49a39147339d2ebd214c58cbf19fae79611"
+      },
+      "mypy.stubutil": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/stubutil.py",
+        "sha256": "1ebe0fda4b7bdb33b94ed3c01b4bdfb2b487b536dcb030493cb94a11668f591e"
+      },
+      "mypy.stubgenc": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/stubgenc.py",
+        "sha256": "4ce79c6a850027ebb942f657103aa4c05c2f3c8fbb7e80cadcd7d5f5f02c978b"
+      },
+      "mypy.stubgen": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/mypy/stubgen.py",
+        "sha256": "2a5664be4c6226da78872ed44a1ab23a03d3489969d87b40748dd86413d1ba13"
+      },
+      "libcst._metadata_dependent": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_metadata_dependent.py",
+        "sha256": "46fc5d4adb776366193f6914aa5cfd6e808d298facbbd3d47bf5e850d3cfddcc"
+      },
+      "libcst._types": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_types.py",
+        "sha256": "9bb673539bd19f8742b2eb869f75c2d7dbea5657f19b2ee258d70a56ea48e9d2"
+      },
+      "libcst._flatten_sentinel": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_flatten_sentinel.py",
+        "sha256": "000eac4ae0ebee8267ff98b92427fc9e53b7cfb9f74a3e104b26cd3cefe34308"
+      },
+      "libcst._maybe_sentinel": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_maybe_sentinel.py",
+        "sha256": "6038ab1a18507ef00352b006920d12433c539a91973cdbb3aeb2eb57166430d0"
+      },
+      "libcst._removal_sentinel": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_removal_sentinel.py",
+        "sha256": "164f41f1b4ae34f2e9e1a347bde7d96d08b66e0ee085613e178ee18bba5ad88a"
+      },
+      "libcst._typed_visitor_base": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_typed_visitor_base.py",
+        "sha256": "c2314a740965ad56d86943deaf85b52c9d29e129834b95f5b75c7975315d6963"
+      },
+      "libcst._typed_visitor": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_typed_visitor.py",
+        "sha256": "d19588bb255381e106f45074b05005673942c310f59c561f4f438dcb3305ddb3"
+      },
+      "libcst._visitors": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_visitors.py",
+        "sha256": "7096f3d3b0c9a6bfc628a48bc4debd264994cace26b73afbafd879905acd1fbf"
+      },
+      "libcst._batched_visitor": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_batched_visitor.py",
+        "sha256": "a1339f382fc31b9043496cbcf8fd907cdbf4eaf61d40627442a04f5c858e74f1"
+      },
+      "libcst._tabs": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_tabs.py",
+        "sha256": "f867b9eed1768f8b1e2d53b9e4dd7d9123a65799204c843183b0c7f8bc4de797"
+      },
+      "libcst._exceptions": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_exceptions.py",
+        "sha256": "c4aa9d2628b07c04fea3f97979f7bd6fd958e1610068802f1ab3fa2050471b6e"
+      },
+      "libcst._nodes": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_nodes/__init__.py",
+        "sha256": "8ca40394148f73e0ec88b8356598e7b2bc555ac2287790ea563c5811ef514094"
+      },
+      "libcst._add_slots": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_add_slots.py",
+        "sha256": "998938ec1641a1b8b01f2c9990511623c9be86838423f0f1a21a5c7981f62f14"
+      },
+      "libcst._nodes.internal": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_nodes/internal.py",
+        "sha256": "02c5969a0843e108920ee29e8e98ad93260ce55d2d484c19d1633f99b9876575"
+      },
+      "libcst._type_enforce": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_type_enforce.py",
+        "sha256": "66ca7b863df7236bbb2dd2cf233236085827ecd5e57a94f30726b15a8cf3f3fe"
+      },
+      "libcst._nodes.base": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_nodes/base.py",
+        "sha256": "059bd6137ad3b909833afaa470034879b2f440d1ae59c269011d0f089da9c570"
+      },
+      "libcst._nodes.whitespace": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_nodes/whitespace.py",
+        "sha256": "303aac732df68b0c8dcd8c5bf946bdf3e0f2d5177583be74ffcb299c3e4015b3"
+      },
+      "libcst._nodes.op": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_nodes/op.py",
+        "sha256": "bb37092db674cf0d6a9efb7d117dc96fc19a0ce01582c6eee450de35bad05029"
+      },
+      "libcst._nodes.expression": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_nodes/expression.py",
+        "sha256": "52ad4be58e34683d06ab783e594c961f9be3d737f3f03ba980407b8ae3f15082"
+      },
+      "libcst._nodes.statement": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_nodes/statement.py",
+        "sha256": "508b4e8e663d0fa7c9e2c2b2b3a39cc679eb93420ae27c0c3f7cda3d70556328"
+      },
+      "libcst._nodes.module": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_nodes/module.py",
+        "sha256": "a93ef9b8546c402d23cedbe532da4330ec8b6e9047d7d8621fbe080c755cbe8c"
+      },
+      "libcst._parser": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/__init__.py",
+        "sha256": "0fd102b1aa74f2b714b47c9a475d759d38c0ae52a45234303fcbac5f05c00154"
+      },
+      "libcst._parser.parso": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/parso/__init__.py",
+        "sha256": "0fd102b1aa74f2b714b47c9a475d759d38c0ae52a45234303fcbac5f05c00154"
+      },
+      "libcst._parser.parso.python": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/parso/python/__init__.py",
+        "sha256": "0fd102b1aa74f2b714b47c9a475d759d38c0ae52a45234303fcbac5f05c00154"
+      },
+      "libcst._parser.parso.python.py_token": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/parso/python/py_token.py",
+        "sha256": "63203f68c8e7f32dd8813d928ac2bb847a9f2d63c0513d16dc902f310f7af7e5"
+      },
+      "libcst._parser.parso.python.token": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/parso/python/token.py",
+        "sha256": "a60fdf55ccee54bdd21f66b0317f07364b9fe5763c70783da00ab3a58f5cef43"
+      },
+      "libcst._parser.parso.utils": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/parso/utils.py",
+        "sha256": "9a1c2c58b1f560cd521ad4d5f84b188e8755e6036115ca5613a3ad2961d75ccb"
+      },
+      "libcst._parser.types": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/types/__init__.py",
+        "sha256": "0fd102b1aa74f2b714b47c9a475d759d38c0ae52a45234303fcbac5f05c00154"
+      },
+      "libcst._parser.types.py_config": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/types/py_config.py",
+        "sha256": "9cb8071246647c7bf8c0fbd114b86f1ca1177ca3ccce94119fe9cb75c38c7082"
+      },
+      "libcst._parser.types.config": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/types/config.py",
+        "sha256": "8df5d67ac690d48b58709609c9a7cb24376d732fbf4b34560978617cda84a87f"
+      },
+      "libcst._parser.types.py_whitespace_state": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/types/py_whitespace_state.py",
+        "sha256": "ff232e11ffa3a39fd395b5bbad501e442ece5de4a68204ae42f90f0d7a027990"
+      },
+      "libcst._parser.types.whitespace_state": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/types/whitespace_state.py",
+        "sha256": "d003f9da318338f37c0219798e23acdaf437735304d1a92aaa2a8bfafb8ed760"
+      },
+      "libcst._parser.types.py_token": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/types/py_token.py",
+        "sha256": "84bc85e5cc990e327b1c773e8d7078dbb7cc46821d421f507af6a6dc56ab7ef7"
+      },
+      "libcst._parser.types.token": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/types/token.py",
+        "sha256": "54c94ccd04559ea83df6c50143639e928e1f73021e97a127de0f6d619a56bf6e"
+      },
+      "libcst._parser.parso.python.tokenize": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/parso/python/tokenize.py",
+        "sha256": "fce8d500a2496ae359a44282c9db83a5f64da2763dd19055e598dfd3f2c206da"
+      },
+      "libcst._parser.wrapped_tokenize": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/wrapped_tokenize.py",
+        "sha256": "8062dec6b808ff4d177269c2f3546a680ba18cfa74c96f56a683a7ed5ecdafc8"
+      },
+      "libcst._parser.detect_config": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/detect_config.py",
+        "sha256": "a6f7737bdf56ed0fe77d692a68d435b0c8605a0481a183673878ded1186aadaf"
+      },
+      "libcst._parser.entrypoints": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_parser/entrypoints.py",
+        "sha256": "7344fa47a4bd7091cf090d8e20c9682f69242d14092bb02705f6307c1dd4f30e"
+      },
+      "libcst._version": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_version.py",
+        "sha256": "f0d2a8e895f4f804a193c296afb7c84ed0294f6917e9ea348ecf83e2dc1e0fb6"
+      },
+      "libcst.helpers.common": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/helpers/common.py",
+        "sha256": "c4ff518968b84d3f2cc6fa21cd43f634ee5414bb28ca995185e2be38d6493d8d"
+      },
+      "libcst.helpers._template": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/helpers/_template.py",
+        "sha256": "5e8288aa4c66bf1632c4f1d333045c2be3847ea3ef43108ca888d66e770199ae"
+      },
+      "libcst.helpers.expression": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/helpers/expression.py",
+        "sha256": "a4c588fd096120a4c8027004153dc3125059d0cce6c6ed91d188c2d4559d8f56"
+      },
+      "libcst.helpers.module": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/helpers/module.py",
+        "sha256": "40d407e3ebf38fa5c34980ef6ac06103fc39e3fa6b45c5b4665890a707d58eaf"
+      },
+      "libcst._nodes.deep_equals": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_nodes/deep_equals.py",
+        "sha256": "0cc894803a9a9b984dca5c3db2819ab7b485fb02dd562a70935fe3ae0b9c5b61"
+      },
+      "libcst.helpers.node_fields": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/helpers/node_fields.py",
+        "sha256": "d1f5ddfde1b768e54b71a7dc44a5caa22272031ba90ae645b171a7d9084bb036"
+      },
+      "libcst.helpers": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/helpers/__init__.py",
+        "sha256": "907a44a4dab62333697d9679783371aac33dec20aada78c34d8968c392b05547"
+      },
+      "libcst._position": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/_position.py",
+        "sha256": "3349d3bc882c1e7a959c751ea35f32f6e59f84a1673ef4167d2917eecf5773a2"
+      },
+      "libcst.metadata.base_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/base_provider.py",
+        "sha256": "8c96741a3304d792f42b499b8171a2e3cd81f4c5ed63122835a7b148cb0e9541"
+      },
+      "libcst.metadata.accessor_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/accessor_provider.py",
+        "sha256": "d26e6225ce03bf38eb213bbce0ad99b7e8f254ffdb2e5dca87390a2a58fa4504"
+      },
+      "libcst.metadata.expression_context_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/expression_context_provider.py",
+        "sha256": "d9a5253911a047ee1aab733f8f51c2eebb5bda73897d96ebff835806d5c21728"
+      },
+      "libcst.metadata.file_path_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/file_path_provider.py",
+        "sha256": "003d5b5e31b3cd6a5f64c254b75fe43936112d63efa209038b48bb7ed5ffcaeb"
+      },
+      "libcst.metadata.wrapper": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/wrapper.py",
+        "sha256": "d2f53565660ce71ac9f78c65a2c46055e49062dadf9beb4f251acf5f3549d1be"
+      },
+      "libcst.metadata.full_repo_manager": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/full_repo_manager.py",
+        "sha256": "543cd1436156efca8ba57a438988113930527ffce506e301953fce08be80da7a"
+      },
+      "libcst.metadata.scope_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/scope_provider.py",
+        "sha256": "584576c59019c498c80d903639b577d96192ccbdeed2958d21721f5d89783394"
+      },
+      "libcst.metadata.name_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/name_provider.py",
+        "sha256": "688149498e29816c8dd45fcc27f122f0a95645da8d0c553c56275d9388aa4ffe"
+      },
+      "libcst.metadata.parent_node_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/parent_node_provider.py",
+        "sha256": "11551771f0c9b34857054da3514b3ccf090f69f4eb07d350121b9f7e9a20e6c4"
+      },
+      "libcst.metadata.position_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/position_provider.py",
+        "sha256": "d2cac99439e237bdca7b4c026a8b5068a8fce34e44ec0b431ae2301b10162866"
+      },
+      "libcst.metadata.reentrant_codegen": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/reentrant_codegen.py",
+        "sha256": "38cba584afa7e10778645320cd58027cca460895324b4943b78b3183caf9c12c"
+      },
+      "libcst.metadata.span_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/span_provider.py",
+        "sha256": "196c85607a65251884f0bc3cbc222df3fc2809a547f22a05855fd82bec8ceef4"
+      },
+      "libcst.metadata.type_inference_provider": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/type_inference_provider.py",
+        "sha256": "5a78ddf6663bff48c4540b644f75afb2b2e582728836a41498959d54af3bd1b6"
+      },
+      "libcst.metadata": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/metadata/__init__.py",
+        "sha256": "c0e5df024b91a58b411f60260d953422b7fde21d23f438ed4b2b7d490767e1bd"
+      },
+      "libcst": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/libcst/__init__.py",
+        "sha256": "e207a29546d61442a9ab52955736b6e73cbcebc5f30b1ad68cc652b7e1976512"
+      },
+      "annotation_overlays": {
+        "path": "houdini/annotation_overlays.py",
+        "sha256": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1"
+      },
+      "stubgenlib": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/stubgenlib/__init__.py",
+        "sha256": "3fdefa7c1d1e683ea29d6675f4271780a5a5a8e429a7f6a795d858c6aa49aabc"
+      },
+      "stubgenlib.siggen.advanced": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/stubgenlib/siggen/advanced.py",
+        "sha256": "2c0f7ea8fd639a7d0c67ad2991bf7b74ff149f5cf7de81c714083c2f3f5dff7c"
+      },
+      "stubgenlib.siggen.boost": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/stubgenlib/siggen/boost.py",
+        "sha256": "e95cad369b46942410aa236ddada6ed4de5814d990ccc94770e217b585b0ae46"
+      },
+      "stubgenlib.siggen.default": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/stubgenlib/siggen/default.py",
+        "sha256": "a4c5d8d18ff0644120fac5dd657fb47f43257d7c3494bd82e9d56b0dc8853e82"
+      },
+      "stubgenlib.siggen.docstring": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/stubgenlib/siggen/docstring.py",
+        "sha256": "8986f0b135c4179cb64788d5664bab086873c989e80322b7d979310e9a56c645"
+      },
+      "stubgenlib.utils": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/stubgenlib/utils.py",
+        "sha256": "c44c7c36c29e24ed077518c1d43244b69adcc2202b9bdede71ad5f9c2c174826"
+      },
+      "stubgenlib.siggen.sigfixer": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/stubgenlib/siggen/sigfixer.py",
+        "sha256": "1a80e5a148bda157d2ef4060762d00b9ef1fd91b06a2f5948aab289e822eb9aa"
+      },
+      "stubgenlib.siggen": {
+        "path": "houdini/.venv/lib/python3.13/site-packages/stubgenlib/siggen/__init__.py",
+        "sha256": "57917d93599a42b867511c56c9a5be6ca9c61041c0eb744153453c55bb19a7f3"
+      },
+      "stubgen_houdini_libs": {
+        "path": "houdini/stubgen_houdini_libs.py",
+        "sha256": "6ab47e59005d89f2e6c96cbe4b463a1907eb0a533486b06e76ef9bdacffba146"
+      }
+    },
+    "partial_output_manifest": {},
+    "partial_package_manifest": {
+      "pdg-stubs/types/schedulers/tbdeadline.pyi": "de6494e208385618d11c45319e3c8f8764e47e6b652f72c41f9d093721104a13"
+    },
+    "path_restored": true,
+    "finders_restored": true,
+    "audit_disabled_at_exit": true,
+    "cwd_restored": true,
+    "cache_environment_restored": true
+  },
+  "actual_export_owner_parent": {
+    "complete": true,
+    "root": "external-evidence/tbdeadline-export-owner-7cad586dbdf84cc8b389c7f2b9aa639b/work",
+    "process_root": "external-evidence/tbdeadline-export-owner-7cad586dbdf84cc8b389c7f2b9aa639b",
+    "returncode": 0,
+    "timed_out": false,
+    "parent_interrupted": false,
+    "error": null,
+    "cleanup_errors": [],
+    "owned_process_group_remaining": false,
+    "seconds": 0.9099770379252732,
+    "source_status_unchanged": true,
+    "input_pins_unchanged": true,
+    "Hython_runs": 0,
+    "interpreter": "houdini/.venv/bin/python",
+    "mypy_cache_dir": "external-evidence/tbdeadline-export-owner-7cad586dbdf84cc8b389c7f2b9aa639b/work/cache/mypy",
+    "exercise_sha256": "d00e5ed7f050e675ebf5c64ad51c7e84cc8b1a4ac165261a7ac7e5fb894d7da6",
+    "plan_sha256": "67a31b6b0d92ec143675b4e0d8948f4e6a852991d40e2b7c3cd203c349e70be6",
+    "launcher_sha256": "f67e42a6f24184dd5a321feffe5da9734c8f817357bf0d07c8a5a02a10b62586",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "transformation": "Canonical overlay same-name import; existing export_imports helper applied to pinned shipped stub. One candidate transformation and two helper invocations including stable reapplication. Exact one-line bytes; all remaining bytes/AST unchanged. No successful singleton/full-context regeneration claim.",
+  "rejected_attempts": [
+    "One source frontend passed, packaging failed because explicit HFS missing.",
+    "Changed packaging-only attempt passed retained303-name catalog then rejected unrelated singleton-context import changes. Neither failed package promoted."
+  ],
+  "installed_profiles": {
+    "final": {
+      "passed": true,
+      "checks": [
+        {
+          "label": "distribution",
+          "command": [
+            "external-evidence/candidate/houdini/.venv/bin/python",
+            "-I",
+            "-c",
+            "import importlib.metadata as m, json, sys\nfrom pathlib import Path\nd=m.distribution('types-houdini')\nprint(json.dumps({'python':sys.version,'mypy':m.version('mypy'),'types-houdini':d.version,\n 'files':{str(f):str(Path(d.locate_file(f)).absolute()) for f in d.files or [] if '-stubs/' in str(f)}}))\n"
+          ],
+          "seconds": 0.16490619303658605,
+          "returncode": 0
+        },
+        {
+          "label": "installed-callers",
+          "command": [
+            "external-evidence/candidate/houdini/.venv/bin/python",
+            "-I",
+            "-m",
+            "mypy",
+            "--config-file",
+            "/tmp/houdini-installed-check-3u8iubxk/sdk-qt.ini",
+            "--strict",
+            "--follow-imports=silent",
+            "--no-incremental",
+            "--cache-dir",
+            "/tmp/houdini-installed-check-3u8iubxk/cache",
+            "--show-column-numbers",
+            "--show-error-codes",
+            "--no-pretty",
+            "--no-error-summary",
+            "--verbose",
+            "houdini/tests/integration/positive.py",
+            "houdini/tests/integration/negative.py",
+            "houdini/tests/integration/scheduler_exports_positive.py",
+            "houdini/tests/integration/scheduler_exports_negative.py",
+            "houdini/tests/integration/scheduler_class_exports_positive.py",
+            "houdini/tests/integration/scheduler_class_exports_negative.py",
+            "houdini/tests/integration/module_alias_exports_positive.py",
+            "houdini/tests/integration/module_alias_exports_negative.py",
+            "external-evidence/tbdeadline_export_positive.py"
+          ],
+          "seconds": 28.141862003947608,
+          "returncode": 1
+        },
+        {
+          "label": "generator-versions",
+          "command": [
+            "houdini/.venv/bin/python",
+            "-I",
+            "-c",
+            "import sys,importlib.metadata as m,json;print(json.dumps({'python':sys.version,'mypy':m.version('mypy'),'libcst':m.version('libcst')}))"
+          ],
+          "seconds": 0.10101509699597955,
+          "returncode": 0
+        },
+        {
+          "label": "module-export-candidate",
+          "command": [
+            "houdini/.venv/bin/python",
+            "-I",
+            "-c",
+            "import sys;sys.path.insert(0,sys.argv[1]);import stubgen_houdini_libs as g;g.run_stubgen(['--no-import','-o',sys.argv[2],sys.argv[3]])",
+            "houdini",
+            "/tmp/houdini-installed-check-3u8iubxk/candidate",
+            "houdini/tests/integration/module_reexports.py"
+          ],
+          "seconds": 5.770183864980936,
+          "returncode": 0
+        }
+      ],
+      "limitation": "Static caller and export checks only. No new native evidence or whole-API validation.",
+      "dependency_profile": {
+        "label": "installed own stubs plus SDK dependency types",
+        "sdk_types_root": "HFS/python/lib/python3.13/site-packages-forced",
+        "config": "[mypy]\n# Intentionally independent of the upstream generator's follow_imports=skip config.\n\nmypy_path = HFS/python/lib/python3.13/site-packages-forced\n\n[mypy-PySide6,PySide6.*]\nignore_errors = True\n",
+        "config_sha256": "1d3b390a27b964ea1bb76407a79189a9d9df4a899857a14ee96ded1a5008b81a",
+        "py_typed_sha256": "154d2b3a1255946ec4511a7952fdb07cfbe01a6ee9c7c6eae5dfabd460c833c1",
+        "suppressed_dependency_modules": [
+          "PySide6",
+          "PySide6.*"
+        ],
+        "limitation": "Does not prove candidate PySide6 installation, dependency stub cleanliness or native/UI behavior."
+      },
+      "versions": {
+        "python": "3.13.15 (main, Sep  1 2026, 14:18:08) [Clang 22.1.3 ]",
+        "mypy": "1.16.1",
+        "types-houdini": "22.0.508.2"
+      },
+      "wheel_sha256": "f3d610a8da3df86079f2e220bac74529239e75636fd68958bfee142d78a0bb56",
+      "wheel_matches_installed_stub_files": 2165,
+      "fixture_sha256": {
+        "check_installed.py": "9183bda254a465b18b5a26f44881d71ac1ea885414593c10ad9ad0cb434d060f",
+        "positive.py": "da567f22e246d7f419063639590ebfc1792c99a8a37ecccea897f05ed866b4d2",
+        "negative.py": "3b99863dbb0785bf6e829bb955dfadfea1820b565e12bee9b5401ef3f1da56ce",
+        "mypy.ini": "96f4588a1bd3b8f50e2a71713b6348703c223b1535de13ab0fad2d8b36f772bc",
+        "expected-diagnostics.json": "8d19a0e4db3c15d1e06148bd7fc029b54fe7580e9c03feed1d231135e4849ac8",
+        "module_reexports.py": "60aeb276dec428dcb3e1403bd3ce64b0c1d99beb9a9b0326db34281ee62bfaf1"
+      },
+      "additional_fixture_sha256": {
+        "scheduler_exports_positive.py": "f0491405849f1e2e744e204ff5a5e5f1895218ad528e898b7c9cd473203920b7",
+        "scheduler_exports_negative.py": "9d0c388bdb1bdfb48a2b733378d1335a0d370c3ac67ebe51b22312358f865731",
+        "scheduler_class_exports_positive.py": "ea12dda0c11175ffb4552485c29167e316a74ef624dce89a15725f77cf51f630",
+        "scheduler_class_exports_negative.py": "75fd96699fc4c41275b605662983a7c38511e536f24ede7a185000c1a168d0d3",
+        "module_alias_exports_positive.py": "0d8a2d12a04c994b64327747773776b51fce5759b5284b225a426579be59af81",
+        "module_alias_exports_negative.py": "f96a99bb9aac6cdb4b12835119128d4b2558e673daec9614150578a7d78dd98c",
+        "tbdeadline_export_positive.py": "983dfde4b1a745ddb2f93ee6e5ecc6e35061951137c9b95ab683d53c7513fb99",
+        "tbdeadline-export-final-expected-diagnostics-20261207.json": "e4deccd9736bc1efc0a9b4d617f6b9dea9315df5942f2f4d7cbc4ea60b8e898a"
+      },
+      "notes": [],
+      "diagnostics": {
+        "positive.py": [],
+        "negative.py": [
+          [
+            8,
+            45,
+            "assignment"
+          ],
+          [
+            10,
+            5,
+            "union-attr"
+          ],
+          [
+            12,
+            29,
+            "assignment"
+          ],
+          [
+            13,
+            33,
+            "arg-type"
+          ],
+          [
+            14,
+            24,
+            "arg-type"
+          ],
+          [
+            14,
+            29,
+            "arg-type"
+          ],
+          [
+            18,
+            15,
+            "arg-type"
+          ],
+          [
+            19,
+            29,
+            "list-item"
+          ],
+          [
+            20,
+            31,
+            "arg-type"
+          ]
+        ],
+        "scheduler_exports_positive.py": [],
+        "scheduler_exports_negative.py": [
+          [
+            5,
+            19,
+            "arg-type"
+          ],
+          [
+            6,
+            18,
+            "arg-type"
+          ],
+          [
+            7,
+            21,
+            "arg-type"
+          ],
+          [
+            8,
+            26,
+            "arg-type"
+          ]
+        ],
+        "scheduler_class_exports_positive.py": [],
+        "scheduler_class_exports_negative.py": [
+          [
+            26,
+            10,
+            "assignment"
+          ],
+          [
+            27,
+            10,
+            "assignment"
+          ],
+          [
+            28,
+            10,
+            "assignment"
+          ],
+          [
+            29,
+            10,
+            "assignment"
+          ],
+          [
+            30,
+            10,
+            "assignment"
+          ],
+          [
+            31,
+            10,
+            "assignment"
+          ],
+          [
+            32,
+            10,
+            "assignment"
+          ],
+          [
+            33,
+            10,
+            "assignment"
+          ],
+          [
+            34,
+            10,
+            "assignment"
+          ],
+          [
+            35,
+            10,
+            "assignment"
+          ],
+          [
+            36,
+            11,
+            "assignment"
+          ],
+          [
+            37,
+            11,
+            "assignment"
+          ],
+          [
+            38,
+            11,
+            "assignment"
+          ],
+          [
+            39,
+            11,
+            "assignment"
+          ],
+          [
+            40,
+            11,
+            "assignment"
+          ],
+          [
+            41,
+            11,
+            "assignment"
+          ],
+          [
+            42,
+            11,
+            "assignment"
+          ]
+        ],
+        "module_alias_exports_positive.py": [],
+        "module_alias_exports_negative.py": [
+          [
+            6,
+            1,
+            "assert-type"
+          ],
+          [
+            7,
+            1,
+            "assert-type"
+          ],
+          [
+            8,
+            1,
+            "assert-type"
+          ],
+          [
+            9,
+            1,
+            "assert-type"
+          ],
+          [
+            10,
+            1,
+            "assert-type"
+          ],
+          [
+            11,
+            1,
+            "assert-type"
+          ],
+          [
+            12,
+            1,
+            "assert-type"
+          ],
+          [
+            13,
+            1,
+            "assert-type"
+          ],
+          [
+            14,
+            1,
+            "assert-type"
+          ],
+          [
+            15,
+            1,
+            "assert-type"
+          ],
+          [
+            16,
+            1,
+            "assert-type"
+          ],
+          [
+            17,
+            1,
+            "assert-type"
+          ],
+          [
+            18,
+            1,
+            "assert-type"
+          ],
+          [
+            19,
+            1,
+            "assert-type"
+          ],
+          [
+            20,
+            1,
+            "assert-type"
+          ],
+          [
+            21,
+            1,
+            "assert-type"
+          ],
+          [
+            22,
+            1,
+            "assert-type"
+          ],
+          [
+            23,
+            1,
+            "assert-type"
+          ],
+          [
+            24,
+            1,
+            "assert-type"
+          ],
+          [
+            25,
+            1,
+            "assert-type"
+          ],
+          [
+            26,
+            1,
+            "assert-type"
+          ],
+          [
+            27,
+            1,
+            "assert-type"
+          ],
+          [
+            28,
+            1,
+            "assert-type"
+          ],
+          [
+            29,
+            1,
+            "assert-type"
+          ],
+          [
+            30,
+            1,
+            "assert-type"
+          ],
+          [
+            31,
+            1,
+            "assert-type"
+          ],
+          [
+            33,
+            1,
+            "call-arg"
+          ],
+          [
+            34,
+            32,
+            "arg-type"
+          ],
+          [
+            35,
+            1,
+            "attr-defined"
+          ],
+          [
+            36,
+            1,
+            "attr-defined"
+          ]
+        ],
+        "tbdeadline_export_positive.py": []
+      },
+      "providers": {
+        "hou": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "pdg": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/__init__.pyi",
+        "_pdg": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdg-stubs/__init__.pyi",
+        "_pdgutils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdgutils-stubs/__init__.pyi",
+        "hwebserver": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hwebserver-stubs/__init__.pyi",
+        "haio": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/haio-stubs/__init__.pyi",
+        "hrecipes.rtypes": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "pdg.types.utils.sql": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/utils/sql.pyi",
+        "pdg.types.utils.usdfile": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/utils/usdfile.pyi",
+        "pdg.types.utils.genericfile": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/utils/genericfile.pyi",
+        "pdg.types.utils.attribute": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/utils/attribute.pyi",
+        "pdg.callback": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/callback.pyi",
+        "pdg.types.schedulers.pythonscheduler": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/schedulers/pythonscheduler.pyi",
+        "pdg.scheduler": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/scheduler.pyi",
+        "pdg.types.schedulers.prtractor": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/schedulers/prtractor.pyi",
+        "pdg.utils.mq": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/utils/mq.pyi",
+        "pdgutils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdgutils-stubs/__init__.pyi",
+        "pdg.types.houdini.hqueue": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/houdini/hqueue.pyi",
+        "pdg.job.callbackserver": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/callbackserver.pyi",
+        "pdg.job.eventdispatch": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/eventdispatch.pyi",
+        "pdgjob.pdgmq": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdgjob-stubs/pdgmq.pyi",
+        "pdg.types.schedulers.local": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/schedulers/local.pyi",
+        "pdg.types.schedulers.tbdeadline": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/schedulers/tbdeadline.pyi",
+        "pdg.types.schedulers.tbdeadline_utils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/schedulers/tbdeadline_utils.pyi",
+        "pdg.utils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/utils/__init__.pyi",
+        "pdg.hda.ropconfig": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/hda/ropconfig.pyi",
+        "pdg.parms": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/parms.pyi",
+        "pdg.hda.ropwrapper": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/hda/ropwrapper.pyi",
+        "pdg.job.mqrelay": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/mqrelay.pyi"
+      },
+      "provider_scope": {
+        "requested": "loaded",
+        "mandatory": [
+          "_pdg",
+          "_pdgutils",
+          "haio",
+          "hou",
+          "hrecipes.rtypes",
+          "hwebserver",
+          "pdg"
+        ],
+        "validated": [
+          "_pdg",
+          "_pdgutils",
+          "haio",
+          "hou",
+          "hrecipes.rtypes",
+          "hwebserver",
+          "pdg",
+          "pdg.callback",
+          "pdg.hda.ropconfig",
+          "pdg.hda.ropwrapper",
+          "pdg.job.callbackserver",
+          "pdg.job.eventdispatch",
+          "pdg.job.mqrelay",
+          "pdg.parms",
+          "pdg.scheduler",
+          "pdg.types.houdini.hqueue",
+          "pdg.types.schedulers.local",
+          "pdg.types.schedulers.prtractor",
+          "pdg.types.schedulers.pythonscheduler",
+          "pdg.types.schedulers.tbdeadline",
+          "pdg.types.schedulers.tbdeadline_utils",
+          "pdg.types.utils.attribute",
+          "pdg.types.utils.genericfile",
+          "pdg.types.utils.sql",
+          "pdg.types.utils.usdfile",
+          "pdg.utils",
+          "pdg.utils.mq",
+          "pdgjob.pdgmq",
+          "pdgutils"
+        ],
+        "known_but_not_loaded": [
+          "pdg.utils.simple_mq",
+          "pdg.hda.savehda",
+          "hutil.Qt",
+          "hutil.Qt.QtCore",
+          "hutil.Qt.QtWidgets"
+        ],
+        "limitation": "Focused caller cohort only; omitted providers retain prior evidence, not new validation."
+      },
+      "dependency_providers": {
+        "PySide6.QtCore": {
+          "path": "HFS/python/lib/python3.13/site-packages-forced/PySide6/QtCore.pyi",
+          "sha256": "69eb5a7173256453c10c8c43457041b13b54a105194ed92e0e1837de9ddfa0b3"
+        },
+        "PySide6.QtWidgets": {
+          "path": "HFS/python/lib/python3.13/site-packages-forced/PySide6/QtWidgets.pyi",
+          "sha256": "c3a7ee5d1c290d9a0c0d825c1427e4923b22f003ee261e31257944e08c08f435"
+        }
+      },
+      "generator_versions": {
+        "python": "3.13.15 (main, Sep  1 2026, 14:18:08) [Clang 22.1.3 ]",
+        "mypy": "1.16.1",
+        "libcst": "1.9.0"
+      },
+      "generator_candidate": {
+        "source_sha256": {
+          "stubgen_houdini_libs.py": "6ab47e59005d89f2e6c96cbe4b463a1907eb0a533486b06e76ef9bdacffba146",
+          "annotation_overlays.py": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1"
+        },
+        "aliases": [
+          [
+            "haio",
+            "haio"
+          ]
+        ]
+      }
+    },
+    "default": {
+      "passed": true,
+      "checks": [
+        {
+          "label": "distribution",
+          "command": [
+            "external-evidence/candidate/houdini/.venv/bin/python",
+            "-I",
+            "-c",
+            "import importlib.metadata as m, json, sys\nfrom pathlib import Path\nd=m.distribution('types-houdini')\nprint(json.dumps({'python':sys.version,'mypy':m.version('mypy'),'types-houdini':d.version,\n 'files':{str(f):str(Path(d.locate_file(f)).absolute()) for f in d.files or [] if '-stubs/' in str(f)}}))\n"
+          ],
+          "seconds": 0.169110918068327,
+          "returncode": 0
+        },
+        {
+          "label": "installed-callers",
+          "command": [
+            "external-evidence/candidate/houdini/.venv/bin/python",
+            "-I",
+            "-m",
+            "mypy",
+            "--config-file",
+            "houdini/tests/integration/mypy.ini",
+            "--strict",
+            "--follow-imports=silent",
+            "--no-incremental",
+            "--cache-dir",
+            "/tmp/houdini-installed-check-ayiouwl0/cache",
+            "--show-column-numbers",
+            "--show-error-codes",
+            "--no-pretty",
+            "--no-error-summary",
+            "--verbose",
+            "houdini/tests/integration/positive.py",
+            "houdini/tests/integration/negative.py",
+            "houdini/tests/integration/scheduler_exports_positive.py",
+            "houdini/tests/integration/scheduler_exports_negative.py",
+            "houdini/tests/integration/scheduler_class_exports_positive.py",
+            "houdini/tests/integration/scheduler_class_exports_negative.py",
+            "houdini/tests/integration/module_alias_exports_positive.py",
+            "houdini/tests/integration/module_alias_exports_negative.py",
+            "external-evidence/tbdeadline_export_positive.py"
+          ],
+          "seconds": 18.65649000997655,
+          "returncode": 1
+        },
+        {
+          "label": "generator-versions",
+          "command": [
+            "houdini/.venv/bin/python",
+            "-I",
+            "-c",
+            "import sys,importlib.metadata as m,json;print(json.dumps({'python':sys.version,'mypy':m.version('mypy'),'libcst':m.version('libcst')}))"
+          ],
+          "seconds": 0.08386766200419515,
+          "returncode": 0
+        },
+        {
+          "label": "module-export-candidate",
+          "command": [
+            "houdini/.venv/bin/python",
+            "-I",
+            "-c",
+            "import sys;sys.path.insert(0,sys.argv[1]);import stubgen_houdini_libs as g;g.run_stubgen(['--no-import','-o',sys.argv[2],sys.argv[3]])",
+            "houdini",
+            "/tmp/houdini-installed-check-ayiouwl0/candidate",
+            "houdini/tests/integration/module_reexports.py"
+          ],
+          "seconds": 5.5580926140537485,
+          "returncode": 0
+        }
+      ],
+      "limitation": "Static caller and export checks only. No new native evidence or whole-API validation.",
+      "versions": {
+        "python": "3.13.15 (main, Sep  1 2026, 14:18:08) [Clang 22.1.3 ]",
+        "mypy": "1.16.1",
+        "types-houdini": "22.0.508.2"
+      },
+      "wheel_sha256": "f3d610a8da3df86079f2e220bac74529239e75636fd68958bfee142d78a0bb56",
+      "wheel_matches_installed_stub_files": 2165,
+      "fixture_sha256": {
+        "check_installed.py": "9183bda254a465b18b5a26f44881d71ac1ea885414593c10ad9ad0cb434d060f",
+        "positive.py": "da567f22e246d7f419063639590ebfc1792c99a8a37ecccea897f05ed866b4d2",
+        "negative.py": "3b99863dbb0785bf6e829bb955dfadfea1820b565e12bee9b5401ef3f1da56ce",
+        "mypy.ini": "96f4588a1bd3b8f50e2a71713b6348703c223b1535de13ab0fad2d8b36f772bc",
+        "expected-diagnostics.json": "8d19a0e4db3c15d1e06148bd7fc029b54fe7580e9c03feed1d231135e4849ac8",
+        "module_reexports.py": "60aeb276dec428dcb3e1403bd3ce64b0c1d99beb9a9b0326db34281ee62bfaf1"
+      },
+      "additional_fixture_sha256": {
+        "scheduler_exports_positive.py": "f0491405849f1e2e744e204ff5a5e5f1895218ad528e898b7c9cd473203920b7",
+        "scheduler_exports_negative.py": "9d0c388bdb1bdfb48a2b733378d1335a0d370c3ac67ebe51b22312358f865731",
+        "scheduler_class_exports_positive.py": "ea12dda0c11175ffb4552485c29167e316a74ef624dce89a15725f77cf51f630",
+        "scheduler_class_exports_negative.py": "75fd96699fc4c41275b605662983a7c38511e536f24ede7a185000c1a168d0d3",
+        "module_alias_exports_positive.py": "0d8a2d12a04c994b64327747773776b51fce5759b5284b225a426579be59af81",
+        "module_alias_exports_negative.py": "f96a99bb9aac6cdb4b12835119128d4b2558e673daec9614150578a7d78dd98c",
+        "tbdeadline_export_positive.py": "983dfde4b1a745ddb2f93ee6e5ecc6e35061951137c9b95ab683d53c7513fb99",
+        "tbdeadline-export-final-expected-diagnostics-20261207.json": "e4deccd9736bc1efc0a9b4d617f6b9dea9315df5942f2f4d7cbc4ea60b8e898a"
+      },
+      "notes": [],
+      "diagnostics": {
+        "positive.py": [],
+        "negative.py": [
+          [
+            8,
+            45,
+            "assignment"
+          ],
+          [
+            10,
+            5,
+            "union-attr"
+          ],
+          [
+            12,
+            29,
+            "assignment"
+          ],
+          [
+            13,
+            33,
+            "arg-type"
+          ],
+          [
+            14,
+            24,
+            "arg-type"
+          ],
+          [
+            14,
+            29,
+            "arg-type"
+          ],
+          [
+            18,
+            15,
+            "arg-type"
+          ],
+          [
+            19,
+            29,
+            "list-item"
+          ],
+          [
+            20,
+            31,
+            "arg-type"
+          ]
+        ],
+        "scheduler_exports_positive.py": [],
+        "scheduler_exports_negative.py": [
+          [
+            5,
+            19,
+            "arg-type"
+          ],
+          [
+            6,
+            18,
+            "arg-type"
+          ],
+          [
+            7,
+            21,
+            "arg-type"
+          ],
+          [
+            8,
+            26,
+            "arg-type"
+          ]
+        ],
+        "scheduler_class_exports_positive.py": [],
+        "scheduler_class_exports_negative.py": [
+          [
+            26,
+            10,
+            "assignment"
+          ],
+          [
+            27,
+            10,
+            "assignment"
+          ],
+          [
+            28,
+            10,
+            "assignment"
+          ],
+          [
+            29,
+            10,
+            "assignment"
+          ],
+          [
+            30,
+            10,
+            "assignment"
+          ],
+          [
+            31,
+            10,
+            "assignment"
+          ],
+          [
+            32,
+            10,
+            "assignment"
+          ],
+          [
+            33,
+            10,
+            "assignment"
+          ],
+          [
+            34,
+            10,
+            "assignment"
+          ],
+          [
+            35,
+            10,
+            "assignment"
+          ],
+          [
+            36,
+            11,
+            "assignment"
+          ],
+          [
+            37,
+            11,
+            "assignment"
+          ],
+          [
+            38,
+            11,
+            "assignment"
+          ],
+          [
+            39,
+            11,
+            "assignment"
+          ],
+          [
+            40,
+            11,
+            "assignment"
+          ],
+          [
+            41,
+            11,
+            "assignment"
+          ],
+          [
+            42,
+            11,
+            "assignment"
+          ]
+        ],
+        "module_alias_exports_positive.py": [],
+        "module_alias_exports_negative.py": [
+          [
+            6,
+            1,
+            "assert-type"
+          ],
+          [
+            7,
+            1,
+            "assert-type"
+          ],
+          [
+            8,
+            1,
+            "assert-type"
+          ],
+          [
+            9,
+            1,
+            "assert-type"
+          ],
+          [
+            10,
+            1,
+            "assert-type"
+          ],
+          [
+            11,
+            1,
+            "assert-type"
+          ],
+          [
+            12,
+            1,
+            "assert-type"
+          ],
+          [
+            13,
+            1,
+            "assert-type"
+          ],
+          [
+            14,
+            1,
+            "assert-type"
+          ],
+          [
+            15,
+            1,
+            "assert-type"
+          ],
+          [
+            16,
+            1,
+            "assert-type"
+          ],
+          [
+            17,
+            1,
+            "assert-type"
+          ],
+          [
+            18,
+            1,
+            "assert-type"
+          ],
+          [
+            19,
+            1,
+            "assert-type"
+          ],
+          [
+            20,
+            1,
+            "assert-type"
+          ],
+          [
+            21,
+            1,
+            "assert-type"
+          ],
+          [
+            22,
+            1,
+            "assert-type"
+          ],
+          [
+            23,
+            1,
+            "assert-type"
+          ],
+          [
+            24,
+            1,
+            "assert-type"
+          ],
+          [
+            25,
+            1,
+            "assert-type"
+          ],
+          [
+            26,
+            1,
+            "assert-type"
+          ],
+          [
+            27,
+            1,
+            "assert-type"
+          ],
+          [
+            28,
+            1,
+            "assert-type"
+          ],
+          [
+            29,
+            1,
+            "assert-type"
+          ],
+          [
+            30,
+            1,
+            "assert-type"
+          ],
+          [
+            31,
+            1,
+            "assert-type"
+          ],
+          [
+            33,
+            1,
+            "call-arg"
+          ],
+          [
+            34,
+            32,
+            "arg-type"
+          ],
+          [
+            35,
+            1,
+            "attr-defined"
+          ],
+          [
+            36,
+            1,
+            "attr-defined"
+          ]
+        ],
+        "tbdeadline_export_positive.py": []
+      },
+      "providers": {
+        "hou": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "pdg": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/__init__.pyi",
+        "_pdg": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdg-stubs/__init__.pyi",
+        "_pdgutils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdgutils-stubs/__init__.pyi",
+        "hwebserver": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hwebserver-stubs/__init__.pyi",
+        "haio": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/haio-stubs/__init__.pyi",
+        "hrecipes.rtypes": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "pdg.types.utils.sql": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/utils/sql.pyi",
+        "pdg.types.utils.usdfile": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/utils/usdfile.pyi",
+        "pdg.types.utils.genericfile": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/utils/genericfile.pyi",
+        "pdg.types.utils.attribute": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/utils/attribute.pyi",
+        "pdg.callback": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/callback.pyi",
+        "pdg.types.schedulers.pythonscheduler": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/schedulers/pythonscheduler.pyi",
+        "pdg.scheduler": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/scheduler.pyi",
+        "pdg.types.schedulers.prtractor": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/schedulers/prtractor.pyi",
+        "pdg.utils.mq": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/utils/mq.pyi",
+        "pdgutils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdgutils-stubs/__init__.pyi",
+        "pdg.types.houdini.hqueue": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/houdini/hqueue.pyi",
+        "pdg.job.callbackserver": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/callbackserver.pyi",
+        "pdg.job.eventdispatch": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/eventdispatch.pyi",
+        "pdgjob.pdgmq": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdgjob-stubs/pdgmq.pyi",
+        "pdg.types.schedulers.local": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/schedulers/local.pyi",
+        "pdg.types.schedulers.tbdeadline": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/schedulers/tbdeadline.pyi",
+        "pdg.types.schedulers.tbdeadline_utils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/schedulers/tbdeadline_utils.pyi",
+        "pdg.utils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/utils/__init__.pyi",
+        "pdg.hda.ropconfig": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/hda/ropconfig.pyi",
+        "pdg.parms": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/parms.pyi",
+        "pdg.hda.ropwrapper": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/hda/ropwrapper.pyi",
+        "pdg.job.mqrelay": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/mqrelay.pyi"
+      },
+      "provider_scope": {
+        "requested": "loaded",
+        "mandatory": [
+          "_pdg",
+          "_pdgutils",
+          "haio",
+          "hou",
+          "hrecipes.rtypes",
+          "hwebserver",
+          "pdg"
+        ],
+        "validated": [
+          "_pdg",
+          "_pdgutils",
+          "haio",
+          "hou",
+          "hrecipes.rtypes",
+          "hwebserver",
+          "pdg",
+          "pdg.callback",
+          "pdg.hda.ropconfig",
+          "pdg.hda.ropwrapper",
+          "pdg.job.callbackserver",
+          "pdg.job.eventdispatch",
+          "pdg.job.mqrelay",
+          "pdg.parms",
+          "pdg.scheduler",
+          "pdg.types.houdini.hqueue",
+          "pdg.types.schedulers.local",
+          "pdg.types.schedulers.prtractor",
+          "pdg.types.schedulers.pythonscheduler",
+          "pdg.types.schedulers.tbdeadline",
+          "pdg.types.schedulers.tbdeadline_utils",
+          "pdg.types.utils.attribute",
+          "pdg.types.utils.genericfile",
+          "pdg.types.utils.sql",
+          "pdg.types.utils.usdfile",
+          "pdg.utils",
+          "pdg.utils.mq",
+          "pdgjob.pdgmq",
+          "pdgutils"
+        ],
+        "known_but_not_loaded": [
+          "pdg.utils.simple_mq"
+        ],
+        "limitation": "Focused caller cohort only; omitted providers retain prior evidence, not new validation."
+      },
+      "generator_versions": {
+        "python": "3.13.15 (main, Sep  1 2026, 14:18:08) [Clang 22.1.3 ]",
+        "mypy": "1.16.1",
+        "libcst": "1.9.0"
+      },
+      "generator_candidate": {
+        "source_sha256": {
+          "stubgen_houdini_libs.py": "6ab47e59005d89f2e6c96cbe4b463a1907eb0a533486b06e76ef9bdacffba146",
+          "annotation_overlays.py": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1"
+        },
+        "aliases": [
+          [
+            "haio",
+            "haio"
+          ]
+        ]
+      }
+    }
+  },
+  "wheel_checks": {
+    "passed": true,
+    "build_environment": {
+      "executable": "managed-build-environment/bin/python",
+      "prefix": "managed-build-environment",
+      "base_prefix": "managed-cpython/cpython-3.14.8-linux-x86_64-gnu",
+      "include_system_site_packages": false
+    },
+    "wheel": "external-evidence/tbdeadline-export-wheel-20261207/types_houdini-22.0.508.2-py3-none-any.whl",
+    "wheel_sha256": "f3d610a8da3df86079f2e220bac74529239e75636fd68958bfee142d78a0bb56",
+    "previous_wheel_sha256": "e422a5a228e35cd1245c65ae3f529a51ab97b37883e69859bda9c1a1cc30ecba",
+    "packaged_files": 2165,
+    "changed_stub_files": [
+      "pdg-stubs/types/schedulers/tbdeadline.pyi"
+    ],
+    "all_changed_members": [
+      "pdg-stubs/types/schedulers/tbdeadline.pyi",
+      "types_houdini-22.0.508.2.dist-info/RECORD"
+    ],
+    "generated_stub_sha256": "de6494e208385618d11c45319e3c8f8764e47e6b652f72c41f9d093721104a13",
+    "previous_shipped_sha256": "66715195c625a62a3a11d48ed063d2c8621d9ed3a53b1cd104d5a0a174802f72",
+    "all_package_bytes_match_source": true,
+    "generation_output_review_sha256": "dd5a586bee9f25b130189c0eed04689c469c275dfe1ed98912bc54c53b22d1b8",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0
+  },
+  "install_receipt": {
+    "status": "installed",
+    "operator_text": "You should not ever have to ask me to install the packages that you produce a dynamic environment tool.",
+    "authority": "Standing authorization for own generated local stubs in managed test environments. No third-party dependency approval inferred.",
+    "wheel": "external-evidence/tbdeadline-export-wheel-20261207/types_houdini-22.0.508.2-py3-none-any.whl",
+    "wheel_sha256": "f3d610a8da3df86079f2e220bac74529239e75636fd68958bfee142d78a0bb56",
+    "managed_interpreter": "external-evidence/candidate/houdini/.venv/bin/python",
+    "environment_root": "external-evidence/candidate/houdini/.venv",
+    "include_system_site_packages": false,
+    "before": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "configuration": "home = managed-cpython/cpython-3.13-linux-x86_64-gnu/bin\nimplementation = CPython\nuv = 0.12.13\nversion_info = 3.13\ninclude-system-site-packages = false\nprompt = types-houdini\n",
+      "distribution_root": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages",
+      "distribution_name": "types-houdini",
+      "version": "22.0.508.2"
+    },
+    "command": [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--offline",
+      "--no-deps",
+      "--no-python-downloads",
+      "--reinstall-package",
+      "types-houdini",
+      "external-evidence/tbdeadline-export-wheel-20261207/types_houdini-22.0.508.2-py3-none-any.whl"
+    ],
+    "next_action": "Deliver reviewed source/evidence as stacked draft child; continue remaining export-policy assessment.",
+    "returncode": 0,
+    "wheel_hash_unchanged": true,
+    "after": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "configuration": "home = managed-cpython/cpython-3.13-linux-x86_64-gnu/bin\nimplementation = CPython\nuv = 0.12.13\nversion_info = 3.13\ninclude-system-site-packages = false\nprompt = types-houdini\n",
+      "distribution_root": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages",
+      "distribution_name": "types-houdini",
+      "version": "22.0.508.2"
+    },
+    "destination_identity_unchanged": true,
+    "validation": {
+      "SDK": "passed",
+      "default": "passed",
+      "new_type_assertions_per_profile": 2,
+      "preserved_expected_rejections_per_profile": 60,
+      "wheel_bytes": 2165
+    }
+  },
+  "completed_ratios": {
+    "demonstrated_public_export_repairs": "1/1",
+    "canonical_type_assertions_per_profile": "2/2",
+    "affected_preserved_caller_pairs_per_profile": "3/3",
+    "expected_rejections_per_profile": "60/60",
+    "installed_wheel_bytes": "2165/2165",
+    "unchanged_class_function_AST": "1/1"
+  },
+  "raw_report_fingerprints": {
+    "tbdeadline-export-source-policy-20261207.json": "e2d2a450d0b30ee5b0d5af592315784b80147e5dd6137bf1dc5547a2c81a276c",
+    "tbdeadline-export-baseline-command-20261207.json": "ef79ef7f1c857cba4c8976891b44d38c412c357cafc4ef11088ce227a26befbb",
+    "tbdeadline-export-baseline-installed-20261207/report.json": "fad1c6fba73cd8e8249a674cc65713d496db378a4a81164613ecffc80c7ebc9f",
+    "tbdeadline-export-baseline-provider-readback-20261207.json": "7b12243ccdd11ce5d167c58aedb2ab4122caf9cdbada26284644396df1234c55",
+    "tbdeadline-export-generation-first-attempt-20261207/manifest.json": "80fa49ad2bdb46f15684d692c028c3d33b465227c4c361fac5f07a675cf338ba",
+    "tbdeadline-export-package-rejected-attempt-20261207/manifest.json": "bbcad433e9ced506d8463f9f915dc1f7f4aa32ab1c575297aaebe02ba347e284",
+    "tbdeadline_export_owner_static.py": "d00e5ed7f050e675ebf5c64ad51c7e84cc8b1a4ac165261a7ac7e5fb894d7da6",
+    "run_tbdeadline_export_owner.py": "f67e42a6f24184dd5a321feffe5da9734c8f817357bf0d07c8a5a02a10b62586",
+    "tbdeadline-export-owner-inputs-20261207.json": "67a31b6b0d92ec143675b4e0d8948f4e6a852991d40e2b7c3cd203c349e70be6",
+    "tbdeadline-export-owner-execution-review-20261207.json": "cd20c5a985db2a1564363edba35191e455355e08e51fb6a70ac4ed081c888153",
+    "tbdeadline-export-owner-run-result-20261207.json": "0f3673e78ca804281deec4f55f111aa082891df7948121ce163a4df65ecaa09d",
+    "tbdeadline-export-owner-output-review-20261207.json": "dd5a586bee9f25b130189c0eed04689c469c275dfe1ed98912bc54c53b22d1b8",
+    "tbdeadline-export-wheel-checks-20261207.json": "2ec4f58f6da59767e146d401c3c34f8be3b3307e38d042fc8cd2011153ea76a3",
+    "tbdeadline-export-wheel-install-review-20261207.json": "7cd92d8ebc4b86ad3820fe1cf8a66e90c233b4e552d1419710cdb7b8d47d313e",
+    "tbdeadline-export-install-20261207.json": "874924ff4ce46d31144441346afa1e08eb85279699e423b157a2c6a395b02757",
+    "tbdeadline-export-extra-providers-20261207.json": "b4dc1eea8196ca763ac76c2e4414da62c0900889a404e64acc24a9c425c22ae5",
+    "tbdeadline-export-proposal-review-20261207.json": "056b32c498c7b09d39d27d5f95f531659b26238689ea9f35c0377b43f7a77589",
+    "tbdeadline-export-final-command-20261207.json": "2e4593e593c92a0bc7cf5738fe856bf109a47de4b884db7a94b30560c17ca540",
+    "tbdeadline-export-default-command-20261207.json": "39965c897107ad6c3cb05b2b3cb05d20301a6206ca7f4903c01f1d5cd395e5d4",
+    "tbdeadline-export-final-installed-20261207/report.json": "1fd58c279050e5126ee402fa0552f4184621a199432ca8d66c6591ea3aa8d8a8",
+    "tbdeadline-export-default-installed-20261207/report.json": "f23746699979a569636c0acf9bc86f08bd8e3480d0e701abb114d46a2228f6b4",
+    "tbdeadline-export-owner-7cad586dbdf84cc8b389c7f2b9aa639b/work/result.json": "938cf76c6834fc66d92b6a9d55c0d9ab5a4536e95eb9d7c107c3a80db2eef34e",
+    "tbdeadline-export-owner-7cad586dbdf84cc8b389c7f2b9aa639b/combined.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "caller_refs": [
+    {
+      "file": "tests/integration/tbdeadline_export_positive.py",
+      "sha256": "983dfde4b1a745ddb2f93ee6e5ecc6e35061951137c9b95ab683d53c7513fb99"
+    },
+    {
+      "file": "tests/integration/tbdeadline-export-expected-diagnostics.json",
+      "sha256": "e4deccd9736bc1efc0a9b4d617f6b9dea9315df5942f2f4d7cbc4ea60b8e898a"
+    }
+  ],
+  "generator_ref": {
+    "file": "stubgen_houdini_libs.py",
+    "sha256": "6ab47e59005d89f2e6c96cbe4b463a1907eb0a533486b06e76ef9bdacffba146"
+  },
+  "overlay_ref": {
+    "file": "annotations/pdg/types/schedulers/tbdeadline.pyi",
+    "sha256": "26eb0bedc9a0d34afa23ad66db742e7e2c731b534ea070d5bd5f89f139f1e9a1"
+  },
+  "shipped_ref": {
+    "file": "stubs/pdg-stubs/types/schedulers/tbdeadline.pyi",
+    "sha256": "de6494e208385618d11c45319e3c8f8764e47e6b652f72c41f9d093721104a13"
+  },
+  "basis_refs": [
+    {
+      "file": "tests/integration/static-loaded-surface-evidence.json",
+      "sha256": "e2d13d65184685aad0b8c0ede43e95f7fa13aed2da6ed2da26b943eddcb52d75"
+    },
+    {
+      "file": "tests/integration/current-pdg-import-origin-dispositions-evidence.json",
+      "sha256": "474fdb3dce64384276aa96b1c8c2bd3ca612e817f20760ec57800976767a1da5"
+    },
+    {
+      "file": "tests/integration/pdg-class-route-census-evidence.json",
+      "sha256": "b046123883f8b374d8f77220ad874a818dedb49b485cfefb34407625db6dad05"
+    },
+    {
+      "file": "tests/integration/matrix-access-evidence.json",
+      "sha256": "b01839ae83651bde94cb545e0ec27b695b1e0d4aca9c00567be75f7700b57f3e"
+    }
+  ],
+  "current_stub_fingerprints": {
+    "hou-stubs/__init__.pyi": "ec8c8c94285e4a464ae50c76825f50ad9fd232a5ab82318fd6e7209c47e10a1e",
+    "pdg-stubs/__init__.pyi": "42ef34e027905e8cddcec15a8b8826e763fd4e1f0e6a86122a12c02d865bd089",
+    "pdg-stubs/callback.pyi": "761b37c4beb972113345053af502c7f824b01d7e997a6fbcdea0903029e85cc6",
+    "pdg-stubs/context.pyi": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "pdg-stubs/dependency.pyi": "f5c65cfba5d0fe5921ec6695ca7befc317c5a4fd4e9ce26f0926928298c893e8",
+    "pdg-stubs/feedback.pyi": "01a2d084df7fc8f4b21e5877a3d04b5343c50846e53959577a07c2384d47f0cb",
+    "pdg-stubs/hda/__init__.pyi": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "pdg-stubs/hda/ropconfig.pyi": "7bae839e92e46cb5fa5554a9ef5306d6a83ef19ba884cfe6d707222c659e9b45",
+    "pdg-stubs/hda/ropwrapper.pyi": "fb5da7f483c06af8c864ced07d0372bcadb5cc440ecde1d1668b4500db5a0016",
+    "pdg-stubs/hda/savehda.pyi": "641a1d64375097122ac87ecb4d3e6849f6cdab2749b744e79286c8008b597934",
+    "pdg-stubs/job/__init__.pyi": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "pdg-stubs/job/callbackserver.pyi": "e7c1c858cf124a63f5390587768b3c5189e3dabf277e93ef74580c7d2457c939",
+    "pdg-stubs/job/eventdispatch.pyi": "53cc18335a608581242cc5425d16bcd4a721d1772b7e3986cb32fc79321cd213",
+    "pdg-stubs/job/mqrelay.pyi": "232dd95d39ddd96c2585cb21630bedca69200919d659161a95a24811b750ed19",
+    "pdg-stubs/mapper.pyi": "210e34dc885aaa5f4857cc75c3137fea68f2028797875e75f7c24d89e0a06d00",
+    "pdg-stubs/node.pyi": "a8aa1cd8af6684392193055af98923a416cfb1d2c4d477a838fa54013ca2af5e",
+    "pdg-stubs/parms.pyi": "ee5d720a6ee9ff0c46f26a88c943fc4dabdd20a90a399a764eb56793ace88a6b",
+    "pdg-stubs/partitioner.pyi": "035e0957137d6c44ee0a777a6cff3277c9f69876209b9f677c861dc906bd0e9c",
+    "pdg-stubs/processor.pyi": "5689f59ed9eba3d21fc3bb8bcbf3d0fa3d75c990e028e1741e828c7a635a8a78",
+    "pdg-stubs/scheduler.pyi": "7b20782f5839b62b3d1308b7a7d42c46c655ed84c532c2eb8df14ca243890969",
+    "pdg-stubs/staticcook.pyi": "d4797f3a54465a2235c92b8a307ecc00b61f9ec347e172ee32478f2092db26aa",
+    "pdg-stubs/toplevel.pyi": "2a14eeee069c1687704ebc416a88106243b3b5fa4d1f3df685f8728b1b284667",
+    "pdg-stubs/types/__init__.pyi": "16b20ded10aec41213f9dbd3d708704c004350a2bd8fe11673d99241665ca2f5",
+    "pdg-stubs/types/houdini/__init__.pyi": "52d48884a0e79ed772f8d04b4e4fc24d3e08245ff875855a937e6b149bd414d6",
+    "pdg-stubs/types/houdini/hqueue.pyi": "db3bf06e0ad295eadef69772f0c496014ef41efc4a4676fb3f4fcda55d5cd16c",
+    "pdg-stubs/types/mapper.pyi": "52d500c25c0be80348b74a7a71c5eaf2fc11270689deb944a1c92906c469fa06",
+    "pdg-stubs/types/partitioner.pyi": "063a7d33459d1776457db85a7cd0948e2b872a070e422c803ca1a43c9e739db9",
+    "pdg-stubs/types/partitioners/__init__.pyi": "e6d2b16ad4c9fe987caaca0098ad2badaa8e13cd44253e6176d04e074e9a1fcd",
+    "pdg-stubs/types/partitioners/attribute.pyi": "666fec50869c4bac8cef52bf714b3886e99aa06cf4416c4a7dd2519409b3f59b",
+    "pdg-stubs/types/processor.pyi": "fcd1e891bafbe830e60e450e98a09f11b0af1d3b6992deb9842336e9471f35a0",
+    "pdg-stubs/types/schedulers/__init__.pyi": "16a4ab83488f43c96c4dc6bf0a1de1fa4092f6737d1ca70ba6223d8747b84be4",
+    "pdg-stubs/types/schedulers/local.pyi": "188a191df4bdb066bd1537828d3f355d159759173f76678acb52c2c2bb1a3d00",
+    "pdg-stubs/types/schedulers/prtractor.pyi": "ab53dbf51a22229f68a1c7358e5976213d0a8ee05cf69353a4aa63351ee7eaf1",
+    "pdg-stubs/types/schedulers/pythonscheduler.pyi": "4150b6cb82e5adeb7e968a2b3096b50e3443cfe991d1bb03477b540611bf87b5",
+    "pdg-stubs/types/schedulers/tbdeadline.pyi": "de6494e208385618d11c45319e3c8f8764e47e6b652f72c41f9d093721104a13",
+    "pdg-stubs/types/schedulers/tbdeadline_utils.pyi": "09035a049618d3c1a2ea86ae82258a8ab5df67707179baa49fa42d0391035f0a",
+    "pdg-stubs/types/utils/__init__.pyi": "8f499821107ed956291407781979526cd1bc6f760b7c91e78f1bcc5c3e1ff7bc",
+    "pdg-stubs/types/utils/attribute.pyi": "e0d18d2af235c3a0eb836a9f74b9e9e6f61e0017e5e03ee24414328a1e850631",
+    "pdg-stubs/types/utils/commandchain.pyi": "e2069408d0e7c8f7b88630f61db9492c466903bcf423284108bc3af77e74fa67",
+    "pdg-stubs/types/utils/compressfile.pyi": "2c5c5f9181a6d04c3558236df487ce5ef2230a50e9a20088e3e7d0d7f39ec2d3",
+    "pdg-stubs/types/utils/csvfile.pyi": "d81e8346ca4a525e1f8ab439034a2368cbc9159c9aae1a7014b581afe08b2a6b",
+    "pdg-stubs/types/utils/feedback.pyi": "825094832ed181363275d4a20f93182eeaa8642fdf9f654a949731257def901c",
+    "pdg-stubs/types/utils/ffmpeg.pyi": "65c6873c7bac3e5b0bf66398f535d3a37c61df5b8085152bc4ce857b22170de6",
+    "pdg-stubs/types/utils/genericfile.pyi": "3d20b7f231c197733557bdce18c165e8c1d00821b52138fc5b347fb25d12ca7c",
+    "pdg-stubs/types/utils/imagemagick.pyi": "f1d8ed3c097c9bd9237440b9c4265b642a6c05c095669a72d9eb97a347c0dac2",
+    "pdg-stubs/types/utils/jsondata.pyi": "160fa03bae335f0803403850bd1b8e9264227085f30000eb3bb4d2bda8220e50",
+    "pdg-stubs/types/utils/nodepattern.pyi": "8b503b16480e347ead6f067582ca5437fda4aa1ce649cb9352f48550ac60633a",
+    "pdg-stubs/types/utils/openimageio.pyi": "96446b3374f9cde4e02b2517d4dbeb8fc3b8c4cf125222ae1f083a662bb65b72",
+    "pdg-stubs/types/utils/perforce.pyi": "f734a00673f52ea840c75fc6b56209572375d133a7965ce53c4acebb40fd8715",
+    "pdg-stubs/types/utils/sendemail.pyi": "4279d4c748e22788fee839c3605442425b0b9c27396ce7e1aec1b3a7606c1ca4",
+    "pdg-stubs/types/utils/shotgun.pyi": "9820f94b757ddd1943079e27f89346b64af022485326b062bc565eac5d556377",
+    "pdg-stubs/types/utils/sql.pyi": "27c583f50ff6838b1aeaee4537547c73c952253f077d5880dc33d1d6e7484741",
+    "pdg-stubs/types/utils/urlrequest.pyi": "4527c73c8cedad2cbdd8f1ccdc5c54557faffbaa2514ec5ea63317af3160c72f",
+    "pdg-stubs/types/utils/usdfile.pyi": "0e2a907c2b4b61d38c2aa6117f4bd2b7718713324b04981b23a81f7dae70e230",
+    "pdg-stubs/types/utils/wedge.pyi": "745a6ea50bf5b8c0523501257e30f0b21a51c60b32c10f3a7b6847da6ba4dcf7",
+    "pdg-stubs/types/utils/xmlfile.pyi": "94650b6d8c17a2c22623f504fa209dae60de2bb35522e34e33e7ce2257395040",
+    "pdg-stubs/utils/__init__.pyi": "c5d57aee64b809ec7e70471f21c5ea163dfcb7fb87f6ba4318292b4dc18b4ba3",
+    "pdg-stubs/utils/mq.pyi": "225f206bd746f38497dcd665ac2524208dd5b4d0252207bb18ab16afcba73fcd",
+    "pdg-stubs/utils/simple_mq.pyi": "834cd2b9037342318a05d6f1d0af8e0d7c11bbc36dd12eee7974ad51c58fae77",
+    "pdg-stubs/workitem.pyi": "74bac2507aa59611f55636dc8d8283a0c9849554c7e7343a38c5c7d7950e70a1",
+    "_pdg-stubs/__init__.pyi": "05d3d4bcababf86066daef7639b3fe5c4452b28d4738961ffb1299a6983dbdf2",
+    "_pdgutils-stubs/__init__.pyi": "6d16cef626b6122b93a56505eebb030da299069248759b31c5e976988209b5a7",
+    "hwebserver-stubs/__init__.pyi": "09b4cb2b71d7edc9eb701757b02bf1dc369d9d7742a0a24cf91b06e99b4f586a",
+    "haio-stubs/__init__.pyi": "3df56239926c965d169bfe8b8c3bb9846b93c782c6ae7e278acccd90ccbc2ae6",
+    "_houfs-stubs/__init__.pyi": "1795b4fdf93c040420d61fa2d5bf04061e6b6c7af87c8068c44f6358e6b0f10f",
+    "houshfs-stubs/__init__.pyi": "524e577aa377e49fdbb85ef100c1d6d70849a09f073a799fcb7f06ae32119f4e",
+    "_hwebserver-stubs/__init__.pyi": "d5afb417adeb5718222c2b990eaf88cb2f6f13553ce1d68ed90c0d7aebc889cc",
+    "_haio-stubs/__init__.pyi": "4d1ed7d807520073b58084743b735b1e79eb2f5c0055974df1a7aa5e9832c270",
+    "_houshfs-stubs/__init__.pyi": "e4a7c19cb5e231cb74c34e81a9edde542907b887f0de9007f0ebcd81643706a3",
+    "pdgutils-stubs/__init__.pyi": "dc58ab6a0072875a64b06186413a4e2070fa7569b2fc1de24e3fa49ad0696464",
+    "pdgutils-stubs/pdgnetmqrelay.pyi": "9f8718af6a882c105656f3b677e08d59ce929f0465b8922b4808f17572acf0df",
+    "pdgjob-stubs/__init__.pyi": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "pdgjob-stubs/compressfile.pyi": "066fcb866a6b0bddad31603ab0f18f818b46353b91eb5de06139cefd8bc0e224",
+    "pdgjob-stubs/copyfile.pyi": "947f0001983cf7ed514398047b5cfc00ab314a11b9f8f28317358f9c4a5625d7",
+    "pdgjob-stubs/extractfile.pyi": "7d0f189f1f3a3d3de656130b724eba697d12f74ebbc5c08b416954803c372b19",
+    "pdgjob-stubs/ffmpeg.pyi": "6e2b79609d5aea40a966942503da1cdf026093fd202dbe70d4dc6528576b5a4d",
+    "pdgjob-stubs/genericclient.pyi": "827c50a818bc4b3ee053c956188269dcb9ec6e1107ef33a14fc7fed47a91f643",
+    "pdgjob-stubs/genericrpc.pyi": "4cc2b7fa25f43faa7c61c8654c125a9e7cf2987a5b222350acd1c18185a41821",
+    "pdgjob-stubs/genericservice.pyi": "d0e627a2ffc53c7a5952b29145369bb0c3dc609d9e7d0bf9e480f158984eb872",
+    "pdgjob-stubs/hdaprocessor.pyi": "0dc1715950fa2f94691fab5bfcf06fcb4c105c558c62959aa2cdc6b54a497bc0",
+    "pdgjob-stubs/imagemagick.pyi": "c209485adcbf3297c6f7aa606888bc43a2bff83c0f655d08b76d5f9fd25677a0",
+    "pdgjob-stubs/mantrafilter.pyi": "db73eddb476e86a3d8d30aece4b517e2269a22106eefd730f2b156264a9cbb93",
+    "pdgjob-stubs/mayaclient.pyi": "827c50a818bc4b3ee053c956188269dcb9ec6e1107ef33a14fc7fed47a91f643",
+    "pdgjob-stubs/mayarpc.pyi": "473721f7ca3c06305bfed0037eb1fb9d25aeeaf282be47103faea6a0fa4288c0",
+    "pdgjob-stubs/nukeclient.pyi": "827c50a818bc4b3ee053c956188269dcb9ec6e1107ef33a14fc7fed47a91f643",
+    "pdgjob-stubs/nukerpc.pyi": "14e07e8e17251bde5999ffce94dcdec85cab7df712d2b0cc7c0b2bb7a1d0e87d",
+    "pdgjob-stubs/openimageio.pyi": "96b9eb3b911eac1da1fa4e1d3153db95912bbbedffd1279f88610a1cc943a731",
+    "pdgjob-stubs/p4_wrapper.pyi": "7d06d526619849f2d4f9cd2bdc3582e2975e6f97ba23f73185e4061768dd1b9a",
+    "pdgjob-stubs/pdgcmd.pyi": "6ee8f68aa0e182a154700290736612273dc833f711cd3333e01476798315d6e4",
+    "pdgjob-stubs/pdgjobcmd.pyi": "002340e7ba6b64d6e40a5f5f0a47fef6b4d1b8397eee7154deae4bae490d663e",
+    "pdgjob-stubs/pdgjson.pyi": "e99f2b50c52e4dbf392d664a93b8d256ebdcd17f4c7e897577d0982ed2dd777c",
+    "pdgjob-stubs/pdgmq.pyi": "5adede66a8174c5efed43c3c5de8a8bc93222ba0dee9bbb0b0e7376c8377c058",
+    "pdgjob-stubs/pdgnetjson.pyi": "64b96a3bc59f87240a7cf8e45c6eef038033f1d38454f4f06cfe357095b157a0",
+    "pdgjob-stubs/pdgnetrpc.pyi": "438afd7ed3904cfb4ddf9b20b1a78cca26f763f666da564f4b55890eb7c3edfa",
+    "pdgjob-stubs/pythonscript.pyi": "0feeecc13971e4b1d434866eba0265a3aeca5b81043bd4748c4627be7689056c",
+    "pdgjob-stubs/pythonvenv.pyi": "14940d4e0ab88cfbb0a546426484eaaf2b2c36e69e41488fb1d7a91e8c97d80d",
+    "pdgjob-stubs/renamefile.pyi": "eae76b2f83677b7bfbdfad70631f9f3f1dc30ec935c123b59d01c0085aed935e",
+    "pdgjob-stubs/renderifd.pyi": "883aec131bc59eb26bc234c4cda839aa1318e707f91b0af04bf0e8edc4953c7d",
+    "pdgjob-stubs/rop.pyi": "f846cfa545abbf41df8f14901a851b45adf86420dc7b7a5402d049425113d194",
+    "pdgjob-stubs/sharedserver.pyi": "e9a4619ff3eb308355412b0150dc69ea5898e74e7b4ef489b36cebfbf46ad92b",
+    "pdgjob-stubs/shotgunrpc.pyi": "d8513a120d40ae7b316529a080af8b9e6912a80284356e29d3acd7835403def9",
+    "pdgjob-stubs/topcook.pyi": "92b0e8c30d1fbb8b3dd1b01cb2389c20f282ee12ff053a8a197475323ed3b9f0",
+    "pdgjob-stubs/tracker.pyi": "eb2062e45d1943b36e36e4bc240a8c1aced545d0d2bcb47743b63686d09d435e",
+    "pdgjob-stubs/usdrender.pyi": "fa137f4320b02e9abff5a7d04bde30e7a50159acb65ffa9f06e2e0ee8b47f6a3",
+    "_houqt-stubs/__init__.pyi": "74aaa03be93ad61b232b663b3afef05885531dc91e8f32f897a536a96e5a80a5"
+  },
+  "wheel_sha256": "f3d610a8da3df86079f2e220bac74529239e75636fd68958bfee142d78a0bb56",
+  "newly_typed_delta": 0,
+  "existing_signature_improvements": 0,
+  "property_annotation_improvements": 0,
+  "new_public_unique_owners": 0,
+  "native_usage_delta": 0,
+  "installed_usage_delta": 0,
+  "native_runs": 0,
+  "cumulative_newly_typed": 166,
+  "historical_native_links": 733,
+  "historical_installed_links": 754,
+  "unresolved_historical_identities": 499,
+  "full_public_unique_denominator_known": false,
+  "limits": [
+    "Known public alias correction, no new declaration owner/signature/property/native or usage credit.",
+    "Actual installed class type assertions; no relay construction, scheduler service or relay API calls.",
+    "Unchanged native/source import-origin evidence reused; all raw historical pins retain their original meanings.",
+    "Only one export among five retained generation differences corrected; full package reproducibility and full public inventory remain open."
+  ]
+}
