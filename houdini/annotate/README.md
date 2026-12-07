@@ -3229,3 +3229,15 @@ One native child passed 6/6 fresh/cached reads: four Unix empty strings and two 
 Historical native links 848, installed links 870; cumulative newly typed 166, unresolved historical 499. New-target installed 5/native 0 stays separate. Full unique public denominator remains unknown. Canonical discovery, annotation precision, independent usage and fresh whole hou+pdg generation remain open milestones.
 
 Next: Continue sole-reviewer selection of the next specific public discovery or annotation gap. Smallest owner discovery is normal public hou.qt class/member/MRO/alias correspondence; it needs an evidenced supported changed bootstrap or compatible graphical device. No unchanged UI/prefix/Tractor retry or automatic usage-only priority.
+
+### Accept documented buffers in geometry attribute setters
+
+Six existing point, primitive and vertex float/integer setters accepted only bytes in their annotations despite documented buffer and text support. Their values parameter now accepts Buffer | str; existing names, numeric enum/defaults and None results remain unchanged. Six signature improvements; zero newly typed owners.
+
+The actual installed baseline rejected 18 array/memoryview/text callers and accepted 6 bytes callers. One native child passed 24/24 calls on owned scalar attributes, with unchanged input bytes, exact readback, six view releases and geometry clearing 7/7. SDK-free controls 27/27 cover late failures and bounded observation. Both corrected installed profiles pass 2/2 with 24 positive assertions, 12 misuse rejections, all preserved callers, 26 actual providers including hrecipes.rtypes, source/wheel/consumer bytes 2165/2165 and RECORD 2168/2168. Buffer cannot express runtime contiguity, size, format or geometry writability.
+
+Historical native links 854, installed 876; cumulative newly typed 166, unresolved historical 499. New-target installed 5/native 0 stays separate. Full unique public denominator remains unknown. Canonical discovery, annotation precision, independent usage and fresh whole hou+pdg generation remain open milestones.
+
+Smallest owner-producing discovery: normal public hou.qt class/member dictionaries, MRO and aliases without widgets. It needs a supported changed bootstrap or compatible graphical device; bounded inspection has not established either. The callable-variable index lead resolves one already typed correspondence and was deferred by the sole reviewer because of historical provenance cost; its 88-artifact potential incoming-hash surface is an upper bound, not an edit estimate. This batch fixes concrete annotation defects rather than automatically selecting more usage-only work.
+
+Next: Continue sole-reviewer selection of the next specific public discovery or annotation gap. Smallest owner discovery is normal public hou.qt class/member/MRO/alias correspondence; it needs an evidenced supported changed bootstrap or compatible graphical device. No unchanged UI/prefix/Tractor retry or automatic usage-only priority.
