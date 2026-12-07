@@ -65591,7 +65591,7 @@ class NanoVDB:
 
 
         """
-    def setFromRawNanoVDB(self, values: bytes) -> None:
+    def setFromRawNanoVDB(self, values: Buffer | str) -> None:
         """
 
         setFromRawNanoVDB(self, values, length)
