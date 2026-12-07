@@ -75703,7 +75703,7 @@ class Quaternion:
 
 
         """
-    def __len__(self) -> int:
+    def __len__(self) -> Literal[4]:
         """
 
         __len__(self) -> int
@@ -91053,7 +91053,7 @@ class Vector2:
           > [0.5, 2.5]
 
         """
-    def __len__(self) -> int:
+    def __len__(self) -> Literal[2]:
         """
 
         __len__(self) -> int
@@ -91366,7 +91366,7 @@ class Vector3:
           > [1.5, 0.5, 3.5]
 
         """
-    def __len__(self) -> int:
+    def __len__(self) -> Literal[3]:
         """
 
         __len__(self) -> int
@@ -91839,7 +91839,7 @@ class Vector4:
 
 
         """
-    def __len__(self) -> int:
+    def __len__(self) -> Literal[4]:
         """
 
         __len__(self) -> int
