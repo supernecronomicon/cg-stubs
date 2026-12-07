@@ -3121,3 +3121,25 @@ All four completion milestones remain open: canonical public inventory/aliases/e
 Completed: native owners 13/13 and selected calls 13/13; actual installed profiles 2/2, each assertions 13/13 and checker-only rejections 13/13;2165/2165 bytes and 2,168/2168 RECORD. New typing/signature/property/discovery credit 0.
 
 Next: Assess the next smallest ready public-discovery or annotation-precision discriminator with the sole medium reviewer; retain concrete Qt later-initializer/graphical and Tractor prerequisites. If none is established, select a bounded unvalidated existing-owner task with honest zero typing/discovery credit. Full public goal remains open.
+
+### Check vector and quaternion comparison results
+
+The actual native packet completed measurement but failed its full contract. Only Quaternion.isAlmostEqual passed both equal/default and clearly different/explicit-tolerance cases: 1/5 owners and 2/10 selected calls. Four deprecated almostEqual methods were rejected at binding admission before invocation, so 8/10 cases remain unattempted. Measurement completion and process exit 0 are not native acceptance.
+
+The actual class functions for the four deprecated methods point to hou.py line 123849, while the frozen plan expected their original class-body definitions. Primary source __finishImport replaces these methods with __deprecated warning wrappers, using functools.update_wrapper. The original native gate remains false. No wrong API result or annotation defect was established for the uncalled methods. A reviewed wrapper-provenance repair is the next discriminating prerequisite; no unchanged retry.
+
+The one licensed two-core child ran in 13.621526279952377 seconds. The two successful Quaternion.isAlmostEqual calls returned exact bool True/False, preserved both inputs and used 4 constructors, 8 supporting length reads and 32 component reads. Source/provider/input custody, immediate obj-child and named PDG-context preservation, owned-group cleanup and licensing restoration passed. No child remained. No supporting method earns owner credit.
+
+Both actual installed SDK-Qt and default profiles pass ten bool assertions and ten checker-only arg-type rejections each across all five selected methods. All 59 caller keys preserve the previous 57; 26 actual providers include hrecipes.rtypes. All 2,165 source/wheel/installed files and 2,168 RECORD entries match unchanged wheel 6fdd4f77eece1656a626ec54fbc867af31924392937651671021ef678f8a7440. Zero builds, installations or dependencies. Source shadow is not installed validation; prior unchanged native regressions are reused.
+
+One first historical native link and five first installed links yield 838 native / 864 installed. Cumulative newly typed remains 166 and historical unresolved 499. Five new-target installed/zero native remain separate. New typing, existing-signature/property improvements and discovered unique owners are zero. Full unique SDK-default public denominator remains unknown; no overall completion percentage.
+
+Seventy-six SDK-free controls passed, but did not reproduce real deprecation-wrapper replacement; they do not establish SDK behavior or generalized prevention. Initial packet preparation also failed because an owner count overwrote the owner list; dependent installed preparation then stopped on the absent native plan. Both original gates remain false in the hash-bound archive. The field repair preserved all ten cases, received separate review, and reused the unchanged diagnostic forecast.
+
+No comparison metric, tolerance boundary, sign-equivalent or non-normalized quaternion, NaN/infinity, arbitrary tolerance or invalid compiled-input claim. Retain original Vector2/3/4.isAlmostEqual proof unchanged. Graphical hou.qt discovery remains behind admitted normal initialization/provider/GUI prerequisites; the bounded Qt static trace remains stopped at delegated dependencies and callbacks. Do not replay unchanged Qt prefix/getter/UI/Tractor probes or serial module snapshots.
+
+All four completion milestones remain open: canonical public inventory/aliases/exclusions/configuration bounds; precise annotations with properties separate; independent finite native and installed usage; reproducible fresh whole hou+pdg generation/package. A ready concrete annotation defect or owner-producing discovery barrier preempts usage fallback.
+
+Completed: native owners 1/5 and selected calls 2/10; full native contract 0/1; actual installed profiles 2/2, each assertions 10/10 and checker-only rejections 10/10;2165/2165 bytes and 2,168/2168 RECORD. New typing/signature/property/discovery credit 0.
+
+Next: Review the exact deprecation-wrapper provenance and a changed four-owner/eight-call packet. Reuse the two successful Quaternion.isAlmostEqual calls and all installed proof unchanged; retain the original failed gate. Keep all four full-goal milestones and the unknown denominator visible. Full public goal remains open.
