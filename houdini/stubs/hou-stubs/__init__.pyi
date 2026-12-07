@@ -97269,7 +97269,7 @@ class Volume(Prim):
 
 
         """
-    def setAllVoxelsFromString(self, values: bytes) -> None:
+    def setAllVoxelsFromString(self, values: Buffer | str) -> None:
         '''
 
         setAllVoxelsFromString(self, values)
@@ -97410,7 +97410,7 @@ class Volume(Prim):
           >         volume.setVoxelSliceFromString(pixels, \\"xy\\", z)
 
         '''
-    def setVoxelSliceFromString(self, values: bytes, plane: str, index: int) -> None: ...
+    def setVoxelSliceFromString(self, values: Buffer | str, plane: str, index: int) -> None: ...
     def resolution(self) -> Tuple[int, ...]:
         """
 
