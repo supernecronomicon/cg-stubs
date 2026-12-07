@@ -57475,7 +57475,21 @@ class ImageLayer:
 
 
         """
-    def setAllBufferElements(self, values: bytes, length: int, storagetype: EnumValue[imageLayerStorageType] = ..., channels: int = ..., /) -> None:
+    @typing.overload
+    def setAllBufferElements(self, values: Buffer | str, /) -> None:
+        """
+
+        setAllBufferElements(self, values: hou.BinaryString, length: int)
+
+            Take a binary string in values and replace all of the buffer
+            elements of this layer with them. The binary string must have a
+            number of elements matching the bufferResolution and be of the same
+            storagetype and channels as this layer.
+
+
+        """
+    @typing.overload
+    def setAllBufferElements(self, values: Buffer | str, storagetype: EnumValue[imageLayerStorageType], channels: int, /) -> None:
         """
 
         setAllBufferElements(self, values: hou.BinaryString, length: int)
