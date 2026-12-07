@@ -1,0 +1,4642 @@
+{
+  "schema": 1,
+  "version": "22.0.508",
+  "task": "Accept the vertical flip option when saving images",
+  "passed": true,
+  "identities": [
+    "hou.saveImageDataToFile"
+  ],
+  "native_measurement": {
+    "actual_providers": {
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      },
+      "_struct": {
+        "path": "HFS/python/lib/python3.13/lib-dynload/_struct.cpython-313-x86_64-linux-gnu.so",
+        "sha256": "37148a5caf0c010a0e47022af95446eafba8405361650f504e893eeeb66ad9b0"
+      },
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      }
+    },
+    "cleanup": {
+      "attempts": [
+        {
+          "absent": true,
+          "complete": true,
+          "existed": true,
+          "kind": "file",
+          "path": "external-evidence/image-save-flip-42e2829ab546447591ce4592278b5f3d/images/bytes_true.pic"
+        },
+        {
+          "absent": true,
+          "complete": true,
+          "existed": true,
+          "kind": "file",
+          "path": "external-evidence/image-save-flip-42e2829ab546447591ce4592278b5f3d/images/bytes_false.pic"
+        },
+        {
+          "absent": true,
+          "complete": true,
+          "existed": true,
+          "kind": "file",
+          "path": "external-evidence/image-save-flip-42e2829ab546447591ce4592278b5f3d/images/bytes_default.pic"
+        },
+        {
+          "absent": true,
+          "complete": true,
+          "existed": true,
+          "kind": "file",
+          "path": "external-evidence/image-save-flip-42e2829ab546447591ce4592278b5f3d/images/floats_true.pic"
+        },
+        {
+          "absent": true,
+          "complete": true,
+          "existed": true,
+          "kind": "file",
+          "path": "external-evidence/image-save-flip-42e2829ab546447591ce4592278b5f3d/images/floats_false.pic"
+        },
+        {
+          "absent": true,
+          "complete": true,
+          "existed": true,
+          "kind": "file",
+          "path": "external-evidence/image-save-flip-42e2829ab546447591ce4592278b5f3d/images/floats_default.pic"
+        },
+        {
+          "absent": true,
+          "complete": true,
+          "kind": "directory",
+          "path": "external-evidence/image-save-flip-42e2829ab546447591ce4592278b5f3d/images"
+        }
+      ],
+      "complete": true,
+      "contexts_preserved": true,
+      "directory_absent": true,
+      "errors": [],
+      "files_absent": true,
+      "libraries_preserved": true,
+      "scene_preserved": true
+    },
+    "complete": true,
+    "contract_completed": true,
+    "exercise_sha256": "69beb17c5621807b3cd95c73674b0d79a5b0959d88baa7d110b83e4a805b2319",
+    "existing_signature_improvements_claimed": 0,
+    "loader_depth": {
+      "complete": true,
+      "enum_value": true,
+      "equality_type": "bool",
+      "extension_value_equal": true,
+      "name": "Int8",
+      "name_length": 4,
+      "name_type": "str"
+    },
+    "newly_typed_delta": 0,
+    "observations": [
+      {
+        "case": "floats_default",
+        "complete": true,
+        "file": "external-evidence/image-save-flip-42e2829ab546447591ce4592278b5f3d/images/floats_default.pic",
+        "file_bytes": 487,
+        "file_exists": true,
+        "file_sha256": "409375aadf7a15f46dfb34992e147759208b8828574933bf86815c0b27e3cae9",
+        "file_symlink": false,
+        "input_count": 8,
+        "input_preserved": true,
+        "input_type": "tuple",
+        "readback": {
+          "bounded_hex": "ffffffff000000ff",
+          "complete": true,
+          "data_bytes": 8,
+          "data_sha256": "c9fa5b8296e4465091d7112f785f5909b7201afda9b98c3fffae87244919f114",
+          "data_type": "bytes",
+          "expected_hex": "ffffffff000000ff",
+          "resolution": [
+            1,
+            2
+          ],
+          "resolution_count": 2,
+          "resolution_type": "tuple",
+          "truncated": false
+        },
+        "returned_none": true,
+        "returned_type": "NoneType",
+        "stage": "completed",
+        "target_attempted": true
+      },
+      {
+        "case": "floats_false",
+        "complete": true,
+        "file": "external-evidence/image-save-flip-42e2829ab546447591ce4592278b5f3d/images/floats_false.pic",
+        "file_bytes": 487,
+        "file_exists": true,
+        "file_sha256": "409375aadf7a15f46dfb34992e147759208b8828574933bf86815c0b27e3cae9",
+        "file_symlink": false,
+        "input_count": 8,
+        "input_preserved": true,
+        "input_type": "tuple",
+        "readback": {
+          "bounded_hex": "ffffffff000000ff",
+          "complete": true,
+          "data_bytes": 8,
+          "data_sha256": "c9fa5b8296e4465091d7112f785f5909b7201afda9b98c3fffae87244919f114",
+          "data_type": "bytes",
+          "expected_hex": "ffffffff000000ff",
+          "resolution": [
+            1,
+            2
+          ],
+          "resolution_count": 2,
+          "resolution_type": "tuple",
+          "truncated": false
+        },
+        "returned_none": true,
+        "returned_type": "NoneType",
+        "stage": "completed",
+        "target_attempted": true
+      },
+      {
+        "case": "floats_true",
+        "complete": true,
+        "file": "external-evidence/image-save-flip-42e2829ab546447591ce4592278b5f3d/images/floats_true.pic",
+        "file_bytes": 487,
+        "file_exists": true,
+        "file_sha256": "01ef4db7571411af7c7a24e70a723515fa7b2d4bf808e66d5bb167382827a2f4",
+        "file_symlink": false,
+        "input_count": 8,
+        "input_preserved": true,
+        "input_type": "tuple",
+        "readback": {
+          "bounded_hex": "000000ffffffffff",
+          "complete": true,
+          "data_bytes": 8,
+          "data_sha256": "8e333fba21f15ddb741ed10958ab5828420eaeb8b24f25a873de6d410f45d146",
+          "data_type": "bytes",
+          "expected_hex": "000000ffffffffff",
+          "resolution": [
+            1,
+            2
+          ],
+          "resolution_count": 2,
+          "resolution_type": "tuple",
+          "truncated": false
+        },
+        "returned_none": true,
+        "returned_type": "NoneType",
+        "stage": "completed",
+        "target_attempted": true
+      },
+      {
+        "case": "bytes_default",
+        "complete": true,
+        "file": "external-evidence/image-save-flip-42e2829ab546447591ce4592278b5f3d/images/bytes_default.pic",
+        "file_bytes": 487,
+        "file_exists": true,
+        "file_sha256": "8998b96bf633a198cf48dedcf52e0e96955dff4ded4ac7d356db81eecea71692",
+        "file_symlink": false,
+        "input_count": 8,
+        "input_preserved": true,
+        "input_type": "bytes",
+        "readback": {
+          "bounded_hex": "ffffffff000000ff",
+          "complete": true,
+          "data_bytes": 8,
+          "data_sha256": "c9fa5b8296e4465091d7112f785f5909b7201afda9b98c3fffae87244919f114",
+          "data_type": "bytes",
+          "expected_hex": "ffffffff000000ff",
+          "resolution": [
+            1,
+            2
+          ],
+          "resolution_count": 2,
+          "resolution_type": "tuple",
+          "truncated": false
+        },
+        "returned_none": true,
+        "returned_type": "NoneType",
+        "stage": "completed",
+        "target_attempted": true
+      },
+      {
+        "case": "bytes_false",
+        "complete": true,
+        "file": "external-evidence/image-save-flip-42e2829ab546447591ce4592278b5f3d/images/bytes_false.pic",
+        "file_bytes": 487,
+        "file_exists": true,
+        "file_sha256": "8998b96bf633a198cf48dedcf52e0e96955dff4ded4ac7d356db81eecea71692",
+        "file_symlink": false,
+        "input_count": 8,
+        "input_preserved": true,
+        "input_type": "bytes",
+        "readback": {
+          "bounded_hex": "ffffffff000000ff",
+          "complete": true,
+          "data_bytes": 8,
+          "data_sha256": "c9fa5b8296e4465091d7112f785f5909b7201afda9b98c3fffae87244919f114",
+          "data_type": "bytes",
+          "expected_hex": "ffffffff000000ff",
+          "resolution": [
+            1,
+            2
+          ],
+          "resolution_count": 2,
+          "resolution_type": "tuple",
+          "truncated": false
+        },
+        "returned_none": true,
+        "returned_type": "NoneType",
+        "stage": "completed",
+        "target_attempted": true
+      },
+      {
+        "case": "bytes_true",
+        "complete": true,
+        "file": "external-evidence/image-save-flip-42e2829ab546447591ce4592278b5f3d/images/bytes_true.pic",
+        "file_bytes": 487,
+        "file_exists": true,
+        "file_sha256": "518e812128d66b686f04de5fb3106db4e28a6086d7e39ba7dfc0e8baa37695f7",
+        "file_symlink": false,
+        "input_count": 8,
+        "input_preserved": true,
+        "input_type": "bytes",
+        "readback": {
+          "bounded_hex": "000000ffffffffff",
+          "complete": true,
+          "data_bytes": 8,
+          "data_sha256": "8e333fba21f15ddb741ed10958ab5828420eaeb8b24f25a873de6d410f45d146",
+          "data_type": "bytes",
+          "expected_hex": "000000ffffffffff",
+          "resolution": [
+            1,
+            2
+          ],
+          "resolution_count": 2,
+          "resolution_type": "tuple",
+          "truncated": false
+        },
+        "returned_none": true,
+        "returned_type": "NoneType",
+        "stage": "completed",
+        "target_attempted": true
+      }
+    ],
+    "plan_sha256": "5cfb72a77ba23bde45969e3c70eded004a4ee6066d891b64d366197c40dab4f8",
+    "readback_relationships": {
+      "bytes_false_matches_default": true,
+      "bytes_true_reverses_default": true,
+      "floats_false_matches_default": true,
+      "floats_true_reverses_default": true,
+      "payload_kinds_match_default": true
+    },
+    "runtime_version": "22.0.508",
+    "source_bindings": {
+      "EnumValue.__eq__": {
+        "builtin_target": true,
+        "defaults": true,
+        "exact_function": true,
+        "extension_binding": true,
+        "globals_are_hou": true,
+        "no_closure": true,
+        "source_code": true
+      },
+      "EnumValue.name": {
+        "builtin_target": true,
+        "defaults": true,
+        "exact_function": true,
+        "extension_binding": true,
+        "globals_are_hou": true,
+        "no_closure": true,
+        "source_code": true
+      },
+      "Node.children": {
+        "builtin_target": true,
+        "defaults": true,
+        "exact_function": true,
+        "extension_binding": true,
+        "globals_are_hou": true,
+        "no_closure": true,
+        "source_code": true
+      },
+      "hda.loadedFiles": {
+        "builtin_target": true,
+        "defaults": true,
+        "exact_function": true,
+        "extension_binding": true,
+        "globals_are_hou": true,
+        "no_closure": true,
+        "source_code": true
+      },
+      "imageResolution": {
+        "builtin_target": true,
+        "defaults": true,
+        "exact_function": true,
+        "extension_binding": true,
+        "globals_are_hou": true,
+        "no_closure": true,
+        "source_code": true
+      },
+      "loadImageDataFromFile": {
+        "builtin_target": true,
+        "defaults": true,
+        "exact_function": true,
+        "extension_binding": true,
+        "globals_are_hou": true,
+        "no_closure": true,
+        "source_code": true
+      },
+      "node": {
+        "builtin_target": true,
+        "defaults": true,
+        "exact_function": true,
+        "extension_binding": true,
+        "globals_are_hou": true,
+        "no_closure": true,
+        "source_code": true
+      },
+      "saveImageDataToFile": {
+        "builtin_name": true,
+        "builtin_provider": true,
+        "builtin_type": true,
+        "one_source_rebinding": true,
+        "public_is_extension_export": true
+      }
+    },
+    "target_calls_attempted": 6,
+    "target_calls_expected": 6
+  },
+  "native_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 14.770527774002403,
+    "plan_sha256": "5cfb72a77ba23bde45969e3c70eded004a4ee6066d891b64d366197c40dab4f8",
+    "source_revision": "5808309e03530aecd3ba3a6fcf01aafb915c8d80",
+    "root": "external-evidence/image-save-flip-42e2829ab546447591ce4592278b5f3d",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "0eda2669df0496f9a1c76ac8b77de2d76b6cf2889ce4b29ef8f34975267197a1",
+    "log_sha256": "19fa4ef08c9d6d67fc09a0993ac0af16e4a636b43a511c240b53a8781fad220d",
+    "receipt_sha256": "4747468c62e25c54e5c161ee25431d27c0416a3b3b475bef99e68aa81458d3e5",
+    "source_input_custody_unchanged": true
+  },
+  "source_generation": {
+    "passed": true,
+    "selected_identities": [
+      "hou.saveImageDataToFile"
+    ],
+    "existing_signature_improvements": 1,
+    "newly_typed_unique_owners": 0,
+    "files": {
+      "annotations/hou.pyi": {
+        "before_sha256": "e81cc6d288ff3b09659d285fde07351a6e9ceb44b7d68748fb4e72490b1e4e0e",
+        "after_sha256": "f3fb0cb121b476ebe252542aae1725a3d17c2a2f960a727592d8abab6db21485"
+      },
+      "stubs/hou-stubs/__init__.pyi": {
+        "before_sha256": "a2defa42f350dc27f6558e4e91408e6368387945b02021e794e78ff5409ba216",
+        "after_sha256": "e461a103df2323cd25eb2060a698b053a239bca6ae209b53dc4dd68f790b7615"
+      }
+    },
+    "source_revision_before_change": "5808309e03530aecd3ba3a6fcf01aafb915c8d80",
+    "only_selected_optional_argument_changed": true,
+    "focused_reapplication_byte_stable": true,
+    "full_sdk_unmatched_entries_preserved": [
+      "def _AgentClipTupleGenerator.__iter__",
+      "def _AgentLayerTupleGenerator.__iter__",
+      "def _LogEntryTupleGenerator.__iter__",
+      "def _AgentGroupTupleGenerator.__iter__",
+      "def _DopRecordTupleGenerator.__iter__",
+      "def _IKJointTupleGenerator.__iter__",
+      "def _NetworkBoxTupleGenerator.__iter__",
+      "def _StickyNoteTupleGenerator.__iter__",
+      "def _VertexTupleGenerator.__iter__",
+      "def _PointTupleGenerator.__iter__",
+      "def _PrimTupleGenerator.__iter__",
+      "def _EdgeTupleGenerator.__iter__",
+      "def EnumValue.__lt__",
+      "def anim.addBookmarksChangedCallback",
+      "def anim.removeBookmarksChangedCallback",
+      "def anim.newBookmark",
+      "def crowds.computeRotationLimits",
+      "def hda.addEventCallback",
+      "def hda.removeEventCallback",
+      "def hda.eventCallbacks",
+      "def hda.componentsFromFullNodeTypeName",
+      "def hda.fullNodeTypeNameFromComponents",
+      "def lop.addPreferenceChangeCallback",
+      "def lop.removePreferenceChangeCallback",
+      "def lop.availableRendererInfo",
+      "def lop.createParmsForParameter",
+      "def text.oclExtractBindings",
+      "def ui.setColorEditorOptions",
+      "def ui.colorEditorOptions",
+      "def ui.openRawColorEditor",
+      "def ui.addResourceEventCallback",
+      "def ui.removeResourceEventCallback",
+      "def ui.sharedAssetGalleryDataSource",
+      "def ui.setSharedAssetGalleryDataSource",
+      "def ui.reloadSharedAssetGalleryDataSource",
+      "def ui.openViewerHandleCodeGenDialog",
+      "def ui.addTriggerUpdateCallback",
+      "def ui.removeTriggerUpdateCallback",
+      "def ui.curDesktop",
+      "def ui.createRadialMenu",
+      "def ui.createRadialItem",
+      "def ui.createDialog",
+      "def ui.showFloatingParameterEditor",
+      "def ui.addEventLoopCallback",
+      "def ui.removeEventLoopCallback",
+      "def ui.postEventCallback",
+      "def ui.removePostedEventCallback",
+      "def ui.eventLoopCallbacks",
+      "def ui.waitUntil",
+      "def ui.addSelectionCallback",
+      "def ui.removeSelectionCallback",
+      "def ui.selectionCallbacks",
+      "def undos.add",
+      "def undos.disabler",
+      "def undos.group",
+      "def viewportVisualizers.isCategoryActive",
+      "def viewportVisualizers.setIsCategoryActive",
+      "def lop.reportShaderTranslation",
+      "def hmath.buildRotateZToAxis",
+      "def clone.createClone",
+      "def clone.addConnectionChangeCallback",
+      "def clone.removeConnectionChangeCallback",
+      "def clone.connectionChangeCallbacks",
+      "def clone.addImageChangeCallback",
+      "def clone.removeImageChangeCallback",
+      "def clone.imageChangeCallbacks",
+      "def dop.scriptSolverNetwork",
+      "def galleries.createGalleryEntry",
+      "def perfMon.startProfile",
+      "def perfMon.loadProfile",
+      "def perfMon.startTimedEvent",
+      "def perfMon.startEvent",
+      "def perfMon.startTimedCookEvent",
+      "def perfMon.startCookEvent",
+      "def perfMon.startPaneEvent",
+      "def playbar.addEventCallback",
+      "def playbar.removeEventCallback",
+      "def playbar.eventCallbacks",
+      "def playbar.selectionRange",
+      "def playbar.channelList",
+      "def playbar.channelListFromSelection",
+      "def playbar.channelListFromNodes",
+      "def playbar.channelListFromParms",
+      "def playbar.channelListFromParmTuples",
+      "def playbar.animBar",
+      "def properties.parmTemplate",
+      "def shelves.newShelfSet",
+      "def shelves.newShelf",
+      "def takes.currentTake",
+      "def takes.rootTake",
+      "@replace def assertTrue",
+      "@replace def clipInfo",
+      "@replace def expandString",
+      "@replace def hscriptExpandString",
+      "@replace def expandStringAtFrame",
+      "@replace def incrementNumberedString",
+      "@replace def encode",
+      "@replace def decode",
+      "@replace def thirdPartyLibraryVersions",
+      "@replace def selectedItemsAsData",
+      "@replace def itemsAsData",
+      "@replace def createItemsFromData",
+      "@replace def parmTemplateFromData",
+      "@replace def hipExtension",
+      "@type_check_only def OpNodeTypeCategory._asVoidPointer (the source defines it)",
+      "@type_check_only def ParmTuple._asVoidPointer (the source defines it)",
+      "@type_check_only def OpNode._asVoidPointer (the source defines it)",
+      "@type_check_only def SceneViewer._waitForStateExit (the source defines it)",
+      "@type_check_only def SceneViewer._currentBaseState (the source defines it)",
+      "@type_check_only def ui._getActiveRadialMenu (the source defines it)",
+      "@type_check_only def ui._setActiveRadialMenu (the source defines it)",
+      "@type_check_only def Geometry._orderedPoints (the source defines it)",
+      "@type_check_only def Geometry._guDetailHandle (the source defines it)",
+      "@type_check_only def SopNode._sendSelectionChangedEvent (the source defines it)",
+      "@type_check_only def NetworkEditor._requestZoomReset (the source defines it)",
+      "@type_check_only def NetworkEditor._requestGraphUpdate (the source defines it)",
+      "@type_check_only def OpNodeType._asVoidPointer (the source defines it)",
+      "@type_check_only def Point._getPointTransform (the source defines it)",
+      "@type_check_only def Point._getPointParent (the source defines it)",
+      "@type_check_only def GeometryViewport._queryPrimOnDrawables (the source defines it)",
+      "@type_check_only def DopData._asVoidPointer (the source defines it)",
+      "@type_check_only def Track._asVoidPointer (the source defines it)",
+      "@type_check_only def Vector2._asVoidPointer (the source defines it)",
+      "@type_check_only def Vector2.__getstate__ (the source defines it)",
+      "@type_check_only def Vector2.__setstate__ (the source defines it)",
+      "@type_check_only def Vector3._asVoidPointer (the source defines it)",
+      "@type_check_only def Vector3.__getstate__ (the source defines it)",
+      "@type_check_only def Vector3.__setstate__ (the source defines it)",
+      "@type_check_only def Vector4._asVoidPointer (the source defines it)",
+      "@type_check_only def Vector4.__getstate__ (the source defines it)",
+      "@type_check_only def Vector4.__setstate__ (the source defines it)",
+      "@type_check_only def Matrix2._asVoidPointer (the source defines it)",
+      "@type_check_only def Matrix2.__getstate__ (the source defines it)",
+      "@type_check_only def Matrix2.__setstate__ (the source defines it)",
+      "@type_check_only def Matrix3._asVoidPointer (the source defines it)",
+      "@type_check_only def Matrix3.__getstate__ (the source defines it)",
+      "@type_check_only def Matrix3.__setstate__ (the source defines it)",
+      "@type_check_only def Matrix4._asVoidPointer (the source defines it)",
+      "@type_check_only def Matrix4.__getstate__ (the source defines it)",
+      "@type_check_only def Matrix4.__setstate__ (the source defines it)",
+      "@type_check_only def BoundingBox.__str__ (the source defines it)",
+      "@type_check_only def BoundingBox.__repr__ (the source defines it)",
+      "@type_check_only def BoundingBox._asVoidPointer (the source defines it)",
+      "@type_check_only def Color._asVoidPointer (the source defines it)",
+      "@type_check_only def Quaternion._asVoidPointer (the source defines it)",
+      "@type_check_only def Ramp._asVoidPointer (the source defines it)",
+      "@type_check_only def _GUDetailHandle._asVoidPointer (the source defines it)",
+      "@type_check_only def AttribDataId.__getstate__ (the source defines it)",
+      "@type_check_only def AttribDataId.__setstate__ (the source defines it)"
+    ],
+    "whole_generation_promoted": false,
+    "native_result_sha256": "3c93c7c4f674131866156149064df78d1d07718efb6bf5d45a9c45d270696aa0",
+    "baseline_report_sha256": "24b7fab396e6ea819f060f79609755ffa44ad14e2918a014f8961d4f4c3a03d2",
+    "limits": [
+      "One existing declaration receives optional bool argument. Positional finite calls proven, no keyword convention claim.",
+      "No new owner/discovery or full denominator/whole generation credit."
+    ]
+  },
+  "actual_installed_profiles": {
+    "final": {
+      "passed": true,
+      "checks": [
+        {
+          "label": "distribution",
+          "command": [
+            "external-evidence/candidate/houdini/.venv/bin/python",
+            "-I",
+            "-c",
+            "import importlib.metadata as m, json, sys\nfrom pathlib import Path\nd=m.distribution('types-houdini')\nprint(json.dumps({'python':sys.version,'mypy':m.version('mypy'),'types-houdini':d.version,\n 'files':{str(f):str(Path(d.locate_file(f)).absolute()) for f in d.files or [] if '-stubs/' in str(f)}}))\n"
+          ],
+          "seconds": 0.1632467278977856,
+          "returncode": 0
+        },
+        {
+          "label": "installed-callers",
+          "command": [
+            "external-evidence/candidate/houdini/.venv/bin/python",
+            "-I",
+            "-m",
+            "mypy",
+            "--config-file",
+            "external-preparation/houdini-installed-check-axqt9382/sdk-qt.ini",
+            "--strict",
+            "--follow-imports=silent",
+            "--no-incremental",
+            "--cache-dir",
+            "external-preparation/houdini-installed-check-axqt9382/cache",
+            "--show-column-numbers",
+            "--show-error-codes",
+            "--no-pretty",
+            "--no-error-summary",
+            "--verbose",
+            "houdini/tests/integration/positive.py",
+            "houdini/tests/integration/negative.py",
+            "external-evidence/image_save_flip_positive.py",
+            "external-evidence/image_save_flip_negative.py",
+            "external-evidence/cop2_cooking_plane_buffer_positive.py",
+            "external-evidence/cop2_cooking_plane_buffer_negative.py",
+            "external-evidence/nanovdb_buffer_positive.py",
+            "external-evidence/nanovdb_buffer_negative.py",
+            "external-evidence/detached_attrib_buffer_positive.py",
+            "external-evidence/detached_attrib_buffer_negative.py",
+            "external-evidence/geometry_delta_buffer_positive.py",
+            "external-evidence/geometry_delta_buffer_negative.py",
+            "external-evidence/image_layer_buffer_positive.py",
+            "external-evidence/image_layer_buffer_negative.py",
+            "external-evidence/volume_buffer_positive.py",
+            "external-evidence/volume_buffer_negative.py",
+            "external-evidence/geometry_attribute_buffer_positive.py",
+            "external-evidence/geometry_attribute_buffer_negative.py",
+            "external-evidence/transport_address_result_positive.py",
+            "external-evidence/transport_address_result_negative.py",
+            "external-evidence/transport_blocking_rejection_positive.py",
+            "external-evidence/transport_blocking_rejection_negative.py",
+            "external-evidence/connection_result_precision_positive.py",
+            "external-evidence/connection_result_precision_negative.py",
+            "external-evidence/connection_result_precision_inherited_positive.py",
+            "houdini/tests/integration/apex_mapping_positive.py",
+            "external-evidence/numeric_comparison_positive.py",
+            "external-evidence/numeric_comparison_negative.py",
+            "external-evidence/vector_scalar_arithmetic_positive.py",
+            "external-evidence/vector_scalar_arithmetic_negative.py",
+            "external-evidence/quaternion_component_operations_positive.py",
+            "external-evidence/quaternion_component_operations_negative.py",
+            "external-evidence/quaternion_sequence_reuse_positive.py",
+            "external-evidence/quaternion_sequence_reuse_negative.py",
+            "external-evidence/fixed_vector_length_positive.py",
+            "external-evidence/fixed_vector_length_negative.py",
+            "external-evidence/vector_length_positive.py",
+            "external-evidence/vector_length_negative.py",
+            "external-evidence/vector_sequence_positive.py",
+            "external-evidence/vector_sequence_negative.py",
+            "external-evidence/write_pipe_constructor_positive.py",
+            "external-evidence/write_pipe_constructor_negative.py",
+            "external-evidence/transport_eof_positive.py",
+            "external-evidence/transport_eof_negative.py",
+            "external-evidence/transport_timeout_positive.py",
+            "external-evidence/transport_timeout_negative.py",
+            "external-evidence/transport_inheritance_positive.py",
+            "external-evidence/transport_inheritance_negative.py",
+            "external-evidence/matrix_flat_constructor_positive.py",
+            "external-evidence/matrix_flat_constructor_negative.py",
+            "external-evidence/matrix_binary_positive.py",
+            "external-evidence/matrix_binary_negative.py",
+            "external-evidence/quaternion_numeric_positive.py",
+            "external-evidence/quaternion_numeric_negative.py",
+            "external-evidence/matrix_reset_positive.py",
+            "external-evidence/matrix_reset_negative.py",
+            "external-evidence/lookat_positive.py",
+            "external-evidence/lookat_negative.py",
+            "external-evidence/random_seed_positive.py",
+            "external-evidence/random_seed_negative.py",
+            "external-evidence/plane_transform_positive.py",
+            "external-evidence/plane_transform_negative.py",
+            "external-evidence/transform_blend_modes_positive.py",
+            "external-evidence/transform_blend_modes_negative.py",
+            "external-evidence/local_transform_keywords_positive.py",
+            "external-evidence/local_transform_keywords_negative.py",
+            "external-evidence/geometric_predicates_positive.py",
+            "external-evidence/geometric_predicates_negative.py",
+            "external-evidence/scalar_math_positive.py",
+            "external-evidence/scalar_math_negative.py",
+            "external-evidence/identity_z_axis_positive.py",
+            "external-evidence/identity_z_axis_negative.py",
+            "external-evidence/scheduler_relay_positive.py",
+            "external-evidence/scheduler_relay_visibility.py",
+            "external-evidence/polling_route_positive.py",
+            "external-evidence/polling_route_negative.py",
+            "houdini/tests/integration/uniform_axis_positive.py",
+            "houdini/tests/integration/uniform_axis_negative.py",
+            "houdini/tests/integration/scale_shear_positive.py",
+            "houdini/tests/integration/scale_shear_negative.py",
+            "houdini/tests/integration/hmath_translate_positive.py",
+            "houdini/tests/integration/hmath_translate_negative.py",
+            "houdini/tests/integration/mq_callback_class_exports_positive.py",
+            "houdini/tests/integration/mq_callback_class_exports_negative.py",
+            "houdini/tests/integration/mq_relay_exports_positive.py"
+          ],
+          "seconds": 25.91573458700441,
+          "returncode": 1
+        },
+        {
+          "label": "generator-versions",
+          "command": [
+            "houdini/.venv/bin/python",
+            "-I",
+            "-c",
+            "import sys,importlib.metadata as m,json;print(json.dumps({'python':sys.version,'mypy':m.version('mypy'),'libcst':m.version('libcst')}))"
+          ],
+          "seconds": 0.08295020903460681,
+          "returncode": 0
+        },
+        {
+          "label": "module-export-candidate",
+          "command": [
+            "houdini/.venv/bin/python",
+            "-I",
+            "-c",
+            "import sys;sys.path.insert(0,sys.argv[1]);import stubgen_houdini_libs as g;g.run_stubgen(['--no-import','-o',sys.argv[2],sys.argv[3]])",
+            "houdini",
+            "external-preparation/houdini-installed-check-axqt9382/candidate",
+            "houdini/tests/integration/module_reexports.py"
+          ],
+          "seconds": 5.3582567719276994,
+          "returncode": 0
+        }
+      ],
+      "limitation": "Static caller and export checks only. No new native evidence or whole-API validation.",
+      "dependency_profile": {
+        "label": "installed own stubs plus SDK dependency types",
+        "sdk_types_root": "HFS/python/lib/python3.13/site-packages-forced",
+        "config": "[mypy]\n# Intentionally independent of the upstream generator's follow_imports=skip config.\n\nmypy_path = HFS/python/lib/python3.13/site-packages-forced\n\n[mypy-PySide6,PySide6.*]\nignore_errors = True\n",
+        "config_sha256": "1d3b390a27b964ea1bb76407a79189a9d9df4a899857a14ee96ded1a5008b81a",
+        "py_typed_sha256": "154d2b3a1255946ec4511a7952fdb07cfbe01a6ee9c7c6eae5dfabd460c833c1",
+        "suppressed_dependency_modules": [
+          "PySide6",
+          "PySide6.*"
+        ],
+        "limitation": "Does not prove candidate PySide6 installation, dependency stub cleanliness or native/UI behavior."
+      },
+      "versions": {
+        "python": "3.13.15 (main, Sep  1 2026, 14:18:08) [Clang 22.1.3 ]",
+        "mypy": "1.16.1",
+        "types-houdini": "22.0.508.2"
+      },
+      "wheel_sha256": "703bc49fabc4e3eb023782d034d5ec0e9041f34909acfab1d97af4a4270c6156",
+      "wheel_matches_installed_stub_files": 2165,
+      "fixture_sha256": {
+        "check_installed.py": "9183bda254a465b18b5a26f44881d71ac1ea885414593c10ad9ad0cb434d060f",
+        "positive.py": "da567f22e246d7f419063639590ebfc1792c99a8a37ecccea897f05ed866b4d2",
+        "negative.py": "3b99863dbb0785bf6e829bb955dfadfea1820b565e12bee9b5401ef3f1da56ce",
+        "mypy.ini": "96f4588a1bd3b8f50e2a71713b6348703c223b1535de13ab0fad2d8b36f772bc",
+        "expected-diagnostics.json": "8d19a0e4db3c15d1e06148bd7fc029b54fe7580e9c03feed1d231135e4849ac8",
+        "module_reexports.py": "60aeb276dec428dcb3e1403bd3ce64b0c1d99beb9a9b0326db34281ee62bfaf1"
+      },
+      "additional_fixture_sha256": {
+        "image_save_flip_positive.py": "5dfbeb156aa83e25ca6c1f80a9468ac8f285365434ee60a411721a61591fc2e1",
+        "image_save_flip_negative.py": "4e4e63b6769a344a2e56771cc64ff2173c699f4163ad67e706ec478c87424651",
+        "cop2_cooking_plane_buffer_positive.py": "a03135612c55d1b566233cab7d73fbdf47129788264df5149a99498b3ddc07ae",
+        "cop2_cooking_plane_buffer_negative.py": "b118f63fd8a4f4c78d0d303966e1001c95922388d20280ec782caeedb6f784c4",
+        "nanovdb_buffer_positive.py": "bdad20d678c208c6a90f16bbbd54bc7bdcd0678ec09dd92a381f4c13e03fd07a",
+        "nanovdb_buffer_negative.py": "7e6f12c7554b662642c1594fb15ea31558aa101e1312fcd84d369e732f6bf612",
+        "detached_attrib_buffer_positive.py": "33a7333131288ed4c2b4196191136988503b92aaedb481a38440d48c2ddb169b",
+        "detached_attrib_buffer_negative.py": "b45921c266c343aef091bd7b004a8b498c9b6fa4b21339396d7bb5934e36b852",
+        "geometry_delta_buffer_positive.py": "e54cd7cfcba066787ee922dbcb47fa111e2c38207c813e20f7f1d94e338c24e2",
+        "geometry_delta_buffer_negative.py": "1c69f8aecd2f658c93434002d353b9893caf02d5b8cb7d6437129b109124e63f",
+        "image_layer_buffer_positive.py": "1d321b7f623357cacfc5ce0e027d388122e8c31fb5bd21998b01a96ee70d3a63",
+        "image_layer_buffer_negative.py": "48eac5fc9c4421cbdb0178f8bd557eb4880356301a39be8a222690f11df32691",
+        "volume_buffer_positive.py": "c29ab13d1256ded5f65e8a2fca3ee2d797fa768fbe0efafdcfbfbae300a1788d",
+        "volume_buffer_negative.py": "7bbe2b59e3ce66edd9884b7001c92cb1f873f40decf74327d88b4106ec17f23e",
+        "geometry_attribute_buffer_positive.py": "4b56e53d7b0f6cc566a82f83ee995f8758956104931e3827014636cab5f68b79",
+        "geometry_attribute_buffer_negative.py": "5d1fa576b13c5c1e62eba4acde9ddf609381763abcc18f2a4bfb4d477dbd25d5",
+        "transport_address_result_positive.py": "39b163cb9d334025c5071672c52b689e6971c9f6e0b6fa0bf5b6d4f5adc4ab08",
+        "transport_address_result_negative.py": "df55ccf6b6a8e56af906eb4b23698811fdf9c4e927f2fe4a60c253a51e94f597",
+        "transport_blocking_rejection_positive.py": "53e87b175884d670d9235de9f645568197986aea0ef1d22c97f45c15c8a5a075",
+        "transport_blocking_rejection_negative.py": "014565af86c0285f1cf57e7d2101927b6b564ec787244b014cf8b0efa013ade1",
+        "connection_result_precision_positive.py": "b7bf82f4ab6a29d90c27c7f47b8b12d19534d280cead633c612284d56699523e",
+        "connection_result_precision_negative.py": "d61234b3624174d3472d345c526ebec1cd154ee8b3c3d67daf9479a081a5aa66",
+        "connection_result_precision_inherited_positive.py": "859b16bd1cfcbf80fc35f712901138ff6e057dc3a677b72abe3de4bd578333dd",
+        "apex_mapping_positive.py": "18754fbb634c7984361b4643e9fb38fc3fafc0a0086d49c021f05f80709f89be",
+        "numeric_comparison_positive.py": "0cf772bf377c46e795d0068a9831f1c367cda5c718cf5be1dd809976ff162237",
+        "numeric_comparison_negative.py": "94e82f721a32d3c3639899c4ad18881063f3bcd8241c990c8b8d89a054d6896f",
+        "vector_scalar_arithmetic_positive.py": "e30a71854ea7f4938516100f3c23b7efde332069197b56b1f67556592e18465e",
+        "vector_scalar_arithmetic_negative.py": "2a48052bdbb210f691e489b3857a320c89f3a78f756f4efd273a0aad1b24608c",
+        "quaternion_component_operations_positive.py": "7a06d0fccb436005bbb0f1bacf9b16acedf8766436ab2ea7affdd18c2ffbaf4b",
+        "quaternion_component_operations_negative.py": "ec795f453c9f7568919f3549fc5a5d8345a5d405858282f155f0b7aeee6f7e4e",
+        "quaternion_sequence_reuse_positive.py": "00ae179f7d4e533a95ae288b7e5f14affb5beedc8bb1f7cab6d21b17b465d0eb",
+        "quaternion_sequence_reuse_negative.py": "8932f444bafc7fc1e9b714c8a86ed56d251d3b969526c38101389be938cac1f0",
+        "fixed_vector_length_positive.py": "8a26c4211136e8e94154b1c36c92ec6cc81c49761af0b8e3d4a5c65d20ae4205",
+        "fixed_vector_length_negative.py": "b935e5e8159b04998500b73014643ecbc2e8f12d51f08d071c475c91c63ab0dd",
+        "vector_length_positive.py": "bffd4e38b7b275e875bbc15af32cfe198b1f43387507ff7bd45e12ade24f0036",
+        "vector_length_negative.py": "6cb9204ebaa949ad23331be339cd25c14e4159eb88796dc50b2314c712e2d173",
+        "vector_sequence_positive.py": "55768718ce615a8c5351ab7b64d41169faaa2575cea383dae06168927a590a34",
+        "vector_sequence_negative.py": "6178640c4b2a775ac4ea5b58468b9b4b23ff9aee0401ec382b9e0848c88a7b60",
+        "write_pipe_constructor_positive.py": "00a78fd03f34974502f2e6c73951374eb3efbbb542a4753617cf4e72647a5813",
+        "write_pipe_constructor_negative.py": "1595f33075162ee9d673b5366ba0fe134bbf5c5a549a58d53fba5f99298142ff",
+        "transport_eof_positive.py": "6d4d5fd58f7261798aa246e961256eebc7bf01887f71643fdd4739a308d31476",
+        "transport_eof_negative.py": "c99d1712657e3eab91871af58a905f15678a17350f380bac6e3d15424eb4d829",
+        "transport_timeout_positive.py": "2da676cf98582bc0a40d4fcf8576aa5cbfbec61989988688ce3f5fc5f5bf7ee8",
+        "transport_timeout_negative.py": "b26a6dc3f62fc0bea3b46082150f81840452566e7d5a3ea2f9b8ab607f981edd",
+        "transport_inheritance_positive.py": "7620eb6023caf705767d8ed7a857188416e4b9cb1cf65b85bcda444c0abf9b94",
+        "transport_inheritance_negative.py": "ece5a6b3b3acefcfd179fdf8fa82f4a728ebcaa22bcf630cd046a6608f263d10",
+        "matrix_flat_constructor_positive.py": "bdbbb3f1c6ad802bb180ae8c1bf4ef543d49c765f1f4d144ef4184101935205f",
+        "matrix_flat_constructor_negative.py": "e03d1beb99cfce943b4efbd39bf64cdfe7ad7cd2e2b387f4085ae61096788d2a",
+        "matrix_binary_positive.py": "6ef0129d56ab26d1881ec17eae205754022670db6fbb773dd98041bd2602bdef",
+        "matrix_binary_negative.py": "2446600093650435dac12598d271ee1b83ac3b973284e9206851b4c2b08c86e2",
+        "quaternion_numeric_positive.py": "773b15e354c360dddbeb7eeae164afa383389fb17785ec6cf6a43ef592648549",
+        "quaternion_numeric_negative.py": "8153a37e7f4292246f2761eaf60925b8dec238de69f10b34856a0a2c97127f09",
+        "matrix_reset_positive.py": "762d33787c015967c6d3e89ff275a748676ddaf75d03ba2bb144d423189cfb51",
+        "matrix_reset_negative.py": "9545e69894d41bb80f65a038fa9f1d1df054a26be35cb94dad19f693f7c3edbb",
+        "lookat_positive.py": "c95274193a35c9090db850739701d5a47316720d4de3c82b78be238a3d6cc1c9",
+        "lookat_negative.py": "62af7dc04b97f62e1b6efe43258118672f778b72d737ccace731b8fbad2f9041",
+        "random_seed_positive.py": "e116e425a27b5273bad4593fef79588311eb58ec6d5becc38f9b2856391cdfa8",
+        "random_seed_negative.py": "40c080fcbd2dca44a4ccdd784f6ec9856b296e619fa5163f79fafc246fd42ca4",
+        "plane_transform_positive.py": "9a4c34e85a976bcf0dba64f160b9e7ca9c241153cc42e023ef682a5f4dfddf8e",
+        "plane_transform_negative.py": "e75cba8f346051ed479907fc8d8ebfdb04bf5d2b4039bb09c7d3d31807a7dd06",
+        "transform_blend_modes_positive.py": "4a133754caa608670a54350486463e9321cc9fd2416110434fff5740b87e4368",
+        "transform_blend_modes_negative.py": "90600ff1385d90f81dba7899bffdc477183fac5d8b8cc00dfe84aea02cfa346e",
+        "local_transform_keywords_positive.py": "875603900f4cd7c523d1ac4c0ad21e2397ec22c07a293cae4b7a51952b07bc37",
+        "local_transform_keywords_negative.py": "1e3581ca83690de21507c011f2ccccf99ab141bf9f474f9fe502274ff14a5193",
+        "geometric_predicates_positive.py": "5446efc0a3081ed68e05d849324b1016051406d01190459062f63089b52766f3",
+        "geometric_predicates_negative.py": "edfd2ae84202ca91175a7e554743ce25e38a164481bb351deed2a628a9579cd6",
+        "scalar_math_positive.py": "80d4aebbcacf078cce0d40389c2c77bafee2259bdb339ac5d8e68c89be7139ac",
+        "scalar_math_negative.py": "54768ee685337067e5ab25997866c56a6fe76486083b2e8dcc99d593bd1e6105",
+        "identity_z_axis_positive.py": "b588ce0a7ec00f45944dc259bf2052dc0fcfb86a2825632bbb836728ed0b6bda",
+        "identity_z_axis_negative.py": "81aa90de7e44baa29b70ea1b55b87290ea96397a7cc014d800b1a1683988671b",
+        "scheduler_relay_positive.py": "141d907a59880d35d34bbec6113feffb176c065066990f2dd22114e8f9ee82f8",
+        "scheduler_relay_visibility.py": "996273561dea129c70aeb08777af93cb6b4966a4b63800eec8dbc8b49f1066ed",
+        "polling_route_positive.py": "5d3c5b46dfa6fb6e2568c8cc75187e9e05028705cb8847b8d188686978d87085",
+        "polling_route_negative.py": "b7a1249da0db114634e3e89616a9ef84355c05e10fa6678bc66b2ef1a7ae08b8",
+        "uniform_axis_positive.py": "42850e771039f4190bec47c8c8a594efa7ae7cf529a30400c39f2096c6d197d9",
+        "uniform_axis_negative.py": "e75320d103beb4d21fb6789192015c27fb7e7966f919f5725e9118905d8de31f",
+        "scale_shear_positive.py": "233d9df99fabf2cf2ceaafc142c820c45782cabb36133fc14f8ea34ee43ba1db",
+        "scale_shear_negative.py": "fa6c66a39a8c08e0effd401e00f5fbd385f010c91b56fd64fad6bb451fc590bd",
+        "hmath_translate_positive.py": "0ac79a4a359618fe574dff7a9c883884f248bc5545efd78af53bf367b75b2a43",
+        "hmath_translate_negative.py": "6726acc22b7b2485427fbab174a8b29074b67d26b25fd59575d8d45a06301174",
+        "mq_callback_class_exports_positive.py": "ee8552dd94be9d78666a60892be70db3df3c044c26f15aa4e70b940902d3b3da",
+        "mq_callback_class_exports_negative.py": "e357ebfd7aa7b0f30191cc3312c56c634d0379eed1f04944e1357a867b829b03",
+        "mq_relay_exports_positive.py": "b06ee7c8693b2f398135387c66121fb3149da013e59469a194edc845fc2ad743",
+        "image-save-flip-expected-diagnostics-20261208.json": "4222d5e28bad49bad1f87c0ca6b7d8dd521758b6c92aa79f5173bb943858eb15"
+      },
+      "notes": [
+        "houdini/tests/integration/hmath_translate_negative.py:2:1: note: Possible overload variants:",
+        "houdini/tests/integration/hmath_translate_negative.py:2:1: note:     def buildTranslate(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/hmath_translate_negative.py:2:1: note:     def buildTranslate(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/hmath_translate_negative.py:3:1: note: Possible overload variants:",
+        "houdini/tests/integration/hmath_translate_negative.py:3:1: note:     def buildTranslate(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/hmath_translate_negative.py:3:1: note:     def buildTranslate(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/hmath_translate_negative.py:4:1: note: Possible overload variants:",
+        "houdini/tests/integration/hmath_translate_negative.py:4:1: note:     def buildTranslate(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/hmath_translate_negative.py:4:1: note:     def buildTranslate(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:2:1: note: Possible overload variants:",
+        "houdini/tests/integration/scale_shear_negative.py:2:1: note:     def buildScale(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:2:1: note:     def buildScale(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:3:1: note: Possible overload variants:",
+        "houdini/tests/integration/scale_shear_negative.py:3:1: note:     def buildScale(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:3:1: note:     def buildScale(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:4:1: note: Possible overload variants:",
+        "houdini/tests/integration/scale_shear_negative.py:4:1: note:     def buildScale(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:4:1: note:     def buildScale(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:5:1: note: Possible overload variants:",
+        "houdini/tests/integration/scale_shear_negative.py:5:1: note:     def buildShear(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:5:1: note:     def buildShear(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:6:1: note: Possible overload variants:",
+        "houdini/tests/integration/scale_shear_negative.py:6:1: note:     def buildShear(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:6:1: note:     def buildShear(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:7:1: note: Possible overload variants:",
+        "houdini/tests/integration/scale_shear_negative.py:7:1: note:     def buildShear(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:7:1: note:     def buildShear(_FloatSequence, /) -> Matrix4",
+        "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi:55013:5: note: \"combineLocalTransform\" of \"hmath\" defined here",
+        "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi:55025:5: note: \"extractLocalTransform\" of \"hmath\" defined here",
+        "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi:55025:5: note: \"extractLocalTransform\" of \"hmath\" defined here",
+        "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi:55025:5: note: \"extractLocalTransform\" of \"hmath\" defined here",
+        "external-evidence/matrix_flat_constructor_negative.py:3:13: note: Following member(s) of \"str\" have conflicts:",
+        "external-evidence/matrix_flat_constructor_negative.py:3:13: note:     Expected:",
+        "external-evidence/matrix_flat_constructor_negative.py:3:13: note:         def __getitem__(self, int, /) -> float",
+        "external-evidence/matrix_flat_constructor_negative.py:3:13: note:     Got:",
+        "external-evidence/matrix_flat_constructor_negative.py:3:13: note:         def __getitem__(self, SupportsIndex | slice[Any, Any, Any], /) -> str",
+        "external-evidence/matrix_flat_constructor_negative.py:4:13: note: Following member(s) of \"str\" have conflicts:",
+        "external-evidence/matrix_flat_constructor_negative.py:4:13: note:     Expected:",
+        "external-evidence/matrix_flat_constructor_negative.py:4:13: note:         def __getitem__(self, int, /) -> float",
+        "external-evidence/matrix_flat_constructor_negative.py:4:13: note:     Got:",
+        "external-evidence/matrix_flat_constructor_negative.py:4:13: note:         def __getitem__(self, SupportsIndex | slice[Any, Any, Any], /) -> str",
+        "external-evidence/matrix_flat_constructor_negative.py:5:13: note: Following member(s) of \"str\" have conflicts:",
+        "external-evidence/matrix_flat_constructor_negative.py:5:13: note:     Expected:",
+        "external-evidence/matrix_flat_constructor_negative.py:5:13: note:         def __getitem__(self, int, /) -> float",
+        "external-evidence/matrix_flat_constructor_negative.py:5:13: note:     Got:",
+        "external-evidence/matrix_flat_constructor_negative.py:5:13: note:         def __getitem__(self, SupportsIndex | slice[Any, Any, Any], /) -> str",
+        "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/haio-stubs/__init__.pyi:162:5: note: \"WritePipeTransport\" defined here",
+        "external-evidence/connection_result_precision_negative.py:4:5: note: Possible overload variants:",
+        "external-evidence/connection_result_precision_negative.py:4:5: note:     def inputsWithIndices(self, ignore_network_dots: bool = ..., ignore_subnet_indirect_inputs: bool = ..., use_names: Literal[False] = ...) -> list[tuple[NetworkMovableItem, int, int]]",
+        "external-evidence/connection_result_precision_negative.py:4:5: note:     def inputsWithIndices(self, ignore_network_dots: bool, ignore_subnet_indirect_inputs: bool, use_names: Literal[True]) -> list[tuple[NetworkMovableItem, str, str]]",
+        "external-evidence/connection_result_precision_negative.py:4:5: note:     def inputsWithIndices(self, ignore_network_dots: bool = ..., ignore_subnet_indirect_inputs: bool = ..., *, use_names: Literal[True]) -> list[tuple[NetworkMovableItem, str, str]]",
+        "external-evidence/connection_result_precision_negative.py:4:5: note:     def inputsWithIndices(self, ignore_network_dots: bool = ..., ignore_subnet_indirect_inputs: bool = ..., use_names: bool = ...) -> list[tuple[NetworkMovableItem, int, int]] | list[tuple[NetworkMovableItem, str, str]]",
+        "external-evidence/connection_result_precision_negative.py:7:5: note: Possible overload variants:",
+        "external-evidence/connection_result_precision_negative.py:7:5: note:     def outputsWithIndices(self, ignore_network_dots: bool = ..., use_names: Literal[False] = ...) -> list[tuple[NetworkMovableItem, int, int]]",
+        "external-evidence/connection_result_precision_negative.py:7:5: note:     def outputsWithIndices(self, ignore_network_dots: bool, use_names: Literal[True]) -> list[tuple[NetworkMovableItem, str, str]]",
+        "external-evidence/connection_result_precision_negative.py:7:5: note:     def outputsWithIndices(self, ignore_network_dots: bool = ..., *, use_names: Literal[True]) -> list[tuple[NetworkMovableItem, str, str]]",
+        "external-evidence/connection_result_precision_negative.py:7:5: note:     def outputsWithIndices(self, ignore_network_dots: bool = ..., use_names: bool = ...) -> list[tuple[NetworkMovableItem, int, int]] | list[tuple[NetworkMovableItem, str, str]]",
+        "external-evidence/connection_result_precision_negative.py:10:5: note: Possible overload variants:",
+        "external-evidence/connection_result_precision_negative.py:10:5: note:     def inputsWithIndices(self, ignore_network_dots: bool = ..., ignore_subnet_indirect_inputs: bool = ..., use_names: Literal[False] = ...) -> list[tuple[NetworkMovableItem, int, int]]",
+        "external-evidence/connection_result_precision_negative.py:10:5: note:     def inputsWithIndices(self, ignore_network_dots: bool, ignore_subnet_indirect_inputs: bool, use_names: Literal[True]) -> list[tuple[NetworkMovableItem, str, str]]",
+        "external-evidence/connection_result_precision_negative.py:10:5: note:     def inputsWithIndices(self, ignore_network_dots: bool = ..., ignore_subnet_indirect_inputs: bool = ..., *, use_names: Literal[True]) -> list[tuple[NetworkMovableItem, str, str]]",
+        "external-evidence/connection_result_precision_negative.py:10:5: note:     def inputsWithIndices(self, ignore_network_dots: bool = ..., ignore_subnet_indirect_inputs: bool = ..., use_names: bool = ...) -> list[tuple[NetworkMovableItem, int, int]] | list[tuple[NetworkMovableItem, str, str]]",
+        "external-evidence/connection_result_precision_negative.py:13:5: note: Possible overload variants:",
+        "external-evidence/connection_result_precision_negative.py:13:5: note:     def outputsWithIndices(self, ignore_network_dots: bool = ..., use_names: Literal[False] = ...) -> list[tuple[NetworkMovableItem, int, int]]",
+        "external-evidence/connection_result_precision_negative.py:13:5: note:     def outputsWithIndices(self, ignore_network_dots: bool, use_names: Literal[True]) -> list[tuple[NetworkMovableItem, str, str]]",
+        "external-evidence/connection_result_precision_negative.py:13:5: note:     def outputsWithIndices(self, ignore_network_dots: bool = ..., *, use_names: Literal[True]) -> list[tuple[NetworkMovableItem, str, str]]",
+        "external-evidence/connection_result_precision_negative.py:13:5: note:     def outputsWithIndices(self, ignore_network_dots: bool = ..., use_names: bool = ...) -> list[tuple[NetworkMovableItem, int, int]] | list[tuple[NetworkMovableItem, str, str]]",
+        "external-evidence/transport_blocking_rejection_negative.py:5:5: note: Possible overload variants:",
+        "external-evidence/transport_blocking_rejection_negative.py:5:5: note:     def setblocking(self, flag: Literal[True]) -> Never",
+        "external-evidence/transport_blocking_rejection_negative.py:5:5: note:     def setblocking(self, flag: Literal[False]) -> None",
+        "external-evidence/transport_blocking_rejection_negative.py:5:5: note:     def setblocking(self, flag: bool) -> None",
+        "external-evidence/transport_blocking_rejection_negative.py:6:5: note: Possible overload variants:",
+        "external-evidence/transport_blocking_rejection_negative.py:6:5: note:     def setblocking(self, flag: Literal[True]) -> Never",
+        "external-evidence/transport_blocking_rejection_negative.py:6:5: note:     def setblocking(self, flag: Literal[False]) -> None",
+        "external-evidence/transport_blocking_rejection_negative.py:6:5: note:     def setblocking(self, flag: bool) -> None",
+        "external-evidence/transport_blocking_rejection_negative.py:7:5: note: Possible overload variants:",
+        "external-evidence/transport_blocking_rejection_negative.py:7:5: note:     def settimeout(self, value: None) -> Never",
+        "external-evidence/transport_blocking_rejection_negative.py:7:5: note:     def settimeout(self, value: float) -> None",
+        "external-evidence/transport_blocking_rejection_negative.py:8:5: note: Possible overload variants:",
+        "external-evidence/transport_blocking_rejection_negative.py:8:5: note:     def settimeout(self, value: None) -> Never",
+        "external-evidence/transport_blocking_rejection_negative.py:8:5: note:     def settimeout(self, value: float) -> None",
+        "external-evidence/image_layer_buffer_negative.py:4:5: note: Possible overload variants:",
+        "external-evidence/image_layer_buffer_negative.py:4:5: note:     def setAllBufferElements(self, Buffer | str, /) -> None",
+        "external-evidence/image_layer_buffer_negative.py:4:5: note:     def setAllBufferElements(self, Buffer | str, EnumValue[imageLayerStorageType], int, /) -> None",
+        "external-evidence/image_layer_buffer_negative.py:5:5: note: Possible overload variants:",
+        "external-evidence/image_layer_buffer_negative.py:5:5: note:     def setAllBufferElements(self, Buffer | str, /) -> None",
+        "external-evidence/image_layer_buffer_negative.py:5:5: note:     def setAllBufferElements(self, Buffer | str, EnumValue[imageLayerStorageType], int, /) -> None",
+        "external-evidence/image_layer_buffer_negative.py:6:5: note: Possible overload variants:",
+        "external-evidence/image_layer_buffer_negative.py:6:5: note:     def setAllBufferElements(self, Buffer | str, /) -> None",
+        "external-evidence/image_layer_buffer_negative.py:6:5: note:     def setAllBufferElements(self, Buffer | str, EnumValue[imageLayerStorageType], int, /) -> None",
+        "external-evidence/image_layer_buffer_negative.py:7:5: note: Possible overload variants:",
+        "external-evidence/image_layer_buffer_negative.py:7:5: note:     def setAllBufferElements(self, Buffer | str, /) -> None",
+        "external-evidence/image_layer_buffer_negative.py:7:5: note:     def setAllBufferElements(self, Buffer | str, EnumValue[imageLayerStorageType], int, /) -> None",
+        "external-evidence/image_layer_buffer_negative.py:8:5: note: Possible overload variants:",
+        "external-evidence/image_layer_buffer_negative.py:8:5: note:     def setAllBufferElements(self, Buffer | str, /) -> None",
+        "external-evidence/image_layer_buffer_negative.py:8:5: note:     def setAllBufferElements(self, Buffer | str, EnumValue[imageLayerStorageType], int, /) -> None",
+        "external-evidence/image_layer_buffer_negative.py:9:5: note: Possible overload variants:",
+        "external-evidence/image_layer_buffer_negative.py:9:5: note:     def setAllBufferElements(self, Buffer | str, /) -> None",
+        "external-evidence/image_layer_buffer_negative.py:9:5: note:     def setAllBufferElements(self, Buffer | str, EnumValue[imageLayerStorageType], int, /) -> None"
+      ],
+      "diagnostics": {
+        "positive.py": [],
+        "negative.py": [
+          [
+            8,
+            45,
+            "assignment"
+          ],
+          [
+            10,
+            5,
+            "union-attr"
+          ],
+          [
+            12,
+            29,
+            "assignment"
+          ],
+          [
+            13,
+            33,
+            "arg-type"
+          ],
+          [
+            14,
+            24,
+            "arg-type"
+          ],
+          [
+            14,
+            29,
+            "arg-type"
+          ],
+          [
+            18,
+            15,
+            "arg-type"
+          ],
+          [
+            19,
+            29,
+            "list-item"
+          ],
+          [
+            20,
+            31,
+            "arg-type"
+          ]
+        ],
+        "hmath_translate_positive.py": [],
+        "hmath_translate_negative.py": [
+          [
+            2,
+            1,
+            "call-overload"
+          ],
+          [
+            3,
+            1,
+            "call-overload"
+          ],
+          [
+            4,
+            1,
+            "call-overload"
+          ]
+        ],
+        "scale_shear_positive.py": [],
+        "scale_shear_negative.py": [
+          [
+            2,
+            1,
+            "call-overload"
+          ],
+          [
+            3,
+            1,
+            "call-overload"
+          ],
+          [
+            4,
+            1,
+            "call-overload"
+          ],
+          [
+            5,
+            1,
+            "call-overload"
+          ],
+          [
+            6,
+            1,
+            "call-overload"
+          ],
+          [
+            7,
+            1,
+            "call-overload"
+          ]
+        ],
+        "uniform_axis_positive.py": [],
+        "uniform_axis_negative.py": [
+          [
+            2,
+            23,
+            "assignment"
+          ],
+          [
+            3,
+            26,
+            "assignment"
+          ]
+        ],
+        "mq_callback_class_exports_positive.py": [],
+        "mq_callback_class_exports_negative.py": [
+          [
+            19,
+            10,
+            "assignment"
+          ],
+          [
+            20,
+            10,
+            "assignment"
+          ],
+          [
+            21,
+            10,
+            "assignment"
+          ],
+          [
+            22,
+            10,
+            "assignment"
+          ],
+          [
+            23,
+            10,
+            "assignment"
+          ],
+          [
+            24,
+            10,
+            "assignment"
+          ],
+          [
+            25,
+            10,
+            "assignment"
+          ],
+          [
+            26,
+            10,
+            "assignment"
+          ],
+          [
+            27,
+            10,
+            "assignment"
+          ],
+          [
+            28,
+            10,
+            "assignment"
+          ]
+        ],
+        "mq_relay_exports_positive.py": [],
+        "polling_route_positive.py": [],
+        "polling_route_negative.py": [
+          [
+            1,
+            1,
+            "attr-defined"
+          ],
+          [
+            2,
+            1,
+            "attr-defined"
+          ]
+        ],
+        "scheduler_relay_positive.py": [],
+        "scheduler_relay_visibility.py": [
+          [
+            1,
+            1,
+            "attr-defined"
+          ],
+          [
+            2,
+            1,
+            "attr-defined"
+          ]
+        ],
+        "identity_z_axis_positive.py": [],
+        "identity_z_axis_negative.py": [
+          [
+            2,
+            26,
+            "assignment"
+          ],
+          [
+            3,
+            26,
+            "assignment"
+          ]
+        ],
+        "scalar_math_positive.py": [],
+        "scalar_math_negative.py": [
+          [
+            2,
+            24,
+            "assignment"
+          ],
+          [
+            3,
+            24,
+            "assignment"
+          ],
+          [
+            4,
+            19,
+            "assignment"
+          ],
+          [
+            5,
+            21,
+            "assignment"
+          ],
+          [
+            6,
+            21,
+            "assignment"
+          ],
+          [
+            7,
+            21,
+            "assignment"
+          ],
+          [
+            8,
+            20,
+            "assignment"
+          ],
+          [
+            9,
+            21,
+            "assignment"
+          ],
+          [
+            10,
+            22,
+            "assignment"
+          ],
+          [
+            11,
+            20,
+            "assignment"
+          ]
+        ],
+        "geometric_predicates_positive.py": [],
+        "geometric_predicates_negative.py": [
+          [
+            2,
+            24,
+            "assignment"
+          ],
+          [
+            3,
+            24,
+            "assignment"
+          ],
+          [
+            4,
+            24,
+            "assignment"
+          ],
+          [
+            5,
+            24,
+            "assignment"
+          ]
+        ],
+        "local_transform_keywords_positive.py": [],
+        "local_transform_keywords_negative.py": [
+          [
+            6,
+            1,
+            "call-arg"
+          ],
+          [
+            8,
+            1,
+            "call-arg"
+          ],
+          [
+            10,
+            39,
+            "arg-type"
+          ],
+          [
+            12,
+            1,
+            "call-arg"
+          ],
+          [
+            14,
+            1,
+            "call-arg"
+          ],
+          [
+            16,
+            1,
+            "call-arg"
+          ],
+          [
+            18,
+            1,
+            "call-arg"
+          ]
+        ],
+        "transform_blend_modes_positive.py": [],
+        "transform_blend_modes_negative.py": [
+          [
+            5,
+            63,
+            "arg-type"
+          ],
+          [
+            6,
+            63,
+            "arg-type"
+          ],
+          [
+            7,
+            84,
+            "arg-type"
+          ],
+          [
+            8,
+            84,
+            "arg-type"
+          ]
+        ],
+        "plane_transform_positive.py": [],
+        "plane_transform_negative.py": [
+          [
+            4,
+            30,
+            "arg-type"
+          ],
+          [
+            5,
+            5,
+            "call-arg"
+          ],
+          [
+            6,
+            30,
+            "arg-type"
+          ],
+          [
+            7,
+            75,
+            "arg-type"
+          ]
+        ],
+        "random_seed_positive.py": [],
+        "random_seed_negative.py": [
+          [
+            4,
+            20,
+            "arg-type"
+          ],
+          [
+            5,
+            5,
+            "call-arg"
+          ]
+        ],
+        "lookat_positive.py": [],
+        "lookat_negative.py": [
+          [
+            4,
+            33,
+            "arg-type"
+          ],
+          [
+            5,
+            5,
+            "call-arg"
+          ]
+        ],
+        "matrix_reset_positive.py": [],
+        "matrix_reset_negative.py": [
+          [
+            3,
+            1,
+            "call-arg"
+          ],
+          [
+            4,
+            1,
+            "call-arg"
+          ],
+          [
+            5,
+            1,
+            "call-arg"
+          ],
+          [
+            6,
+            1,
+            "call-arg"
+          ],
+          [
+            7,
+            1,
+            "call-arg"
+          ],
+          [
+            8,
+            1,
+            "call-arg"
+          ]
+        ],
+        "quaternion_numeric_positive.py": [],
+        "quaternion_numeric_negative.py": [
+          [
+            4,
+            1,
+            "call-arg"
+          ],
+          [
+            5,
+            1,
+            "call-arg"
+          ],
+          [
+            6,
+            1,
+            "call-arg"
+          ],
+          [
+            7,
+            1,
+            "call-arg"
+          ],
+          [
+            8,
+            7,
+            "arg-type"
+          ]
+        ],
+        "matrix_binary_positive.py": [],
+        "matrix_binary_negative.py": [
+          [
+            4,
+            6,
+            "operator"
+          ],
+          [
+            5,
+            6,
+            "operator"
+          ],
+          [
+            6,
+            12,
+            "arg-type"
+          ],
+          [
+            8,
+            6,
+            "operator"
+          ],
+          [
+            9,
+            6,
+            "operator"
+          ],
+          [
+            10,
+            12,
+            "arg-type"
+          ],
+          [
+            12,
+            6,
+            "operator"
+          ],
+          [
+            13,
+            6,
+            "operator"
+          ],
+          [
+            14,
+            12,
+            "arg-type"
+          ]
+        ],
+        "matrix_flat_constructor_positive.py": [],
+        "matrix_flat_constructor_negative.py": [
+          [
+            3,
+            13,
+            "arg-type"
+          ],
+          [
+            4,
+            13,
+            "arg-type"
+          ],
+          [
+            5,
+            13,
+            "arg-type"
+          ]
+        ],
+        "transport_inheritance_positive.py": [],
+        "transport_inheritance_negative.py": [
+          [
+            4,
+            5,
+            "call-arg"
+          ]
+        ],
+        "transport_timeout_positive.py": [],
+        "transport_timeout_negative.py": [
+          [
+            3,
+            5,
+            "call-arg"
+          ]
+        ],
+        "transport_eof_positive.py": [],
+        "transport_eof_negative.py": [
+          [
+            3,
+            5,
+            "call-arg"
+          ]
+        ],
+        "write_pipe_constructor_positive.py": [],
+        "write_pipe_constructor_negative.py": [
+          [
+            6,
+            5,
+            "call-arg"
+          ]
+        ],
+        "vector_sequence_positive.py": [],
+        "vector_sequence_negative.py": [
+          [
+            4,
+            7,
+            "index"
+          ],
+          [
+            5,
+            12,
+            "assignment"
+          ],
+          [
+            6,
+            7,
+            "index"
+          ],
+          [
+            7,
+            12,
+            "assignment"
+          ]
+        ],
+        "vector_length_negative.py": [
+          [
+            4,
+            20,
+            "assignment"
+          ],
+          [
+            5,
+            20,
+            "assignment"
+          ]
+        ],
+        "vector_length_positive.py": [],
+        "fixed_vector_length_positive.py": [],
+        "fixed_vector_length_negative.py": [
+          [
+            5,
+            28,
+            "assignment"
+          ],
+          [
+            6,
+            28,
+            "assignment"
+          ],
+          [
+            7,
+            28,
+            "assignment"
+          ],
+          [
+            8,
+            28,
+            "assignment"
+          ]
+        ],
+        "quaternion_sequence_reuse_positive.py": [],
+        "quaternion_sequence_reuse_negative.py": [
+          [
+            4,
+            30,
+            "assignment"
+          ],
+          [
+            5,
+            28,
+            "assignment"
+          ]
+        ],
+        "quaternion_component_operations_positive.py": [],
+        "quaternion_component_operations_negative.py": [
+          [
+            4,
+            15,
+            "operator"
+          ],
+          [
+            5,
+            15,
+            "operator"
+          ],
+          [
+            6,
+            15,
+            "operator"
+          ],
+          [
+            7,
+            22,
+            "assignment"
+          ],
+          [
+            8,
+            13,
+            "arg-type"
+          ]
+        ],
+        "vector_scalar_arithmetic_positive.py": [],
+        "vector_scalar_arithmetic_negative.py": [
+          [
+            4,
+            15,
+            "operator"
+          ],
+          [
+            5,
+            15,
+            "operator"
+          ],
+          [
+            6,
+            15,
+            "operator"
+          ],
+          [
+            7,
+            16,
+            "operator"
+          ],
+          [
+            8,
+            19,
+            "operator"
+          ],
+          [
+            9,
+            15,
+            "arg-type"
+          ],
+          [
+            10,
+            5,
+            "call-arg"
+          ],
+          [
+            11,
+            15,
+            "operator"
+          ],
+          [
+            12,
+            15,
+            "operator"
+          ],
+          [
+            13,
+            15,
+            "operator"
+          ],
+          [
+            14,
+            16,
+            "operator"
+          ],
+          [
+            15,
+            19,
+            "operator"
+          ],
+          [
+            16,
+            15,
+            "arg-type"
+          ]
+        ],
+        "numeric_comparison_positive.py": [],
+        "numeric_comparison_negative.py": [
+          [
+            4,
+            19,
+            "arg-type"
+          ],
+          [
+            5,
+            32,
+            "arg-type"
+          ],
+          [
+            6,
+            19,
+            "arg-type"
+          ],
+          [
+            7,
+            32,
+            "arg-type"
+          ],
+          [
+            8,
+            19,
+            "arg-type"
+          ],
+          [
+            9,
+            32,
+            "arg-type"
+          ],
+          [
+            10,
+            21,
+            "arg-type"
+          ],
+          [
+            11,
+            34,
+            "arg-type"
+          ],
+          [
+            12,
+            19,
+            "arg-type"
+          ],
+          [
+            13,
+            32,
+            "arg-type"
+          ]
+        ],
+        "connection_result_precision_positive.py": [],
+        "connection_result_precision_inherited_positive.py": [],
+        "connection_result_precision_negative.py": [
+          [
+            4,
+            5,
+            "call-overload"
+          ],
+          [
+            5,
+            91,
+            "assignment"
+          ],
+          [
+            6,
+            89,
+            "assignment"
+          ],
+          [
+            7,
+            5,
+            "call-overload"
+          ],
+          [
+            8,
+            92,
+            "assignment"
+          ],
+          [
+            9,
+            90,
+            "assignment"
+          ],
+          [
+            10,
+            5,
+            "call-overload"
+          ],
+          [
+            11,
+            90,
+            "assignment"
+          ],
+          [
+            12,
+            88,
+            "assignment"
+          ],
+          [
+            13,
+            5,
+            "call-overload"
+          ],
+          [
+            14,
+            91,
+            "assignment"
+          ],
+          [
+            15,
+            89,
+            "assignment"
+          ]
+        ],
+        "apex_mapping_positive.py": [
+          [
+            6,
+            5,
+            "assert-type"
+          ],
+          [
+            7,
+            5,
+            "assert-type"
+          ]
+        ],
+        "transport_blocking_rejection_positive.py": [],
+        "transport_blocking_rejection_negative.py": [
+          [
+            5,
+            5,
+            "call-overload"
+          ],
+          [
+            6,
+            5,
+            "call-overload"
+          ],
+          [
+            7,
+            5,
+            "call-overload"
+          ],
+          [
+            8,
+            5,
+            "call-overload"
+          ]
+        ],
+        "transport_address_result_positive.py": [],
+        "transport_address_result_negative.py": [
+          [
+            5,
+            5,
+            "attr-defined"
+          ],
+          [
+            6,
+            5,
+            "attr-defined"
+          ]
+        ],
+        "geometry_attribute_buffer_positive.py": [],
+        "geometry_attribute_buffer_negative.py": [
+          [
+            5,
+            66,
+            "arg-type"
+          ],
+          [
+            6,
+            82,
+            "arg-type"
+          ],
+          [
+            7,
+            64,
+            "arg-type"
+          ],
+          [
+            8,
+            78,
+            "arg-type"
+          ],
+          [
+            9,
+            65,
+            "arg-type"
+          ],
+          [
+            10,
+            81,
+            "arg-type"
+          ],
+          [
+            11,
+            63,
+            "arg-type"
+          ],
+          [
+            12,
+            77,
+            "arg-type"
+          ],
+          [
+            13,
+            67,
+            "arg-type"
+          ],
+          [
+            14,
+            83,
+            "arg-type"
+          ],
+          [
+            15,
+            65,
+            "arg-type"
+          ],
+          [
+            16,
+            79,
+            "arg-type"
+          ]
+        ],
+        "volume_buffer_positive.py": [],
+        "volume_buffer_negative.py": [
+          [
+            5,
+            35,
+            "arg-type"
+          ],
+          [
+            6,
+            35,
+            "arg-type"
+          ],
+          [
+            7,
+            36,
+            "arg-type"
+          ],
+          [
+            8,
+            36,
+            "arg-type"
+          ],
+          [
+            9,
+            41,
+            "arg-type"
+          ],
+          [
+            10,
+            47,
+            "arg-type"
+          ]
+        ],
+        "image_layer_buffer_positive.py": [],
+        "image_layer_buffer_negative.py": [
+          [
+            4,
+            5,
+            "call-overload"
+          ],
+          [
+            5,
+            5,
+            "call-overload"
+          ],
+          [
+            6,
+            5,
+            "call-overload"
+          ],
+          [
+            7,
+            5,
+            "call-overload"
+          ],
+          [
+            8,
+            5,
+            "call-overload"
+          ],
+          [
+            9,
+            5,
+            "call-overload"
+          ]
+        ],
+        "geometry_delta_buffer_positive.py": [],
+        "geometry_delta_buffer_negative.py": [
+          [
+            5,
+            39,
+            "arg-type"
+          ],
+          [
+            6,
+            39,
+            "arg-type"
+          ],
+          [
+            7,
+            39,
+            "arg-type"
+          ],
+          [
+            8,
+            39,
+            "arg-type"
+          ],
+          [
+            9,
+            44,
+            "arg-type"
+          ],
+          [
+            10,
+            44,
+            "arg-type"
+          ]
+        ],
+        "detached_attrib_buffer_positive.py": [],
+        "detached_attrib_buffer_negative.py": [
+          [
+            5,
+            40,
+            "arg-type"
+          ],
+          [
+            6,
+            40,
+            "arg-type"
+          ],
+          [
+            7,
+            40,
+            "arg-type"
+          ],
+          [
+            8,
+            40,
+            "arg-type"
+          ]
+        ],
+        "nanovdb_buffer_positive.py": [],
+        "nanovdb_buffer_negative.py": [
+          [
+            5,
+            33,
+            "arg-type"
+          ],
+          [
+            6,
+            33,
+            "arg-type"
+          ],
+          [
+            7,
+            33,
+            "arg-type"
+          ],
+          [
+            8,
+            33,
+            "arg-type"
+          ]
+        ],
+        "cop2_cooking_plane_buffer_positive.py": [],
+        "cop2_cooking_plane_buffer_negative.py": [
+          [
+            5,
+            43,
+            "arg-type"
+          ],
+          [
+            6,
+            43,
+            "arg-type"
+          ],
+          [
+            7,
+            43,
+            "arg-type"
+          ],
+          [
+            8,
+            43,
+            "arg-type"
+          ]
+        ],
+        "image_save_flip_positive.py": [],
+        "image_save_flip_negative.py": [
+          [
+            7,
+            29,
+            "arg-type"
+          ],
+          [
+            8,
+            37,
+            "arg-type"
+          ],
+          [
+            9,
+            54,
+            "arg-type"
+          ]
+        ]
+      },
+      "providers": {
+        "hou": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "pdg": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/__init__.pyi",
+        "_pdg": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdg-stubs/__init__.pyi",
+        "_pdgutils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdgutils-stubs/__init__.pyi",
+        "hwebserver": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hwebserver-stubs/__init__.pyi",
+        "haio": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/haio-stubs/__init__.pyi",
+        "hrecipes.rtypes": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "pdg.callback": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/callback.pyi",
+        "pdg.types.schedulers.pythonscheduler": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/schedulers/pythonscheduler.pyi",
+        "pdg.scheduler": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/scheduler.pyi",
+        "pdg.types.schedulers.prtractor": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/schedulers/prtractor.pyi",
+        "pdg.utils.mq": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/utils/mq.pyi",
+        "pdg.utils.simple_mq": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/utils/simple_mq.pyi",
+        "pdgutils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdgutils-stubs/__init__.pyi",
+        "pdg.types.houdini.hqueue": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/houdini/hqueue.pyi",
+        "pdg.job.callbackserver": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/callbackserver.pyi",
+        "pdg.job.eventdispatch": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/eventdispatch.pyi",
+        "pdgjob.pdgmq": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdgjob-stubs/pdgmq.pyi",
+        "pdg.types.schedulers.local": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/schedulers/local.pyi",
+        "pdg.types.schedulers.tbdeadline": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/schedulers/tbdeadline.pyi",
+        "pdg.types.schedulers.tbdeadline_utils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/schedulers/tbdeadline_utils.pyi",
+        "pdg.utils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/utils/__init__.pyi",
+        "pdg.hda.ropconfig": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/hda/ropconfig.pyi",
+        "pdg.parms": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/parms.pyi",
+        "pdg.hda.ropwrapper": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/hda/ropwrapper.pyi",
+        "pdg.job.mqrelay": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/mqrelay.pyi"
+      },
+      "provider_scope": {
+        "requested": "loaded",
+        "mandatory": [
+          "_pdg",
+          "_pdgutils",
+          "haio",
+          "hou",
+          "hrecipes.rtypes",
+          "hwebserver",
+          "pdg"
+        ],
+        "validated": [
+          "_pdg",
+          "_pdgutils",
+          "haio",
+          "hou",
+          "hrecipes.rtypes",
+          "hwebserver",
+          "pdg",
+          "pdg.callback",
+          "pdg.hda.ropconfig",
+          "pdg.hda.ropwrapper",
+          "pdg.job.callbackserver",
+          "pdg.job.eventdispatch",
+          "pdg.job.mqrelay",
+          "pdg.parms",
+          "pdg.scheduler",
+          "pdg.types.houdini.hqueue",
+          "pdg.types.schedulers.local",
+          "pdg.types.schedulers.prtractor",
+          "pdg.types.schedulers.pythonscheduler",
+          "pdg.types.schedulers.tbdeadline",
+          "pdg.types.schedulers.tbdeadline_utils",
+          "pdg.utils",
+          "pdg.utils.mq",
+          "pdg.utils.simple_mq",
+          "pdgjob.pdgmq",
+          "pdgutils"
+        ],
+        "known_but_not_loaded": [
+          "pdg.types.utils.sql",
+          "pdg.types.utils.usdfile",
+          "pdg.types.utils.genericfile",
+          "pdg.types.utils.attribute",
+          "pdg.hda.savehda",
+          "hutil.Qt",
+          "hutil.Qt.QtCore",
+          "hutil.Qt.QtWidgets"
+        ],
+        "limitation": "Focused caller cohort only; omitted providers retain prior evidence, not new validation."
+      },
+      "dependency_providers": {
+        "PySide6.QtCore": {
+          "path": "HFS/python/lib/python3.13/site-packages-forced/PySide6/QtCore.pyi",
+          "sha256": "69eb5a7173256453c10c8c43457041b13b54a105194ed92e0e1837de9ddfa0b3"
+        },
+        "PySide6.QtWidgets": {
+          "path": "HFS/python/lib/python3.13/site-packages-forced/PySide6/QtWidgets.pyi",
+          "sha256": "c3a7ee5d1c290d9a0c0d825c1427e4923b22f003ee261e31257944e08c08f435"
+        }
+      },
+      "generator_versions": {
+        "python": "3.13.15 (main, Sep  1 2026, 14:18:08) [Clang 22.1.3 ]",
+        "mypy": "1.16.1",
+        "libcst": "1.9.0"
+      },
+      "generator_candidate": {
+        "source_sha256": {
+          "stubgen_houdini_libs.py": "c69745e4e4aa973ca86a3939a377343467ee7e6f96e2a8dd0d97c887418f39a6",
+          "annotation_overlays.py": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1"
+        },
+        "aliases": [
+          [
+            "haio",
+            "haio"
+          ]
+        ]
+      }
+    },
+    "default": {
+      "passed": true,
+      "checks": [
+        {
+          "label": "distribution",
+          "command": [
+            "external-evidence/candidate/houdini/.venv/bin/python",
+            "-I",
+            "-c",
+            "import importlib.metadata as m, json, sys\nfrom pathlib import Path\nd=m.distribution('types-houdini')\nprint(json.dumps({'python':sys.version,'mypy':m.version('mypy'),'types-houdini':d.version,\n 'files':{str(f):str(Path(d.locate_file(f)).absolute()) for f in d.files or [] if '-stubs/' in str(f)}}))\n"
+          ],
+          "seconds": 0.17788657802157104,
+          "returncode": 0
+        },
+        {
+          "label": "installed-callers",
+          "command": [
+            "external-evidence/candidate/houdini/.venv/bin/python",
+            "-I",
+            "-m",
+            "mypy",
+            "--config-file",
+            "houdini/tests/integration/mypy.ini",
+            "--strict",
+            "--follow-imports=silent",
+            "--no-incremental",
+            "--cache-dir",
+            "external-preparation/houdini-installed-check-571t8z0g/cache",
+            "--show-column-numbers",
+            "--show-error-codes",
+            "--no-pretty",
+            "--no-error-summary",
+            "--verbose",
+            "houdini/tests/integration/positive.py",
+            "houdini/tests/integration/negative.py",
+            "external-evidence/image_save_flip_positive.py",
+            "external-evidence/image_save_flip_negative.py",
+            "external-evidence/cop2_cooking_plane_buffer_positive.py",
+            "external-evidence/cop2_cooking_plane_buffer_negative.py",
+            "external-evidence/nanovdb_buffer_positive.py",
+            "external-evidence/nanovdb_buffer_negative.py",
+            "external-evidence/detached_attrib_buffer_positive.py",
+            "external-evidence/detached_attrib_buffer_negative.py",
+            "external-evidence/geometry_delta_buffer_positive.py",
+            "external-evidence/geometry_delta_buffer_negative.py",
+            "external-evidence/image_layer_buffer_positive.py",
+            "external-evidence/image_layer_buffer_negative.py",
+            "external-evidence/volume_buffer_positive.py",
+            "external-evidence/volume_buffer_negative.py",
+            "external-evidence/geometry_attribute_buffer_positive.py",
+            "external-evidence/geometry_attribute_buffer_negative.py",
+            "external-evidence/transport_address_result_positive.py",
+            "external-evidence/transport_address_result_negative.py",
+            "external-evidence/transport_blocking_rejection_positive.py",
+            "external-evidence/transport_blocking_rejection_negative.py",
+            "external-evidence/connection_result_precision_positive.py",
+            "external-evidence/connection_result_precision_negative.py",
+            "external-evidence/connection_result_precision_inherited_positive.py",
+            "houdini/tests/integration/apex_mapping_positive.py",
+            "external-evidence/numeric_comparison_positive.py",
+            "external-evidence/numeric_comparison_negative.py",
+            "external-evidence/vector_scalar_arithmetic_positive.py",
+            "external-evidence/vector_scalar_arithmetic_negative.py",
+            "external-evidence/quaternion_component_operations_positive.py",
+            "external-evidence/quaternion_component_operations_negative.py",
+            "external-evidence/quaternion_sequence_reuse_positive.py",
+            "external-evidence/quaternion_sequence_reuse_negative.py",
+            "external-evidence/fixed_vector_length_positive.py",
+            "external-evidence/fixed_vector_length_negative.py",
+            "external-evidence/vector_length_positive.py",
+            "external-evidence/vector_length_negative.py",
+            "external-evidence/vector_sequence_positive.py",
+            "external-evidence/vector_sequence_negative.py",
+            "external-evidence/write_pipe_constructor_positive.py",
+            "external-evidence/write_pipe_constructor_negative.py",
+            "external-evidence/transport_eof_positive.py",
+            "external-evidence/transport_eof_negative.py",
+            "external-evidence/transport_timeout_positive.py",
+            "external-evidence/transport_timeout_negative.py",
+            "external-evidence/transport_inheritance_positive.py",
+            "external-evidence/transport_inheritance_negative.py",
+            "external-evidence/matrix_flat_constructor_positive.py",
+            "external-evidence/matrix_flat_constructor_negative.py",
+            "external-evidence/matrix_binary_positive.py",
+            "external-evidence/matrix_binary_negative.py",
+            "external-evidence/quaternion_numeric_positive.py",
+            "external-evidence/quaternion_numeric_negative.py",
+            "external-evidence/matrix_reset_positive.py",
+            "external-evidence/matrix_reset_negative.py",
+            "external-evidence/lookat_positive.py",
+            "external-evidence/lookat_negative.py",
+            "external-evidence/random_seed_positive.py",
+            "external-evidence/random_seed_negative.py",
+            "external-evidence/plane_transform_positive.py",
+            "external-evidence/plane_transform_negative.py",
+            "external-evidence/transform_blend_modes_positive.py",
+            "external-evidence/transform_blend_modes_negative.py",
+            "external-evidence/local_transform_keywords_positive.py",
+            "external-evidence/local_transform_keywords_negative.py",
+            "external-evidence/geometric_predicates_positive.py",
+            "external-evidence/geometric_predicates_negative.py",
+            "external-evidence/scalar_math_positive.py",
+            "external-evidence/scalar_math_negative.py",
+            "external-evidence/identity_z_axis_positive.py",
+            "external-evidence/identity_z_axis_negative.py",
+            "external-evidence/scheduler_relay_positive.py",
+            "external-evidence/scheduler_relay_visibility.py",
+            "external-evidence/polling_route_positive.py",
+            "external-evidence/polling_route_negative.py",
+            "houdini/tests/integration/uniform_axis_positive.py",
+            "houdini/tests/integration/uniform_axis_negative.py",
+            "houdini/tests/integration/scale_shear_positive.py",
+            "houdini/tests/integration/scale_shear_negative.py",
+            "houdini/tests/integration/hmath_translate_positive.py",
+            "houdini/tests/integration/hmath_translate_negative.py",
+            "houdini/tests/integration/mq_callback_class_exports_positive.py",
+            "houdini/tests/integration/mq_callback_class_exports_negative.py",
+            "houdini/tests/integration/mq_relay_exports_positive.py"
+          ],
+          "seconds": 17.049510975019075,
+          "returncode": 1
+        },
+        {
+          "label": "generator-versions",
+          "command": [
+            "houdini/.venv/bin/python",
+            "-I",
+            "-c",
+            "import sys,importlib.metadata as m,json;print(json.dumps({'python':sys.version,'mypy':m.version('mypy'),'libcst':m.version('libcst')}))"
+          ],
+          "seconds": 0.10518599592614919,
+          "returncode": 0
+        },
+        {
+          "label": "module-export-candidate",
+          "command": [
+            "houdini/.venv/bin/python",
+            "-I",
+            "-c",
+            "import sys;sys.path.insert(0,sys.argv[1]);import stubgen_houdini_libs as g;g.run_stubgen(['--no-import','-o',sys.argv[2],sys.argv[3]])",
+            "houdini",
+            "external-preparation/houdini-installed-check-571t8z0g/candidate",
+            "houdini/tests/integration/module_reexports.py"
+          ],
+          "seconds": 5.499766938970424,
+          "returncode": 0
+        }
+      ],
+      "limitation": "Static caller and export checks only. No new native evidence or whole-API validation.",
+      "versions": {
+        "python": "3.13.15 (main, Sep  1 2026, 14:18:08) [Clang 22.1.3 ]",
+        "mypy": "1.16.1",
+        "types-houdini": "22.0.508.2"
+      },
+      "wheel_sha256": "703bc49fabc4e3eb023782d034d5ec0e9041f34909acfab1d97af4a4270c6156",
+      "wheel_matches_installed_stub_files": 2165,
+      "fixture_sha256": {
+        "check_installed.py": "9183bda254a465b18b5a26f44881d71ac1ea885414593c10ad9ad0cb434d060f",
+        "positive.py": "da567f22e246d7f419063639590ebfc1792c99a8a37ecccea897f05ed866b4d2",
+        "negative.py": "3b99863dbb0785bf6e829bb955dfadfea1820b565e12bee9b5401ef3f1da56ce",
+        "mypy.ini": "96f4588a1bd3b8f50e2a71713b6348703c223b1535de13ab0fad2d8b36f772bc",
+        "expected-diagnostics.json": "8d19a0e4db3c15d1e06148bd7fc029b54fe7580e9c03feed1d231135e4849ac8",
+        "module_reexports.py": "60aeb276dec428dcb3e1403bd3ce64b0c1d99beb9a9b0326db34281ee62bfaf1"
+      },
+      "additional_fixture_sha256": {
+        "image_save_flip_positive.py": "5dfbeb156aa83e25ca6c1f80a9468ac8f285365434ee60a411721a61591fc2e1",
+        "image_save_flip_negative.py": "4e4e63b6769a344a2e56771cc64ff2173c699f4163ad67e706ec478c87424651",
+        "cop2_cooking_plane_buffer_positive.py": "a03135612c55d1b566233cab7d73fbdf47129788264df5149a99498b3ddc07ae",
+        "cop2_cooking_plane_buffer_negative.py": "b118f63fd8a4f4c78d0d303966e1001c95922388d20280ec782caeedb6f784c4",
+        "nanovdb_buffer_positive.py": "bdad20d678c208c6a90f16bbbd54bc7bdcd0678ec09dd92a381f4c13e03fd07a",
+        "nanovdb_buffer_negative.py": "7e6f12c7554b662642c1594fb15ea31558aa101e1312fcd84d369e732f6bf612",
+        "detached_attrib_buffer_positive.py": "33a7333131288ed4c2b4196191136988503b92aaedb481a38440d48c2ddb169b",
+        "detached_attrib_buffer_negative.py": "b45921c266c343aef091bd7b004a8b498c9b6fa4b21339396d7bb5934e36b852",
+        "geometry_delta_buffer_positive.py": "e54cd7cfcba066787ee922dbcb47fa111e2c38207c813e20f7f1d94e338c24e2",
+        "geometry_delta_buffer_negative.py": "1c69f8aecd2f658c93434002d353b9893caf02d5b8cb7d6437129b109124e63f",
+        "image_layer_buffer_positive.py": "1d321b7f623357cacfc5ce0e027d388122e8c31fb5bd21998b01a96ee70d3a63",
+        "image_layer_buffer_negative.py": "48eac5fc9c4421cbdb0178f8bd557eb4880356301a39be8a222690f11df32691",
+        "volume_buffer_positive.py": "c29ab13d1256ded5f65e8a2fca3ee2d797fa768fbe0efafdcfbfbae300a1788d",
+        "volume_buffer_negative.py": "7bbe2b59e3ce66edd9884b7001c92cb1f873f40decf74327d88b4106ec17f23e",
+        "geometry_attribute_buffer_positive.py": "4b56e53d7b0f6cc566a82f83ee995f8758956104931e3827014636cab5f68b79",
+        "geometry_attribute_buffer_negative.py": "5d1fa576b13c5c1e62eba4acde9ddf609381763abcc18f2a4bfb4d477dbd25d5",
+        "transport_address_result_positive.py": "39b163cb9d334025c5071672c52b689e6971c9f6e0b6fa0bf5b6d4f5adc4ab08",
+        "transport_address_result_negative.py": "df55ccf6b6a8e56af906eb4b23698811fdf9c4e927f2fe4a60c253a51e94f597",
+        "transport_blocking_rejection_positive.py": "53e87b175884d670d9235de9f645568197986aea0ef1d22c97f45c15c8a5a075",
+        "transport_blocking_rejection_negative.py": "014565af86c0285f1cf57e7d2101927b6b564ec787244b014cf8b0efa013ade1",
+        "connection_result_precision_positive.py": "b7bf82f4ab6a29d90c27c7f47b8b12d19534d280cead633c612284d56699523e",
+        "connection_result_precision_negative.py": "d61234b3624174d3472d345c526ebec1cd154ee8b3c3d67daf9479a081a5aa66",
+        "connection_result_precision_inherited_positive.py": "859b16bd1cfcbf80fc35f712901138ff6e057dc3a677b72abe3de4bd578333dd",
+        "apex_mapping_positive.py": "18754fbb634c7984361b4643e9fb38fc3fafc0a0086d49c021f05f80709f89be",
+        "numeric_comparison_positive.py": "0cf772bf377c46e795d0068a9831f1c367cda5c718cf5be1dd809976ff162237",
+        "numeric_comparison_negative.py": "94e82f721a32d3c3639899c4ad18881063f3bcd8241c990c8b8d89a054d6896f",
+        "vector_scalar_arithmetic_positive.py": "e30a71854ea7f4938516100f3c23b7efde332069197b56b1f67556592e18465e",
+        "vector_scalar_arithmetic_negative.py": "2a48052bdbb210f691e489b3857a320c89f3a78f756f4efd273a0aad1b24608c",
+        "quaternion_component_operations_positive.py": "7a06d0fccb436005bbb0f1bacf9b16acedf8766436ab2ea7affdd18c2ffbaf4b",
+        "quaternion_component_operations_negative.py": "ec795f453c9f7568919f3549fc5a5d8345a5d405858282f155f0b7aeee6f7e4e",
+        "quaternion_sequence_reuse_positive.py": "00ae179f7d4e533a95ae288b7e5f14affb5beedc8bb1f7cab6d21b17b465d0eb",
+        "quaternion_sequence_reuse_negative.py": "8932f444bafc7fc1e9b714c8a86ed56d251d3b969526c38101389be938cac1f0",
+        "fixed_vector_length_positive.py": "8a26c4211136e8e94154b1c36c92ec6cc81c49761af0b8e3d4a5c65d20ae4205",
+        "fixed_vector_length_negative.py": "b935e5e8159b04998500b73014643ecbc2e8f12d51f08d071c475c91c63ab0dd",
+        "vector_length_positive.py": "bffd4e38b7b275e875bbc15af32cfe198b1f43387507ff7bd45e12ade24f0036",
+        "vector_length_negative.py": "6cb9204ebaa949ad23331be339cd25c14e4159eb88796dc50b2314c712e2d173",
+        "vector_sequence_positive.py": "55768718ce615a8c5351ab7b64d41169faaa2575cea383dae06168927a590a34",
+        "vector_sequence_negative.py": "6178640c4b2a775ac4ea5b58468b9b4b23ff9aee0401ec382b9e0848c88a7b60",
+        "write_pipe_constructor_positive.py": "00a78fd03f34974502f2e6c73951374eb3efbbb542a4753617cf4e72647a5813",
+        "write_pipe_constructor_negative.py": "1595f33075162ee9d673b5366ba0fe134bbf5c5a549a58d53fba5f99298142ff",
+        "transport_eof_positive.py": "6d4d5fd58f7261798aa246e961256eebc7bf01887f71643fdd4739a308d31476",
+        "transport_eof_negative.py": "c99d1712657e3eab91871af58a905f15678a17350f380bac6e3d15424eb4d829",
+        "transport_timeout_positive.py": "2da676cf98582bc0a40d4fcf8576aa5cbfbec61989988688ce3f5fc5f5bf7ee8",
+        "transport_timeout_negative.py": "b26a6dc3f62fc0bea3b46082150f81840452566e7d5a3ea2f9b8ab607f981edd",
+        "transport_inheritance_positive.py": "7620eb6023caf705767d8ed7a857188416e4b9cb1cf65b85bcda444c0abf9b94",
+        "transport_inheritance_negative.py": "ece5a6b3b3acefcfd179fdf8fa82f4a728ebcaa22bcf630cd046a6608f263d10",
+        "matrix_flat_constructor_positive.py": "bdbbb3f1c6ad802bb180ae8c1bf4ef543d49c765f1f4d144ef4184101935205f",
+        "matrix_flat_constructor_negative.py": "e03d1beb99cfce943b4efbd39bf64cdfe7ad7cd2e2b387f4085ae61096788d2a",
+        "matrix_binary_positive.py": "6ef0129d56ab26d1881ec17eae205754022670db6fbb773dd98041bd2602bdef",
+        "matrix_binary_negative.py": "2446600093650435dac12598d271ee1b83ac3b973284e9206851b4c2b08c86e2",
+        "quaternion_numeric_positive.py": "773b15e354c360dddbeb7eeae164afa383389fb17785ec6cf6a43ef592648549",
+        "quaternion_numeric_negative.py": "8153a37e7f4292246f2761eaf60925b8dec238de69f10b34856a0a2c97127f09",
+        "matrix_reset_positive.py": "762d33787c015967c6d3e89ff275a748676ddaf75d03ba2bb144d423189cfb51",
+        "matrix_reset_negative.py": "9545e69894d41bb80f65a038fa9f1d1df054a26be35cb94dad19f693f7c3edbb",
+        "lookat_positive.py": "c95274193a35c9090db850739701d5a47316720d4de3c82b78be238a3d6cc1c9",
+        "lookat_negative.py": "62af7dc04b97f62e1b6efe43258118672f778b72d737ccace731b8fbad2f9041",
+        "random_seed_positive.py": "e116e425a27b5273bad4593fef79588311eb58ec6d5becc38f9b2856391cdfa8",
+        "random_seed_negative.py": "40c080fcbd2dca44a4ccdd784f6ec9856b296e619fa5163f79fafc246fd42ca4",
+        "plane_transform_positive.py": "9a4c34e85a976bcf0dba64f160b9e7ca9c241153cc42e023ef682a5f4dfddf8e",
+        "plane_transform_negative.py": "e75cba8f346051ed479907fc8d8ebfdb04bf5d2b4039bb09c7d3d31807a7dd06",
+        "transform_blend_modes_positive.py": "4a133754caa608670a54350486463e9321cc9fd2416110434fff5740b87e4368",
+        "transform_blend_modes_negative.py": "90600ff1385d90f81dba7899bffdc477183fac5d8b8cc00dfe84aea02cfa346e",
+        "local_transform_keywords_positive.py": "875603900f4cd7c523d1ac4c0ad21e2397ec22c07a293cae4b7a51952b07bc37",
+        "local_transform_keywords_negative.py": "1e3581ca83690de21507c011f2ccccf99ab141bf9f474f9fe502274ff14a5193",
+        "geometric_predicates_positive.py": "5446efc0a3081ed68e05d849324b1016051406d01190459062f63089b52766f3",
+        "geometric_predicates_negative.py": "edfd2ae84202ca91175a7e554743ce25e38a164481bb351deed2a628a9579cd6",
+        "scalar_math_positive.py": "80d4aebbcacf078cce0d40389c2c77bafee2259bdb339ac5d8e68c89be7139ac",
+        "scalar_math_negative.py": "54768ee685337067e5ab25997866c56a6fe76486083b2e8dcc99d593bd1e6105",
+        "identity_z_axis_positive.py": "b588ce0a7ec00f45944dc259bf2052dc0fcfb86a2825632bbb836728ed0b6bda",
+        "identity_z_axis_negative.py": "81aa90de7e44baa29b70ea1b55b87290ea96397a7cc014d800b1a1683988671b",
+        "scheduler_relay_positive.py": "141d907a59880d35d34bbec6113feffb176c065066990f2dd22114e8f9ee82f8",
+        "scheduler_relay_visibility.py": "996273561dea129c70aeb08777af93cb6b4966a4b63800eec8dbc8b49f1066ed",
+        "polling_route_positive.py": "5d3c5b46dfa6fb6e2568c8cc75187e9e05028705cb8847b8d188686978d87085",
+        "polling_route_negative.py": "b7a1249da0db114634e3e89616a9ef84355c05e10fa6678bc66b2ef1a7ae08b8",
+        "uniform_axis_positive.py": "42850e771039f4190bec47c8c8a594efa7ae7cf529a30400c39f2096c6d197d9",
+        "uniform_axis_negative.py": "e75320d103beb4d21fb6789192015c27fb7e7966f919f5725e9118905d8de31f",
+        "scale_shear_positive.py": "233d9df99fabf2cf2ceaafc142c820c45782cabb36133fc14f8ea34ee43ba1db",
+        "scale_shear_negative.py": "fa6c66a39a8c08e0effd401e00f5fbd385f010c91b56fd64fad6bb451fc590bd",
+        "hmath_translate_positive.py": "0ac79a4a359618fe574dff7a9c883884f248bc5545efd78af53bf367b75b2a43",
+        "hmath_translate_negative.py": "6726acc22b7b2485427fbab174a8b29074b67d26b25fd59575d8d45a06301174",
+        "mq_callback_class_exports_positive.py": "ee8552dd94be9d78666a60892be70db3df3c044c26f15aa4e70b940902d3b3da",
+        "mq_callback_class_exports_negative.py": "e357ebfd7aa7b0f30191cc3312c56c634d0379eed1f04944e1357a867b829b03",
+        "mq_relay_exports_positive.py": "b06ee7c8693b2f398135387c66121fb3149da013e59469a194edc845fc2ad743",
+        "image-save-flip-expected-diagnostics-20261208.json": "4222d5e28bad49bad1f87c0ca6b7d8dd521758b6c92aa79f5173bb943858eb15"
+      },
+      "notes": [
+        "houdini/tests/integration/hmath_translate_negative.py:2:1: note: Possible overload variants:",
+        "houdini/tests/integration/hmath_translate_negative.py:2:1: note:     def buildTranslate(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/hmath_translate_negative.py:2:1: note:     def buildTranslate(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/hmath_translate_negative.py:3:1: note: Possible overload variants:",
+        "houdini/tests/integration/hmath_translate_negative.py:3:1: note:     def buildTranslate(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/hmath_translate_negative.py:3:1: note:     def buildTranslate(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/hmath_translate_negative.py:4:1: note: Possible overload variants:",
+        "houdini/tests/integration/hmath_translate_negative.py:4:1: note:     def buildTranslate(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/hmath_translate_negative.py:4:1: note:     def buildTranslate(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:2:1: note: Possible overload variants:",
+        "houdini/tests/integration/scale_shear_negative.py:2:1: note:     def buildScale(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:2:1: note:     def buildScale(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:3:1: note: Possible overload variants:",
+        "houdini/tests/integration/scale_shear_negative.py:3:1: note:     def buildScale(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:3:1: note:     def buildScale(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:4:1: note: Possible overload variants:",
+        "houdini/tests/integration/scale_shear_negative.py:4:1: note:     def buildScale(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:4:1: note:     def buildScale(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:5:1: note: Possible overload variants:",
+        "houdini/tests/integration/scale_shear_negative.py:5:1: note:     def buildShear(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:5:1: note:     def buildShear(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:6:1: note: Possible overload variants:",
+        "houdini/tests/integration/scale_shear_negative.py:6:1: note:     def buildShear(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:6:1: note:     def buildShear(_FloatSequence, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:7:1: note: Possible overload variants:",
+        "houdini/tests/integration/scale_shear_negative.py:7:1: note:     def buildShear(float, float, float, /) -> Matrix4",
+        "houdini/tests/integration/scale_shear_negative.py:7:1: note:     def buildShear(_FloatSequence, /) -> Matrix4",
+        "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi:55013:5: note: \"combineLocalTransform\" of \"hmath\" defined here",
+        "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi:55025:5: note: \"extractLocalTransform\" of \"hmath\" defined here",
+        "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi:55025:5: note: \"extractLocalTransform\" of \"hmath\" defined here",
+        "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi:55025:5: note: \"extractLocalTransform\" of \"hmath\" defined here",
+        "external-evidence/matrix_flat_constructor_negative.py:3:13: note: Following member(s) of \"str\" have conflicts:",
+        "external-evidence/matrix_flat_constructor_negative.py:3:13: note:     Expected:",
+        "external-evidence/matrix_flat_constructor_negative.py:3:13: note:         def __getitem__(self, int, /) -> float",
+        "external-evidence/matrix_flat_constructor_negative.py:3:13: note:     Got:",
+        "external-evidence/matrix_flat_constructor_negative.py:3:13: note:         def __getitem__(self, SupportsIndex | slice[Any, Any, Any], /) -> str",
+        "external-evidence/matrix_flat_constructor_negative.py:4:13: note: Following member(s) of \"str\" have conflicts:",
+        "external-evidence/matrix_flat_constructor_negative.py:4:13: note:     Expected:",
+        "external-evidence/matrix_flat_constructor_negative.py:4:13: note:         def __getitem__(self, int, /) -> float",
+        "external-evidence/matrix_flat_constructor_negative.py:4:13: note:     Got:",
+        "external-evidence/matrix_flat_constructor_negative.py:4:13: note:         def __getitem__(self, SupportsIndex | slice[Any, Any, Any], /) -> str",
+        "external-evidence/matrix_flat_constructor_negative.py:5:13: note: Following member(s) of \"str\" have conflicts:",
+        "external-evidence/matrix_flat_constructor_negative.py:5:13: note:     Expected:",
+        "external-evidence/matrix_flat_constructor_negative.py:5:13: note:         def __getitem__(self, int, /) -> float",
+        "external-evidence/matrix_flat_constructor_negative.py:5:13: note:     Got:",
+        "external-evidence/matrix_flat_constructor_negative.py:5:13: note:         def __getitem__(self, SupportsIndex | slice[Any, Any, Any], /) -> str",
+        "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/haio-stubs/__init__.pyi:162:5: note: \"WritePipeTransport\" defined here",
+        "external-evidence/connection_result_precision_negative.py:4:5: note: Possible overload variants:",
+        "external-evidence/connection_result_precision_negative.py:4:5: note:     def inputsWithIndices(self, ignore_network_dots: bool = ..., ignore_subnet_indirect_inputs: bool = ..., use_names: Literal[False] = ...) -> list[tuple[NetworkMovableItem, int, int]]",
+        "external-evidence/connection_result_precision_negative.py:4:5: note:     def inputsWithIndices(self, ignore_network_dots: bool, ignore_subnet_indirect_inputs: bool, use_names: Literal[True]) -> list[tuple[NetworkMovableItem, str, str]]",
+        "external-evidence/connection_result_precision_negative.py:4:5: note:     def inputsWithIndices(self, ignore_network_dots: bool = ..., ignore_subnet_indirect_inputs: bool = ..., *, use_names: Literal[True]) -> list[tuple[NetworkMovableItem, str, str]]",
+        "external-evidence/connection_result_precision_negative.py:4:5: note:     def inputsWithIndices(self, ignore_network_dots: bool = ..., ignore_subnet_indirect_inputs: bool = ..., use_names: bool = ...) -> list[tuple[NetworkMovableItem, int, int]] | list[tuple[NetworkMovableItem, str, str]]",
+        "external-evidence/connection_result_precision_negative.py:7:5: note: Possible overload variants:",
+        "external-evidence/connection_result_precision_negative.py:7:5: note:     def outputsWithIndices(self, ignore_network_dots: bool = ..., use_names: Literal[False] = ...) -> list[tuple[NetworkMovableItem, int, int]]",
+        "external-evidence/connection_result_precision_negative.py:7:5: note:     def outputsWithIndices(self, ignore_network_dots: bool, use_names: Literal[True]) -> list[tuple[NetworkMovableItem, str, str]]",
+        "external-evidence/connection_result_precision_negative.py:7:5: note:     def outputsWithIndices(self, ignore_network_dots: bool = ..., *, use_names: Literal[True]) -> list[tuple[NetworkMovableItem, str, str]]",
+        "external-evidence/connection_result_precision_negative.py:7:5: note:     def outputsWithIndices(self, ignore_network_dots: bool = ..., use_names: bool = ...) -> list[tuple[NetworkMovableItem, int, int]] | list[tuple[NetworkMovableItem, str, str]]",
+        "external-evidence/connection_result_precision_negative.py:10:5: note: Possible overload variants:",
+        "external-evidence/connection_result_precision_negative.py:10:5: note:     def inputsWithIndices(self, ignore_network_dots: bool = ..., ignore_subnet_indirect_inputs: bool = ..., use_names: Literal[False] = ...) -> list[tuple[NetworkMovableItem, int, int]]",
+        "external-evidence/connection_result_precision_negative.py:10:5: note:     def inputsWithIndices(self, ignore_network_dots: bool, ignore_subnet_indirect_inputs: bool, use_names: Literal[True]) -> list[tuple[NetworkMovableItem, str, str]]",
+        "external-evidence/connection_result_precision_negative.py:10:5: note:     def inputsWithIndices(self, ignore_network_dots: bool = ..., ignore_subnet_indirect_inputs: bool = ..., *, use_names: Literal[True]) -> list[tuple[NetworkMovableItem, str, str]]",
+        "external-evidence/connection_result_precision_negative.py:10:5: note:     def inputsWithIndices(self, ignore_network_dots: bool = ..., ignore_subnet_indirect_inputs: bool = ..., use_names: bool = ...) -> list[tuple[NetworkMovableItem, int, int]] | list[tuple[NetworkMovableItem, str, str]]",
+        "external-evidence/connection_result_precision_negative.py:13:5: note: Possible overload variants:",
+        "external-evidence/connection_result_precision_negative.py:13:5: note:     def outputsWithIndices(self, ignore_network_dots: bool = ..., use_names: Literal[False] = ...) -> list[tuple[NetworkMovableItem, int, int]]",
+        "external-evidence/connection_result_precision_negative.py:13:5: note:     def outputsWithIndices(self, ignore_network_dots: bool, use_names: Literal[True]) -> list[tuple[NetworkMovableItem, str, str]]",
+        "external-evidence/connection_result_precision_negative.py:13:5: note:     def outputsWithIndices(self, ignore_network_dots: bool = ..., *, use_names: Literal[True]) -> list[tuple[NetworkMovableItem, str, str]]",
+        "external-evidence/connection_result_precision_negative.py:13:5: note:     def outputsWithIndices(self, ignore_network_dots: bool = ..., use_names: bool = ...) -> list[tuple[NetworkMovableItem, int, int]] | list[tuple[NetworkMovableItem, str, str]]",
+        "external-evidence/transport_blocking_rejection_negative.py:5:5: note: Possible overload variants:",
+        "external-evidence/transport_blocking_rejection_negative.py:5:5: note:     def setblocking(self, flag: Literal[True]) -> Never",
+        "external-evidence/transport_blocking_rejection_negative.py:5:5: note:     def setblocking(self, flag: Literal[False]) -> None",
+        "external-evidence/transport_blocking_rejection_negative.py:5:5: note:     def setblocking(self, flag: bool) -> None",
+        "external-evidence/transport_blocking_rejection_negative.py:6:5: note: Possible overload variants:",
+        "external-evidence/transport_blocking_rejection_negative.py:6:5: note:     def setblocking(self, flag: Literal[True]) -> Never",
+        "external-evidence/transport_blocking_rejection_negative.py:6:5: note:     def setblocking(self, flag: Literal[False]) -> None",
+        "external-evidence/transport_blocking_rejection_negative.py:6:5: note:     def setblocking(self, flag: bool) -> None",
+        "external-evidence/transport_blocking_rejection_negative.py:7:5: note: Possible overload variants:",
+        "external-evidence/transport_blocking_rejection_negative.py:7:5: note:     def settimeout(self, value: None) -> Never",
+        "external-evidence/transport_blocking_rejection_negative.py:7:5: note:     def settimeout(self, value: float) -> None",
+        "external-evidence/transport_blocking_rejection_negative.py:8:5: note: Possible overload variants:",
+        "external-evidence/transport_blocking_rejection_negative.py:8:5: note:     def settimeout(self, value: None) -> Never",
+        "external-evidence/transport_blocking_rejection_negative.py:8:5: note:     def settimeout(self, value: float) -> None",
+        "external-evidence/image_layer_buffer_negative.py:4:5: note: Possible overload variants:",
+        "external-evidence/image_layer_buffer_negative.py:4:5: note:     def setAllBufferElements(self, Buffer | str, /) -> None",
+        "external-evidence/image_layer_buffer_negative.py:4:5: note:     def setAllBufferElements(self, Buffer | str, EnumValue[imageLayerStorageType], int, /) -> None",
+        "external-evidence/image_layer_buffer_negative.py:5:5: note: Possible overload variants:",
+        "external-evidence/image_layer_buffer_negative.py:5:5: note:     def setAllBufferElements(self, Buffer | str, /) -> None",
+        "external-evidence/image_layer_buffer_negative.py:5:5: note:     def setAllBufferElements(self, Buffer | str, EnumValue[imageLayerStorageType], int, /) -> None",
+        "external-evidence/image_layer_buffer_negative.py:6:5: note: Possible overload variants:",
+        "external-evidence/image_layer_buffer_negative.py:6:5: note:     def setAllBufferElements(self, Buffer | str, /) -> None",
+        "external-evidence/image_layer_buffer_negative.py:6:5: note:     def setAllBufferElements(self, Buffer | str, EnumValue[imageLayerStorageType], int, /) -> None",
+        "external-evidence/image_layer_buffer_negative.py:7:5: note: Possible overload variants:",
+        "external-evidence/image_layer_buffer_negative.py:7:5: note:     def setAllBufferElements(self, Buffer | str, /) -> None",
+        "external-evidence/image_layer_buffer_negative.py:7:5: note:     def setAllBufferElements(self, Buffer | str, EnumValue[imageLayerStorageType], int, /) -> None",
+        "external-evidence/image_layer_buffer_negative.py:8:5: note: Possible overload variants:",
+        "external-evidence/image_layer_buffer_negative.py:8:5: note:     def setAllBufferElements(self, Buffer | str, /) -> None",
+        "external-evidence/image_layer_buffer_negative.py:8:5: note:     def setAllBufferElements(self, Buffer | str, EnumValue[imageLayerStorageType], int, /) -> None",
+        "external-evidence/image_layer_buffer_negative.py:9:5: note: Possible overload variants:",
+        "external-evidence/image_layer_buffer_negative.py:9:5: note:     def setAllBufferElements(self, Buffer | str, /) -> None",
+        "external-evidence/image_layer_buffer_negative.py:9:5: note:     def setAllBufferElements(self, Buffer | str, EnumValue[imageLayerStorageType], int, /) -> None"
+      ],
+      "diagnostics": {
+        "positive.py": [],
+        "negative.py": [
+          [
+            8,
+            45,
+            "assignment"
+          ],
+          [
+            10,
+            5,
+            "union-attr"
+          ],
+          [
+            12,
+            29,
+            "assignment"
+          ],
+          [
+            13,
+            33,
+            "arg-type"
+          ],
+          [
+            14,
+            24,
+            "arg-type"
+          ],
+          [
+            14,
+            29,
+            "arg-type"
+          ],
+          [
+            18,
+            15,
+            "arg-type"
+          ],
+          [
+            19,
+            29,
+            "list-item"
+          ],
+          [
+            20,
+            31,
+            "arg-type"
+          ]
+        ],
+        "hmath_translate_positive.py": [],
+        "hmath_translate_negative.py": [
+          [
+            2,
+            1,
+            "call-overload"
+          ],
+          [
+            3,
+            1,
+            "call-overload"
+          ],
+          [
+            4,
+            1,
+            "call-overload"
+          ]
+        ],
+        "scale_shear_positive.py": [],
+        "scale_shear_negative.py": [
+          [
+            2,
+            1,
+            "call-overload"
+          ],
+          [
+            3,
+            1,
+            "call-overload"
+          ],
+          [
+            4,
+            1,
+            "call-overload"
+          ],
+          [
+            5,
+            1,
+            "call-overload"
+          ],
+          [
+            6,
+            1,
+            "call-overload"
+          ],
+          [
+            7,
+            1,
+            "call-overload"
+          ]
+        ],
+        "uniform_axis_positive.py": [],
+        "uniform_axis_negative.py": [
+          [
+            2,
+            23,
+            "assignment"
+          ],
+          [
+            3,
+            26,
+            "assignment"
+          ]
+        ],
+        "mq_callback_class_exports_positive.py": [],
+        "mq_callback_class_exports_negative.py": [
+          [
+            19,
+            10,
+            "assignment"
+          ],
+          [
+            20,
+            10,
+            "assignment"
+          ],
+          [
+            21,
+            10,
+            "assignment"
+          ],
+          [
+            22,
+            10,
+            "assignment"
+          ],
+          [
+            23,
+            10,
+            "assignment"
+          ],
+          [
+            24,
+            10,
+            "assignment"
+          ],
+          [
+            25,
+            10,
+            "assignment"
+          ],
+          [
+            26,
+            10,
+            "assignment"
+          ],
+          [
+            27,
+            10,
+            "assignment"
+          ],
+          [
+            28,
+            10,
+            "assignment"
+          ]
+        ],
+        "mq_relay_exports_positive.py": [],
+        "polling_route_positive.py": [],
+        "polling_route_negative.py": [
+          [
+            1,
+            1,
+            "attr-defined"
+          ],
+          [
+            2,
+            1,
+            "attr-defined"
+          ]
+        ],
+        "scheduler_relay_positive.py": [],
+        "scheduler_relay_visibility.py": [
+          [
+            1,
+            1,
+            "attr-defined"
+          ],
+          [
+            2,
+            1,
+            "attr-defined"
+          ]
+        ],
+        "identity_z_axis_positive.py": [],
+        "identity_z_axis_negative.py": [
+          [
+            2,
+            26,
+            "assignment"
+          ],
+          [
+            3,
+            26,
+            "assignment"
+          ]
+        ],
+        "scalar_math_positive.py": [],
+        "scalar_math_negative.py": [
+          [
+            2,
+            24,
+            "assignment"
+          ],
+          [
+            3,
+            24,
+            "assignment"
+          ],
+          [
+            4,
+            19,
+            "assignment"
+          ],
+          [
+            5,
+            21,
+            "assignment"
+          ],
+          [
+            6,
+            21,
+            "assignment"
+          ],
+          [
+            7,
+            21,
+            "assignment"
+          ],
+          [
+            8,
+            20,
+            "assignment"
+          ],
+          [
+            9,
+            21,
+            "assignment"
+          ],
+          [
+            10,
+            22,
+            "assignment"
+          ],
+          [
+            11,
+            20,
+            "assignment"
+          ]
+        ],
+        "geometric_predicates_positive.py": [],
+        "geometric_predicates_negative.py": [
+          [
+            2,
+            24,
+            "assignment"
+          ],
+          [
+            3,
+            24,
+            "assignment"
+          ],
+          [
+            4,
+            24,
+            "assignment"
+          ],
+          [
+            5,
+            24,
+            "assignment"
+          ]
+        ],
+        "local_transform_keywords_positive.py": [],
+        "local_transform_keywords_negative.py": [
+          [
+            6,
+            1,
+            "call-arg"
+          ],
+          [
+            8,
+            1,
+            "call-arg"
+          ],
+          [
+            10,
+            39,
+            "arg-type"
+          ],
+          [
+            12,
+            1,
+            "call-arg"
+          ],
+          [
+            14,
+            1,
+            "call-arg"
+          ],
+          [
+            16,
+            1,
+            "call-arg"
+          ],
+          [
+            18,
+            1,
+            "call-arg"
+          ]
+        ],
+        "transform_blend_modes_positive.py": [],
+        "transform_blend_modes_negative.py": [
+          [
+            5,
+            63,
+            "arg-type"
+          ],
+          [
+            6,
+            63,
+            "arg-type"
+          ],
+          [
+            7,
+            84,
+            "arg-type"
+          ],
+          [
+            8,
+            84,
+            "arg-type"
+          ]
+        ],
+        "plane_transform_positive.py": [],
+        "plane_transform_negative.py": [
+          [
+            4,
+            30,
+            "arg-type"
+          ],
+          [
+            5,
+            5,
+            "call-arg"
+          ],
+          [
+            6,
+            30,
+            "arg-type"
+          ],
+          [
+            7,
+            75,
+            "arg-type"
+          ]
+        ],
+        "random_seed_positive.py": [],
+        "random_seed_negative.py": [
+          [
+            4,
+            20,
+            "arg-type"
+          ],
+          [
+            5,
+            5,
+            "call-arg"
+          ]
+        ],
+        "lookat_positive.py": [],
+        "lookat_negative.py": [
+          [
+            4,
+            33,
+            "arg-type"
+          ],
+          [
+            5,
+            5,
+            "call-arg"
+          ]
+        ],
+        "matrix_reset_positive.py": [],
+        "matrix_reset_negative.py": [
+          [
+            3,
+            1,
+            "call-arg"
+          ],
+          [
+            4,
+            1,
+            "call-arg"
+          ],
+          [
+            5,
+            1,
+            "call-arg"
+          ],
+          [
+            6,
+            1,
+            "call-arg"
+          ],
+          [
+            7,
+            1,
+            "call-arg"
+          ],
+          [
+            8,
+            1,
+            "call-arg"
+          ]
+        ],
+        "quaternion_numeric_positive.py": [],
+        "quaternion_numeric_negative.py": [
+          [
+            4,
+            1,
+            "call-arg"
+          ],
+          [
+            5,
+            1,
+            "call-arg"
+          ],
+          [
+            6,
+            1,
+            "call-arg"
+          ],
+          [
+            7,
+            1,
+            "call-arg"
+          ],
+          [
+            8,
+            7,
+            "arg-type"
+          ]
+        ],
+        "matrix_binary_positive.py": [],
+        "matrix_binary_negative.py": [
+          [
+            4,
+            6,
+            "operator"
+          ],
+          [
+            5,
+            6,
+            "operator"
+          ],
+          [
+            6,
+            12,
+            "arg-type"
+          ],
+          [
+            8,
+            6,
+            "operator"
+          ],
+          [
+            9,
+            6,
+            "operator"
+          ],
+          [
+            10,
+            12,
+            "arg-type"
+          ],
+          [
+            12,
+            6,
+            "operator"
+          ],
+          [
+            13,
+            6,
+            "operator"
+          ],
+          [
+            14,
+            12,
+            "arg-type"
+          ]
+        ],
+        "matrix_flat_constructor_positive.py": [],
+        "matrix_flat_constructor_negative.py": [
+          [
+            3,
+            13,
+            "arg-type"
+          ],
+          [
+            4,
+            13,
+            "arg-type"
+          ],
+          [
+            5,
+            13,
+            "arg-type"
+          ]
+        ],
+        "transport_inheritance_positive.py": [],
+        "transport_inheritance_negative.py": [
+          [
+            4,
+            5,
+            "call-arg"
+          ]
+        ],
+        "transport_timeout_positive.py": [],
+        "transport_timeout_negative.py": [
+          [
+            3,
+            5,
+            "call-arg"
+          ]
+        ],
+        "transport_eof_positive.py": [],
+        "transport_eof_negative.py": [
+          [
+            3,
+            5,
+            "call-arg"
+          ]
+        ],
+        "write_pipe_constructor_positive.py": [],
+        "write_pipe_constructor_negative.py": [
+          [
+            6,
+            5,
+            "call-arg"
+          ]
+        ],
+        "vector_sequence_positive.py": [],
+        "vector_sequence_negative.py": [
+          [
+            4,
+            7,
+            "index"
+          ],
+          [
+            5,
+            12,
+            "assignment"
+          ],
+          [
+            6,
+            7,
+            "index"
+          ],
+          [
+            7,
+            12,
+            "assignment"
+          ]
+        ],
+        "vector_length_negative.py": [
+          [
+            4,
+            20,
+            "assignment"
+          ],
+          [
+            5,
+            20,
+            "assignment"
+          ]
+        ],
+        "vector_length_positive.py": [],
+        "fixed_vector_length_positive.py": [],
+        "fixed_vector_length_negative.py": [
+          [
+            5,
+            28,
+            "assignment"
+          ],
+          [
+            6,
+            28,
+            "assignment"
+          ],
+          [
+            7,
+            28,
+            "assignment"
+          ],
+          [
+            8,
+            28,
+            "assignment"
+          ]
+        ],
+        "quaternion_sequence_reuse_positive.py": [],
+        "quaternion_sequence_reuse_negative.py": [
+          [
+            4,
+            30,
+            "assignment"
+          ],
+          [
+            5,
+            28,
+            "assignment"
+          ]
+        ],
+        "quaternion_component_operations_positive.py": [],
+        "quaternion_component_operations_negative.py": [
+          [
+            4,
+            15,
+            "operator"
+          ],
+          [
+            5,
+            15,
+            "operator"
+          ],
+          [
+            6,
+            15,
+            "operator"
+          ],
+          [
+            7,
+            22,
+            "assignment"
+          ],
+          [
+            8,
+            13,
+            "arg-type"
+          ]
+        ],
+        "vector_scalar_arithmetic_positive.py": [],
+        "vector_scalar_arithmetic_negative.py": [
+          [
+            4,
+            15,
+            "operator"
+          ],
+          [
+            5,
+            15,
+            "operator"
+          ],
+          [
+            6,
+            15,
+            "operator"
+          ],
+          [
+            7,
+            16,
+            "operator"
+          ],
+          [
+            8,
+            19,
+            "operator"
+          ],
+          [
+            9,
+            15,
+            "arg-type"
+          ],
+          [
+            10,
+            5,
+            "call-arg"
+          ],
+          [
+            11,
+            15,
+            "operator"
+          ],
+          [
+            12,
+            15,
+            "operator"
+          ],
+          [
+            13,
+            15,
+            "operator"
+          ],
+          [
+            14,
+            16,
+            "operator"
+          ],
+          [
+            15,
+            19,
+            "operator"
+          ],
+          [
+            16,
+            15,
+            "arg-type"
+          ]
+        ],
+        "numeric_comparison_positive.py": [],
+        "numeric_comparison_negative.py": [
+          [
+            4,
+            19,
+            "arg-type"
+          ],
+          [
+            5,
+            32,
+            "arg-type"
+          ],
+          [
+            6,
+            19,
+            "arg-type"
+          ],
+          [
+            7,
+            32,
+            "arg-type"
+          ],
+          [
+            8,
+            19,
+            "arg-type"
+          ],
+          [
+            9,
+            32,
+            "arg-type"
+          ],
+          [
+            10,
+            21,
+            "arg-type"
+          ],
+          [
+            11,
+            34,
+            "arg-type"
+          ],
+          [
+            12,
+            19,
+            "arg-type"
+          ],
+          [
+            13,
+            32,
+            "arg-type"
+          ]
+        ],
+        "connection_result_precision_positive.py": [],
+        "connection_result_precision_inherited_positive.py": [],
+        "connection_result_precision_negative.py": [
+          [
+            4,
+            5,
+            "call-overload"
+          ],
+          [
+            5,
+            91,
+            "assignment"
+          ],
+          [
+            6,
+            89,
+            "assignment"
+          ],
+          [
+            7,
+            5,
+            "call-overload"
+          ],
+          [
+            8,
+            92,
+            "assignment"
+          ],
+          [
+            9,
+            90,
+            "assignment"
+          ],
+          [
+            10,
+            5,
+            "call-overload"
+          ],
+          [
+            11,
+            90,
+            "assignment"
+          ],
+          [
+            12,
+            88,
+            "assignment"
+          ],
+          [
+            13,
+            5,
+            "call-overload"
+          ],
+          [
+            14,
+            91,
+            "assignment"
+          ],
+          [
+            15,
+            89,
+            "assignment"
+          ]
+        ],
+        "apex_mapping_positive.py": [
+          [
+            6,
+            5,
+            "assert-type"
+          ],
+          [
+            7,
+            5,
+            "assert-type"
+          ]
+        ],
+        "transport_blocking_rejection_positive.py": [],
+        "transport_blocking_rejection_negative.py": [
+          [
+            5,
+            5,
+            "call-overload"
+          ],
+          [
+            6,
+            5,
+            "call-overload"
+          ],
+          [
+            7,
+            5,
+            "call-overload"
+          ],
+          [
+            8,
+            5,
+            "call-overload"
+          ]
+        ],
+        "transport_address_result_positive.py": [],
+        "transport_address_result_negative.py": [
+          [
+            5,
+            5,
+            "attr-defined"
+          ],
+          [
+            6,
+            5,
+            "attr-defined"
+          ]
+        ],
+        "geometry_attribute_buffer_positive.py": [],
+        "geometry_attribute_buffer_negative.py": [
+          [
+            5,
+            66,
+            "arg-type"
+          ],
+          [
+            6,
+            82,
+            "arg-type"
+          ],
+          [
+            7,
+            64,
+            "arg-type"
+          ],
+          [
+            8,
+            78,
+            "arg-type"
+          ],
+          [
+            9,
+            65,
+            "arg-type"
+          ],
+          [
+            10,
+            81,
+            "arg-type"
+          ],
+          [
+            11,
+            63,
+            "arg-type"
+          ],
+          [
+            12,
+            77,
+            "arg-type"
+          ],
+          [
+            13,
+            67,
+            "arg-type"
+          ],
+          [
+            14,
+            83,
+            "arg-type"
+          ],
+          [
+            15,
+            65,
+            "arg-type"
+          ],
+          [
+            16,
+            79,
+            "arg-type"
+          ]
+        ],
+        "volume_buffer_positive.py": [],
+        "volume_buffer_negative.py": [
+          [
+            5,
+            35,
+            "arg-type"
+          ],
+          [
+            6,
+            35,
+            "arg-type"
+          ],
+          [
+            7,
+            36,
+            "arg-type"
+          ],
+          [
+            8,
+            36,
+            "arg-type"
+          ],
+          [
+            9,
+            41,
+            "arg-type"
+          ],
+          [
+            10,
+            47,
+            "arg-type"
+          ]
+        ],
+        "image_layer_buffer_positive.py": [],
+        "image_layer_buffer_negative.py": [
+          [
+            4,
+            5,
+            "call-overload"
+          ],
+          [
+            5,
+            5,
+            "call-overload"
+          ],
+          [
+            6,
+            5,
+            "call-overload"
+          ],
+          [
+            7,
+            5,
+            "call-overload"
+          ],
+          [
+            8,
+            5,
+            "call-overload"
+          ],
+          [
+            9,
+            5,
+            "call-overload"
+          ]
+        ],
+        "geometry_delta_buffer_positive.py": [],
+        "geometry_delta_buffer_negative.py": [
+          [
+            5,
+            39,
+            "arg-type"
+          ],
+          [
+            6,
+            39,
+            "arg-type"
+          ],
+          [
+            7,
+            39,
+            "arg-type"
+          ],
+          [
+            8,
+            39,
+            "arg-type"
+          ],
+          [
+            9,
+            44,
+            "arg-type"
+          ],
+          [
+            10,
+            44,
+            "arg-type"
+          ]
+        ],
+        "detached_attrib_buffer_positive.py": [],
+        "detached_attrib_buffer_negative.py": [
+          [
+            5,
+            40,
+            "arg-type"
+          ],
+          [
+            6,
+            40,
+            "arg-type"
+          ],
+          [
+            7,
+            40,
+            "arg-type"
+          ],
+          [
+            8,
+            40,
+            "arg-type"
+          ]
+        ],
+        "nanovdb_buffer_positive.py": [],
+        "nanovdb_buffer_negative.py": [
+          [
+            5,
+            33,
+            "arg-type"
+          ],
+          [
+            6,
+            33,
+            "arg-type"
+          ],
+          [
+            7,
+            33,
+            "arg-type"
+          ],
+          [
+            8,
+            33,
+            "arg-type"
+          ]
+        ],
+        "cop2_cooking_plane_buffer_positive.py": [],
+        "cop2_cooking_plane_buffer_negative.py": [
+          [
+            5,
+            43,
+            "arg-type"
+          ],
+          [
+            6,
+            43,
+            "arg-type"
+          ],
+          [
+            7,
+            43,
+            "arg-type"
+          ],
+          [
+            8,
+            43,
+            "arg-type"
+          ]
+        ],
+        "image_save_flip_positive.py": [],
+        "image_save_flip_negative.py": [
+          [
+            7,
+            29,
+            "arg-type"
+          ],
+          [
+            8,
+            37,
+            "arg-type"
+          ],
+          [
+            9,
+            54,
+            "arg-type"
+          ]
+        ]
+      },
+      "providers": {
+        "hou": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "pdg": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/__init__.pyi",
+        "_pdg": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdg-stubs/__init__.pyi",
+        "_pdgutils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdgutils-stubs/__init__.pyi",
+        "hwebserver": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hwebserver-stubs/__init__.pyi",
+        "haio": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/haio-stubs/__init__.pyi",
+        "hrecipes.rtypes": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "pdg.callback": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/callback.pyi",
+        "pdg.types.schedulers.pythonscheduler": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/schedulers/pythonscheduler.pyi",
+        "pdg.scheduler": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/scheduler.pyi",
+        "pdg.types.schedulers.prtractor": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/schedulers/prtractor.pyi",
+        "pdg.utils.mq": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/utils/mq.pyi",
+        "pdg.utils.simple_mq": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/utils/simple_mq.pyi",
+        "pdgutils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdgutils-stubs/__init__.pyi",
+        "pdg.types.houdini.hqueue": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/houdini/hqueue.pyi",
+        "pdg.job.callbackserver": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/callbackserver.pyi",
+        "pdg.job.eventdispatch": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/eventdispatch.pyi",
+        "pdgjob.pdgmq": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdgjob-stubs/pdgmq.pyi",
+        "pdg.types.schedulers.local": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/schedulers/local.pyi",
+        "pdg.types.schedulers.tbdeadline": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/schedulers/tbdeadline.pyi",
+        "pdg.types.schedulers.tbdeadline_utils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/types/schedulers/tbdeadline_utils.pyi",
+        "pdg.utils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/utils/__init__.pyi",
+        "pdg.hda.ropconfig": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/hda/ropconfig.pyi",
+        "pdg.parms": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/parms.pyi",
+        "pdg.hda.ropwrapper": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/hda/ropwrapper.pyi",
+        "pdg.job.mqrelay": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/mqrelay.pyi"
+      },
+      "provider_scope": {
+        "requested": "loaded",
+        "mandatory": [
+          "_pdg",
+          "_pdgutils",
+          "haio",
+          "hou",
+          "hrecipes.rtypes",
+          "hwebserver",
+          "pdg"
+        ],
+        "validated": [
+          "_pdg",
+          "_pdgutils",
+          "haio",
+          "hou",
+          "hrecipes.rtypes",
+          "hwebserver",
+          "pdg",
+          "pdg.callback",
+          "pdg.hda.ropconfig",
+          "pdg.hda.ropwrapper",
+          "pdg.job.callbackserver",
+          "pdg.job.eventdispatch",
+          "pdg.job.mqrelay",
+          "pdg.parms",
+          "pdg.scheduler",
+          "pdg.types.houdini.hqueue",
+          "pdg.types.schedulers.local",
+          "pdg.types.schedulers.prtractor",
+          "pdg.types.schedulers.pythonscheduler",
+          "pdg.types.schedulers.tbdeadline",
+          "pdg.types.schedulers.tbdeadline_utils",
+          "pdg.utils",
+          "pdg.utils.mq",
+          "pdg.utils.simple_mq",
+          "pdgjob.pdgmq",
+          "pdgutils"
+        ],
+        "known_but_not_loaded": [
+          "pdg.types.utils.sql",
+          "pdg.types.utils.usdfile",
+          "pdg.types.utils.genericfile",
+          "pdg.types.utils.attribute"
+        ],
+        "limitation": "Focused caller cohort only; omitted providers retain prior evidence, not new validation."
+      },
+      "generator_versions": {
+        "python": "3.13.15 (main, Sep  1 2026, 14:18:08) [Clang 22.1.3 ]",
+        "mypy": "1.16.1",
+        "libcst": "1.9.0"
+      },
+      "generator_candidate": {
+        "source_sha256": {
+          "stubgen_houdini_libs.py": "c69745e4e4aa973ca86a3939a377343467ee7e6f96e2a8dd0d97c887418f39a6",
+          "annotation_overlays.py": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1"
+        },
+        "aliases": [
+          [
+            "haio",
+            "haio"
+          ]
+        ]
+      }
+    }
+  },
+  "separate_installed_outcome_review": {
+    "verdict": "Go",
+    "reviewer": "sole_medium_pdg_object_delivery_review",
+    "recorder_sha256": "4807df88a9686daf51bb7bd896ef08c970fe5fa3a5e1012ebe2be2da7537ac58",
+    "admitted_identities": [
+      "hou.saveImageDataToFile"
+    ],
+    "native_result_sha256": "3c93c7c4f674131866156149064df78d1d07718efb6bf5d45a9c45d270696aa0",
+    "run_result_sha256": "e6dd7446d9069fd99b239798d655efe04d7aa3190bbe9d29f2779b15da23f1ce",
+    "installed_plan_sha256": "3b8617a01617c46d6e84abe378bd17219000d7393cba26b5c7000a4ce012f7aa",
+    "installed_report_sha256": {
+      "final": "265c3a92e46c620dc242b8e2a66bdb47e24025d05a18791ff13eeec21514187d",
+      "default": "a3a854c4b3974ca50f54a7e0ea9a897d1e0acb5b6640a3e692e0ec566d55edc6"
+    },
+    "installed_provenance_sha256": {
+      "image-save-flip-final-command-20261208.json": "20137be458d12ba8495308ffd166a3290693c56b5a1083ca8d5249fb9c67e9d5",
+      "image-save-flip-final-process-result-20261208.json": "72b3490ca0392466b689bc296bcbc505384e9d4234212e1ba41f59932f265254",
+      "image-save-flip-final-driver-20261208.log": "265c3a92e46c620dc242b8e2a66bdb47e24025d05a18791ff13eeec21514187d",
+      "image-save-flip-default-command-20261208.json": "5b0ab2a3275d814e306081f41a8444427462746a6376c48d85c4d6104fad5b2b",
+      "image-save-flip-default-process-result-20261208.json": "def516660e808523fb38a739759666760cb8818e199eb51d3272d90b136cd2fb",
+      "image-save-flip-default-driver-20261208.log": "a3a854c4b3974ca50f54a7e0ea9a897d1e0acb5b6640a3e692e0ec566d55edc6",
+      "image-save-flip-installed-outcomes-20261208.json": "92ec5e98999ce3a212cab21f76434a63fa240a3acf4f39c04e8a80a5b0211307",
+      "image-save-flip-install-20261208.json": "0ccc704b01c6578653481a82cf3fbf01eb10662793587a1d21cb8d51bab3cfe9",
+      "image-save-flip-install-20261208.log": "4356bf13fc9670954b5d3a3c2629cf09759bd0276bf0328b6a043f065bbda5ef",
+      "image-save-flip-wheel-checks-20261208.json": "971f553b785c9498986562a51749f860c321738199b05579cb0a1c2167655a23"
+    },
+    "limits": [
+      "One existing signature improvement, zero newly typed owners or discoveries.",
+      "Finite positional opaque black/white float/bytes 1x2 pipeline; no keyword or physical scanline claim.",
+      "Three native children retained, two failed and one green. Full unique denominator unknown; all four full-goal milestones open."
+    ]
+  },
+  "raw_report_fingerprints": {
+    "image-save-flip-native-run-result-20261208.json.attempt2": "2289c48084425adb487d65072adce6f8fdd08c51b006f48431e76b37dfc8ecf7",
+    "image-save-flip-enum-prerequisite-20261208.json": "1a97f067c322f8500dfd981bddea3cff0c987fda745ee248c808f86cbf7bb1f9",
+    "image-save-flip-readback-orientation-design-20261208.json": "d6586c3a2017800b895320f217733dec91935ffdb3153d2d221bcf948d55ecbe",
+    "image-save-flip-launch-review-20261208.json.attempt1": "7448000ed7baf06efa776ade6bf8d9d237b6851773004ae26897c6c680ada014",
+    "image-save-flip-source-review-20261208.json": "a73a9114f6abd33a3d68e0c3a8a8c66b514b32bda41ac6fbe5db92c9b7f24cbf",
+    "install_image_save_flip_wheel.py": "bbe0afd05c7a510cfd127b516d53cad4cfeb6c00d7ce3e5db1b711b67052775f",
+    "image-save-flip-installed-outcome-review-20261208.json": "3c272991a6c0b411fb704a7cbb2875073cead1743e15327136c42d79fb81bb19",
+    "prepare_image_save_flip_installed.py": "76f6bf6c0d763ea79f7c92608a8d9049785e4b81a2fb28477ccc8d64435ec152",
+    "generate_image_save_flip.py.rejected": "590ea9abcd9232deec2dbb991676508ccc31c2c4eeb83b6a0d9623f2270bb092",
+    "image-save-flip-installed-inputs-20261208.json": "3b8617a01617c46d6e84abe378bd17219000d7393cba26b5c7000a4ce012f7aa",
+    "prepare_image_save_flip_native.py": "f76903e7e6e4393a0d78e7242cf596029273336e7e3240051452fe596ae1d4a0",
+    "image-save-flip-5655714412c74145b38613a2c1ce552b/receipt.json": "549413f9041288f4672a0e11107d4ee1c8c4d8312bef459f352d1ebdf581aba0",
+    "image-save-flip-first-proposal-review-20261208.json": "8b07effd1e0ebe791e6c02fae92e20c7344f2fcbe8e3b5c78e358a4c2de8664b",
+    "image_save_flip_positive.py": "5dfbeb156aa83e25ca6c1f80a9468ac8f285365434ee60a411721a61591fc2e1",
+    "image_save_flip_controls.py": "446f269c503f9766bd20e30af89b0ecf5c6158ec1824ae58fe48fe4bff17594a",
+    "image-save-flip-install-20261208.log": "4356bf13fc9670954b5d3a3c2629cf09759bd0276bf0328b6a043f065bbda5ef",
+    "image-save-flip-source-custody-20261208.json": "0399d8fce76080e327f35fec997dec73c9b93ecc69d458d878ee6f7edee1705a",
+    "image-save-flip-launch-review-20261208.json": "7b96f66a4c2a394e4f8a54d91bc43c4a00f8324d1cb8ada6df81c93ae9f171a4",
+    "image-save-flip-installed-base-command-20261208.json": "20137be458d12ba8495308ffd166a3290693c56b5a1083ca8d5249fb9c67e9d5",
+    "image-save-flip-installed-outcomes-20261208.json": "92ec5e98999ce3a212cab21f76434a63fa240a3acf4f39c04e8a80a5b0211307",
+    "image_save_flip_native.py.attempt1": "cd76626336bed08957fb6aae1a7e63f71ac34cf608541570183e4be650eeda2a",
+    "generate_image_save_flip.py": "fcfe60a647559231b03a799133e7ca5c0bf8e6c64c04b5cdeaf24e48db116704",
+    "image-save-flip-c29530aa1fde4ac1845d4c6cfc77be7d/native.json": "e7aa33045eea169559e8f6ef4dcfb7aaf52bea04f1fb1e4079b4200f16854338",
+    "run_image_save_flip_baseline.py": "12b5a1a1d64ee46a881a0064281b7b420dbe5a370031cec434758ad26b7f3451",
+    "image-save-flip-baseline-review-20261208.json": "5a7ee74c35c1b9373bdd79e4d547e6c57944355b8eb950af85012df702a810cd",
+    "image-save-flip-native-contract-review-20261208.json": "073ff0584b15290d6f5ff864603d5d69c4c64ad32e0f04159852f43192fd76d8",
+    "image-save-flip-final-command-20261208.json": "20137be458d12ba8495308ffd166a3290693c56b5a1083ca8d5249fb9c67e9d5",
+    "image-save-flip-native-run-result-20261208.json": "e6dd7446d9069fd99b239798d655efe04d7aa3190bbe9d29f2779b15da23f1ce",
+    "image-save-flip-baseline.ini": "38178680a889efaec1f8e28514e7aa1588e29aa2d39cbe40f11e633f136d4913",
+    "image-save-flip-c29530aa1fde4ac1845d4c6cfc77be7d/receipt.json": "2e38cf42f71d04b11447d8065ce9e2c3e2da6c734821bd155e550f3a4e3abcbd",
+    "image-save-flip-issue-readback-20261208.json": "fc88407b0e780d692a253fc1fa587f2717faba1879dd07dcf80daf77b2050b5b",
+    "image_save_flip_native.py.attempt2": "20c53f9c0fc67ec27b26d64c13b777e4ba30d6c5c53e4fbf1a53f582da130d4d",
+    "image-save-flip-default-installed-20261208/report.json": "a3a854c4b3974ca50f54a7e0ea9a897d1e0acb5b6640a3e692e0ec566d55edc6",
+    "image_save_flip_native.py": "69beb17c5621807b3cd95c73674b0d79a5b0959d88baa7d110b83e4a805b2319",
+    "image-save-flip-inputs-20261208.json": "5cfb72a77ba23bde45969e3c70eded004a4ee6066d891b64d366197c40dab4f8",
+    "image-save-flip-wheel-install-review-20261208.json": "7d260d4b3a139175cafac1cea8bf8966b11a0fa36d5fdd6e0d7ce2298db38605",
+    "image-save-flip-native-run-result-20261208.json.attempt1": "37f97f4fef2170944a7aa320b7f7af8b3cca356701eb7fd89cfd935f0ee0f640",
+    "image-save-flip-launch-review-20261208.json.attempt2": "2eb731469e1430b94adfc34490ed9153816d9b248290612dc5101ba59c10a95f",
+    "image-save-flip-inputs-20261208.json.attempt2": "3be3bc76f7105d2817b1f04f7638256f32a16365688970ec9617f0b0dc157ec5",
+    "image-save-flip-final-process-result-20261208.json": "72b3490ca0392466b689bc296bcbc505384e9d4234212e1ba41f59932f265254",
+    "image-save-flip-final-installed-20261208/report.json": "265c3a92e46c620dc242b8e2a66bdb47e24025d05a18791ff13eeec21514187d",
+    "image-save-flip-5655714412c74145b38613a2c1ce552b/native.json": "cf3c4f17069ce984e3931b1f5848f37b3a16e3991151a8b5477390fd95c47660",
+    "run_image_save_flip_installed.py": "6bb1f9a4722355b098611e05a27a5488df7693f239c6cf92c77eef61a365718b",
+    "image-save-flip-install-20261208.json": "0ccc704b01c6578653481a82cf3fbf01eb10662793587a1d21cb8d51bab3cfe9",
+    "image-save-flip-duplicate-search-20261208.json": "a57e0ae1754453fa97421f48b65798e56be8ee68ddfcaa8ced3c8159d84b9a68",
+    "image-save-flip-installed-baseline-20261208/report.json": "24b7fab396e6ea819f060f79609755ffa44ad14e2918a014f8961d4f4c3a03d2",
+    "image-save-flip-proposal-20261208.md.before-builtin-binding-review": "fbb183a8ae2bd0b9524f2fff56a3077efd57ce4a1617dff9f7a8421d4a562393",
+    "build_image_save_flip.py": "71dced9ea4795d5ab2f579898a120aeccfed4fe67d2d092b6bc8c6e621a894e6",
+    "image_save_flip_negative.py": "4e4e63b6769a344a2e56771cc64ff2173c699f4163ad67e706ec478c87424651",
+    "image-save-flip-proposal-20261208.md": "0c3761ead94195549229e6f625e69dd884b03ca24f1f315336df6075217663b2",
+    "image-save-flip-first-launch-review-20261208.json": "2a57c9a879f1482a627ba572d4b403e7d313ec876bc61c8a371c42eeb66bc5f4",
+    "image-save-flip-generation-20261208.json": "9a030de2ba8df8cec284725955ccf6b6165d37601f9058f33ec56b2de9c437c6",
+    "image-save-flip-wheel-checks-20261208.json": "971f553b785c9498986562a51749f860c321738199b05579cb0a1c2167655a23",
+    "image-save-flip-5655714412c74145b38613a2c1ce552b/native.log": "00646d150cfc4aabf5236bc0f10243bf55e10f288d33f0cbcd9b2d583d030787",
+    "image-save-flip-c29530aa1fde4ac1845d4c6cfc77be7d/native.log": "5b1489fd2508ef58d381f3efb36cb51e58974cc192564f19e8595be0f860c001",
+    "image-save-flip-default-command-20261208.json": "5b0ab2a3275d814e306081f41a8444427462746a6376c48d85c4d6104fad5b2b",
+    "image-save-flip-generator-first-review-20261208.json": "fca6b17679c0e1bc234570c5316954ec42757b1cfcd71277ecec5aa184f430b0",
+    "image-save-flip-final-driver-20261208.log": "265c3a92e46c620dc242b8e2a66bdb47e24025d05a18791ff13eeec21514187d",
+    "image-save-flip-default-driver-20261208.log": "a3a854c4b3974ca50f54a7e0ea9a897d1e0acb5b6640a3e692e0ec566d55edc6",
+    "image-save-flip-dependency-readback-20261208.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "image-save-flip-publication-review-20261208.json": "78b990c7f00ff22841d933f1bd141930d7e049a71790c3cdef06938e79644d6a",
+    "image-save-flip-inputs-20261208.json.attempt1": "3661e1b43b21a754f0d0b7ee98271c8c17c1a77d2149c170cd43b32fb3f6e753",
+    "image-save-flip-expected-diagnostics-20261208.json": "4222d5e28bad49bad1f87c0ca6b7d8dd521758b6c92aa79f5173bb943858eb15",
+    "image-save-flip-default-process-result-20261208.json": "def516660e808523fb38a739759666760cb8818e199eb51d3272d90b136cd2fb",
+    "image-save-flip-42e2829ab546447591ce4592278b5f3d/native.json": "3c93c7c4f674131866156149064df78d1d07718efb6bf5d45a9c45d270696aa0",
+    "run_image_save_flip_native.py": "0eda2669df0496f9a1c76ac8b77de2d76b6cf2889ce4b29ef8f34975267197a1",
+    "image-save-flip-42e2829ab546447591ce4592278b5f3d/receipt.json": "4747468c62e25c54e5c161ee25431d27c0416a3b3b475bef99e68aa81458d3e5",
+    "image-save-flip-controls-20261208.json": "a50d46f01cb6dc597d73cfc15c6808a83ebcff51612c340ec55304cfb9300914",
+    "image-save-flip-42e2829ab546447591ce4592278b5f3d/native.log": "19fa4ef08c9d6d67fc09a0993ac0af16e4a636b43a511c240b53a8781fad220d"
+  },
+  "exercise_refs": [
+    {
+      "file": "tests/integration/image_save_flip_positive.py",
+      "sha256": "5dfbeb156aa83e25ca6c1f80a9468ac8f285365434ee60a411721a61591fc2e1"
+    },
+    {
+      "file": "tests/integration/image_save_flip_negative.py",
+      "sha256": "4e4e63b6769a344a2e56771cc64ff2173c699f4163ad67e706ec478c87424651"
+    },
+    {
+      "file": "tests/integration/image_save_flip_native.py",
+      "sha256": "69beb17c5621807b3cd95c73674b0d79a5b0959d88baa7d110b83e4a805b2319"
+    },
+    {
+      "file": "tests/integration/image_save_flip_controls.py",
+      "sha256": "6795c028e27b34c9c62593bbb7b34937ad6e7bbadf38869431676c93f2602de7"
+    },
+    {
+      "file": "tests/integration/image-save-flip-expected-diagnostics.json",
+      "sha256": "4222d5e28bad49bad1f87c0ca6b7d8dd521758b6c92aa79f5173bb943858eb15"
+    }
+  ],
+  "completed_ratios": {
+    "native_calls": "6/6",
+    "native_owners": "1/1",
+    "owned_file_directory_cleanup": "7/7",
+    "SDK_free_controls": "35/35",
+    "actual_installed_profiles": "2/2",
+    "positive_input_assertions": "6/6",
+    "misuse_rejections": "3/3",
+    "source_wheel_consumer_stub_files": "2165/2165",
+    "RECORD_entries": "2168/2168",
+    "full_public_unique_denominator": "unknown",
+    "whole_fresh_hou_pdg_generation": "0/1"
+  },
+  "native_runs": 3,
+  "target_native_runs": 3,
+  "failed_target_attempts": 2,
+  "target_attempts": [
+    {
+      "attempt": 1,
+      "measurement": {
+        "actual_providers": {
+          "_hou": {
+            "path": "HFS/houdini/python3.13libs/_hou.so",
+            "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+          },
+          "_pdg": {
+            "path": "HFS/houdini/python3.13libs/_pdg.so",
+            "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+          },
+          "_struct": {
+            "path": "HFS/python/lib/python3.13/lib-dynload/_struct.cpython-313-x86_64-linux-gnu.so",
+            "sha256": "37148a5caf0c010a0e47022af95446eafba8405361650f504e893eeeb66ad9b0"
+          },
+          "hou": {
+            "path": "HFS/houdini/python3.13libs/hou.py",
+            "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+          }
+        },
+        "cleanup": {
+          "attempts": [],
+          "complete": true,
+          "contexts_preserved": true,
+          "directory_absent": true,
+          "errors": [],
+          "files_absent": true,
+          "libraries_preserved": true,
+          "scene_preserved": true
+        },
+        "complete": false,
+        "error_type": "AssertionError",
+        "exercise_sha256": "cd76626336bed08957fb6aae1a7e63f71ac34cf608541570183e4be650eeda2a",
+        "existing_signature_improvements_claimed": 0,
+        "newly_typed_delta": 0,
+        "observations": [],
+        "plan_sha256": "3661e1b43b21a754f0d0b7ee98271c8c17c1a77d2149c170cd43b32fb3f6e753",
+        "runtime_version": "22.0.508",
+        "source_bindings": {
+          "Node.children": {
+            "builtin_target": true,
+            "defaults": true,
+            "exact_function": true,
+            "extension_binding": true,
+            "globals_are_hou": true,
+            "no_closure": true,
+            "source_code": true
+          },
+          "hda.loadedFiles": {
+            "builtin_target": true,
+            "defaults": true,
+            "exact_function": true,
+            "extension_binding": true,
+            "globals_are_hou": true,
+            "no_closure": true,
+            "source_code": true
+          },
+          "imageResolution": {
+            "builtin_target": true,
+            "defaults": true,
+            "exact_function": true,
+            "extension_binding": true,
+            "globals_are_hou": true,
+            "no_closure": true,
+            "source_code": true
+          },
+          "loadImageDataFromFile": {
+            "builtin_target": true,
+            "defaults": true,
+            "exact_function": true,
+            "extension_binding": true,
+            "globals_are_hou": true,
+            "no_closure": true,
+            "source_code": true
+          },
+          "node": {
+            "builtin_target": true,
+            "defaults": true,
+            "exact_function": true,
+            "extension_binding": true,
+            "globals_are_hou": true,
+            "no_closure": true,
+            "source_code": true
+          },
+          "saveImageDataToFile": {
+            "builtin_name": true,
+            "builtin_provider": true,
+            "builtin_type": true,
+            "one_source_rebinding": true,
+            "public_is_extension_export": true
+          }
+        },
+        "target_calls_attempted": 0,
+        "target_calls_expected": 6,
+        "traceback": "Traceback (most recent call last):\n  File \"external-evidence/image_save_flip_native.py\", line 199, in main\n    assert isinstance(hou.imageDepth.Int8, hou.EnumValue) and hou.imageDepth.Int8 is _hou.cvar.imageDepth_Int8\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+      },
+      "process_result": {
+        "timed_out": false,
+        "parent_interrupted": false,
+        "returncode": 1,
+        "owned_group_remaining": [],
+        "endpoint_restoration": {
+          "lock_acquired": true,
+          "restore_command_ok": true,
+          "cloud_endpoint_selected": true,
+          "verified_restoration": true
+        },
+        "cleanup_errors": [],
+        "seconds": 15.015849190065637,
+        "plan_sha256": "3661e1b43b21a754f0d0b7ee98271c8c17c1a77d2149c170cd43b32fb3f6e753",
+        "source_revision": "5808309e03530aecd3ba3a6fcf01aafb915c8d80",
+        "root": "external-evidence/image-save-flip-5655714412c74145b38613a2c1ce552b",
+        "complete": false,
+        "native_children_after": [],
+        "source_unchanged": true,
+        "launcher_sha256": "0eda2669df0496f9a1c76ac8b77de2d76b6cf2889ce4b29ef8f34975267197a1",
+        "log_sha256": "00646d150cfc4aabf5236bc0f10243bf55e10f288d33f0cbcd9b2d583d030787",
+        "receipt_sha256": "549413f9041288f4672a0e11107d4ee1c8c4d8312bef459f352d1ebdf581aba0",
+        "source_input_custody_unchanged": true
+      }
+    },
+    {
+      "attempt": 2,
+      "measurement": {
+        "actual_providers": {
+          "_hou": {
+            "path": "HFS/houdini/python3.13libs/_hou.so",
+            "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+          },
+          "_pdg": {
+            "path": "HFS/houdini/python3.13libs/_pdg.so",
+            "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+          },
+          "_struct": {
+            "path": "HFS/python/lib/python3.13/lib-dynload/_struct.cpython-313-x86_64-linux-gnu.so",
+            "sha256": "37148a5caf0c010a0e47022af95446eafba8405361650f504e893eeeb66ad9b0"
+          },
+          "hou": {
+            "path": "HFS/houdini/python3.13libs/hou.py",
+            "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+          }
+        },
+        "cleanup": {
+          "attempts": [
+            {
+              "absent": true,
+              "complete": true,
+              "existed": true,
+              "kind": "file",
+              "path": "external-evidence/image-save-flip-c29530aa1fde4ac1845d4c6cfc77be7d/images/floats_default.pic"
+            },
+            {
+              "absent": true,
+              "complete": true,
+              "kind": "directory",
+              "path": "external-evidence/image-save-flip-c29530aa1fde4ac1845d4c6cfc77be7d/images"
+            }
+          ],
+          "complete": true,
+          "contexts_preserved": true,
+          "directory_absent": true,
+          "errors": [],
+          "files_absent": true,
+          "libraries_preserved": true,
+          "scene_preserved": true
+        },
+        "complete": false,
+        "error_type": "AssertionError",
+        "exercise_sha256": "20c53f9c0fc67ec27b26d64c13b777e4ba30d6c5c53e4fbf1a53f582da130d4d",
+        "existing_signature_improvements_claimed": 0,
+        "loader_depth": {
+          "complete": true,
+          "enum_value": true,
+          "equality_type": "bool",
+          "extension_value_equal": true,
+          "name": "Int8",
+          "name_length": 4,
+          "name_type": "str"
+        },
+        "newly_typed_delta": 0,
+        "observations": [
+          {
+            "case": "floats_default",
+            "complete": false,
+            "file": "external-evidence/image-save-flip-c29530aa1fde4ac1845d4c6cfc77be7d/images/floats_default.pic",
+            "file_bytes": 487,
+            "file_exists": true,
+            "file_sha256": "1b25de9dfec8f1263ca7f1674bb6386d8b9109c54f3563757b4d04f083edfbaf",
+            "file_symlink": false,
+            "input_count": 8,
+            "input_preserved": true,
+            "input_type": "tuple",
+            "readback": {
+              "bounded_hex": "0000ffffff0000ff",
+              "complete": false,
+              "data_bytes": 8,
+              "data_sha256": "a87056506a35a3b1df92b87636b5841ddea18a199859c1c843b6cdbce40fce1c",
+              "data_type": "bytes",
+              "expected_hex": "ff0000ff0000ffff",
+              "resolution": [
+                1,
+                2
+              ],
+              "resolution_count": 2,
+              "resolution_type": "tuple",
+              "truncated": false
+            },
+            "returned_none": true,
+            "returned_type": "NoneType",
+            "stage": "readback",
+            "target_attempted": true
+          }
+        ],
+        "plan_sha256": "3be3bc76f7105d2817b1f04f7638256f32a16365688970ec9617f0b0dc157ec5",
+        "runtime_version": "22.0.508",
+        "source_bindings": {
+          "EnumValue.__eq__": {
+            "builtin_target": true,
+            "defaults": true,
+            "exact_function": true,
+            "extension_binding": true,
+            "globals_are_hou": true,
+            "no_closure": true,
+            "source_code": true
+          },
+          "EnumValue.name": {
+            "builtin_target": true,
+            "defaults": true,
+            "exact_function": true,
+            "extension_binding": true,
+            "globals_are_hou": true,
+            "no_closure": true,
+            "source_code": true
+          },
+          "Node.children": {
+            "builtin_target": true,
+            "defaults": true,
+            "exact_function": true,
+            "extension_binding": true,
+            "globals_are_hou": true,
+            "no_closure": true,
+            "source_code": true
+          },
+          "hda.loadedFiles": {
+            "builtin_target": true,
+            "defaults": true,
+            "exact_function": true,
+            "extension_binding": true,
+            "globals_are_hou": true,
+            "no_closure": true,
+            "source_code": true
+          },
+          "imageResolution": {
+            "builtin_target": true,
+            "defaults": true,
+            "exact_function": true,
+            "extension_binding": true,
+            "globals_are_hou": true,
+            "no_closure": true,
+            "source_code": true
+          },
+          "loadImageDataFromFile": {
+            "builtin_target": true,
+            "defaults": true,
+            "exact_function": true,
+            "extension_binding": true,
+            "globals_are_hou": true,
+            "no_closure": true,
+            "source_code": true
+          },
+          "node": {
+            "builtin_target": true,
+            "defaults": true,
+            "exact_function": true,
+            "extension_binding": true,
+            "globals_are_hou": true,
+            "no_closure": true,
+            "source_code": true
+          },
+          "saveImageDataToFile": {
+            "builtin_name": true,
+            "builtin_provider": true,
+            "builtin_type": true,
+            "one_source_rebinding": true,
+            "public_is_extension_export": true
+          }
+        },
+        "target_calls_attempted": 1,
+        "target_calls_expected": 6,
+        "traceback": "Traceback (most recent call last):\n  File \"external-evidence/image_save_flip_native.py\", line 230, in main\n    measure_case(public, hou.imageResolution,\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        lambda filename: hou.loadImageDataFromFile(filename, hou.imageDepth.Int8),\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n        payload, path, case.rsplit('_', 1)[1], row)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"external-evidence/image_save_flip_native.py\", line 107, in measure_case\n    observe_pixels(resolution, raw, mode == 'true', readback)\n    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"external-evidence/image_save_flip_native.py\", line 78, in observe_pixels\n    assert raw == expected\n           ^^^^^^^^^^^^^^^\nAssertionError\n"
+      },
+      "process_result": {
+        "timed_out": false,
+        "parent_interrupted": false,
+        "returncode": 1,
+        "owned_group_remaining": [],
+        "endpoint_restoration": {
+          "lock_acquired": true,
+          "restore_command_ok": true,
+          "cloud_endpoint_selected": true,
+          "verified_restoration": true
+        },
+        "cleanup_errors": [],
+        "seconds": 15.39585197600536,
+        "plan_sha256": "3be3bc76f7105d2817b1f04f7638256f32a16365688970ec9617f0b0dc157ec5",
+        "source_revision": "5808309e03530aecd3ba3a6fcf01aafb915c8d80",
+        "root": "external-evidence/image-save-flip-c29530aa1fde4ac1845d4c6cfc77be7d",
+        "complete": false,
+        "native_children_after": [],
+        "source_unchanged": true,
+        "launcher_sha256": "0eda2669df0496f9a1c76ac8b77de2d76b6cf2889ce4b29ef8f34975267197a1",
+        "log_sha256": "5b1489fd2508ef58d381f3efb36cb51e58974cc192564f19e8595be0f860c001",
+        "receipt_sha256": "2e38cf42f71d04b11447d8065ce9e2c3e2da6c734821bd155e550f3a4e3abcbd",
+        "source_input_custody_unchanged": true
+      }
+    },
+    {
+      "attempt": 3,
+      "measurement": {
+        "actual_providers": {
+          "_hou": {
+            "path": "HFS/houdini/python3.13libs/_hou.so",
+            "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+          },
+          "_pdg": {
+            "path": "HFS/houdini/python3.13libs/_pdg.so",
+            "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+          },
+          "_struct": {
+            "path": "HFS/python/lib/python3.13/lib-dynload/_struct.cpython-313-x86_64-linux-gnu.so",
+            "sha256": "37148a5caf0c010a0e47022af95446eafba8405361650f504e893eeeb66ad9b0"
+          },
+          "hou": {
+            "path": "HFS/houdini/python3.13libs/hou.py",
+            "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+          }
+        },
+        "cleanup": {
+          "attempts": [
+            {
+              "absent": true,
+              "complete": true,
+              "existed": true,
+              "kind": "file",
+              "path": "external-evidence/image-save-flip-42e2829ab546447591ce4592278b5f3d/images/bytes_true.pic"
+            },
+            {
+              "absent": true,
+              "complete": true,
+              "existed": true,
+              "kind": "file",
+              "path": "external-evidence/image-save-flip-42e2829ab546447591ce4592278b5f3d/images/bytes_false.pic"
+            },
+            {
+              "absent": true,
+              "complete": true,
+              "existed": true,
+              "kind": "file",
+              "path": "external-evidence/image-save-flip-42e2829ab546447591ce4592278b5f3d/images/bytes_default.pic"
+            },
+            {
+              "absent": true,
+              "complete": true,
+              "existed": true,
+              "kind": "file",
+              "path": "external-evidence/image-save-flip-42e2829ab546447591ce4592278b5f3d/images/floats_true.pic"
+            },
+            {
+              "absent": true,
+              "complete": true,
+              "existed": true,
+              "kind": "file",
+              "path": "external-evidence/image-save-flip-42e2829ab546447591ce4592278b5f3d/images/floats_false.pic"
+            },
+            {
+              "absent": true,
+              "complete": true,
+              "existed": true,
+              "kind": "file",
+              "path": "external-evidence/image-save-flip-42e2829ab546447591ce4592278b5f3d/images/floats_default.pic"
+            },
+            {
+              "absent": true,
+              "complete": true,
+              "kind": "directory",
+              "path": "external-evidence/image-save-flip-42e2829ab546447591ce4592278b5f3d/images"
+            }
+          ],
+          "complete": true,
+          "contexts_preserved": true,
+          "directory_absent": true,
+          "errors": [],
+          "files_absent": true,
+          "libraries_preserved": true,
+          "scene_preserved": true
+        },
+        "complete": true,
+        "contract_completed": true,
+        "exercise_sha256": "69beb17c5621807b3cd95c73674b0d79a5b0959d88baa7d110b83e4a805b2319",
+        "existing_signature_improvements_claimed": 0,
+        "loader_depth": {
+          "complete": true,
+          "enum_value": true,
+          "equality_type": "bool",
+          "extension_value_equal": true,
+          "name": "Int8",
+          "name_length": 4,
+          "name_type": "str"
+        },
+        "newly_typed_delta": 0,
+        "observations": [
+          {
+            "case": "floats_default",
+            "complete": true,
+            "file": "external-evidence/image-save-flip-42e2829ab546447591ce4592278b5f3d/images/floats_default.pic",
+            "file_bytes": 487,
+            "file_exists": true,
+            "file_sha256": "409375aadf7a15f46dfb34992e147759208b8828574933bf86815c0b27e3cae9",
+            "file_symlink": false,
+            "input_count": 8,
+            "input_preserved": true,
+            "input_type": "tuple",
+            "readback": {
+              "bounded_hex": "ffffffff000000ff",
+              "complete": true,
+              "data_bytes": 8,
+              "data_sha256": "c9fa5b8296e4465091d7112f785f5909b7201afda9b98c3fffae87244919f114",
+              "data_type": "bytes",
+              "expected_hex": "ffffffff000000ff",
+              "resolution": [
+                1,
+                2
+              ],
+              "resolution_count": 2,
+              "resolution_type": "tuple",
+              "truncated": false
+            },
+            "returned_none": true,
+            "returned_type": "NoneType",
+            "stage": "completed",
+            "target_attempted": true
+          },
+          {
+            "case": "floats_false",
+            "complete": true,
+            "file": "external-evidence/image-save-flip-42e2829ab546447591ce4592278b5f3d/images/floats_false.pic",
+            "file_bytes": 487,
+            "file_exists": true,
+            "file_sha256": "409375aadf7a15f46dfb34992e147759208b8828574933bf86815c0b27e3cae9",
+            "file_symlink": false,
+            "input_count": 8,
+            "input_preserved": true,
+            "input_type": "tuple",
+            "readback": {
+              "bounded_hex": "ffffffff000000ff",
+              "complete": true,
+              "data_bytes": 8,
+              "data_sha256": "c9fa5b8296e4465091d7112f785f5909b7201afda9b98c3fffae87244919f114",
+              "data_type": "bytes",
+              "expected_hex": "ffffffff000000ff",
+              "resolution": [
+                1,
+                2
+              ],
+              "resolution_count": 2,
+              "resolution_type": "tuple",
+              "truncated": false
+            },
+            "returned_none": true,
+            "returned_type": "NoneType",
+            "stage": "completed",
+            "target_attempted": true
+          },
+          {
+            "case": "floats_true",
+            "complete": true,
+            "file": "external-evidence/image-save-flip-42e2829ab546447591ce4592278b5f3d/images/floats_true.pic",
+            "file_bytes": 487,
+            "file_exists": true,
+            "file_sha256": "01ef4db7571411af7c7a24e70a723515fa7b2d4bf808e66d5bb167382827a2f4",
+            "file_symlink": false,
+            "input_count": 8,
+            "input_preserved": true,
+            "input_type": "tuple",
+            "readback": {
+              "bounded_hex": "000000ffffffffff",
+              "complete": true,
+              "data_bytes": 8,
+              "data_sha256": "8e333fba21f15ddb741ed10958ab5828420eaeb8b24f25a873de6d410f45d146",
+              "data_type": "bytes",
+              "expected_hex": "000000ffffffffff",
+              "resolution": [
+                1,
+                2
+              ],
+              "resolution_count": 2,
+              "resolution_type": "tuple",
+              "truncated": false
+            },
+            "returned_none": true,
+            "returned_type": "NoneType",
+            "stage": "completed",
+            "target_attempted": true
+          },
+          {
+            "case": "bytes_default",
+            "complete": true,
+            "file": "external-evidence/image-save-flip-42e2829ab546447591ce4592278b5f3d/images/bytes_default.pic",
+            "file_bytes": 487,
+            "file_exists": true,
+            "file_sha256": "8998b96bf633a198cf48dedcf52e0e96955dff4ded4ac7d356db81eecea71692",
+            "file_symlink": false,
+            "input_count": 8,
+            "input_preserved": true,
+            "input_type": "bytes",
+            "readback": {
+              "bounded_hex": "ffffffff000000ff",
+              "complete": true,
+              "data_bytes": 8,
+              "data_sha256": "c9fa5b8296e4465091d7112f785f5909b7201afda9b98c3fffae87244919f114",
+              "data_type": "bytes",
+              "expected_hex": "ffffffff000000ff",
+              "resolution": [
+                1,
+                2
+              ],
+              "resolution_count": 2,
+              "resolution_type": "tuple",
+              "truncated": false
+            },
+            "returned_none": true,
+            "returned_type": "NoneType",
+            "stage": "completed",
+            "target_attempted": true
+          },
+          {
+            "case": "bytes_false",
+            "complete": true,
+            "file": "external-evidence/image-save-flip-42e2829ab546447591ce4592278b5f3d/images/bytes_false.pic",
+            "file_bytes": 487,
+            "file_exists": true,
+            "file_sha256": "8998b96bf633a198cf48dedcf52e0e96955dff4ded4ac7d356db81eecea71692",
+            "file_symlink": false,
+            "input_count": 8,
+            "input_preserved": true,
+            "input_type": "bytes",
+            "readback": {
+              "bounded_hex": "ffffffff000000ff",
+              "complete": true,
+              "data_bytes": 8,
+              "data_sha256": "c9fa5b8296e4465091d7112f785f5909b7201afda9b98c3fffae87244919f114",
+              "data_type": "bytes",
+              "expected_hex": "ffffffff000000ff",
+              "resolution": [
+                1,
+                2
+              ],
+              "resolution_count": 2,
+              "resolution_type": "tuple",
+              "truncated": false
+            },
+            "returned_none": true,
+            "returned_type": "NoneType",
+            "stage": "completed",
+            "target_attempted": true
+          },
+          {
+            "case": "bytes_true",
+            "complete": true,
+            "file": "external-evidence/image-save-flip-42e2829ab546447591ce4592278b5f3d/images/bytes_true.pic",
+            "file_bytes": 487,
+            "file_exists": true,
+            "file_sha256": "518e812128d66b686f04de5fb3106db4e28a6086d7e39ba7dfc0e8baa37695f7",
+            "file_symlink": false,
+            "input_count": 8,
+            "input_preserved": true,
+            "input_type": "bytes",
+            "readback": {
+              "bounded_hex": "000000ffffffffff",
+              "complete": true,
+              "data_bytes": 8,
+              "data_sha256": "8e333fba21f15ddb741ed10958ab5828420eaeb8b24f25a873de6d410f45d146",
+              "data_type": "bytes",
+              "expected_hex": "000000ffffffffff",
+              "resolution": [
+                1,
+                2
+              ],
+              "resolution_count": 2,
+              "resolution_type": "tuple",
+              "truncated": false
+            },
+            "returned_none": true,
+            "returned_type": "NoneType",
+            "stage": "completed",
+            "target_attempted": true
+          }
+        ],
+        "plan_sha256": "5cfb72a77ba23bde45969e3c70eded004a4ee6066d891b64d366197c40dab4f8",
+        "readback_relationships": {
+          "bytes_false_matches_default": true,
+          "bytes_true_reverses_default": true,
+          "floats_false_matches_default": true,
+          "floats_true_reverses_default": true,
+          "payload_kinds_match_default": true
+        },
+        "runtime_version": "22.0.508",
+        "source_bindings": {
+          "EnumValue.__eq__": {
+            "builtin_target": true,
+            "defaults": true,
+            "exact_function": true,
+            "extension_binding": true,
+            "globals_are_hou": true,
+            "no_closure": true,
+            "source_code": true
+          },
+          "EnumValue.name": {
+            "builtin_target": true,
+            "defaults": true,
+            "exact_function": true,
+            "extension_binding": true,
+            "globals_are_hou": true,
+            "no_closure": true,
+            "source_code": true
+          },
+          "Node.children": {
+            "builtin_target": true,
+            "defaults": true,
+            "exact_function": true,
+            "extension_binding": true,
+            "globals_are_hou": true,
+            "no_closure": true,
+            "source_code": true
+          },
+          "hda.loadedFiles": {
+            "builtin_target": true,
+            "defaults": true,
+            "exact_function": true,
+            "extension_binding": true,
+            "globals_are_hou": true,
+            "no_closure": true,
+            "source_code": true
+          },
+          "imageResolution": {
+            "builtin_target": true,
+            "defaults": true,
+            "exact_function": true,
+            "extension_binding": true,
+            "globals_are_hou": true,
+            "no_closure": true,
+            "source_code": true
+          },
+          "loadImageDataFromFile": {
+            "builtin_target": true,
+            "defaults": true,
+            "exact_function": true,
+            "extension_binding": true,
+            "globals_are_hou": true,
+            "no_closure": true,
+            "source_code": true
+          },
+          "node": {
+            "builtin_target": true,
+            "defaults": true,
+            "exact_function": true,
+            "extension_binding": true,
+            "globals_are_hou": true,
+            "no_closure": true,
+            "source_code": true
+          },
+          "saveImageDataToFile": {
+            "builtin_name": true,
+            "builtin_provider": true,
+            "builtin_type": true,
+            "one_source_rebinding": true,
+            "public_is_extension_export": true
+          }
+        },
+        "target_calls_attempted": 6,
+        "target_calls_expected": 6
+      },
+      "process_result": {
+        "timed_out": false,
+        "parent_interrupted": false,
+        "returncode": 0,
+        "owned_group_remaining": [],
+        "endpoint_restoration": {
+          "lock_acquired": true,
+          "restore_command_ok": true,
+          "cloud_endpoint_selected": true,
+          "verified_restoration": true
+        },
+        "cleanup_errors": [],
+        "seconds": 14.770527774002403,
+        "plan_sha256": "5cfb72a77ba23bde45969e3c70eded004a4ee6066d891b64d366197c40dab4f8",
+        "source_revision": "5808309e03530aecd3ba3a6fcf01aafb915c8d80",
+        "root": "external-evidence/image-save-flip-42e2829ab546447591ce4592278b5f3d",
+        "complete": true,
+        "native_children_after": [],
+        "source_unchanged": true,
+        "launcher_sha256": "0eda2669df0496f9a1c76ac8b77de2d76b6cf2889ce4b29ef8f34975267197a1",
+        "log_sha256": "19fa4ef08c9d6d67fc09a0993ac0af16e4a636b43a511c240b53a8781fad220d",
+        "receipt_sha256": "4747468c62e25c54e5c161ee25431d27c0416a3b3b475bef99e68aa81458d3e5",
+        "source_input_custody_unchanged": true
+      }
+    }
+  ],
+  "wheel_builds": 1,
+  "package_installations": 1,
+  "actual_installed_profiles_run": 2,
+  "newly_typed_delta": 0,
+  "existing_signature_improvements": 1,
+  "property_annotation_improvements": 0,
+  "public_owner_discoveries": 0,
+  "historical_native_link_delta": 1,
+  "historical_installed_link_delta": 1,
+  "historical_native_links": 862,
+  "historical_installed_links": 884,
+  "cumulative_newly_typed": 166,
+  "unresolved_historical_identities": 499,
+  "full_public_unique_denominator_known": false,
+  "whole_fresh_hou_pdg_generation_complete": false,
+  "limits": [
+    "One existing optional flip bool argument added; zero newly typed unique owners or public discoveries; cumulative newly typed remains 166.",
+    "Six finite positional calls: float tuple and bytes RGBA endpoint rows, default/false/true, exact 1x2 Int8 eight-byte complete readback and vertical reversal; None/input preservation. Other formats/dimensions/depths/payloads and keyword behavior unproved. Helpers receive no selected-owner credit.",
+    "First native child failed before file creation/target calls at combined enum assertion; its failed half was not separately observed. Second reached one default write, then rejected assumed loader row order. Final uses precommitted black/white default pipeline readback and requires false equality/true complete-row reversal; physical file scanline orientation is not claimed. Changed guard retains exact enum type/equality/name. Final independently removes all six owned files and directory, preserving source/scene/contexts/libraries/endpoint.",
+    "Historical unresolved 499 is not an annotation-gap count. New-target installed 5/native 0 and full public denominator unknown stay separate. Focused merge is not fresh whole hou+pdg generation."
+  ],
+  "shared_exercise_refs": [
+    {
+      "file": "tests/integration/hou_retained_cleanup_native.py",
+      "sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+      "functions": [
+        "code_value",
+        "code_snapshot"
+      ]
+    }
+  ]
+}
