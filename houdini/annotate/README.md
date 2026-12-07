@@ -2901,3 +2901,19 @@ One first native and one first installed historical owner link yield 803 native 
 Completed: native expected exceptions 1/1, normal returns 0/1; 2/2 corrected actual installed profiles, each 2/2 positive contracts and 1/1 checker-only rejection; 2165/2165 bytes and 2168/2168 RECORD. New unique typing 0; existing signatures improved 1; newly linked native/installed owners 1 each.
 
 Next: Assess the next ready public-discovery or annotation-precision gap with the existing sole medium reviewer before selecting another usage-only fallback; preserve unresolved exact Qt loader context, graphical and Tractor prerequisites without unchanged retries. Full public goal remains open.
+
+### Record the Qt package resolver context before executing its loaders
+
+One reviewed licensed startup observation recorded the headless Qt dependency search context in 13.638935 seconds. Actual Qt6 selection was 1; all 26 ordered path entries (19 distinct strings) completed, with 24 exact FileFinder cache rows and two cached-None rows. Fourteen selected module bindings were absent at the captured moment. The corrected SDK-free controls passed 14/14. The original packet was rejected before execution; its gate remains false and it never ran.
+
+This is prerequisite metadata, with zero newly typed functions/methods, existing-signature improvements, property corrections, discovered owners, native usage or installed usage. No wheel, checker, build or installation ran. Historical links remain 803 native / 825 installed; cumulative newly typed unique owners 166; historical unresolved identities 499. The full public unique denominator remains unknown.
+
+The capture followed named standard-library bootstrap imports and preceded explicit SDK imports. It was sequential, not atomic. Recorded meta-path and loader names do not establish exact identities or unchanged implementations. Hook closure values, finder cache contents and builtin/frozen membership were not measured. PySide6 initializes Shiboken and replaces its module dictionary, and the wrapper imports QtGui before its later package walk. This earlier snapshot therefore does not prove later import selection, initializer safety, a graphical context or a complete public inventory. Scene/context preservation starts at the explicitly later baseline.
+
+Remaining completion milestones: a versioned unique public SDK-default inventory with alias/exclusion/configuration bounds; precise annotations per owner with properties separate; independent finite native and installed usage evidence; fresh reproducible whole hou+pdg generation and packaging. All four remain open.
+
+The smallest justified next pass compares physical candidates for only QtAsyncio, scripts and support under the newly captured exact-FileFinder roots and the fixed SDK PySide6 directory. It invokes no resolver, hook, loader or SDK code, retains cached-None/archive uncertainty and earns zero owner credit. This concrete missing discovery prerequisite takes priority over another unrelated usage-only slice. It cannot establish the later import state after parent initialization.
+
+The fixed comparison completed 26 ordered rows, inspecting 792 exact unqualified file/directory candidates across 24 FileFinder rows; all were absent at comparison time. The three qualified PySide6 directories and their initializers were present. Two cached-None rows were skipped. These are current physical facts, not saved cache contents or actual import resolution. The wrapper imports each qualified submodule after pkgutil yields its name and before the generator resumes its unqualified recursive import, so each initializer can change the later state. This bounded comparison is now stopped.
+
+Next: Stop the completed three-name comparison. Assess the next ready annotation-precision defect with the sole medium reviewer; otherwise select a bounded known-owner task while retaining the unresolved post-initialization Qt discovery prerequisite.
