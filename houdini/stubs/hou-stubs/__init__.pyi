@@ -101031,7 +101031,7 @@ def runVex(vex_file: str, inputs: Mapping[str, OptionType|OptionSequenceType], p
 
 
     '''
-def saveImageDataToFile(color_and_alpha_data: _FloatSequence | bytes, width: int, height: int, file_name: str, /) -> None:
+def saveImageDataToFile(color_and_alpha_data: _FloatSequence | bytes, width: int, height: int, file_name: str, flip_vertical: bool = ..., /) -> None:
     '''
 
     hou.saveImageDataToFile
