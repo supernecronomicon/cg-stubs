@@ -43,6 +43,27 @@ PROVIDER_FILES['pdg.hda.ropwrapper'] = 'pdg-stubs/hda/ropwrapper.pyi'
 PROVIDER_FILES['pdg.job.mqrelay'] = 'pdg-stubs/job/mqrelay.pyi'
 
 
+def check_providers(provider_files, paths, log, scope='all'):
+    """Always check core providers; focused runs also check every observed known provider."""
+    if scope not in ('all', 'loaded'):
+        raise ValueError('Unknown provider scope: ' + scope)
+    mandatory = {*MODULES, 'hrecipes.rtypes'}
+    providers = {}
+    skipped = []
+    for module, member in provider_files.items():
+        pattern = re.compile(r'^LOG:  Parsing (.+) \(' + re.escape(module) + r'\)$')
+        found = [m[1] for line in log.splitlines() if (m := pattern.fullmatch(line))]
+        if scope == 'loaded' and module not in mandatory and not found:
+            skipped.append(module)
+            continue
+        wanted = paths.get(member)
+        if not (wanted is not None and len(found) == 1 and
+                Path(found[0]).resolve() == Path(wanted).resolve()):
+            raise RuntimeError('Wrong or missing installed provider for ' + module + ': ' + repr(found))
+        providers[module] = wanted
+    return providers, skipped
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--python', required=True, type=Path, help='Prepared wheel consumer interpreter')
@@ -55,6 +76,8 @@ def main():
     parser.add_argument('--additional-diagnostics', type=Path, help='Expected diagnostics keyed by unique caller basename')
     parser.add_argument('--sdk-qt-types', type=Path,
                         help='Opt-in existing SDK site-packages directory containing PySide6 types; never installs')
+    parser.add_argument('--provider-scope', choices=('all', 'loaded'), default='all',
+                        help='Require all catalogued providers (default), or core plus every loaded known provider')
     parser.add_argument('--output', required=True, type=Path, help='New directory for report and command logs')
     args = parser.parse_args()
     # Keep venv symlinks intact: resolving bin/python can select the system environment.
@@ -171,16 +194,15 @@ print(json.dumps({'python':sys.version,'mypy':m.version('mypy'),'types-houdini':
                 actual[filename].append([int(match[2]), int(match[3]), match[4]])
             report['diagnostics'] = actual
             require(result.returncode == 1 and actual == expected, 'Caller diagnostics differ from expected')
-            providers = {}
-            for module, member in provider_files.items():
-                pattern = re.compile(r'^LOG:  Parsing (.+) \(' + re.escape(module) + r'\)$')
-                found = [m[1] for line in result.stderr.splitlines() if (m := pattern.fullmatch(line))]
-                wanted = paths.get(member)
-                require(wanted is not None and len(found) == 1 and
-                        Path(found[0]).resolve() == Path(wanted).resolve(),
-                        'Wrong or missing installed provider for ' + module + ': ' + repr(found))
-                providers[module] = wanted
+            providers, skipped = check_providers(provider_files, paths, result.stderr, args.provider_scope)
             report['providers'] = providers
+            report['provider_scope'] = {
+                'requested': args.provider_scope,
+                'mandatory': sorted((*MODULES, 'hrecipes.rtypes')),
+                'validated': sorted(providers),
+                'known_but_not_loaded': skipped,
+                'limitation': ('Focused caller cohort only; omitted providers retain prior evidence, not new validation.'
+                               if args.provider_scope == 'loaded' else 'All catalogued providers required.')}
             if sdk_providers:
                 dependency_providers = {}
                 for module, wanted in sdk_providers.items():

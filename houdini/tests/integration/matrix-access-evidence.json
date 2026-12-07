@@ -1,0 +1,1438 @@
+{
+  "schema": 1,
+  "passed": true,
+  "version": "22.0.508",
+  "source_revision_before_change": "cebb8734b33f4868f57d44e488a32aa1075150b3",
+  "basis_refs": [
+    {
+      "file": "tests/integration/qt-nested-enum-evidence.json",
+      "sha256": "27a07e59f57491ccb763dc22b89f7782d0cc4f7f064c6694d5e8341176d07e24"
+    },
+    {
+      "file": "tests/integration/pdg-isolated-package-evidence.json",
+      "sha256": "22fd9f1b94d35f587d6516bd27c9e3f2fbf75908bfe56f82947d7ebfb403830d"
+    }
+  ],
+  "exercise_ref": {
+    "file": "tests/integration/matrix_access_native.py",
+    "sha256": "4c5801915b8fbb22a64a5da9cc397e2472ddb105bd77a590249735b097b8e2e8"
+  },
+  "caller_refs": [
+    {
+      "file": "tests/integration/matrix_access_positive.py",
+      "sha256": "cc0c0e27b804c64f1a4ff0260877654a41301e8c269e91312c20d8cfb1c8fb01"
+    },
+    {
+      "file": "tests/integration/matrix_access_negative.py",
+      "sha256": "4b91d84a4cc4adb173211863a50e5ba10b430a21f3116469655e0128025cc30f"
+    },
+    {
+      "file": "tests/integration/matrix-access-expected-diagnostics.json",
+      "sha256": "0ac9616a90b5002b5850b4f2926c9cad9b01f2c68df04629d891211a4a15d78e"
+    }
+  ],
+  "checker_ref": {
+    "file": "tests/integration/check_installed.py",
+    "sha256": "9183bda254a465b18b5a26f44881d71ac1ea885414593c10ad9ad0cb434d060f"
+  },
+  "checker_controls_ref": {
+    "file": "tests/integration/test_installed_provider_scope.py",
+    "sha256": "3474c52a37f2f95e7934be08a8132a7d92a0b297cff6ade50ddbb838eab81d95"
+  },
+  "raw_report_fingerprints": {
+    "matrix-access-proposal-review-20261207.json": "ee7dc1ee05c1ec01045d9818de9e533e59f026ad68e6274b6ccc6f1249ff4198",
+    "matrix-access-controls-20261207.json": "00b3e94a498b48256ef8afbc7dc9e25f9833293717b36bbec1f722347647e2a7",
+    "matrix-access-parent-controls-20261207.json": "6a3d2e0bd1c5bb277d159201768d02d04bbc5d0977195be2b0c93cdaf8662dd1",
+    "matrix-access-launch-review-20261207.json": "e1e9ce9675fc211eafa53b8626f62aebd9e49b6efde6393a2faecc318d6a3f74",
+    "matrix-access-inputs-20261207.json": "0e35e4cbd6df46931290546a31c358823440e081d0735f7d4f836f6340fcb884",
+    "matrix-access-native-run-result-20261207.json": "0b19550b03fd9e160ec85297d9ee65964e86ba36b8d60fcb0b147d990e8105a1",
+    "matrix-access-driver-review-20261207.json": "e459a70104d8c6e9758ffcd5e98969ad77704933b88cb4e7f59026efede240b5",
+    "matrix-access-next-public-discovery-review-20261207.json": "e6007959db2a691ba8d25e02595bd728d4e4a88a9bf576827c3a4bf8b3ac4ef5",
+    "matrix-access-final-command-20261207.json": "923637ff8be083b64232cac028e29da5ee9a80139c6b0121c0a388855c7c1147",
+    "matrix-access-final-installed-20261207/report.json": "c02c5acadd11f2a77079f7f5ab4318d9dc96fa04debe012ef24b37249750bb89",
+    "matrix-access-final-installed-20261207/installed-callers.stderr": "73242033108c9e0b8cfbddddc297b7d2782d9c0d56698c53b7bdfefcb765c288",
+    "matrix-access-final-focused-command-20261207.json": "bff62b0f7e57c56b62a3a9d33ef9bad0c2b97675d81decda2f85c93a9c408ce3",
+    "matrix-access-default-focused-command-20261207.json": "a3ee40701cd76ef7bc5707d282c1fc2bfa3d5d3af43e73bd448e31e9f3aed9f8",
+    "matrix-access-final-focused-installed-20261207/report.json": "08f6e1c0842226d3cc5275cc74d97346cc8b4d803b19f25e9b1abfd6bc1b69d1",
+    "matrix-access-final-focused-installed-20261207/installed-callers.stdout": "fb990ee053be522421c2c6a265771ad57f71d986b2d8aeea3f736b74fee0cc1b",
+    "matrix-access-final-focused-installed-20261207/installed-callers.stderr": "50335454e6cb7c5e7266e14df2458a4c1af009f0e3da40d91e59f65a66a4cd02",
+    "matrix-access-default-focused-installed-20261207/report.json": "875946196301476552e4e08a39ac0785006de7459449ce4c802e677345a5837e",
+    "matrix-access-default-focused-installed-20261207/installed-callers.stdout": "fb990ee053be522421c2c6a265771ad57f71d986b2d8aeea3f736b74fee0cc1b",
+    "matrix-access-default-focused-installed-20261207/installed-callers.stderr": "d3b585376c7c745b72bce1487a460cdba22adf20f487bbfd04adb88c62f0447c",
+    "matrix-access-extra-providers-20261207.json": "980cda3a75b79ef3b2ef27ff2825cb6ff6918df6347efd79b5abd4858f0d2522",
+    "run_matrix_access_native.py": "8e1bea7d5ffe079745c0c9b410170814465de668b4482a1cc190b3c40d695abd",
+    "matrix-access-734476ed29e7446280bda48dae91afdb/native.json": "9080d43c6063d7e6b4dc561d0a69737c79bd1574ca33492047eb1ba3a07e8695",
+    "matrix-access-734476ed29e7446280bda48dae91afdb/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "matrix-access-734476ed29e7446280bda48dae91afdb/receipt.json": "8f07956a5a8a01cc37dbd3cb9731d46daac6d8ce1f9ae948cda9fd531ca436bb"
+  },
+  "identities": [
+    "hou.Matrix2.at",
+    "hou.Matrix2.setAt",
+    "hou.Matrix3.at",
+    "hou.Matrix3.setAt",
+    "hou.Matrix4.at",
+    "hou.Matrix4.setAt"
+  ],
+  "native_observations": {
+    "complete": true,
+    "selected_records": {
+      "hou.Matrix2.at": {
+        "passed": true,
+        "observations": [
+          {
+            "row": 0,
+            "col": 1,
+            "expected": 1.75,
+            "passed": true,
+            "observed": {
+              "type": "float",
+              "value": 1.75
+            }
+          },
+          {
+            "row": 1,
+            "col": 0,
+            "expected": 2.25,
+            "passed": true,
+            "observed": {
+              "type": "float",
+              "value": 2.25
+            }
+          }
+        ]
+      },
+      "hou.Matrix2.setAt": {
+        "passed": true,
+        "observations": [
+          {
+            "row": 0,
+            "col": 1,
+            "replacement": -7,
+            "before": [
+              1.25,
+              1.75,
+              2.25,
+              2.75
+            ],
+            "passed": true,
+            "return": {
+              "type": "NoneType",
+              "value": null
+            },
+            "after": {
+              "type": "tuple",
+              "length": 4,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 1.25
+                },
+                {
+                  "type": "float",
+                  "value": -7.0
+                },
+                {
+                  "type": "float",
+                  "value": 2.25
+                },
+                {
+                  "type": "float",
+                  "value": 2.75
+                }
+              ],
+              "truncated": false
+            },
+            "getter_readback": {
+              "type": "float",
+              "value": -7.0
+            }
+          },
+          {
+            "row": 1,
+            "col": 0,
+            "replacement": 9.75,
+            "before": [
+              1.25,
+              -7.0,
+              2.25,
+              2.75
+            ],
+            "passed": true,
+            "return": {
+              "type": "NoneType",
+              "value": null
+            },
+            "after": {
+              "type": "tuple",
+              "length": 4,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 1.25
+                },
+                {
+                  "type": "float",
+                  "value": -7.0
+                },
+                {
+                  "type": "float",
+                  "value": 9.75
+                },
+                {
+                  "type": "float",
+                  "value": 2.75
+                }
+              ],
+              "truncated": false
+            },
+            "getter_readback": {
+              "type": "float",
+              "value": 9.75
+            }
+          }
+        ]
+      },
+      "hou.Matrix3.at": {
+        "passed": true,
+        "observations": [
+          {
+            "row": 0,
+            "col": 1,
+            "expected": 1.75,
+            "passed": true,
+            "observed": {
+              "type": "float",
+              "value": 1.75
+            }
+          },
+          {
+            "row": 2,
+            "col": 0,
+            "expected": 4.25,
+            "passed": true,
+            "observed": {
+              "type": "float",
+              "value": 4.25
+            }
+          }
+        ]
+      },
+      "hou.Matrix3.setAt": {
+        "passed": true,
+        "observations": [
+          {
+            "row": 0,
+            "col": 1,
+            "replacement": -7,
+            "before": [
+              1.25,
+              1.75,
+              2.25,
+              2.75,
+              3.25,
+              3.75,
+              4.25,
+              4.75,
+              5.25
+            ],
+            "passed": true,
+            "return": {
+              "type": "NoneType",
+              "value": null
+            },
+            "after": {
+              "type": "tuple",
+              "length": 9,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 1.25
+                },
+                {
+                  "type": "float",
+                  "value": -7.0
+                },
+                {
+                  "type": "float",
+                  "value": 2.25
+                },
+                {
+                  "type": "float",
+                  "value": 2.75
+                },
+                {
+                  "type": "float",
+                  "value": 3.25
+                },
+                {
+                  "type": "float",
+                  "value": 3.75
+                },
+                {
+                  "type": "float",
+                  "value": 4.25
+                },
+                {
+                  "type": "float",
+                  "value": 4.75
+                },
+                {
+                  "type": "float",
+                  "value": 5.25
+                }
+              ],
+              "truncated": false
+            },
+            "getter_readback": {
+              "type": "float",
+              "value": -7.0
+            }
+          },
+          {
+            "row": 2,
+            "col": 0,
+            "replacement": 9.75,
+            "before": [
+              1.25,
+              -7.0,
+              2.25,
+              2.75,
+              3.25,
+              3.75,
+              4.25,
+              4.75,
+              5.25
+            ],
+            "passed": true,
+            "return": {
+              "type": "NoneType",
+              "value": null
+            },
+            "after": {
+              "type": "tuple",
+              "length": 9,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 1.25
+                },
+                {
+                  "type": "float",
+                  "value": -7.0
+                },
+                {
+                  "type": "float",
+                  "value": 2.25
+                },
+                {
+                  "type": "float",
+                  "value": 2.75
+                },
+                {
+                  "type": "float",
+                  "value": 3.25
+                },
+                {
+                  "type": "float",
+                  "value": 3.75
+                },
+                {
+                  "type": "float",
+                  "value": 9.75
+                },
+                {
+                  "type": "float",
+                  "value": 4.75
+                },
+                {
+                  "type": "float",
+                  "value": 5.25
+                }
+              ],
+              "truncated": false
+            },
+            "getter_readback": {
+              "type": "float",
+              "value": 9.75
+            }
+          }
+        ]
+      },
+      "hou.Matrix4.at": {
+        "passed": true,
+        "observations": [
+          {
+            "row": 0,
+            "col": 1,
+            "expected": 1.75,
+            "passed": true,
+            "observed": {
+              "type": "float",
+              "value": 1.75
+            }
+          },
+          {
+            "row": 3,
+            "col": 0,
+            "expected": 7.25,
+            "passed": true,
+            "observed": {
+              "type": "float",
+              "value": 7.25
+            }
+          }
+        ]
+      },
+      "hou.Matrix4.setAt": {
+        "passed": true,
+        "observations": [
+          {
+            "row": 0,
+            "col": 1,
+            "replacement": -7,
+            "before": [
+              1.25,
+              1.75,
+              2.25,
+              2.75,
+              3.25,
+              3.75,
+              4.25,
+              4.75,
+              5.25,
+              5.75,
+              6.25,
+              6.75,
+              7.25,
+              7.75,
+              8.25,
+              8.75
+            ],
+            "passed": true,
+            "return": {
+              "type": "NoneType",
+              "value": null
+            },
+            "after": {
+              "type": "tuple",
+              "length": 16,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 1.25
+                },
+                {
+                  "type": "float",
+                  "value": -7.0
+                },
+                {
+                  "type": "float",
+                  "value": 2.25
+                },
+                {
+                  "type": "float",
+                  "value": 2.75
+                },
+                {
+                  "type": "float",
+                  "value": 3.25
+                },
+                {
+                  "type": "float",
+                  "value": 3.75
+                },
+                {
+                  "type": "float",
+                  "value": 4.25
+                },
+                {
+                  "type": "float",
+                  "value": 4.75
+                },
+                {
+                  "type": "float",
+                  "value": 5.25
+                },
+                {
+                  "type": "float",
+                  "value": 5.75
+                },
+                {
+                  "type": "float",
+                  "value": 6.25
+                },
+                {
+                  "type": "float",
+                  "value": 6.75
+                },
+                {
+                  "type": "float",
+                  "value": 7.25
+                },
+                {
+                  "type": "float",
+                  "value": 7.75
+                },
+                {
+                  "type": "float",
+                  "value": 8.25
+                },
+                {
+                  "type": "float",
+                  "value": 8.75
+                }
+              ],
+              "truncated": false
+            },
+            "getter_readback": {
+              "type": "float",
+              "value": -7.0
+            }
+          },
+          {
+            "row": 3,
+            "col": 0,
+            "replacement": 9.75,
+            "before": [
+              1.25,
+              -7.0,
+              2.25,
+              2.75,
+              3.25,
+              3.75,
+              4.25,
+              4.75,
+              5.25,
+              5.75,
+              6.25,
+              6.75,
+              7.25,
+              7.75,
+              8.25,
+              8.75
+            ],
+            "passed": true,
+            "return": {
+              "type": "NoneType",
+              "value": null
+            },
+            "after": {
+              "type": "tuple",
+              "length": 16,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 1.25
+                },
+                {
+                  "type": "float",
+                  "value": -7.0
+                },
+                {
+                  "type": "float",
+                  "value": 2.25
+                },
+                {
+                  "type": "float",
+                  "value": 2.75
+                },
+                {
+                  "type": "float",
+                  "value": 3.25
+                },
+                {
+                  "type": "float",
+                  "value": 3.75
+                },
+                {
+                  "type": "float",
+                  "value": 4.25
+                },
+                {
+                  "type": "float",
+                  "value": 4.75
+                },
+                {
+                  "type": "float",
+                  "value": 5.25
+                },
+                {
+                  "type": "float",
+                  "value": 5.75
+                },
+                {
+                  "type": "float",
+                  "value": 6.25
+                },
+                {
+                  "type": "float",
+                  "value": 6.75
+                },
+                {
+                  "type": "float",
+                  "value": 9.75
+                },
+                {
+                  "type": "float",
+                  "value": 7.75
+                },
+                {
+                  "type": "float",
+                  "value": 8.25
+                },
+                {
+                  "type": "float",
+                  "value": 8.75
+                }
+              ],
+              "truncated": false
+            },
+            "getter_readback": {
+              "type": "float",
+              "value": 9.75
+            }
+          }
+        ]
+      }
+    },
+    "target_method_invocations": 18,
+    "setup_constructor_calls": 3,
+    "helper_tuple_calls": 9,
+    "newly_typed": 0,
+    "existing_signature_improvements": 0,
+    "full_public_denominator_known": false,
+    "exercise_sha256": "4c5801915b8fbb22a64a5da9cc397e2472ddb105bd77a590249735b097b8e2e8",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+        "expected_path": "HFS/houdini/python3.13libs/hou.py",
+        "expected_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+        "expected_path": "HFS/houdini/python3.13libs/_hou.so",
+        "expected_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      }
+    },
+    "affinity": [
+      2,
+      3
+    ],
+    "is_ui_available": false
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 15.548768218955956,
+    "plan_sha256": "0e35e4cbd6df46931290546a31c358823440e081d0735f7d4f836f6340fcb884",
+    "source_revision": "cebb8734b33f4868f57d44e488a32aa1075150b3",
+    "root": "external-evidence/matrix-access-734476ed29e7446280bda48dae91afdb",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "8e1bea7d5ffe079745c0c9b410170814465de668b4482a1cc190b3c40d695abd",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "8f07956a5a8a01cc37dbd3cb9731d46daac6d8ce1f9ae948cda9fd531ca436bb",
+    "source_input_custody_unchanged": true
+  },
+  "current_stub_fingerprints": {
+    "hou-stubs/__init__.pyi": "ec8c8c94285e4a464ae50c76825f50ad9fd232a5ab82318fd6e7209c47e10a1e",
+    "pdg-stubs/__init__.pyi": "42ef34e027905e8cddcec15a8b8826e763fd4e1f0e6a86122a12c02d865bd089",
+    "pdg-stubs/callback.pyi": "761b37c4beb972113345053af502c7f824b01d7e997a6fbcdea0903029e85cc6",
+    "pdg-stubs/context.pyi": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "pdg-stubs/dependency.pyi": "f5c65cfba5d0fe5921ec6695ca7befc317c5a4fd4e9ce26f0926928298c893e8",
+    "pdg-stubs/feedback.pyi": "01a2d084df7fc8f4b21e5877a3d04b5343c50846e53959577a07c2384d47f0cb",
+    "pdg-stubs/hda/__init__.pyi": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "pdg-stubs/hda/ropconfig.pyi": "7bae839e92e46cb5fa5554a9ef5306d6a83ef19ba884cfe6d707222c659e9b45",
+    "pdg-stubs/hda/ropwrapper.pyi": "fb5da7f483c06af8c864ced07d0372bcadb5cc440ecde1d1668b4500db5a0016",
+    "pdg-stubs/hda/savehda.pyi": "641a1d64375097122ac87ecb4d3e6849f6cdab2749b744e79286c8008b597934",
+    "pdg-stubs/job/__init__.pyi": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "pdg-stubs/job/callbackserver.pyi": "e7c1c858cf124a63f5390587768b3c5189e3dabf277e93ef74580c7d2457c939",
+    "pdg-stubs/job/eventdispatch.pyi": "53cc18335a608581242cc5425d16bcd4a721d1772b7e3986cb32fc79321cd213",
+    "pdg-stubs/job/mqrelay.pyi": "232dd95d39ddd96c2585cb21630bedca69200919d659161a95a24811b750ed19",
+    "pdg-stubs/mapper.pyi": "210e34dc885aaa5f4857cc75c3137fea68f2028797875e75f7c24d89e0a06d00",
+    "pdg-stubs/node.pyi": "a8aa1cd8af6684392193055af98923a416cfb1d2c4d477a838fa54013ca2af5e",
+    "pdg-stubs/parms.pyi": "ee5d720a6ee9ff0c46f26a88c943fc4dabdd20a90a399a764eb56793ace88a6b",
+    "pdg-stubs/partitioner.pyi": "035e0957137d6c44ee0a777a6cff3277c9f69876209b9f677c861dc906bd0e9c",
+    "pdg-stubs/processor.pyi": "5689f59ed9eba3d21fc3bb8bcbf3d0fa3d75c990e028e1741e828c7a635a8a78",
+    "pdg-stubs/scheduler.pyi": "7b20782f5839b62b3d1308b7a7d42c46c655ed84c532c2eb8df14ca243890969",
+    "pdg-stubs/staticcook.pyi": "d4797f3a54465a2235c92b8a307ecc00b61f9ec347e172ee32478f2092db26aa",
+    "pdg-stubs/toplevel.pyi": "2a14eeee069c1687704ebc416a88106243b3b5fa4d1f3df685f8728b1b284667",
+    "pdg-stubs/types/__init__.pyi": "16b20ded10aec41213f9dbd3d708704c004350a2bd8fe11673d99241665ca2f5",
+    "pdg-stubs/types/houdini/__init__.pyi": "52d48884a0e79ed772f8d04b4e4fc24d3e08245ff875855a937e6b149bd414d6",
+    "pdg-stubs/types/houdini/hqueue.pyi": "db3bf06e0ad295eadef69772f0c496014ef41efc4a4676fb3f4fcda55d5cd16c",
+    "pdg-stubs/types/mapper.pyi": "52d500c25c0be80348b74a7a71c5eaf2fc11270689deb944a1c92906c469fa06",
+    "pdg-stubs/types/partitioner.pyi": "063a7d33459d1776457db85a7cd0948e2b872a070e422c803ca1a43c9e739db9",
+    "pdg-stubs/types/partitioners/__init__.pyi": "e6d2b16ad4c9fe987caaca0098ad2badaa8e13cd44253e6176d04e074e9a1fcd",
+    "pdg-stubs/types/partitioners/attribute.pyi": "666fec50869c4bac8cef52bf714b3886e99aa06cf4416c4a7dd2519409b3f59b",
+    "pdg-stubs/types/processor.pyi": "fcd1e891bafbe830e60e450e98a09f11b0af1d3b6992deb9842336e9471f35a0",
+    "pdg-stubs/types/schedulers/__init__.pyi": "16a4ab83488f43c96c4dc6bf0a1de1fa4092f6737d1ca70ba6223d8747b84be4",
+    "pdg-stubs/types/schedulers/local.pyi": "188a191df4bdb066bd1537828d3f355d159759173f76678acb52c2c2bb1a3d00",
+    "pdg-stubs/types/schedulers/prtractor.pyi": "ab53dbf51a22229f68a1c7358e5976213d0a8ee05cf69353a4aa63351ee7eaf1",
+    "pdg-stubs/types/schedulers/pythonscheduler.pyi": "4150b6cb82e5adeb7e968a2b3096b50e3443cfe991d1bb03477b540611bf87b5",
+    "pdg-stubs/types/schedulers/tbdeadline.pyi": "66715195c625a62a3a11d48ed063d2c8621d9ed3a53b1cd104d5a0a174802f72",
+    "pdg-stubs/types/schedulers/tbdeadline_utils.pyi": "09035a049618d3c1a2ea86ae82258a8ab5df67707179baa49fa42d0391035f0a",
+    "pdg-stubs/types/utils/__init__.pyi": "8f499821107ed956291407781979526cd1bc6f760b7c91e78f1bcc5c3e1ff7bc",
+    "pdg-stubs/types/utils/attribute.pyi": "e0d18d2af235c3a0eb836a9f74b9e9e6f61e0017e5e03ee24414328a1e850631",
+    "pdg-stubs/types/utils/commandchain.pyi": "e2069408d0e7c8f7b88630f61db9492c466903bcf423284108bc3af77e74fa67",
+    "pdg-stubs/types/utils/compressfile.pyi": "2c5c5f9181a6d04c3558236df487ce5ef2230a50e9a20088e3e7d0d7f39ec2d3",
+    "pdg-stubs/types/utils/csvfile.pyi": "d81e8346ca4a525e1f8ab439034a2368cbc9159c9aae1a7014b581afe08b2a6b",
+    "pdg-stubs/types/utils/feedback.pyi": "825094832ed181363275d4a20f93182eeaa8642fdf9f654a949731257def901c",
+    "pdg-stubs/types/utils/ffmpeg.pyi": "65c6873c7bac3e5b0bf66398f535d3a37c61df5b8085152bc4ce857b22170de6",
+    "pdg-stubs/types/utils/genericfile.pyi": "3d20b7f231c197733557bdce18c165e8c1d00821b52138fc5b347fb25d12ca7c",
+    "pdg-stubs/types/utils/imagemagick.pyi": "f1d8ed3c097c9bd9237440b9c4265b642a6c05c095669a72d9eb97a347c0dac2",
+    "pdg-stubs/types/utils/jsondata.pyi": "160fa03bae335f0803403850bd1b8e9264227085f30000eb3bb4d2bda8220e50",
+    "pdg-stubs/types/utils/nodepattern.pyi": "8b503b16480e347ead6f067582ca5437fda4aa1ce649cb9352f48550ac60633a",
+    "pdg-stubs/types/utils/openimageio.pyi": "96446b3374f9cde4e02b2517d4dbeb8fc3b8c4cf125222ae1f083a662bb65b72",
+    "pdg-stubs/types/utils/perforce.pyi": "f734a00673f52ea840c75fc6b56209572375d133a7965ce53c4acebb40fd8715",
+    "pdg-stubs/types/utils/sendemail.pyi": "4279d4c748e22788fee839c3605442425b0b9c27396ce7e1aec1b3a7606c1ca4",
+    "pdg-stubs/types/utils/shotgun.pyi": "9820f94b757ddd1943079e27f89346b64af022485326b062bc565eac5d556377",
+    "pdg-stubs/types/utils/sql.pyi": "27c583f50ff6838b1aeaee4537547c73c952253f077d5880dc33d1d6e7484741",
+    "pdg-stubs/types/utils/urlrequest.pyi": "4527c73c8cedad2cbdd8f1ccdc5c54557faffbaa2514ec5ea63317af3160c72f",
+    "pdg-stubs/types/utils/usdfile.pyi": "0e2a907c2b4b61d38c2aa6117f4bd2b7718713324b04981b23a81f7dae70e230",
+    "pdg-stubs/types/utils/wedge.pyi": "745a6ea50bf5b8c0523501257e30f0b21a51c60b32c10f3a7b6847da6ba4dcf7",
+    "pdg-stubs/types/utils/xmlfile.pyi": "94650b6d8c17a2c22623f504fa209dae60de2bb35522e34e33e7ce2257395040",
+    "pdg-stubs/utils/__init__.pyi": "c5d57aee64b809ec7e70471f21c5ea163dfcb7fb87f6ba4318292b4dc18b4ba3",
+    "pdg-stubs/utils/mq.pyi": "225f206bd746f38497dcd665ac2524208dd5b4d0252207bb18ab16afcba73fcd",
+    "pdg-stubs/utils/simple_mq.pyi": "834cd2b9037342318a05d6f1d0af8e0d7c11bbc36dd12eee7974ad51c58fae77",
+    "pdg-stubs/workitem.pyi": "74bac2507aa59611f55636dc8d8283a0c9849554c7e7343a38c5c7d7950e70a1",
+    "_pdg-stubs/__init__.pyi": "05d3d4bcababf86066daef7639b3fe5c4452b28d4738961ffb1299a6983dbdf2",
+    "_pdgutils-stubs/__init__.pyi": "6d16cef626b6122b93a56505eebb030da299069248759b31c5e976988209b5a7",
+    "hwebserver-stubs/__init__.pyi": "09b4cb2b71d7edc9eb701757b02bf1dc369d9d7742a0a24cf91b06e99b4f586a",
+    "haio-stubs/__init__.pyi": "3df56239926c965d169bfe8b8c3bb9846b93c782c6ae7e278acccd90ccbc2ae6",
+    "_houfs-stubs/__init__.pyi": "1795b4fdf93c040420d61fa2d5bf04061e6b6c7af87c8068c44f6358e6b0f10f",
+    "houshfs-stubs/__init__.pyi": "524e577aa377e49fdbb85ef100c1d6d70849a09f073a799fcb7f06ae32119f4e",
+    "_hwebserver-stubs/__init__.pyi": "d5afb417adeb5718222c2b990eaf88cb2f6f13553ce1d68ed90c0d7aebc889cc",
+    "_haio-stubs/__init__.pyi": "4d1ed7d807520073b58084743b735b1e79eb2f5c0055974df1a7aa5e9832c270",
+    "_houshfs-stubs/__init__.pyi": "e4a7c19cb5e231cb74c34e81a9edde542907b887f0de9007f0ebcd81643706a3",
+    "pdgutils-stubs/__init__.pyi": "dc58ab6a0072875a64b06186413a4e2070fa7569b2fc1de24e3fa49ad0696464",
+    "pdgutils-stubs/pdgnetmqrelay.pyi": "9f8718af6a882c105656f3b677e08d59ce929f0465b8922b4808f17572acf0df",
+    "pdgjob-stubs/__init__.pyi": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "pdgjob-stubs/compressfile.pyi": "066fcb866a6b0bddad31603ab0f18f818b46353b91eb5de06139cefd8bc0e224",
+    "pdgjob-stubs/copyfile.pyi": "947f0001983cf7ed514398047b5cfc00ab314a11b9f8f28317358f9c4a5625d7",
+    "pdgjob-stubs/extractfile.pyi": "7d0f189f1f3a3d3de656130b724eba697d12f74ebbc5c08b416954803c372b19",
+    "pdgjob-stubs/ffmpeg.pyi": "6e2b79609d5aea40a966942503da1cdf026093fd202dbe70d4dc6528576b5a4d",
+    "pdgjob-stubs/genericclient.pyi": "827c50a818bc4b3ee053c956188269dcb9ec6e1107ef33a14fc7fed47a91f643",
+    "pdgjob-stubs/genericrpc.pyi": "4cc2b7fa25f43faa7c61c8654c125a9e7cf2987a5b222350acd1c18185a41821",
+    "pdgjob-stubs/genericservice.pyi": "d0e627a2ffc53c7a5952b29145369bb0c3dc609d9e7d0bf9e480f158984eb872",
+    "pdgjob-stubs/hdaprocessor.pyi": "0dc1715950fa2f94691fab5bfcf06fcb4c105c558c62959aa2cdc6b54a497bc0",
+    "pdgjob-stubs/imagemagick.pyi": "c209485adcbf3297c6f7aa606888bc43a2bff83c0f655d08b76d5f9fd25677a0",
+    "pdgjob-stubs/mantrafilter.pyi": "db73eddb476e86a3d8d30aece4b517e2269a22106eefd730f2b156264a9cbb93",
+    "pdgjob-stubs/mayaclient.pyi": "827c50a818bc4b3ee053c956188269dcb9ec6e1107ef33a14fc7fed47a91f643",
+    "pdgjob-stubs/mayarpc.pyi": "473721f7ca3c06305bfed0037eb1fb9d25aeeaf282be47103faea6a0fa4288c0",
+    "pdgjob-stubs/nukeclient.pyi": "827c50a818bc4b3ee053c956188269dcb9ec6e1107ef33a14fc7fed47a91f643",
+    "pdgjob-stubs/nukerpc.pyi": "14e07e8e17251bde5999ffce94dcdec85cab7df712d2b0cc7c0b2bb7a1d0e87d",
+    "pdgjob-stubs/openimageio.pyi": "96b9eb3b911eac1da1fa4e1d3153db95912bbbedffd1279f88610a1cc943a731",
+    "pdgjob-stubs/p4_wrapper.pyi": "7d06d526619849f2d4f9cd2bdc3582e2975e6f97ba23f73185e4061768dd1b9a",
+    "pdgjob-stubs/pdgcmd.pyi": "6ee8f68aa0e182a154700290736612273dc833f711cd3333e01476798315d6e4",
+    "pdgjob-stubs/pdgjobcmd.pyi": "002340e7ba6b64d6e40a5f5f0a47fef6b4d1b8397eee7154deae4bae490d663e",
+    "pdgjob-stubs/pdgjson.pyi": "e99f2b50c52e4dbf392d664a93b8d256ebdcd17f4c7e897577d0982ed2dd777c",
+    "pdgjob-stubs/pdgmq.pyi": "5adede66a8174c5efed43c3c5de8a8bc93222ba0dee9bbb0b0e7376c8377c058",
+    "pdgjob-stubs/pdgnetjson.pyi": "64b96a3bc59f87240a7cf8e45c6eef038033f1d38454f4f06cfe357095b157a0",
+    "pdgjob-stubs/pdgnetrpc.pyi": "438afd7ed3904cfb4ddf9b20b1a78cca26f763f666da564f4b55890eb7c3edfa",
+    "pdgjob-stubs/pythonscript.pyi": "0feeecc13971e4b1d434866eba0265a3aeca5b81043bd4748c4627be7689056c",
+    "pdgjob-stubs/pythonvenv.pyi": "14940d4e0ab88cfbb0a546426484eaaf2b2c36e69e41488fb1d7a91e8c97d80d",
+    "pdgjob-stubs/renamefile.pyi": "eae76b2f83677b7bfbdfad70631f9f3f1dc30ec935c123b59d01c0085aed935e",
+    "pdgjob-stubs/renderifd.pyi": "883aec131bc59eb26bc234c4cda839aa1318e707f91b0af04bf0e8edc4953c7d",
+    "pdgjob-stubs/rop.pyi": "f846cfa545abbf41df8f14901a851b45adf86420dc7b7a5402d049425113d194",
+    "pdgjob-stubs/sharedserver.pyi": "e9a4619ff3eb308355412b0150dc69ea5898e74e7b4ef489b36cebfbf46ad92b",
+    "pdgjob-stubs/shotgunrpc.pyi": "d8513a120d40ae7b316529a080af8b9e6912a80284356e29d3acd7835403def9",
+    "pdgjob-stubs/topcook.pyi": "92b0e8c30d1fbb8b3dd1b01cb2389c20f282ee12ff053a8a197475323ed3b9f0",
+    "pdgjob-stubs/tracker.pyi": "eb2062e45d1943b36e36e4bc240a8c1aced545d0d2bcb47743b63686d09d435e",
+    "pdgjob-stubs/usdrender.pyi": "fa137f4320b02e9abff5a7d04bde30e7a50159acb65ffa9f06e2e0ee8b47f6a3",
+    "_houqt-stubs/__init__.pyi": "74aaa03be93ad61b232b663b3afef05885531dc91e8f32f897a536a96e5a80a5"
+  },
+  "wheel_sha256": "e422a5a228e35cd1245c65ae3f529a51ab97b37883e69859bda9c1a1cc30ecba",
+  "installed_sdk_report": {
+    "passed": true,
+    "checks": [
+      {
+        "label": "distribution",
+        "command": [
+          "external-evidence/candidate/houdini/.venv/bin/python",
+          "-I",
+          "-c",
+          "import importlib.metadata as m, json, sys\nfrom pathlib import Path\nd=m.distribution('types-houdini')\nprint(json.dumps({'python':sys.version,'mypy':m.version('mypy'),'types-houdini':d.version,\n 'files':{str(f):str(Path(d.locate_file(f)).absolute()) for f in d.files or [] if '-stubs/' in str(f)}}))\n"
+        ],
+        "seconds": 0.16949306603055447,
+        "returncode": 0
+      },
+      {
+        "label": "installed-callers",
+        "command": [
+          "external-evidence/candidate/houdini/.venv/bin/python",
+          "-I",
+          "-m",
+          "mypy",
+          "--config-file",
+          "/tmp/houdini-installed-check-3grb61hg/sdk-qt.ini",
+          "--strict",
+          "--follow-imports=silent",
+          "--no-incremental",
+          "--cache-dir",
+          "/tmp/houdini-installed-check-3grb61hg/cache",
+          "--show-column-numbers",
+          "--show-error-codes",
+          "--no-pretty",
+          "--no-error-summary",
+          "--verbose",
+          "houdini/tests/integration/positive.py",
+          "houdini/tests/integration/negative.py",
+          "houdini/tests/integration/matrix_access_positive.py",
+          "houdini/tests/integration/matrix_access_negative.py"
+        ],
+        "seconds": 25.714634335949086,
+        "returncode": 1
+      },
+      {
+        "label": "generator-versions",
+        "command": [
+          "houdini/.venv/bin/python",
+          "-I",
+          "-c",
+          "import sys,importlib.metadata as m,json;print(json.dumps({'python':sys.version,'mypy':m.version('mypy'),'libcst':m.version('libcst')}))"
+        ],
+        "seconds": 0.09736489807255566,
+        "returncode": 0
+      },
+      {
+        "label": "module-export-candidate",
+        "command": [
+          "houdini/.venv/bin/python",
+          "-I",
+          "-c",
+          "import sys;sys.path.insert(0,sys.argv[1]);import stubgen_houdini_libs as g;g.run_stubgen(['--no-import','-o',sys.argv[2],sys.argv[3]])",
+          "houdini",
+          "/tmp/houdini-installed-check-3grb61hg/candidate",
+          "houdini/tests/integration/module_reexports.py"
+        ],
+        "seconds": 5.395616717054509,
+        "returncode": 0
+      }
+    ],
+    "limitation": "Static caller and export checks only. No new native evidence or whole-API validation.",
+    "dependency_profile": {
+      "label": "installed own stubs plus SDK dependency types",
+      "sdk_types_root": "HFS/python/lib/python3.13/site-packages-forced",
+      "config": "[mypy]\n# Intentionally independent of the upstream generator's follow_imports=skip config.\n\nmypy_path = HFS/python/lib/python3.13/site-packages-forced\n\n[mypy-PySide6,PySide6.*]\nignore_errors = True\n",
+      "config_sha256": "1d3b390a27b964ea1bb76407a79189a9d9df4a899857a14ee96ded1a5008b81a",
+      "py_typed_sha256": "154d2b3a1255946ec4511a7952fdb07cfbe01a6ee9c7c6eae5dfabd460c833c1",
+      "suppressed_dependency_modules": [
+        "PySide6",
+        "PySide6.*"
+      ],
+      "limitation": "Does not prove candidate PySide6 installation, dependency stub cleanliness or native/UI behavior."
+    },
+    "versions": {
+      "python": "3.13.15 (main, Sep  1 2026, 14:18:08) [Clang 22.1.3 ]",
+      "mypy": "1.16.1",
+      "types-houdini": "22.0.508.2"
+    },
+    "wheel_sha256": "e422a5a228e35cd1245c65ae3f529a51ab97b37883e69859bda9c1a1cc30ecba",
+    "wheel_matches_installed_stub_files": 2165,
+    "fixture_sha256": {
+      "check_installed.py": "9183bda254a465b18b5a26f44881d71ac1ea885414593c10ad9ad0cb434d060f",
+      "positive.py": "da567f22e246d7f419063639590ebfc1792c99a8a37ecccea897f05ed866b4d2",
+      "negative.py": "3b99863dbb0785bf6e829bb955dfadfea1820b565e12bee9b5401ef3f1da56ce",
+      "mypy.ini": "96f4588a1bd3b8f50e2a71713b6348703c223b1535de13ab0fad2d8b36f772bc",
+      "expected-diagnostics.json": "8d19a0e4db3c15d1e06148bd7fc029b54fe7580e9c03feed1d231135e4849ac8",
+      "module_reexports.py": "60aeb276dec428dcb3e1403bd3ce64b0c1d99beb9a9b0326db34281ee62bfaf1"
+    },
+    "additional_fixture_sha256": {
+      "matrix_access_positive.py": "cc0c0e27b804c64f1a4ff0260877654a41301e8c269e91312c20d8cfb1c8fb01",
+      "matrix_access_negative.py": "4b91d84a4cc4adb173211863a50e5ba10b430a21f3116469655e0128025cc30f",
+      "matrix-access-expected-diagnostics.json": "0ac9616a90b5002b5850b4f2926c9cad9b01f2c68df04629d891211a4a15d78e"
+    },
+    "notes": [],
+    "diagnostics": {
+      "positive.py": [],
+      "negative.py": [
+        [
+          8,
+          45,
+          "assignment"
+        ],
+        [
+          10,
+          5,
+          "union-attr"
+        ],
+        [
+          12,
+          29,
+          "assignment"
+        ],
+        [
+          13,
+          33,
+          "arg-type"
+        ],
+        [
+          14,
+          24,
+          "arg-type"
+        ],
+        [
+          14,
+          29,
+          "arg-type"
+        ],
+        [
+          18,
+          15,
+          "arg-type"
+        ],
+        [
+          19,
+          29,
+          "list-item"
+        ],
+        [
+          20,
+          31,
+          "arg-type"
+        ]
+      ],
+      "matrix_access_positive.py": [],
+      "matrix_access_negative.py": [
+        [
+          4,
+          10,
+          "arg-type"
+        ],
+        [
+          5,
+          13,
+          "arg-type"
+        ],
+        [
+          6,
+          19,
+          "arg-type"
+        ],
+        [
+          7,
+          5,
+          "call-arg"
+        ],
+        [
+          8,
+          5,
+          "call-arg"
+        ],
+        [
+          9,
+          10,
+          "arg-type"
+        ],
+        [
+          10,
+          13,
+          "arg-type"
+        ],
+        [
+          11,
+          19,
+          "arg-type"
+        ],
+        [
+          12,
+          5,
+          "call-arg"
+        ],
+        [
+          13,
+          5,
+          "call-arg"
+        ],
+        [
+          14,
+          10,
+          "arg-type"
+        ],
+        [
+          15,
+          13,
+          "arg-type"
+        ],
+        [
+          16,
+          19,
+          "arg-type"
+        ],
+        [
+          17,
+          5,
+          "call-arg"
+        ],
+        [
+          18,
+          5,
+          "call-arg"
+        ]
+      ]
+    },
+    "providers": {
+      "hou": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+      "pdg": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/__init__.pyi",
+      "_pdg": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdg-stubs/__init__.pyi",
+      "_pdgutils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdgutils-stubs/__init__.pyi",
+      "hwebserver": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hwebserver-stubs/__init__.pyi",
+      "haio": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/haio-stubs/__init__.pyi",
+      "hrecipes.rtypes": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+      "pdg.callback": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/callback.pyi",
+      "pdg.scheduler": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/scheduler.pyi",
+      "pdg.job.eventdispatch": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/eventdispatch.pyi",
+      "pdgjob.pdgmq": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdgjob-stubs/pdgmq.pyi",
+      "pdg.hda.ropconfig": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/hda/ropconfig.pyi",
+      "pdg.parms": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/parms.pyi",
+      "pdg.hda.ropwrapper": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/hda/ropwrapper.pyi",
+      "pdg.job.mqrelay": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/mqrelay.pyi"
+    },
+    "provider_scope": {
+      "requested": "loaded",
+      "mandatory": [
+        "_pdg",
+        "_pdgutils",
+        "haio",
+        "hou",
+        "hrecipes.rtypes",
+        "hwebserver",
+        "pdg"
+      ],
+      "validated": [
+        "_pdg",
+        "_pdgutils",
+        "haio",
+        "hou",
+        "hrecipes.rtypes",
+        "hwebserver",
+        "pdg",
+        "pdg.callback",
+        "pdg.hda.ropconfig",
+        "pdg.hda.ropwrapper",
+        "pdg.job.eventdispatch",
+        "pdg.job.mqrelay",
+        "pdg.parms",
+        "pdg.scheduler",
+        "pdgjob.pdgmq"
+      ],
+      "known_but_not_loaded": [
+        "pdg.types.utils.sql",
+        "pdg.types.utils.usdfile",
+        "pdg.types.utils.genericfile",
+        "pdg.types.utils.attribute",
+        "pdg.types.schedulers.pythonscheduler",
+        "pdg.types.schedulers.prtractor",
+        "pdg.utils.mq",
+        "pdg.utils.simple_mq",
+        "pdgutils",
+        "pdg.types.houdini.hqueue",
+        "pdg.job.callbackserver",
+        "pdg.types.schedulers.local",
+        "pdg.types.schedulers.tbdeadline",
+        "pdg.types.schedulers.tbdeadline_utils",
+        "pdg.utils",
+        "pdg.hda.savehda",
+        "hutil.Qt",
+        "hutil.Qt.QtCore",
+        "hutil.Qt.QtWidgets"
+      ],
+      "limitation": "Focused caller cohort only; omitted providers retain prior evidence, not new validation."
+    },
+    "dependency_providers": {
+      "PySide6.QtCore": {
+        "path": "HFS/python/lib/python3.13/site-packages-forced/PySide6/QtCore.pyi",
+        "sha256": "69eb5a7173256453c10c8c43457041b13b54a105194ed92e0e1837de9ddfa0b3"
+      },
+      "PySide6.QtWidgets": {
+        "path": "HFS/python/lib/python3.13/site-packages-forced/PySide6/QtWidgets.pyi",
+        "sha256": "c3a7ee5d1c290d9a0c0d825c1427e4923b22f003ee261e31257944e08c08f435"
+      }
+    },
+    "generator_versions": {
+      "python": "3.13.15 (main, Sep  1 2026, 14:18:08) [Clang 22.1.3 ]",
+      "mypy": "1.16.1",
+      "libcst": "1.9.0"
+    },
+    "generator_candidate": {
+      "source_sha256": {
+        "stubgen_houdini_libs.py": "6ab47e59005d89f2e6c96cbe4b463a1907eb0a533486b06e76ef9bdacffba146",
+        "annotation_overlays.py": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1"
+      },
+      "aliases": [
+        [
+          "haio",
+          "haio"
+        ]
+      ]
+    }
+  },
+  "installed_default_report": {
+    "passed": true,
+    "checks": [
+      {
+        "label": "distribution",
+        "command": [
+          "external-evidence/candidate/houdini/.venv/bin/python",
+          "-I",
+          "-c",
+          "import importlib.metadata as m, json, sys\nfrom pathlib import Path\nd=m.distribution('types-houdini')\nprint(json.dumps({'python':sys.version,'mypy':m.version('mypy'),'types-houdini':d.version,\n 'files':{str(f):str(Path(d.locate_file(f)).absolute()) for f in d.files or [] if '-stubs/' in str(f)}}))\n"
+        ],
+        "seconds": 0.16118083603214473,
+        "returncode": 0
+      },
+      {
+        "label": "installed-callers",
+        "command": [
+          "external-evidence/candidate/houdini/.venv/bin/python",
+          "-I",
+          "-m",
+          "mypy",
+          "--config-file",
+          "houdini/tests/integration/mypy.ini",
+          "--strict",
+          "--follow-imports=silent",
+          "--no-incremental",
+          "--cache-dir",
+          "/tmp/houdini-installed-check-rileoxvc/cache",
+          "--show-column-numbers",
+          "--show-error-codes",
+          "--no-pretty",
+          "--no-error-summary",
+          "--verbose",
+          "houdini/tests/integration/positive.py",
+          "houdini/tests/integration/negative.py",
+          "houdini/tests/integration/matrix_access_positive.py",
+          "houdini/tests/integration/matrix_access_negative.py"
+        ],
+        "seconds": 17.491266058990732,
+        "returncode": 1
+      },
+      {
+        "label": "generator-versions",
+        "command": [
+          "houdini/.venv/bin/python",
+          "-I",
+          "-c",
+          "import sys,importlib.metadata as m,json;print(json.dumps({'python':sys.version,'mypy':m.version('mypy'),'libcst':m.version('libcst')}))"
+        ],
+        "seconds": 0.08580253401305526,
+        "returncode": 0
+      },
+      {
+        "label": "module-export-candidate",
+        "command": [
+          "houdini/.venv/bin/python",
+          "-I",
+          "-c",
+          "import sys;sys.path.insert(0,sys.argv[1]);import stubgen_houdini_libs as g;g.run_stubgen(['--no-import','-o',sys.argv[2],sys.argv[3]])",
+          "houdini",
+          "/tmp/houdini-installed-check-rileoxvc/candidate",
+          "houdini/tests/integration/module_reexports.py"
+        ],
+        "seconds": 5.381784788914956,
+        "returncode": 0
+      }
+    ],
+    "limitation": "Static caller and export checks only. No new native evidence or whole-API validation.",
+    "versions": {
+      "python": "3.13.15 (main, Sep  1 2026, 14:18:08) [Clang 22.1.3 ]",
+      "mypy": "1.16.1",
+      "types-houdini": "22.0.508.2"
+    },
+    "wheel_sha256": "e422a5a228e35cd1245c65ae3f529a51ab97b37883e69859bda9c1a1cc30ecba",
+    "wheel_matches_installed_stub_files": 2165,
+    "fixture_sha256": {
+      "check_installed.py": "9183bda254a465b18b5a26f44881d71ac1ea885414593c10ad9ad0cb434d060f",
+      "positive.py": "da567f22e246d7f419063639590ebfc1792c99a8a37ecccea897f05ed866b4d2",
+      "negative.py": "3b99863dbb0785bf6e829bb955dfadfea1820b565e12bee9b5401ef3f1da56ce",
+      "mypy.ini": "96f4588a1bd3b8f50e2a71713b6348703c223b1535de13ab0fad2d8b36f772bc",
+      "expected-diagnostics.json": "8d19a0e4db3c15d1e06148bd7fc029b54fe7580e9c03feed1d231135e4849ac8",
+      "module_reexports.py": "60aeb276dec428dcb3e1403bd3ce64b0c1d99beb9a9b0326db34281ee62bfaf1"
+    },
+    "additional_fixture_sha256": {
+      "matrix_access_positive.py": "cc0c0e27b804c64f1a4ff0260877654a41301e8c269e91312c20d8cfb1c8fb01",
+      "matrix_access_negative.py": "4b91d84a4cc4adb173211863a50e5ba10b430a21f3116469655e0128025cc30f",
+      "matrix-access-expected-diagnostics.json": "0ac9616a90b5002b5850b4f2926c9cad9b01f2c68df04629d891211a4a15d78e"
+    },
+    "notes": [],
+    "diagnostics": {
+      "positive.py": [],
+      "negative.py": [
+        [
+          8,
+          45,
+          "assignment"
+        ],
+        [
+          10,
+          5,
+          "union-attr"
+        ],
+        [
+          12,
+          29,
+          "assignment"
+        ],
+        [
+          13,
+          33,
+          "arg-type"
+        ],
+        [
+          14,
+          24,
+          "arg-type"
+        ],
+        [
+          14,
+          29,
+          "arg-type"
+        ],
+        [
+          18,
+          15,
+          "arg-type"
+        ],
+        [
+          19,
+          29,
+          "list-item"
+        ],
+        [
+          20,
+          31,
+          "arg-type"
+        ]
+      ],
+      "matrix_access_positive.py": [],
+      "matrix_access_negative.py": [
+        [
+          4,
+          10,
+          "arg-type"
+        ],
+        [
+          5,
+          13,
+          "arg-type"
+        ],
+        [
+          6,
+          19,
+          "arg-type"
+        ],
+        [
+          7,
+          5,
+          "call-arg"
+        ],
+        [
+          8,
+          5,
+          "call-arg"
+        ],
+        [
+          9,
+          10,
+          "arg-type"
+        ],
+        [
+          10,
+          13,
+          "arg-type"
+        ],
+        [
+          11,
+          19,
+          "arg-type"
+        ],
+        [
+          12,
+          5,
+          "call-arg"
+        ],
+        [
+          13,
+          5,
+          "call-arg"
+        ],
+        [
+          14,
+          10,
+          "arg-type"
+        ],
+        [
+          15,
+          13,
+          "arg-type"
+        ],
+        [
+          16,
+          19,
+          "arg-type"
+        ],
+        [
+          17,
+          5,
+          "call-arg"
+        ],
+        [
+          18,
+          5,
+          "call-arg"
+        ]
+      ]
+    },
+    "providers": {
+      "hou": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+      "pdg": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/__init__.pyi",
+      "_pdg": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdg-stubs/__init__.pyi",
+      "_pdgutils": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdgutils-stubs/__init__.pyi",
+      "hwebserver": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hwebserver-stubs/__init__.pyi",
+      "haio": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/haio-stubs/__init__.pyi",
+      "hrecipes.rtypes": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+      "pdg.callback": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/callback.pyi",
+      "pdg.scheduler": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/scheduler.pyi",
+      "pdg.job.eventdispatch": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/eventdispatch.pyi",
+      "pdgjob.pdgmq": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdgjob-stubs/pdgmq.pyi",
+      "pdg.hda.ropconfig": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/hda/ropconfig.pyi",
+      "pdg.parms": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/parms.pyi",
+      "pdg.hda.ropwrapper": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/hda/ropwrapper.pyi",
+      "pdg.job.mqrelay": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/job/mqrelay.pyi"
+    },
+    "provider_scope": {
+      "requested": "loaded",
+      "mandatory": [
+        "_pdg",
+        "_pdgutils",
+        "haio",
+        "hou",
+        "hrecipes.rtypes",
+        "hwebserver",
+        "pdg"
+      ],
+      "validated": [
+        "_pdg",
+        "_pdgutils",
+        "haio",
+        "hou",
+        "hrecipes.rtypes",
+        "hwebserver",
+        "pdg",
+        "pdg.callback",
+        "pdg.hda.ropconfig",
+        "pdg.hda.ropwrapper",
+        "pdg.job.eventdispatch",
+        "pdg.job.mqrelay",
+        "pdg.parms",
+        "pdg.scheduler",
+        "pdgjob.pdgmq"
+      ],
+      "known_but_not_loaded": [
+        "pdg.types.utils.sql",
+        "pdg.types.utils.usdfile",
+        "pdg.types.utils.genericfile",
+        "pdg.types.utils.attribute",
+        "pdg.types.schedulers.pythonscheduler",
+        "pdg.types.schedulers.prtractor",
+        "pdg.utils.mq",
+        "pdg.utils.simple_mq",
+        "pdgutils",
+        "pdg.types.houdini.hqueue",
+        "pdg.job.callbackserver",
+        "pdg.types.schedulers.local",
+        "pdg.types.schedulers.tbdeadline",
+        "pdg.types.schedulers.tbdeadline_utils",
+        "pdg.utils"
+      ],
+      "limitation": "Focused caller cohort only; omitted providers retain prior evidence, not new validation."
+    },
+    "generator_versions": {
+      "python": "3.13.15 (main, Sep  1 2026, 14:18:08) [Clang 22.1.3 ]",
+      "mypy": "1.16.1",
+      "libcst": "1.9.0"
+    },
+    "generator_candidate": {
+      "source_sha256": {
+        "stubgen_houdini_libs.py": "6ab47e59005d89f2e6c96cbe4b463a1907eb0a533486b06e76ef9bdacffba146",
+        "annotation_overlays.py": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1"
+      },
+      "aliases": [
+        [
+          "haio",
+          "haio"
+        ]
+      ]
+    }
+  },
+  "extra_actual_sdk_providers": {
+    "_houqt": {
+      "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_houqt-stubs/__init__.pyi",
+      "sha256": "74aaa03be93ad61b232b663b3afef05885531dc91e8f32f897a536a96e5a80a5"
+    },
+    "PySide6.QtGui": {
+      "path": "HFS/python/lib/python3.13/site-packages-forced/PySide6/QtGui.pyi",
+      "sha256": "3e99fe63c3690f78e1d2b9714dfbae13de9d5b4b71db15518f478b69791fe23a"
+    },
+    "shiboken6.Shiboken": {
+      "path": "HFS/python/lib/python3.13/site-packages-forced/shiboken6/Shiboken.pyi",
+      "sha256": "1c3418dd786ca346cfd9b58cc797437f500efb0d27cd24ba300bdae86de3625c"
+    }
+  },
+  "completed_ratios": {
+    "native_selected_methods": "6/6",
+    "native_observation_rows": "12/12",
+    "native_selected_calls": "18/18",
+    "installed_type_assertions": "9/9",
+    "installed_rejections": "15/15",
+    "original_installed_rejections_per_profile": "9/9",
+    "focused_profiles": "2/2",
+    "provider_scope_controls": "8/8",
+    "child_controls": "11/11",
+    "parent_controls": "2/2",
+    "unchanged_package_files": "2165/2165",
+    "unchanged_scoped_fingerprints": "105/105"
+  },
+  "newly_typed": 0,
+  "existing_signature_improvements": 0,
+  "property_annotation_improvements": 0,
+  "public_owner_discoveries": 0,
+  "cumulative_newly_typed": 166,
+  "historical_native_row_delta": 6,
+  "historical_installed_row_delta": 6,
+  "historical_native_rows": 733,
+  "historical_installed_rows": 754,
+  "unresolved_historical_identities": 499,
+  "new_target_installed_rows": 5,
+  "new_target_native_rows": 0,
+  "full_public_denominator_known": false,
+  "native_runs": 1,
+  "installed_checker_runs": 3,
+  "successful_installed_checker_runs": 2,
+  "package_installations": 0,
+  "limits": [
+    "Six already typed class-declared owners gain only recorded finite usage links; no annotation, signature or unique-owner credit.",
+    "Distinct nonsymmetric exactly representable matrices cover two in-range reads and integer/fractional writes each; every untouched cell is compared. Three constructors and nine tuple helpers are uncredited setup/readbacks. Other positions, invalid indices, exceptions and broader matrix behavior are unproved.",
+    "First SDK installed run matched all caller diagnostics but failed an unrelated accumulated provider obligation. Preserved unchanged. Existing driver now defaults to all old obligations; explicit loaded mode always requires six core modules+hrecipes.rtypes, validates every parsed catalogued own provider and reports unobserved obligations. Actual SDK dependency checks remain required. Focused runs do not repeat or replace full prior109/874 SDK and102/846 default fixture evidence.",
+    "Native packet pinned the original checker before the driver repair; it was unchanged throughout native execution. The reviewed checker changed afterward for installed checks only. No native rerun justified.",
+    "All2165wheel/installed/shippedfiles and105scopedfingerprints unchanged. No build/install; originalregression and generator-export checks run perprofile; other priorfiniteevidence retains original limits.",
+    "Historical snapshots preserved;733native/754installed linkedrows,499unresolvedidentities; newtarget5installed/0native separate. Fullpublicunique denominator and allfourcompletionmilestones remain open."
+  ],
+  "next_priority_review_ref": {
+    "external_file": "matrix-access-next-public-discovery-review-20261207.json",
+    "sha256": "e6007959db2a691ba8d25e02595bd728d4e4a88a9bf576827c3a4bf8b3ac4ef5"
+  }
+}
