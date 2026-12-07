@@ -3197,3 +3197,15 @@ Only two historical rows concern Apex aliases. They gain installed evidence, whi
 Completed: declaration groups 4/4; finite native calls 16/16; installed profiles 2/2; distributed bytes 2,165/2,165; observer controls 23/23. New typing delta 0; existing-signature improvements 4.
 
 Next: Continue sole-reviewed public discovery or concrete annotation prerequisites before another usage-only slice. Full canonical public denominator remains unknown; preserve unresolved graphical initializer/provider and Tractor export boundaries without unchanged native retries.
+
+### Check inherited connection readers on an Apex graph
+
+Two inherited connection readers now have finite proof on actual Apex instances. One owned Float Value chain passed eight calls: default and false return integer port indices; true keyword and positional reads return the literal names value and parm. Native node equality/session IDs, public source/code/provider bindings, exact one-edge metadata and cleanup passed. Two first historical native links yield 844 native/866 installed. Newly typed unique functions/methods, existing-signature/property improvements and discovered owners remain zero; cumulative newly typed stays 166.
+
+The root and two children were tracked immediately, destroyed in reverse ownership order and all three known session IDs no longer resolved. Immediate obj children and named PDG contexts were preserved; this does not prove global Apex graph preservation or internal storage release. No cook/evaluation, UI, fanout, variadic or arbitrary graph claim. One two-core native child used the existing licensed owned-process and memory/deadline gates.
+
+Both prior actual installed profiles are reused after 75 input pins, 2,165 source/wheel/consumer files and 2,168 wheel RECORD entries matched. No checker/build/install repeated; prior providers including hrecipes.rtypes and all 65 caller keys remain under their original actual reports. No new installed links. 61 SDK-free lifecycle/binding/setup controls pass; two syntax-only preparation failures remain preserved and are not native attempts.
+
+Completed: actual Apex owners 2/2; finite calls 8/8; known owned IDs absent 3/3; lifecycle controls 61/61; prior actual installed profiles reused 2/2; unchanged files 2,165/2,165. Historical unresolved 499 and separate new-target installed 5/native 0 remain visible. Full unique SDK-default denominator is unknown. Canonical inventory, per-owner annotation precision, independent usage and fresh whole hou+pdg generation/package remain open.
+
+Next: Assess the next concrete public discovery or annotation prerequisite with the sole reviewer; no automatic usage slice or unchanged graphical/Tractor probe. Full unique denominator remains unknown.
