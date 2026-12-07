@@ -6,7 +6,7 @@ from _pdgutils import PDGNPollingClient as PDGNPollingClient
 from collections.abc import Callable as Callable
 from pdg.job.callbackserver import CallbackServerAPI as CallbackServerAPI
 from pdg.scheduler import PyScheduler as PyScheduler
-from pdgutils import PDGNetMQRelay, PDGNetTLSConfig
+from pdgutils import PDGNetMQRelay as PDGNetMQRelay, PDGNetTLSConfig
 
 from typing import TypeVar
 from typing import TypeVar
