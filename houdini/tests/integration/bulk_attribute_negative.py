@@ -1,0 +1,21 @@
+import hou
+
+def check(g: hou.Geometry) -> None:
+    g.setPointFloatAttribValues("value", ("wrong",))
+    g.pointFloatAttribValues(1)
+    g.setPointIntAttribValues("value", ("wrong",))
+    g.pointIntAttribValues(1)
+    g.setPointStringAttribValues("value", (1,))
+    g.pointStringAttribValues(1)
+    g.setPrimFloatAttribValues("value", ("wrong",))
+    g.primFloatAttribValues(1)
+    g.setPrimIntAttribValues("value", ("wrong",))
+    g.primIntAttribValues(1)
+    g.setPrimStringAttribValues("value", (1,))
+    g.primStringAttribValues(1)
+    g.setVertexFloatAttribValues("value", ("wrong",))
+    g.vertexFloatAttribValues(1)
+    g.setVertexIntAttribValues("value", ("wrong",))
+    g.vertexIntAttribValues(1)
+    g.setVertexStringAttribValues("value", (1,))
+    g.vertexStringAttribValues(1)

@@ -3857,3 +3857,22 @@ Priority follows the source-only public generation assessment: latest current PD
 Completed: native methods4/4, installed returns4/4, static exclusions2/2, owned clear/readback4/4, source/wheel/consumer bytes2165/2165. Historical native/installed links910/962; separate new-target installed/native7/0. Zero newly typed/signature improvements.
 
 Resume: Select the next demonstrated public hou/pdg precision, discovery or finite usage gap using existing evidence. Reuse unchanged generation/native/installed proof. Keep full unique denominator unknown and four milestones open; no unrelated bundled module work or unchanged graphical/Tractor probe. Continue the sole-writer linear draft stack without merge or new third-party packages.
+
+
+### Check bulk geometry attribute reads and writes
+
+Eighteen already-typed public Geometry methods cover scalar float/integer/string bulk reads and writes for points, primitives and vertices. One owned geometry has four points, two triangles and six vertices, distinguishing element owners. Nine attributes use matching scalar types; tuple inputs, exact tuple outputs and setter None returns observed. This does not establish coercion, array/list/vector/buffer, empty/invalid/read-only or arbitrary topology behavior.
+
+Independent per-element attribValue reads verify literal values after each of nine writes, while all other attribute values remain unchanged. The bulk getter/setter pair is not its own only oracle. Setup, attribute metadata, point/polygon/vertex construction, independent reads and cleanup receive no extra owner credit. Every scalar/default state and result used for guards is retained in the raw report.
+
+The actual installed consumer independently checks nine scalar-tuple return types and nine None setter returns, with eighteen wrong argument exclusions. Static exclusions do not show native refusal. Exact source/wheel/consumer2165bytes and actual hou provider match. Prior full final/default provider/export/regression reports retain original scope without rerun. No wheel build or installation.
+
+The owned geometry is cleared with zero point/primitive/vertex readbacks, scene/PDG contexts and alarm restored, and source/process/licensing endpoint custody checked. One licensed two-core native child and one focused installed checker only; no nodes, cooks, UI, jobs, services or files.
+
+Zero newly typed unique owners, existing-signature improvements and discoveries. Eighteen finite native and eighteen installed historical method links only; cumulative newly typed166 unchanged. Full public unique denominator unknown. Coarse mapped9246/selected593 annotations do not establish that denominator;498 live mapping identities differ from499 frozen dispositions.
+
+This related public usage gap follows the existing priority audits and current generation composition assessment. No ready missing packaging replay boundary was established; known graphical/Tractor discovery and UI-only precision prerequisites remain unchanged and held. This does not assert discovery or precision work exhausted. No support-module validation expansion or Alembic replay; all four full-goal progress measures remain separate.
+
+Completed: native methods18/18, installed assertions18/18, static exclusions18/18, independent attribute states10/10, owned clear/readback1/1, source/wheel/consumer bytes2165/2165. Historical native/installed links928/980; separate new-target installed/native7/0. Zero newly typed/signature improvements.
+
+Resume: Select the next demonstrated public hou/pdg precision, discovery or finite usage gap using existing evidence. Reuse unchanged generation/native/installed proof. Keep full unique denominator unknown and four milestones open; no unrelated bundled module work or unchanged graphical/Tractor probe. Continue the sole-writer linear draft stack without merge or new third-party packages.
