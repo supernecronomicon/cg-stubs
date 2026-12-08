@@ -1,0 +1,3179 @@
+{
+  "schema": 1,
+  "version": "22.0.508",
+  "task": "Check matrix transforms of geometry and selected primitives",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/586",
+  "passed": true,
+  "source_revision": "f87c509a29b3ec014cf65c6e566ae56db4ad6331",
+  "selected_public_owners": [
+    "hou.Geometry.transform",
+    "hou.Geometry.transformPrims"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "3e721d5b8196dbd517579c1575aaadd1b9f59ae7e635ebc2070c4ea10f9cb798",
+    "plan_sha256": "a12a60d4c1d1ec611e1c7233f4af327bb06c6e2dc2f4cb3032023237a42abc92",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "Geometry.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry_swiginit": {
+        "builtin_target": true
+      },
+      "Geometry.transform": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.transformPrims": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Matrix4.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Matrix4_swiginit": {
+        "builtin_target": true
+      },
+      "Matrix4.asTuple": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "methods": [
+      {
+        "historical_identity": "hou.Geometry.transform",
+        "gate_passed": true,
+        "calls": [
+          0
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Geometry.transformPrims",
+        "gate_passed": true,
+        "calls": [
+          1,
+          2
+        ],
+        "stage": "passed"
+      }
+    ],
+    "cleanup": {
+      "geometries": [
+        {
+          "index": 0,
+          "stage": "passed",
+          "observed_counts": {
+            "points": {
+              "type": "int",
+              "value": 0
+            },
+            "primitives": {
+              "type": "int",
+              "value": 0
+            },
+            "vertices": {
+              "type": "int",
+              "value": 0
+            }
+          }
+        },
+        {
+          "index": 1,
+          "stage": "passed",
+          "observed_counts": {
+            "points": {
+              "type": "int",
+              "value": 0
+            },
+            "primitives": {
+              "type": "int",
+              "value": 0
+            },
+            "vertices": {
+              "type": "int",
+              "value": 0
+            }
+          }
+        },
+        {
+          "index": 2,
+          "stage": "passed",
+          "observed_counts": {
+            "points": {
+              "type": "int",
+              "value": 0
+            },
+            "primitives": {
+              "type": "int",
+              "value": 0
+            },
+            "vertices": {
+              "type": "int",
+              "value": 0
+            }
+          }
+        }
+      ],
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "owned_geometries": 3,
+      "owned_geometry_clear_errors": [],
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "target_calls_expected": 3,
+    "target_owners_expected": 2,
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "setup": {
+      "stage": "matrix_tuple",
+      "matrix_constructor": {
+        "type": "Matrix4"
+      },
+      "matrix_tuple": {
+        "type": "tuple",
+        "length": 16,
+        "items": [
+          {
+            "type": "float",
+            "value": 2.0
+          },
+          {
+            "type": "float",
+            "value": 0.0
+          },
+          {
+            "type": "float",
+            "value": 0.0
+          },
+          {
+            "type": "float",
+            "value": 0.0
+          },
+          {
+            "type": "float",
+            "value": 0.0
+          },
+          {
+            "type": "float",
+            "value": 3.0
+          },
+          {
+            "type": "float",
+            "value": 0.0
+          },
+          {
+            "type": "float",
+            "value": 0.0
+          },
+          {
+            "type": "float",
+            "value": 0.0
+          },
+          {
+            "type": "float",
+            "value": 0.0
+          },
+          {
+            "type": "float",
+            "value": 4.0
+          },
+          {
+            "type": "float",
+            "value": 0.0
+          },
+          {
+            "type": "float",
+            "value": 0.0
+          },
+          {
+            "type": "float",
+            "value": 0.0
+          },
+          {
+            "type": "float",
+            "value": 0.0
+          },
+          {
+            "type": "float",
+            "value": 1.0
+          }
+        ]
+      }
+    },
+    "target_invocations": [
+      {
+        "historical_identity": "hou.Geometry.transform",
+        "mode": "whole",
+        "setup": {
+          "stage": "create_group",
+          "geometry": {
+            "type": "Geometry"
+          },
+          "create_points": {
+            "type": "tuple",
+            "length": 6,
+            "items": [
+              {
+                "type": "Point"
+              },
+              {
+                "type": "Point"
+              },
+              {
+                "type": "Point"
+              },
+              {
+                "type": "Point"
+              },
+              {
+                "type": "Point"
+              },
+              {
+                "type": "Point"
+              }
+            ]
+          },
+          "create_group": {
+            "type": "PrimGroup"
+          }
+        },
+        "before": {
+          "positions": [
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 1.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 1.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 2.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 1.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 1.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 2.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 5.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 2.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 3.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 6.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 2.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 3.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 5.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 3.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 3.0
+                  }
+                ]
+              }
+            }
+          ],
+          "stage": "matrix_tuple",
+          "primitives": {
+            "type": "tuple",
+            "length": 2,
+            "items": [
+              {
+                "type": "Polygon"
+              },
+              {
+                "type": "Polygon"
+              }
+            ]
+          },
+          "topology": [
+            {
+              "stage": "vertices",
+              "vertices": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "Vertex"
+                  },
+                  {
+                    "type": "Vertex"
+                  },
+                  {
+                    "type": "Vertex"
+                  }
+                ]
+              },
+              "points": [
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 0
+                  }
+                },
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 1
+                  }
+                },
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 2
+                  }
+                }
+              ]
+            },
+            {
+              "stage": "vertices",
+              "vertices": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "Vertex"
+                  },
+                  {
+                    "type": "Vertex"
+                  },
+                  {
+                    "type": "Vertex"
+                  }
+                ]
+              },
+              "points": [
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 3
+                  }
+                },
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 4
+                  }
+                },
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 5
+                  }
+                }
+              ]
+            }
+          ],
+          "group_members": {
+            "type": "tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "Polygon"
+              }
+            ]
+          },
+          "group_member_observations": [
+            {
+              "stage": "number",
+              "number": {
+                "type": "int",
+                "value": 1
+              }
+            }
+          ],
+          "actual_positions": [
+            [
+              1.0,
+              1.0,
+              1.0
+            ],
+            [
+              2.0,
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              2.0,
+              1.0
+            ],
+            [
+              5.0,
+              2.0,
+              3.0
+            ],
+            [
+              6.0,
+              2.0,
+              3.0
+            ],
+            [
+              5.0,
+              3.0,
+              3.0
+            ]
+          ],
+          "actual_topology": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "actual_group_numbers": [
+            1
+          ],
+          "counts": {
+            "points": 6,
+            "primitives": 2,
+            "vertices": 6
+          },
+          "count_observations": {
+            "points": {
+              "stage": "value",
+              "value": {
+                "type": "int",
+                "value": 6
+              }
+            },
+            "primitives": {
+              "stage": "value",
+              "value": {
+                "type": "int",
+                "value": 2
+              }
+            },
+            "vertices": {
+              "stage": "value",
+              "value": {
+                "type": "int",
+                "value": 6
+              }
+            }
+          },
+          "matrix_tuple": {
+            "type": "tuple",
+            "length": 16,
+            "items": [
+              {
+                "type": "float",
+                "value": 2.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 3.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 4.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              }
+            ]
+          }
+        },
+        "stage": "passed",
+        "return": {
+          "type": "NoneType",
+          "value": null
+        },
+        "after": {
+          "positions": [
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 2.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 3.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 4.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 4.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 3.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 4.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 2.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 6.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 4.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 10.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 6.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 12.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 12.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 6.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 12.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 10.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 9.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 12.0
+                  }
+                ]
+              }
+            }
+          ],
+          "stage": "matrix_tuple",
+          "primitives": {
+            "type": "tuple",
+            "length": 2,
+            "items": [
+              {
+                "type": "Polygon"
+              },
+              {
+                "type": "Polygon"
+              }
+            ]
+          },
+          "topology": [
+            {
+              "stage": "vertices",
+              "vertices": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "Vertex"
+                  },
+                  {
+                    "type": "Vertex"
+                  },
+                  {
+                    "type": "Vertex"
+                  }
+                ]
+              },
+              "points": [
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 0
+                  }
+                },
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 1
+                  }
+                },
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 2
+                  }
+                }
+              ]
+            },
+            {
+              "stage": "vertices",
+              "vertices": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "Vertex"
+                  },
+                  {
+                    "type": "Vertex"
+                  },
+                  {
+                    "type": "Vertex"
+                  }
+                ]
+              },
+              "points": [
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 3
+                  }
+                },
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 4
+                  }
+                },
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 5
+                  }
+                }
+              ]
+            }
+          ],
+          "group_members": {
+            "type": "tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "Polygon"
+              }
+            ]
+          },
+          "group_member_observations": [
+            {
+              "stage": "number",
+              "number": {
+                "type": "int",
+                "value": 1
+              }
+            }
+          ],
+          "actual_positions": [
+            [
+              2.0,
+              3.0,
+              4.0
+            ],
+            [
+              4.0,
+              3.0,
+              4.0
+            ],
+            [
+              2.0,
+              6.0,
+              4.0
+            ],
+            [
+              10.0,
+              6.0,
+              12.0
+            ],
+            [
+              12.0,
+              6.0,
+              12.0
+            ],
+            [
+              10.0,
+              9.0,
+              12.0
+            ]
+          ],
+          "actual_topology": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "actual_group_numbers": [
+            1
+          ],
+          "counts": {
+            "points": 6,
+            "primitives": 2,
+            "vertices": 6
+          },
+          "count_observations": {
+            "points": {
+              "stage": "value",
+              "value": {
+                "type": "int",
+                "value": 6
+              }
+            },
+            "primitives": {
+              "stage": "value",
+              "value": {
+                "type": "int",
+                "value": 2
+              }
+            },
+            "vertices": {
+              "stage": "value",
+              "value": {
+                "type": "int",
+                "value": 6
+              }
+            }
+          },
+          "matrix_tuple": {
+            "type": "tuple",
+            "length": 16,
+            "items": [
+              {
+                "type": "float",
+                "value": 2.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 3.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 4.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              }
+            ]
+          }
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.transformPrims",
+        "mode": "list",
+        "setup": {
+          "stage": "create_group",
+          "geometry": {
+            "type": "Geometry"
+          },
+          "create_points": {
+            "type": "tuple",
+            "length": 6,
+            "items": [
+              {
+                "type": "Point"
+              },
+              {
+                "type": "Point"
+              },
+              {
+                "type": "Point"
+              },
+              {
+                "type": "Point"
+              },
+              {
+                "type": "Point"
+              },
+              {
+                "type": "Point"
+              }
+            ]
+          },
+          "create_group": {
+            "type": "PrimGroup"
+          }
+        },
+        "before": {
+          "positions": [
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 1.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 1.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 2.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 1.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 1.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 2.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 5.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 2.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 3.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 6.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 2.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 3.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 5.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 3.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 3.0
+                  }
+                ]
+              }
+            }
+          ],
+          "stage": "matrix_tuple",
+          "primitives": {
+            "type": "tuple",
+            "length": 2,
+            "items": [
+              {
+                "type": "Polygon"
+              },
+              {
+                "type": "Polygon"
+              }
+            ]
+          },
+          "topology": [
+            {
+              "stage": "vertices",
+              "vertices": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "Vertex"
+                  },
+                  {
+                    "type": "Vertex"
+                  },
+                  {
+                    "type": "Vertex"
+                  }
+                ]
+              },
+              "points": [
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 0
+                  }
+                },
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 1
+                  }
+                },
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 2
+                  }
+                }
+              ]
+            },
+            {
+              "stage": "vertices",
+              "vertices": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "Vertex"
+                  },
+                  {
+                    "type": "Vertex"
+                  },
+                  {
+                    "type": "Vertex"
+                  }
+                ]
+              },
+              "points": [
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 3
+                  }
+                },
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 4
+                  }
+                },
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 5
+                  }
+                }
+              ]
+            }
+          ],
+          "group_members": {
+            "type": "tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "Polygon"
+              }
+            ]
+          },
+          "group_member_observations": [
+            {
+              "stage": "number",
+              "number": {
+                "type": "int",
+                "value": 1
+              }
+            }
+          ],
+          "actual_positions": [
+            [
+              1.0,
+              1.0,
+              1.0
+            ],
+            [
+              2.0,
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              2.0,
+              1.0
+            ],
+            [
+              5.0,
+              2.0,
+              3.0
+            ],
+            [
+              6.0,
+              2.0,
+              3.0
+            ],
+            [
+              5.0,
+              3.0,
+              3.0
+            ]
+          ],
+          "actual_topology": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "actual_group_numbers": [
+            1
+          ],
+          "counts": {
+            "points": 6,
+            "primitives": 2,
+            "vertices": 6
+          },
+          "count_observations": {
+            "points": {
+              "stage": "value",
+              "value": {
+                "type": "int",
+                "value": 6
+              }
+            },
+            "primitives": {
+              "stage": "value",
+              "value": {
+                "type": "int",
+                "value": 2
+              }
+            },
+            "vertices": {
+              "stage": "value",
+              "value": {
+                "type": "int",
+                "value": 6
+              }
+            }
+          },
+          "matrix_tuple": {
+            "type": "tuple",
+            "length": 16,
+            "items": [
+              {
+                "type": "float",
+                "value": 2.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 3.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 4.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              }
+            ]
+          }
+        },
+        "stage": "passed",
+        "return": {
+          "type": "NoneType",
+          "value": null
+        },
+        "after": {
+          "positions": [
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 2.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 3.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 4.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 4.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 3.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 4.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 2.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 6.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 4.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 5.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 2.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 3.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 6.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 2.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 3.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 5.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 3.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 3.0
+                  }
+                ]
+              }
+            }
+          ],
+          "stage": "matrix_tuple",
+          "primitives": {
+            "type": "tuple",
+            "length": 2,
+            "items": [
+              {
+                "type": "Polygon"
+              },
+              {
+                "type": "Polygon"
+              }
+            ]
+          },
+          "topology": [
+            {
+              "stage": "vertices",
+              "vertices": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "Vertex"
+                  },
+                  {
+                    "type": "Vertex"
+                  },
+                  {
+                    "type": "Vertex"
+                  }
+                ]
+              },
+              "points": [
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 0
+                  }
+                },
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 1
+                  }
+                },
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 2
+                  }
+                }
+              ]
+            },
+            {
+              "stage": "vertices",
+              "vertices": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "Vertex"
+                  },
+                  {
+                    "type": "Vertex"
+                  },
+                  {
+                    "type": "Vertex"
+                  }
+                ]
+              },
+              "points": [
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 3
+                  }
+                },
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 4
+                  }
+                },
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 5
+                  }
+                }
+              ]
+            }
+          ],
+          "group_members": {
+            "type": "tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "Polygon"
+              }
+            ]
+          },
+          "group_member_observations": [
+            {
+              "stage": "number",
+              "number": {
+                "type": "int",
+                "value": 1
+              }
+            }
+          ],
+          "actual_positions": [
+            [
+              2.0,
+              3.0,
+              4.0
+            ],
+            [
+              4.0,
+              3.0,
+              4.0
+            ],
+            [
+              2.0,
+              6.0,
+              4.0
+            ],
+            [
+              5.0,
+              2.0,
+              3.0
+            ],
+            [
+              6.0,
+              2.0,
+              3.0
+            ],
+            [
+              5.0,
+              3.0,
+              3.0
+            ]
+          ],
+          "actual_topology": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "actual_group_numbers": [
+            1
+          ],
+          "counts": {
+            "points": 6,
+            "primitives": 2,
+            "vertices": 6
+          },
+          "count_observations": {
+            "points": {
+              "stage": "value",
+              "value": {
+                "type": "int",
+                "value": 6
+              }
+            },
+            "primitives": {
+              "stage": "value",
+              "value": {
+                "type": "int",
+                "value": 2
+              }
+            },
+            "vertices": {
+              "stage": "value",
+              "value": {
+                "type": "int",
+                "value": 6
+              }
+            }
+          },
+          "matrix_tuple": {
+            "type": "tuple",
+            "length": 16,
+            "items": [
+              {
+                "type": "float",
+                "value": 2.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 3.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 4.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              }
+            ]
+          }
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.transformPrims",
+        "mode": "group",
+        "setup": {
+          "stage": "create_group",
+          "geometry": {
+            "type": "Geometry"
+          },
+          "create_points": {
+            "type": "tuple",
+            "length": 6,
+            "items": [
+              {
+                "type": "Point"
+              },
+              {
+                "type": "Point"
+              },
+              {
+                "type": "Point"
+              },
+              {
+                "type": "Point"
+              },
+              {
+                "type": "Point"
+              },
+              {
+                "type": "Point"
+              }
+            ]
+          },
+          "create_group": {
+            "type": "PrimGroup"
+          }
+        },
+        "before": {
+          "positions": [
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 1.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 1.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 2.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 1.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 1.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 2.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 5.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 2.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 3.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 6.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 2.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 3.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 5.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 3.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 3.0
+                  }
+                ]
+              }
+            }
+          ],
+          "stage": "matrix_tuple",
+          "primitives": {
+            "type": "tuple",
+            "length": 2,
+            "items": [
+              {
+                "type": "Polygon"
+              },
+              {
+                "type": "Polygon"
+              }
+            ]
+          },
+          "topology": [
+            {
+              "stage": "vertices",
+              "vertices": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "Vertex"
+                  },
+                  {
+                    "type": "Vertex"
+                  },
+                  {
+                    "type": "Vertex"
+                  }
+                ]
+              },
+              "points": [
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 0
+                  }
+                },
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 1
+                  }
+                },
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 2
+                  }
+                }
+              ]
+            },
+            {
+              "stage": "vertices",
+              "vertices": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "Vertex"
+                  },
+                  {
+                    "type": "Vertex"
+                  },
+                  {
+                    "type": "Vertex"
+                  }
+                ]
+              },
+              "points": [
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 3
+                  }
+                },
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 4
+                  }
+                },
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 5
+                  }
+                }
+              ]
+            }
+          ],
+          "group_members": {
+            "type": "tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "Polygon"
+              }
+            ]
+          },
+          "group_member_observations": [
+            {
+              "stage": "number",
+              "number": {
+                "type": "int",
+                "value": 1
+              }
+            }
+          ],
+          "actual_positions": [
+            [
+              1.0,
+              1.0,
+              1.0
+            ],
+            [
+              2.0,
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              2.0,
+              1.0
+            ],
+            [
+              5.0,
+              2.0,
+              3.0
+            ],
+            [
+              6.0,
+              2.0,
+              3.0
+            ],
+            [
+              5.0,
+              3.0,
+              3.0
+            ]
+          ],
+          "actual_topology": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "actual_group_numbers": [
+            1
+          ],
+          "counts": {
+            "points": 6,
+            "primitives": 2,
+            "vertices": 6
+          },
+          "count_observations": {
+            "points": {
+              "stage": "value",
+              "value": {
+                "type": "int",
+                "value": 6
+              }
+            },
+            "primitives": {
+              "stage": "value",
+              "value": {
+                "type": "int",
+                "value": 2
+              }
+            },
+            "vertices": {
+              "stage": "value",
+              "value": {
+                "type": "int",
+                "value": 6
+              }
+            }
+          },
+          "matrix_tuple": {
+            "type": "tuple",
+            "length": 16,
+            "items": [
+              {
+                "type": "float",
+                "value": 2.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 3.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 4.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              }
+            ]
+          }
+        },
+        "stage": "passed",
+        "return": {
+          "type": "NoneType",
+          "value": null
+        },
+        "after": {
+          "positions": [
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 1.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 1.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 2.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 1.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 1.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 2.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 1.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 10.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 6.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 12.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 12.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 6.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 12.0
+                  }
+                ]
+              }
+            },
+            {
+              "stage": "components",
+              "vector": {
+                "type": "Vector3"
+              },
+              "components": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "float",
+                    "value": 10.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 9.0
+                  },
+                  {
+                    "type": "float",
+                    "value": 12.0
+                  }
+                ]
+              }
+            }
+          ],
+          "stage": "matrix_tuple",
+          "primitives": {
+            "type": "tuple",
+            "length": 2,
+            "items": [
+              {
+                "type": "Polygon"
+              },
+              {
+                "type": "Polygon"
+              }
+            ]
+          },
+          "topology": [
+            {
+              "stage": "vertices",
+              "vertices": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "Vertex"
+                  },
+                  {
+                    "type": "Vertex"
+                  },
+                  {
+                    "type": "Vertex"
+                  }
+                ]
+              },
+              "points": [
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 0
+                  }
+                },
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 1
+                  }
+                },
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 2
+                  }
+                }
+              ]
+            },
+            {
+              "stage": "vertices",
+              "vertices": {
+                "type": "tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "Vertex"
+                  },
+                  {
+                    "type": "Vertex"
+                  },
+                  {
+                    "type": "Vertex"
+                  }
+                ]
+              },
+              "points": [
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 3
+                  }
+                },
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 4
+                  }
+                },
+                {
+                  "stage": "number",
+                  "point": {
+                    "type": "Point"
+                  },
+                  "number": {
+                    "type": "int",
+                    "value": 5
+                  }
+                }
+              ]
+            }
+          ],
+          "group_members": {
+            "type": "tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "Polygon"
+              }
+            ]
+          },
+          "group_member_observations": [
+            {
+              "stage": "number",
+              "number": {
+                "type": "int",
+                "value": 1
+              }
+            }
+          ],
+          "actual_positions": [
+            [
+              1.0,
+              1.0,
+              1.0
+            ],
+            [
+              2.0,
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              2.0,
+              1.0
+            ],
+            [
+              10.0,
+              6.0,
+              12.0
+            ],
+            [
+              12.0,
+              6.0,
+              12.0
+            ],
+            [
+              10.0,
+              9.0,
+              12.0
+            ]
+          ],
+          "actual_topology": [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "actual_group_numbers": [
+            1
+          ],
+          "counts": {
+            "points": 6,
+            "primitives": 2,
+            "vertices": 6
+          },
+          "count_observations": {
+            "points": {
+              "stage": "value",
+              "value": {
+                "type": "int",
+                "value": 6
+              }
+            },
+            "primitives": {
+              "stage": "value",
+              "value": {
+                "type": "int",
+                "value": 2
+              }
+            },
+            "vertices": {
+              "stage": "value",
+              "value": {
+                "type": "int",
+                "value": 6
+              }
+            }
+          },
+          "matrix_tuple": {
+            "type": "tuple",
+            "length": 16,
+            "items": [
+              {
+                "type": "float",
+                "value": 2.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 3.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 4.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "input_preservation": {
+      "HFS/houdini/python3.13libs/hou.py": true,
+      "HFS/houdini/help/hom.zip": true,
+      "HFS/toolkit/include/HOM/HOM_Geometry.h": true,
+      "houdini/annotations/hou.pyi": true,
+      "houdini/stubs/hou-stubs/__init__.pyi": true,
+      "houdini/annotate/public-integration-map.json": true,
+      "external-evidence/post-point-normals-completion-assessment-20261209.json": true,
+      "external-evidence/geometry-normal-tuples-generation-comparison-20261209.json": true,
+      "external-evidence/geometry-normal-tuples-wheel-checks-20261209.json": true,
+      "external-evidence/geometry-normal-tuples-final-installed-20261209/report.json": true,
+      "external-evidence/geometry-normal-tuples-default-installed-20261209/report.json": true,
+      "external-evidence/geometry-matrix-transforms-source-selection-20261209.json": true,
+      "external-evidence/geometry-matrix-transforms-proposal-20261209.md": true,
+      "external-evidence/geometry_matrix_transforms_positive.py": true,
+      "external-evidence/geometry_matrix_transforms_negative.py": true,
+      "external-evidence/geometry_matrix_transforms_native.py": true,
+      "external-evidence/geometry-matrix-transforms-priority-review-20261209.json": true,
+      "houdini/tests/integration/hou_retained_cleanup_native.py": true,
+      "HFS/houdini/python3.13libs/_hou.so": true,
+      "HFS/houdini/python3.13libs/_pdg.so": true
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 16.744926056009717,
+    "plan_sha256": "a12a60d4c1d1ec611e1c7233f4af327bb06c6e2dc2f4cb3032023237a42abc92",
+    "source_revision": "f87c509a29b3ec014cf65c6e566ae56db4ad6331",
+    "root": "external-evidence/geometry-matrix-transforms-727fa35287b44cb7b79dfdd4ed8c4dcb",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "a64c64071f1172754d6896d4821b25916800c78af386141002ca2b693000b4df",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "e0b93ac57fbe90b20d72de272bd66962842708da9e761efc38844b97b446c3bc",
+    "source_input_custody_unchanged": true
+  },
+  "actual_installed_focused_result": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/geometry-matrix-transforms-installed-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/geometry_matrix_transforms_positive.py",
+      "external-evidence/geometry_matrix_transforms_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "ce86ec5bff4e2f1a3d56db831f703be82e98e12f858577380b1fc2bd6b56f513",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "3f2e2b15599d226d63d901b382c68d5f1f364cf8f5d839f8f4ffc394e20a187a",
+    "diagnostics": [
+      [
+        "geometry_matrix_transforms_negative.py",
+        4,
+        24,
+        "arg-type"
+      ],
+      [
+        "geometry_matrix_transforms_negative.py",
+        5,
+        24,
+        "arg-type"
+      ],
+      [
+        "geometry_matrix_transforms_negative.py",
+        6,
+        30,
+        "list-item"
+      ],
+      [
+        "geometry_matrix_transforms_negative.py",
+        7,
+        29,
+        "arg-type"
+      ],
+      [
+        "geometry_matrix_transforms_negative.py",
+        8,
+        36,
+        "arg-type"
+      ],
+      [
+        "geometry_matrix_transforms_negative.py",
+        9,
+        36,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "geometry_matrix_transforms_negative.py",
+        4,
+        24,
+        "arg-type"
+      ],
+      [
+        "geometry_matrix_transforms_negative.py",
+        5,
+        24,
+        "arg-type"
+      ],
+      [
+        "geometry_matrix_transforms_negative.py",
+        6,
+        30,
+        "list-item"
+      ],
+      [
+        "geometry_matrix_transforms_negative.py",
+        7,
+        29,
+        "arg-type"
+      ],
+      [
+        "geometry_matrix_transforms_negative.py",
+        8,
+        36,
+        "arg-type"
+      ],
+      [
+        "geometry_matrix_transforms_negative.py",
+        9,
+        36,
+        "arg-type"
+      ]
+    ],
+    "positive_assertions": 3,
+    "annotation_exclusions": 6,
+    "notes": [],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "preserved_installed_regressions": {
+      "external-evidence/geometry-normal-tuples-final-installed-20261209/report.json": "d00d182a37da2d38e05868f94bc425eece82a5d5b3ce2740c755f0c5cd46a4ba",
+      "external-evidence/geometry-normal-tuples-default-installed-20261209/report.json": "bf142534ab543e39e2e9ea15217d278de37093f5418d4994ae121011f55d9350"
+    },
+    "limits": "Actual installed default consumer, three return assertions and six static exclusions across two public geometry transform owners. Prior two-profile full regressions/provider/export results retained under unchanged wheel/source bytes; not rerun. Static exclusions are not native refusals.",
+    "input_custody_unchanged": true
+  },
+  "counts": {
+    "historical_native_links": 1173,
+    "historical_installed_links": 1225,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_installed": 7,
+    "new_target_native": 0,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "native_usage_delta": 2,
+    "installed_usage_delta": 2
+  },
+  "completed_ratios": {
+    "native_owners": "2/2",
+    "native_returns": "3/3",
+    "owned_geometry": "3/3",
+    "geometry_state_snapshots": "6/6",
+    "actual_installed_focused_checks": "1/1",
+    "return_assertions": "3/3",
+    "static_exclusions": "6/6",
+    "source_wheel_consumer_files": "2165/2165"
+  },
+  "limits": [
+    "Two already typed public Geometry transform owners gain two native and two actual installed links. Newly typed, existing-signature and discovery deltas are zero; cumulative newly typed unique owners stays 166.",
+    "One licensed child captures three None returns: whole detached geometry, a first-primitive list, and a source-owned second-primitive group. Each fresh fixture contains six points and two disconnected triangles. A literal diagonal scale of 2, 3 and 4 is compared against independent literal expected coordinates, including unchanged unselected points. Six before/after geometry snapshots preserve topology/group membership, and the sixteen matrix components remain unchanged. All three geometries clear to zero counts; scene/contexts/alarm/source/provider/code bindings and licensed endpoint are preserved. No audited nested processes.",
+    "One actual installed focused check passes three return assertions and six invalid-argument exclusions. Actual hou provider and all 2,165 source/wheel/consumer files match current reviewed wheel. The two existing 154-file installed profiles retain 26 providers and RECORD/export proof under unchanged bytes; reused, not rerun. No build/install, source-shadow validation, generation rerun or third-party dependency.",
+    "Finite diagonal transforms of detached disconnected polygons only. No normal/attribute/data-ID, shared-point, rotation/translation convention, winding, packed/volume, invalid native arguments, file/cook/UI or arbitrary geometry guarantee. Static exclusions are checker refusals only. Setup/helper owners earn no additional owner credit.",
+    "Full public unique-owner denominator remains unknown and all four milestones remain open. Historical native/installed links become 1,173/1,225; cumulative newly typed 166 and separate new-target installed/native 7/0 unchanged. The 9,246 mapped and 593 selected coarse declarations, 498 live mappings and 499 frozen dispositions are separate measures. Bounded saved-binding assessment found no demonstrated ready nonduplicate discovery or precision correction; it did not prove inventory exhausted or all unknowns prerequisite-held. Existing UI/Vulkan and Tractor deferrals remain unchanged."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/geometry-matrix-transforms-inputs-20261209.json": "a12a60d4c1d1ec611e1c7233f4af327bb06c6e2dc2f4cb3032023237a42abc92",
+    "external-evidence/geometry-matrix-transforms-priority-review-20261209.json": "827907a3ca262a1d0d3a0f95ee6c99384319bba526fab0f144949d8b34c1401c",
+    "external-evidence/geometry-matrix-transforms-source-selection-20261209.json": "ff04e6ecda4464260005ae54814d6fde2c96b6d2820d15e3f2561e21f718236d",
+    "external-evidence/geometry-matrix-transforms-native-execution-review-r2-20261209.json": "0cb2251ddb8295dabd0ee0e51ac2a2f97f2f7cc1f410c5cf688eae80ad3afa45",
+    "external-evidence/geometry-matrix-transforms-native-run-result-20261209.json": "dffd8f59345b387df9db58d5ebf62e27cd75161cf1696fb3506b1175ca689c7b",
+    "external-evidence/geometry-matrix-transforms-installed-final-review-r2-20261209.json": "1128e72f0dc42bc7d669b877975844e5004fe377ffe6a9bdbf056eee888950cc",
+    "external-evidence/geometry-matrix-transforms-installed-inputs-20261209.json": "51f46fb31e285fe9e21f6576bd95d59e23980935b7a3db88ea0143105bf0092e",
+    "external-evidence/geometry-matrix-transforms-installed-20261209/report.json": "215e19f8b30e42395220002ce387e8a2774a63d7d6e18931d1289b9a24c1ba7f",
+    "external-evidence/geometry-matrix-transforms-installed-20261209/stdout": "002a13cfada53e14a2a83a7297bd1f9213337b651bfaac017ec8215a82cfb8a1",
+    "external-evidence/geometry-matrix-transforms-installed-20261209/stderr": "9a532498cff2cd790d4d21d31ead4c554ef2b3e15f8cc7b98bd760b018f7860d",
+    "external-evidence/geometry-matrix-transforms-installed-20261209/process.json": "46d08e782d8ebbe5c578413e8a5e09e3dc15714633ffd5a3fde1b4b0de07760e",
+    "external-evidence/run_geometry_matrix_transforms_native.py": "a64c64071f1172754d6896d4821b25916800c78af386141002ca2b693000b4df",
+    "external-evidence/run_geometry_matrix_transforms_installed.py": "c8638f971afddb59ebf45f245cd730f54d257c1fc788dd64b5b5d60affe3dbf3",
+    "external-evidence/geometry_matrix_transforms_native-before-capture-repair.py": "f53a605b4cd8ef2fb1f1262645c835d1c105b4ca61c036bc5e483c37d76775b6",
+    "external-evidence/post-point-normals-completion-assessment-20261209.json": "1006e58b45a7a3e8b9bb5f11fc911f368a505f1691f49418f8d90fe8c23c454f",
+    "external-evidence/geometry-normal-tuples-generation-comparison-20261209.json": "7d041b1902c791441a2545e98d946978408b120b674d23139fcaeaa7f73e64d0",
+    "external-evidence/geometry-normal-tuples-final-installed-20261209/report.json": "d00d182a37da2d38e05868f94bc425eece82a5d5b3ce2740c755f0c5cd46a4ba",
+    "external-evidence/geometry-normal-tuples-default-installed-20261209/report.json": "bf142534ab543e39e2e9ea15217d278de37093f5418d4994ae121011f55d9350",
+    "external-evidence/geometry-matrix-transforms-native-execution-review-20261209.json": "5557d644b220975201e08c23d9800ea91b8c372ec4594bed8727c9b9f65a18a7",
+    "external-evidence/geometry-matrix-transforms-inputs-20261209-before-capture-repair.json": "6f813d4eb404a1486a414a280b365106b42dce8fa12cf1931fac9a3c8a21d872",
+    "external-evidence/run_geometry_matrix_transforms_native-before-capture-repair.py": "568e649a44625dfd99710647c83ce6f91db72a52c8033139a0f21f041f3e9abc",
+    "external-evidence/geometry-matrix-transforms-task-outcome-snapshot-20261209.json": "b330ef313e8e4d04b0fc51d8d7eb167980333a0e7da67c5e87809a85854dac14",
+    "external-evidence/geometry-matrix-transforms-installed-final-review-20261209.json": "2213853b3664c1bc17c545abdca4cfd3ee894f87216a651c2ee17dcf9574ecd0",
+    "external-evidence/geometry-matrix-transforms-installed-inputs-before-command-pin-repair-20261209.json": "e3559a86993ae20538ffa204905dd24e7f94b204427d2cedfcbb0eff3202ffa8",
+    "external-evidence/run_geometry_matrix_transforms_installed-before-review-r2.py": "072ddf6898c73fb92679b24dc953de3b9c7a594f04f49cb6f1ed034a723e6ae3",
+    "external-evidence/geometry-matrix-transforms-727fa35287b44cb7b79dfdd4ed8c4dcb/native.json": "20b486c7e522001f8838cb9a22ccac4d389ca4112f9690127f06d924dda339c8",
+    "external-evidence/geometry-matrix-transforms-727fa35287b44cb7b79dfdd4ed8c4dcb/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/geometry-matrix-transforms-727fa35287b44cb7b79dfdd4ed8c4dcb/receipt.json": "e0b93ac57fbe90b20d72de272bd66962842708da9e761efc38844b97b446c3bc"
+  },
+  "next_action": "Select and execute the next demonstrated direct public hou/pdg discovery, precision or finite usage gap, under standing autonomy. Reuse unchanged generation/native/installed evidence; full public unique-owner denominator remains unknown and all four milestones remain open. Preserve held graphical and Tractor prerequisites, sole writer, resource caps and linear draft delivery; no merge or third-party dependency."
+}

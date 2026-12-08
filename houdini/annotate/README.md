@@ -4305,3 +4305,20 @@ Historical native/installed links become 1,171/1,223; separate new-target instal
 Completed: one existing signature corrected; native five/five calls in the changed-oracle attempt (one passing / two total attempts); generation five/five suffix phases and nine/nine selected contracts; installed two/two profiles, 154/154 callers per profile, two/two new tuple assertions and one/one new exclusion each, 2165/2165 files and 2168/2168 RECORD entries. Newly typed/discovery delta zero; signature improvement one; native/installed links +1/+1.
 
 Resume: Select the next demonstrated direct public hou/pdg discovery, precision or finite usage gap under standing autonomy. Keep full unique-owner inventory, per-owner precision, finite native/installed usage and necessary generation milestones open; full public denominator remains unknown. Reuse unchanged evidence and held graphical/Tractor prerequisites. Sole writer, one two-core Hython child and 8 GiB gate, managed own-wheel validation, linear draft delivery and no merge; no new third-party dependencies.
+
+
+### Check matrix transforms of geometry and selected primitives
+
+Two already typed public Geometry transform owners gain two native and two actual installed links. Newly typed, existing-signature and discovery deltas are zero; cumulative newly typed unique owners stays 166.
+
+One licensed child captures three None returns: whole detached geometry, a first-primitive list, and a source-owned second-primitive group. Each fresh fixture contains six points and two disconnected triangles. A literal diagonal scale of 2, 3 and 4 is compared against independent literal expected coordinates, including unchanged unselected points. Six before/after geometry snapshots preserve topology/group membership, and the sixteen matrix components remain unchanged. All three geometries clear to zero counts; scene/contexts/alarm/source/provider/code bindings and licensed endpoint are preserved. No audited nested processes.
+
+One actual installed focused check passes three return assertions and six invalid-argument exclusions. Actual hou provider and all 2,165 source/wheel/consumer files match current reviewed wheel. The two existing 154-file installed profiles retain 26 providers and RECORD/export proof under unchanged bytes; reused, not rerun. No build/install, source-shadow validation, generation rerun or third-party dependency.
+
+Finite diagonal transforms of detached disconnected polygons only. No normal/attribute/data-ID, shared-point, rotation/translation convention, winding, packed/volume, invalid native arguments, file/cook/UI or arbitrary geometry guarantee. Static exclusions are checker refusals only. Setup/helper owners earn no additional owner credit.
+
+Full public unique-owner denominator remains unknown and all four milestones remain open. Historical native/installed links become 1,173/1,225; cumulative newly typed 166 and separate new-target installed/native 7/0 unchanged. The 9,246 mapped and 593 selected coarse declarations, 498 live mappings and 499 frozen dispositions are separate measures. Bounded saved-binding assessment found no demonstrated ready nonduplicate discovery or precision correction; it did not prove inventory exhausted or all unknowns prerequisite-held. Existing UI/Vulkan and Tractor deferrals remain unchanged.
+
+Completed: native owners 2/2, returns 3/3 and owned geometries 3/3; actual installed focused run 1/1, return assertions 3/3, static exclusions 6/6 and file matches 2165/2165. Newly typed/signature/discovery delta 0; native/installed links +2/+2.
+
+Resume: Select and execute the next demonstrated direct public hou/pdg discovery, precision or finite usage gap, under standing autonomy. Reuse unchanged generation/native/installed evidence; full public unique-owner denominator remains unknown and all four milestones remain open. Preserve held graphical and Tractor prerequisites, sole writer, resource caps and linear draft delivery; no merge or third-party dependency.
