@@ -1,0 +1,812 @@
+{
+  "schema": 1,
+  "version": "22.0.508",
+  "task": "Check PDG work item environment metadata",
+  "passed": true,
+  "source_revision": "7f3835f7b3b7d2d9dde7ab401e24719ed46a0ada",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/570",
+  "functions": [
+    "_pdg.WorkItem.addEnvironmentVar",
+    "_pdg.WorkItem.clearEnvironment",
+    "_pdg.WorkItem.envLookup",
+    "_pdg.WorkItem.hasEnvironmentVar"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "d36e123377bd91e009124c1ee7a8d8c5024f6a2a6a6be104107c374d4332f810",
+    "plan_sha256": "2e8ffdfc7bcecf243fd4772c1ad23994394b502f768d02672ba652233fb8165b",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "pdg": {
+        "path": "HFS/houdini/python3.13libs/pdg/__init__.py",
+        "sha256": "46b0413d2e4e92de506d192c2778318e4c88695e5797e7e0157153eec0441ffd"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "methods": [
+      {
+        "historical_identity": "_pdg.WorkItem.addEnvironmentVar",
+        "gate_passed": true,
+        "calls": [
+          3,
+          6,
+          9,
+          12
+        ]
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.clearEnvironment",
+        "gate_passed": true,
+        "calls": [
+          0
+        ]
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.envLookup",
+        "gate_passed": true,
+        "calls": [
+          2,
+          5,
+          8,
+          11,
+          14,
+          16,
+          17,
+          18,
+          19
+        ]
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.hasEnvironmentVar",
+        "gate_passed": true,
+        "calls": [
+          1,
+          4,
+          7,
+          10,
+          13,
+          15
+        ]
+      }
+    ],
+    "target_invocations": [
+      {
+        "historical_identity": "_pdg.WorkItem.clearEnvironment",
+        "label": "fresh_target_clear",
+        "invocation_index": 0,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.NoneType",
+          "capture_complete": true,
+          "value": null
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.hasEnvironmentVar",
+        "label": "initial_missing",
+        "invocation_index": 1,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.bool",
+          "capture_complete": true,
+          "value": false
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.envLookup",
+        "label": "initial_missing",
+        "invocation_index": 2,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.NoneType",
+          "capture_complete": true,
+          "value": null
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.addEnvironmentVar",
+        "label": "add_TYPING_ENV_INTEGER",
+        "invocation_index": 3,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.NoneType",
+          "capture_complete": true,
+          "value": null
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.hasEnvironmentVar",
+        "label": "present_TYPING_ENV_INTEGER",
+        "invocation_index": 4,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.bool",
+          "capture_complete": true,
+          "value": true
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.envLookup",
+        "label": "read_TYPING_ENV_INTEGER",
+        "invocation_index": 5,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.int",
+          "capture_complete": true,
+          "value": 7
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.addEnvironmentVar",
+        "label": "add_TYPING_ENV_FLOAT",
+        "invocation_index": 6,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.NoneType",
+          "capture_complete": true,
+          "value": null
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.hasEnvironmentVar",
+        "label": "present_TYPING_ENV_FLOAT",
+        "invocation_index": 7,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.bool",
+          "capture_complete": true,
+          "value": true
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.envLookup",
+        "label": "read_TYPING_ENV_FLOAT",
+        "invocation_index": 8,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.float",
+          "capture_complete": true,
+          "value": 1.25
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.addEnvironmentVar",
+        "label": "add_TYPING_ENV_STRING",
+        "invocation_index": 9,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.NoneType",
+          "capture_complete": true,
+          "value": null
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.hasEnvironmentVar",
+        "label": "present_TYPING_ENV_STRING",
+        "invocation_index": 10,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.bool",
+          "capture_complete": true,
+          "value": true
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.envLookup",
+        "label": "read_TYPING_ENV_STRING",
+        "invocation_index": 11,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.str",
+          "capture_complete": true,
+          "value": "checked",
+          "length": 7
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.addEnvironmentVar",
+        "label": "replace_integer",
+        "invocation_index": 12,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.NoneType",
+          "capture_complete": true,
+          "value": null
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.hasEnvironmentVar",
+        "label": "replacement_present",
+        "invocation_index": 13,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.bool",
+          "capture_complete": true,
+          "value": true
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.envLookup",
+        "label": "replacement_read",
+        "invocation_index": 14,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.int",
+          "capture_complete": true,
+          "value": 11
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.hasEnvironmentVar",
+        "label": "control_missing",
+        "invocation_index": 15,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.bool",
+          "capture_complete": true,
+          "value": false
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.envLookup",
+        "label": "control_missing",
+        "invocation_index": 16,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.NoneType",
+          "capture_complete": true,
+          "value": null
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.envLookup",
+        "label": "final_TYPING_ENV_INTEGER",
+        "invocation_index": 17,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.int",
+          "capture_complete": true,
+          "value": 11
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.envLookup",
+        "label": "final_TYPING_ENV_FLOAT",
+        "invocation_index": 18,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.float",
+          "capture_complete": true,
+          "value": 1.25
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.envLookup",
+        "label": "final_TYPING_ENV_STRING",
+        "invocation_index": 19,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.str",
+          "capture_complete": true,
+          "value": "checked",
+          "length": 7
+        }
+      }
+    ],
+    "cleanup": {
+      "errors": [],
+      "owned_item_references_released": true,
+      "owned_network_destroyed": true,
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "libraries_preserved": true,
+      "time_preserved": true,
+      "fps_preserved": true,
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true,
+      "complete": true
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "target_calls_expected": 20,
+    "target_owners_expected": 4,
+    "runtime_version": "22.0.508",
+    "selected_bindings": {
+      "addEnvironmentVar": {
+        "descriptor_type": "builtins.instancemethod",
+        "compiled_descriptor": true,
+        "has_python_code": false
+      },
+      "clearEnvironment": {
+        "descriptor_type": "builtins.instancemethod",
+        "compiled_descriptor": true,
+        "has_python_code": false
+      },
+      "envLookup": {
+        "descriptor_type": "builtins.instancemethod",
+        "compiled_descriptor": true,
+        "has_python_code": false
+      },
+      "hasEnvironmentVar": {
+        "descriptor_type": "builtins.instancemethod",
+        "compiled_descriptor": true,
+        "has_python_code": false
+      }
+    },
+    "processor_representation": "Python wrapper with compiled backing",
+    "independent_items": true,
+    "committed_items": 2,
+    "context_cooking_before": false,
+    "literal_cases": [
+      {
+        "key": "TYPING_ENV_INTEGER",
+        "expected": {
+          "type": "builtins.int",
+          "capture_complete": true,
+          "value": 7
+        },
+        "checks": {
+          "setter_none": true,
+          "present_true": true,
+          "literal_value": true
+        }
+      },
+      {
+        "key": "TYPING_ENV_FLOAT",
+        "expected": {
+          "type": "builtins.float",
+          "capture_complete": true,
+          "value": 1.25
+        },
+        "checks": {
+          "setter_none": true,
+          "present_true": true,
+          "literal_value": true
+        }
+      },
+      {
+        "key": "TYPING_ENV_STRING",
+        "expected": {
+          "type": "builtins.str",
+          "capture_complete": true,
+          "value": "checked",
+          "length": 7
+        },
+        "checks": {
+          "setter_none": true,
+          "present_true": true,
+          "literal_value": true
+        }
+      }
+    ],
+    "control_preserved": true,
+    "final_literals_preserved": true,
+    "context_cooking_after": false,
+    "contract_completed": true
+  },
+  "native_process": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 13.690686370013282,
+    "plan_sha256": "2e8ffdfc7bcecf243fd4772c1ad23994394b502f768d02672ba652233fb8165b",
+    "source_revision": "7f3835f7b3b7d2d9dde7ab401e24719ed46a0ada",
+    "root": "external-evidence/pdg-environment-metadata-39331cecff844792a4ca6f5dcdd7c965",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "abd40af8181ca002c6b0f1f67d7bee1ab3340111cbdc49d903ccb14bc9577ffc",
+    "log_sha256": "725fbdb5cc80d59e0c5fa1a5f42054ea387b63d3e56d4706b46270cbca754020",
+    "receipt_sha256": "0294877830f5ac9094d77a738f836f7457ab36922d6cb571541c0d0c56376904",
+    "source_input_custody_unchanged": true
+  },
+  "native_method_invocations": 20,
+  "native_attempts": 1,
+  "native_attempts_passed": 1,
+  "native_attempts_failed": 0,
+  "installed_checker_runs": 1,
+  "installed_report_parser_failures": 0,
+  "installed_checker_reruns": 0,
+  "installed_static": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/pdg-environment-metadata-installed-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/pdg_environment_metadata_positive.py",
+      "external-evidence/pdg_environment_metadata_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "pdg": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/__init__.pyi",
+        "sha256": "42ef34e027905e8cddcec15a8b8826e763fd4e1f0e6a86122a12c02d865bd089",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/__init__.pyi (pdg)"
+        ]
+      },
+      "_pdg": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdg-stubs/__init__.pyi",
+        "sha256": "3a708eb6f47333ed408bf9fced78f7f777729254a7fe67e58913f2d4e612fe80",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdg-stubs/__init__.pyi (_pdg)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "d2a49927b039560de160dd4d88ee0d1ad3c6b8b7908858f1d01bbca1171b5011",
+    "diagnostics": [
+      [
+        "pdg_environment_metadata_negative.py",
+        4,
+        5,
+        "call-arg"
+      ],
+      [
+        "pdg_environment_metadata_negative.py",
+        5,
+        50,
+        "arg-type"
+      ],
+      [
+        "pdg_environment_metadata_negative.py",
+        6,
+        20,
+        "arg-type"
+      ],
+      [
+        "pdg_environment_metadata_negative.py",
+        7,
+        28,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "pdg_environment_metadata_negative.py",
+        4,
+        5,
+        "call-arg"
+      ],
+      [
+        "pdg_environment_metadata_negative.py",
+        5,
+        50,
+        "arg-type"
+      ],
+      [
+        "pdg_environment_metadata_negative.py",
+        6,
+        20,
+        "arg-type"
+      ],
+      [
+        "pdg_environment_metadata_negative.py",
+        7,
+        28,
+        "arg-type"
+      ]
+    ],
+    "positive_assertions": 4,
+    "annotation_exclusions": 4,
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "preserved_installed_regressions": [
+      {
+        "file": "clone-image-size-final-installed-20261208/report.json",
+        "sha256": "e237e5eb0124c8d78b48144959fa67215a90bc26ab219a0078728f7c7fe79b57",
+        "passed": true
+      },
+      {
+        "file": "clone-image-size-default-installed-20261208/report.json",
+        "sha256": "6c97682e74e6f4b994c617a72d2fe6861f42bc18b2ecbee772bd5e2ab3923ea0",
+        "passed": true
+      }
+    ],
+    "limits": "Actual installed default consumer, four deprecated public WorkItem environment metadata return assertions and four wrong-argument exclusions only. Prior two-profile full regressions/provider/export results retained under unchanged wheel/source bytes; not rerun. Static exclusions are not native refusals.",
+    "input_custody_unchanged": true
+  },
+  "independent_outcome_review": {
+    "actor": "reviewer",
+    "role": "reviewer",
+    "verdict": "Go",
+    "source_revision": "7f3835f7b3b7d2d9dde7ab401e24719ed46a0ada",
+    "recorder_sha256": "1fbf6b431cff99376335031addc172afed3901b99aacce29f4e96b42bef214af",
+    "input_sha256": {
+      "repository/docs/adr/0001-houdini-integration.md": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471",
+      "houdini/annotations/_pdg.pyi": "e123d3bb326c201c3d16d068a5364238f4c8d64e394e98423006d817d7466111",
+      "houdini/stubs/_pdg-stubs/__init__.pyi": "3a708eb6f47333ed408bf9fced78f7f777729254a7fe67e58913f2d4e612fe80",
+      "houdini/stubs/pdg-stubs/__init__.pyi": "42ef34e027905e8cddcec15a8b8826e763fd4e1f0e6a86122a12c02d865bd089",
+      "houdini/annotate/public-integration-map.json": "11e12768d74ebdcc0e65a91e810000be2e6e55db98f714c252bf6c815708a508",
+      "houdini/tests/integration/annotation-priority-audit.json": "2244077bf194309b1ec405c1b8dff79ba306f94ea1a4bba3bb719d52431a747a",
+      "houdini/tests/integration/pdg_attribute_owner_dictionary_native.py": "7f99707a811bc968e172fda2777466cf610ac0d76c3bc952cd8eda0a4200a500",
+      "houdini/tests/integration/callable-field-index-evidence.json": "1a780eb7c563a1971db3974be588ada73bab31f629956b29b0bfd9295a395127",
+      "houdini/tests/integration/public-generation-composition-evidence.json": "a705a777b6b3ca8f948ac2332e113f05853f15307ca641bbe8458c18ad30e28a",
+      "external-evidence/asset-option-flags-priority-review-20261208.json": "5059dbca185436d50f91366e15f908e0a8d1411ff85c712b448467fb38fbeab4",
+      "HFS/toolkit/include/PDG/PDG_WorkItem.h": "094789da364ee798a652d0643019cc01c08e42ddc8c584e3c9a3582e8bf67d70",
+      "HFS/houdini/python3.13libs/hou.py": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+      "HFS/houdini/python3.13libs/_hou.so": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+      "HFS/houdini/python3.13libs/_pdg.so": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+      "HFS/houdini/python3.13libs/pdg/__init__.py": "46b0413d2e4e92de506d192c2778318e4c88695e5797e7e0157153eec0441ffd",
+      "HFS/houdini/python3.13libs/pdg/callback.py": "efc5876e1b2eea51e11cd22da356ce1f8f12ca20b870b73ed709d49350580f4d",
+      "HFS/houdini/python3.13libs/pdg/processor.py": "03a13eced5470a9efc7260b82186ab4e50af70e6bdaeac0be85ff536f76e0e92",
+      "HFS/houdini/python3.13libs/pdg/node.py": "7100be1ec5ba0e485e9c4366ae0d9addd177fb8df5092fb37dd9d9a5cb322680",
+      "external-evidence/pdg_environment_metadata_native.py": "d36e123377bd91e009124c1ee7a8d8c5024f6a2a6a6be104107c374d4332f810",
+      "external-evidence/pdg_environment_metadata_positive.py": "22b9580a19f8828a57817922dce95977e379b24279b18cd7600d07fcd6873185",
+      "external-evidence/pdg_environment_metadata_negative.py": "14f36d70eff330c0c2641d6632758484a0ba91406af375fd5ab37784a1363889",
+      "external-evidence/pdg-environment-metadata-priority-review-20261209.json": "d27a0abca6fdab4fefcc51bce15c0bc9b5c177492ad7a721b96b2f9cb084a051",
+      "external-evidence/clone-image-size-final-installed-20261208/report.json": "e237e5eb0124c8d78b48144959fa67215a90bc26ab219a0078728f7c7fe79b57",
+      "external-evidence/clone-image-size-default-installed-20261208/report.json": "6c97682e74e6f4b994c617a72d2fe6861f42bc18b2ecbee772bd5e2ab3923ea0",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini": "38178680a889efaec1f8e28514e7aa1588e29aa2d39cbe40f11e633f136d4913",
+      "external-evidence/clone-image-size-installed-baseline-20261208/report.json": "ad4085662a813185ab75e06206f74690e00991ac0033b28fbbb6bdebe7aedd6e",
+      "external-evidence/candidate/houdini/.venv/pyvenv.cfg": "a96301341587980f8cb3e00e9e0177e35abdfed240006aafe06ba7fd5ab18801",
+      "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/__init__.pyi": "42ef34e027905e8cddcec15a8b8826e763fd4e1f0e6a86122a12c02d865bd089",
+      "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdg-stubs/__init__.pyi": "3a708eb6f47333ed408bf9fced78f7f777729254a7fe67e58913f2d4e612fe80",
+      "external-evidence/run_pdg_environment_metadata_installed.py": "bb5458b68b67f942fcec036c116f8179b5144b5d3ef18bcce6d6fdd7d31b7e1c",
+      "external-evidence/pdg-environment-metadata-inputs-20261209.json": "2e8ffdfc7bcecf243fd4772c1ad23994394b502f768d02672ba652233fb8165b",
+      "external-evidence/pdg-environment-metadata-installed-inputs-20261209.json": "95db27d10a608a7dfb7258e90e09bcec9af101ec81b8f5554eb10b6862853b68",
+      "external-evidence/pdg-environment-metadata-native-execution-review-20261209.json": "5ec762059f596a64b594e0561f104bcf126d3628948f739edc7a8e84b061fb99",
+      "external-evidence/pdg-environment-metadata-installed-final-review-20261209.json": "b6fda90123925a8621a3215710dd2b554ce21ea022d7ce1121aac86224ece3a9",
+      "external-evidence/pdg-environment-metadata-native-run-result-20261209.json": "480b82b997cc4c4912f6d0b6c92e7021e6c83c5bacf2603e3a068a828340d170",
+      "external-evidence/pdg-environment-metadata-task-20261209.json": "c1e500c7039ec98097fcd043672ecff4043c5fed142c317ccae3e0bd2422c0d0",
+      "external-evidence/pdg-environment-metadata-outcome-task-snapshot-20261209.json": "c1e500c7039ec98097fcd043672ecff4043c5fed142c317ccae3e0bd2422c0d0",
+      "external-evidence/run_pdg_environment_metadata_native.py": "abd40af8181ca002c6b0f1f67d7bee1ab3340111cbdc49d903ccb14bc9577ffc",
+      "external-evidence/record_pdg_environment_metadata.py": "1fbf6b431cff99376335031addc172afed3901b99aacce29f4e96b42bef214af",
+      "external-evidence/pdg-environment-metadata-39331cecff844792a4ca6f5dcdd7c965/native.json": "87ee8eda587e237ee077d58086839f81ddb40af9edc0e08e4791b32d4bfb4dc7",
+      "external-evidence/pdg-environment-metadata-39331cecff844792a4ca6f5dcdd7c965/native.log": "725fbdb5cc80d59e0c5fa1a5f42054ea387b63d3e56d4706b46270cbca754020",
+      "external-evidence/pdg-environment-metadata-39331cecff844792a4ca6f5dcdd7c965/receipt.json": "0294877830f5ac9094d77a738f836f7457ab36922d6cb571541c0d0c56376904",
+      "external-evidence/pdg-environment-metadata-installed-20261209/report.json": "1c048db18551b594dab6ce55d7c75f2cd4eebf00c385304be8a27d857174aefb",
+      "external-evidence/pdg-environment-metadata-installed-20261209/process.json": "28b377022162162472c0a1189f02147aeaf2bc7782ec2109c2f82393e409551c",
+      "external-evidence/pdg-environment-metadata-installed-20261209/stdout": "6129b61401a0aaabf095897c05bd39f420abef26f3af52e1267a217439a4d799",
+      "external-evidence/pdg-environment-metadata-installed-20261209/stderr": "8909d41fb7a4bc114c48980e5234e665fd93aded9123433d7ff778433fb484ca",
+      "external-preparation/record_numeric_comparison.py": "1c98a2b23b3e428cc4b1b57908a9cf1c3d53ca6636d53086b98dd5a4971a2523"
+    },
+    "admitted_identities": [
+      "_pdg.WorkItem.addEnvironmentVar",
+      "_pdg.WorkItem.clearEnvironment",
+      "_pdg.WorkItem.envLookup",
+      "_pdg.WorkItem.hasEnvironmentVar"
+    ],
+    "assessment": "Actual first native run passed twenty selected returns across four compiled defining owners on two committed independent work items. Literal integer/float/string additions, integer replacement, missing/control and final readbacks match exact recorded types and values. Actual installed run passed four return assertions and four exact annotation exclusions under unchanged Consumer/provider bytes.",
+    "limits": [
+      "Deprecated compatibility methods only; fresh clear before additions does not prove existing-entry deletion or inheritance. No modern EnvExport or process-environment behavior is inferred.",
+      "One native attempt, one installed checker run, no parser failures or reruns, no builds or installation. Four unique links, not twenty owner credits.",
+      "Direct public pdg.WorkItem scope with _pdg defining provider; no support-module expansion or Alembic rerun. Zero typing/signature/discovery credit; cumulative 166 and unknown full denominator remain unchanged."
+    ],
+    "findings": []
+  },
+  "exercise_ref": {
+    "file": "tests/integration/pdg_environment_metadata_native.py",
+    "sha256": "d36e123377bd91e009124c1ee7a8d8c5024f6a2a6a6be104107c374d4332f810"
+  },
+  "caller_refs": [
+    {
+      "file": "tests/integration/pdg_environment_metadata_positive.py",
+      "sha256": "22b9580a19f8828a57817922dce95977e379b24279b18cd7600d07fcd6873185"
+    },
+    {
+      "file": "tests/integration/pdg_environment_metadata_negative.py",
+      "sha256": "14f36d70eff330c0c2641d6632758484a0ba91406af375fd5ab37784a1363889"
+    }
+  ],
+  "raw_report_fingerprints": {
+    "pdg-environment-metadata-inputs-20261209.json": "2e8ffdfc7bcecf243fd4772c1ad23994394b502f768d02672ba652233fb8165b",
+    "pdg-environment-metadata-priority-review-20261209.json": "d27a0abca6fdab4fefcc51bce15c0bc9b5c177492ad7a721b96b2f9cb084a051",
+    "pdg-environment-metadata-native-execution-review-20261209.json": "5ec762059f596a64b594e0561f104bcf126d3628948f739edc7a8e84b061fb99",
+    "pdg-environment-metadata-native-run-result-20261209.json": "480b82b997cc4c4912f6d0b6c92e7021e6c83c5bacf2603e3a068a828340d170",
+    "pdg-environment-metadata-installed-inputs-20261209.json": "95db27d10a608a7dfb7258e90e09bcec9af101ec81b8f5554eb10b6862853b68",
+    "pdg-environment-metadata-installed-final-review-20261209.json": "b6fda90123925a8621a3215710dd2b554ce21ea022d7ce1121aac86224ece3a9",
+    "pdg-environment-metadata-outcome-review-20261209.json": "d870facc1e1f87c85a1ee261ee874c8de413d6977d1d38b9895595af56e2561b",
+    "run_pdg_environment_metadata_native.py": "abd40af8181ca002c6b0f1f67d7bee1ab3340111cbdc49d903ccb14bc9577ffc",
+    "run_pdg_environment_metadata_installed.py": "bb5458b68b67f942fcec036c116f8179b5144b5d3ef18bcce6d6fdd7d31b7e1c",
+    "pdg-environment-metadata-39331cecff844792a4ca6f5dcdd7c965/native.json": "87ee8eda587e237ee077d58086839f81ddb40af9edc0e08e4791b32d4bfb4dc7",
+    "pdg-environment-metadata-39331cecff844792a4ca6f5dcdd7c965/native.log": "725fbdb5cc80d59e0c5fa1a5f42054ea387b63d3e56d4706b46270cbca754020",
+    "pdg-environment-metadata-39331cecff844792a4ca6f5dcdd7c965/receipt.json": "0294877830f5ac9094d77a738f836f7457ab36922d6cb571541c0d0c56376904",
+    "pdg-environment-metadata-installed-20261209/report.json": "1c048db18551b594dab6ce55d7c75f2cd4eebf00c385304be8a27d857174aefb",
+    "pdg-environment-metadata-installed-20261209/process.json": "28b377022162162472c0a1189f02147aeaf2bc7782ec2109c2f82393e409551c",
+    "pdg-environment-metadata-installed-20261209/stdout": "6129b61401a0aaabf095897c05bd39f420abef26f3af52e1267a217439a4d799",
+    "pdg-environment-metadata-installed-20261209/stderr": "8909d41fb7a4bc114c48980e5234e665fd93aded9123433d7ff778433fb484ca"
+  },
+  "current_counts": {
+    "historical_native_links": 1141,
+    "historical_installed_links": 1193,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_installed": 7,
+    "new_target_native": 0,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "native_usage_delta": 4,
+    "installed_usage_delta": 4
+  },
+  "completed_ratios": {
+    "selected_native_methods": "4/4",
+    "selected_native_invocations": "20/20",
+    "selected_returns": "20/20",
+    "selected_installed_assertions": "4/4",
+    "static_argument_exclusions": "4/4",
+    "literal_cases": "3/3",
+    "owned_committed_items": "2/2",
+    "source_wheel_consumer_bytes": "2165/2165",
+    "full_public_unique_denominator": "unknown"
+  },
+  "newly_typed_delta": 0,
+  "existing_signature_improvements": 0,
+  "public_owner_discoveries": 0,
+  "native_usage_delta": 4,
+  "installed_usage_delta": 4,
+  "full_public_denominator_known": false,
+  "limits": [
+    "Four already typed, deprecated compatibility methods on public pdg.WorkItem, defined by _pdg.WorkItem, are exercised through 20 returns on two independent committed work items. Historical BatchWorkItem aliases, constructors, holder operations and custody controls earn no additional owners.",
+    "The fresh target clearEnvironment returns None; removal of existing entries and inheritance are unproved. An initially absent literal key returns false from hasEnvironmentVar and None from envLookup. Three additions preserve exact integer 7, float 1.25 and string checked values, with None setter returns and true existence reads. Replacing the integer value returns 11; the independent control remains false/None and final target reads preserve 11, 1.25 and checked. Results are captured before comparison guards. Arbitrary coercion, native refusals and modern EnvExport behavior are unproved.",
+    "The existing owned injectStaticItems route commits two work items without cooking, scheduling or callbacks. Actual hou, _hou, pdg and _pdg providers, compiled defining descriptors and bound receivers match their pins. Target mutations use the existing write-lock route; control reads use its read lock. Owned references are released and the owned network is destroyed. Scene, contexts, libraries, time, FPS, alarm, source, process and licensed endpoint are preserved. No process environment values are collected or changed. This is not allocation reclamation proof.",
+    "One native attempt and one actual installed check cover 20 returns across four owners, four exact return annotations and four wrong-argument exclusions. Actual pdg and _pdg installed providers and 2,165 source/wheel/consumer files match. Static exclusions do not prove native refusal. Prior full provider, export and two-profile regression proof is retained unchanged. No package build or installation.",
+    "Four historical native and installed usage links are added. Newly typed owners, existing-signature improvements and public discoveries each have zero delta; cumulative newly typed owners remain 166. The 9,246 mapped and 593 selected coarse declarations, 498 live mapping identities and 499 frozen dispositions are separate measures. The full public unique-owner denominator remains unknown and all four completion milestones stay open. The old topNode index lead is already resolved.",
+    "ADR0001 principle 4 scope is these direct public pdg compatibility contracts; _pdg is their compiled defining provider. Normal public hou.qt and Tractor prerequisites remain held unchanged. Retain current precision, discovery, generation and Alembic evidence without rerun. Any future support-module task must identify a concrete hou/pdg dependency or a specific shared generator uncertainty required by those contracts. The goal does not require validating every bundled module."
+  ]
+}

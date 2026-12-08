@@ -4143,3 +4143,22 @@ ADR0001 principle 4 scope is these direct public hou option-data contracts. Exis
 Completed: native owners 24/24 and returns 96/96; installed assertions 24/24 and static exclusions 24/24; flag cases 12/12 and complete control snapshots 2/2; source/wheel/consumer byte matches 2165/2165. Historical native/installed links 1137/1189, separate new-target installed/native 7/0. Zero newly typed owners or existing-signature improvements.
 
 Resume: Select the next demonstrated public hou/pdg precision, discovery or finite usage gap using existing evidence. Reuse unchanged generation/native/installed proof. Keep full unique denominator unknown and four milestones open; no unrelated bundled module work or unchanged graphical/Tractor probe. Continue the sole-writer linear draft stack without merge or new third-party packages.
+
+
+### Check PDG work item environment metadata
+
+Four already typed, deprecated compatibility methods on public pdg.WorkItem, defined by _pdg.WorkItem, are exercised through 20 returns on two independent committed work items. Historical BatchWorkItem aliases, constructors, holder operations and custody controls earn no additional owners.
+
+The fresh target clearEnvironment returns None; removal of existing entries and inheritance are unproved. An initially absent literal key returns false from hasEnvironmentVar and None from envLookup. Three additions preserve exact integer 7, float 1.25 and string checked values, with None setter returns and true existence reads. Replacing the integer value returns 11; the independent control remains false/None and final target reads preserve 11, 1.25 and checked. Results are captured before comparison guards. Arbitrary coercion, native refusals and modern EnvExport behavior are unproved.
+
+The existing owned injectStaticItems route commits two work items without cooking, scheduling or callbacks. Actual hou, _hou, pdg and _pdg providers, compiled defining descriptors and bound receivers match their pins. Target mutations use the existing write-lock route; control reads use its read lock. Owned references are released and the owned network is destroyed. Scene, contexts, libraries, time, FPS, alarm, source, process and licensed endpoint are preserved. No process environment values are collected or changed. This is not allocation reclamation proof.
+
+One native attempt and one actual installed check cover 20 returns across four owners, four exact return annotations and four wrong-argument exclusions. Actual pdg and _pdg installed providers and 2,165 source/wheel/consumer files match. Static exclusions do not prove native refusal. Prior full provider, export and two-profile regression proof is retained unchanged. No package build or installation.
+
+Four historical native and installed usage links are added. Newly typed owners, existing-signature improvements and public discoveries each have zero delta; cumulative newly typed owners remain 166. The 9,246 mapped and 593 selected coarse declarations, 498 live mapping identities and 499 frozen dispositions are separate measures. The full public unique-owner denominator remains unknown and all four completion milestones stay open. The old topNode index lead is already resolved.
+
+ADR0001 principle 4 scope is these direct public pdg compatibility contracts; _pdg is their compiled defining provider. Normal public hou.qt and Tractor prerequisites remain held unchanged. Retain current precision, discovery, generation and Alembic evidence without rerun. Any future support-module task must identify a concrete hou/pdg dependency or a specific shared generator uncertainty required by those contracts. The goal does not require validating every bundled module.
+
+Completed: native owners 4/4 and returns 20/20; installed assertions 4/4 and static exclusions 4/4; literal cases 3/3 and owned committed items 2/2; source/wheel/consumer byte matches 2165/2165. Historical native/installed links 1141/1193, separate new-target installed/native 7/0. Zero newly typed owners or existing-signature improvements.
+
+Resume: Select the next demonstrated public hou/pdg precision, discovery or finite usage gap using existing evidence. Reuse unchanged generation/native/installed proof. Keep full unique denominator unknown and four milestones open; no unrelated bundled module work or unchanged graphical/Tractor probe. Continue the sole-writer linear draft stack without merge or new third-party packages.
