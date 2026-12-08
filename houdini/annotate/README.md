@@ -3741,3 +3741,27 @@ Four concrete source-supported annotation defects outranked another usage-only s
 Completed: four existing return corrections; actual installed profiles 2/2, four exact assertions and four broad controls plus eight annotation exclusions per profile, prior expectations 136/136. Native graphical getter observations 0/held.
 
 Resume: Continue the next reviewed source/typing or justified finite usage gap against ready public-discovery and generation prerequisites. Full public denominator and fresh whole generation remain open. Native viewport and texture getters, color editor, public hou.qt and Tractor prerequisites remain held; no unchanged graphical probe. Continue autonomously on the single draft stack; no merge or new third-party dependency.
+
+### Preserve the clone image-size pair
+
+One existing return signature now preserves two integers in hou.clone.Connection.imageSize, on canonical owner hou._clone_Connection.imageSize. Exactly one compiled return annotation and one canonical overlay entry change; public alias, parameters, documentation and unrelated AST stay unchanged. Zero newly typed owners or public discoveries.
+
+Pinned SDK initializer and clone module establish the normal public alias route; complete implementation and converter main/cold bodies support exactly two integer components on successful returns. Missing manager/clone raises. Source structural evidence covers successful shape; it does not establish connected-image values.
+
+One licensed two-core Hython attempt passed in 16.3197 seconds with the 8 GiB available-memory gate. Actual normal public alias, ten wrapper code/default bindings and seven providers/library were verified before publicfactory mutation. Initially empty registry, one new valid disconnected object, one imageSize call returning exact integer tuple (0, 0), owned deletion returning None and isValid false afterward. Registry, scene nodes, graph contexts, direct child processes and socket descriptors matched at observation boundaries. Hip dirty state was true before and after and was observed without reset or a general restoration claim. Endpoint restored, no owned process remained, source/input custody unchanged.
+
+Native evidence covers only one disconnected no-image default, not connected/rendered images, pixels, resizing, numerical rendering correctness, networking or UI. Child/socket snapshots prove boundary preservation only; they do not exclude transient activity. Only public factory/getter/delete methods were invoked; no private constructor, clone launch/connect or fabricated receiver.
+
+The first exact native packet received a prelaunch NoGo because setup observations were asserted before retention. Original child/plan/launcher and immutable NoGo remain retained. The repaired packet stores bounded metadata before constraints and passed one separately reviewed attempt; this is one prelaunch repair and zero failed native attempts, with no repeated native probe.
+
+Actual pre-edit installed baseline rejected the exact-pair assertion and accepted one broad tuple control. Both corrected installed profiles accept two positive statements and reject two wrong-width/element assignments. Exclusions state annotation policy, not native rejection. All 138 prior registered additional expectations survive, including six obsolete broad state equalities; 140 additional and 142 total caller keys.
+
+One off-tree source render with stable focused merge, one combined own wheel and one offline/no-dependencies installation in the existing uv consumer passed. Twenty-six actual providers include hrecipes.rtypes; 2165 source/wheel/consumer files and 2168 RECORD entries match. Source-shadow checks earn no installed credit.
+
+One historical owner gains its first build 508 native and installed links:901 native and 953 installed historical links. Separate new-target links remain seven installed and zero native. Cumulative newly typed stays 166; 499 historical identities still need mapping or inherited-signature dispositions, not 499 missing annotations. Full unique public denominator remains unknown and all four completion milestones stay open.
+
+This concrete annotation defect became ready when normal public alias initialization and the documented disconnected no-process factory were established. It outranked another usage-only slice; no global discovery-exhaustion claim follows. After delivery consume the parent completion-accounting audit and select the next finite task against the four full-goal milestones and existing deferrals. Do not repeat that audit or unchanged graphical/native probes.
+
+Completed: one existing return correction; native disconnected default 1/1, actual installed profiles 2/2, one exact assertion and one broad control plus two annotation exclusions per profile; prior expectations 138/138. No connected/rendered-image or full-inventory claim.
+
+Resume: Consume the parent completion-accounting audit at this safe delivery boundary, then select a finite completion task against canonical public inventory, annotation precision, independent native/installed usage and whole fresh generation. Reuse existing deferrals and do not repeat the accounting audit or unchanged graphical probes. Continue autonomously on the single draft stack; no merge or third-party installation.

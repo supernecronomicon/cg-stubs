@@ -29603,7 +29603,7 @@ class _clone_Connection:
 
 
         """
-    def imageSize(self) -> Tuple[int, ...]:
+    def imageSize(self) -> tuple[int, int]:
         """
 
         imageSize(self) -> tuple of int
