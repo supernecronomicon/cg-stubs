@@ -3577,3 +3577,25 @@ The known already-typed PDG Callable index representation limit remains deferred
 Completed: one existing argument correction; actual installed profiles 2/2, six positive calls and three annotation exclusions per profile, prior expectations 124/124. Native graphical acceptance/callback/cleanup 0/held.
 
 Resume: Continue the next reviewed source/typing or justified finite usage gap against ready public-discovery and generation prerequisites. Full public denominator and fresh whole generation remain open. Native color editor, public hou.qt and Tractor prerequisites remain held; no unchanged graphical probe. Continue autonomously on the single draft stack; no merge or new third-party dependency.
+
+### Preserve one-component pixel results
+
+One already typed method improves: Cop2Node.getPixelByUV now preserves a one-float tuple for finite Literal r, g, b and uppercase A component arguments. One existing-signature improvement, zero newly typed owners or discoveries. The str-or-None fallback retains omitted, None, empty and dynamic-string inputs and their variable-length float tuples; interpolation defaults and unrelated declarations remain unchanged.
+
+Complete exact main/cold implementation bodies independently distinguish null or empty component names from matched nonempty names. A matched name selects one float; null and empty names copy all plane components. Unknown names or failed reads throw. Finite literals are a conservative subset; arbitrary strings are not narrowed. No future-build guarantee.
+
+The corrected second native attempt passes seven finite shape/kind results on an owned built-in one-by-one color image: C:r, C:g, C:b and A:A are singleton floats; omitted, None and empty C components return three floats. Both default and explicit interpolation forms occur, without numerical color or interpolation-correctness claims. Pre-cook parameter metadata and exact constant readbacks, actual 1x1 resolution, C:r/g/b and A:A metadata passed. Both owned nodes were independently destroyed; actual wrapper/code/library, scene/image/graph context, source and licensed endpoint checks passed. No unknown-component exception test.
+
+The first native preparation failed before any of the seven target calls at the lowercase alpha-name expectation. Both owned nodes were destroyed and all recorded preservation checks passed. Its complete log, exercise, plan, receipt and result remain separate evidence; two attempts overall, one passing.
+
+Both actual installed profiles remove four precision failures from the corrected uppercase-alpha baseline, accept four named singleton assertions and four broad fallback controls, and reject two dimension/element assignments. All 126 prior registered expectations are unchanged, including six intentionally obsolete broad state equalities; 128 additional and 130 total caller keys.
+
+Twenty-six actual providers include hrecipes.rtypes. All 2165 source/wheel/consumer files and 2168 RECORD entries verify. One own-wheel build and offline/no-dependencies uv installation in the existing isolated consumer. No source-shadow or third-party dependency approval inferred.
+
+Focused merge reapplication is byte-stable with one existing method replaced by two overloads. The full public unique denominator and fresh whole hou+pdg generation remain open.
+
+One first historical link per independent measure brings counts to 900 native and 922 installed. Cumulative newly typed stays 166; 499 unresolved historical identities is not an annotation-gap count. New-target installed 6/native 0 separate. All four completion milestones remain open; native UI color-editor/public hou.qt and Tractor prerequisites unchanged.
+
+Completed: one method precision improvement, native 7/7 shape cases (four singletons/three broad controls), pre-cook readbacks 2/2, owned-node cleanup 2/2, actual installed profiles 2/2, four singleton assertions/four broad controls/two exclusions per profile; preserved 126/126 prior expectations.
+
+Resume: Assess remaining named annotation defects against ready public-discovery and generation prerequisites with the sole medium reviewer. Full denominator and fresh whole generation remain open. Held UI/public hou.qt and Tractor prerequisites unchanged; no unchanged probe. Continue the full public hou+pdg goal autonomously above this draft tip; no merge or new third-party dependency.

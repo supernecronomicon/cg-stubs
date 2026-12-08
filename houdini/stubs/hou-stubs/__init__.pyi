@@ -31533,7 +31533,42 @@ class Cop2Node(OpNode):
 
 
         """
-    def getPixelByUV(self, plane: str, u: float, v: float, component: Optional[str] = None, interpolate: bool = True) -> Tuple[float, ...]:
+    @typing.overload
+    def getPixelByUV(self, plane: str, u: float, v: float, component: Literal["r", "g", "b", "A"], interpolate: bool = True) -> tuple[float]:
+        """
+
+        getPixelByUV(self, plane, u, v, component=None, interpolate=True) ->
+        tuple of float
+
+            Returns plane values for a single pixel in the node's image. The
+            plane is defined by the plane argument which must be set to the
+            plane's name. The pixel is defined by (u, v) coordinates where u and
+            v are values between 0.0 and 1.0. If the optional component argument
+            is specified, then the value for that particular component is
+            returned. Otherwise, all of the plane's component values are
+            returned. The value of component should be the component's name
+            (i.e. r, g, b, etc.).
+
+            If the (u, v) coordinates do not fall exactly on a pixel, then the
+            return values are calculated by linear blending of the values for
+            the surrounding pixels. This can be disabled by setting the
+            interpolate argument to False, in which case the values of the pixel
+            located immediately to the bottom-left of (u, v) are returned.
+
+            Note that the returned values are for the node's image at the
+            current frame.
+
+            Raises ValueError if either u or v is outside of the 0.0-1.0 range.
+            Raises ValueError if plane is None or empty. Raises
+            hou.OperationFailed if the node could not be cooked or opened for
+            processing. Raises hou.OperationFailed if the given plane does not
+            exist. Raises hou.OperationFailed if the given component does not
+            exist in the plane.
+
+
+        """
+    @typing.overload
+    def getPixelByUV(self, plane: str, u: float, v: float, component: str | None = None, interpolate: bool = True) -> tuple[float, ...]:
         """
 
         getPixelByUV(self, plane, u, v, component=None, interpolate=True) ->
