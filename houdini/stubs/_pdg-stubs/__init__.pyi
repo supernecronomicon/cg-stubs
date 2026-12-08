@@ -2304,7 +2304,7 @@ class Dictionary:
 
         Removes and returns the value with the specified key, or returns the default value if the key isn't found
         """
-    @overload
+    @typing.overload
     def set(self, arg0: str, arg1: int) -> None:
         """set(*args, **kwargs)
         Overloaded function.
@@ -2353,7 +2353,7 @@ class Dictionary:
 
         Sets a dictionary key/value
         """
-    @overload
+    @typing.overload
     def set(self, arg0: str, arg1: float) -> None:
         """set(*args, **kwargs)
         Overloaded function.
@@ -2402,7 +2402,7 @@ class Dictionary:
 
         Sets a dictionary key/value
         """
-    @overload
+    @typing.overload
     def set(self, arg0: str, arg1: str) -> None:
         """set(*args, **kwargs)
         Overloaded function.
@@ -2451,7 +2451,7 @@ class Dictionary:
 
         Sets a dictionary key/value
         """
-    @overload
+    @typing.overload
     def set(self, arg0: str, arg1: Dictionary) -> None:
         """set(*args, **kwargs)
         Overloaded function.
@@ -2500,8 +2500,8 @@ class Dictionary:
 
         Sets a dictionary key/value
         """
-    @overload
-    def set(self, arg0: str, arg1: Mapping[str, _DictArg]) -> None:
+    @typing.overload
+    def set(self, arg0: str, arg1: builtins.dict[str, _DictInputT]) -> None:
         """set(*args, **kwargs)
         Overloaded function.
 
@@ -2549,7 +2549,7 @@ class Dictionary:
 
         Sets a dictionary key/value
         """
-    @overload
+    @typing.overload
     def set(self, arg0: str, arg1: Sequence[int]) -> None:
         """set(*args, **kwargs)
         Overloaded function.
@@ -2598,7 +2598,7 @@ class Dictionary:
 
         Sets a dictionary key/value
         """
-    @overload
+    @typing.overload
     def set(self, arg0: str, arg1: Sequence[float]) -> None:
         """set(*args, **kwargs)
         Overloaded function.
@@ -2647,7 +2647,7 @@ class Dictionary:
 
         Sets a dictionary key/value
         """
-    @overload
+    @typing.overload
     def set(self, arg0: str, arg1: Sequence[str]) -> None:
         """set(*args, **kwargs)
         Overloaded function.
@@ -2696,7 +2696,7 @@ class Dictionary:
 
         Sets a dictionary key/value
         """
-    @overload
+    @typing.overload
     def set(self, arg0: str, arg1: Sequence[Dictionary]) -> None:
         """set(*args, **kwargs)
         Overloaded function.
@@ -2745,8 +2745,8 @@ class Dictionary:
 
         Sets a dictionary key/value
         """
-    @overload
-    def set(self, arg0: str, arg1: Sequence[Mapping[str, _DictArg]]) -> None:
+    @typing.overload
+    def set(self, arg0: str, arg1: Sequence[builtins.dict[str, _DictInputT]]) -> None:
         """set(*args, **kwargs)
         Overloaded function.
 
@@ -2799,7 +2799,7 @@ class Dictionary:
 
         Sets a boolean key/value
         """
-    @overload
+    @typing.overload
     def setDict(self, arg0: str, arg1: Dictionary) -> None:
         """setDict(*args, **kwargs)
         Overloaded function.
@@ -2812,8 +2812,8 @@ class Dictionary:
 
         Sets a dictionary key/value
         """
-    @overload
-    def setDict(self, arg0: str, arg1: Mapping[str, _DictArg]) -> None:
+    @typing.overload
+    def setDict(self, arg0: str, arg1: builtins.dict[str, _DictInputT]) -> None:
         """setDict(*args, **kwargs)
         Overloaded function.
 
@@ -2825,7 +2825,7 @@ class Dictionary:
 
         Sets a dictionary key/value
         """
-    @overload
+    @typing.overload
     def setDictArray(self, arg0: str, arg1: Sequence[Dictionary]) -> None:
         """setDictArray(*args, **kwargs)
         Overloaded function.
@@ -2838,8 +2838,8 @@ class Dictionary:
 
         Sets a dictionary key/value
         """
-    @overload
-    def setDictArray(self, arg0: str, arg1: Sequence[Mapping[str, _DictArg]]) -> None:
+    @typing.overload
+    def setDictArray(self, arg0: str, arg1: Sequence[builtins.dict[str, _DictInputT]]) -> None:
         """setDictArray(*args, **kwargs)
         Overloaded function.
 
@@ -2923,7 +2923,7 @@ class Dictionary:
 
         Compares two dictionaries for inequality
         """
-    @overload
+    @typing.overload
     def __setitem__(self, index: str, object: int) -> None:
         """__setitem__(*args, **kwargs)
         Overloaded function.
@@ -2972,7 +2972,7 @@ class Dictionary:
 
         Sets a dictionary key/value
         """
-    @overload
+    @typing.overload
     def __setitem__(self, index: str, object: float) -> None:
         """__setitem__(*args, **kwargs)
         Overloaded function.
@@ -3021,7 +3021,7 @@ class Dictionary:
 
         Sets a dictionary key/value
         """
-    @overload
+    @typing.overload
     def __setitem__(self, index: str, object: str) -> None:
         """__setitem__(*args, **kwargs)
         Overloaded function.
@@ -3070,7 +3070,7 @@ class Dictionary:
 
         Sets a dictionary key/value
         """
-    @overload
+    @typing.overload
     def __setitem__(self, index: str, object: Dictionary) -> None:
         """__setitem__(*args, **kwargs)
         Overloaded function.
@@ -3119,8 +3119,8 @@ class Dictionary:
 
         Sets a dictionary key/value
         """
-    @overload
-    def __setitem__(self, index: str, object: Mapping[str, _DictArg]) -> None:
+    @typing.overload
+    def __setitem__(self, index: str, object: builtins.dict[str, _DictInputT]) -> None:
         """__setitem__(*args, **kwargs)
         Overloaded function.
 
@@ -3168,7 +3168,7 @@ class Dictionary:
 
         Sets a dictionary key/value
         """
-    @overload
+    @typing.overload
     def __setitem__(self, index: str, object: Sequence[int]) -> None:
         """__setitem__(*args, **kwargs)
         Overloaded function.
@@ -3217,7 +3217,7 @@ class Dictionary:
 
         Sets a dictionary key/value
         """
-    @overload
+    @typing.overload
     def __setitem__(self, index: str, object: Sequence[float]) -> None:
         """__setitem__(*args, **kwargs)
         Overloaded function.
@@ -3266,7 +3266,7 @@ class Dictionary:
 
         Sets a dictionary key/value
         """
-    @overload
+    @typing.overload
     def __setitem__(self, index: str, object: Sequence[str]) -> None:
         """__setitem__(*args, **kwargs)
         Overloaded function.
@@ -3315,7 +3315,7 @@ class Dictionary:
 
         Sets a dictionary key/value
         """
-    @overload
+    @typing.overload
     def __setitem__(self, index: str, object: Sequence[Dictionary]) -> None:
         """__setitem__(*args, **kwargs)
         Overloaded function.
@@ -3364,8 +3364,8 @@ class Dictionary:
 
         Sets a dictionary key/value
         """
-    @overload
-    def __setitem__(self, index: str, object: Sequence[Mapping[str, _DictArg]]) -> None:
+    @typing.overload
+    def __setitem__(self, index: str, object: Sequence[builtins.dict[str, _DictInputT]]) -> None:
         """__setitem__(*args, **kwargs)
         Overloaded function.
 
