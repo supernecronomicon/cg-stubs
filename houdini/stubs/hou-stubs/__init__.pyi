@@ -97676,7 +97676,7 @@ class Volume(Prim):
 
 
         """
-    def computeMax(self, channel: int = 0) -> float:
+    def computeMax(self, channel: int = 0) -> int | float:
         """
 
         computeMax(self, channel=0) -> int or float
@@ -97686,7 +97686,7 @@ class Volume(Prim):
 
 
         """
-    def computeMin(self, channel: int = 0) -> float:
+    def computeMin(self, channel: int = 0) -> int | float:
         """
 
         computeMin(self, channel=0) -> int or float
@@ -97706,7 +97706,7 @@ class Volume(Prim):
 
 
         """
-    def volumeMax(self, channel: int = 0) -> float:
+    def volumeMax(self, channel: int = 0) -> int | float:
         """
 
         volumeMax(self, channel=0) -> int or float
@@ -97716,7 +97716,7 @@ class Volume(Prim):
 
 
         """
-    def volumeMin(self, channel: int = 0) -> float:
+    def volumeMin(self, channel: int = 0) -> int | float:
         """
 
         volumeMin(self, channel=0) -> int or float
