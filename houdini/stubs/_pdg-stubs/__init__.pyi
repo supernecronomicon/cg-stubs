@@ -79,6 +79,14 @@ _Attribute: TypeAlias = (
 )
 _PortValue: TypeAlias = int | float | str | tuple[int, ...] | tuple[float, ...] | tuple[str, ...]
 _EnvValue: TypeAlias = int | float | str
+
+# PDG bulk path setters reject str. The containment signature distinguishes a
+# proper string sequence from str; it is not a claim about native dispatch.
+class _PathSequence(Protocol):
+    def __len__(self) -> int: ...
+    def __getitem__(self, index: int, /) -> str: ...
+    def __contains__(self, value: object, /) -> bool: ...
+    def __iter__(self) -> Iterator[str]: ...
 _DebugLevel: TypeAlias = (
     debugLevelCache
     | debugLevelExpression
@@ -7290,7 +7298,7 @@ class WorkItem(EventEmitter, AttributeOwner):
 
         Adds an expected output file to the work item, which will be checked before cooking to determine if the item is cached
         """
-    def addExpectedOutputFiles(self, paths: Sequence[str], tag: str = ..., own: bool = ...) -> None:
+    def addExpectedOutputFiles(self, paths: _PathSequence, tag: str = ..., own: bool = ...) -> None:
         """addExpectedOutputFiles(self: _pdg.WorkItem, paths: UT_Array[str], tag: str = '', own: bool = True) -> None
 
         Adds a list of expected output file to the work item, which will be checked before cooking to determine if the item is cached
@@ -7316,7 +7324,7 @@ class WorkItem(EventEmitter, AttributeOwner):
         Adds an output file to the work item
         """
     @overload
-    def addOutputFiles(self, paths: Sequence[str], tag: str = ..., hashes: Sequence[int] = ..., own: bool = ...) -> None:
+    def addOutputFiles(self, paths: _PathSequence, tag: str = ..., hashes: Sequence[int] = ..., own: bool = ...) -> None:
         """addOutputFiles(*args, **kwargs)
         Overloaded function.
 
@@ -7329,7 +7337,7 @@ class WorkItem(EventEmitter, AttributeOwner):
         Adds a list of output files to the work item
         """
     @overload
-    def addOutputFiles(self, paths: Sequence[str], tag: Sequence[str] = ..., hashes: Sequence[int] = ..., own: bool = ...) -> None:
+    def addOutputFiles(self, paths: _PathSequence, tag: Sequence[str] = ..., hashes: Sequence[int] = ..., own: bool = ...) -> None:
         """addOutputFiles(*args, **kwargs)
         Overloaded function.
 
