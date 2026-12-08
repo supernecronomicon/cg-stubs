@@ -57291,7 +57291,7 @@ class ImageLayer:
 
 
         """
-    def bufferIndexV4(self, x: int, y: int) -> Tuple[float, ...]:
+    def bufferIndexV4(self, x: int, y: int) -> tuple[float, float, float, float]:
         """
 
         bufferIndexV4(self, int x, int y) -> tuple of float
@@ -72293,7 +72293,7 @@ class PerfMonEvent:
 
 
         """
-    def stop(self) -> Tuple[float, ...]:
+    def stop(self) -> tuple[float, float]:
         """
 
         stop(self)
