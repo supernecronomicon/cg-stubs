@@ -3435,3 +3435,15 @@ The unchanged actual installed wheel accepts all 24 calls, including the twelve 
 Zero newly typed owners, existing-signature improvements, discoveries or first evidence links. Counts remain 877 native / 899 installed, cumulative newly typed 166, unresolved historical identities 499; new-target installed 5 / native 0 separate. The full public unique denominator remains unknown, and all four completion milestones remain open.
 
 Resume: Assess the separate top-level AttributeOwner.setDictAttrib input contract with the sole medium reviewer. Keep issue490 recursive precision open with the measured concrete-dict invariance limit; do not add artificial protocols or finite-depth overloads to exclude examples. Continue the full public hou+pdg goal autonomously; held UI prerequisites unchanged.
+
+### Check mappings passed to PDG dictionary attributes
+
+One existing PDG AttributeOwner.setDictAttrib signature now separates scalar and array native Dictionary alternatives from concrete Python dictionary alternatives. Four overloads preserve the parameter names, defaults and measured inference compatibility. One existing-signature improvement; zero newly typed owners or public discoveries.
+
+Native evidence classifies 10/10 calls: six concrete/subclass/native successes and four broader-mapping refusals. Scalar UserDict raises KeyError(0); the other three refusals raise TypeError. All four refused receivers and measured caller, peer, scene, context, library, source and endpoint state checks are preserved. No fresh native run was needed for installed validation.
+
+Both actual installed profiles retain 18/18 current valid arguments, reject 4/4 broader calls, preserve all 104 previously registered additional callers and three earlier nested fixtures with 64 accepted argument calls (109 additional, 111 total keys). They verify 26 actual providers including hrecipes.rtypes, 2165 source/wheel/consumer files and 2168 RECORD entries. Current argument fixtures contain zero result-type assertions. The rejected first source-shadow candidate lost two valid controls; the adopted separated-overload candidate loses none. Both reports remain evidence.
+
+Recursive mapping precision remains open. Static compatibility does not prove unmeasured native inputs; the focused merge does not prove fresh whole generation. Historical links are 878 native / 900 installed; cumulative newly typed 166 and unresolved historical identities 499. The full public denominator is unknown. New-target installed 5 / native 0 remain separate. All four full-goal milestones remain open.
+
+Resume: At this safe boundary assess a named ready annotation precision or discovery/generation prerequisite with the sole medium reviewer before another usage-only slice. Completed PDG census and source cohorts stay accounted for. Supported UI/public hou.qt and Tractor runtime prerequisites remain held; no unchanged native/UI probe. Continue the full public hou+pdg goal autonomously above this draft tip; no merge or third-party dependency.
