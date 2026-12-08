@@ -42516,7 +42516,7 @@ class Geometry:
 
 
         """
-    def pointNormals(self, points: Sequence[Point]|PointGroup, /) -> Sequence[Vector3]:
+    def pointNormals(self, points: Sequence[Point]|PointGroup, /) -> tuple[Vector3, ...]:
         """
 
         pointNormals(self, points) -> tuple of hou.Vector3
