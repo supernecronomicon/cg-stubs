@@ -4392,3 +4392,20 @@ Existing current wheel, both actual installed full profiles, provider/RECORD/exp
 Completed: read-only packet 1/1, names 34/34, selected metadata pairs 5/5, owned clear 1/1. Supported integer producer 0/1; integer extrema cases executed 0/4. New checker/build/install runs 0; typing/signature/discovery/native-link/installed-link deltas all 0. The four return-domain questions remain unresolved.
 
 Resume: Preserve the four potential extrema return-domain gaps until a primary-supported public integer-volume producer is established. Do not retry this unchanged read-only packet or guess storage mutations. Select and execute the next demonstrated safe public hou/pdg discovery, precision or finite usage gap under standing autonomy; full public unique-owner denominator remains unknown and all four milestones remain open. No merge, unrelated support module or new third-party dependency.
+
+
+### Check volume voxel and storage reads using saved native evidence
+
+Three already typed public Volume readers gain three first native links from explicitly qualified saved observations and three actual installed links. Newly typed/signature/discovery deltas are zero; cumulative newly typed unique owners stays 166. No new native run or invocation occurs in this task.
+
+Volume.voxel reuses 24 completed integer-coordinate reads, each exact float equal to its literal quarter-step fixture value. The original attempt remains FAILED, all original aggregate method gates remain false and original final poststates remain unreached. Only completed indexed observations, exact source/code/provider binding and recorded cleanup qualify this owner; no mutation-preservation inference.
+
+Volume.storageType initially returned exact EnumValue with name Float. Its final chained storageType().name() returned Float; no separately captured final EnumValue type or enum-constant identity/membership check exists. Volume.channelCount returned exact int 1 before and after on the saved scalar 2x2x2 Float fixture. These finite observations do not establish integer/multichannel storage or arbitrary volumes.
+
+One actual installed focused check passes three return assertions and three checker-only argument exclusions against the actual hou provider and 2,165 matching source/wheel/consumer files. Both retained 154-file full profiles and 26 providers including hrecipes.rtypes, RECORD/export and necessary generation evidence are reused unchanged. No source-shadow validation, native rerun, wheel build, installation, dependency or full-profile replay.
+
+Historical native/installed links become 1,189/1,241; cumulative newly typed 166, separate new-target installed/native 7/0, mapped coarse declarations 9,246 and selected coarse declarations 593, live mappings 498 and frozen dispositions 499 remain separate measures. Full public unique-owner denominator remains unknown. Four integer-extrema questions are unresolved: public integer producer 0/1 and integer cases 0/4; no annotation defect has been proved. UI/Vulkan, Tractor and recursive Mapping deferrals remain held. No inventory exhaustion or support-module sweep claim.
+
+Completed: qualified saved native owners 3/3, voxel reads 24/24, initial EnumValue 1/1, final chained name 1/1, channel readbacks 2/2; current native runs/invocations 0. Actual installed focused run 1/1, return assertions 3/3, static exclusions 3/3, files 2165/2165. Newly typed/signature/discovery delta 0; native/installed links +3/+3.
+
+Resume: Continue the full public hou/pdg discovery, precision, finite usage and necessary generation goal under standing autonomy. Four integer-extrema questions remain at a primary-supported public integer-producer prerequisite; no unchanged retry or guessed mutation. Full public unique-owner denominator remains unknown and all four milestones remain open. No merge or third-party dependency.

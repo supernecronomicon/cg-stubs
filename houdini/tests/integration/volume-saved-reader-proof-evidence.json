@@ -1,0 +1,1901 @@
+{
+  "schema": 1,
+  "version": "22.0.508",
+  "task": "Check volume voxel and storage reads using saved native evidence",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/596",
+  "passed": true,
+  "source_revision": "06b973489ccdc3e20646a84030651b8eb5aae5dc",
+  "selected_public_owners": [
+    "hou.Volume.voxel",
+    "hou.Volume.storageType",
+    "hou.Volume.channelCount"
+  ],
+  "qualified_owner_observations": {
+    "hou.Volume.voxel": {
+      "source_native_json": "external-evidence/volume-voxel-values-ed33afa3c5c345559e1325bf8c7ede9f/native.json",
+      "source_sha256": "ce2861f35066021fdfbdff9119a5728aa12eced0d5a372b6674a840454475771",
+      "record_section": "target_invocations[3].indexed_observations",
+      "observations": 24,
+      "scope": "Integer coordinate tuples enumerate the complete literal 2x3x4 fixture in x-fastest order; each exact float equals its independent literal quarter-step value. Enclosing allVoxels event reached passed after all indexed checks. Exact Volume.voxel source/code/default/_hou binding and cleanup/custody pass.",
+      "qualification": "Scoped successful saved helper observations eligible for first owner link; not a raw aggregate method gate."
+    },
+    "hou.Volume.storageType": {
+      "source_native_json": "external-evidence/volume-integer-storage-prerequisite-cfef04101347413c9482fc5e378b43d6/native.json",
+      "record_sections": [
+        "setup.storage",
+        "setup.storage_name",
+        "after.storage_name"
+      ],
+      "scope": "Initial exact EnumValue return with name Float; final storageType().name() read also Float on the same one-channel zero-filled 2x2x2 fixture. Source/code/default/_hou binding and EnumValue.name binding pass; complete read-only packet and cleanup pass.",
+      "qualification": "Finite observed EnumValue/name behavior, no enum constant identity or membership comparison was performed."
+    },
+    "hou.Volume.channelCount": {
+      "source_native_json": "external-evidence/volume-integer-storage-prerequisite-cfef04101347413c9482fc5e378b43d6/native.json",
+      "record_sections": [
+        "setup.channels",
+        "after.channels"
+      ],
+      "scope": "Before and after exact recorded int values 1 on a fresh scalar 2x2x2 Float fixture; public source/code/default/_hou binding, complete packet and cleanup pass.",
+      "qualification": "One-channel scalar fixture only."
+    }
+  },
+  "per_owner_limits": {
+    "hou.Volume.voxel": [
+      "Original attempt remains failed; every original raw aggregate method gate stays false. Later original poststates were unreached and are not supplied by another fixture.",
+      "Only 24 completed in-range integer-coordinate reads on the saved scalar-float fixture; no invalid coordinates, integer/multichannel/tapered storage, arbitrary volumes or mutation-preservation inference."
+    ],
+    "hou.Volume.storageType": [
+      "EnumValue type and Float name observed; no constant identity, enum-family membership, integer-storage coverage or public producer established.",
+      "Final chained name observation must not be relabeled as a separately captured exact EnumValue type assertion."
+    ],
+    "hou.Volume.channelCount": [
+      "Exact recorded int 1 before/after only; no multichannel or arbitrary storage proof."
+    ]
+  },
+  "original_failed_voxel_native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": false,
+    "exercise_sha256": "e23008346ae78fd3c6487f1ea95ddc5ba1c9b12882eb7443aff612600aeac800",
+    "plan_sha256": "e26e36eac0f9c711e5bd6715e1eebb0730b4a66cc5156fce9abb6da605456901",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "Geometry.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry_swiginit": {
+        "builtin_target": true
+      },
+      "BoundingBox.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "BoundingBox_swiginit": {
+        "builtin_target": true
+      },
+      "Geometry.createVolume": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Volume.setAllVoxels": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Volume.allVoxels": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Volume.allVoxelsAsString": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Volume.voxelSize": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Volume.resolution": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Volume.voxel": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Prim.geometry": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Prim.boundingBox": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "BoundingBox.minvec": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "BoundingBox.maxvec": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "methods": [
+      {
+        "historical_identity": "hou.Geometry.createVolume",
+        "gate_passed": false,
+        "calls": [
+          0,
+          1
+        ]
+      },
+      {
+        "historical_identity": "hou.Volume.setAllVoxels",
+        "gate_passed": false,
+        "calls": [
+          2
+        ]
+      },
+      {
+        "historical_identity": "hou.Volume.allVoxels",
+        "gate_passed": false,
+        "calls": [
+          3
+        ]
+      },
+      {
+        "historical_identity": "hou.Volume.allVoxelsAsString",
+        "gate_passed": false,
+        "calls": [
+          4
+        ]
+      },
+      {
+        "historical_identity": "hou.Volume.voxelSize",
+        "gate_passed": false,
+        "calls": [
+          5
+        ]
+      }
+    ],
+    "cleanup": {
+      "geometries": [
+        {
+          "index": 0,
+          "stage": "passed",
+          "observed_counts": {
+            "points": {
+              "type": "int",
+              "value": 0
+            },
+            "primitives": {
+              "type": "int",
+              "value": 0
+            },
+            "vertices": {
+              "type": "int",
+              "value": 0
+            }
+          }
+        },
+        {
+          "index": 1,
+          "stage": "passed",
+          "observed_counts": {
+            "points": {
+              "type": "int",
+              "value": 0
+            },
+            "primitives": {
+              "type": "int",
+              "value": 0
+            },
+            "vertices": {
+              "type": "int",
+              "value": 0
+            }
+          }
+        }
+      ],
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "owned_geometries": 2,
+      "owned_geometry_clear_errors": [],
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "target_calls_expected": 6,
+    "target_owners_expected": 5,
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "setup": {
+      "stage": "bounding_box",
+      "bounding_box": {
+        "type": "BoundingBox"
+      }
+    },
+    "target_invocations": [
+      {
+        "historical_identity": "hou.Geometry.createVolume",
+        "mode": "default",
+        "stage": "passed",
+        "return": {
+          "type": "Volume"
+        },
+        "shape": {
+          "stage": "maximum",
+          "owner": {
+            "type": "Geometry"
+          },
+          "primitive_collection": {
+            "type": "tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "Volume"
+              }
+            ]
+          },
+          "resolution": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "int",
+                "value": 2
+              },
+              {
+                "type": "int",
+                "value": 3
+              },
+              {
+                "type": "int",
+                "value": 4
+              }
+            ]
+          },
+          "bounds": {
+            "type": "BoundingBox"
+          },
+          "minimum": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "float",
+                "value": -1.0
+              },
+              {
+                "type": "float",
+                "value": -1.0
+              },
+              {
+                "type": "float",
+                "value": -1.0
+              }
+            ]
+          },
+          "maximum": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "float",
+                "value": 1.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              }
+            ]
+          },
+          "geometry_wrapper_equal": false
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.createVolume",
+        "mode": "explicit",
+        "stage": "passed",
+        "return": {
+          "type": "Volume"
+        },
+        "shape": {
+          "stage": "maximum",
+          "owner": {
+            "type": "Geometry"
+          },
+          "primitive_collection": {
+            "type": "tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "Volume"
+              }
+            ]
+          },
+          "resolution": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "int",
+                "value": 2
+              },
+              {
+                "type": "int",
+                "value": 3
+              },
+              {
+                "type": "int",
+                "value": 4
+              }
+            ]
+          },
+          "bounds": {
+            "type": "BoundingBox"
+          },
+          "minimum": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "float",
+                "value": -1.0
+              },
+              {
+                "type": "float",
+                "value": -3.0
+              },
+              {
+                "type": "float",
+                "value": -6.0
+              }
+            ]
+          },
+          "maximum": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "float",
+                "value": 1.0
+              },
+              {
+                "type": "float",
+                "value": 3.0
+              },
+              {
+                "type": "float",
+                "value": 6.0
+              }
+            ]
+          },
+          "geometry_wrapper_equal": false
+        }
+      },
+      {
+        "historical_identity": "hou.Volume.setAllVoxels",
+        "mode": "literal_24_float_values",
+        "stage": "passed",
+        "return": {
+          "type": "NoneType",
+          "value": null
+        }
+      },
+      {
+        "historical_identity": "hou.Volume.allVoxels",
+        "mode": "after_write",
+        "stage": "passed",
+        "return": {
+          "type": "tuple",
+          "length": 24,
+          "items": [
+            {
+              "type": "float",
+              "value": -3.0
+            },
+            {
+              "type": "float",
+              "value": -2.75
+            },
+            {
+              "type": "float",
+              "value": -2.5
+            },
+            {
+              "type": "float",
+              "value": -2.25
+            },
+            {
+              "type": "float",
+              "value": -2.0
+            },
+            {
+              "type": "float",
+              "value": -1.75
+            },
+            {
+              "type": "float",
+              "value": -1.5
+            },
+            {
+              "type": "float",
+              "value": -1.25
+            },
+            {
+              "type": "float",
+              "value": -1.0
+            },
+            {
+              "type": "float",
+              "value": -0.75
+            },
+            {
+              "type": "float",
+              "value": -0.5
+            },
+            {
+              "type": "float",
+              "value": -0.25
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.25
+            },
+            {
+              "type": "float",
+              "value": 0.5
+            },
+            {
+              "type": "float",
+              "value": 0.75
+            }
+          ]
+        },
+        "observed_values": [
+          -3.0,
+          -2.75,
+          -2.5,
+          -2.25,
+          -2.0,
+          -1.75,
+          -1.5,
+          -1.25,
+          -1.0,
+          -0.75,
+          -0.5,
+          -0.25,
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          1.0,
+          1.25,
+          1.5,
+          1.75,
+          2.0,
+          2.25,
+          2.5,
+          2.75
+        ],
+        "indexed_observations": [
+          {
+            "index": [
+              0,
+              0,
+              0
+            ],
+            "expected": -3.0,
+            "stage": "voxel",
+            "voxel": {
+              "type": "float",
+              "value": -3.0
+            }
+          },
+          {
+            "index": [
+              1,
+              0,
+              0
+            ],
+            "expected": -2.75,
+            "stage": "voxel",
+            "voxel": {
+              "type": "float",
+              "value": -2.75
+            }
+          },
+          {
+            "index": [
+              0,
+              1,
+              0
+            ],
+            "expected": -2.5,
+            "stage": "voxel",
+            "voxel": {
+              "type": "float",
+              "value": -2.5
+            }
+          },
+          {
+            "index": [
+              1,
+              1,
+              0
+            ],
+            "expected": -2.25,
+            "stage": "voxel",
+            "voxel": {
+              "type": "float",
+              "value": -2.25
+            }
+          },
+          {
+            "index": [
+              0,
+              2,
+              0
+            ],
+            "expected": -2.0,
+            "stage": "voxel",
+            "voxel": {
+              "type": "float",
+              "value": -2.0
+            }
+          },
+          {
+            "index": [
+              1,
+              2,
+              0
+            ],
+            "expected": -1.75,
+            "stage": "voxel",
+            "voxel": {
+              "type": "float",
+              "value": -1.75
+            }
+          },
+          {
+            "index": [
+              0,
+              0,
+              1
+            ],
+            "expected": -1.5,
+            "stage": "voxel",
+            "voxel": {
+              "type": "float",
+              "value": -1.5
+            }
+          },
+          {
+            "index": [
+              1,
+              0,
+              1
+            ],
+            "expected": -1.25,
+            "stage": "voxel",
+            "voxel": {
+              "type": "float",
+              "value": -1.25
+            }
+          },
+          {
+            "index": [
+              0,
+              1,
+              1
+            ],
+            "expected": -1.0,
+            "stage": "voxel",
+            "voxel": {
+              "type": "float",
+              "value": -1.0
+            }
+          },
+          {
+            "index": [
+              1,
+              1,
+              1
+            ],
+            "expected": -0.75,
+            "stage": "voxel",
+            "voxel": {
+              "type": "float",
+              "value": -0.75
+            }
+          },
+          {
+            "index": [
+              0,
+              2,
+              1
+            ],
+            "expected": -0.5,
+            "stage": "voxel",
+            "voxel": {
+              "type": "float",
+              "value": -0.5
+            }
+          },
+          {
+            "index": [
+              1,
+              2,
+              1
+            ],
+            "expected": -0.25,
+            "stage": "voxel",
+            "voxel": {
+              "type": "float",
+              "value": -0.25
+            }
+          },
+          {
+            "index": [
+              0,
+              0,
+              2
+            ],
+            "expected": 0.0,
+            "stage": "voxel",
+            "voxel": {
+              "type": "float",
+              "value": 0.0
+            }
+          },
+          {
+            "index": [
+              1,
+              0,
+              2
+            ],
+            "expected": 0.25,
+            "stage": "voxel",
+            "voxel": {
+              "type": "float",
+              "value": 0.25
+            }
+          },
+          {
+            "index": [
+              0,
+              1,
+              2
+            ],
+            "expected": 0.5,
+            "stage": "voxel",
+            "voxel": {
+              "type": "float",
+              "value": 0.5
+            }
+          },
+          {
+            "index": [
+              1,
+              1,
+              2
+            ],
+            "expected": 0.75,
+            "stage": "voxel",
+            "voxel": {
+              "type": "float",
+              "value": 0.75
+            }
+          },
+          {
+            "index": [
+              0,
+              2,
+              2
+            ],
+            "expected": 1.0,
+            "stage": "voxel",
+            "voxel": {
+              "type": "float",
+              "value": 1.0
+            }
+          },
+          {
+            "index": [
+              1,
+              2,
+              2
+            ],
+            "expected": 1.25,
+            "stage": "voxel",
+            "voxel": {
+              "type": "float",
+              "value": 1.25
+            }
+          },
+          {
+            "index": [
+              0,
+              0,
+              3
+            ],
+            "expected": 1.5,
+            "stage": "voxel",
+            "voxel": {
+              "type": "float",
+              "value": 1.5
+            }
+          },
+          {
+            "index": [
+              1,
+              0,
+              3
+            ],
+            "expected": 1.75,
+            "stage": "voxel",
+            "voxel": {
+              "type": "float",
+              "value": 1.75
+            }
+          },
+          {
+            "index": [
+              0,
+              1,
+              3
+            ],
+            "expected": 2.0,
+            "stage": "voxel",
+            "voxel": {
+              "type": "float",
+              "value": 2.0
+            }
+          },
+          {
+            "index": [
+              1,
+              1,
+              3
+            ],
+            "expected": 2.25,
+            "stage": "voxel",
+            "voxel": {
+              "type": "float",
+              "value": 2.25
+            }
+          },
+          {
+            "index": [
+              0,
+              2,
+              3
+            ],
+            "expected": 2.5,
+            "stage": "voxel",
+            "voxel": {
+              "type": "float",
+              "value": 2.5
+            }
+          },
+          {
+            "index": [
+              1,
+              2,
+              3
+            ],
+            "expected": 2.75,
+            "stage": "voxel",
+            "voxel": {
+              "type": "float",
+              "value": 2.75
+            }
+          }
+        ]
+      },
+      {
+        "historical_identity": "hou.Volume.allVoxelsAsString",
+        "mode": "after_write",
+        "stage": "passed",
+        "return": {
+          "type": "bytes"
+        },
+        "byte_length": 96,
+        "bytes_sha256": "4e2998c668612e87f8eeb490fcd33a0ac7538d94bf4015bcc23b09713217056c",
+        "expected_bytes_sha256": "4e2998c668612e87f8eeb490fcd33a0ac7538d94bf4015bcc23b09713217056c"
+      },
+      {
+        "historical_identity": "hou.Volume.voxelSize",
+        "mode": "explicit_bounds",
+        "stage": "components",
+        "return": {
+          "type": "Vector3"
+        },
+        "components": {
+          "type": "tuple",
+          "length": 3,
+          "items": [
+            {
+              "type": "float",
+              "value": 1.0
+            },
+            {
+              "type": "float",
+              "value": 1.9999998807907104
+            },
+            {
+              "type": "float",
+              "value": 3.0
+            }
+          ]
+        }
+      }
+    ],
+    "fixtures": [
+      {
+        "mode": "default",
+        "setup": {
+          "stage": "geometry",
+          "geometry": {
+            "type": "Geometry"
+          }
+        },
+        "geometry_index": 0,
+        "before": {
+          "stage": "maximum",
+          "owner": {
+            "type": "Geometry"
+          },
+          "primitive_collection": {
+            "type": "tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "Volume"
+              }
+            ]
+          },
+          "resolution": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "int",
+                "value": 2
+              },
+              {
+                "type": "int",
+                "value": 3
+              },
+              {
+                "type": "int",
+                "value": 4
+              }
+            ]
+          },
+          "bounds": {
+            "type": "BoundingBox"
+          },
+          "minimum": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "float",
+                "value": -1.0
+              },
+              {
+                "type": "float",
+                "value": -1.0
+              },
+              {
+                "type": "float",
+                "value": -1.0
+              }
+            ]
+          },
+          "maximum": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "float",
+                "value": 1.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              }
+            ]
+          },
+          "geometry_wrapper_equal": false
+        }
+      },
+      {
+        "mode": "explicit",
+        "setup": {
+          "stage": "geometry",
+          "geometry": {
+            "type": "Geometry"
+          }
+        },
+        "geometry_index": 1,
+        "before": {
+          "stage": "maximum",
+          "owner": {
+            "type": "Geometry"
+          },
+          "primitive_collection": {
+            "type": "tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "Volume"
+              }
+            ]
+          },
+          "resolution": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "int",
+                "value": 2
+              },
+              {
+                "type": "int",
+                "value": 3
+              },
+              {
+                "type": "int",
+                "value": 4
+              }
+            ]
+          },
+          "bounds": {
+            "type": "BoundingBox"
+          },
+          "minimum": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "float",
+                "value": -1.0
+              },
+              {
+                "type": "float",
+                "value": -3.0
+              },
+              {
+                "type": "float",
+                "value": -6.0
+              }
+            ]
+          },
+          "maximum": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "float",
+                "value": 1.0
+              },
+              {
+                "type": "float",
+                "value": 3.0
+              },
+              {
+                "type": "float",
+                "value": 6.0
+              }
+            ]
+          },
+          "geometry_wrapper_equal": false
+        }
+      }
+    ],
+    "fatal_type": "AssertionError",
+    "input_preservation": {
+      "HFS/houdini/python3.13libs/hou.py": true,
+      "houdini/annotations/hou.pyi": true,
+      "houdini/stubs/hou-stubs/__init__.pyi": true,
+      "houdini/annotate/public-integration-map.json": true,
+      "repository/docs/adr/0001-houdini-integration.md": true,
+      "houdini/tests/integration/volume-index-tuple-evidence.json": true,
+      "houdini/tests/integration/volume-buffer-evidence.json": true,
+      "external-evidence/post-point-normals-completion-assessment-20261209.json": true,
+      "external-evidence/geometry-normal-tuples-generation-comparison-20261209.json": true,
+      "external-evidence/geometry-normal-tuples-wheel-checks-20261209.json": true,
+      "external-evidence/geometry-normal-tuples-final-installed-20261209/report.json": true,
+      "external-evidence/geometry-normal-tuples-default-installed-20261209/report.json": true,
+      "external-evidence/volume-voxel-values-proposal-20261209.md": true,
+      "external-evidence/volume_voxel_values_positive.py": true,
+      "external-evidence/volume_voxel_values_negative.py": true,
+      "external-evidence/volume_voxel_values_native.py": true,
+      "external-evidence/volume-voxel-values-source-selection-20261209.json": true,
+      "houdini/tests/integration/hou_retained_cleanup_native.py": true,
+      "HFS/houdini/python3.13libs/_hou.so": true,
+      "HFS/houdini/python3.13libs/_pdg.so": true
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "original_failed_voxel_owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 1,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 14.380861655110493,
+    "plan_sha256": "e26e36eac0f9c711e5bd6715e1eebb0730b4a66cc5156fce9abb6da605456901",
+    "source_revision": "3ae21ba567b940fcef012b5f68292adfdee4dea0",
+    "root": "external-evidence/volume-voxel-values-ed33afa3c5c345559e1325bf8c7ede9f",
+    "complete": false,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "46c4e39357ad99cb4c30726dbd1615c44f4e4f81ed11d3e76d28c04f9d598909",
+    "log_sha256": "746119a61c943fbabd884f9195f2957a310afd53e33067667636bc5c5fb081b9",
+    "receipt_sha256": "244021835c75ef4d622da7e490186e7ea734b841344047ed4f8e30fec58c1806",
+    "source_input_custody_unchanged": true
+  },
+  "saved_storage_native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "d6fb9b8bc32d0be038da33596306ceb8cd9b1448bd3137933d893b4572e620ed",
+    "plan_sha256": "e060d3fca731d84611919c3690270d914f303e7f4aeedfa80174b5b17ac5eb15",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "Geometry.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry_swiginit": {
+        "builtin_target": true
+      },
+      "Geometry.createVolume": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Volume.storageType": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Volume.channelCount": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Volume.resolution": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Volume.allVoxels": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Prim.intrinsicNames": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Prim.intrinsicValue": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Prim.intrinsicReadOnly": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "EnumValue.name": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "methods": [],
+    "cleanup": {
+      "geometries": [
+        {
+          "index": 0,
+          "stage": "passed",
+          "observed_counts": {
+            "points": {
+              "type": "int",
+              "value": 0
+            },
+            "primitives": {
+              "type": "int",
+              "value": 0
+            },
+            "vertices": {
+              "type": "int",
+              "value": 0
+            }
+          }
+        }
+      ],
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "owned_geometries": 1,
+      "owned_geometry_clear_errors": [],
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "target_calls_expected": 0,
+    "target_owners_expected": 0,
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "setup": {
+      "stage": "intrinsic_names",
+      "geometry": {
+        "type": "Geometry"
+      },
+      "volume": {
+        "type": "Volume"
+      },
+      "storage": {
+        "type": "EnumValue"
+      },
+      "storage_name": {
+        "type": "str",
+        "value": "Float",
+        "length": 5
+      },
+      "channels": {
+        "type": "int",
+        "value": 1
+      },
+      "intrinsic_names": {
+        "type": "tuple",
+        "length": 34,
+        "items": [
+          {
+            "type": "str",
+            "value": "primitivetokens",
+            "length": 15
+          },
+          {
+            "type": "str",
+            "value": "memoryusage",
+            "length": 11
+          },
+          {
+            "type": "str",
+            "value": "vertexcount",
+            "length": 11
+          },
+          {
+            "type": "str",
+            "value": "indexorder",
+            "length": 10
+          },
+          {
+            "type": "str",
+            "value": "typename",
+            "length": 8
+          },
+          {
+            "type": "str",
+            "value": "typeid",
+            "length": 6
+          },
+          {
+            "type": "str",
+            "value": "bounds",
+            "length": 6
+          },
+          {
+            "type": "str",
+            "value": "measuredvolume",
+            "length": 14
+          },
+          {
+            "type": "str",
+            "value": "measuredarea",
+            "length": 12
+          },
+          {
+            "type": "str",
+            "value": "measuredperimeter",
+            "length": 17
+          },
+          {
+            "type": "str",
+            "value": "transform",
+            "length": 9
+          },
+          {
+            "type": "str",
+            "value": "volumebordertype",
+            "length": 16
+          },
+          {
+            "type": "str",
+            "value": "volumebordervalue",
+            "length": 17
+          },
+          {
+            "type": "str",
+            "value": "volumecompressiontol",
+            "length": 20
+          },
+          {
+            "type": "str",
+            "value": "volumecomponents",
+            "length": 16
+          },
+          {
+            "type": "str",
+            "value": "volumetypeid",
+            "length": 12
+          },
+          {
+            "type": "str",
+            "value": "volumeminvalue",
+            "length": 14
+          },
+          {
+            "type": "str",
+            "value": "volumemaxvalue",
+            "length": 14
+          },
+          {
+            "type": "str",
+            "value": "volumeavgvalue",
+            "length": 14
+          },
+          {
+            "type": "str",
+            "value": "volumevisualmode",
+            "length": 16
+          },
+          {
+            "type": "str",
+            "value": "volumevisualdensity",
+            "length": 19
+          },
+          {
+            "type": "str",
+            "value": "volumevisualiso",
+            "length": 15
+          },
+          {
+            "type": "str",
+            "value": "volumevisualtiles",
+            "length": 17
+          },
+          {
+            "type": "str",
+            "value": "volumetypeinfo",
+            "length": 14
+          },
+          {
+            "type": "str",
+            "value": "voxelresolution",
+            "length": 15
+          },
+          {
+            "type": "str",
+            "value": "voxeldata",
+            "length": 9
+          },
+          {
+            "type": "str",
+            "value": "voxelsize",
+            "length": 9
+          },
+          {
+            "type": "str",
+            "value": "taperx",
+            "length": 6
+          },
+          {
+            "type": "str",
+            "value": "tapery",
+            "length": 6
+          },
+          {
+            "type": "str",
+            "value": "datawindowoffset",
+            "length": 16
+          },
+          {
+            "type": "str",
+            "value": "datawindowsize",
+            "length": 14
+          },
+          {
+            "type": "str",
+            "value": "displaywindowoffset",
+            "length": 19
+          }
+        ]
+      }
+    },
+    "intrinsic_names": [
+      "primitivetokens",
+      "memoryusage",
+      "vertexcount",
+      "indexorder",
+      "typename",
+      "typeid",
+      "bounds",
+      "measuredvolume",
+      "measuredarea",
+      "measuredperimeter",
+      "transform",
+      "volumebordertype",
+      "volumebordervalue",
+      "volumecompressiontol",
+      "volumecomponents",
+      "volumetypeid",
+      "volumeminvalue",
+      "volumemaxvalue",
+      "volumeavgvalue",
+      "volumevisualmode",
+      "volumevisualdensity",
+      "volumevisualiso",
+      "volumevisualtiles",
+      "volumetypeinfo",
+      "voxelresolution",
+      "voxeldata",
+      "voxelsize",
+      "taperx",
+      "tapery",
+      "datawindowoffset",
+      "datawindowsize",
+      "displaywindowoffset",
+      "displaywindowsize",
+      "windowvoxelscale"
+    ],
+    "selected_storage_intrinsic_names": [
+      "typename",
+      "typeid",
+      "volumebordertype",
+      "volumetypeid",
+      "volumetypeinfo"
+    ],
+    "storage_intrinsics": [
+      {
+        "name": "typename",
+        "stage": "captured",
+        "read_only": {
+          "type": "bool",
+          "value": true
+        },
+        "value": {
+          "type": "str",
+          "value": "Volume",
+          "length": 6
+        }
+      },
+      {
+        "name": "typeid",
+        "stage": "captured",
+        "read_only": {
+          "type": "bool",
+          "value": true
+        },
+        "value": {
+          "type": "int",
+          "value": 20
+        }
+      },
+      {
+        "name": "volumebordertype",
+        "stage": "captured",
+        "read_only": {
+          "type": "bool",
+          "value": false
+        },
+        "value": {
+          "type": "str",
+          "value": "streak",
+          "length": 6
+        }
+      },
+      {
+        "name": "volumetypeid",
+        "stage": "captured",
+        "read_only": {
+          "type": "bool",
+          "value": true
+        },
+        "value": {
+          "type": "int",
+          "value": 1
+        }
+      },
+      {
+        "name": "volumetypeinfo",
+        "stage": "captured",
+        "read_only": {
+          "type": "bool",
+          "value": false
+        },
+        "value": {
+          "type": "str",
+          "value": "none",
+          "length": 4
+        }
+      }
+    ],
+    "after": {
+      "stage": "channels",
+      "primitives": {
+        "type": "tuple",
+        "length": 1,
+        "items": [
+          {
+            "type": "Volume"
+          }
+        ]
+      },
+      "resolution": {
+        "type": "tuple",
+        "length": 3,
+        "items": [
+          {
+            "type": "int",
+            "value": 2
+          },
+          {
+            "type": "int",
+            "value": 2
+          },
+          {
+            "type": "int",
+            "value": 2
+          }
+        ]
+      },
+      "values": {
+        "type": "tuple",
+        "length": 8,
+        "items": [
+          {
+            "type": "float",
+            "value": 0.0
+          },
+          {
+            "type": "float",
+            "value": 0.0
+          },
+          {
+            "type": "float",
+            "value": 0.0
+          },
+          {
+            "type": "float",
+            "value": 0.0
+          },
+          {
+            "type": "float",
+            "value": 0.0
+          },
+          {
+            "type": "float",
+            "value": 0.0
+          },
+          {
+            "type": "float",
+            "value": 0.0
+          },
+          {
+            "type": "float",
+            "value": 0.0
+          }
+        ]
+      },
+      "storage_name": {
+        "type": "str",
+        "value": "Float",
+        "length": 5
+      },
+      "channels": {
+        "type": "int",
+        "value": 1
+      }
+    },
+    "public_integer_producer_established": false,
+    "disposition": "Read-only storage prerequisite observation only; no integer producer or return-domain correction established by this packet.",
+    "additional_owner_link_credit": 0,
+    "intrinsic_writes": 0,
+    "input_preservation": {
+      "HFS/houdini/python3.13libs/hou.py": true,
+      "houdini/annotations/hou.pyi": true,
+      "houdini/stubs/hou-stubs/__init__.pyi": true,
+      "houdini/annotate/public-integration-map.json": true,
+      "repository/docs/adr/0001-houdini-integration.md": true,
+      "houdini/tests/integration/volume-index-tuple-evidence.json": true,
+      "houdini/tests/integration/volume-buffer-evidence.json": true,
+      "external-evidence/post-point-normals-completion-assessment-20261209.json": true,
+      "external-evidence/geometry-normal-tuples-generation-comparison-20261209.json": true,
+      "external-evidence/geometry-normal-tuples-wheel-checks-20261209.json": true,
+      "external-evidence/geometry-normal-tuples-final-installed-20261209/report.json": true,
+      "external-evidence/geometry-normal-tuples-default-installed-20261209/report.json": true,
+      "houdini/tests/integration/hou_retained_cleanup_native.py": true,
+      "HFS/houdini/python3.13libs/_hou.so": true,
+      "HFS/houdini/python3.13libs/_pdg.so": true,
+      "houdini/tests/integration/volume-voxel-values-evidence.json": true,
+      "external-evidence/volume-integer-return-domain-proposal-20261209.md": true,
+      "external-evidence/volume-integer-return-domain-source-selection-20261209.json": true,
+      "external-evidence/volume_integer_storage_prerequisite_native.py": true,
+      "HFS/toolkit/include/GEO/GEO_PrimVolume.h": true,
+      "houdini/tests/integration/volume-aggregate-values-evidence.json": true
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "saved_storage_owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 14.231332508963533,
+    "plan_sha256": "e060d3fca731d84611919c3690270d914f303e7f4aeedfa80174b5b17ac5eb15",
+    "source_revision": "ebf75b25c7b23bc607fdcc0f64b2bc20d0ad5e2c",
+    "root": "external-evidence/volume-integer-storage-prerequisite-cfef04101347413c9482fc5e378b43d6",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "45195d658edf7763e581b688e8fa538db88ff7f313faf3c2e1a1e8c7cb2ed809",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "bea2695acc54bb9da955dab127f60d93b68e3cb923119b58ff3941e8acf843b5",
+    "source_input_custody_unchanged": true
+  },
+  "current_task_native_runs": 0,
+  "current_task_native_invocations": 0,
+  "reused_native_method_observations": 28,
+  "actual_installed_focused_result": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/volume-saved-reader-proof-installed-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/volume_saved_reader_proof_positive.py",
+      "external-evidence/volume_saved_reader_proof_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "ce86ec5bff4e2f1a3d56db831f703be82e98e12f858577380b1fc2bd6b56f513",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "3f2e2b15599d226d63d901b382c68d5f1f364cf8f5d839f8f4ffc394e20a187a",
+    "diagnostics": [
+      [
+        "volume_saved_reader_proof_negative.py",
+        4,
+        18,
+        "arg-type"
+      ],
+      [
+        "volume_saved_reader_proof_negative.py",
+        5,
+        5,
+        "call-arg"
+      ],
+      [
+        "volume_saved_reader_proof_negative.py",
+        6,
+        5,
+        "call-arg"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "volume_saved_reader_proof_negative.py",
+        4,
+        18,
+        "arg-type"
+      ],
+      [
+        "volume_saved_reader_proof_negative.py",
+        5,
+        5,
+        "call-arg"
+      ],
+      [
+        "volume_saved_reader_proof_negative.py",
+        6,
+        5,
+        "call-arg"
+      ]
+    ],
+    "positive_assertions": 3,
+    "annotation_exclusions": 3,
+    "notes": [],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "preserved_installed_regressions": {
+      "external-evidence/geometry-normal-tuples-final-installed-20261209/report.json": "d00d182a37da2d38e05868f94bc425eece82a5d5b3ce2740c755f0c5cd46a4ba",
+      "external-evidence/geometry-normal-tuples-default-installed-20261209/report.json": "bf142534ab543e39e2e9ea15217d278de37093f5418d4994ae121011f55d9350"
+    },
+    "limits": "Actual installed default consumer, three return assertions and three static exclusions across three public volume reader owners; native observations reused from saved source-bound calls, zero new native runs. Prior two-profile full regressions/provider/export results retained under unchanged wheel/source bytes; not rerun. Static exclusions are not native refusals.",
+    "input_custody_unchanged": true
+  },
+  "remaining_precision_question": {
+    "owners": [
+      "hou.Volume.computeMin",
+      "hou.Volume.computeMax",
+      "hou.Volume.volumeMin",
+      "hou.Volume.volumeMax"
+    ],
+    "current_annotation": "float",
+    "sdk_documentation": "int or float",
+    "state": "unresolved_public_integer_producer_prerequisite",
+    "observed_storage_name": "Float",
+    "observed_channel_count": 1,
+    "observed_storage_intrinsic": {
+      "name": "volumetypeid",
+      "value": 1,
+      "read_only": true
+    },
+    "annotation_defect_proved": false,
+    "public_integer_producer_established": false,
+    "required_next_fact": "Primary-supported public integer-volume producer with exact name/value semantics, then a separately reviewed integer fixture. Writable metadata alone, an HDK setter, integer byte buffers and semantic ID flags do not establish storage conversion."
+  },
+  "counts": {
+    "historical_native_links": 1189,
+    "historical_installed_links": 1241,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_installed": 7,
+    "new_target_native": 0,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "native_usage_delta": 3,
+    "installed_usage_delta": 3,
+    "new_native_runs": 0,
+    "new_native_invocations": 0
+  },
+  "completed_ratios": {
+    "qualified_saved_native_owners": "3/3",
+    "saved_voxel_reads": "24/24",
+    "saved_initial_enum_value": "1/1",
+    "saved_final_chained_name": "1/1",
+    "saved_channel_readbacks": "2/2",
+    "actual_installed_focused_checks": "1/1",
+    "return_assertions": "3/3",
+    "static_exclusions": "3/3",
+    "source_wheel_consumer_files": "2165/2165"
+  },
+  "limits": [
+    "Three already typed public Volume readers gain three first native links from explicitly qualified saved observations and three actual installed links. Newly typed/signature/discovery deltas are zero; cumulative newly typed unique owners stays 166. No new native run or invocation occurs in this task.",
+    "Volume.voxel reuses 24 completed integer-coordinate reads, each exact float equal to its literal quarter-step fixture value. The original attempt remains FAILED, all original aggregate method gates remain false and original final poststates remain unreached. Only completed indexed observations, exact source/code/provider binding and recorded cleanup qualify this owner; no mutation-preservation inference.",
+    "Volume.storageType initially returned exact EnumValue with name Float. Its final chained storageType().name() returned Float; no separately captured final EnumValue type or enum-constant identity/membership check exists. Volume.channelCount returned exact int 1 before and after on the saved scalar 2x2x2 Float fixture. These finite observations do not establish integer/multichannel storage or arbitrary volumes.",
+    "One actual installed focused check passes three return assertions and three checker-only argument exclusions against the actual hou provider and 2,165 matching source/wheel/consumer files. Both retained 154-file full profiles and 26 providers including hrecipes.rtypes, RECORD/export and necessary generation evidence are reused unchanged. No source-shadow validation, native rerun, wheel build, installation, dependency or full-profile replay.",
+    "Historical native/installed links become 1,189/1,241; cumulative newly typed 166, separate new-target installed/native 7/0, mapped coarse declarations 9,246 and selected coarse declarations 593, live mappings 498 and frozen dispositions 499 remain separate measures. Full public unique-owner denominator remains unknown. Four integer-extrema questions are unresolved: public integer producer 0/1 and integer cases 0/4; no annotation defect has been proved. UI/Vulkan, Tractor and recursive Mapping deferrals remain held. No inventory exhaustion or support-module sweep claim."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/volume-saved-reader-proof-installed-inputs-20261209.json": "b0fb1d1e4e1ddc497cb67983648366378cee28174fcc3ffb5c76e471732503f8",
+    "external-evidence/volume-saved-reader-proof-priority-review-20261209.json": "029dbee463ce202c7664950638b70db99e4e5da2ceb50518b60b4afb80ff0fbd",
+    "external-evidence/volume-saved-reader-proof-source-selection-20261209.json": "d2544ea318d72bb2eeb9ea6888a22e976fca17d7e649ef7be377eebcd0485d91",
+    "external-evidence/volume-saved-reader-proof-installed-final-review-20261209.json": "644682f151120970610bbb101e2e53862af9beed29548fd1f161aaa82b3cde65",
+    "external-evidence/volume-saved-reader-proof-installed-20261209/report.json": "6a2fec8ea01fc7c63e577230a048fa3dd6976bc2f4eb20a3adac4aba304fc414",
+    "external-evidence/volume-saved-reader-proof-installed-20261209/stdout": "41cfe4f1ea57ff5d9fd5e8b6500a82fbfe2945979e213d61f1e2c7611e20a865",
+    "external-evidence/volume-saved-reader-proof-installed-20261209/stderr": "081368e04194a252e21fa5e708795c0378c09247eadf06000360db9092652837",
+    "external-evidence/volume-saved-reader-proof-installed-20261209/process.json": "c6dc118e198d30fbd5def287eb7fba5c8aaee43f4f26d3cbe66db4b989d46cc6",
+    "external-evidence/run_volume_saved_reader_proof_installed.py": "78f5998cb0d29c8ac13cc412661d66a5f5292749d9c5f9bb27ba4caf56e62282",
+    "external-evidence/post-point-normals-completion-assessment-20261209.json": "1006e58b45a7a3e8b9bb5f11fc911f368a505f1691f49418f8d90fe8c23c454f",
+    "external-evidence/geometry-normal-tuples-generation-comparison-20261209.json": "7d041b1902c791441a2545e98d946978408b120b674d23139fcaeaa7f73e64d0",
+    "external-evidence/geometry-normal-tuples-final-installed-20261209/report.json": "d00d182a37da2d38e05868f94bc425eece82a5d5b3ce2740c755f0c5cd46a4ba",
+    "external-evidence/geometry-normal-tuples-default-installed-20261209/report.json": "bf142534ab543e39e2e9ea15217d278de37093f5418d4994ae121011f55d9350",
+    "external-evidence/volume-saved-reader-proof-task-outcome-snapshot-20261209.json": "f2086d9f7d5bce1c9e7c303ec61e17aa5f5c6d26aad4780269465e0bf17e556c",
+    "houdini/tests/integration/volume-voxel-values-evidence.json": "3bfa319d9fc74d52a6fd57df4013947345747b03417b095a265d893ff33ebede",
+    "external-evidence/volume-voxel-values-native-run-result-20261209.json": "fdb9f89bc427a9bd51a7918891bf93f7a5f53b5a5027dff2c137e7e21ed445d7",
+    "external-evidence/volume-integer-storage-prerequisite-native-run-result-20261209.json": "fc3d1364d38b1314db42fa95b73e45b96a7eb4197c410ad8c44c36f583dc9d85",
+    "external-evidence/volume-voxel-values-ed33afa3c5c345559e1325bf8c7ede9f/native.json": "ce2861f35066021fdfbdff9119a5728aa12eced0d5a372b6674a840454475771",
+    "external-evidence/volume-voxel-values-ed33afa3c5c345559e1325bf8c7ede9f/native.log": "746119a61c943fbabd884f9195f2957a310afd53e33067667636bc5c5fb081b9",
+    "external-evidence/volume-voxel-values-ed33afa3c5c345559e1325bf8c7ede9f/receipt.json": "244021835c75ef4d622da7e490186e7ea734b841344047ed4f8e30fec58c1806",
+    "external-evidence/volume-integer-storage-prerequisite-cfef04101347413c9482fc5e378b43d6/native.json": "1802d78a81d65ab96f214c2d1f756e40c61aeb5c410a142477c42c23089b01bc",
+    "external-evidence/volume-integer-storage-prerequisite-cfef04101347413c9482fc5e378b43d6/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/volume-integer-storage-prerequisite-cfef04101347413c9482fc5e378b43d6/receipt.json": "bea2695acc54bb9da955dab127f60d93b68e3cb923119b58ff3941e8acf843b5",
+    "external-evidence/volume-voxel-values-inputs-20261209.json": "e26e36eac0f9c711e5bd6715e1eebb0730b4a66cc5156fce9abb6da605456901",
+    "external-evidence/volume-integer-storage-prerequisite-inputs-20261209.json": "e060d3fca731d84611919c3690270d914f303e7f4aeedfa80174b5b17ac5eb15",
+    "external-evidence/volume-integer-storage-prerequisite-native-execution-review-20261209.json": "ed5bc014da71211a29bd6253851c941b85187bb12fdeb7959641dc85ab688c7f"
+  },
+  "next_action": "Continue the full public hou/pdg discovery, precision, finite usage and necessary generation goal under standing autonomy. Four integer-extrema questions remain at a primary-supported public integer-producer prerequisite; no unchanged retry or guessed mutation. Full public unique-owner denominator remains unknown and all four milestones remain open. No merge or third-party dependency."
+}
