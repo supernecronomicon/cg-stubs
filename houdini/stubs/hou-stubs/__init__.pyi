@@ -31566,7 +31566,7 @@ class Cop2Node(OpNode):
 
 
         """
-    def getPixelHSVByUV(self, u: float, v: float, interpolate: bool = True) -> Tuple[float, ...]:
+    def getPixelHSVByUV(self, u: float, v: float, interpolate: bool = True) -> tuple[float, float, float]:
         """
 
         getPixelHSVByUV(self, u, v, interpolate=True) -> tuple of float
