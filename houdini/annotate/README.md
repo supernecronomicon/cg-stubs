@@ -4240,3 +4240,24 @@ Historical native/installed links become 1,158/1,210; separate new-target instal
 Completed: native owners 4/4, returns 9/9 and owned geometry 1/1; actual installed focused run 1/1, return assertions 5/5, static exclusions 5/5 and file matches 2165/2165. Newly typed/signature/discovery delta 0; native/installed links +4/+4.
 
 Resume: Select and execute the next demonstrated direct public hou/pdg discovery, precision or finite usage gap, under standing autonomy. Reuse unchanged generation/native/installed evidence; full public unique-owner denominator remains unknown and all four milestones remain open. Preserve held graphical and Tractor prerequisites, sole writer, resource caps and linear draft delivery; no merge or third-party dependency.
+
+
+### Check binary numeric attribute reads on points, primitives and vertices
+
+Six already typed public hou.Geometry binary numeric attribute getters add six native and six installed owner links. Newly typed, existing-signature improvement and discovery deltas are zero; cumulative newly typed unique owners stays 166.
+
+One licensed child captures twelve binary getter calls across point, primitive and vertex float/integer attributes on one owned four-point/two-triangle/six-vertex geometry. Each attribute has two components with distinct literal values. Default Float32/Int32 and explicit Float64/Int64 bytes are captured before length, decode and independent packed-byte checks; explicit64 output has twice the byte length. Native-endian standard widths =f/d/i/q are pinned. This proves conversion width, not 64-bit attribute storage precision.
+
+Independent per-element attribValue two-tuples and fixture reference identities are captured before and after, in addition to bulk literal readbacks, positions and topology. Owned geometry is cleared after checks. No node creation, cook, file import, command or UI; zero audited nested-process attempts. Setup and helper readbacks earn no owner credit.
+
+One actual installed focused check passes twelve return assertions and twelve wrong-type exclusions using the actual hou stub provider in the isolated uv consumer; all 2,165 source/wheel/consumer files match. Static exclusions are not native refusals. The unchanged two full installed profiles retain their previous 140 caller cases, 26 providers and RECORD/export proof; reused, not rerun. No build, installation, dependency or source-shadow validation.
+
+All six SDK Python wrappers use *args/**kwargs with no Python defaults. The pinned HOM_Geometry.h declares Float32/Int32 dispatch defaults; actual omitted-argument bytes verify those widths. The initial packet was rejected before execution for assuming Python enum defaults and using only bulk helper readbacks; child, plan and launcher were archived before correction and separately reviewed. Only the admitted child is runtime evidence. The prior binary setter task explicitly excluded getter helper credit; its six owners are not counted again.
+
+Finite two-component scalar attributes, default32 and explicit64 conversion only. No Float16/Int8/Int16, arrays, string attributes, malformed-input, arbitrary geometry, cross-endian or full inventory claim. Reuse current hou generation composition and affected public PDG generation unchanged; no support-module sweep or Alembic rerun.
+
+Historical native/installed links become 1,164/1,216; separate new-target installed/native remains 7/0. The 9,246 mapped and 593 selected coarse declarations, 498 live mappings and 499 frozen dispositions are separate measures. Full public unique-owner denominator remains unknown. Discovery, per-owner precision, native/installed usage and required generation milestones remain open; graphical and Tractor prerequisites remain held unchanged.
+
+Completed: native owners 6/6, returns 12/12 and owned geometry 1/1; actual installed focused run 1/1, return assertions 12/12, static exclusions 12/12 and file matches 2165/2165. Newly typed/signature/discovery delta 0; native/installed links +6/+6.
+
+Resume: Select and execute the next demonstrated direct public hou/pdg discovery, precision or finite usage gap, under standing autonomy. Reuse unchanged generation/native/installed evidence; full public unique-owner denominator remains unknown and all four milestones remain open. Preserve held graphical and Tractor prerequisites, sole writer, resource caps and linear draft delivery; no merge or third-party dependency.
