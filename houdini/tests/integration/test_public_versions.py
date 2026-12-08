@@ -5,6 +5,7 @@ import hashlib
 import json
 from pathlib import Path
 import sys
+import subprocess
 import tempfile
 import unittest
 
@@ -124,7 +125,9 @@ class Public:
         self.assertFalse(evidence['full_public_denominator_known'])
         for field in ('resolver_ref', 'test_ref', 'metadata_basis_ref', 'companion_basis_ref'):
             ref = evidence[field]
-            self.assertEqual(hashlib.sha256((root / ref['file']).read_bytes()).hexdigest(), ref['sha256'])
+            content = ((root / ref['file']).read_bytes() if 'file' in ref else
+                       subprocess.check_output(['git', 'show', ref['source_revision'] + ':houdini/' + ref['path']], cwd=root))
+            self.assertEqual(hashlib.sha256(content).hexdigest(), ref['sha256'])
 
     def test_saved_map_summary_matches_rows_and_typing_evidence(self):
         root = Path(__file__).resolve().parents[2]
@@ -1031,6 +1034,74 @@ class Public:
             with self.assertRaisesRegex(ValueError, 'digest mismatch'):
                 pinned_json(source, 'wrong-digest')
 
+
+
+
+
+class CallableFieldsTest(unittest.TestCase):
+    def index(self,text):
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp);(root/'pdg-stubs').mkdir();(root/'pdg-stubs/__init__.pyi').write_text(text)
+            return declaration_index(root)
+    def test_callable_import_origins_and_loose_status(self):
+        for header,outer,inner in [
+            ('from typing import ClassVar, Callable','ClassVar','Callable'),
+            ('import typing as t','t.ClassVar','t.Callable'),
+            ('from typing import ClassVar as CV\nfrom collections.abc import Callable as C','CV','C'),
+            ('import typing\nimport collections.abc as ca','typing.ClassVar','ca.Callable'),
+            ('import typing\nimport collections.abc','typing.ClassVar','collections.abc.Callable')]:
+            with self.subTest(header=header):
+                text=header+'\nclass Owner:\n'
+                for field,signature in [('read','[[Owner], int | None]'),('empty','[[], bool]'),('loose','[[Any], int]'),('result','[[], Incomplete]'),('broad','[..., bool]')]:
+                    text+=f' {field}: {outer}[{inner}{signature}] = ...\n'
+                ds,*_=self.index(text)
+                self.assertEqual(set(ds),{'pdg.Owner.'+x for x in ('read','empty','loose','result','broad')})
+                for field in ('read','empty'):self.assertEqual(ds['pdg.Owner.'+field]['annotation_status'],'annotated_by_existing_check')
+                for field in ('loose','result','broad'):self.assertEqual(ds['pdg.Owner.'+field]['annotation_status'],'needs_annotation')
+    def test_callable_unsupported_shape_and_bindings(self):
+        header='from typing import ClassVar, Callable\n'
+        good=' read: ClassVar[Callable[[Owner], bool]] = ...\n'
+        rejected=[
+            'class Owner:\n read: ClassVar[Callable] = ...\n',
+            'class Owner:\n read: Callable[[Owner], bool] = ...\n',
+            'class Owner:\n read: ClassVar[Callable[[1], bool]] = ...\n',
+            'class Owner:\n read: ClassVar[Callable[[Owner], 42]] = ...\n',
+            'class Owner:\n read: ClassVar[Callable[[...], bool]] = ...\n',
+            'class Owner:\n read: ClassVar[Callable[[Owner], ...]] = ...\n',
+            'class Owner:\n read: ClassVar[Callable[[Owner]]] = ...\n',
+            'class Owner:\n read: ClassVar[Callable[Owner, bool]] = ...\n',
+            'class Owner:\n read: ClassVar[Callable[[Owner], bool, str]] = ...\n',
+            'class Owner:\n Callable = other\n'+good,
+            'class Owner:\n ClassVar = other\n'+good,
+            'class Owner:\n'+good+' if condition:\n  read = other\n',
+            'class Owner:\n if condition:\n '+good,
+            'class Owner:\n'+good+good,
+            'Callable = other\nclass Owner:\n'+good,
+            'if condition:\n from typing import Callable\nclass Owner:\n'+good,
+            'from unknown import *\nclass Owner:\n'+good,
+            'class Outer:\n Callable = other\n class Owner:\n '+good,
+            'class Owner:\n'+good+'class Owner: ...\n',
+        ]
+        for body in rejected:
+            with self.subTest(body=body):self.assertEqual(self.index(header+body)[0],{})
+        self.assertEqual(self.index('from pretend import ClassVar, Callable\nclass Owner:\n'+good)[0],{})
+    def test_callable_module_attribute_rebinding(self):
+        for mutation in ('t.Callable = other', 'del t.ClassVar', 'if condition:\n t.Callable = other',
+                                                                            'def mutate():\n t.ClassVar = other'):
+            text='import typing as t\n'+mutation+'\nclass Owner:\n read: t.ClassVar[t.Callable[[Owner], bool]] = ...\n'
+            with self.subTest(mutation=mutation):self.assertNotIn('pdg.Owner.read',self.index(text)[0])
+    def test_callable_repeated_imports_and_star_order(self):
+        body='class Owner:\n read: ClassVar[Callable[[Owner], bool]] = ...\n'
+        prefix='from typing import ClassVar, Callable\n'
+        self.assertIn('pdg.Owner.read',self.index(prefix+prefix+body)[0])
+        self.assertIn('pdg.Owner.read',self.index('from unknown import *\n'+prefix+body)[0])
+        self.assertEqual(self.index(prefix+'from unknown import *\n'+body)[0],{})
+    def test_callable_existing_comparison_route(self):
+        ds,aliases,stars,_=self.index('from typing import ClassVar, Callable\nclass Owner:\n read: ClassVar[Callable[[Owner], bool]] = ...\n')
+        rows,new=compare([{'id':'pdg.Inherited.read','public_exposures':['pdg.Owner.read']}],ds,aliases,stars,expected_count=1)
+        self.assertEqual(rows[0]['target_identity'],'pdg.Owner.read')
+        self.assertEqual(rows[0]['mapping_status'],'alias')
+        self.assertEqual(new,[])
 
 if __name__ == '__main__':
     unittest.main()

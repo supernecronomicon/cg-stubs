@@ -3765,3 +3765,12 @@ This concrete annotation defect became ready when normal public alias initializa
 Completed: one existing return correction; native disconnected default 1/1, actual installed profiles 2/2, one exact assertion and one broad control plus two annotation exclusions per profile; prior expectations 138/138. No connected/rendered-image or full-inventory claim.
 
 Resume: Consume the parent completion-accounting audit at this safe delivery boundary, then select a finite completion task against canonical public inventory, annotation precision, independent native/installed usage and whole fresh generation. Reuse existing deferrals and do not repeat the accounting audit or unchanged graphical probes. Continue autonomously on the single draft stack; no merge or third-party installation.
+
+
+### Typed callable fields in the public comparison
+
+The comparison index now recognizes conservatively imported class-scoped `ClassVar[Callable[parameters, result]]` fields. One already annotated declaration, `_pdg.NodeInterface.topNode`, was omitted before; it is now included without changing package annotations. The historical `pdg.FeedbackBegin.topNode` row resolves through its already recorded `pdg.NodeInterface.topNode` public exposure. Both retained defining-provider records independently reconcile to that same existing owner; no inherited alias was invented.
+
+The current historical map has 9,246 coarsely annotated mapped rows and 498 unresolved mapping identities. The saved 499-disposition assessment remains a historical cohort, not a count of missing annotations. Six old resolver/test references keep their exact original bytes through existing revision-qualified references; downstream evidence digests are reconciled without rerunning or rewriting old observations. See [callable-field index evidence](../tests/integration/callable-field-index-evidence.json).
+
+This earns zero newly typed owners, existing-signature improvements, discoveries and native/installed API-use links. Cumulative newly typed stays 166; historical native 901 / installed 953 and separate new-target installed 7 / native 0 are unchanged. No SDK, native child, package build or installation was needed. All four completion milestones remain open and the full unique public-owner denominator is unknown. Resume autonomous finite completion work against the saved discovery/generation prerequisites; do not reinterpret the remaining dispositions as an annotation backlog or repeat unchanged graphical probes.
