@@ -1,0 +1,31 @@
+"""Checker-only viewport settings widths; never execute against the SDK."""
+from typing import assert_type
+import hou
+
+def check(settings: hou.GeometryViewportSettings) -> None:
+    assert_type(settings.clipPlanes(), tuple[float, float])
+    assert_type(settings.headlightDirection(), tuple[float, float, float])
+    assert_type(settings.shadowSensitivity(), tuple[int, int])
+    assert_type(settings.getUniformFogColor(), tuple[float, float, float])
+    assert_type(settings.getUniformFogDepthRange(), tuple[float, float])
+    assert_type(settings.getVolumeFogColor(), tuple[float, float, float])
+    assert_type(settings.getVolumeFogDepthRange(), tuple[float, float])
+    assert_type(settings.getVolumeFogLightScattering(), tuple[float, float])
+    assert_type(settings.orthoGridOffset(), tuple[float, float, float])
+    assert_type(settings.orthoGridSpacing(), tuple[float, float])
+    assert_type(settings.orthoGridRuler(), tuple[int, int])
+    assert_type(settings.uvGridPixelSpacing(), tuple[int, int])
+    assert_type(settings.uvGridPixelOffset(), tuple[float, float])
+    broad_0: tuple[float, ...] = settings.clipPlanes()
+    broad_1: tuple[float, ...] = settings.headlightDirection()
+    broad_2: tuple[int, ...] = settings.shadowSensitivity()
+    broad_3: tuple[float, ...] = settings.getUniformFogColor()
+    broad_4: tuple[float, ...] = settings.getUniformFogDepthRange()
+    broad_5: tuple[float, ...] = settings.getVolumeFogColor()
+    broad_6: tuple[float, ...] = settings.getVolumeFogDepthRange()
+    broad_7: tuple[float, ...] = settings.getVolumeFogLightScattering()
+    broad_8: tuple[float, ...] = settings.orthoGridOffset()
+    broad_9: tuple[float, ...] = settings.orthoGridSpacing()
+    broad_10: tuple[int, ...] = settings.orthoGridRuler()
+    broad_11: tuple[int, ...] = settings.uvGridPixelSpacing()
+    broad_12: tuple[float, ...] = settings.uvGridPixelOffset()

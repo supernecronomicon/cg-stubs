@@ -3655,3 +3655,25 @@ The single runtime transform child used two cores, passed the 8 GiB available-me
 Historical links remain 900 native / 933 installed; cumulative newly typed stays 166, unresolved historical identities 499, and new-target installed/native 6/0. Full public unique denominator remains unknown. Discovery, precision, independent finite usage and fresh whole hou+pdg generation all remain open. UI and Tractor runtime prerequisites remain held.
 
 Resume: Continue the next reviewed source precision or ready public-discovery/generation gap above this single draft stack. The supported thirteen viewport-setting return refinements remain a candidate; keep all four full-goal milestones open and preserve held UI/Tractor prerequisites. No merge or new third-party dependency.
+
+### Preserve viewport lighting, fog and grid components
+
+Thirteen existing GeometryViewportSettings getters now preserve component counts: four float triples, six float pairs and three integer pairs. Parameters, defaults, documentation, setters and unrelated declarations are unchanged. Thirteen existing-signature improvements; zero newly typed unique owners or public discoveries.
+
+Pinned SDK wrappers and HOM header retain the existing element types. All thirteen complete main and thirteen cold implementation bodies were reviewed, including orthographic and UV subtype fallbacks. Successful result widths agree with the new annotations. UV pixel spacing prose says float, but its executable wrapper, header and existing annotation use integers. This is source implementation evidence, not an observed native getter result or numerical correctness claim.
+
+No Hython, SDK fixture execution, UI bootstrap, viewport factory or getter was run. Native graphical usage remains 0/held because a supported graphical viewport lifecycle has not been admitted. No injected module, fabricated receiver or private factory was substituted; no unchanged graphical probe or new native link.
+
+The actual installed pre-edit baseline rejected thirteen exact-tuple assertions while accepting thirteen broad tuple assignment controls. Both installed candidate profiles accept all twenty-six positive statements and reject twenty-six wrong-dimension or wrong-element assignments. These exclusions describe annotation policy, not observed native refusal. Checker fixtures receive already typed settings arguments and are never executed against the SDK.
+
+The first off-tree renderer passed with exactly thirteen compiled return-annotation changes, thirteen canonical overlay additions and byte-stable focused merge output. All unrelated syntax remains unchanged. One combined wheel changed only the Houdini declarations and archive manifest. Validation-plan preparation initially stopped on a singular header-field mismatch before installation or candidate checker execution; the corrected preparer verifies the exact HOM header against the retained lead hash.
+
+All 132 prior registered additional expectations survive, including six intentionally obsolete broad state equalities; 134 additional and 136 total caller keys. Twenty-six actual providers include hrecipes.rtypes; all 2165 source/wheel/consumer package files and 2168 RECORD entries match. One own wheel was installed offline without dependencies in the isolated uv consumer under standing authorization; source shadow checks receive no installed credit.
+
+Thirteen existing historical rows gain their first actual installed links: 900 native and 946 installed historical links. Six separate new-target installed owners and zero native remain unchanged. Cumulative newly typed stays 166; 499 unresolved historical identities are not 499 annotation defects. Full public unique denominator and canonical discovery, per-owner precision, independent native/installed usage and fresh whole hou+pdg generation remain four open milestones.
+
+This concrete annotation correction followed the delivered current-transform PDG packaging check and outranked another usage-only slice. It does not mean all generation or discovery work is exhausted or UI-blocked. The known already-typed PDG Callable index representation limit remains deferred after review of 49 affected provenance paths. Public hou.qt discovery, graphical native usage and Tractor prerequisites remain held; no ready discovery prerequisite was replaced by another finite inventory.
+
+Completed: thirteen existing return corrections; actual installed profiles 2/2, thirteen exact assertions and thirteen broad controls plus twenty-six annotation exclusions per profile, prior expectations 132/132. Native graphical getter observations 0/held.
+
+Resume: Continue the next reviewed source/typing or justified finite usage gap against ready public-discovery and generation prerequisites. Full public denominator and fresh whole generation remain open. Native viewport and texture getters, color editor, public hou.qt and Tractor prerequisites remain held; no unchanged graphical probe. Continue autonomously on the single draft stack; no merge or new third-party dependency.
