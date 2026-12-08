@@ -4282,3 +4282,26 @@ Historical native/installed links become 1,170/1,222; separate new-target instal
 Completed: native owners 6/6, returns 12/12 and owned geometries 13/13 and donor snapshots 13/13; actual installed focused run 1/1, return assertions 12/12, static exclusions 12/12 and file matches 2165/2165. Newly typed/signature/discovery delta 0; native/installed links +6/+6.
 
 Resume: Select and execute the next demonstrated direct public hou/pdg discovery, precision or finite usage gap, under standing autonomy. Reuse unchanged generation/native/installed evidence; full public unique-owner denominator remains unknown and all four milestones remain open. Preserve held graphical and Tractor prerequisites, sole writer, resource caps and linear draft delivery; no merge or third-party dependency.
+
+
+### Preserve tuple results from geometry point normals
+
+Geometry.pointNormals now preserves the documented tuple[Vector3, ...] return in its existing overlay and shipped declaration. Arguments, positional-only marker, bodies and unrelated declarations are unchanged. One existing-signature improvement; zero newly typed owners and zero discoveries. Cumulative newly typed unique owners remains 166.
+
+The current installed baseline produced two exact assert-type failures plus the expected wrong-input exclusion. Its original harness report remains failed because the file diagnostics arrived in a different order; an independently reviewed exact-multiset disposition resolves only that order-sensitive gate without a checker retry.
+
+Two actual licensed children are retained. The first returned tuple6/Vector3 but stopped because the fixture wrongly predicted positive normal signs. This is an oracle failure, not an SDK defect. Its original child/plan/launcher bytes and raw signed observations remain pinned. The separately reviewed changed-oracle run passes five calls: list, tuple, PointGroup and empty list/group. Exact outer tuple, Vector3/float components, lengths and independent absolute-component unit-axis multisets pass; orientation, winding and input ordering are unproved.
+
+Six state snapshots preserve the passing fixture positions, topology and groups. Both attempts clean their owned geometry; scene, contexts, alarms, provider/source/default bindings, resource caps and licensing endpoint restore. No node, cook, file API, UI or audited nested process. Helpers earn no duplicate owner credit.
+
+The changed hou overlay is checked through five existing cleanup suffix phases starting from the retained verified fresh-prefix output. All declaration groups and all non-import nodes match the shipped candidate, including the eight prior corrections and this ninth corrected contract; the previously classified import multiplicities remain unchanged. No unchanged frontend, PDG replay, unrelated bundled module or whole-public generation claim.
+
+One reviewed own wheel changes only hou-stubs/__init__.pyi and RECORD relative to the preceding wheel, with 2,165 source files and all 2,168 RECORD entries checked. It is installed offline/no-dependencies through explicit uv --python into the existing isolated candidate consumer under standing own-package authority. No third-party dependency is installed.
+
+Both actual installed profiles pass 154 caller files each, including 142 preserved prior additional files, the four recent metadata/geometry usage cohorts, two new point-normal callers and two core files. Each profile checks two tuple assertions, one new static exclusion, actual providers including hrecipes.rtypes, source/wheel/consumer bytes and exports. Static exclusions are not native refusals; source shadow checks earn no installed credit.
+
+Historical native/installed links become 1,171/1,223; separate new-target installed/native stays 7/0. Coarse annotation cohorts remain 9,246 mapped / 593 selected; 498 live mappings and 499 frozen dispositions remain separate measures. Full public unique-owner denominator is unknown, all four milestones remain open, and held graphical/Tractor prerequisites are unchanged.
+
+Completed: one existing signature corrected; native five/five calls in the changed-oracle attempt (one passing / two total attempts); generation five/five suffix phases and nine/nine selected contracts; installed two/two profiles, 154/154 callers per profile, two/two new tuple assertions and one/one new exclusion each, 2165/2165 files and 2168/2168 RECORD entries. Newly typed/discovery delta zero; signature improvement one; native/installed links +1/+1.
+
+Resume: Select the next demonstrated direct public hou/pdg discovery, precision or finite usage gap under standing autonomy. Keep full unique-owner inventory, per-owner precision, finite native/installed usage and necessary generation milestones open; full public denominator remains unknown. Reuse unchanged evidence and held graphical/Tractor prerequisites. Sole writer, one two-core Hython child and 8 GiB gate, managed own-wheel validation, linear draft delivery and no merge; no new third-party dependencies.
