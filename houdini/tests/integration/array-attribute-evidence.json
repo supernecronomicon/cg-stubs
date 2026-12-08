@@ -1,0 +1,6489 @@
+{
+  "schema": 1,
+  "version": "22.0.508",
+  "task": "Check bulk reads of geometry array attributes",
+  "passed": true,
+  "source_revision": "0fbf6b1ad12d252efb2f705a15dbf4dfcb61c07a",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/544",
+  "functions": [
+    "hou.Geometry.pointFloatListAttribValues",
+    "hou.Geometry.pointIntListAttribValues",
+    "hou.Geometry.pointStringListAttribValues",
+    "hou.Geometry.primFloatListAttribValues",
+    "hou.Geometry.primIntListAttribValues",
+    "hou.Geometry.primStringListAttribValues",
+    "hou.Geometry.vertexFloatListAttribValues",
+    "hou.Geometry.vertexIntListAttribValues",
+    "hou.Geometry.vertexStringListAttribValues"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "9e1ae84ca5b1b75060c38c9685eeae6729294fe8e15bf83cf3c78df79eb987ad",
+    "plan_sha256": "bc0f0ebd881788b6af365f8cd3d95dc70c99cdd03318f41ec4e96e6947827c6d",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry_swiginit": {
+        "builtin_target": true
+      },
+      "pointFloatListAttribValues": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "pointIntListAttribValues": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "pointStringListAttribValues": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "primFloatListAttribValues": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "primIntListAttribValues": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "primStringListAttribValues": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "vertexFloatListAttribValues": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "vertexIntListAttribValues": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "vertexStringListAttribValues": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "methods": [
+      {
+        "historical_identity": "hou.Geometry.pointFloatListAttribValues",
+        "gate_passed": true,
+        "attribute": "array_point_float",
+        "literal_expected": [
+          [],
+          [
+            11.5
+          ],
+          [
+            12.5,
+            13.5
+          ],
+          []
+        ],
+        "stage": "passed",
+        "target_return": {
+          "type": "tuple",
+          "length": 4,
+          "items": [
+            {
+              "type": "tuple",
+              "length": 0,
+              "items": []
+            },
+            {
+              "type": "tuple",
+              "length": 1,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 11.5
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 2,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 12.5
+                },
+                {
+                  "type": "float",
+                  "value": 13.5
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 0,
+              "items": []
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.pointIntListAttribValues",
+        "gate_passed": true,
+        "attribute": "array_point_int",
+        "literal_expected": [
+          [],
+          [
+            110
+          ],
+          [
+            120,
+            121
+          ],
+          []
+        ],
+        "stage": "passed",
+        "target_return": {
+          "type": "tuple",
+          "length": 4,
+          "items": [
+            {
+              "type": "tuple",
+              "length": 0,
+              "items": []
+            },
+            {
+              "type": "tuple",
+              "length": 1,
+              "items": [
+                {
+                  "type": "int",
+                  "value": 110
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 2,
+              "items": [
+                {
+                  "type": "int",
+                  "value": 120
+                },
+                {
+                  "type": "int",
+                  "value": 121
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 0,
+              "items": []
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.pointStringListAttribValues",
+        "gate_passed": true,
+        "attribute": "array_point_string",
+        "literal_expected": [
+          [],
+          [
+            "point_1_0"
+          ],
+          [
+            "point_2_0",
+            "point_2_1"
+          ],
+          []
+        ],
+        "stage": "passed",
+        "target_return": {
+          "type": "tuple",
+          "length": 4,
+          "items": [
+            {
+              "type": "tuple",
+              "length": 0,
+              "items": []
+            },
+            {
+              "type": "tuple",
+              "length": 1,
+              "items": [
+                {
+                  "type": "str",
+                  "value": "point_1_0",
+                  "length": 9
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 2,
+              "items": [
+                {
+                  "type": "str",
+                  "value": "point_2_0",
+                  "length": 9
+                },
+                {
+                  "type": "str",
+                  "value": "point_2_1",
+                  "length": 9
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 0,
+              "items": []
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.primFloatListAttribValues",
+        "gate_passed": true,
+        "attribute": "array_prim_float",
+        "literal_expected": [
+          [],
+          [
+            21.5
+          ]
+        ],
+        "stage": "passed",
+        "target_return": {
+          "type": "tuple",
+          "length": 2,
+          "items": [
+            {
+              "type": "tuple",
+              "length": 0,
+              "items": []
+            },
+            {
+              "type": "tuple",
+              "length": 1,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 21.5
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.primIntListAttribValues",
+        "gate_passed": true,
+        "attribute": "array_prim_int",
+        "literal_expected": [
+          [],
+          [
+            210
+          ]
+        ],
+        "stage": "passed",
+        "target_return": {
+          "type": "tuple",
+          "length": 2,
+          "items": [
+            {
+              "type": "tuple",
+              "length": 0,
+              "items": []
+            },
+            {
+              "type": "tuple",
+              "length": 1,
+              "items": [
+                {
+                  "type": "int",
+                  "value": 210
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.primStringListAttribValues",
+        "gate_passed": true,
+        "attribute": "array_prim_string",
+        "literal_expected": [
+          [],
+          [
+            "prim_1_0"
+          ]
+        ],
+        "stage": "passed",
+        "target_return": {
+          "type": "tuple",
+          "length": 2,
+          "items": [
+            {
+              "type": "tuple",
+              "length": 0,
+              "items": []
+            },
+            {
+              "type": "tuple",
+              "length": 1,
+              "items": [
+                {
+                  "type": "str",
+                  "value": "prim_1_0",
+                  "length": 8
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.vertexFloatListAttribValues",
+        "gate_passed": true,
+        "attribute": "array_vertex_float",
+        "literal_expected": [
+          [],
+          [
+            31.5
+          ],
+          [
+            32.5,
+            33.5
+          ],
+          [],
+          [
+            34.5
+          ],
+          [
+            35.5,
+            36.5
+          ]
+        ],
+        "stage": "passed",
+        "target_return": {
+          "type": "tuple",
+          "length": 6,
+          "items": [
+            {
+              "type": "tuple",
+              "length": 0,
+              "items": []
+            },
+            {
+              "type": "tuple",
+              "length": 1,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 31.5
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 2,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 32.5
+                },
+                {
+                  "type": "float",
+                  "value": 33.5
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 0,
+              "items": []
+            },
+            {
+              "type": "tuple",
+              "length": 1,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 34.5
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 2,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 35.5
+                },
+                {
+                  "type": "float",
+                  "value": 36.5
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.vertexIntListAttribValues",
+        "gate_passed": true,
+        "attribute": "array_vertex_int",
+        "literal_expected": [
+          [],
+          [
+            310
+          ],
+          [
+            320,
+            321
+          ],
+          [],
+          [
+            340
+          ],
+          [
+            350,
+            351
+          ]
+        ],
+        "stage": "passed",
+        "target_return": {
+          "type": "tuple",
+          "length": 6,
+          "items": [
+            {
+              "type": "tuple",
+              "length": 0,
+              "items": []
+            },
+            {
+              "type": "tuple",
+              "length": 1,
+              "items": [
+                {
+                  "type": "int",
+                  "value": 310
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 2,
+              "items": [
+                {
+                  "type": "int",
+                  "value": 320
+                },
+                {
+                  "type": "int",
+                  "value": 321
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 0,
+              "items": []
+            },
+            {
+              "type": "tuple",
+              "length": 1,
+              "items": [
+                {
+                  "type": "int",
+                  "value": 340
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 2,
+              "items": [
+                {
+                  "type": "int",
+                  "value": 350
+                },
+                {
+                  "type": "int",
+                  "value": 351
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.vertexStringListAttribValues",
+        "gate_passed": true,
+        "attribute": "array_vertex_string",
+        "literal_expected": [
+          [],
+          [
+            "vertex_1_0"
+          ],
+          [
+            "vertex_2_0",
+            "vertex_2_1"
+          ],
+          [],
+          [
+            "vertex_4_0"
+          ],
+          [
+            "vertex_5_0",
+            "vertex_5_1"
+          ]
+        ],
+        "stage": "passed",
+        "target_return": {
+          "type": "tuple",
+          "length": 6,
+          "items": [
+            {
+              "type": "tuple",
+              "length": 0,
+              "items": []
+            },
+            {
+              "type": "tuple",
+              "length": 1,
+              "items": [
+                {
+                  "type": "str",
+                  "value": "vertex_1_0",
+                  "length": 10
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 2,
+              "items": [
+                {
+                  "type": "str",
+                  "value": "vertex_2_0",
+                  "length": 10
+                },
+                {
+                  "type": "str",
+                  "value": "vertex_2_1",
+                  "length": 10
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 0,
+              "items": []
+            },
+            {
+              "type": "tuple",
+              "length": 1,
+              "items": [
+                {
+                  "type": "str",
+                  "value": "vertex_4_0",
+                  "length": 10
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 2,
+              "items": [
+                {
+                  "type": "str",
+                  "value": "vertex_5_0",
+                  "length": 10
+                },
+                {
+                  "type": "str",
+                  "value": "vertex_5_1",
+                  "length": 10
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "cleanup": {
+      "geometries": [
+        {
+          "index": 0,
+          "stage": "passed",
+          "observed_counts": {
+            "points": {
+              "type": "int",
+              "value": 0
+            },
+            "primitives": {
+              "type": "int",
+              "value": 0
+            },
+            "vertices": {
+              "type": "int",
+              "value": 0
+            }
+          }
+        }
+      ],
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "owned_geometries": 1,
+      "owned_geometry_clear_errors": [],
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "target_calls_expected": 9,
+    "target_owners_expected": 9,
+    "runtime_version": "22.0.508",
+    "setup": {
+      "stage": "vertex_collection",
+      "attributes": [
+        {
+          "owner": "Point",
+          "kind": "Float",
+          "name": "array_point_float",
+          "stage": "data_type_matches",
+          "add_array_attribute": {
+            "type": "Attrib"
+          },
+          "size": {
+            "type": "int",
+            "value": 1
+          },
+          "is_array": {
+            "type": "bool",
+            "value": true
+          },
+          "owner_matches": {
+            "type": "bool",
+            "value": true
+          },
+          "data_type_matches": {
+            "type": "bool",
+            "value": true
+          }
+        },
+        {
+          "owner": "Point",
+          "kind": "Int",
+          "name": "array_point_int",
+          "stage": "data_type_matches",
+          "add_array_attribute": {
+            "type": "Attrib"
+          },
+          "size": {
+            "type": "int",
+            "value": 1
+          },
+          "is_array": {
+            "type": "bool",
+            "value": true
+          },
+          "owner_matches": {
+            "type": "bool",
+            "value": true
+          },
+          "data_type_matches": {
+            "type": "bool",
+            "value": true
+          }
+        },
+        {
+          "owner": "Point",
+          "kind": "String",
+          "name": "array_point_string",
+          "stage": "data_type_matches",
+          "add_array_attribute": {
+            "type": "Attrib"
+          },
+          "size": {
+            "type": "int",
+            "value": 1
+          },
+          "is_array": {
+            "type": "bool",
+            "value": true
+          },
+          "owner_matches": {
+            "type": "bool",
+            "value": true
+          },
+          "data_type_matches": {
+            "type": "bool",
+            "value": true
+          }
+        },
+        {
+          "owner": "Prim",
+          "kind": "Float",
+          "name": "array_prim_float",
+          "stage": "data_type_matches",
+          "add_array_attribute": {
+            "type": "Attrib"
+          },
+          "size": {
+            "type": "int",
+            "value": 1
+          },
+          "is_array": {
+            "type": "bool",
+            "value": true
+          },
+          "owner_matches": {
+            "type": "bool",
+            "value": true
+          },
+          "data_type_matches": {
+            "type": "bool",
+            "value": true
+          }
+        },
+        {
+          "owner": "Prim",
+          "kind": "Int",
+          "name": "array_prim_int",
+          "stage": "data_type_matches",
+          "add_array_attribute": {
+            "type": "Attrib"
+          },
+          "size": {
+            "type": "int",
+            "value": 1
+          },
+          "is_array": {
+            "type": "bool",
+            "value": true
+          },
+          "owner_matches": {
+            "type": "bool",
+            "value": true
+          },
+          "data_type_matches": {
+            "type": "bool",
+            "value": true
+          }
+        },
+        {
+          "owner": "Prim",
+          "kind": "String",
+          "name": "array_prim_string",
+          "stage": "data_type_matches",
+          "add_array_attribute": {
+            "type": "Attrib"
+          },
+          "size": {
+            "type": "int",
+            "value": 1
+          },
+          "is_array": {
+            "type": "bool",
+            "value": true
+          },
+          "owner_matches": {
+            "type": "bool",
+            "value": true
+          },
+          "data_type_matches": {
+            "type": "bool",
+            "value": true
+          }
+        },
+        {
+          "owner": "Vertex",
+          "kind": "Float",
+          "name": "array_vertex_float",
+          "stage": "data_type_matches",
+          "add_array_attribute": {
+            "type": "Attrib"
+          },
+          "size": {
+            "type": "int",
+            "value": 1
+          },
+          "is_array": {
+            "type": "bool",
+            "value": true
+          },
+          "owner_matches": {
+            "type": "bool",
+            "value": true
+          },
+          "data_type_matches": {
+            "type": "bool",
+            "value": true
+          }
+        },
+        {
+          "owner": "Vertex",
+          "kind": "Int",
+          "name": "array_vertex_int",
+          "stage": "data_type_matches",
+          "add_array_attribute": {
+            "type": "Attrib"
+          },
+          "size": {
+            "type": "int",
+            "value": 1
+          },
+          "is_array": {
+            "type": "bool",
+            "value": true
+          },
+          "owner_matches": {
+            "type": "bool",
+            "value": true
+          },
+          "data_type_matches": {
+            "type": "bool",
+            "value": true
+          }
+        },
+        {
+          "owner": "Vertex",
+          "kind": "String",
+          "name": "array_vertex_string",
+          "stage": "data_type_matches",
+          "add_array_attribute": {
+            "type": "Attrib"
+          },
+          "size": {
+            "type": "int",
+            "value": 1
+          },
+          "is_array": {
+            "type": "bool",
+            "value": true
+          },
+          "owner_matches": {
+            "type": "bool",
+            "value": true
+          },
+          "data_type_matches": {
+            "type": "bool",
+            "value": true
+          }
+        }
+      ],
+      "mutable": {
+        "type": "bool",
+        "value": false
+      },
+      "create_points": {
+        "type": "tuple",
+        "length": 4,
+        "items": [
+          {
+            "type": "Point"
+          },
+          {
+            "type": "Point"
+          },
+          {
+            "type": "Point"
+          },
+          {
+            "type": "Point"
+          }
+        ]
+      },
+      "polygons": [
+        {
+          "indices": [
+            0,
+            1,
+            2
+          ],
+          "stage": "create_polygon",
+          "create_polygon": {
+            "type": "Polygon"
+          },
+          "vertices": [
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex"
+              }
+            },
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex"
+              }
+            },
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex"
+              }
+            }
+          ]
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3
+          ],
+          "stage": "create_polygon",
+          "create_polygon": {
+            "type": "Polygon"
+          },
+          "vertices": [
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex"
+              }
+            },
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex"
+              }
+            },
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex"
+              }
+            }
+          ]
+        }
+      ],
+      "primitive_collection": {
+        "type": "tuple",
+        "length": 2,
+        "items": [
+          {
+            "type": "Polygon"
+          },
+          {
+            "type": "Polygon"
+          }
+        ]
+      },
+      "vertex_collection": {
+        "type": "tuple",
+        "length": 6,
+        "items": [
+          {
+            "type": "Vertex"
+          },
+          {
+            "type": "Vertex"
+          },
+          {
+            "type": "Vertex"
+          },
+          {
+            "type": "Vertex"
+          },
+          {
+            "type": "Vertex"
+          },
+          {
+            "type": "Vertex"
+          }
+        ]
+      },
+      "array_value_writes": [
+        {
+          "attribute": "array_point_float",
+          "literal_values": [
+            [],
+            [
+              11.5
+            ],
+            [
+              12.5,
+              13.5
+            ],
+            []
+          ],
+          "element_writes": [
+            {
+              "index": 0,
+              "literal": [],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "index": 1,
+              "literal": [
+                11.5
+              ],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "index": 2,
+              "literal": [
+                12.5,
+                13.5
+              ],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "index": 3,
+              "literal": [],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            }
+          ]
+        },
+        {
+          "attribute": "array_point_int",
+          "literal_values": [
+            [],
+            [
+              110
+            ],
+            [
+              120,
+              121
+            ],
+            []
+          ],
+          "element_writes": [
+            {
+              "index": 0,
+              "literal": [],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "index": 1,
+              "literal": [
+                110
+              ],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "index": 2,
+              "literal": [
+                120,
+                121
+              ],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "index": 3,
+              "literal": [],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            }
+          ]
+        },
+        {
+          "attribute": "array_point_string",
+          "literal_values": [
+            [],
+            [
+              "point_1_0"
+            ],
+            [
+              "point_2_0",
+              "point_2_1"
+            ],
+            []
+          ],
+          "element_writes": [
+            {
+              "index": 0,
+              "literal": [],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "index": 1,
+              "literal": [
+                "point_1_0"
+              ],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "index": 2,
+              "literal": [
+                "point_2_0",
+                "point_2_1"
+              ],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "index": 3,
+              "literal": [],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            }
+          ]
+        },
+        {
+          "attribute": "array_prim_float",
+          "literal_values": [
+            [],
+            [
+              21.5
+            ]
+          ],
+          "element_writes": [
+            {
+              "index": 0,
+              "literal": [],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "index": 1,
+              "literal": [
+                21.5
+              ],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            }
+          ]
+        },
+        {
+          "attribute": "array_prim_int",
+          "literal_values": [
+            [],
+            [
+              210
+            ]
+          ],
+          "element_writes": [
+            {
+              "index": 0,
+              "literal": [],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "index": 1,
+              "literal": [
+                210
+              ],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            }
+          ]
+        },
+        {
+          "attribute": "array_prim_string",
+          "literal_values": [
+            [],
+            [
+              "prim_1_0"
+            ]
+          ],
+          "element_writes": [
+            {
+              "index": 0,
+              "literal": [],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "index": 1,
+              "literal": [
+                "prim_1_0"
+              ],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            }
+          ]
+        },
+        {
+          "attribute": "array_vertex_float",
+          "literal_values": [
+            [],
+            [
+              31.5
+            ],
+            [
+              32.5,
+              33.5
+            ],
+            [],
+            [
+              34.5
+            ],
+            [
+              35.5,
+              36.5
+            ]
+          ],
+          "element_writes": [
+            {
+              "index": 0,
+              "literal": [],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "index": 1,
+              "literal": [
+                31.5
+              ],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "index": 2,
+              "literal": [
+                32.5,
+                33.5
+              ],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "index": 3,
+              "literal": [],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "index": 4,
+              "literal": [
+                34.5
+              ],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "index": 5,
+              "literal": [
+                35.5,
+                36.5
+              ],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            }
+          ]
+        },
+        {
+          "attribute": "array_vertex_int",
+          "literal_values": [
+            [],
+            [
+              310
+            ],
+            [
+              320,
+              321
+            ],
+            [],
+            [
+              340
+            ],
+            [
+              350,
+              351
+            ]
+          ],
+          "element_writes": [
+            {
+              "index": 0,
+              "literal": [],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "index": 1,
+              "literal": [
+                310
+              ],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "index": 2,
+              "literal": [
+                320,
+                321
+              ],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "index": 3,
+              "literal": [],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "index": 4,
+              "literal": [
+                340
+              ],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "index": 5,
+              "literal": [
+                350,
+                351
+              ],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            }
+          ]
+        },
+        {
+          "attribute": "array_vertex_string",
+          "literal_values": [
+            [],
+            [
+              "vertex_1_0"
+            ],
+            [
+              "vertex_2_0",
+              "vertex_2_1"
+            ],
+            [],
+            [
+              "vertex_4_0"
+            ],
+            [
+              "vertex_5_0",
+              "vertex_5_1"
+            ]
+          ],
+          "element_writes": [
+            {
+              "index": 0,
+              "literal": [],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "index": 1,
+              "literal": [
+                "vertex_1_0"
+              ],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "index": 2,
+              "literal": [
+                "vertex_2_0",
+                "vertex_2_1"
+              ],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "index": 3,
+              "literal": [],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "index": 4,
+              "literal": [
+                "vertex_4_0"
+              ],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "index": 5,
+              "literal": [
+                "vertex_5_0",
+                "vertex_5_1"
+              ],
+              "stage": "set_attrib_value",
+              "set_attrib_value": {
+                "type": "NoneType",
+                "value": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "independent_states": [
+      {
+        "label": "all_default_empty_arrays",
+        "attributes": [
+          {
+            "name": "array_point_float",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_point_int",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_point_string",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_float",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_int",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_string",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_float",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_int",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_string",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "after_setting_array_point_float",
+        "attributes": [
+          {
+            "name": "array_point_float",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 11.5
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 12.5
+                    },
+                    {
+                      "type": "float",
+                      "value": 13.5
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_point_int",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_point_string",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_float",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_int",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_string",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_float",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_int",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_string",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "after_setting_array_point_int",
+        "attributes": [
+          {
+            "name": "array_point_float",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 11.5
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 12.5
+                    },
+                    {
+                      "type": "float",
+                      "value": 13.5
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_point_int",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 110
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 120
+                    },
+                    {
+                      "type": "int",
+                      "value": 121
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_point_string",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_float",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_int",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_string",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_float",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_int",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_string",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "after_setting_array_point_string",
+        "attributes": [
+          {
+            "name": "array_point_float",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 11.5
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 12.5
+                    },
+                    {
+                      "type": "float",
+                      "value": 13.5
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_point_int",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 110
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 120
+                    },
+                    {
+                      "type": "int",
+                      "value": 121
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_point_string",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "str",
+                      "value": "point_1_0",
+                      "length": 9
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "str",
+                      "value": "point_2_0",
+                      "length": 9
+                    },
+                    {
+                      "type": "str",
+                      "value": "point_2_1",
+                      "length": 9
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_float",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_int",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_string",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_float",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_int",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_string",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "after_setting_array_prim_float",
+        "attributes": [
+          {
+            "name": "array_point_float",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 11.5
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 12.5
+                    },
+                    {
+                      "type": "float",
+                      "value": 13.5
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_point_int",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 110
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 120
+                    },
+                    {
+                      "type": "int",
+                      "value": 121
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_point_string",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "str",
+                      "value": "point_1_0",
+                      "length": 9
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "str",
+                      "value": "point_2_0",
+                      "length": 9
+                    },
+                    {
+                      "type": "str",
+                      "value": "point_2_1",
+                      "length": 9
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_float",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 21.5
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_int",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_string",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_float",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_int",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_string",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "after_setting_array_prim_int",
+        "attributes": [
+          {
+            "name": "array_point_float",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 11.5
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 12.5
+                    },
+                    {
+                      "type": "float",
+                      "value": 13.5
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_point_int",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 110
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 120
+                    },
+                    {
+                      "type": "int",
+                      "value": 121
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_point_string",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "str",
+                      "value": "point_1_0",
+                      "length": 9
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "str",
+                      "value": "point_2_0",
+                      "length": 9
+                    },
+                    {
+                      "type": "str",
+                      "value": "point_2_1",
+                      "length": 9
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_float",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 21.5
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_int",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 210
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_string",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_float",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_int",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_string",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "after_setting_array_prim_string",
+        "attributes": [
+          {
+            "name": "array_point_float",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 11.5
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 12.5
+                    },
+                    {
+                      "type": "float",
+                      "value": 13.5
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_point_int",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 110
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 120
+                    },
+                    {
+                      "type": "int",
+                      "value": 121
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_point_string",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "str",
+                      "value": "point_1_0",
+                      "length": 9
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "str",
+                      "value": "point_2_0",
+                      "length": 9
+                    },
+                    {
+                      "type": "str",
+                      "value": "point_2_1",
+                      "length": 9
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_float",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 21.5
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_int",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 210
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_string",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "str",
+                      "value": "prim_1_0",
+                      "length": 8
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_float",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_int",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_string",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "after_setting_array_vertex_float",
+        "attributes": [
+          {
+            "name": "array_point_float",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 11.5
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 12.5
+                    },
+                    {
+                      "type": "float",
+                      "value": 13.5
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_point_int",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 110
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 120
+                    },
+                    {
+                      "type": "int",
+                      "value": 121
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_point_string",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "str",
+                      "value": "point_1_0",
+                      "length": 9
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "str",
+                      "value": "point_2_0",
+                      "length": 9
+                    },
+                    {
+                      "type": "str",
+                      "value": "point_2_1",
+                      "length": 9
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_float",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 21.5
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_int",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 210
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_string",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "str",
+                      "value": "prim_1_0",
+                      "length": 8
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_float",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 31.5
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 32.5
+                    },
+                    {
+                      "type": "float",
+                      "value": 33.5
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 34.5
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 35.5
+                    },
+                    {
+                      "type": "float",
+                      "value": 36.5
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_int",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_string",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "after_setting_array_vertex_int",
+        "attributes": [
+          {
+            "name": "array_point_float",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 11.5
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 12.5
+                    },
+                    {
+                      "type": "float",
+                      "value": 13.5
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_point_int",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 110
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 120
+                    },
+                    {
+                      "type": "int",
+                      "value": 121
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_point_string",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "str",
+                      "value": "point_1_0",
+                      "length": 9
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "str",
+                      "value": "point_2_0",
+                      "length": 9
+                    },
+                    {
+                      "type": "str",
+                      "value": "point_2_1",
+                      "length": 9
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_float",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 21.5
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_int",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 210
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_string",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "str",
+                      "value": "prim_1_0",
+                      "length": 8
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_float",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 31.5
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 32.5
+                    },
+                    {
+                      "type": "float",
+                      "value": 33.5
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 34.5
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 35.5
+                    },
+                    {
+                      "type": "float",
+                      "value": 36.5
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_int",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 310
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 320
+                    },
+                    {
+                      "type": "int",
+                      "value": 321
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 340
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 350
+                    },
+                    {
+                      "type": "int",
+                      "value": 351
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_string",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "after_setting_array_vertex_string",
+        "attributes": [
+          {
+            "name": "array_point_float",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 11.5
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 12.5
+                    },
+                    {
+                      "type": "float",
+                      "value": 13.5
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_point_int",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 110
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 120
+                    },
+                    {
+                      "type": "int",
+                      "value": 121
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_point_string",
+            "owner": "Point",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "str",
+                      "value": "point_1_0",
+                      "length": 9
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "str",
+                      "value": "point_2_0",
+                      "length": 9
+                    },
+                    {
+                      "type": "str",
+                      "value": "point_2_1",
+                      "length": 9
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_float",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 21.5
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_int",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 210
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_prim_string",
+            "owner": "Prim",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "str",
+                      "value": "prim_1_0",
+                      "length": 8
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_float",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 31.5
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 32.5
+                    },
+                    {
+                      "type": "float",
+                      "value": 33.5
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 34.5
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 35.5
+                    },
+                    {
+                      "type": "float",
+                      "value": 36.5
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_int",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 310
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 320
+                    },
+                    {
+                      "type": "int",
+                      "value": 321
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 340
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 350
+                    },
+                    {
+                      "type": "int",
+                      "value": 351
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "name": "array_vertex_string",
+            "owner": "Vertex",
+            "values": [
+              {
+                "element_index": 0,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 1,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "str",
+                      "value": "vertex_1_0",
+                      "length": 10
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 2,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "str",
+                      "value": "vertex_2_0",
+                      "length": 10
+                    },
+                    {
+                      "type": "str",
+                      "value": "vertex_2_1",
+                      "length": 10
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 3,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 0,
+                  "items": []
+                }
+              },
+              {
+                "element_index": 4,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 1,
+                  "items": [
+                    {
+                      "type": "str",
+                      "value": "vertex_4_0",
+                      "length": 10
+                    }
+                  ]
+                }
+              },
+              {
+                "element_index": 5,
+                "stage": "attrib_value",
+                "attrib_value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "str",
+                      "value": "vertex_5_0",
+                      "length": 10
+                    },
+                    {
+                      "type": "str",
+                      "value": "vertex_5_1",
+                      "length": 10
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "input_preservation": {
+      "repository/docs/adr/0001-houdini-integration.md": true,
+      "houdini/annotations/hou.pyi": true,
+      "houdini/stubs/hou-stubs/__init__.pyi": true,
+      "houdini/tests/integration/hou_retained_cleanup_native.py": true,
+      "HFS/toolkit/include/HOM/HOM_Geometry.h": true,
+      "HFS/houdini/python3.13libs/hou.py": true,
+      "HFS/houdini/python3.13libs/_hou.so": true,
+      "HFS/houdini/python3.13libs/_pdg.so": true,
+      "external-evidence/array_attribute_native.py": true,
+      "external-evidence/array_attribute_positive.py": true,
+      "external-evidence/array_attribute_negative.py": true,
+      "external-evidence/array-attribute-priority-review-20261208.json": true
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "native_process": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 17.95799927797634,
+    "plan_sha256": "bc0f0ebd881788b6af365f8cd3d95dc70c99cdd03318f41ec4e96e6947827c6d",
+    "source_revision": "0fbf6b1ad12d252efb2f705a15dbf4dfcb61c07a",
+    "root": "external-evidence/array-attribute-ffb396a88bed46a49bb1ab64e2341c20",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "926593415bc82ad621202cc2299a4eed6e8f93efdc135b7cc30a24e193440287",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "d0cf420f62792922162c36d74e969443a60bafc1514882c835242e423b703bb9",
+    "source_input_custody_unchanged": true
+  },
+  "native_attempts": 1,
+  "native_attempts_passed": 1,
+  "native_attempts_failed": 0,
+  "installed_static": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/array-attribute-installed-20261208/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/array_attribute_positive.py",
+      "external-evidence/array_attribute_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "provider": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+    "provider_sha256": "98db6b491c4cdfe58743e13a92657d63c1394329c837c2a246b6f5a31796941e",
+    "provider_log_lines": [
+      "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+    ],
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "d2a49927b039560de160dd4d88ee0d1ad3c6b8b7908858f1d01bbca1171b5011",
+    "diagnostics": [
+      [
+        "array_attribute_negative.py",
+        4,
+        34,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        5,
+        34,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        6,
+        32,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        7,
+        32,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        8,
+        35,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        9,
+        35,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        10,
+        33,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        11,
+        33,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        12,
+        31,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        13,
+        31,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        14,
+        34,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        15,
+        34,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        16,
+        35,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        17,
+        35,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        18,
+        33,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        19,
+        33,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        20,
+        36,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        21,
+        36,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "array_attribute_negative.py",
+        4,
+        34,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        5,
+        34,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        6,
+        32,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        7,
+        32,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        8,
+        35,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        9,
+        35,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        10,
+        33,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        11,
+        33,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        12,
+        31,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        13,
+        31,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        14,
+        34,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        15,
+        34,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        16,
+        35,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        17,
+        35,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        18,
+        33,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        19,
+        33,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        20,
+        36,
+        "arg-type"
+      ],
+      [
+        "array_attribute_negative.py",
+        21,
+        36,
+        "arg-type"
+      ]
+    ],
+    "positive_assertions": 9,
+    "annotation_exclusions": 18,
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "preserved_installed_regressions": [
+      {
+        "file": "clone-image-size-final-installed-20261208/report.json",
+        "sha256": "e237e5eb0124c8d78b48144959fa67215a90bc26ab219a0078728f7c7fe79b57",
+        "passed": true
+      },
+      {
+        "file": "clone-image-size-default-installed-20261208/report.json",
+        "sha256": "6c97682e74e6f4b994c617a72d2fe6861f42bc18b2ecbee772bd5e2ab3923ea0",
+        "passed": true
+      }
+    ],
+    "limits": "Actual installed default consumer, nine nested tuple returns and eighteen string-name argument exclusions only. Prior two-profile full regressions/provider/export results retained under unchanged wheel/source bytes; not rerun. Static exclusions are not native refusals.",
+    "input_custody_unchanged": true
+  },
+  "independent_outcome_review": {
+    "actor": "reviewer",
+    "role": "reviewer",
+    "verdict": "Go",
+    "source_revision": "0fbf6b1ad12d252efb2f705a15dbf4dfcb61c07a",
+    "recorder_sha256": "c3f7d5c5c86d19ba43ee57c4dabc9d1654b00a1f1b1d9301f62c0193b78c2117",
+    "input_sha256": {
+      "external-evidence/array-attribute-ffb396a88bed46a49bb1ab64e2341c20/native.json": "a0d4ec53e897e78071446a7f6f6b9e6dd8356d015ba2be86849172d2bd19f3e6",
+      "external-evidence/array-attribute-ffb396a88bed46a49bb1ab64e2341c20/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "external-evidence/array-attribute-ffb396a88bed46a49bb1ab64e2341c20/receipt.json": "d0cf420f62792922162c36d74e969443a60bafc1514882c835242e423b703bb9",
+      "external-evidence/array-attribute-inputs-20261208.json": "bc0f0ebd881788b6af365f8cd3d95dc70c99cdd03318f41ec4e96e6947827c6d",
+      "external-evidence/array-attribute-installed-20261208/process.json": "8ad7373e4de7d3fe10af3cd64c5088a542ccfbe42cec866c5a6eea922f98eea0",
+      "external-evidence/array-attribute-installed-20261208/report.json": "3a9cb06de5b80668aa15af61c4d6a4dcbc933df868979ef25e1ab5b5fdd188e2",
+      "external-evidence/array-attribute-installed-20261208/stderr": "a229130ed405bfc3577be8ddb446ff50aee9cc1963709633ce3c5aebc946a0cf",
+      "external-evidence/array-attribute-installed-20261208/stdout": "65cbb72c781b5ff7c5ccf502872f6ecca3597eb77b8e702a677b6fefa6e7e33c",
+      "external-evidence/array-attribute-installed-final-review-20261208.json": "edb648f5cc590992c7882e6c3f690c49f8651030f5661c4088828b8ae3f09be5",
+      "external-evidence/array-attribute-installed-inputs-20261208.json": "f1215513f04b8503ad4b2c5278d4532066cf33dda26788a2e62bcf70efe583b8",
+      "external-evidence/array-attribute-native-execution-review-20261208.json": "8ecfc0f8c9f26ec4c2666a869f9276dcac1ee64b16e93a6330d97acf2518c6a4",
+      "external-evidence/array-attribute-native-run-result-20261208.json": "cec8af0cfe0a888c7d234cff7e3847559aa3920535e42091a7a07657a9b82d73",
+      "external-evidence/array-attribute-priority-review-20261208.json": "9ded6b4d81ea7440800265be80dbad9b7a4284ada791784a74f09e533835f617",
+      "external-evidence/array-attribute-proposal-20261208.md": "d0ee75dfcbccf20a8f9fdf25c4926cc003d4c45ca8b6fd098c0318afff479118",
+      "external-evidence/array-attribute-task-20261208.json": "5857291ae4efe146fffb729373e4c94eaa5c5a8c4d1e34c03098106cce74193f",
+      "external-evidence/array-attribute-task-outcome-reviewed-20261208.json": "5857291ae4efe146fffb729373e4c94eaa5c5a8c4d1e34c03098106cce74193f",
+      "external-evidence/array_attribute_native.py": "9e1ae84ca5b1b75060c38c9685eeae6729294fe8e15bf83cf3c78df79eb987ad",
+      "external-evidence/array_attribute_negative.py": "04b9b9698557878f55b32993ca99774bc91daf4f9a0a3a8601e98c1f65b58d29",
+      "external-evidence/array_attribute_positive.py": "4c57e10adfa8428aaccc7c2d48d501492d07d51d844aac9102f85f63a2bb6f82",
+      "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi": "98db6b491c4cdfe58743e13a92657d63c1394329c837c2a246b6f5a31796941e",
+      "external-evidence/candidate/houdini/.venv/pyvenv.cfg": "a96301341587980f8cb3e00e9e0177e35abdfed240006aafe06ba7fd5ab18801",
+      "external-evidence/clone-image-size-default-installed-20261208/report.json": "6c97682e74e6f4b994c617a72d2fe6861f42bc18b2ecbee772bd5e2ab3923ea0",
+      "external-evidence/clone-image-size-final-installed-20261208/report.json": "e237e5eb0124c8d78b48144959fa67215a90bc26ab219a0078728f7c7fe79b57",
+      "external-evidence/clone-image-size-installed-baseline-20261208/report.json": "ad4085662a813185ab75e06206f74690e00991ac0033b28fbbb6bdebe7aedd6e",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini": "38178680a889efaec1f8e28514e7aa1588e29aa2d39cbe40f11e633f136d4913",
+      "external-evidence/record_array_attribute.py": "c3f7d5c5c86d19ba43ee57c4dabc9d1654b00a1f1b1d9301f62c0193b78c2117",
+      "external-evidence/run_array_attribute_installed.py": "b8d1d21a979a885c541f67df015e1a0bcaf4e19f485a67c2e3956c5265d5fd78",
+      "external-evidence/run_array_attribute_native.py": "926593415bc82ad621202cc2299a4eed6e8f93efdc135b7cc30a24e193440287",
+      "repository/docs/adr/0001-houdini-integration.md": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471",
+      "houdini/annotations/hou.pyi": "3dc478853ffac2b7a8b4ee063e26a74db4376a8dbb410fbf65cf58eecf58a8f4",
+      "houdini/stubs/hou-stubs/__init__.pyi": "98db6b491c4cdfe58743e13a92657d63c1394329c837c2a246b6f5a31796941e",
+      "houdini/tests/integration/hou_retained_cleanup_native.py": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+      "HFS/houdini/python3.13libs/_hou.so": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+      "HFS/houdini/python3.13libs/_pdg.so": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+      "HFS/houdini/python3.13libs/hou.py": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+      "HFS/toolkit/include/HOM/HOM_Geometry.h": "662ef1f39b5bd2f075cbb5415a5ebad57f2118c08c9dd24a03d2b544f2e61011",
+      "external-preparation/record_numeric_comparison.py": "1c98a2b23b3e428cc4b1b57908a9cf1c3d53ca6636d53086b98dd5a4971a2523"
+    },
+    "admitted_identities": [
+      "hou.Geometry.pointFloatListAttribValues",
+      "hou.Geometry.pointIntListAttribValues",
+      "hou.Geometry.pointStringListAttribValues",
+      "hou.Geometry.primFloatListAttribValues",
+      "hou.Geometry.primIntListAttribValues",
+      "hou.Geometry.primStringListAttribValues",
+      "hou.Geometry.vertexFloatListAttribValues",
+      "hou.Geometry.vertexIntListAttribValues",
+      "hou.Geometry.vertexStringListAttribValues"
+    ],
+    "assessment": "Independently recomputed all90 attribute snapshots (ten states of all nine attributes), including exact scalar types, empty defaults, incremental literal arrays and preservation of unrelated attributes. All nine native nested tuple returns match independently recomputed per-element values and types. Actual installed process/command/provider/raw diagnostics agree with nine assertions and eighteen exclusions,2165 matching files. Owned geometry clear/zero counts, scene/context/alarm and source/process/endpoint custody all passed. Recorder interception verifies seven prospective files and exactly nine new map rows, no unrelated row or target mutation.",
+    "limits": [
+      "One actual native attempt and one focused installed checker only; no failed native attempt, retry, build or installation.",
+      "Point/vertex inner lengths0/1/2, primitive0/1; matching float/int/string, tuple_size=1 and selected mutable geometry only. No coercion/nonunit/invalid/read-only/buffer/native-refusal inference.",
+      "Controls earn no owner credit. Nine links each produce937native/989installed;166newtyped,498live/499frozen and new-target7/0 unchanged. Unknown full public denominator and four open milestones; no support-module expansion."
+    ]
+  },
+  "exercise_ref": {
+    "file": "tests/integration/array_attribute_native.py",
+    "sha256": "9e1ae84ca5b1b75060c38c9685eeae6729294fe8e15bf83cf3c78df79eb987ad"
+  },
+  "caller_refs": [
+    {
+      "file": "tests/integration/array_attribute_positive.py",
+      "sha256": "4c57e10adfa8428aaccc7c2d48d501492d07d51d844aac9102f85f63a2bb6f82"
+    },
+    {
+      "file": "tests/integration/array_attribute_negative.py",
+      "sha256": "04b9b9698557878f55b32993ca99774bc91daf4f9a0a3a8601e98c1f65b58d29"
+    }
+  ],
+  "raw_report_fingerprints": {
+    "array-attribute-inputs-20261208.json": "bc0f0ebd881788b6af365f8cd3d95dc70c99cdd03318f41ec4e96e6947827c6d",
+    "array-attribute-priority-review-20261208.json": "9ded6b4d81ea7440800265be80dbad9b7a4284ada791784a74f09e533835f617",
+    "array-attribute-native-execution-review-20261208.json": "8ecfc0f8c9f26ec4c2666a869f9276dcac1ee64b16e93a6330d97acf2518c6a4",
+    "array-attribute-native-run-result-20261208.json": "cec8af0cfe0a888c7d234cff7e3847559aa3920535e42091a7a07657a9b82d73",
+    "array-attribute-installed-inputs-20261208.json": "f1215513f04b8503ad4b2c5278d4532066cf33dda26788a2e62bcf70efe583b8",
+    "array-attribute-installed-final-review-20261208.json": "edb648f5cc590992c7882e6c3f690c49f8651030f5661c4088828b8ae3f09be5",
+    "array-attribute-outcome-review-20261208.json": "8e25aadf280206ef77cf458819aa6d6fb160d696308d42643022be1bb1cd5c58",
+    "run_array_attribute_native.py": "926593415bc82ad621202cc2299a4eed6e8f93efdc135b7cc30a24e193440287",
+    "run_array_attribute_installed.py": "b8d1d21a979a885c541f67df015e1a0bcaf4e19f485a67c2e3956c5265d5fd78",
+    "array-attribute-ffb396a88bed46a49bb1ab64e2341c20/native.json": "a0d4ec53e897e78071446a7f6f6b9e6dd8356d015ba2be86849172d2bd19f3e6",
+    "array-attribute-ffb396a88bed46a49bb1ab64e2341c20/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "array-attribute-ffb396a88bed46a49bb1ab64e2341c20/receipt.json": "d0cf420f62792922162c36d74e969443a60bafc1514882c835242e423b703bb9",
+    "array-attribute-installed-20261208/report.json": "3a9cb06de5b80668aa15af61c4d6a4dcbc933df868979ef25e1ab5b5fdd188e2",
+    "array-attribute-installed-20261208/process.json": "8ad7373e4de7d3fe10af3cd64c5088a542ccfbe42cec866c5a6eea922f98eea0",
+    "array-attribute-installed-20261208/stdout": "65cbb72c781b5ff7c5ccf502872f6ecca3597eb77b8e702a677b6fefa6e7e33c",
+    "array-attribute-installed-20261208/stderr": "a229130ed405bfc3577be8ddb446ff50aee9cc1963709633ce3c5aebc946a0cf"
+  },
+  "current_counts": {
+    "historical_native_links": 937,
+    "historical_installed_links": 989,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_installed": 7,
+    "new_target_native": 0,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "native_usage_delta": 9,
+    "installed_usage_delta": 9
+  },
+  "completed_ratios": {
+    "selected_native_methods": "9/9",
+    "selected_installed_assertions": "9/9",
+    "static_argument_exclusions": "18/18",
+    "owned_geometry_cleanup": "1/1",
+    "independent_attribute_states": "10/10",
+    "source_wheel_consumer_bytes": "2165/2165",
+    "full_public_unique_denominator": "unknown"
+  },
+  "newly_typed_delta": 0,
+  "existing_signature_improvements": 0,
+  "public_owner_discoveries": 0,
+  "native_usage_delta": 9,
+  "installed_usage_delta": 9,
+  "full_public_denominator_known": false,
+  "limits": [
+    "Nine already-typed public Geometry getters return nested tuples for float/integer/string array attributes on points, primitives and vertices. One owned geometry has four points, two triangles and six vertices. Point/vertex arrays cover inner lengths0/1/2; primitive arrays cover0/1 only. Literal scalar types and element boundaries are observed; no coercion, nonunit tuple_size, dictionary/buffer, invalid/read-only or arbitrary topology claim.",
+    "Independent per-element attribValue reads verify all nine attributes at ten states, including initial empty arrays and after each attribute is populated through per-element setter controls. Literal expected values and unrelated attribute preservation are independent of bulk getter returns. Setup, metadata, element writes/reads, topology and cleanup earn no additional target owner credit.",
+    "Actual installed consumer checks nine nested-tuple return assertions and eighteen integer/Attrib argument exclusions for string-only attribute names. Static exclusions do not establish native refusals. Actual hou provider and2165source/wheel/consumer files match. Prior full final/default provider/export/regression reports retain their original scope without rerun. No wheel build or install.",
+    "One owned Geometry cleared with zero point/primitive/vertex readbacks; scene/PDG contexts, alarm, source/process and licensing endpoint state preserved. One licensed two-core native child and one focused installed checker only. No nodes, cook, UI, job or service.",
+    "Zero newly typed unique owners, existing-signature improvements and discoveries. Nine finite native and nine installed historical method links only; cumulative166newlytyped unchanged. Full public unique-owner denominator unknown; mapped9246/selected593 coarse annotations and498live/499frozen dispositions are separate measures.",
+    "Priority reviewed at completed scalar delivery against existing public precision/discovery/generation assessment. No concrete ready higher-priority defect established; held graphical/Tractor prerequisites unchanged. This is not discovery/precision exhaustion. Direct public hou contracts only, no support-module expansion or Alembic replay. All four full-goal milestones remain open."
+  ]
+}
