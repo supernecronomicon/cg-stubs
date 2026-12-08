@@ -3535,3 +3535,25 @@ One newly linked historical row per independent measure brings counts to 896 nat
 Completed: one return refinement, native 2/2 finite target observations, pre-cook parameter readbacks 2/2, independent owned-node cleanup 2/2, actual installed profiles 2/2, one exact assertion and one broad assignment plus two exclusions per profile; preserved prior expectations 120/120.
 
 Resume: Assess remaining named annotation defects against ready public-discovery and generation prerequisites with the sole medium reviewer. Full denominator and fresh whole generation remain open. Held UI/public hou.qt and Tractor prerequisites unchanged; no unchanged probe. Continue the full public hou+pdg goal autonomously above this draft tip; no merge or new third-party dependency.
+
+### Preserve component counts in camera and NanoVDB resolutions
+
+Three already typed returns improve: Camera and CameraPrim resolution preserve two integers, and NanoVDB resolution preserves three. Three existing-signature improvements, zero newly typed owners or discoveries; inputs, defaults, setters and all other declarations unchanged.
+
+Complete exact current implementations separately establish successful fixed integer layouts: Camera main, CameraPrim main/virtual thunk and cold cleanup, and both valid NanoVDB handle routes with throwing invalid-handle cold path. NanoVDB SDK prose mentioning Vector3 conflicts with the executable Python tuple representation. No alias identity or future-build guarantee.
+
+One fresh camera-only native attempt passed four exact integer pairs on owned standalone Camera and in-memory CameraPrim. Two explicitly configured literal pairs per receiver were compared independently. Owned geometry was cleared and empty; actual wrapper/native targets, mapped UT/OPZ libraries, scene/context/source and endpoint checks passed. No renderer, image, scene node, graphical bootstrap or new NanoVDB run.
+
+Retained NanoVDB metadata is reused from the previous admitted buffer delivery: one owned frozen empty Float CPU grid reported integer tuple(0,0,0), exact SDK wrapper/default/native target checks and independent cleanup passed. This does not establish nonempty topology, other storage, GPU or numerical dimension semantics. Current OPZ structural evidence is separate: do not retroactively claim the old native process pinned or mapped OPZ. Preserve its original log, unused-option warnings and CPU OpenCL fallback; no GPU-free execution claim. Its original five-child history, including metadata and failed preparations, remains historical, not new executions in this task.
+
+Both actual installed profiles remove three original precision failures, accept three exact assertions and three broad assignments, and reject six length/element mismatches. All 122 prior registered expectations preserved, including six intentionally obsolete broad state equalities; 124 additional and 126 total caller keys.
+
+Twenty-six actual providers include hrecipes.rtypes. All 2165 source/wheel/consumer files and 2168 RECORD entries verify. One combined own-wheel build and offline/no-dependencies uv installation in the existing isolated consumer. No source-shadow or third-party dependency approval inferred.
+
+Focused merge reapplication is byte-stable with exactly three return changes. Full public unique denominator and fresh whole hou+pdg generation remain open.
+
+Three newly linked historical rows per independent measure bring counts to 899 native and 921 installed. Cumulative newly typed remains 166; 499 unresolved historical identities is not an annotation-gap count. New-target installed 5/native 0 separate. All four completion milestones remain open; UI/public hou.qt and Tractor prerequisites unchanged.
+
+Completed: three return refinements, fresh camera native 4/4 configured pairs, reused empty NanoVDB resolution 1/1, no fresh NanoVDB run, actual installed profiles 2/2, three exact assertions and three broad assignments plus six exclusions per profile; preserved prior expectations 122/122.
+
+Resume: Assess remaining named annotation defects against ready public-discovery and generation prerequisites with the sole medium reviewer. Full denominator and fresh whole generation remain open. Held UI/public hou.qt and Tractor prerequisites unchanged; no unchanged probe. Continue the full public hou+pdg goal autonomously above this draft tip; no merge or new third-party dependency.

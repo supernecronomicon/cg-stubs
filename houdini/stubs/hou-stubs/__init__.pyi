@@ -25535,7 +25535,7 @@ class Camera:
 
 
         """
-    def resolution(self) -> Tuple[int, ...]:
+    def resolution(self) -> tuple[int, int]:
         """
 
         resolution(self) -> tuple of int64
@@ -27295,7 +27295,7 @@ class CameraPrim(Prim):
 
 
         """
-    def resolution(self) -> Tuple[int, ...]:
+    def resolution(self) -> tuple[int, int]:
         """
 
         resolution(self) -> tuple of int64
@@ -65439,7 +65439,7 @@ class NanoVDB:
 
 
         """
-    def resolution(self) -> Tuple[int, ...]:
+    def resolution(self) -> tuple[int, int, int]:
         """
 
         resolution(self) -> hou.Vector3
