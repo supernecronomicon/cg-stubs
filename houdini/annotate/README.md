@@ -4409,3 +4409,20 @@ Historical native/installed links become 1,189/1,241; cumulative newly typed 166
 Completed: qualified saved native owners 3/3, voxel reads 24/24, initial EnumValue 1/1, final chained name 1/1, channel readbacks 2/2; current native runs/invocations 0. Actual installed focused run 1/1, return assertions 3/3, static exclusions 3/3, files 2165/2165. Newly typed/signature/discovery delta 0; native/installed links +3/+3.
 
 Resume: Continue the full public hou/pdg discovery, precision, finite usage and necessary generation goal under standing autonomy. Four integer-extrema questions remain at a primary-supported public integer-producer prerequisite; no unchanged retry or guessed mutation. Full public unique-owner denominator remains unknown and all four milestones remain open. No merge or third-party dependency.
+
+
+### Check individual volume writes and index bounds
+
+Two existing public Volume owners gain two first native and two actual installed links. Newly typed, existing-signature and public-owner discovery deltas are zero; cumulative newly typed unique owners remains 166.
+
+One licensed child on a fresh detached scalar Float 2x3x4 volume observes eight exact bool isValidIndex results: two valid opposite corners and six single-axis negative/upper-bound coordinates. Two setVoxel calls target only valid corners, return exact None and change the intended cell to 8.5 then -9.25. Complete 24-float readbacks match independently written literal expectations after each write; the other cells retain their specified values. Four geometry snapshots preserve one primitive, source-owned volume, resolution and bounds; one owned geometry clears. Setup/readback helpers earn no additional owner credit. Geometry-wrapper equality is recorded only, not asserted.
+
+One actual installed focused run passes four return assertions and three exact checker-only argument exclusions, actual hou provider and 2,165 source/wheel/consumer byte matches. Both retained 154-file full profiles, 26 providers including hrecipes.rtypes, RECORD/export and necessary generation evidence are reused unchanged. No build, installation, dependency or full-profile replay; source shadow checks do not count.
+
+Finite tuple-indexed scalar Float bounds and corner writes only. No invalid native setter calls or exception guarantee, list dispatch, arbitrary numeric precision, integer/multichannel/tapered/packed storage, storage conversion, node/cook/file/UI or support-module expansion. Static exclusions prove checker refusals only.
+
+Historical native/installed links become 1,191/1,243; cumulative newly typed 166, separate new-target installed/native 7/0, mapped 9,246 and selected 593 coarse declarations, live 498 mappings and frozen 499 dispositions remain distinct measures. Full public unique-owner denominator is unknown; all four milestones remain open. Four integer-extrema questions remain unresolved, supported public integer producer 0/1 and integer cases 0/4, no annotation defect proved. Retained bounded priority assessment does not prove inventory exhaustion. Existing UI/Vulkan, Tractor and recursive Mapping deferrals remain held.
+
+Completed: native owners 2/2, returns 10/10, bool bounds 8/8, corner writes 2/2, full voxel write poststates 2/2, geometry snapshots 4/4, owned geometry 1/1. Actual installed focused check 1/1, return assertions 4/4, static exclusions 3/3, matching files 2165/2165. Newly typed/signature/discovery delta 0; native/installed links +2/+2.
+
+Resume: Continue the full public hou/pdg discovery, precision, finite usage and necessary generation goal under standing autonomy. Four integer-extrema questions remain at a primary-supported public integer-producer prerequisite; no unchanged retry or guessed mutation. Full public unique-owner denominator remains unknown and all four milestones remain open. No merge or third-party dependency.
