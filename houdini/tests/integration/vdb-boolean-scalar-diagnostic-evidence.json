@@ -1,0 +1,3341 @@
+{
+  "schema": 1,
+  "version": "22.0.508",
+  "task": "Inspect two Boolean VDB scalar values",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/619",
+  "source_revision": "02876f3adba15bf8d99566e90996824dd4a92131",
+  "diagnostic_complete": true,
+  "native_owner_gate_passed": false,
+  "diagnostic_only": true,
+  "status": "two_boolean_scalar_observations_complete_no_new_owner_credit",
+  "fresh_native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "e552b222d4268376e996b52a8a5e82383946ff523b728649a22ef8916d8f2af9",
+    "plan_sha256": "c3631e8c6237d3fd5fbb0daf8e889867d60c7431cff01ec3e53f42c2dab954bd",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "NodeTypeCategory.nodeType": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "OpNodeTypeCategory.nodeVerb": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "NodeType.parmTemplateGroup": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "ParmTemplateGroup.entries": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "ParmTemplate.name": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "ParmTemplate.numComponents": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "FolderParmTemplate.parmTemplates": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "MenuParmTemplate.menuItems": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "StringParmTemplate.menuItems": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "StringParmTemplate.itemGeneratorScript": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "OpVerb.setParms": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "OpVerb.parms": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "SopVerb.execute": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry_swiginit": {
+        "builtin_target": true
+      },
+      "Geometry.createVolume": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.pointCount": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.vertexCount": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.primCount": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.prims": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.clear": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Volume.setAllVoxels": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Volume.allVoxels": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Volume.storageType": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Volume.resolution": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Prim.geometry": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Prim.boundingBox": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "BoundingBox.minvec": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "BoundingBox.maxvec": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "VDB.dataType": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "VDB.activeVoxelCount": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "VDB.activeVoxelBoundingBox": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "VDB.resolution": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "EnumValue.name": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.points": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Point.position": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "EnumValue.__eq__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Vector3.__len__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Vector3.__getitem__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "VDB.voxel": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "hou.sopNodeTypeCategory": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "methods": [
+      {
+        "historical_identity": "hou.VDB.voxel",
+        "gate_passed": false,
+        "calls": [
+          0,
+          1
+        ],
+        "diagnostic_only": true,
+        "reason": "Observational diagnostic, not complete new owner validation or a fitted value oracle."
+      }
+    ],
+    "cleanup": {
+      "geometries": [
+        {
+          "index": 0,
+          "stage": "passed",
+          "observed_counts": {
+            "points": {
+              "type": "int",
+              "value": 0
+            },
+            "primitives": {
+              "type": "int",
+              "value": 0
+            },
+            "vertices": {
+              "type": "int",
+              "value": 0
+            }
+          }
+        },
+        {
+          "index": 1,
+          "stage": "passed",
+          "observed_counts": {
+            "points": {
+              "type": "int",
+              "value": 0
+            },
+            "primitives": {
+              "type": "int",
+              "value": 0
+            },
+            "vertices": {
+              "type": "int",
+              "value": 0
+            }
+          }
+        }
+      ],
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "owned_geometries": 2,
+      "owned_geometry_clear_errors": [],
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "target_calls_expected": 2,
+    "target_owners_expected": 1,
+    "native_usage_delta": 0,
+    "installed_usage_delta": 0,
+    "diagnostic_only": true,
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "setup": {
+      "stage": "template_entries",
+      "category": {
+        "type": "OpNodeTypeCategory"
+      },
+      "source_geometry": {
+        "type": "Geometry"
+      },
+      "source_volume": {
+        "type": "Volume"
+      },
+      "source_write": {
+        "type": "NoneType",
+        "value": null
+      },
+      "original_points": {
+        "type": "tuple",
+        "length": 1,
+        "items": [
+          {
+            "type": "Point"
+          }
+        ]
+      },
+      "convertvdb_type": {
+        "type": "SopNodeType"
+      },
+      "template_group": {
+        "type": "ParmTemplateGroup"
+      },
+      "template_observations": {
+        "returned_entries": {
+          "type": "tuple",
+          "length": 28,
+          "items": [
+            {
+              "type": "StringParmTemplate"
+            },
+            {
+              "type": "MenuParmTemplate"
+            },
+            {
+              "type": "MenuParmTemplate"
+            },
+            {
+              "type": "StringParmTemplate"
+            },
+            {
+              "type": "StringParmTemplate"
+            },
+            {
+              "type": "ToggleParmTemplate"
+            },
+            {
+              "type": "FloatParmTemplate"
+            },
+            {
+              "type": "FloatParmTemplate"
+            },
+            {
+              "type": "FloatParmTemplate"
+            },
+            {
+              "type": "ToggleParmTemplate"
+            },
+            {
+              "type": "FloatParmTemplate"
+            },
+            {
+              "type": "ToggleParmTemplate"
+            },
+            {
+              "type": "ToggleParmTemplate"
+            },
+            {
+              "type": "FloatParmTemplate"
+            },
+            {
+              "type": "StringParmTemplate"
+            },
+            {
+              "type": "StringParmTemplate"
+            },
+            {
+              "type": "StringParmTemplate"
+            },
+            {
+              "type": "StringParmTemplate"
+            },
+            {
+              "type": "ToggleParmTemplate"
+            },
+            {
+              "type": "StringParmTemplate"
+            },
+            {
+              "type": "FloatParmTemplate"
+            },
+            {
+              "type": "ToggleParmTemplate"
+            },
+            {
+              "type": "ToggleParmTemplate"
+            },
+            {
+              "type": "StringParmTemplate"
+            },
+            {
+              "type": "ToggleParmTemplate"
+            },
+            {
+              "type": "FloatParmTemplate"
+            },
+            {
+              "type": "ToggleParmTemplate"
+            },
+            {
+              "type": "ToggleParmTemplate"
+            }
+          ]
+        },
+        "depth": 0,
+        "items": [
+          {
+            "class": "StringParmTemplate",
+            "stage": "passed",
+            "name": {
+              "type": "str",
+              "length": 5,
+              "value": "group",
+              "truncated": false
+            }
+          },
+          {
+            "class": "MenuParmTemplate",
+            "stage": "passed",
+            "name": {
+              "type": "str",
+              "length": 10,
+              "value": "conversion",
+              "truncated": false
+            }
+          },
+          {
+            "class": "MenuParmTemplate",
+            "stage": "passed",
+            "name": {
+              "type": "str",
+              "length": 8,
+              "value": "vdbclass",
+              "truncated": false
+            }
+          },
+          {
+            "class": "StringParmTemplate",
+            "stage": "passed",
+            "name": {
+              "type": "str",
+              "length": 7,
+              "value": "vdbtype",
+              "truncated": false
+            }
+          },
+          {
+            "class": "StringParmTemplate",
+            "stage": "passed",
+            "name": {
+              "type": "str",
+              "length": 12,
+              "value": "vdbprecision",
+              "truncated": false
+            }
+          },
+          {
+            "class": "ToggleParmTemplate",
+            "stage": "passed",
+            "name": {
+              "type": "str",
+              "length": 20,
+              "value": "splitdisjointvolumes",
+              "truncated": false
+            }
+          },
+          {
+            "class": "FloatParmTemplate",
+            "stage": "passed",
+            "name": {
+              "type": "str",
+              "length": 8,
+              "value": "isovalue",
+              "truncated": false
+            }
+          },
+          {
+            "class": "FloatParmTemplate",
+            "stage": "passed",
+            "name": {
+              "type": "str",
+              "length": 11,
+              "value": "fogisovalue",
+              "truncated": false
+            }
+          },
+          {
+            "class": "FloatParmTemplate",
+            "stage": "passed",
+            "name": {
+              "type": "str",
+              "length": 10,
+              "value": "adaptivity",
+              "truncated": false
+            }
+          },
+          {
+            "class": "ToggleParmTemplate",
+            "stage": "passed",
+            "name": {
+              "type": "str",
+              "length": 14,
+              "value": "computenormals",
+              "truncated": false
+            }
+          },
+          {
+            "class": "FloatParmTemplate",
+            "stage": "passed",
+            "name": {
+              "type": "str",
+              "length": 18,
+              "value": "internaladaptivity",
+              "truncated": false
+            }
+          },
+          {
+            "class": "ToggleParmTemplate",
+            "stage": "passed",
+            "name": {
+              "type": "str",
+              "length": 18,
+              "value": "transferattributes",
+              "truncated": false
+            }
+          },
+          {
+            "class": "ToggleParmTemplate",
+            "stage": "passed",
+            "name": {
+              "type": "str",
+              "length": 15,
+              "value": "sharpenfeatures",
+              "truncated": false
+            }
+          },
+          {
+            "class": "FloatParmTemplate",
+            "stage": "passed",
+            "name": {
+              "type": "str",
+              "length": 13,
+              "value": "edgetolerance",
+              "truncated": false
+            }
+          },
+          {
+            "class": "StringParmTemplate",
+            "stage": "passed",
+            "name": {
+              "type": "str",
+              "length": 12,
+              "value": "surfacegroup",
+              "truncated": false
+            }
+          },
+          {
+            "class": "StringParmTemplate",
+            "stage": "passed",
+            "name": {
+              "type": "str",
+              "length": 13,
+              "value": "interiorgroup",
+              "truncated": false
+            }
+          },
+          {
+            "class": "StringParmTemplate",
+            "stage": "passed",
+            "name": {
+              "type": "str",
+              "length": 13,
+              "value": "seamlinegroup",
+              "truncated": false
+            }
+          },
+          {
+            "class": "StringParmTemplate",
+            "stage": "passed",
+            "name": {
+              "type": "str",
+              "length": 10,
+              "value": "seampoints",
+              "truncated": false
+            }
+          },
+          {
+            "class": "ToggleParmTemplate",
+            "stage": "passed",
+            "name": {
+              "type": "str",
+              "length": 11,
+              "value": "surfacemask",
+              "truncated": false
+            }
+          },
+          {
+            "class": "StringParmTemplate",
+            "stage": "passed",
+            "name": {
+              "type": "str",
+              "length": 15,
+              "value": "surfacemaskname",
+              "truncated": false
+            }
+          },
+          {
+            "class": "FloatParmTemplate",
+            "stage": "passed",
+            "name": {
+              "type": "str",
+              "length": 17,
+              "value": "surfacemaskoffset",
+              "truncated": false
+            }
+          },
+          {
+            "class": "ToggleParmTemplate",
+            "stage": "passed",
+            "name": {
+              "type": "str",
+              "length": 10,
+              "value": "invertmask",
+              "truncated": false
+            }
+          },
+          {
+            "class": "ToggleParmTemplate",
+            "stage": "passed",
+            "name": {
+              "type": "str",
+              "length": 15,
+              "value": "adaptivityfield",
+              "truncated": false
+            }
+          },
+          {
+            "class": "StringParmTemplate",
+            "stage": "passed",
+            "name": {
+              "type": "str",
+              "length": 19,
+              "value": "adaptivityfieldname",
+              "truncated": false
+            }
+          },
+          {
+            "class": "ToggleParmTemplate",
+            "stage": "passed",
+            "name": {
+              "type": "str",
+              "length": 5,
+              "value": "prune",
+              "truncated": false
+            }
+          },
+          {
+            "class": "FloatParmTemplate",
+            "stage": "passed",
+            "name": {
+              "type": "str",
+              "length": 9,
+              "value": "tolerance",
+              "truncated": false
+            }
+          },
+          {
+            "class": "ToggleParmTemplate",
+            "stage": "passed",
+            "name": {
+              "type": "str",
+              "length": 5,
+              "value": "flood",
+              "truncated": false
+            }
+          },
+          {
+            "class": "ToggleParmTemplate",
+            "stage": "passed",
+            "name": {
+              "type": "str",
+              "length": 17,
+              "value": "activateinsidesdf",
+              "truncated": false
+            }
+          }
+        ]
+      },
+      "template_entries": {
+        "type": "tuple",
+        "length": 28,
+        "items": [
+          {
+            "type": "StringParmTemplate"
+          },
+          {
+            "type": "MenuParmTemplate"
+          },
+          {
+            "type": "MenuParmTemplate"
+          },
+          {
+            "type": "StringParmTemplate"
+          },
+          {
+            "type": "StringParmTemplate"
+          },
+          {
+            "type": "ToggleParmTemplate"
+          },
+          {
+            "type": "FloatParmTemplate"
+          },
+          {
+            "type": "FloatParmTemplate"
+          },
+          {
+            "type": "FloatParmTemplate"
+          },
+          {
+            "type": "ToggleParmTemplate"
+          },
+          {
+            "type": "FloatParmTemplate"
+          },
+          {
+            "type": "ToggleParmTemplate"
+          },
+          {
+            "type": "ToggleParmTemplate"
+          },
+          {
+            "type": "FloatParmTemplate"
+          },
+          {
+            "type": "StringParmTemplate"
+          },
+          {
+            "type": "StringParmTemplate"
+          },
+          {
+            "type": "StringParmTemplate"
+          },
+          {
+            "type": "StringParmTemplate"
+          },
+          {
+            "type": "ToggleParmTemplate"
+          },
+          {
+            "type": "StringParmTemplate"
+          },
+          {
+            "type": "FloatParmTemplate"
+          },
+          {
+            "type": "ToggleParmTemplate"
+          },
+          {
+            "type": "ToggleParmTemplate"
+          },
+          {
+            "type": "StringParmTemplate"
+          },
+          {
+            "type": "ToggleParmTemplate"
+          },
+          {
+            "type": "FloatParmTemplate"
+          },
+          {
+            "type": "ToggleParmTemplate"
+          },
+          {
+            "type": "ToggleParmTemplate"
+          }
+        ]
+      }
+    },
+    "target_invocations": [
+      {
+        "historical_identity": "hou.VDB.voxel",
+        "case": "diagnostic_scalar",
+        "index": [
+          0,
+          0,
+          0
+        ],
+        "stage": "return_captured",
+        "return": {
+          "type": "float",
+          "value": 0.0
+        },
+        "finite_numeric": true,
+        "diagnostic_classification": "finite scalar value observed"
+      },
+      {
+        "historical_identity": "hou.VDB.voxel",
+        "case": "diagnostic_scalar",
+        "index": [
+          3,
+          3,
+          3
+        ],
+        "stage": "return_captured",
+        "return": {
+          "type": "float",
+          "value": 0.0
+        },
+        "finite_numeric": true,
+        "diagnostic_classification": "finite scalar value observed"
+      }
+    ],
+    "route_status": "boolean_scalar_diagnostic_observations_recorded",
+    "annotation_defect_proved": false,
+    "producer_executions": 1,
+    "source_before": {
+      "stage": "all_values",
+      "points": {
+        "type": "int",
+        "value": 1
+      },
+      "primitives": {
+        "type": "int",
+        "value": 1
+      },
+      "vertices": {
+        "type": "int",
+        "value": 1
+      },
+      "primitive_collection": {
+        "type": "tuple",
+        "length": 1,
+        "items": [
+          {
+            "type": "Volume"
+          }
+        ]
+      },
+      "primitive_class": "Volume",
+      "primitive_owner": {
+        "type": "Geometry"
+      },
+      "owner_equal": false,
+      "retained_geometry_membership": true,
+      "resolution": {
+        "type": "tuple",
+        "length": 3,
+        "items": [
+          {
+            "type": "int",
+            "value": 4
+          },
+          {
+            "type": "int",
+            "value": 4
+          },
+          {
+            "type": "int",
+            "value": 4
+          }
+        ]
+      },
+      "bounds": {
+        "type": "BoundingBox"
+      },
+      "bounds_min_readback": {
+        "stage": "captured",
+        "components": [
+          {
+            "index": 0,
+            "stage": "captured",
+            "observation": {
+              "type": "float",
+              "value": -1.0
+            }
+          },
+          {
+            "index": 1,
+            "stage": "captured",
+            "observation": {
+              "type": "float",
+              "value": -1.0
+            }
+          },
+          {
+            "index": 2,
+            "stage": "captured",
+            "observation": {
+              "type": "float",
+              "value": -1.0
+            }
+          }
+        ]
+      },
+      "bounds_min": {
+        "type": "Vector3"
+      },
+      "bounds_min_length": {
+        "type": "int",
+        "value": 3
+      },
+      "bounds_min_components": {
+        "type": "tuple",
+        "length": 3,
+        "items": [
+          {
+            "type": "float",
+            "value": -1.0
+          },
+          {
+            "type": "float",
+            "value": -1.0
+          },
+          {
+            "type": "float",
+            "value": -1.0
+          }
+        ]
+      },
+      "bounds_max_readback": {
+        "stage": "captured",
+        "components": [
+          {
+            "index": 0,
+            "stage": "captured",
+            "observation": {
+              "type": "float",
+              "value": 1.0
+            }
+          },
+          {
+            "index": 1,
+            "stage": "captured",
+            "observation": {
+              "type": "float",
+              "value": 1.0
+            }
+          },
+          {
+            "index": 2,
+            "stage": "captured",
+            "observation": {
+              "type": "float",
+              "value": 1.0
+            }
+          }
+        ]
+      },
+      "bounds_max": {
+        "type": "Vector3"
+      },
+      "bounds_max_length": {
+        "type": "int",
+        "value": 3
+      },
+      "bounds_max_components": {
+        "type": "tuple",
+        "length": 3,
+        "items": [
+          {
+            "type": "float",
+            "value": 1.0
+          },
+          {
+            "type": "float",
+            "value": 1.0
+          },
+          {
+            "type": "float",
+            "value": 1.0
+          }
+        ]
+      },
+      "points_collection": {
+        "type": "tuple",
+        "length": 1,
+        "items": [
+          {
+            "type": "Point"
+          }
+        ]
+      },
+      "origin_readback": {
+        "stage": "captured",
+        "components": [
+          {
+            "index": 0,
+            "stage": "captured",
+            "observation": {
+              "type": "float",
+              "value": 0.0
+            }
+          },
+          {
+            "index": 1,
+            "stage": "captured",
+            "observation": {
+              "type": "float",
+              "value": 0.0
+            }
+          },
+          {
+            "index": 2,
+            "stage": "captured",
+            "observation": {
+              "type": "float",
+              "value": 0.0
+            }
+          }
+        ]
+      },
+      "origin": {
+        "type": "Vector3"
+      },
+      "origin_length": {
+        "type": "int",
+        "value": 3
+      },
+      "origin_components": {
+        "type": "tuple",
+        "length": 3,
+        "items": [
+          {
+            "type": "float",
+            "value": 0.0
+          },
+          {
+            "type": "float",
+            "value": 0.0
+          },
+          {
+            "type": "float",
+            "value": 0.0
+          }
+        ]
+      },
+      "storage": {
+        "type": "EnumValue"
+      },
+      "storage_name": {
+        "type": "str",
+        "length": 5,
+        "value": "Float",
+        "truncated": false
+      },
+      "all_values": {
+        "type": "tuple",
+        "length": 64,
+        "items": [
+          {
+            "type": "float",
+            "value": 10.75
+          },
+          {
+            "type": "float",
+            "value": 11.25
+          },
+          {
+            "type": "float",
+            "value": 11.75
+          },
+          {
+            "type": "float",
+            "value": 12.25
+          },
+          {
+            "type": "float",
+            "value": 11.75
+          },
+          {
+            "type": "float",
+            "value": 12.25
+          },
+          {
+            "type": "float",
+            "value": 12.75
+          },
+          {
+            "type": "float",
+            "value": 13.25
+          },
+          {
+            "type": "float",
+            "value": 12.75
+          },
+          {
+            "type": "float",
+            "value": 13.25
+          },
+          {
+            "type": "float",
+            "value": 13.75
+          },
+          {
+            "type": "float",
+            "value": 14.25
+          },
+          {
+            "type": "float",
+            "value": 13.75
+          },
+          {
+            "type": "float",
+            "value": 14.25
+          },
+          {
+            "type": "float",
+            "value": 14.75
+          },
+          {
+            "type": "float",
+            "value": 15.25
+          },
+          {
+            "type": "float",
+            "value": 12.75
+          },
+          {
+            "type": "float",
+            "value": 13.25
+          },
+          {
+            "type": "float",
+            "value": 13.75
+          },
+          {
+            "type": "float",
+            "value": 14.25
+          },
+          {
+            "type": "float",
+            "value": 13.75
+          },
+          {
+            "type": "float",
+            "value": 14.25
+          },
+          {
+            "type": "float",
+            "value": 14.75
+          },
+          {
+            "type": "float",
+            "value": 15.25
+          },
+          {
+            "type": "float",
+            "value": 14.75
+          },
+          {
+            "type": "float",
+            "value": 15.25
+          },
+          {
+            "type": "float",
+            "value": 15.75
+          },
+          {
+            "type": "float",
+            "value": 16.25
+          },
+          {
+            "type": "float",
+            "value": 15.75
+          },
+          {
+            "type": "float",
+            "value": 16.25
+          },
+          {
+            "type": "float",
+            "value": 16.75
+          },
+          {
+            "type": "float",
+            "value": 17.25
+          },
+          {
+            "type": "float",
+            "value": 14.75
+          },
+          {
+            "type": "float",
+            "value": 15.25
+          },
+          {
+            "type": "float",
+            "value": 15.75
+          },
+          {
+            "type": "float",
+            "value": 16.25
+          },
+          {
+            "type": "float",
+            "value": 15.75
+          },
+          {
+            "type": "float",
+            "value": 16.25
+          },
+          {
+            "type": "float",
+            "value": 16.75
+          },
+          {
+            "type": "float",
+            "value": 17.25
+          },
+          {
+            "type": "float",
+            "value": 16.75
+          },
+          {
+            "type": "float",
+            "value": 17.25
+          },
+          {
+            "type": "float",
+            "value": 17.75
+          },
+          {
+            "type": "float",
+            "value": 18.25
+          },
+          {
+            "type": "float",
+            "value": 17.75
+          },
+          {
+            "type": "float",
+            "value": 18.25
+          },
+          {
+            "type": "float",
+            "value": 18.75
+          },
+          {
+            "type": "float",
+            "value": 19.25
+          },
+          {
+            "type": "float",
+            "value": 16.75
+          },
+          {
+            "type": "float",
+            "value": 17.25
+          },
+          {
+            "type": "float",
+            "value": 17.75
+          },
+          {
+            "type": "float",
+            "value": 18.25
+          },
+          {
+            "type": "float",
+            "value": 17.75
+          },
+          {
+            "type": "float",
+            "value": 18.25
+          },
+          {
+            "type": "float",
+            "value": 18.75
+          },
+          {
+            "type": "float",
+            "value": 19.25
+          },
+          {
+            "type": "float",
+            "value": 18.75
+          },
+          {
+            "type": "float",
+            "value": 19.25
+          },
+          {
+            "type": "float",
+            "value": 19.75
+          },
+          {
+            "type": "float",
+            "value": 20.25
+          },
+          {
+            "type": "float",
+            "value": 19.75
+          },
+          {
+            "type": "float",
+            "value": 20.25
+          },
+          {
+            "type": "float",
+            "value": 20.75
+          },
+          {
+            "type": "float",
+            "value": 21.25
+          }
+        ]
+      },
+      "passed": true
+    },
+    "verb_configurations": [
+      {
+        "index": 0,
+        "requested": {
+          "conversion": 1,
+          "vdbclass": 0,
+          "vdbtype": "bool",
+          "vdbprecision": "32",
+          "prune": false,
+          "flood": false,
+          "activateinsidesdf": false
+        },
+        "stage": "destination",
+        "verb": {
+          "type": "SopVerb"
+        },
+        "baseline": {
+          "type": "dict",
+          "count": 28,
+          "items": [
+            {
+              "name": "activateinsidesdf",
+              "name_type": "str",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "adaptivity",
+              "name_type": "str",
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "name": "adaptivityfield",
+              "name_type": "str",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "adaptivityfieldname",
+              "name_type": "str",
+              "type": "str",
+              "value": ""
+            },
+            {
+              "name": "computenormals",
+              "name_type": "str",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "conversion",
+              "name_type": "str",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "edgetolerance",
+              "name_type": "str",
+              "type": "float",
+              "value": 0.5
+            },
+            {
+              "name": "flood",
+              "name_type": "str",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "fogisovalue",
+              "name_type": "str",
+              "type": "float",
+              "value": 0.5
+            },
+            {
+              "name": "group",
+              "name_type": "str",
+              "type": "str",
+              "value": ""
+            },
+            {
+              "name": "interiorgroup",
+              "name_type": "str",
+              "type": "str",
+              "value": "interior_polygons"
+            },
+            {
+              "name": "internaladaptivity",
+              "name_type": "str",
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "name": "invertmask",
+              "name_type": "str",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "isovalue",
+              "name_type": "str",
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "name": "prune",
+              "name_type": "str",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "seamlinegroup",
+              "name_type": "str",
+              "type": "str",
+              "value": "seam_polygons"
+            },
+            {
+              "name": "seampoints",
+              "name_type": "str",
+              "type": "str",
+              "value": "seam_points"
+            },
+            {
+              "name": "sharpenfeatures",
+              "name_type": "str",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "splitdisjointvolumes",
+              "name_type": "str",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "surfacegroup",
+              "name_type": "str",
+              "type": "str",
+              "value": "surface_polygons"
+            },
+            {
+              "name": "surfacemask",
+              "name_type": "str",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "surfacemaskname",
+              "name_type": "str",
+              "type": "str",
+              "value": ""
+            },
+            {
+              "name": "surfacemaskoffset",
+              "name_type": "str",
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "name": "tolerance",
+              "name_type": "str",
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "name": "transferattributes",
+              "name_type": "str",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "vdbclass",
+              "name_type": "str",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "vdbprecision",
+              "name_type": "str",
+              "type": "str",
+              "value": "none"
+            },
+            {
+              "name": "vdbtype",
+              "name_type": "str",
+              "type": "str",
+              "value": "none"
+            }
+          ]
+        },
+        "request_validation": {
+          "leaves": [
+            {
+              "name": "conversion",
+              "request_type": "int",
+              "stage": "completed",
+              "template_class": "MenuParmTemplate",
+              "components_type": "int",
+              "components": 1,
+              "index": 1,
+              "actual_token": "vdb",
+              "intended_token": "vdb"
+            },
+            {
+              "name": "vdbclass",
+              "request_type": "int",
+              "stage": "completed",
+              "template_class": "MenuParmTemplate",
+              "components_type": "int",
+              "components": 1,
+              "index": 0,
+              "actual_token": "none",
+              "intended_token": "none"
+            },
+            {
+              "name": "vdbtype",
+              "request_type": "str",
+              "stage": "completed",
+              "template_class": "StringParmTemplate",
+              "components_type": "int",
+              "components": 1
+            },
+            {
+              "name": "vdbprecision",
+              "request_type": "str",
+              "stage": "completed",
+              "template_class": "StringParmTemplate",
+              "components_type": "int",
+              "components": 1
+            },
+            {
+              "name": "prune",
+              "request_type": "bool",
+              "stage": "completed",
+              "template_class": "ToggleParmTemplate",
+              "components_type": "int",
+              "components": 1
+            },
+            {
+              "name": "flood",
+              "request_type": "bool",
+              "stage": "completed",
+              "template_class": "ToggleParmTemplate",
+              "components_type": "int",
+              "components": 1
+            },
+            {
+              "name": "activateinsidesdf",
+              "request_type": "bool",
+              "stage": "completed",
+              "template_class": "ToggleParmTemplate",
+              "components_type": "int",
+              "components": 1
+            }
+          ],
+          "complete": true
+        },
+        "vdbtype_tokens": {
+          "type": "tuple",
+          "length": 6,
+          "items": [
+            {
+              "type": "str",
+              "length": 4,
+              "value": "none",
+              "truncated": false
+            },
+            {
+              "type": "str",
+              "length": 5,
+              "value": "float",
+              "truncated": false
+            },
+            {
+              "type": "str",
+              "length": 3,
+              "value": "int",
+              "truncated": false
+            },
+            {
+              "type": "str",
+              "length": 4,
+              "value": "bool",
+              "truncated": false
+            },
+            {
+              "type": "str",
+              "length": 5,
+              "value": "vec3f",
+              "truncated": false
+            },
+            {
+              "type": "str",
+              "length": 5,
+              "value": "vec3i",
+              "truncated": false
+            }
+          ]
+        },
+        "vdbtype_menu_generator_metadata": {
+          "observation_started": true,
+          "type": "str",
+          "length": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "present": false
+        },
+        "vdbprecision_tokens": {
+          "type": "tuple",
+          "length": 3,
+          "items": [
+            {
+              "type": "str",
+              "length": 4,
+              "value": "none",
+              "truncated": false
+            },
+            {
+              "type": "str",
+              "length": 2,
+              "value": "32",
+              "truncated": false
+            },
+            {
+              "type": "str",
+              "length": 2,
+              "value": "64",
+              "truncated": false
+            }
+          ]
+        },
+        "vdbprecision_menu_generator_metadata": {
+          "observation_started": true,
+          "type": "str",
+          "length": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "present": false
+        },
+        "set_return": {
+          "type": "NoneType",
+          "value": null
+        },
+        "readback": {
+          "type": "dict",
+          "count": 28,
+          "items": [
+            {
+              "name": "activateinsidesdf",
+              "name_type": "str",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "adaptivity",
+              "name_type": "str",
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "name": "adaptivityfield",
+              "name_type": "str",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "adaptivityfieldname",
+              "name_type": "str",
+              "type": "str",
+              "value": ""
+            },
+            {
+              "name": "computenormals",
+              "name_type": "str",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "conversion",
+              "name_type": "str",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "edgetolerance",
+              "name_type": "str",
+              "type": "float",
+              "value": 0.5
+            },
+            {
+              "name": "flood",
+              "name_type": "str",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "fogisovalue",
+              "name_type": "str",
+              "type": "float",
+              "value": 0.5
+            },
+            {
+              "name": "group",
+              "name_type": "str",
+              "type": "str",
+              "value": ""
+            },
+            {
+              "name": "interiorgroup",
+              "name_type": "str",
+              "type": "str",
+              "value": "interior_polygons"
+            },
+            {
+              "name": "internaladaptivity",
+              "name_type": "str",
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "name": "invertmask",
+              "name_type": "str",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "isovalue",
+              "name_type": "str",
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "name": "prune",
+              "name_type": "str",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "seamlinegroup",
+              "name_type": "str",
+              "type": "str",
+              "value": "seam_polygons"
+            },
+            {
+              "name": "seampoints",
+              "name_type": "str",
+              "type": "str",
+              "value": "seam_points"
+            },
+            {
+              "name": "sharpenfeatures",
+              "name_type": "str",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "splitdisjointvolumes",
+              "name_type": "str",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "surfacegroup",
+              "name_type": "str",
+              "type": "str",
+              "value": "surface_polygons"
+            },
+            {
+              "name": "surfacemask",
+              "name_type": "str",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "surfacemaskname",
+              "name_type": "str",
+              "type": "str",
+              "value": ""
+            },
+            {
+              "name": "surfacemaskoffset",
+              "name_type": "str",
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "name": "tolerance",
+              "name_type": "str",
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "name": "transferattributes",
+              "name_type": "str",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "vdbclass",
+              "name_type": "str",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "vdbprecision",
+              "name_type": "str",
+              "type": "str",
+              "value": "32"
+            },
+            {
+              "name": "vdbtype",
+              "name_type": "str",
+              "type": "str",
+              "value": "bool"
+            }
+          ]
+        },
+        "destination": {
+          "type": "Geometry"
+        },
+        "empty": {
+          "stage": "vertices",
+          "points": {
+            "type": "int",
+            "value": 0
+          },
+          "primitives": {
+            "type": "int",
+            "value": 0
+          },
+          "vertices": {
+            "type": "int",
+            "value": 0
+          }
+        },
+        "post_execution_readback": {
+          "type": "dict",
+          "count": 28,
+          "items": [
+            {
+              "name": "activateinsidesdf",
+              "name_type": "str",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "adaptivity",
+              "name_type": "str",
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "name": "adaptivityfield",
+              "name_type": "str",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "adaptivityfieldname",
+              "name_type": "str",
+              "type": "str",
+              "value": ""
+            },
+            {
+              "name": "computenormals",
+              "name_type": "str",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "conversion",
+              "name_type": "str",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "edgetolerance",
+              "name_type": "str",
+              "type": "float",
+              "value": 0.5
+            },
+            {
+              "name": "flood",
+              "name_type": "str",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "fogisovalue",
+              "name_type": "str",
+              "type": "float",
+              "value": 0.5
+            },
+            {
+              "name": "group",
+              "name_type": "str",
+              "type": "str",
+              "value": ""
+            },
+            {
+              "name": "interiorgroup",
+              "name_type": "str",
+              "type": "str",
+              "value": "interior_polygons"
+            },
+            {
+              "name": "internaladaptivity",
+              "name_type": "str",
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "name": "invertmask",
+              "name_type": "str",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "isovalue",
+              "name_type": "str",
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "name": "prune",
+              "name_type": "str",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "seamlinegroup",
+              "name_type": "str",
+              "type": "str",
+              "value": "seam_polygons"
+            },
+            {
+              "name": "seampoints",
+              "name_type": "str",
+              "type": "str",
+              "value": "seam_points"
+            },
+            {
+              "name": "sharpenfeatures",
+              "name_type": "str",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "splitdisjointvolumes",
+              "name_type": "str",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "surfacegroup",
+              "name_type": "str",
+              "type": "str",
+              "value": "surface_polygons"
+            },
+            {
+              "name": "surfacemask",
+              "name_type": "str",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "surfacemaskname",
+              "name_type": "str",
+              "type": "str",
+              "value": ""
+            },
+            {
+              "name": "surfacemaskoffset",
+              "name_type": "str",
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "name": "tolerance",
+              "name_type": "str",
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "name": "transferattributes",
+              "name_type": "str",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "vdbclass",
+              "name_type": "str",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "vdbprecision",
+              "name_type": "str",
+              "type": "str",
+              "value": "32"
+            },
+            {
+              "name": "vdbtype",
+              "name_type": "str",
+              "type": "str",
+              "value": "bool"
+            }
+          ]
+        },
+        "configuration_preserved": true
+      }
+    ],
+    "executions": [
+      {
+        "operation": "float_to_boolean_vdb",
+        "destination_index": 0,
+        "stage": "original_points",
+        "return": {
+          "type": "NoneType",
+          "value": null
+        },
+        "points": {
+          "type": "int",
+          "value": 1
+        },
+        "primitives": {
+          "type": "int",
+          "value": 1
+        },
+        "vertices": {
+          "type": "int",
+          "value": 1
+        },
+        "primitive_collection": {
+          "type": "tuple",
+          "length": 1,
+          "items": [
+            {
+              "type": "VDB"
+            }
+          ]
+        },
+        "primitive_class": "VDB",
+        "primitive_owner": {
+          "type": "Geometry"
+        },
+        "owner_equal": false,
+        "retained_geometry_membership": true,
+        "original_points": {
+          "type": "tuple",
+          "length": 1,
+          "items": [
+            {
+              "type": "Point"
+            }
+          ]
+        },
+        "before_reads": {
+          "stage": "passed",
+          "points": {
+            "type": "int",
+            "value": 1
+          },
+          "primitives": {
+            "type": "int",
+            "value": 1
+          },
+          "vertices": {
+            "type": "int",
+            "value": 1
+          },
+          "primitive_collection": {
+            "type": "tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "VDB"
+              }
+            ]
+          },
+          "primitive_class": "VDB",
+          "primitive_owner": {
+            "type": "Geometry"
+          },
+          "owner_equal": false,
+          "retained_geometry_membership": true,
+          "points_collection": {
+            "type": "tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "Point"
+              }
+            ]
+          },
+          "origin_readback": {
+            "stage": "captured",
+            "components": [
+              {
+                "index": 0,
+                "stage": "captured",
+                "observation": {
+                  "type": "float",
+                  "value": -0.75
+                }
+              },
+              {
+                "index": 1,
+                "stage": "captured",
+                "observation": {
+                  "type": "float",
+                  "value": -0.75
+                }
+              },
+              {
+                "index": 2,
+                "stage": "captured",
+                "observation": {
+                  "type": "float",
+                  "value": -0.75
+                }
+              }
+            ]
+          },
+          "origin": {
+            "type": "Vector3"
+          },
+          "origin_length": {
+            "type": "int",
+            "value": 3
+          },
+          "origin_components": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "float",
+                "value": -0.75
+              },
+              {
+                "type": "float",
+                "value": -0.75
+              },
+              {
+                "type": "float",
+                "value": -0.75
+              }
+            ]
+          },
+          "storage": {
+            "stage": "passed",
+            "return": {
+              "type": "EnumValue"
+            },
+            "enum_name": {
+              "type": "str",
+              "length": 7,
+              "value": "Boolean",
+              "truncated": false
+            },
+            "public_storage_binding": true
+          },
+          "active_count": {
+            "stage": "passed",
+            "return": {
+              "type": "int",
+              "value": 64
+            }
+          },
+          "resolution": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "int",
+                "value": 4
+              },
+              {
+                "type": "int",
+                "value": 4
+              },
+              {
+                "type": "int",
+                "value": 4
+              }
+            ]
+          },
+          "active_bounds": {
+            "stage": "passed",
+            "return": {
+              "type": "BoundingBox"
+            },
+            "minimum_readback": {
+              "stage": "captured",
+              "components": [
+                {
+                  "index": 0,
+                  "stage": "captured",
+                  "observation": {
+                    "type": "float",
+                    "value": 0.0
+                  }
+                },
+                {
+                  "index": 1,
+                  "stage": "captured",
+                  "observation": {
+                    "type": "float",
+                    "value": 0.0
+                  }
+                },
+                {
+                  "index": 2,
+                  "stage": "captured",
+                  "observation": {
+                    "type": "float",
+                    "value": 0.0
+                  }
+                }
+              ]
+            },
+            "minimum": {
+              "type": "Vector3"
+            },
+            "minimum_length": {
+              "type": "int",
+              "value": 3
+            },
+            "minimum_components": {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                }
+              ]
+            },
+            "maximum_readback": {
+              "stage": "captured",
+              "components": [
+                {
+                  "index": 0,
+                  "stage": "captured",
+                  "observation": {
+                    "type": "float",
+                    "value": 4.0
+                  }
+                },
+                {
+                  "index": 1,
+                  "stage": "captured",
+                  "observation": {
+                    "type": "float",
+                    "value": 4.0
+                  }
+                },
+                {
+                  "index": 2,
+                  "stage": "captured",
+                  "observation": {
+                    "type": "float",
+                    "value": 4.0
+                  }
+                }
+              ]
+            },
+            "maximum": {
+              "type": "Vector3"
+            },
+            "maximum_length": {
+              "type": "int",
+              "value": 3
+            },
+            "maximum_components": {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 4.0
+                },
+                {
+                  "type": "float",
+                  "value": 4.0
+                },
+                {
+                  "type": "float",
+                  "value": 4.0
+                }
+              ]
+            }
+          }
+        },
+        "after_reads": {
+          "stage": "passed",
+          "points": {
+            "type": "int",
+            "value": 1
+          },
+          "primitives": {
+            "type": "int",
+            "value": 1
+          },
+          "vertices": {
+            "type": "int",
+            "value": 1
+          },
+          "primitive_collection": {
+            "type": "tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "VDB"
+              }
+            ]
+          },
+          "primitive_class": "VDB",
+          "primitive_owner": {
+            "type": "Geometry"
+          },
+          "owner_equal": false,
+          "retained_geometry_membership": true,
+          "points_collection": {
+            "type": "tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "Point"
+              }
+            ]
+          },
+          "origin_readback": {
+            "stage": "captured",
+            "components": [
+              {
+                "index": 0,
+                "stage": "captured",
+                "observation": {
+                  "type": "float",
+                  "value": -0.75
+                }
+              },
+              {
+                "index": 1,
+                "stage": "captured",
+                "observation": {
+                  "type": "float",
+                  "value": -0.75
+                }
+              },
+              {
+                "index": 2,
+                "stage": "captured",
+                "observation": {
+                  "type": "float",
+                  "value": -0.75
+                }
+              }
+            ]
+          },
+          "origin": {
+            "type": "Vector3"
+          },
+          "origin_length": {
+            "type": "int",
+            "value": 3
+          },
+          "origin_components": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "float",
+                "value": -0.75
+              },
+              {
+                "type": "float",
+                "value": -0.75
+              },
+              {
+                "type": "float",
+                "value": -0.75
+              }
+            ]
+          },
+          "storage": {
+            "stage": "passed",
+            "return": {
+              "type": "EnumValue"
+            },
+            "enum_name": {
+              "type": "str",
+              "length": 7,
+              "value": "Boolean",
+              "truncated": false
+            },
+            "public_storage_binding": true
+          },
+          "active_count": {
+            "stage": "passed",
+            "return": {
+              "type": "int",
+              "value": 64
+            }
+          },
+          "resolution": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "int",
+                "value": 4
+              },
+              {
+                "type": "int",
+                "value": 4
+              },
+              {
+                "type": "int",
+                "value": 4
+              }
+            ]
+          },
+          "active_bounds": {
+            "stage": "passed",
+            "return": {
+              "type": "BoundingBox"
+            },
+            "minimum_readback": {
+              "stage": "captured",
+              "components": [
+                {
+                  "index": 0,
+                  "stage": "captured",
+                  "observation": {
+                    "type": "float",
+                    "value": 0.0
+                  }
+                },
+                {
+                  "index": 1,
+                  "stage": "captured",
+                  "observation": {
+                    "type": "float",
+                    "value": 0.0
+                  }
+                },
+                {
+                  "index": 2,
+                  "stage": "captured",
+                  "observation": {
+                    "type": "float",
+                    "value": 0.0
+                  }
+                }
+              ]
+            },
+            "minimum": {
+              "type": "Vector3"
+            },
+            "minimum_length": {
+              "type": "int",
+              "value": 3
+            },
+            "minimum_components": {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                }
+              ]
+            },
+            "maximum_readback": {
+              "stage": "captured",
+              "components": [
+                {
+                  "index": 0,
+                  "stage": "captured",
+                  "observation": {
+                    "type": "float",
+                    "value": 4.0
+                  }
+                },
+                {
+                  "index": 1,
+                  "stage": "captured",
+                  "observation": {
+                    "type": "float",
+                    "value": 4.0
+                  }
+                },
+                {
+                  "index": 2,
+                  "stage": "captured",
+                  "observation": {
+                    "type": "float",
+                    "value": 4.0
+                  }
+                }
+              ]
+            },
+            "maximum": {
+              "type": "Vector3"
+            },
+            "maximum_length": {
+              "type": "int",
+              "value": 3
+            },
+            "maximum_components": {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 4.0
+                },
+                {
+                  "type": "float",
+                  "value": 4.0
+                },
+                {
+                  "type": "float",
+                  "value": 4.0
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "source_after": {
+      "stage": "all_values",
+      "points": {
+        "type": "int",
+        "value": 1
+      },
+      "primitives": {
+        "type": "int",
+        "value": 1
+      },
+      "vertices": {
+        "type": "int",
+        "value": 1
+      },
+      "primitive_collection": {
+        "type": "tuple",
+        "length": 1,
+        "items": [
+          {
+            "type": "Volume"
+          }
+        ]
+      },
+      "primitive_class": "Volume",
+      "primitive_owner": {
+        "type": "Geometry"
+      },
+      "owner_equal": false,
+      "retained_geometry_membership": true,
+      "resolution": {
+        "type": "tuple",
+        "length": 3,
+        "items": [
+          {
+            "type": "int",
+            "value": 4
+          },
+          {
+            "type": "int",
+            "value": 4
+          },
+          {
+            "type": "int",
+            "value": 4
+          }
+        ]
+      },
+      "bounds": {
+        "type": "BoundingBox"
+      },
+      "bounds_min_readback": {
+        "stage": "captured",
+        "components": [
+          {
+            "index": 0,
+            "stage": "captured",
+            "observation": {
+              "type": "float",
+              "value": -1.0
+            }
+          },
+          {
+            "index": 1,
+            "stage": "captured",
+            "observation": {
+              "type": "float",
+              "value": -1.0
+            }
+          },
+          {
+            "index": 2,
+            "stage": "captured",
+            "observation": {
+              "type": "float",
+              "value": -1.0
+            }
+          }
+        ]
+      },
+      "bounds_min": {
+        "type": "Vector3"
+      },
+      "bounds_min_length": {
+        "type": "int",
+        "value": 3
+      },
+      "bounds_min_components": {
+        "type": "tuple",
+        "length": 3,
+        "items": [
+          {
+            "type": "float",
+            "value": -1.0
+          },
+          {
+            "type": "float",
+            "value": -1.0
+          },
+          {
+            "type": "float",
+            "value": -1.0
+          }
+        ]
+      },
+      "bounds_max_readback": {
+        "stage": "captured",
+        "components": [
+          {
+            "index": 0,
+            "stage": "captured",
+            "observation": {
+              "type": "float",
+              "value": 1.0
+            }
+          },
+          {
+            "index": 1,
+            "stage": "captured",
+            "observation": {
+              "type": "float",
+              "value": 1.0
+            }
+          },
+          {
+            "index": 2,
+            "stage": "captured",
+            "observation": {
+              "type": "float",
+              "value": 1.0
+            }
+          }
+        ]
+      },
+      "bounds_max": {
+        "type": "Vector3"
+      },
+      "bounds_max_length": {
+        "type": "int",
+        "value": 3
+      },
+      "bounds_max_components": {
+        "type": "tuple",
+        "length": 3,
+        "items": [
+          {
+            "type": "float",
+            "value": 1.0
+          },
+          {
+            "type": "float",
+            "value": 1.0
+          },
+          {
+            "type": "float",
+            "value": 1.0
+          }
+        ]
+      },
+      "points_collection": {
+        "type": "tuple",
+        "length": 1,
+        "items": [
+          {
+            "type": "Point"
+          }
+        ]
+      },
+      "origin_readback": {
+        "stage": "captured",
+        "components": [
+          {
+            "index": 0,
+            "stage": "captured",
+            "observation": {
+              "type": "float",
+              "value": 0.0
+            }
+          },
+          {
+            "index": 1,
+            "stage": "captured",
+            "observation": {
+              "type": "float",
+              "value": 0.0
+            }
+          },
+          {
+            "index": 2,
+            "stage": "captured",
+            "observation": {
+              "type": "float",
+              "value": 0.0
+            }
+          }
+        ]
+      },
+      "origin": {
+        "type": "Vector3"
+      },
+      "origin_length": {
+        "type": "int",
+        "value": 3
+      },
+      "origin_components": {
+        "type": "tuple",
+        "length": 3,
+        "items": [
+          {
+            "type": "float",
+            "value": 0.0
+          },
+          {
+            "type": "float",
+            "value": 0.0
+          },
+          {
+            "type": "float",
+            "value": 0.0
+          }
+        ]
+      },
+      "storage": {
+        "type": "EnumValue"
+      },
+      "storage_name": {
+        "type": "str",
+        "length": 5,
+        "value": "Float",
+        "truncated": false
+      },
+      "all_values": {
+        "type": "tuple",
+        "length": 64,
+        "items": [
+          {
+            "type": "float",
+            "value": 10.75
+          },
+          {
+            "type": "float",
+            "value": 11.25
+          },
+          {
+            "type": "float",
+            "value": 11.75
+          },
+          {
+            "type": "float",
+            "value": 12.25
+          },
+          {
+            "type": "float",
+            "value": 11.75
+          },
+          {
+            "type": "float",
+            "value": 12.25
+          },
+          {
+            "type": "float",
+            "value": 12.75
+          },
+          {
+            "type": "float",
+            "value": 13.25
+          },
+          {
+            "type": "float",
+            "value": 12.75
+          },
+          {
+            "type": "float",
+            "value": 13.25
+          },
+          {
+            "type": "float",
+            "value": 13.75
+          },
+          {
+            "type": "float",
+            "value": 14.25
+          },
+          {
+            "type": "float",
+            "value": 13.75
+          },
+          {
+            "type": "float",
+            "value": 14.25
+          },
+          {
+            "type": "float",
+            "value": 14.75
+          },
+          {
+            "type": "float",
+            "value": 15.25
+          },
+          {
+            "type": "float",
+            "value": 12.75
+          },
+          {
+            "type": "float",
+            "value": 13.25
+          },
+          {
+            "type": "float",
+            "value": 13.75
+          },
+          {
+            "type": "float",
+            "value": 14.25
+          },
+          {
+            "type": "float",
+            "value": 13.75
+          },
+          {
+            "type": "float",
+            "value": 14.25
+          },
+          {
+            "type": "float",
+            "value": 14.75
+          },
+          {
+            "type": "float",
+            "value": 15.25
+          },
+          {
+            "type": "float",
+            "value": 14.75
+          },
+          {
+            "type": "float",
+            "value": 15.25
+          },
+          {
+            "type": "float",
+            "value": 15.75
+          },
+          {
+            "type": "float",
+            "value": 16.25
+          },
+          {
+            "type": "float",
+            "value": 15.75
+          },
+          {
+            "type": "float",
+            "value": 16.25
+          },
+          {
+            "type": "float",
+            "value": 16.75
+          },
+          {
+            "type": "float",
+            "value": 17.25
+          },
+          {
+            "type": "float",
+            "value": 14.75
+          },
+          {
+            "type": "float",
+            "value": 15.25
+          },
+          {
+            "type": "float",
+            "value": 15.75
+          },
+          {
+            "type": "float",
+            "value": 16.25
+          },
+          {
+            "type": "float",
+            "value": 15.75
+          },
+          {
+            "type": "float",
+            "value": 16.25
+          },
+          {
+            "type": "float",
+            "value": 16.75
+          },
+          {
+            "type": "float",
+            "value": 17.25
+          },
+          {
+            "type": "float",
+            "value": 16.75
+          },
+          {
+            "type": "float",
+            "value": 17.25
+          },
+          {
+            "type": "float",
+            "value": 17.75
+          },
+          {
+            "type": "float",
+            "value": 18.25
+          },
+          {
+            "type": "float",
+            "value": 17.75
+          },
+          {
+            "type": "float",
+            "value": 18.25
+          },
+          {
+            "type": "float",
+            "value": 18.75
+          },
+          {
+            "type": "float",
+            "value": 19.25
+          },
+          {
+            "type": "float",
+            "value": 16.75
+          },
+          {
+            "type": "float",
+            "value": 17.25
+          },
+          {
+            "type": "float",
+            "value": 17.75
+          },
+          {
+            "type": "float",
+            "value": 18.25
+          },
+          {
+            "type": "float",
+            "value": 17.75
+          },
+          {
+            "type": "float",
+            "value": 18.25
+          },
+          {
+            "type": "float",
+            "value": 18.75
+          },
+          {
+            "type": "float",
+            "value": 19.25
+          },
+          {
+            "type": "float",
+            "value": 18.75
+          },
+          {
+            "type": "float",
+            "value": 19.25
+          },
+          {
+            "type": "float",
+            "value": 19.75
+          },
+          {
+            "type": "float",
+            "value": 20.25
+          },
+          {
+            "type": "float",
+            "value": 19.75
+          },
+          {
+            "type": "float",
+            "value": 20.25
+          },
+          {
+            "type": "float",
+            "value": 20.75
+          },
+          {
+            "type": "float",
+            "value": 21.25
+          }
+        ]
+      },
+      "passed": true
+    },
+    "input_preservation": {
+      "external-evidence/vdb-boolean-scalar-diagnostic-proposal-20261209.md": true,
+      "external-evidence/vdb-gradient-bool-failure-diagnosis-review-20261209.json": true,
+      "external-evidence/vdb-gradient-bool-primary-range-specification-20261209.json": true,
+      "external-evidence/vdb-gradient-bool-failed-outcome-20261209.json": true,
+      "external-evidence/vdb-gradient-bool-native-run-result-20261209.json": true,
+      "external-evidence/vdb-gradient-bool-delivery-readback-20261209.json": true,
+      "external-evidence/vdb-gradient-bool-task-20261209.json": true,
+      "houdini/tests/integration/vdb-gradient-bool-evidence.json": true,
+      "houdini/tests/integration/vdb-float-reads-evidence.json": true,
+      "houdini/annotate/public-integration-map.json": true,
+      "houdini/tests/integration/annotation-priority-audit.json": true,
+      "houdini/annotations/hou.pyi": true,
+      "houdini/stubs/hou-stubs/__init__.pyi": true,
+      "repository/docs/adr/0001-houdini-integration.md": true,
+      "HFS/houdini/python3.13libs/hou.py": true,
+      "HFS/houdini/python3.13libs/_hou.so": true,
+      "HFS/houdini/python3.13libs/_pdg.so": true,
+      "houdini/tests/integration/hou_retained_cleanup_native.py": true,
+      "houdini/tests/integration/nanovdb_buffer_native_v4.py": true,
+      "houdini/tests/integration/geometry_attribute_buffer_native.py": true
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 15.146613869001158,
+    "plan_sha256": "c3631e8c6237d3fd5fbb0daf8e889867d60c7431cff01ec3e53f42c2dab954bd",
+    "source_revision": "02876f3adba15bf8d99566e90996824dd4a92131",
+    "root": "external-evidence/vdb-boolean-scalar-diagnostic-8e7f413425eb4c72a3157726f8131342",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "eb4ec9ee651443a5cf917b177310b3afcbcba0f0811d78a62fe95208d427b095",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "77dfedcdf3c976f43b361b5a8975f7f96b9e58b0e31a2a2e8665ec457d3820bc",
+    "source_input_custody_unchanged": true
+  },
+  "counts": {
+    "historical_native_links": 1241,
+    "historical_installed_links": 1295,
+    "cumulative_newly_typed_unique_owners": 166,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "native_usage_delta": 0,
+    "installed_usage_delta": 0
+  },
+  "completed_ratios": {
+    "diagnostic_attempts_complete": "1/1",
+    "classified_scalar_observations": "2/2",
+    "new_owner_gates": "0/1",
+    "source_states": "2/2",
+    "destination_metadata_states": "2/2",
+    "owned_geometry_clears": "2/2",
+    "checker_runs": "0/0",
+    "builds": "0/0",
+    "installations": "0/0"
+  },
+  "limits": [
+    "One new Boolean-only diagnostic completed in 15.146613869001158 seconds. The independent Float4x4x4 donor retained all64 positive affine values; one supported Boolean conversion created an actual Boolean VDB with64 active voxels, resolution4x4x4 and exclusive index bounds0..4. Public hou.VDB.voxel returned the exact float0.0 independently at(0,0,0) and(3,3,3). These are observations, not adopted expected values or successful new owner gates.",
+    "Both complete donor states and both destination metadata states passed, including actual public Boolean storage binding, retained point/topology/counts/resolution/bounds. All41 source/default/initializer/module binding guards, provider/input custody and verb parameter preservation passed; both geometries cleared and scene/context/alarm/process/license restoration passed. No child remains. No gradient or range replay.",
+    "Two readable scalar cells distinguish availability there from the earlier empty range result. They do not establish all64 values, Boolean conversion truth semantics, why the range is empty, a supported exception contract, purity or a Houdini-wide defect. Float return observations agree with the existing scalar annotation. The original failed native attempt and missing destination-after evidence remain immutable; issue619 native owner acceptance stays0/2.",
+    "No new checker, build or installation. Reuse the actual installed scalar/VDB evidence, PR620 two-reader proof and both retained full profiles with2165 unchanged package bytes and hrecipes.rtypes provider checks. Source-shadow checks earn no installed credit. Native and installed owner-link deltas0/0; newly typed, signature and discovery deltas0; delivered totals1241/1295 and166 cumulative newly typed unique owners unchanged.",
+    "Coarse mapped9246/9246 and selected593/593 are finite cohorts, not the full public denominator; live498 mapping dispositions/frozen499 cohort are not missing annotations. All four completion milestones and four integer dense Volume extrema questions remain open. No route rejection or unsupported public-denominator completion claim follows from this diagnostic."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/vdb-boolean-scalar-diagnostic-proposal-20261209.md": "c796d587b3d6717b25b6f965c744e075b2cd4b0136e3eb6130a5eacc9a03fa48",
+    "external-evidence/vdb-boolean-scalar-diagnostic-inputs-20261209.json": "c3631e8c6237d3fd5fbb0daf8e889867d60c7431cff01ec3e53f42c2dab954bd",
+    "external-evidence/vdb-boolean-scalar-diagnostic-native-execution-review-20261209.json": "df74b5d03aa862f6d8fa5526f739e685697cc3e19d4cc39579dc54c84df45539",
+    "external-evidence/vdb-boolean-scalar-diagnostic-task-20261209.json": "3ad9eba89bb962cfe3a8d45b2bfb0597cec4008efdad1bfab28c8750dd81d884",
+    "external-evidence/run_vdb_boolean_scalar_diagnostic_native.py": "eb4ec9ee651443a5cf917b177310b3afcbcba0f0811d78a62fe95208d427b095",
+    "external-evidence/vdb_boolean_scalar_diagnostic_native.py": "e552b222d4268376e996b52a8a5e82383946ff523b728649a22ef8916d8f2af9",
+    "external-evidence/vdb-boolean-scalar-diagnostic-native-run-result-20261209.json": "46e9e2c529822fc3f7828a2f417b772d5c39f82e2b679d05319466a40e2fbc5d",
+    "external-evidence/vdb-gradient-bool-failure-diagnosis-review-20261209.json": "de22e2cfc42d8b72a6e2f9aee30fe57b3ec931940b7ee9d1379145a470437e92",
+    "external-evidence/vdb-gradient-bool-primary-range-specification-20261209.json": "ca69ffbe5db1eca4d09efcdd78a9fdc863fce621dca9b98fd493261f3544c32a",
+    "external-evidence/vdb-gradient-bool-failed-outcome-20261209.json": "d2f33454aae297bf27226b9b48ac51fb4c9d8e270f12dd44004ec37de51a2aab",
+    "external-evidence/vdb-gradient-bool-native-run-result-20261209.json": "619349177993a46287d5a36bc697de8e4721ba307d5b11b05dc18ec75acf77ac",
+    "external-evidence/vdb-gradient-bool-delivery-readback-20261209.json": "0bb93b3f39bf31a8d5b8fda3e494fd27ccabbc15df14b368e6868b501c108c28",
+    "external-evidence/vdb-gradient-bool-task-20261209.json": "f23f6ff60aa8a4a4ba72e2cb2b61f3df4d4a7c1f253476926c343f9d769bab02",
+    "houdini/tests/integration/vdb-gradient-bool-evidence.json": "11ce6c290e7c2e77b544f1f1710907e3521f90eaf8efe44ef2537dda39e6f109",
+    "houdini/tests/integration/vdb-float-reads-evidence.json": "e8f82d2574e631161a938942e23bda24cbbe20a724d0ca684ff47b63725b49f1",
+    "houdini/annotate/public-integration-map.json": "e694f77cb59659c6cf52f99cc546394216fba975e8b0343820b169257b84685d",
+    "houdini/tests/integration/annotation-priority-audit.json": "2c305086b90c66d4ecbd05b288ac8f3bfcc04bb6c474c325008282dc9a48f402",
+    "houdini/annotations/hou.pyi": "f058408afeb543bac39b7dcd7d598e48f4dda0f631821e2f45d558af72a310f7",
+    "houdini/stubs/hou-stubs/__init__.pyi": "ce86ec5bff4e2f1a3d56db831f703be82e98e12f858577380b1fc2bd6b56f513",
+    "repository/docs/adr/0001-houdini-integration.md": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471",
+    "HFS/houdini/python3.13libs/hou.py": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+    "HFS/houdini/python3.13libs/_hou.so": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+    "HFS/houdini/python3.13libs/_pdg.so": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+    "houdini/tests/integration/hou_retained_cleanup_native.py": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+    "houdini/tests/integration/nanovdb_buffer_native_v4.py": "d9bb643d729aac217485db1f99a4151fcc7fac0b31d47de036e7421c114acb65",
+    "houdini/tests/integration/geometry_attribute_buffer_native.py": "62c6cc30864dd7b15650fbee11fb150742cfdc7de1e93e57bb5e92a4b0ad1cbd",
+    "external-evidence/vdb-boolean-scalar-diagnostic-8e7f413425eb4c72a3157726f8131342/native.json": "f96eb001a1d04bcfa23145b33f4c67a11a6d86a58f367f544b85c643d5765e62",
+    "external-evidence/vdb-boolean-scalar-diagnostic-8e7f413425eb4c72a3157726f8131342/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/vdb-boolean-scalar-diagnostic-8e7f413425eb4c72a3157726f8131342/receipt.json": "77dfedcdf3c976f43b361b5a8975f7f96b9e58b0e31a2a2e8665ec457d3820bc"
+  },
+  "next_action": "Reassess one concrete full-public discovery or annotation-precision gap using the retained completion assessment before another usage family. Boolean scalar availability at two cells is established; Boolean conversion semantics and the failed range hypothesis remain unresolved. No unchanged range replay, fitted zero-value oracle or annotation correction. Issue619 native owners remain0/2 and installed2/2. Preserve four integer dense Volume questions and all four full-goal milestones; full public unique-owner denominator unknown. Continue autonomously on the actual stack tip."
+}
