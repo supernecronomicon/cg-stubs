@@ -3483,3 +3483,15 @@ Both actual installed profiles remove seven original precision failures, pass se
 Seven newly linked historical rows per measure bring counts to 889 native / 911 installed. Cumulative newly typed stays 166; 499 unresolved historical identities is not an annotation-gap count. New-target installed 5/native 0 separate. Full unique denominator unknown; all four completion milestones remain open.
 
 Resume: Assess remaining named annotation defects against ready public-discovery and generation prerequisites with the sole medium reviewer. Full denominator and fresh whole generation remain open. Held UI/public hou.qt and Tractor prerequisites unchanged; no unchanged probe. Continue the full public hou+pdg goal autonomously above this draft tip; no merge or new third-party dependency.
+
+### Preserve component counts in pixel and performance-event results
+
+Two existing return annotations now preserve component counts: four floats for ImageLayer.bufferIndexV4 and two for PerfMonEvent.stop. Two existing-signature improvements; zero newly typed owners or discoveries. Other declarations remain unchanged.
+
+Exact current main/cold implementations separately establish the successful dimensions. One native attempt passed 3/3 finite results: two independently specified RGBA pixels and one recorded event. Both owned layers closed and the active owned profile was cancelled after the event stopped once. Provider, code/library, recording-state, scene, graph-context, source and endpoint checks passed. No exact elapsed-time, positivity, memory-sign or performance claim.
+
+Both actual installed profiles remove two original precision failures, pass two exact assertions and two broad assignments, and reject four dimension/element mismatches. All 116 prior registered expectations remain unchanged, including six intentionally obsolete broad state equalities. There are 118 additional/120 total caller keys, 26 actual providers including hrecipes.rtypes, 2165 matching source/wheel/consumer files and 2168 verified RECORD entries. One own-wheel build and offline/no-dependencies uv installation. No source-shadow validation or fresh whole-generation claim.
+
+Two newly linked historical rows per measure bring counts to 891 native / 913 installed. Cumulative newly typed stays 166; 499 unresolved historical identities is not an annotation-gap count. New-target installed 5/native 0 separate. Full unique denominator unknown; all four completion milestones remain open.
+
+Resume: Assess remaining named annotation defects against ready public-discovery and generation prerequisites with the sole medium reviewer. Full denominator and fresh whole generation remain open. Held UI/public hou.qt and Tractor prerequisites unchanged; no unchanged probe. Continue the full public hou+pdg goal autonomously above this draft tip; no merge or new third-party dependency.
