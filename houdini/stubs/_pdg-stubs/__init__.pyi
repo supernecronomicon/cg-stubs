@@ -2267,7 +2267,14 @@ class Dictionary:
 
         Merges or replaces the contents of this dictionary with the input string representation of a Python dict
         """
-    def get(self, key: str, default: _T | None = ...) -> _DictValue | _T | None:
+    @typing.overload
+    def get(self, key: str) -> _DictValue | None:
+        """get(self: _pdg.Dictionary, key: str, default: object = None) -> object
+
+        Looks up an entry in the dictionary by key
+        """
+    @typing.overload
+    def get(self, key: str, default: _T) -> _DictValue | _T:
         """get(self: _pdg.Dictionary, key: str, default: object = None) -> object
 
         Looks up an entry in the dictionary by key
@@ -2282,7 +2289,14 @@ class Dictionary:
 
         Returns a view into the keys in the dictionary
         """
-    def pop(self, key: str, default: _T | None = ...) -> _DictValue | _T | None:
+    @typing.overload
+    def pop(self, key: str) -> _DictValue | None:
+        """pop(self: _pdg.Dictionary, key: str, default: object = None) -> object
+
+        Removes and returns the value with the specified key, or returns the default value if the key isn't found
+        """
+    @typing.overload
+    def pop(self, key: str, default: _T) -> _DictValue | _T:
         """pop(self: _pdg.Dictionary, key: str, default: object = None) -> object
 
         Removes and returns the value with the specified key, or returns the default value if the key isn't found
