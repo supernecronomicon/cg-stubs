@@ -48,8 +48,11 @@ def declaration_index(stubs):
                 overlay = Path(module_overlay.name)
             text = path.read_text()
             fingerprints[str(rel)] = digest(path)
+            loose_items_found = loose_items(text)
             loose = {item.split('  (', 1)[0].removeprefix('def ')
-                     for item in loose_items(text) if item.startswith('def ')}
+                     for item in loose_items_found if item.startswith('def ')}
+            loose_fields = {item.split(':', 1)[0] for item in loose_items_found
+                            if not item.startswith('def ')}
 
             def walk(body, scope=''):
                 for node in body:
@@ -152,6 +155,97 @@ def declaration_index(stubs):
                 if module_bindings[annotation.split('.')[0]] == len(lines)
                 and module_bindings['*'] == len(star_lines)
                 and (not star_lines or max(star_lines) < max(lines))}
+
+            # Callable fields use the same explicit binding authority as class
+            # aliases. A spelling alone cannot establish a typing origin.
+            callable_imports = {}
+            for node in tree.body:
+                if isinstance(node, ast.ImportFrom) and not node.level:
+                    for item in node.names:
+                        if ((node.module == 'typing' and item.name in ('ClassVar', 'Callable'))
+                                or (node.module == 'collections.abc' and item.name == 'Callable')):
+                            key = item.asname or item.name
+                            callable_imports.setdefault(key, []).append((item.name, node.lineno))
+                elif isinstance(node, ast.Import):
+                    for item in node.names:
+                        if item.name in ('typing', 'collections.abc'):
+                            prefix = item.asname or item.name
+                            kinds = ('ClassVar', 'Callable') if item.name == 'typing' else ('Callable',)
+                            for kind in kinds:
+                                callable_imports.setdefault(prefix + '.' + kind, []).append((kind, node.lineno))
+            # Attribute writes can replace imported module members without
+            # rebinding the module name itself. Reject those qualified roots.
+            attribute_writes = set()
+            for node in ast.walk(tree):
+                if isinstance(node, ast.Attribute) and isinstance(node.ctx, (ast.Store, ast.Del)):
+                    attribute_writes.add(ast.unparse(node).split('.')[0])
+            callable_origins = {
+                spelling: (entries[0][0], max(line for _, line in entries))
+                for spelling, entries in callable_imports.items()
+                if len({kind for kind, _ in entries}) == 1
+                and module_bindings[spelling.split('.')[0]] == len(entries)
+                and spelling.split('.')[0] not in attribute_writes
+                and module_bindings['*'] == len(star_lines)
+                and (not star_lines or max(star_lines) < max(line for _, line in entries))}
+
+            def supported_type(node, container=False):
+                # Deliberately bounded syntax, not a new type evaluator. Unsupported
+                # annotations stay out of this correspondence index.
+                if isinstance(node, ast.Name):
+                    return True
+                if isinstance(node, ast.Attribute):
+                    return supported_type(node.value)
+                if isinstance(node, ast.Constant):
+                    return node.value is None
+                if isinstance(node, ast.BinOp) and isinstance(node.op, ast.BitOr):
+                    return supported_type(node.left) and supported_type(node.right)
+                if isinstance(node, ast.Subscript):
+                    return supported_type(node.value) and supported_type(node.slice, container=True)
+                if container and isinstance(node, (ast.Tuple, ast.List)):
+                    return all(supported_type(item, container=True) for item in node.elts)
+                return False
+
+            def callable_fields(body, scope='', shadowed=()):
+                bindings = scope_bindings(body)
+                def imported(node, kind, line):
+                    spelling = ast.unparse(node)
+                    origin = callable_origins.get(spelling)
+                    root = spelling.split('.')[0]
+                    return (origin is not None and origin[0] == kind and line > origin[1]
+                            and root not in bindings and not any(root in names for names in shadowed))
+                for node in body:
+                    if isinstance(node, ast.ClassDef) and bindings[node.name] == 1:
+                        callable_fields(node.body, scope + node.name + '.',
+                                        (*shadowed, set(bindings) if scope else set()))
+                    elif (scope and isinstance(node, ast.AnnAssign)
+                          and isinstance(node.target, ast.Name) and bindings[node.target.id] == 1
+                          and not bindings['*']):
+                        outer = node.annotation
+                        if not (isinstance(outer, ast.Subscript)
+                                and imported(outer.value, 'ClassVar', node.lineno)):
+                            continue
+                        inner = outer.slice
+                        if not (isinstance(inner, ast.Subscript)
+                                and imported(inner.value, 'Callable', node.lineno)
+                                and isinstance(inner.slice, ast.Tuple) and len(inner.slice.elts) == 2):
+                            continue
+                        params, result = inner.slice.elts
+                        if not (isinstance(params, ast.List)
+                                or isinstance(params, ast.Constant) and params.value is Ellipsis):
+                            continue
+                        if not supported_type(result) or (isinstance(params, ast.List)
+                                and not all(supported_type(item) for item in params.elts)):
+                            continue
+                        local = scope + node.target.id
+                        declarations[module + '.' + local] = {
+                            'file': 'stubs/' + str(rel), 'line': node.lineno,
+                            'correction_owner': ('annotations/' + str(overlay))
+                                if (HOUDINI / 'annotations' / overlay).exists()
+                                else ('stubgen_houdini.py' if package == 'hou-stubs' else 'stubgen_houdini_libs.py'),
+                            'annotation_status': 'needs_annotation'
+                                if local in loose_fields or isinstance(params, ast.Constant)
+                                else 'annotated_by_existing_check'}
+            callable_fields(tree.body)
 
             class_symbols, alias_symbols = {}, set()
             def collect_class_symbols(body, scope=''):
