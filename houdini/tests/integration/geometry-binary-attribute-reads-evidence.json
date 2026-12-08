@@ -1,0 +1,3750 @@
+{
+  "schema": 1,
+  "version": "22.0.508",
+  "task": "Check binary numeric attribute reads on points, primitives and vertices",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/580",
+  "passed": true,
+  "source_revision": "c33b6a51d492d1be51ff25afe8208f3e18d2031f",
+  "selected_public_owners": [
+    "hou.Geometry.pointFloatAttribValuesAsString",
+    "hou.Geometry.pointIntAttribValuesAsString",
+    "hou.Geometry.primFloatAttribValuesAsString",
+    "hou.Geometry.primIntAttribValuesAsString",
+    "hou.Geometry.vertexFloatAttribValuesAsString",
+    "hou.Geometry.vertexIntAttribValuesAsString"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "365562c2d03770901c3e1bafadf640ddc3e4e1b3f74b93a083f994eb26f2f3ca",
+    "plan_sha256": "0de509098dbdd24e8d157e5572c499e6c847d522b2174f72cf252370656169f8",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "Geometry.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry_swiginit": {
+        "builtin_target": true
+      },
+      "Geometry.pointFloatAttribValuesAsString": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.pointIntAttribValuesAsString": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.primFloatAttribValuesAsString": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.primIntAttribValuesAsString": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.vertexFloatAttribValuesAsString": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.vertexIntAttribValuesAsString": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "methods": [
+      {
+        "historical_identity": "hou.Geometry.pointFloatAttribValuesAsString",
+        "gate_passed": true,
+        "calls": [
+          0,
+          1
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Geometry.pointIntAttribValuesAsString",
+        "gate_passed": true,
+        "calls": [
+          2,
+          3
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Geometry.primFloatAttribValuesAsString",
+        "gate_passed": true,
+        "calls": [
+          4,
+          5
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Geometry.primIntAttribValuesAsString",
+        "gate_passed": true,
+        "calls": [
+          6,
+          7
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Geometry.vertexFloatAttribValuesAsString",
+        "gate_passed": true,
+        "calls": [
+          8,
+          9
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Geometry.vertexIntAttribValuesAsString",
+        "gate_passed": true,
+        "calls": [
+          10,
+          11
+        ],
+        "stage": "passed"
+      }
+    ],
+    "cleanup": {
+      "geometries": [
+        {
+          "index": 0,
+          "stage": "passed",
+          "observed_counts": {
+            "points": {
+              "type": "int",
+              "value": 0
+            },
+            "primitives": {
+              "type": "int",
+              "value": 0
+            },
+            "vertices": {
+              "type": "int",
+              "value": 0
+            }
+          }
+        }
+      ],
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "owned_geometries": 1,
+      "owned_geometry_clear_errors": [],
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "target_calls_expected": 12,
+    "target_owners_expected": 6,
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "header_default_contracts": {
+      "pointFloatAttribValuesAsString": "virtual HOM_BinaryString pointFloatAttribValuesAsString(const char *name, HOM_EnumValue &float_type = HOM_numericData::Float32) = 0",
+      "pointIntAttribValuesAsString": "virtual HOM_BinaryString pointIntAttribValuesAsString(const char *name, HOM_EnumValue &int_type = HOM_numericData::Int32) = 0",
+      "primFloatAttribValuesAsString": "virtual HOM_BinaryString primFloatAttribValuesAsString(const char *name, HOM_EnumValue &float_type = HOM_numericData::Float32) = 0",
+      "primIntAttribValuesAsString": "virtual HOM_BinaryString primIntAttribValuesAsString(const char *name, HOM_EnumValue &int_type = HOM_numericData::Int32) = 0",
+      "vertexFloatAttribValuesAsString": "virtual HOM_BinaryString vertexFloatAttribValuesAsString(const char *name, HOM_EnumValue &float_type = HOM_numericData::Float32) = 0",
+      "vertexIntAttribValuesAsString": "virtual HOM_BinaryString vertexIntAttribValuesAsString(const char *name, HOM_EnumValue &int_type = HOM_numericData::Int32) = 0"
+    },
+    "setup": {
+      "stage": "primitive_collection",
+      "geometry_constructor": {
+        "type": "Geometry"
+      },
+      "mutable": {
+        "type": "bool",
+        "value": false
+      },
+      "create_points": {
+        "type": "tuple",
+        "length": 4,
+        "items": [
+          {
+            "type": "Point"
+          },
+          {
+            "type": "Point"
+          },
+          {
+            "type": "Point"
+          },
+          {
+            "type": "Point"
+          }
+        ]
+      },
+      "polygons": [
+        {
+          "indices": [
+            0,
+            1,
+            2
+          ],
+          "vertices": [
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex"
+              }
+            },
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex"
+              }
+            },
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex"
+              }
+            }
+          ],
+          "stage": "create_polygon",
+          "create_polygon": {
+            "type": "Polygon"
+          }
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3
+          ],
+          "vertices": [
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex"
+              }
+            },
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex"
+              }
+            },
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex"
+              }
+            }
+          ],
+          "stage": "create_polygon",
+          "create_polygon": {
+            "type": "Polygon"
+          }
+        }
+      ],
+      "primitive_collection": {
+        "type": "tuple",
+        "length": 2,
+        "items": [
+          {
+            "type": "Polygon"
+          },
+          {
+            "type": "Polygon"
+          }
+        ]
+      },
+      "attributes": [
+        {
+          "scope": "Point",
+          "family": "Float",
+          "name": "audit_point_float",
+          "stage": "set_values",
+          "create_attribute": {
+            "type": "Attrib"
+          },
+          "set_values": {
+            "type": "NoneType",
+            "value": null
+          }
+        },
+        {
+          "scope": "Point",
+          "family": "Int",
+          "name": "audit_point_int",
+          "stage": "set_values",
+          "create_attribute": {
+            "type": "Attrib"
+          },
+          "set_values": {
+            "type": "NoneType",
+            "value": null
+          }
+        },
+        {
+          "scope": "Prim",
+          "family": "Float",
+          "name": "audit_prim_float",
+          "stage": "set_values",
+          "create_attribute": {
+            "type": "Attrib"
+          },
+          "set_values": {
+            "type": "NoneType",
+            "value": null
+          }
+        },
+        {
+          "scope": "Prim",
+          "family": "Int",
+          "name": "audit_prim_int",
+          "stage": "set_values",
+          "create_attribute": {
+            "type": "Attrib"
+          },
+          "set_values": {
+            "type": "NoneType",
+            "value": null
+          }
+        },
+        {
+          "scope": "Vertex",
+          "family": "Float",
+          "name": "audit_vertex_float",
+          "stage": "set_values",
+          "create_attribute": {
+            "type": "Attrib"
+          },
+          "set_values": {
+            "type": "NoneType",
+            "value": null
+          }
+        },
+        {
+          "scope": "Vertex",
+          "family": "Int",
+          "name": "audit_vertex_int",
+          "stage": "set_values",
+          "create_attribute": {
+            "type": "Attrib"
+          },
+          "set_values": {
+            "type": "NoneType",
+            "value": null
+          }
+        }
+      ],
+      "vertex_reference_materialization": [
+        {
+          "primitive": 0,
+          "stage": "vertices",
+          "vertices": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "Vertex"
+              },
+              {
+                "type": "Vertex"
+              },
+              {
+                "type": "Vertex"
+              }
+            ]
+          }
+        },
+        {
+          "primitive": 1,
+          "stage": "vertices",
+          "vertices": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "Vertex"
+              },
+              {
+                "type": "Vertex"
+              },
+              {
+                "type": "Vertex"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "byte_order": "little",
+    "binary_widths": {
+      "f": 4,
+      "d": 8,
+      "i": 4,
+      "q": 8
+    },
+    "literal_attribute_values": {
+      "Point": {
+        "Float": [
+          0.25,
+          -0.5,
+          1.25,
+          -1.5,
+          2.25,
+          -2.5,
+          3.25,
+          -3.5
+        ],
+        "Int": [
+          1,
+          -2,
+          3,
+          -4,
+          5,
+          -6,
+          7,
+          -8
+        ]
+      },
+      "Prim": {
+        "Float": [
+          10.25,
+          -10.5,
+          11.25,
+          -11.5
+        ],
+        "Int": [
+          11,
+          -12,
+          13,
+          -14
+        ]
+      },
+      "Vertex": {
+        "Float": [
+          20.25,
+          -20.5,
+          21.25,
+          -21.5,
+          22.25,
+          -22.5,
+          23.25,
+          -23.5,
+          24.25,
+          -24.5,
+          25.25,
+          -25.5
+        ],
+        "Int": [
+          21,
+          -22,
+          23,
+          -24,
+          25,
+          -26,
+          27,
+          -28,
+          29,
+          -30,
+          31,
+          -32
+        ]
+      }
+    },
+    "fixture_before": {
+      "positions": [
+        {
+          "stage": "position",
+          "position": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              }
+            ]
+          }
+        },
+        {
+          "stage": "position",
+          "position": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "float",
+                "value": 1.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              }
+            ]
+          }
+        },
+        {
+          "stage": "position",
+          "position": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "float",
+                "value": 1.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              }
+            ]
+          }
+        },
+        {
+          "stage": "position",
+          "position": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              }
+            ]
+          }
+        }
+      ],
+      "topology": [
+        {
+          "vertices": [
+            {
+              "stage": "number",
+              "point": {
+                "type": "Point"
+              },
+              "number": {
+                "type": "int",
+                "value": 0
+              }
+            },
+            {
+              "stage": "number",
+              "point": {
+                "type": "Point"
+              },
+              "number": {
+                "type": "int",
+                "value": 1
+              }
+            },
+            {
+              "stage": "number",
+              "point": {
+                "type": "Point"
+              },
+              "number": {
+                "type": "int",
+                "value": 2
+              }
+            }
+          ]
+        },
+        {
+          "vertices": [
+            {
+              "stage": "number",
+              "point": {
+                "type": "Point"
+              },
+              "number": {
+                "type": "int",
+                "value": 0
+              }
+            },
+            {
+              "stage": "number",
+              "point": {
+                "type": "Point"
+              },
+              "number": {
+                "type": "int",
+                "value": 2
+              }
+            },
+            {
+              "stage": "number",
+              "point": {
+                "type": "Point"
+              },
+              "number": {
+                "type": "int",
+                "value": 3
+              }
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "scope": "Point",
+          "family": "Float",
+          "stage": "flat_values",
+          "flat_values": {
+            "type": "tuple",
+            "length": 8,
+            "items": [
+              {
+                "type": "float",
+                "value": 0.25
+              },
+              {
+                "type": "float",
+                "value": -0.5
+              },
+              {
+                "type": "float",
+                "value": 1.25
+              },
+              {
+                "type": "float",
+                "value": -1.5
+              },
+              {
+                "type": "float",
+                "value": 2.25
+              },
+              {
+                "type": "float",
+                "value": -2.5
+              },
+              {
+                "type": "float",
+                "value": 3.25
+              },
+              {
+                "type": "float",
+                "value": -3.5
+              }
+            ]
+          }
+        },
+        {
+          "scope": "Point",
+          "family": "Int",
+          "stage": "flat_values",
+          "flat_values": {
+            "type": "tuple",
+            "length": 8,
+            "items": [
+              {
+                "type": "int",
+                "value": 1
+              },
+              {
+                "type": "int",
+                "value": -2
+              },
+              {
+                "type": "int",
+                "value": 3
+              },
+              {
+                "type": "int",
+                "value": -4
+              },
+              {
+                "type": "int",
+                "value": 5
+              },
+              {
+                "type": "int",
+                "value": -6
+              },
+              {
+                "type": "int",
+                "value": 7
+              },
+              {
+                "type": "int",
+                "value": -8
+              }
+            ]
+          }
+        },
+        {
+          "scope": "Prim",
+          "family": "Float",
+          "stage": "flat_values",
+          "flat_values": {
+            "type": "tuple",
+            "length": 4,
+            "items": [
+              {
+                "type": "float",
+                "value": 10.25
+              },
+              {
+                "type": "float",
+                "value": -10.5
+              },
+              {
+                "type": "float",
+                "value": 11.25
+              },
+              {
+                "type": "float",
+                "value": -11.5
+              }
+            ]
+          }
+        },
+        {
+          "scope": "Prim",
+          "family": "Int",
+          "stage": "flat_values",
+          "flat_values": {
+            "type": "tuple",
+            "length": 4,
+            "items": [
+              {
+                "type": "int",
+                "value": 11
+              },
+              {
+                "type": "int",
+                "value": -12
+              },
+              {
+                "type": "int",
+                "value": 13
+              },
+              {
+                "type": "int",
+                "value": -14
+              }
+            ]
+          }
+        },
+        {
+          "scope": "Vertex",
+          "family": "Float",
+          "stage": "flat_values",
+          "flat_values": {
+            "type": "tuple",
+            "length": 12,
+            "items": [
+              {
+                "type": "float",
+                "value": 20.25
+              },
+              {
+                "type": "float",
+                "value": -20.5
+              },
+              {
+                "type": "float",
+                "value": 21.25
+              },
+              {
+                "type": "float",
+                "value": -21.5
+              },
+              {
+                "type": "float",
+                "value": 22.25
+              },
+              {
+                "type": "float",
+                "value": -22.5
+              },
+              {
+                "type": "float",
+                "value": 23.25
+              },
+              {
+                "type": "float",
+                "value": -23.5
+              },
+              {
+                "type": "float",
+                "value": 24.25
+              },
+              {
+                "type": "float",
+                "value": -24.5
+              },
+              {
+                "type": "float",
+                "value": 25.25
+              },
+              {
+                "type": "float",
+                "value": -25.5
+              }
+            ]
+          }
+        },
+        {
+          "scope": "Vertex",
+          "family": "Int",
+          "stage": "flat_values",
+          "flat_values": {
+            "type": "tuple",
+            "length": 12,
+            "items": [
+              {
+                "type": "int",
+                "value": 21
+              },
+              {
+                "type": "int",
+                "value": -22
+              },
+              {
+                "type": "int",
+                "value": 23
+              },
+              {
+                "type": "int",
+                "value": -24
+              },
+              {
+                "type": "int",
+                "value": 25
+              },
+              {
+                "type": "int",
+                "value": -26
+              },
+              {
+                "type": "int",
+                "value": 27
+              },
+              {
+                "type": "int",
+                "value": -28
+              },
+              {
+                "type": "int",
+                "value": 29
+              },
+              {
+                "type": "int",
+                "value": -30
+              },
+              {
+                "type": "int",
+                "value": 31
+              },
+              {
+                "type": "int",
+                "value": -32
+              }
+            ]
+          }
+        }
+      ],
+      "per_element_attributes": {
+        "Point": [
+          {
+            "fixture_reference_index": 0,
+            "attributes": {
+              "Float": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 0.25
+                    },
+                    {
+                      "type": "float",
+                      "value": -0.5
+                    }
+                  ]
+                }
+              },
+              "Int": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 1
+                    },
+                    {
+                      "type": "int",
+                      "value": -2
+                    }
+                  ]
+                }
+              }
+            },
+            "stage": "element_number",
+            "element_number": {
+              "type": "int",
+              "value": 0
+            }
+          },
+          {
+            "fixture_reference_index": 1,
+            "attributes": {
+              "Float": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 1.25
+                    },
+                    {
+                      "type": "float",
+                      "value": -1.5
+                    }
+                  ]
+                }
+              },
+              "Int": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 3
+                    },
+                    {
+                      "type": "int",
+                      "value": -4
+                    }
+                  ]
+                }
+              }
+            },
+            "stage": "element_number",
+            "element_number": {
+              "type": "int",
+              "value": 1
+            }
+          },
+          {
+            "fixture_reference_index": 2,
+            "attributes": {
+              "Float": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 2.25
+                    },
+                    {
+                      "type": "float",
+                      "value": -2.5
+                    }
+                  ]
+                }
+              },
+              "Int": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 5
+                    },
+                    {
+                      "type": "int",
+                      "value": -6
+                    }
+                  ]
+                }
+              }
+            },
+            "stage": "element_number",
+            "element_number": {
+              "type": "int",
+              "value": 2
+            }
+          },
+          {
+            "fixture_reference_index": 3,
+            "attributes": {
+              "Float": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 3.25
+                    },
+                    {
+                      "type": "float",
+                      "value": -3.5
+                    }
+                  ]
+                }
+              },
+              "Int": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 7
+                    },
+                    {
+                      "type": "int",
+                      "value": -8
+                    }
+                  ]
+                }
+              }
+            },
+            "stage": "element_number",
+            "element_number": {
+              "type": "int",
+              "value": 3
+            }
+          }
+        ],
+        "Prim": [
+          {
+            "fixture_reference_index": 0,
+            "attributes": {
+              "Float": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 10.25
+                    },
+                    {
+                      "type": "float",
+                      "value": -10.5
+                    }
+                  ]
+                }
+              },
+              "Int": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 11
+                    },
+                    {
+                      "type": "int",
+                      "value": -12
+                    }
+                  ]
+                }
+              }
+            },
+            "stage": "element_number",
+            "element_number": {
+              "type": "int",
+              "value": 0
+            }
+          },
+          {
+            "fixture_reference_index": 1,
+            "attributes": {
+              "Float": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 11.25
+                    },
+                    {
+                      "type": "float",
+                      "value": -11.5
+                    }
+                  ]
+                }
+              },
+              "Int": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 13
+                    },
+                    {
+                      "type": "int",
+                      "value": -14
+                    }
+                  ]
+                }
+              }
+            },
+            "stage": "element_number",
+            "element_number": {
+              "type": "int",
+              "value": 1
+            }
+          }
+        ],
+        "Vertex": [
+          {
+            "fixture_reference_index": 0,
+            "attributes": {
+              "Float": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 20.25
+                    },
+                    {
+                      "type": "float",
+                      "value": -20.5
+                    }
+                  ]
+                }
+              },
+              "Int": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 21
+                    },
+                    {
+                      "type": "int",
+                      "value": -22
+                    }
+                  ]
+                }
+              }
+            },
+            "stage": "local_number",
+            "primitive": {
+              "type": "Polygon"
+            },
+            "primitive_number": {
+              "type": "int",
+              "value": 0
+            },
+            "local_number": {
+              "type": "int",
+              "value": 0
+            }
+          },
+          {
+            "fixture_reference_index": 1,
+            "attributes": {
+              "Float": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 21.25
+                    },
+                    {
+                      "type": "float",
+                      "value": -21.5
+                    }
+                  ]
+                }
+              },
+              "Int": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 23
+                    },
+                    {
+                      "type": "int",
+                      "value": -24
+                    }
+                  ]
+                }
+              }
+            },
+            "stage": "local_number",
+            "primitive": {
+              "type": "Polygon"
+            },
+            "primitive_number": {
+              "type": "int",
+              "value": 0
+            },
+            "local_number": {
+              "type": "int",
+              "value": 1
+            }
+          },
+          {
+            "fixture_reference_index": 2,
+            "attributes": {
+              "Float": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 22.25
+                    },
+                    {
+                      "type": "float",
+                      "value": -22.5
+                    }
+                  ]
+                }
+              },
+              "Int": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 25
+                    },
+                    {
+                      "type": "int",
+                      "value": -26
+                    }
+                  ]
+                }
+              }
+            },
+            "stage": "local_number",
+            "primitive": {
+              "type": "Polygon"
+            },
+            "primitive_number": {
+              "type": "int",
+              "value": 0
+            },
+            "local_number": {
+              "type": "int",
+              "value": 2
+            }
+          },
+          {
+            "fixture_reference_index": 3,
+            "attributes": {
+              "Float": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 23.25
+                    },
+                    {
+                      "type": "float",
+                      "value": -23.5
+                    }
+                  ]
+                }
+              },
+              "Int": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 27
+                    },
+                    {
+                      "type": "int",
+                      "value": -28
+                    }
+                  ]
+                }
+              }
+            },
+            "stage": "local_number",
+            "primitive": {
+              "type": "Polygon"
+            },
+            "primitive_number": {
+              "type": "int",
+              "value": 1
+            },
+            "local_number": {
+              "type": "int",
+              "value": 0
+            }
+          },
+          {
+            "fixture_reference_index": 4,
+            "attributes": {
+              "Float": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 24.25
+                    },
+                    {
+                      "type": "float",
+                      "value": -24.5
+                    }
+                  ]
+                }
+              },
+              "Int": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 29
+                    },
+                    {
+                      "type": "int",
+                      "value": -30
+                    }
+                  ]
+                }
+              }
+            },
+            "stage": "local_number",
+            "primitive": {
+              "type": "Polygon"
+            },
+            "primitive_number": {
+              "type": "int",
+              "value": 1
+            },
+            "local_number": {
+              "type": "int",
+              "value": 1
+            }
+          },
+          {
+            "fixture_reference_index": 5,
+            "attributes": {
+              "Float": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 25.25
+                    },
+                    {
+                      "type": "float",
+                      "value": -25.5
+                    }
+                  ]
+                }
+              },
+              "Int": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 31
+                    },
+                    {
+                      "type": "int",
+                      "value": -32
+                    }
+                  ]
+                }
+              }
+            },
+            "stage": "local_number",
+            "primitive": {
+              "type": "Polygon"
+            },
+            "primitive_number": {
+              "type": "int",
+              "value": 1
+            },
+            "local_number": {
+              "type": "int",
+              "value": 2
+            }
+          }
+        ]
+      },
+      "literal_state": {
+        "positions": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "topology": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        "attributes": {
+          "Point": {
+            "Float": [
+              0.25,
+              -0.5,
+              1.25,
+              -1.5,
+              2.25,
+              -2.5,
+              3.25,
+              -3.5
+            ],
+            "Int": [
+              1,
+              -2,
+              3,
+              -4,
+              5,
+              -6,
+              7,
+              -8
+            ]
+          },
+          "Prim": {
+            "Float": [
+              10.25,
+              -10.5,
+              11.25,
+              -11.5
+            ],
+            "Int": [
+              11,
+              -12,
+              13,
+              -14
+            ]
+          },
+          "Vertex": {
+            "Float": [
+              20.25,
+              -20.5,
+              21.25,
+              -21.5,
+              22.25,
+              -22.5,
+              23.25,
+              -23.5,
+              24.25,
+              -24.5,
+              25.25,
+              -25.5
+            ],
+            "Int": [
+              21,
+              -22,
+              23,
+              -24,
+              25,
+              -26,
+              27,
+              -28,
+              29,
+              -30,
+              31,
+              -32
+            ]
+          }
+        },
+        "per_element_attributes": {
+          "Point": [
+            {
+              "Float": [
+                0.25,
+                -0.5
+              ],
+              "Int": [
+                1,
+                -2
+              ]
+            },
+            {
+              "Float": [
+                1.25,
+                -1.5
+              ],
+              "Int": [
+                3,
+                -4
+              ]
+            },
+            {
+              "Float": [
+                2.25,
+                -2.5
+              ],
+              "Int": [
+                5,
+                -6
+              ]
+            },
+            {
+              "Float": [
+                3.25,
+                -3.5
+              ],
+              "Int": [
+                7,
+                -8
+              ]
+            }
+          ],
+          "Prim": [
+            {
+              "Float": [
+                10.25,
+                -10.5
+              ],
+              "Int": [
+                11,
+                -12
+              ]
+            },
+            {
+              "Float": [
+                11.25,
+                -11.5
+              ],
+              "Int": [
+                13,
+                -14
+              ]
+            }
+          ],
+          "Vertex": [
+            {
+              "Float": [
+                20.25,
+                -20.5
+              ],
+              "Int": [
+                21,
+                -22
+              ]
+            },
+            {
+              "Float": [
+                21.25,
+                -21.5
+              ],
+              "Int": [
+                23,
+                -24
+              ]
+            },
+            {
+              "Float": [
+                22.25,
+                -22.5
+              ],
+              "Int": [
+                25,
+                -26
+              ]
+            },
+            {
+              "Float": [
+                23.25,
+                -23.5
+              ],
+              "Int": [
+                27,
+                -28
+              ]
+            },
+            {
+              "Float": [
+                24.25,
+                -24.5
+              ],
+              "Int": [
+                29,
+                -30
+              ]
+            },
+            {
+              "Float": [
+                25.25,
+                -25.5
+              ],
+              "Int": [
+                31,
+                -32
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "target_invocations": [
+      {
+        "historical_identity": "hou.Geometry.pointFloatAttribValuesAsString",
+        "mode": "default",
+        "format": "=f",
+        "expected_values": [
+          0.25,
+          -0.5,
+          1.25,
+          -1.5,
+          2.25,
+          -2.5,
+          3.25,
+          -3.5
+        ],
+        "stage": "passed",
+        "invocation_index": 0,
+        "return": {
+          "type": "bytes",
+          "length": 32,
+          "sha256": "ab8a8551ad1c721562b60ee09a2c0ffe7140b4d933c90a3fc335420665e73a93",
+          "hex": "0000803e000000bf0000a03f0000c0bf00001040000020c000005040000060c0"
+        },
+        "expected_bytes": 32,
+        "decoded_values": [
+          0.25,
+          -0.5,
+          1.25,
+          -1.5,
+          2.25,
+          -2.5,
+          3.25,
+          -3.5
+        ],
+        "reference_bytes_hex": "0000803e000000bf0000a03f0000c0bf00001040000020c000005040000060c0"
+      },
+      {
+        "historical_identity": "hou.Geometry.pointFloatAttribValuesAsString",
+        "mode": "explicit_64bit",
+        "format": "=d",
+        "expected_values": [
+          0.25,
+          -0.5,
+          1.25,
+          -1.5,
+          2.25,
+          -2.5,
+          3.25,
+          -3.5
+        ],
+        "stage": "passed",
+        "invocation_index": 1,
+        "enum_name": {
+          "type": "str",
+          "value": "Float64",
+          "length": 7
+        },
+        "enum": {
+          "member": "Float64",
+          "name": "Float64"
+        },
+        "return": {
+          "type": "bytes",
+          "length": 64,
+          "sha256": "6cb4a3fa4cc7af3610ee23ec3f19e2c68dc87bca19114c2a6365fe4a6923c28e",
+          "hex": "000000000000d03f000000000000e0bf000000000000f43f000000000000f8bf000000000000024000000000000004c00000000000000a400000000000000cc0"
+        },
+        "expected_bytes": 64,
+        "decoded_values": [
+          0.25,
+          -0.5,
+          1.25,
+          -1.5,
+          2.25,
+          -2.5,
+          3.25,
+          -3.5
+        ],
+        "reference_bytes_hex": "000000000000d03f000000000000e0bf000000000000f43f000000000000f8bf000000000000024000000000000004c00000000000000a400000000000000cc0"
+      },
+      {
+        "historical_identity": "hou.Geometry.pointIntAttribValuesAsString",
+        "mode": "default",
+        "format": "=i",
+        "expected_values": [
+          1,
+          -2,
+          3,
+          -4,
+          5,
+          -6,
+          7,
+          -8
+        ],
+        "stage": "passed",
+        "invocation_index": 2,
+        "return": {
+          "type": "bytes",
+          "length": 32,
+          "sha256": "b646e9e2e7d9d9cdb8963241f30ef5b14db614b51f24cc9bbfbb8d6773ae4e60",
+          "hex": "01000000feffffff03000000fcffffff05000000faffffff07000000f8ffffff"
+        },
+        "expected_bytes": 32,
+        "decoded_values": [
+          1,
+          -2,
+          3,
+          -4,
+          5,
+          -6,
+          7,
+          -8
+        ],
+        "reference_bytes_hex": "01000000feffffff03000000fcffffff05000000faffffff07000000f8ffffff"
+      },
+      {
+        "historical_identity": "hou.Geometry.pointIntAttribValuesAsString",
+        "mode": "explicit_64bit",
+        "format": "=q",
+        "expected_values": [
+          1,
+          -2,
+          3,
+          -4,
+          5,
+          -6,
+          7,
+          -8
+        ],
+        "stage": "passed",
+        "invocation_index": 3,
+        "enum_name": {
+          "type": "str",
+          "value": "Int64",
+          "length": 5
+        },
+        "enum": {
+          "member": "Int64",
+          "name": "Int64"
+        },
+        "return": {
+          "type": "bytes",
+          "length": 64,
+          "sha256": "89ba61b475d68f8e30d7e15254f9258d3ff524f583dfec55637f72ceeb172e9d",
+          "hex": "0100000000000000feffffffffffffff0300000000000000fcffffffffffffff0500000000000000faffffffffffffff0700000000000000f8ffffffffffffff"
+        },
+        "expected_bytes": 64,
+        "decoded_values": [
+          1,
+          -2,
+          3,
+          -4,
+          5,
+          -6,
+          7,
+          -8
+        ],
+        "reference_bytes_hex": "0100000000000000feffffffffffffff0300000000000000fcffffffffffffff0500000000000000faffffffffffffff0700000000000000f8ffffffffffffff"
+      },
+      {
+        "historical_identity": "hou.Geometry.primFloatAttribValuesAsString",
+        "mode": "default",
+        "format": "=f",
+        "expected_values": [
+          10.25,
+          -10.5,
+          11.25,
+          -11.5
+        ],
+        "stage": "passed",
+        "invocation_index": 4,
+        "return": {
+          "type": "bytes",
+          "length": 16,
+          "sha256": "759a629bd4e62ca9eac76a29d262b8a8de342006965019390c62440a8446d6e9",
+          "hex": "00002441000028c100003441000038c1"
+        },
+        "expected_bytes": 16,
+        "decoded_values": [
+          10.25,
+          -10.5,
+          11.25,
+          -11.5
+        ],
+        "reference_bytes_hex": "00002441000028c100003441000038c1"
+      },
+      {
+        "historical_identity": "hou.Geometry.primFloatAttribValuesAsString",
+        "mode": "explicit_64bit",
+        "format": "=d",
+        "expected_values": [
+          10.25,
+          -10.5,
+          11.25,
+          -11.5
+        ],
+        "stage": "passed",
+        "invocation_index": 5,
+        "enum_name": {
+          "type": "str",
+          "value": "Float64",
+          "length": 7
+        },
+        "enum": {
+          "member": "Float64",
+          "name": "Float64"
+        },
+        "return": {
+          "type": "bytes",
+          "length": 32,
+          "sha256": "4e3319b0b77ac08de16bb93838e4e3c2bbff254287ac5ecff7569b3617914e59",
+          "hex": "000000000080244000000000000025c0000000000080264000000000000027c0"
+        },
+        "expected_bytes": 32,
+        "decoded_values": [
+          10.25,
+          -10.5,
+          11.25,
+          -11.5
+        ],
+        "reference_bytes_hex": "000000000080244000000000000025c0000000000080264000000000000027c0"
+      },
+      {
+        "historical_identity": "hou.Geometry.primIntAttribValuesAsString",
+        "mode": "default",
+        "format": "=i",
+        "expected_values": [
+          11,
+          -12,
+          13,
+          -14
+        ],
+        "stage": "passed",
+        "invocation_index": 6,
+        "return": {
+          "type": "bytes",
+          "length": 16,
+          "sha256": "73999daf22981f6795fd28ca78f97cb05102eabfde0b7f957cb08a9bcec670b5",
+          "hex": "0b000000f4ffffff0d000000f2ffffff"
+        },
+        "expected_bytes": 16,
+        "decoded_values": [
+          11,
+          -12,
+          13,
+          -14
+        ],
+        "reference_bytes_hex": "0b000000f4ffffff0d000000f2ffffff"
+      },
+      {
+        "historical_identity": "hou.Geometry.primIntAttribValuesAsString",
+        "mode": "explicit_64bit",
+        "format": "=q",
+        "expected_values": [
+          11,
+          -12,
+          13,
+          -14
+        ],
+        "stage": "passed",
+        "invocation_index": 7,
+        "enum_name": {
+          "type": "str",
+          "value": "Int64",
+          "length": 5
+        },
+        "enum": {
+          "member": "Int64",
+          "name": "Int64"
+        },
+        "return": {
+          "type": "bytes",
+          "length": 32,
+          "sha256": "94a9ebfaa6a91695b28b8b614075fd1aa285e1ce03b0df137b9712079390fb1c",
+          "hex": "0b00000000000000f4ffffffffffffff0d00000000000000f2ffffffffffffff"
+        },
+        "expected_bytes": 32,
+        "decoded_values": [
+          11,
+          -12,
+          13,
+          -14
+        ],
+        "reference_bytes_hex": "0b00000000000000f4ffffffffffffff0d00000000000000f2ffffffffffffff"
+      },
+      {
+        "historical_identity": "hou.Geometry.vertexFloatAttribValuesAsString",
+        "mode": "default",
+        "format": "=f",
+        "expected_values": [
+          20.25,
+          -20.5,
+          21.25,
+          -21.5,
+          22.25,
+          -22.5,
+          23.25,
+          -23.5,
+          24.25,
+          -24.5,
+          25.25,
+          -25.5
+        ],
+        "stage": "passed",
+        "invocation_index": 8,
+        "return": {
+          "type": "bytes",
+          "length": 48,
+          "sha256": "cba51beb2774295294bd0291ca1156b61db4a78cf283ec181700c57d1947ad6a",
+          "hex": "0000a2410000a4c10000aa410000acc10000b2410000b4c10000ba410000bcc10000c2410000c4c10000ca410000ccc1"
+        },
+        "expected_bytes": 48,
+        "decoded_values": [
+          20.25,
+          -20.5,
+          21.25,
+          -21.5,
+          22.25,
+          -22.5,
+          23.25,
+          -23.5,
+          24.25,
+          -24.5,
+          25.25,
+          -25.5
+        ],
+        "reference_bytes_hex": "0000a2410000a4c10000aa410000acc10000b2410000b4c10000ba410000bcc10000c2410000c4c10000ca410000ccc1"
+      },
+      {
+        "historical_identity": "hou.Geometry.vertexFloatAttribValuesAsString",
+        "mode": "explicit_64bit",
+        "format": "=d",
+        "expected_values": [
+          20.25,
+          -20.5,
+          21.25,
+          -21.5,
+          22.25,
+          -22.5,
+          23.25,
+          -23.5,
+          24.25,
+          -24.5,
+          25.25,
+          -25.5
+        ],
+        "stage": "passed",
+        "invocation_index": 9,
+        "enum_name": {
+          "type": "str",
+          "value": "Float64",
+          "length": 7
+        },
+        "enum": {
+          "member": "Float64",
+          "name": "Float64"
+        },
+        "return": {
+          "type": "bytes",
+          "length": 96,
+          "sha256": "c4347dcf5d20d9934ba9a3b18a33762684f53aba888141fd9c1eedb9079bdda4",
+          "hex": "000000000040344000000000008034c0000000000040354000000000008035c0000000000040364000000000008036c0000000000040374000000000008037c0000000000040384000000000008038c0000000000040394000000000008039c0"
+        },
+        "expected_bytes": 96,
+        "decoded_values": [
+          20.25,
+          -20.5,
+          21.25,
+          -21.5,
+          22.25,
+          -22.5,
+          23.25,
+          -23.5,
+          24.25,
+          -24.5,
+          25.25,
+          -25.5
+        ],
+        "reference_bytes_hex": "000000000040344000000000008034c0000000000040354000000000008035c0000000000040364000000000008036c0000000000040374000000000008037c0000000000040384000000000008038c0000000000040394000000000008039c0"
+      },
+      {
+        "historical_identity": "hou.Geometry.vertexIntAttribValuesAsString",
+        "mode": "default",
+        "format": "=i",
+        "expected_values": [
+          21,
+          -22,
+          23,
+          -24,
+          25,
+          -26,
+          27,
+          -28,
+          29,
+          -30,
+          31,
+          -32
+        ],
+        "stage": "passed",
+        "invocation_index": 10,
+        "return": {
+          "type": "bytes",
+          "length": 48,
+          "sha256": "fadd119d46ef08e124d17ec4ce62a759ce5ab34fe77d39e3f39571301601daeb",
+          "hex": "15000000eaffffff17000000e8ffffff19000000e6ffffff1b000000e4ffffff1d000000e2ffffff1f000000e0ffffff"
+        },
+        "expected_bytes": 48,
+        "decoded_values": [
+          21,
+          -22,
+          23,
+          -24,
+          25,
+          -26,
+          27,
+          -28,
+          29,
+          -30,
+          31,
+          -32
+        ],
+        "reference_bytes_hex": "15000000eaffffff17000000e8ffffff19000000e6ffffff1b000000e4ffffff1d000000e2ffffff1f000000e0ffffff"
+      },
+      {
+        "historical_identity": "hou.Geometry.vertexIntAttribValuesAsString",
+        "mode": "explicit_64bit",
+        "format": "=q",
+        "expected_values": [
+          21,
+          -22,
+          23,
+          -24,
+          25,
+          -26,
+          27,
+          -28,
+          29,
+          -30,
+          31,
+          -32
+        ],
+        "stage": "passed",
+        "invocation_index": 11,
+        "enum_name": {
+          "type": "str",
+          "value": "Int64",
+          "length": 5
+        },
+        "enum": {
+          "member": "Int64",
+          "name": "Int64"
+        },
+        "return": {
+          "type": "bytes",
+          "length": 96,
+          "sha256": "8db1d2ba3e6b58e2902395908c149986b0c0daa3973e754a491d9f028d95ab09",
+          "hex": "1500000000000000eaffffffffffffff1700000000000000e8ffffffffffffff1900000000000000e6ffffffffffffff1b00000000000000e4ffffffffffffff1d00000000000000e2ffffffffffffff1f00000000000000e0ffffffffffffff"
+        },
+        "expected_bytes": 96,
+        "decoded_values": [
+          21,
+          -22,
+          23,
+          -24,
+          25,
+          -26,
+          27,
+          -28,
+          29,
+          -30,
+          31,
+          -32
+        ],
+        "reference_bytes_hex": "1500000000000000eaffffffffffffff1700000000000000e8ffffffffffffff1900000000000000e6ffffffffffffff1b00000000000000e4ffffffffffffff1d00000000000000e2ffffffffffffff1f00000000000000e0ffffffffffffff"
+      }
+    ],
+    "fixture_after": {
+      "positions": [
+        {
+          "stage": "position",
+          "position": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              }
+            ]
+          }
+        },
+        {
+          "stage": "position",
+          "position": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "float",
+                "value": 1.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              }
+            ]
+          }
+        },
+        {
+          "stage": "position",
+          "position": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "float",
+                "value": 1.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              }
+            ]
+          }
+        },
+        {
+          "stage": "position",
+          "position": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              }
+            ]
+          }
+        }
+      ],
+      "topology": [
+        {
+          "vertices": [
+            {
+              "stage": "number",
+              "point": {
+                "type": "Point"
+              },
+              "number": {
+                "type": "int",
+                "value": 0
+              }
+            },
+            {
+              "stage": "number",
+              "point": {
+                "type": "Point"
+              },
+              "number": {
+                "type": "int",
+                "value": 1
+              }
+            },
+            {
+              "stage": "number",
+              "point": {
+                "type": "Point"
+              },
+              "number": {
+                "type": "int",
+                "value": 2
+              }
+            }
+          ]
+        },
+        {
+          "vertices": [
+            {
+              "stage": "number",
+              "point": {
+                "type": "Point"
+              },
+              "number": {
+                "type": "int",
+                "value": 0
+              }
+            },
+            {
+              "stage": "number",
+              "point": {
+                "type": "Point"
+              },
+              "number": {
+                "type": "int",
+                "value": 2
+              }
+            },
+            {
+              "stage": "number",
+              "point": {
+                "type": "Point"
+              },
+              "number": {
+                "type": "int",
+                "value": 3
+              }
+            }
+          ]
+        }
+      ],
+      "attributes": [
+        {
+          "scope": "Point",
+          "family": "Float",
+          "stage": "flat_values",
+          "flat_values": {
+            "type": "tuple",
+            "length": 8,
+            "items": [
+              {
+                "type": "float",
+                "value": 0.25
+              },
+              {
+                "type": "float",
+                "value": -0.5
+              },
+              {
+                "type": "float",
+                "value": 1.25
+              },
+              {
+                "type": "float",
+                "value": -1.5
+              },
+              {
+                "type": "float",
+                "value": 2.25
+              },
+              {
+                "type": "float",
+                "value": -2.5
+              },
+              {
+                "type": "float",
+                "value": 3.25
+              },
+              {
+                "type": "float",
+                "value": -3.5
+              }
+            ]
+          }
+        },
+        {
+          "scope": "Point",
+          "family": "Int",
+          "stage": "flat_values",
+          "flat_values": {
+            "type": "tuple",
+            "length": 8,
+            "items": [
+              {
+                "type": "int",
+                "value": 1
+              },
+              {
+                "type": "int",
+                "value": -2
+              },
+              {
+                "type": "int",
+                "value": 3
+              },
+              {
+                "type": "int",
+                "value": -4
+              },
+              {
+                "type": "int",
+                "value": 5
+              },
+              {
+                "type": "int",
+                "value": -6
+              },
+              {
+                "type": "int",
+                "value": 7
+              },
+              {
+                "type": "int",
+                "value": -8
+              }
+            ]
+          }
+        },
+        {
+          "scope": "Prim",
+          "family": "Float",
+          "stage": "flat_values",
+          "flat_values": {
+            "type": "tuple",
+            "length": 4,
+            "items": [
+              {
+                "type": "float",
+                "value": 10.25
+              },
+              {
+                "type": "float",
+                "value": -10.5
+              },
+              {
+                "type": "float",
+                "value": 11.25
+              },
+              {
+                "type": "float",
+                "value": -11.5
+              }
+            ]
+          }
+        },
+        {
+          "scope": "Prim",
+          "family": "Int",
+          "stage": "flat_values",
+          "flat_values": {
+            "type": "tuple",
+            "length": 4,
+            "items": [
+              {
+                "type": "int",
+                "value": 11
+              },
+              {
+                "type": "int",
+                "value": -12
+              },
+              {
+                "type": "int",
+                "value": 13
+              },
+              {
+                "type": "int",
+                "value": -14
+              }
+            ]
+          }
+        },
+        {
+          "scope": "Vertex",
+          "family": "Float",
+          "stage": "flat_values",
+          "flat_values": {
+            "type": "tuple",
+            "length": 12,
+            "items": [
+              {
+                "type": "float",
+                "value": 20.25
+              },
+              {
+                "type": "float",
+                "value": -20.5
+              },
+              {
+                "type": "float",
+                "value": 21.25
+              },
+              {
+                "type": "float",
+                "value": -21.5
+              },
+              {
+                "type": "float",
+                "value": 22.25
+              },
+              {
+                "type": "float",
+                "value": -22.5
+              },
+              {
+                "type": "float",
+                "value": 23.25
+              },
+              {
+                "type": "float",
+                "value": -23.5
+              },
+              {
+                "type": "float",
+                "value": 24.25
+              },
+              {
+                "type": "float",
+                "value": -24.5
+              },
+              {
+                "type": "float",
+                "value": 25.25
+              },
+              {
+                "type": "float",
+                "value": -25.5
+              }
+            ]
+          }
+        },
+        {
+          "scope": "Vertex",
+          "family": "Int",
+          "stage": "flat_values",
+          "flat_values": {
+            "type": "tuple",
+            "length": 12,
+            "items": [
+              {
+                "type": "int",
+                "value": 21
+              },
+              {
+                "type": "int",
+                "value": -22
+              },
+              {
+                "type": "int",
+                "value": 23
+              },
+              {
+                "type": "int",
+                "value": -24
+              },
+              {
+                "type": "int",
+                "value": 25
+              },
+              {
+                "type": "int",
+                "value": -26
+              },
+              {
+                "type": "int",
+                "value": 27
+              },
+              {
+                "type": "int",
+                "value": -28
+              },
+              {
+                "type": "int",
+                "value": 29
+              },
+              {
+                "type": "int",
+                "value": -30
+              },
+              {
+                "type": "int",
+                "value": 31
+              },
+              {
+                "type": "int",
+                "value": -32
+              }
+            ]
+          }
+        }
+      ],
+      "per_element_attributes": {
+        "Point": [
+          {
+            "fixture_reference_index": 0,
+            "attributes": {
+              "Float": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 0.25
+                    },
+                    {
+                      "type": "float",
+                      "value": -0.5
+                    }
+                  ]
+                }
+              },
+              "Int": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 1
+                    },
+                    {
+                      "type": "int",
+                      "value": -2
+                    }
+                  ]
+                }
+              }
+            },
+            "stage": "element_number",
+            "element_number": {
+              "type": "int",
+              "value": 0
+            }
+          },
+          {
+            "fixture_reference_index": 1,
+            "attributes": {
+              "Float": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 1.25
+                    },
+                    {
+                      "type": "float",
+                      "value": -1.5
+                    }
+                  ]
+                }
+              },
+              "Int": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 3
+                    },
+                    {
+                      "type": "int",
+                      "value": -4
+                    }
+                  ]
+                }
+              }
+            },
+            "stage": "element_number",
+            "element_number": {
+              "type": "int",
+              "value": 1
+            }
+          },
+          {
+            "fixture_reference_index": 2,
+            "attributes": {
+              "Float": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 2.25
+                    },
+                    {
+                      "type": "float",
+                      "value": -2.5
+                    }
+                  ]
+                }
+              },
+              "Int": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 5
+                    },
+                    {
+                      "type": "int",
+                      "value": -6
+                    }
+                  ]
+                }
+              }
+            },
+            "stage": "element_number",
+            "element_number": {
+              "type": "int",
+              "value": 2
+            }
+          },
+          {
+            "fixture_reference_index": 3,
+            "attributes": {
+              "Float": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 3.25
+                    },
+                    {
+                      "type": "float",
+                      "value": -3.5
+                    }
+                  ]
+                }
+              },
+              "Int": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 7
+                    },
+                    {
+                      "type": "int",
+                      "value": -8
+                    }
+                  ]
+                }
+              }
+            },
+            "stage": "element_number",
+            "element_number": {
+              "type": "int",
+              "value": 3
+            }
+          }
+        ],
+        "Prim": [
+          {
+            "fixture_reference_index": 0,
+            "attributes": {
+              "Float": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 10.25
+                    },
+                    {
+                      "type": "float",
+                      "value": -10.5
+                    }
+                  ]
+                }
+              },
+              "Int": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 11
+                    },
+                    {
+                      "type": "int",
+                      "value": -12
+                    }
+                  ]
+                }
+              }
+            },
+            "stage": "element_number",
+            "element_number": {
+              "type": "int",
+              "value": 0
+            }
+          },
+          {
+            "fixture_reference_index": 1,
+            "attributes": {
+              "Float": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 11.25
+                    },
+                    {
+                      "type": "float",
+                      "value": -11.5
+                    }
+                  ]
+                }
+              },
+              "Int": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 13
+                    },
+                    {
+                      "type": "int",
+                      "value": -14
+                    }
+                  ]
+                }
+              }
+            },
+            "stage": "element_number",
+            "element_number": {
+              "type": "int",
+              "value": 1
+            }
+          }
+        ],
+        "Vertex": [
+          {
+            "fixture_reference_index": 0,
+            "attributes": {
+              "Float": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 20.25
+                    },
+                    {
+                      "type": "float",
+                      "value": -20.5
+                    }
+                  ]
+                }
+              },
+              "Int": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 21
+                    },
+                    {
+                      "type": "int",
+                      "value": -22
+                    }
+                  ]
+                }
+              }
+            },
+            "stage": "local_number",
+            "primitive": {
+              "type": "Polygon"
+            },
+            "primitive_number": {
+              "type": "int",
+              "value": 0
+            },
+            "local_number": {
+              "type": "int",
+              "value": 0
+            }
+          },
+          {
+            "fixture_reference_index": 1,
+            "attributes": {
+              "Float": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 21.25
+                    },
+                    {
+                      "type": "float",
+                      "value": -21.5
+                    }
+                  ]
+                }
+              },
+              "Int": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 23
+                    },
+                    {
+                      "type": "int",
+                      "value": -24
+                    }
+                  ]
+                }
+              }
+            },
+            "stage": "local_number",
+            "primitive": {
+              "type": "Polygon"
+            },
+            "primitive_number": {
+              "type": "int",
+              "value": 0
+            },
+            "local_number": {
+              "type": "int",
+              "value": 1
+            }
+          },
+          {
+            "fixture_reference_index": 2,
+            "attributes": {
+              "Float": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 22.25
+                    },
+                    {
+                      "type": "float",
+                      "value": -22.5
+                    }
+                  ]
+                }
+              },
+              "Int": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 25
+                    },
+                    {
+                      "type": "int",
+                      "value": -26
+                    }
+                  ]
+                }
+              }
+            },
+            "stage": "local_number",
+            "primitive": {
+              "type": "Polygon"
+            },
+            "primitive_number": {
+              "type": "int",
+              "value": 0
+            },
+            "local_number": {
+              "type": "int",
+              "value": 2
+            }
+          },
+          {
+            "fixture_reference_index": 3,
+            "attributes": {
+              "Float": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 23.25
+                    },
+                    {
+                      "type": "float",
+                      "value": -23.5
+                    }
+                  ]
+                }
+              },
+              "Int": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 27
+                    },
+                    {
+                      "type": "int",
+                      "value": -28
+                    }
+                  ]
+                }
+              }
+            },
+            "stage": "local_number",
+            "primitive": {
+              "type": "Polygon"
+            },
+            "primitive_number": {
+              "type": "int",
+              "value": 1
+            },
+            "local_number": {
+              "type": "int",
+              "value": 0
+            }
+          },
+          {
+            "fixture_reference_index": 4,
+            "attributes": {
+              "Float": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 24.25
+                    },
+                    {
+                      "type": "float",
+                      "value": -24.5
+                    }
+                  ]
+                }
+              },
+              "Int": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 29
+                    },
+                    {
+                      "type": "int",
+                      "value": -30
+                    }
+                  ]
+                }
+              }
+            },
+            "stage": "local_number",
+            "primitive": {
+              "type": "Polygon"
+            },
+            "primitive_number": {
+              "type": "int",
+              "value": 1
+            },
+            "local_number": {
+              "type": "int",
+              "value": 1
+            }
+          },
+          {
+            "fixture_reference_index": 5,
+            "attributes": {
+              "Float": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "float",
+                      "value": 25.25
+                    },
+                    {
+                      "type": "float",
+                      "value": -25.5
+                    }
+                  ]
+                }
+              },
+              "Int": {
+                "stage": "value",
+                "value": {
+                  "type": "tuple",
+                  "length": 2,
+                  "items": [
+                    {
+                      "type": "int",
+                      "value": 31
+                    },
+                    {
+                      "type": "int",
+                      "value": -32
+                    }
+                  ]
+                }
+              }
+            },
+            "stage": "local_number",
+            "primitive": {
+              "type": "Polygon"
+            },
+            "primitive_number": {
+              "type": "int",
+              "value": 1
+            },
+            "local_number": {
+              "type": "int",
+              "value": 2
+            }
+          }
+        ]
+      },
+      "literal_state": {
+        "positions": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "topology": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        "attributes": {
+          "Point": {
+            "Float": [
+              0.25,
+              -0.5,
+              1.25,
+              -1.5,
+              2.25,
+              -2.5,
+              3.25,
+              -3.5
+            ],
+            "Int": [
+              1,
+              -2,
+              3,
+              -4,
+              5,
+              -6,
+              7,
+              -8
+            ]
+          },
+          "Prim": {
+            "Float": [
+              10.25,
+              -10.5,
+              11.25,
+              -11.5
+            ],
+            "Int": [
+              11,
+              -12,
+              13,
+              -14
+            ]
+          },
+          "Vertex": {
+            "Float": [
+              20.25,
+              -20.5,
+              21.25,
+              -21.5,
+              22.25,
+              -22.5,
+              23.25,
+              -23.5,
+              24.25,
+              -24.5,
+              25.25,
+              -25.5
+            ],
+            "Int": [
+              21,
+              -22,
+              23,
+              -24,
+              25,
+              -26,
+              27,
+              -28,
+              29,
+              -30,
+              31,
+              -32
+            ]
+          }
+        },
+        "per_element_attributes": {
+          "Point": [
+            {
+              "Float": [
+                0.25,
+                -0.5
+              ],
+              "Int": [
+                1,
+                -2
+              ]
+            },
+            {
+              "Float": [
+                1.25,
+                -1.5
+              ],
+              "Int": [
+                3,
+                -4
+              ]
+            },
+            {
+              "Float": [
+                2.25,
+                -2.5
+              ],
+              "Int": [
+                5,
+                -6
+              ]
+            },
+            {
+              "Float": [
+                3.25,
+                -3.5
+              ],
+              "Int": [
+                7,
+                -8
+              ]
+            }
+          ],
+          "Prim": [
+            {
+              "Float": [
+                10.25,
+                -10.5
+              ],
+              "Int": [
+                11,
+                -12
+              ]
+            },
+            {
+              "Float": [
+                11.25,
+                -11.5
+              ],
+              "Int": [
+                13,
+                -14
+              ]
+            }
+          ],
+          "Vertex": [
+            {
+              "Float": [
+                20.25,
+                -20.5
+              ],
+              "Int": [
+                21,
+                -22
+              ]
+            },
+            {
+              "Float": [
+                21.25,
+                -21.5
+              ],
+              "Int": [
+                23,
+                -24
+              ]
+            },
+            {
+              "Float": [
+                22.25,
+                -22.5
+              ],
+              "Int": [
+                25,
+                -26
+              ]
+            },
+            {
+              "Float": [
+                23.25,
+                -23.5
+              ],
+              "Int": [
+                27,
+                -28
+              ]
+            },
+            {
+              "Float": [
+                24.25,
+                -24.5
+              ],
+              "Int": [
+                29,
+                -30
+              ]
+            },
+            {
+              "Float": [
+                25.25,
+                -25.5
+              ],
+              "Int": [
+                31,
+                -32
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "input_preservation": {
+      "repository/docs/adr/0001-houdini-integration.md": true,
+      "HFS/houdini/python3.13libs/hou.py": true,
+      "HFS/houdini/help/hom.zip": true,
+      "houdini/annotations/hou.pyi": true,
+      "houdini/stubs/hou-stubs/__init__.pyi": true,
+      "houdini/annotate/public-integration-map.json": true,
+      "houdini/tests/integration/geometry-attribute-buffer-evidence.json": true,
+      "external-evidence/hou-current-generation-priority-assessment-20261209.json": true,
+      "external-evidence/geometry_attribute_buffer_native.py": true,
+      "external-evidence/geometry-binary-attribute-reads-priority-review-20261209.json": true,
+      "external-evidence/geometry_binary_attribute_reads_native.py": true,
+      "external-evidence/geometry_binary_attribute_reads_positive.py": true,
+      "external-evidence/geometry_binary_attribute_reads_negative.py": true,
+      "houdini/tests/integration/hou_retained_cleanup_native.py": true,
+      "HFS/houdini/python3.13libs/_hou.so": true,
+      "HFS/houdini/python3.13libs/_pdg.so": true,
+      "HFS/toolkit/include/HOM/HOM_Geometry.h": true
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 13.98781249707099,
+    "plan_sha256": "0de509098dbdd24e8d157e5572c499e6c847d522b2174f72cf252370656169f8",
+    "source_revision": "c33b6a51d492d1be51ff25afe8208f3e18d2031f",
+    "root": "external-evidence/geometry-binary-attribute-reads-66f3dec653bb4dc3b256ebe7c3697e92",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "07533e5aae7266a67e987678a3e12ecc9bd826c50aee501f656757910ed4118b",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "26bec4619b73df5eab2b4671096b1f314d80168f13473881461fcdc818328d85",
+    "source_input_custody_unchanged": true
+  },
+  "actual_installed_focused_result": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/geometry-binary-attribute-reads-installed-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/geometry_binary_attribute_reads_positive.py",
+      "external-evidence/geometry_binary_attribute_reads_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "98db6b491c4cdfe58743e13a92657d63c1394329c837c2a246b6f5a31796941e",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "aac26d82a0e8a8e35bb7cf2732c2246e17c216bb5ec484d6d2f6cc4691cafb55",
+    "diagnostics": [
+      [
+        "geometry_binary_attribute_reads_negative.py",
+        4,
+        45,
+        "arg-type"
+      ],
+      [
+        "geometry_binary_attribute_reads_negative.py",
+        5,
+        65,
+        "arg-type"
+      ],
+      [
+        "geometry_binary_attribute_reads_negative.py",
+        6,
+        43,
+        "arg-type"
+      ],
+      [
+        "geometry_binary_attribute_reads_negative.py",
+        7,
+        61,
+        "arg-type"
+      ],
+      [
+        "geometry_binary_attribute_reads_negative.py",
+        8,
+        44,
+        "arg-type"
+      ],
+      [
+        "geometry_binary_attribute_reads_negative.py",
+        9,
+        64,
+        "arg-type"
+      ],
+      [
+        "geometry_binary_attribute_reads_negative.py",
+        10,
+        42,
+        "arg-type"
+      ],
+      [
+        "geometry_binary_attribute_reads_negative.py",
+        11,
+        60,
+        "arg-type"
+      ],
+      [
+        "geometry_binary_attribute_reads_negative.py",
+        12,
+        46,
+        "arg-type"
+      ],
+      [
+        "geometry_binary_attribute_reads_negative.py",
+        13,
+        66,
+        "arg-type"
+      ],
+      [
+        "geometry_binary_attribute_reads_negative.py",
+        14,
+        44,
+        "arg-type"
+      ],
+      [
+        "geometry_binary_attribute_reads_negative.py",
+        15,
+        62,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "geometry_binary_attribute_reads_negative.py",
+        4,
+        45,
+        "arg-type"
+      ],
+      [
+        "geometry_binary_attribute_reads_negative.py",
+        5,
+        65,
+        "arg-type"
+      ],
+      [
+        "geometry_binary_attribute_reads_negative.py",
+        6,
+        43,
+        "arg-type"
+      ],
+      [
+        "geometry_binary_attribute_reads_negative.py",
+        7,
+        61,
+        "arg-type"
+      ],
+      [
+        "geometry_binary_attribute_reads_negative.py",
+        8,
+        44,
+        "arg-type"
+      ],
+      [
+        "geometry_binary_attribute_reads_negative.py",
+        9,
+        64,
+        "arg-type"
+      ],
+      [
+        "geometry_binary_attribute_reads_negative.py",
+        10,
+        42,
+        "arg-type"
+      ],
+      [
+        "geometry_binary_attribute_reads_negative.py",
+        11,
+        60,
+        "arg-type"
+      ],
+      [
+        "geometry_binary_attribute_reads_negative.py",
+        12,
+        46,
+        "arg-type"
+      ],
+      [
+        "geometry_binary_attribute_reads_negative.py",
+        13,
+        66,
+        "arg-type"
+      ],
+      [
+        "geometry_binary_attribute_reads_negative.py",
+        14,
+        44,
+        "arg-type"
+      ],
+      [
+        "geometry_binary_attribute_reads_negative.py",
+        15,
+        62,
+        "arg-type"
+      ]
+    ],
+    "positive_assertions": 12,
+    "annotation_exclusions": 12,
+    "notes": [],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "preserved_installed_regressions": [
+      {
+        "file": "pdg-output-path-collections-final-installed-finalized-20261209/report.json",
+        "sha256": "691d7df1d63248c47d3875aaf20d18d487f1206039593886c5fac28b8023a900",
+        "passed": true,
+        "scope": "Existing two actual installed profiles; unchanged exact current source/wheel/consumer bytes,140 preserved callers and26 providers. Reused, not rerun."
+      },
+      {
+        "file": "pdg-output-path-collections-default-installed-20261209/report.json",
+        "sha256": "b68f2186253a8be18a31577142c790447c3d9691a1670eb341ef1929706b1e7e",
+        "passed": true,
+        "scope": "Existing two actual installed profiles; unchanged exact current source/wheel/consumer bytes,140 preserved callers and26 providers. Reused, not rerun."
+      }
+    ],
+    "limits": "Actual installed default consumer, twelve return assertions and twelve static exclusions across six public geometry binary attribute getters. Prior two-profile full regressions/provider/export results retained under unchanged wheel/source bytes; not rerun. Static exclusions are not native refusals.",
+    "input_custody_unchanged": true
+  },
+  "counts": {
+    "historical_native_links": 1164,
+    "historical_installed_links": 1216,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_installed": 7,
+    "new_target_native": 0,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "native_usage_delta": 6,
+    "installed_usage_delta": 6
+  },
+  "completed_ratios": {
+    "native_owners": "6/6",
+    "native_returns": "12/12",
+    "owned_geometry": "1/1",
+    "actual_installed_focused_checks": "1/1",
+    "return_assertions": "12/12",
+    "static_exclusions": "12/12",
+    "source_wheel_consumer_files": "2165/2165"
+  },
+  "limits": [
+    "Six already typed public hou.Geometry binary numeric attribute getters add six native and six installed owner links. Newly typed, existing-signature improvement and discovery deltas are zero; cumulative newly typed unique owners stays 166.",
+    "One licensed child captures twelve binary getter calls across point, primitive and vertex float/integer attributes on one owned four-point/two-triangle/six-vertex geometry. Each attribute has two components with distinct literal values. Default Float32/Int32 and explicit Float64/Int64 bytes are captured before length, decode and independent packed-byte checks; explicit64 output has twice the byte length. Native-endian standard widths =f/d/i/q are pinned. This proves conversion width, not 64-bit attribute storage precision.",
+    "Independent per-element attribValue two-tuples and fixture reference identities are captured before and after, in addition to bulk literal readbacks, positions and topology. Owned geometry is cleared after checks. No node creation, cook, file import, command or UI; zero audited nested-process attempts. Setup and helper readbacks earn no owner credit.",
+    "One actual installed focused check passes twelve return assertions and twelve wrong-type exclusions using the actual hou stub provider in the isolated uv consumer; all 2,165 source/wheel/consumer files match. Static exclusions are not native refusals. The unchanged two full installed profiles retain their previous 140 caller cases, 26 providers and RECORD/export proof; reused, not rerun. No build, installation, dependency or source-shadow validation.",
+    "All six SDK Python wrappers use *args/**kwargs with no Python defaults. The pinned HOM_Geometry.h declares Float32/Int32 dispatch defaults; actual omitted-argument bytes verify those widths. The initial packet was rejected before execution for assuming Python enum defaults and using only bulk helper readbacks; child, plan and launcher were archived before correction and separately reviewed. Only the admitted child is runtime evidence. The prior binary setter task explicitly excluded getter helper credit; its six owners are not counted again.",
+    "Finite two-component scalar attributes, default32 and explicit64 conversion only. No Float16/Int8/Int16, arrays, string attributes, malformed-input, arbitrary geometry, cross-endian or full inventory claim. Reuse current hou generation composition and affected public PDG generation unchanged; no support-module sweep or Alembic rerun.",
+    "Historical native/installed links become 1,164/1,216; separate new-target installed/native remains 7/0. The 9,246 mapped and 593 selected coarse declarations, 498 live mappings and 499 frozen dispositions are separate measures. Full public unique-owner denominator remains unknown. Discovery, per-owner precision, native/installed usage and required generation milestones remain open; graphical and Tractor prerequisites remain held unchanged."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/geometry-binary-attribute-reads-inputs-20261209.json": "0de509098dbdd24e8d157e5572c499e6c847d522b2174f72cf252370656169f8",
+    "external-evidence/geometry-binary-attribute-reads-priority-review-20261209.json": "1a3bcb67d660818e6efa85682729fcd762316436e24090e93c8e127d57525526",
+    "external-evidence/geometry-binary-attribute-reads-source-selection-20261209.json": "89d43eb6a119d1c00fc26642ecd80df765c75ea35238bdbfbec899efdec3f4b5",
+    "external-evidence/geometry-binary-attribute-reads-native-execution-review-20261209.json": "3544e49efc8df14271789af7766bc527890ccabfaeb64231c4e26348a3273f82",
+    "external-evidence/geometry-binary-attribute-reads-native-execution-review-r2-20261209.json": "2020b82dd2c7f961ee44feacb12a381e17ba4d4506d4108b7cb639585ce0650a",
+    "external-evidence/geometry-binary-attribute-reads-native-run-result-20261209.json": "573a7aff28a1b96c14af268fa88c4f848180105d63fc3b19948833689e8fbb49",
+    "external-evidence/geometry-binary-attribute-reads-installed-final-review-20261209.json": "b0b59a903f94a79f978bf491451b27f040eef360f71d496d7bf07c16dd70d570",
+    "external-evidence/geometry-binary-attribute-reads-installed-inputs-20261209.json": "7105ebdd6ff6051e1979a70f09e612610316447ea29fc5b9b85fc896df9240fa",
+    "external-evidence/geometry-binary-attribute-reads-installed-20261209/report.json": "ec175980fecc5acf1c9ce0bb9dd3f81177d9c09db8d9b2c51e7b3100160a9130",
+    "external-evidence/geometry-binary-attribute-reads-installed-20261209/stdout": "ea6ad85c46d3e77d17c9289c5675f2e275e5fd0a235206eeba409d36d60527ab",
+    "external-evidence/geometry-binary-attribute-reads-installed-20261209/stderr": "ce5274b43cf035ffe739a8df38274d6ee15b838494091cd460fafe58b9d2f91d",
+    "external-evidence/run_geometry_binary_attribute_reads_native.py": "07533e5aae7266a67e987678a3e12ecc9bd826c50aee501f656757910ed4118b",
+    "external-evidence/run_geometry_binary_attribute_reads_installed.py": "05816c463227bc2c326ceca22d5073c435de48b6470da03d935963fe6ed9a0cb",
+    "external-evidence/geometry_binary_attribute_reads_native_before_dispatch_repair.py": "1c82a9c3955399115c665005eaacd7faf3e089a00864a0ec4e89a5b7f61defae",
+    "external-evidence/geometry-binary-attribute-reads-inputs-before-dispatch-repair-20261209.json": "c15ca92974c5667c3469251d5e988d88e8c632379c905a7e1b2406f340393260",
+    "external-evidence/run_geometry_binary_attribute_reads_native_before_r2_review.py": "d3f8b4c61915c3ecb8134e6f94dbd5b32710bb044b03acd26fb97e7b11e29283",
+    "external-evidence/hou-current-generation-priority-assessment-20261209.json": "58c587e2d2ca43415761e2a83cc5c03320f92d17cfd730e4f631259c76ac325f",
+    "external-evidence/geometry-binary-attribute-reads-66f3dec653bb4dc3b256ebe7c3697e92/native.json": "63317bbbc8beb57f94ba39e7d8e20b452756c33c4a1fc86469ef8ed64498f7a5",
+    "external-evidence/geometry-binary-attribute-reads-66f3dec653bb4dc3b256ebe7c3697e92/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/geometry-binary-attribute-reads-66f3dec653bb4dc3b256ebe7c3697e92/receipt.json": "26bec4619b73df5eab2b4671096b1f314d80168f13473881461fcdc818328d85"
+  },
+  "next_action": "Select and execute the next demonstrated direct public hou/pdg discovery, precision or finite usage gap, under standing autonomy. Reuse unchanged generation/native/installed evidence; full public unique-owner denominator remains unknown and all four milestones remain open. Preserve held graphical and Tractor prerequisites, sole writer, resource caps and linear draft delivery; no merge or third-party dependency."
+}
