@@ -1,0 +1,1121 @@
+{
+  "schema": 1,
+  "version": "22.0.508",
+  "task": "Preserve integer detached attribute extrema",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/623",
+  "source_revision": "b04c6c082aea169251d824e89d4bc31b8d44daa8",
+  "diagnostic_complete": true,
+  "native_owner_gate_passed": false,
+  "diagnostic_only": true,
+  "status": "integer_detached_extrema_returned_floats_no_annotation_change",
+  "fresh_native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": false,
+    "exercise_sha256": "73afaef9c4d3a654c48eebc76a3b5d9097f003a646124083a36b01f0f9156172",
+    "plan_sha256": "49996f484fd32dcb98586aae08945ae1bc7e3e2b41174ba4af9a775a0d75b4da",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "OpNodeTypeCategory.nodeVerb": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "OpVerb.setParms": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "OpVerb.parms": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "CopVerb.execute": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "OpVerb.minNumInputs": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "DetachedAttrib.dataType": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "DetachedAttrib.numericDataType": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "DetachedAttrib.length": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "DetachedAttrib.tupleSize": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "DetachedAttrib.channelCount": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "DetachedAttrib.onCPU": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "DetachedAttrib.onGPU": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "DetachedAttrib.rawDetachedAttrib": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "DetachedAttrib.close": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "DetachedAttrib.computeMin": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "DetachedAttrib.computeMax": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "EnumValue.name": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "EnumValue.__eq__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "ImageLayer.close": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "NanoVDB.close": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.clear": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "hou.copNodeTypeCategory": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "methods": [
+      {
+        "historical_identity": "hou.DetachedAttrib.computeMin",
+        "gate_passed": false,
+        "calls": [
+          0,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "historical_identity": "hou.DetachedAttrib.computeMax",
+        "gate_passed": false,
+        "calls": [
+          2,
+          3,
+          6,
+          7
+        ]
+      }
+    ],
+    "cleanup": {
+      "handles": [
+        {
+          "index": 0,
+          "type": "DetachedAttrib",
+          "stage": "passed",
+          "returned": {
+            "type": "NoneType",
+            "value": null
+          }
+        },
+        {
+          "index": 1,
+          "type": "DetachedAttrib",
+          "stage": "passed",
+          "returned": {
+            "type": "NoneType",
+            "value": null
+          }
+        },
+        {
+          "index": 2,
+          "type": "DetachedAttrib",
+          "stage": "passed",
+          "returned": {
+            "type": "NoneType",
+            "value": null
+          }
+        },
+        {
+          "index": 3,
+          "type": "DetachedAttrib",
+          "stage": "passed",
+          "returned": {
+            "type": "NoneType",
+            "value": null
+          }
+        }
+      ],
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "owned_handles": 4,
+      "owned_close_errors": [],
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "target_calls_expected": 8,
+    "target_owners_expected": 2,
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "setup": {
+      "stage": "category",
+      "category": {
+        "type": "OpNodeTypeCategory"
+      }
+    },
+    "producer_executions": 2,
+    "owned_handles": [
+      {
+        "index": 0,
+        "type": "DetachedAttrib",
+        "first_alias": "f1:0"
+      },
+      {
+        "index": 1,
+        "type": "DetachedAttrib",
+        "first_alias": "f1:1"
+      },
+      {
+        "index": 2,
+        "type": "DetachedAttrib",
+        "first_alias": "i:0"
+      },
+      {
+        "index": 3,
+        "type": "DetachedAttrib",
+        "first_alias": "i:1"
+      }
+    ],
+    "fixtures": [
+      {
+        "signature": "f1",
+        "expected_type": "float",
+        "expected_value": 3.5,
+        "stage": "passed",
+        "verb": {
+          "type": "CopVerb"
+        },
+        "minimum_inputs": {
+          "type": "int",
+          "value": 1
+        },
+        "prior_empty_input_discrepancy_retained": true,
+        "request": {
+          "signature": "f1",
+          "sizemethod": 0,
+          "size": 1,
+          "f1": 3.5
+        },
+        "set_return": {
+          "type": "NoneType",
+          "value": null
+        },
+        "configuration_before": {
+          "signature": {
+            "type": "str",
+            "length": 2,
+            "value": "f1",
+            "truncated": false
+          },
+          "sizemethod": {
+            "type": "int",
+            "value": 0
+          },
+          "size": {
+            "type": "int",
+            "value": 1
+          },
+          "f1": {
+            "type": "float",
+            "value": 3.5
+          }
+        },
+        "outputs_type": "dict",
+        "outputs_count": 2,
+        "output_aliases": [
+          {
+            "index": 0,
+            "key": "0",
+            "type": "DetachedAttrib",
+            "owned_index": 0
+          },
+          {
+            "index": 1,
+            "key": "attrib",
+            "type": "DetachedAttrib",
+            "owned_index": 1
+          }
+        ],
+        "before": {
+          "stage": "passed",
+          "length": {
+            "type": "int",
+            "value": 1
+          },
+          "tuple_size": {
+            "type": "int",
+            "value": 1
+          },
+          "channels": {
+            "type": "int",
+            "value": 1
+          },
+          "data_type": {
+            "type": "EnumValue"
+          },
+          "data_type_name": {
+            "type": "str",
+            "length": 5,
+            "value": "Float",
+            "truncated": false
+          },
+          "public_data_binding": true,
+          "numeric_type": {
+            "type": "EnumValue"
+          },
+          "numeric_type_name": {
+            "type": "str",
+            "length": 7,
+            "value": "Float32",
+            "truncated": false
+          },
+          "residency": {
+            "stage": "onGPU",
+            "onCPU": {
+              "type": "bool",
+              "value": false
+            },
+            "onGPU": {
+              "type": "bool",
+              "value": true
+            }
+          },
+          "raw_type": "bytes",
+          "raw_length": 4,
+          "raw_hex": "00006040",
+          "raw_sha256": "e21712a06022eecab9f5bd25414b4af9adeb316bb03947134cea060c78afd2d9",
+          "raw_truncated": false,
+          "decoded": {
+            "type": "tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "float",
+                "value": 3.5
+              }
+            ]
+          }
+        },
+        "after": {
+          "stage": "passed",
+          "length": {
+            "type": "int",
+            "value": 1
+          },
+          "tuple_size": {
+            "type": "int",
+            "value": 1
+          },
+          "channels": {
+            "type": "int",
+            "value": 1
+          },
+          "data_type": {
+            "type": "EnumValue"
+          },
+          "data_type_name": {
+            "type": "str",
+            "length": 5,
+            "value": "Float",
+            "truncated": false
+          },
+          "public_data_binding": true,
+          "numeric_type": {
+            "type": "EnumValue"
+          },
+          "numeric_type_name": {
+            "type": "str",
+            "length": 7,
+            "value": "Float32",
+            "truncated": false
+          },
+          "residency": {
+            "stage": "onGPU",
+            "onCPU": {
+              "type": "bool",
+              "value": true
+            },
+            "onGPU": {
+              "type": "bool",
+              "value": true
+            }
+          },
+          "raw_type": "bytes",
+          "raw_length": 4,
+          "raw_hex": "00006040",
+          "raw_sha256": "e21712a06022eecab9f5bd25414b4af9adeb316bb03947134cea060c78afd2d9",
+          "raw_truncated": false,
+          "decoded": {
+            "type": "tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "float",
+                "value": 3.5
+              }
+            ]
+          }
+        },
+        "logical_raw_data_preserved": true,
+        "configuration_after": {
+          "signature": {
+            "type": "str",
+            "length": 2,
+            "value": "f1",
+            "truncated": false
+          },
+          "sizemethod": {
+            "type": "int",
+            "value": 0
+          },
+          "size": {
+            "type": "int",
+            "value": 1
+          },
+          "f1": {
+            "type": "float",
+            "value": 3.5
+          }
+        },
+        "configuration_preserved": true
+      },
+      {
+        "signature": "i",
+        "expected_type": "int",
+        "expected_value": 3,
+        "stage": "passed",
+        "verb": {
+          "type": "CopVerb"
+        },
+        "minimum_inputs": {
+          "type": "int",
+          "value": 1
+        },
+        "prior_empty_input_discrepancy_retained": true,
+        "request": {
+          "signature": "i",
+          "sizemethod": 0,
+          "size": 1,
+          "i": 3
+        },
+        "set_return": {
+          "type": "NoneType",
+          "value": null
+        },
+        "configuration_before": {
+          "signature": {
+            "type": "str",
+            "length": 1,
+            "value": "i",
+            "truncated": false
+          },
+          "sizemethod": {
+            "type": "int",
+            "value": 0
+          },
+          "size": {
+            "type": "int",
+            "value": 1
+          },
+          "i": {
+            "type": "int",
+            "value": 3
+          }
+        },
+        "outputs_type": "dict",
+        "outputs_count": 2,
+        "output_aliases": [
+          {
+            "index": 0,
+            "key": "0",
+            "type": "DetachedAttrib",
+            "owned_index": 2
+          },
+          {
+            "index": 1,
+            "key": "attrib",
+            "type": "DetachedAttrib",
+            "owned_index": 3
+          }
+        ],
+        "before": {
+          "stage": "passed",
+          "length": {
+            "type": "int",
+            "value": 1
+          },
+          "tuple_size": {
+            "type": "int",
+            "value": 1
+          },
+          "channels": {
+            "type": "int",
+            "value": 1
+          },
+          "data_type": {
+            "type": "EnumValue"
+          },
+          "data_type_name": {
+            "type": "str",
+            "length": 3,
+            "value": "Int",
+            "truncated": false
+          },
+          "public_data_binding": true,
+          "numeric_type": {
+            "type": "EnumValue"
+          },
+          "numeric_type_name": {
+            "type": "str",
+            "length": 5,
+            "value": "Int32",
+            "truncated": false
+          },
+          "residency": {
+            "stage": "onGPU",
+            "onCPU": {
+              "type": "bool",
+              "value": false
+            },
+            "onGPU": {
+              "type": "bool",
+              "value": true
+            }
+          },
+          "raw_type": "bytes",
+          "raw_length": 4,
+          "raw_hex": "03000000",
+          "raw_sha256": "9d9f290527a6be626a8f5985b26e19b237b44872b03631811df4416fc1713178",
+          "raw_truncated": false,
+          "decoded": {
+            "type": "tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "int",
+                "value": 3
+              }
+            ]
+          }
+        },
+        "after": {
+          "stage": "passed",
+          "length": {
+            "type": "int",
+            "value": 1
+          },
+          "tuple_size": {
+            "type": "int",
+            "value": 1
+          },
+          "channels": {
+            "type": "int",
+            "value": 1
+          },
+          "data_type": {
+            "type": "EnumValue"
+          },
+          "data_type_name": {
+            "type": "str",
+            "length": 3,
+            "value": "Int",
+            "truncated": false
+          },
+          "public_data_binding": true,
+          "numeric_type": {
+            "type": "EnumValue"
+          },
+          "numeric_type_name": {
+            "type": "str",
+            "length": 5,
+            "value": "Int32",
+            "truncated": false
+          },
+          "residency": {
+            "stage": "onGPU",
+            "onCPU": {
+              "type": "bool",
+              "value": true
+            },
+            "onGPU": {
+              "type": "bool",
+              "value": true
+            }
+          },
+          "raw_type": "bytes",
+          "raw_length": 4,
+          "raw_hex": "03000000",
+          "raw_sha256": "9d9f290527a6be626a8f5985b26e19b237b44872b03631811df4416fc1713178",
+          "raw_truncated": false,
+          "decoded": {
+            "type": "tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "int",
+                "value": 3
+              }
+            ]
+          }
+        },
+        "logical_raw_data_preserved": true,
+        "configuration_after": {
+          "signature": {
+            "type": "str",
+            "length": 1,
+            "value": "i",
+            "truncated": false
+          },
+          "sizemethod": {
+            "type": "int",
+            "value": 0
+          },
+          "size": {
+            "type": "int",
+            "value": 1
+          },
+          "i": {
+            "type": "int",
+            "value": 3
+          }
+        },
+        "configuration_preserved": true
+      }
+    ],
+    "target_invocations": [
+      {
+        "historical_identity": "hou.DetachedAttrib.computeMin",
+        "fixture_signature": "f1",
+        "mode": "default",
+        "expected_type": "float",
+        "expected_value": 3.5,
+        "stage": "passed",
+        "returned": {
+          "type": "float",
+          "value": 3.5
+        }
+      },
+      {
+        "historical_identity": "hou.DetachedAttrib.computeMin",
+        "fixture_signature": "f1",
+        "mode": "explicit_channel_zero",
+        "expected_type": "float",
+        "expected_value": 3.5,
+        "stage": "passed",
+        "returned": {
+          "type": "float",
+          "value": 3.5
+        }
+      },
+      {
+        "historical_identity": "hou.DetachedAttrib.computeMax",
+        "fixture_signature": "f1",
+        "mode": "default",
+        "expected_type": "float",
+        "expected_value": 3.5,
+        "stage": "passed",
+        "returned": {
+          "type": "float",
+          "value": 3.5
+        }
+      },
+      {
+        "historical_identity": "hou.DetachedAttrib.computeMax",
+        "fixture_signature": "f1",
+        "mode": "explicit_channel_zero",
+        "expected_type": "float",
+        "expected_value": 3.5,
+        "stage": "passed",
+        "returned": {
+          "type": "float",
+          "value": 3.5
+        }
+      },
+      {
+        "historical_identity": "hou.DetachedAttrib.computeMin",
+        "fixture_signature": "i",
+        "mode": "default",
+        "expected_type": "int",
+        "expected_value": 3,
+        "stage": "return_captured",
+        "returned": {
+          "type": "float",
+          "value": 3.0
+        }
+      },
+      {
+        "historical_identity": "hou.DetachedAttrib.computeMin",
+        "fixture_signature": "i",
+        "mode": "explicit_channel_zero",
+        "expected_type": "int",
+        "expected_value": 3,
+        "stage": "return_captured",
+        "returned": {
+          "type": "float",
+          "value": 3.0
+        }
+      },
+      {
+        "historical_identity": "hou.DetachedAttrib.computeMax",
+        "fixture_signature": "i",
+        "mode": "default",
+        "expected_type": "int",
+        "expected_value": 3,
+        "stage": "return_captured",
+        "returned": {
+          "type": "float",
+          "value": 3.0
+        }
+      },
+      {
+        "historical_identity": "hou.DetachedAttrib.computeMax",
+        "fixture_signature": "i",
+        "mode": "explicit_channel_zero",
+        "expected_type": "int",
+        "expected_value": 3,
+        "stage": "return_captured",
+        "returned": {
+          "type": "float",
+          "value": 3.0
+        }
+      }
+    ],
+    "fatal_type": "AssertionError",
+    "input_preservation": {
+      "external-evidence/detached-attribute-extrema-proposal-20261209.md": true,
+      "external-evidence/detached-attribute-extrema-priority-review-20261209.json": true,
+      "external-evidence/post-volume-extrema-return-domain-selection-20261209.json": true,
+      "external-evidence/volume-integer-extrema-delivery-readback-20261209.json": true,
+      "houdini/tests/integration/detached-attrib-buffer-evidence.json": true,
+      "houdini/tests/integration/detached_attrib_buffer_native.py": true,
+      "houdini/tests/integration/detached_attrib_metadata_native.py": true,
+      "houdini/annotate/public-integration-map.json": true,
+      "houdini/tests/integration/annotation-priority-audit.json": true,
+      "houdini/annotations/hou.pyi": true,
+      "houdini/stubs/hou-stubs/__init__.pyi": true,
+      "repository/docs/adr/0001-houdini-integration.md": true,
+      "HFS/toolkit/include/HOM/HOM_DetachedAttrib.h": true,
+      "HFS/houdini/python3.13libs/hou.py": true,
+      "HFS/houdini/python3.13libs/_hou.so": true,
+      "HFS/houdini/python3.13libs/_pdg.so": true,
+      "houdini/tests/integration/hou_retained_cleanup_native.py": true,
+      "external-evidence/detached-attrib-metadata-6c53f5adf5fb4f1e934ee692bb6d3183/native.json": true,
+      "external-evidence/detached-attrib-metadata-6c53f5adf5fb4f1e934ee692bb6d3183/native.log": true,
+      "external-evidence/detached-attrib-metadata-6c53f5adf5fb4f1e934ee692bb6d3183/receipt.json": true
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 1,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 16.02006097091362,
+    "plan_sha256": "49996f484fd32dcb98586aae08945ae1bc7e3e2b41174ba4af9a775a0d75b4da",
+    "source_revision": "b04c6c082aea169251d824e89d4bc31b8d44daa8",
+    "root": "external-evidence/detached-attribute-extrema-r2-44921bba12f54d3cae3040f3e6406b27",
+    "complete": false,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "c77d80de830f5d863920bebb8670e2ad2317d6542d97be912acdc6c9d43adcf1",
+    "log_sha256": "e8976f3c9a82ece7785ac00d5a444a5c1030ab77b743fda9768e8fa901b647ad",
+    "receipt_sha256": "ad1f527745fcf26c7e1866af7bcc9f9e4cb7f288daad0e9831a919a32cc7fd9f",
+    "source_input_custody_unchanged": true
+  },
+  "actual_installed_baseline": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/detached-attribute-extrema-baseline-r2-installed-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/detached_attribute_extrema_positive.py",
+      "external-evidence/detached_attribute_extrema_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "0559afa89ab2e9bcf28932492477c65b399ac1c58b361a5a7f9363dbf4cdbcef",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "07cb150b8f19fe074cf3056659b81fd021e1e7aef4cfe6290a18a77e38059c15",
+    "diagnostics": [
+      [
+        "detached_attribute_extrema_negative.py",
+        4,
+        34,
+        "arg-type"
+      ],
+      [
+        "detached_attribute_extrema_negative.py",
+        5,
+        34,
+        "arg-type"
+      ],
+      [
+        "detached_attribute_extrema_negative.py",
+        6,
+        34,
+        "arg-type"
+      ],
+      [
+        "detached_attribute_extrema_negative.py",
+        7,
+        34,
+        "arg-type"
+      ],
+      [
+        "detached_attribute_extrema_positive.py",
+        5,
+        5,
+        "assert-type"
+      ],
+      [
+        "detached_attribute_extrema_positive.py",
+        6,
+        5,
+        "assert-type"
+      ],
+      [
+        "detached_attribute_extrema_positive.py",
+        7,
+        5,
+        "assert-type"
+      ],
+      [
+        "detached_attribute_extrema_positive.py",
+        8,
+        5,
+        "assert-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "detached_attribute_extrema_positive.py",
+        5,
+        5,
+        "assert-type"
+      ],
+      [
+        "detached_attribute_extrema_positive.py",
+        6,
+        5,
+        "assert-type"
+      ],
+      [
+        "detached_attribute_extrema_positive.py",
+        7,
+        5,
+        "assert-type"
+      ],
+      [
+        "detached_attribute_extrema_positive.py",
+        8,
+        5,
+        "assert-type"
+      ],
+      [
+        "detached_attribute_extrema_negative.py",
+        4,
+        34,
+        "arg-type"
+      ],
+      [
+        "detached_attribute_extrema_negative.py",
+        5,
+        34,
+        "arg-type"
+      ],
+      [
+        "detached_attribute_extrema_negative.py",
+        6,
+        34,
+        "arg-type"
+      ],
+      [
+        "detached_attribute_extrema_negative.py",
+        7,
+        34,
+        "arg-type"
+      ]
+    ],
+    "positive_assertions": 9,
+    "union_assertions_rejected": 4,
+    "unchanged_control_assertions_passed": 5,
+    "annotation_exclusions": 4,
+    "notes": [],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "preserved_installed_regressions": {
+      "external-evidence/volume-integer-extrema-final-installed-20261209/report.json": "ec4ba094e3d7aab6984d57d7cae690a13ae5cc50e54ff2828cfd056ddc2022de",
+      "external-evidence/volume-integer-extrema-default-installed-20261209/report.json": "9c30767cddc2fad363e55e226678a2b5d09d15741e9226f7b9b1fd942036ba3d"
+    },
+    "limits": "Actual installed baseline: four exact union assert-type failures discriminate two existing float declarations; five unchanged narrowing/average/length assertions and four argument exclusions preserved. Actual hou provider and2165 unchanged bytes checked. No source mutation, installedcandidate credit, native proof, build or install.",
+    "input_custody_unchanged": true
+  },
+  "counts": {
+    "historical_native_links": 1241,
+    "historical_installed_links": 1295,
+    "cumulative_newly_typed_unique_owners": 166,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "native_usage_delta": 0,
+    "installed_usage_delta": 0
+  },
+  "completed_ratios": {
+    "native_attempts_completed": "1/1",
+    "expected_integer_return_owner_gates": "0/2",
+    "actual_return_observations": "8/8",
+    "fixture_data_and_configuration_preserved": "2/2",
+    "owned_handles_closed": "4/4",
+    "installed_baseline_diagnostics": "8/8",
+    "installed_unchanged_control_assertions": "5/5",
+    "checker_runs": "1/1",
+    "builds": "0/0",
+    "installations": "0/0"
+  },
+  "limits": [
+    "Two public Cop attribute verb fixtures created Float32 scalar3.5 and Int32 scalar3, each length1/tupleSize1/channelCount1. All eight extrema calls returned Python floats: four3.5 on Float32 and four3.0 on Int32. The exact-int hypothesis failed, owner gates0/2. Raw complete=false, returncode1 and assertion failure are preserved. These observations do not justify widening existing float annotations.",
+    "Both independent before/after raw bytes, storage metadata and verb configurations passed. Four distinct wrappers closed once each;22 source/default/module guards and provider/input/source/scene/context/alarm/process/license controls passed. CPU residency changed after extraction. OpenCL CPU fallback and minimum-input1 versus successful empty-input discrepancy remain explicit limits.",
+    "SDK docs say int or float; the C++ interface uses a dynamic value. One Int32 and one Float32 scalar cannot establish every storage width, producer or global return guarantee. Retain float annotations and the documentation/runtime discrepancy, without fitting a passing oracle or rejecting the route.",
+    "One actual installed baseline against unchanged own wheel07cb150b8f19fe074cf3056659b81fd021e1e7aef4cfe6290a18a77e38059c15 rejected four proposed union assert_type assertions and preserved five existing narrowing/average/length assertions plus four invalid-channel exclusions. Actual hou provider and2165 source/wheel/consumer byte matches passed. Rejected proposed assertions establish the installed declaration, not a typing defect or installed owner gate. Both prior156-caller profiles and26 actual providers including hrecipes.rtypes are retained without rerun; no source-shadow credit.",
+    "One native attempt and one installed checker baseline; no annotation mutation, generation, build or installation. Off-tree union candidates/applier/generation/builder are shelved unexecuted. Typing, signature precision, discovery and native/installed owner-link deltas0; totals1241/1295 and166 cumulative first-time typed owners remain unchanged.",
+    "Full public unique-owner denominator remains unknown; all four milestones remain open. Coarse mapped9246/9246 and selected593/593 are finite cohorts;498 live mapping dispositions and499 frozen records are not missing types. Two NanoVDB extrema questions remain. UI/Qt normal-registration and41 Tractor records retain named prerequisites; no unchanged probe or unrelated support-module expansion."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/detached-attribute-extrema-proposal-20261209.md": "c9f9411af204fb2c1aaeedd9cb37cbc1e4375d6ce3148c249375d5b8abe7236e",
+    "external-evidence/detached-attribute-extrema-r2-inputs-20261209.json": "49996f484fd32dcb98586aae08945ae1bc7e3e2b41174ba4af9a775a0d75b4da",
+    "external-evidence/detached-attribute-extrema-r2-native-execution-review-20261209.json": "cab76b177f9f8baa7e3f35ff0b9f9225420d8815ed1e17a2a42a8a01faf778c5",
+    "external-evidence/detached-attribute-extrema-task-20261209.json": "0e9b82bdc640072dcbc89f1a96f39e24f60e08081d60c52b6e4ad477a0e85c54",
+    "external-evidence/detached-attribute-extrema-outcome-diagnosis-review-20261209.json": "2c42f14dc9d464824da6e33e882076088370fc05279466184c638a4c789ab9f3",
+    "external-evidence/detached-attribute-extrema-baseline-r2-installed-inputs-20261209.json": "cfc9e7f7239f44e6941801939758b199d672b8a60d1dba8c4f1e6ff85d7cfa1e",
+    "external-evidence/detached-attribute-extrema-baseline-r2-execution-review-20261209.json": "6723aea12e335f5c3954e267f6130b091089cf8a7ca64cc25abaa649c7665b02",
+    "external-evidence/run_detached_attribute_extrema_r2_native.py": "c77d80de830f5d863920bebb8670e2ad2317d6542d97be912acdc6c9d43adcf1",
+    "external-evidence/detached_attribute_extrema_r2_native.py": "73afaef9c4d3a654c48eebc76a3b5d9097f003a646124083a36b01f0f9156172",
+    "external-evidence/run_detached_attribute_extrema_baseline_r2.py": "e5bb4310ab6eba1657a6e0d2fde0df0c26ba76f7b742b3a3956cfc4931a55ebd",
+    "external-evidence/detached_attribute_extrema_positive.py": "252bff55ceca93e6919f94998c4bacc5eb59462d613b803d94c7a8106059a3cb",
+    "external-evidence/detached_attribute_extrema_negative.py": "4a0bb6257de2735d97683a38ed0313ccfaf6e2d9d9ee9e9b7b5084868886419e",
+    "external-evidence/detached-attribute-extrema-baseline-r2-installed-20261209/report.json": "6cd03e73124150c5c2f6e149356f8849459eb9269ec04abfc819fe00544c2ca5",
+    "external-evidence/detached-attribute-extrema-baseline-r2-installed-20261209/stdout": "2f62d535780e8fdf93f70c780904071cfece40d22fd4f5554d0ec92fabd69e8a",
+    "external-evidence/detached-attribute-extrema-baseline-r2-installed-20261209/stderr": "555c84f39358c4b6590cf8def627220a3955d9deb0200fd041b12a31a3f6a8da",
+    "external-evidence/detached-attribute-extrema-r2-native-run-result-20261209.json": "e4df62fb2839cd1269eae93c6250591d6a4e66215418baf517b76299dcdba950",
+    "external-evidence/detached-attribute-extrema-priority-review-20261209.json": "2e3917f8a72cffb3d0d8075c3028252f642a7714a534f90d520368e668aecb83",
+    "external-evidence/post-volume-extrema-return-domain-selection-20261209.json": "244a5aa16b00222ec8ba5e9e2280a0c55bd1ceb460aae814d8ed0152ce25ddf0",
+    "external-evidence/volume-integer-extrema-delivery-readback-20261209.json": "35e178ee57927c608cc4ef6045dcd3c6f6541418e99f3f27a7d83bf109c41090",
+    "houdini/tests/integration/detached-attrib-buffer-evidence.json": "0b0df71cec9e463bfe54da0add796a47e477f6ce26e656bf65c37fbb52d6916d",
+    "houdini/tests/integration/detached_attrib_buffer_native.py": "a735789e16ea70e2507299c5fb47fe3e3a10b6879a5cc67eb65dd8dccdf1ceb0",
+    "houdini/tests/integration/detached_attrib_metadata_native.py": "c28258718efcf28e4c7a96d7ae1a959b00180db3b257889fa58d0c5a84e1c557",
+    "houdini/annotate/public-integration-map.json": "68e2fd5ba4ac05ea43e4791a627924ef2f190301c9a91eff39407febe46655fe",
+    "houdini/tests/integration/annotation-priority-audit.json": "a28370a1f356e62ea4629f922454907681846434a4030c75a7064bdbdd71c509",
+    "houdini/annotations/hou.pyi": "3829db62cbec3413f60edea83e7030055181cc4dde6f6d04ced93bec393ca15d",
+    "houdini/stubs/hou-stubs/__init__.pyi": "0559afa89ab2e9bcf28932492477c65b399ac1c58b361a5a7f9363dbf4cdbcef",
+    "repository/docs/adr/0001-houdini-integration.md": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471",
+    "HFS/toolkit/include/HOM/HOM_DetachedAttrib.h": "0b3828be128bc8ce5ad12243b8eb6832b4cca2905a4604db36e6f9ee38fdd258",
+    "HFS/houdini/python3.13libs/hou.py": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+    "HFS/houdini/python3.13libs/_hou.so": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+    "HFS/houdini/python3.13libs/_pdg.so": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+    "houdini/tests/integration/hou_retained_cleanup_native.py": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+    "external-evidence/detached-attrib-metadata-6c53f5adf5fb4f1e934ee692bb6d3183/native.json": "648ab3421a19e6eb7fec6169216681d8eb6dd76842693b638789d962806a4045",
+    "external-evidence/detached-attrib-metadata-6c53f5adf5fb4f1e934ee692bb6d3183/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/detached-attrib-metadata-6c53f5adf5fb4f1e934ee692bb6d3183/receipt.json": "e7f8e226330d59fb4e1e2a957cd98438aea4f2467c92c1faf74a53ef436219df",
+    "external-evidence/volume-integer-extrema-final-installed-20261209/report.json": "ec4ba094e3d7aab6984d57d7cae690a13ae5cc50e54ff2828cfd056ddc2022de",
+    "external-evidence/volume-integer-extrema-default-installed-20261209/report.json": "9c30767cddc2fad363e55e226678a2b5d09d15741e9226f7b9b1fd942036ba3d",
+    "external-evidence/detached-attribute-extrema-r2-44921bba12f54d3cae3040f3e6406b27/native.json": "395b754c74bfd20ff79914a253149a4bab9c6a5ed1e85beaefa2fa0747d9632f",
+    "external-evidence/detached-attribute-extrema-r2-44921bba12f54d3cae3040f3e6406b27/native.log": "e8976f3c9a82ece7785ac00d5a444a5c1030ab77b743fda9768e8fa901b647ad",
+    "external-evidence/detached-attribute-extrema-r2-44921bba12f54d3cae3040f3e6406b27/receipt.json": "ad1f527745fcf26c7e1866af7bcc9f9e4cb7f288daad0e9831a919a32cc7fd9f"
+  },
+  "next_action": "Before another usage family, assess the two remaining NanoVDB extrema return-contract questions against exact saved public producer metadata and primary contracts. Retain current DetachedAttrib float annotations; no unchanged retry or union promotion. Then advance a concrete finite full-public unique-inventory milestone, naming exact owner identities or UI/Tractor/compiled-lazy prerequisites without repeating generic censuses. Full unique-owner denominator remains unknown; all four milestones remain open. Continue autonomously at the actual stack tip."
+}
