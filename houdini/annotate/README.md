@@ -4375,3 +4375,20 @@ Historical native/installed links become 1,186/1,238. Cumulative newly typed 166
 Completed: native owners 6/6, returns 12/12, omitted/explicit channel calls 6/6 each, owned geometry 1/1 and before/after states 2/2; actual installed focused run 1/1, return assertions 12/12, static exclusions 6/6 and file matches 2165/2165. Newly typed/signature/discovery delta 0; native/installed links +6/+6.
 
 Resume: Select and execute the next demonstrated direct public hou/pdg discovery, precision or finite usage gap, under standing autonomy. Reuse unchanged generation/native/installed evidence; full public unique-owner denominator remains unknown and all four milestones remain open. Preserve held graphical and Tractor prerequisites, sole writer, resource caps and linear draft delivery; no merge or third-party dependency.
+
+
+### Determine whether volume minimum and maximum methods can return integers
+
+The SDK permits int-or-float extrema and integer volume storage, while four existing Volume extrema annotations return float. This is a concrete precision uncertainty, not a demonstrated annotation defect. The prior scalar-float aggregate proof remains valid for its recorded fixture and does not settle integer storage.
+
+One licensed read-only prerequisite child observed one fresh 2x2x2 volume with Float storage, one channel and all 34 intrinsic names. Five storage/type-related intrinsic value/read-only pairs were captured. volumetypeid is integer 1 and read-only. The writable selected fields are volumebordertype=streak and volumetypeinfo=none; no supported storage conversion follows from their writeability. The two exact installed node-help entries checked separately describe border/semantic metadata and a half-float option without establishing an integer producer. This bounded check does not exhaust all possible public producer routes.
+
+No intrinsic write, integer producer, integer extrema call, signature correction, source overlay/generator change, build, install or new checker run. No private extension, ctypes, C++ injection, node, cook, external fixture or invented geometry payload. Zero newly typed, existing-signature, discovery, native-owner and installed-owner link deltas. Helper observations receive no extra owner credit.
+
+The one owned geometry remains one volume with resolution 2x2x2, eight float zeroes and unchanged storage/channel observations, then clears to zero counts. Scene/context/alarm/source/code/default/provider/process/license controls pass. An earlier tuple-string capture bound was corrected before the first execution; archived original bytes and original NoGo remain separate. No retry was needed.
+
+Existing current wheel, both actual installed full profiles, provider/RECORD/export and generation proof remain unchanged and retain their own finite scopes. No new installed validation is claimed for this native prerequisite. Historical native/installed links stay 1,186/1,238, cumulative newly typed unique owners 166 and separate new-target installed/native 7/0. Mapped 9,246 and selected 593 coarse declarations, 498 live mappings and 499 frozen dispositions are separate measures. Full public unique-owner denominator is unknown; all four milestones remain open, with UI/Vulkan and Tractor prerequisites held unchanged.
+
+Completed: read-only packet 1/1, names 34/34, selected metadata pairs 5/5, owned clear 1/1. Supported integer producer 0/1; integer extrema cases executed 0/4. New checker/build/install runs 0; typing/signature/discovery/native-link/installed-link deltas all 0. The four return-domain questions remain unresolved.
+
+Resume: Preserve the four potential extrema return-domain gaps until a primary-supported public integer-volume producer is established. Do not retry this unchanged read-only packet or guess storage mutations. Select and execute the next demonstrated safe public hou/pdg discovery, precision or finite usage gap under standing autonomy; full public unique-owner denominator remains unknown and all four milestones remain open. No merge, unrelated support module or new third-party dependency.
