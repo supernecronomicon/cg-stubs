@@ -3914,3 +3914,24 @@ Priority reviewed against retained annotation/owner/public-generation compositio
 Completed: native methods8/8, installed assertions8/8, static exclusions7/7, independent attribute states9/9, owned clear/readback2/2, source/wheel/consumer bytes2165/2165. Historical native/installed links945/997; separate new-target installed/native7/0. Zero newly typed/signature improvements.
 
 Resume: Select the next demonstrated public hou/pdg precision, discovery or finite usage gap using existing evidence. Reuse unchanged generation/native/installed proof. Keep full unique denominator unknown and four milestones open; no unrelated bundled module work or unchanged graphical/Tractor probe. Continue the sole-writer linear draft stack without merge or new third-party packages.
+
+
+### Check geometry change counters and attribute data identifiers
+
+Twelve already-typed public geometry change-counter and attribute data-identifier methods are checked on one owned mutable four-point/two-triangle/six-vertex geometry with one float Point attribute. Six snapshots and five explicit identifier/counter mutations produce71selected invocations across12uniqueowners. Calls and owner links are separate measures; setup/readback controls earn no additional owner credit.
+
+Snapshots retain integer modification counters, variable-length integer-tuple geometry identifiers, AttribDataId handles for primitive intrinsics/topology/one Point attribute, boolean validity and their immutable integer tuples. Validity values are observed rather than assumed universally true. Identifiers are compared only within this single process/session; no exact layout, universal+1, ordering, cross-geometry/session uniqueness or full cache correctness claim.
+
+The documented modification counter increases after incrementModificationCounter and incrementAllDataIds; corresponding immutable identifiers change after incrementPrimitiveIntrinsicsDataId and incrementTopologyDataId. The default True/True add/remove flag branch is recorded without inventing other counter relationships. All five mutators return None. Other flag combinations, attribute contexts and invalid/refusal branches are not covered.
+
+All six states independently preserve4/2/6counts, literal point positions, triangle vertex-point connectivity and four literal float Point values. Owned geometry is cleared with zero counts; scene, PDG contexts, alarm/helper/source/process/licensing endpoint state preserved. One reviewed licensed two-core child; no nodes, cooks, UI, jobs or services.
+
+Actual installed consumer passes twelve return assertions and three static argument exclusions (two boolean flags, one no-argument counter method). Static exclusions do not establish native refusal. Actual hou provider and2165source/wheel/consumer files match. Prior full final/default provider/export/regression reports retain their original scope without rerun. No wheel build/install.
+
+Zero newly typed unique owners, existing-signature improvements or discoveries. Twelve finite native and installed historical owner links; cumulative166newlytyped unchanged. Full public unique-owner denominator unknown;9246mapped/593selected coarse annotations,498live mappings and499frozen dispositions remain separate measures.
+
+Retained precision/discovery/generation assessments support this finite public contract without establishing exhaustion. Graphical/Tractor prerequisites unchanged and held. Earlier fixed vexAttribDataId tuple-length narrowing lead remains rejected; variable tuples retained without binary sweep. Direct public hou scope only; Alembic evidence preserved without rerun or support-module expansion. All four full-goal milestones remain open.
+
+Completed: native owners12/12 and invocations71/71, installed assertions12/12, static exclusions3/3, independent geometry/value states6/6, owned clear/readback1/1, source/wheel/consumer bytes2165/2165. Historical native/installed links957/1009; separate new-target installed/native7/0. Zero newly typed/signature improvements.
+
+Resume: Select the next demonstrated public hou/pdg precision, discovery or finite usage gap using existing evidence. Reuse unchanged generation/native/installed proof. Keep full unique denominator unknown and four milestones open; no unrelated bundled module work or unchanged graphical/Tractor probe. Continue the sole-writer linear draft stack without merge or new third-party packages.

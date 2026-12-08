@@ -1,0 +1,3219 @@
+{
+  "schema": 1,
+  "version": "22.0.508",
+  "task": "Check geometry change counters and attribute data identifiers",
+  "passed": true,
+  "source_revision": "43f18536a50bd62e0f332af1c210f794d2b24c4c",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/548",
+  "functions": [
+    "hou.Geometry.vexAttribDataId",
+    "hou.Geometry.modificationCounter",
+    "hou.Geometry.incrementModificationCounter",
+    "hou.Geometry.incrementAllDataIds",
+    "hou.Geometry.incrementDataIdsForAddOrRemove",
+    "hou.Geometry.primitiveIntrinsicsDataId",
+    "hou.Geometry.incrementPrimitiveIntrinsicsDataId",
+    "hou.Geometry.topologyDataId",
+    "hou.Geometry.incrementTopologyDataId",
+    "hou.Attrib.dataId",
+    "hou.AttribDataId.isValid",
+    "hou.AttribDataId.vexAttribDataId"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "1f57bcf900a5f63aa29fd89d75f0bf52df1b42b36a71b03d66647c1fc6d3491c",
+    "plan_sha256": "cf9baaa35821a2dc22027bb2ce769a15ecfa24e2315a5f7a655e5abc438b36a9",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "Geometry.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry_swiginit": {
+        "builtin_target": true
+      },
+      "Geometry.vexAttribDataId": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.modificationCounter": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.incrementModificationCounter": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.incrementAllDataIds": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.incrementDataIdsForAddOrRemove": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.primitiveIntrinsicsDataId": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.incrementPrimitiveIntrinsicsDataId": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.topologyDataId": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.incrementTopologyDataId": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Attrib.dataId": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AttribDataId.isValid": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AttribDataId.vexAttribDataId": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "methods": [
+      {
+        "historical_identity": "hou.Geometry.vexAttribDataId",
+        "gate_passed": true,
+        "calls": [
+          1,
+          13,
+          25,
+          37,
+          49,
+          61
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Geometry.modificationCounter",
+        "gate_passed": true,
+        "calls": [
+          0,
+          12,
+          24,
+          36,
+          48,
+          60
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Geometry.incrementModificationCounter",
+        "gate_passed": true,
+        "calls": [
+          11
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Geometry.incrementAllDataIds",
+        "gate_passed": true,
+        "calls": [
+          23
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Geometry.incrementDataIdsForAddOrRemove",
+        "gate_passed": true,
+        "calls": [
+          35
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Geometry.primitiveIntrinsicsDataId",
+        "gate_passed": true,
+        "calls": [
+          2,
+          14,
+          26,
+          38,
+          50,
+          62
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Geometry.incrementPrimitiveIntrinsicsDataId",
+        "gate_passed": true,
+        "calls": [
+          47
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Geometry.topologyDataId",
+        "gate_passed": true,
+        "calls": [
+          5,
+          17,
+          29,
+          41,
+          53,
+          65
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Geometry.incrementTopologyDataId",
+        "gate_passed": true,
+        "calls": [
+          59
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Attrib.dataId",
+        "gate_passed": true,
+        "calls": [
+          8,
+          20,
+          32,
+          44,
+          56,
+          68
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.AttribDataId.isValid",
+        "gate_passed": true,
+        "calls": [
+          3,
+          6,
+          9,
+          15,
+          18,
+          21,
+          27,
+          30,
+          33,
+          39,
+          42,
+          45,
+          51,
+          54,
+          57,
+          63,
+          66,
+          69
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.AttribDataId.vexAttribDataId",
+        "gate_passed": true,
+        "calls": [
+          4,
+          7,
+          10,
+          16,
+          19,
+          22,
+          28,
+          31,
+          34,
+          40,
+          43,
+          46,
+          52,
+          55,
+          58,
+          64,
+          67,
+          70
+        ],
+        "stage": "passed"
+      }
+    ],
+    "cleanup": {
+      "geometries": [
+        {
+          "index": 0,
+          "stage": "passed",
+          "observed_counts": {
+            "points": {
+              "type": "int",
+              "value": 0
+            },
+            "primitives": {
+              "type": "int",
+              "value": 0
+            },
+            "vertices": {
+              "type": "int",
+              "value": 0
+            }
+          }
+        }
+      ],
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "owned_geometries": 1,
+      "owned_geometry_clear_errors": [],
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "target_calls_expected": 71,
+    "target_owners_expected": 12,
+    "runtime_version": "22.0.508",
+    "setup": {
+      "stage": "add_attribute",
+      "geometry_constructor": {
+        "type": "Geometry"
+      },
+      "mutable": {
+        "type": "bool",
+        "value": false
+      },
+      "create_points": {
+        "type": "tuple",
+        "length": 4,
+        "items": [
+          {
+            "type": "Point"
+          },
+          {
+            "type": "Point"
+          },
+          {
+            "type": "Point"
+          },
+          {
+            "type": "Point"
+          }
+        ]
+      },
+      "polygons": [
+        {
+          "indices": [
+            0,
+            1,
+            2
+          ],
+          "vertices": [
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex"
+              }
+            },
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex"
+              }
+            },
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex"
+              }
+            }
+          ],
+          "stage": "create_polygon",
+          "create_polygon": {
+            "type": "Polygon"
+          }
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3
+          ],
+          "vertices": [
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex"
+              }
+            },
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex"
+              }
+            },
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex"
+              }
+            }
+          ],
+          "stage": "create_polygon",
+          "create_polygon": {
+            "type": "Polygon"
+          }
+        }
+      ],
+      "primitive_collection": {
+        "type": "tuple",
+        "length": 2,
+        "items": [
+          {
+            "type": "Polygon"
+          },
+          {
+            "type": "Polygon"
+          }
+        ]
+      },
+      "add_attribute": {
+        "type": "Attrib"
+      },
+      "point_value_writes": [
+        {
+          "index": 0,
+          "literal": 10.5,
+          "stage": "set_value",
+          "set_value": {
+            "type": "NoneType",
+            "value": null
+          }
+        },
+        {
+          "index": 1,
+          "literal": 11.5,
+          "stage": "set_value",
+          "set_value": {
+            "type": "NoneType",
+            "value": null
+          }
+        },
+        {
+          "index": 2,
+          "literal": 12.5,
+          "stage": "set_value",
+          "set_value": {
+            "type": "NoneType",
+            "value": null
+          }
+        },
+        {
+          "index": 3,
+          "literal": 13.5,
+          "stage": "set_value",
+          "set_value": {
+            "type": "NoneType",
+            "value": null
+          }
+        }
+      ]
+    },
+    "target_invocations": [
+      {
+        "historical_identity": "hou.Geometry.modificationCounter",
+        "label": "initial",
+        "invocation_index": 0,
+        "stage": "target_return",
+        "target_return": {
+          "type": "int",
+          "value": 0
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.vexAttribDataId",
+        "label": "initial",
+        "invocation_index": 1,
+        "stage": "target_return",
+        "target_return": {
+          "type": "tuple",
+          "length": 6,
+          "items": [
+            {
+              "type": "int",
+              "value": -464654701
+            },
+            {
+              "type": "int",
+              "value": 670274248
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 0
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.primitiveIntrinsicsDataId",
+        "label": "initial",
+        "invocation_index": 2,
+        "stage": "target_return",
+        "target_return": {
+          "type": "AttribDataId"
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.isValid",
+        "label": "initial/primitive_intrinsics",
+        "invocation_index": 3,
+        "stage": "target_return",
+        "target_return": {
+          "type": "bool",
+          "value": true
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.vexAttribDataId",
+        "label": "initial/primitive_intrinsics",
+        "invocation_index": 4,
+        "stage": "target_return",
+        "target_return": {
+          "type": "tuple",
+          "length": 4,
+          "items": [
+            {
+              "type": "int",
+              "value": -464654701
+            },
+            {
+              "type": "int",
+              "value": 670274248
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 7
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.topologyDataId",
+        "label": "initial",
+        "invocation_index": 5,
+        "stage": "target_return",
+        "target_return": {
+          "type": "AttribDataId"
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.isValid",
+        "label": "initial/topology",
+        "invocation_index": 6,
+        "stage": "target_return",
+        "target_return": {
+          "type": "bool",
+          "value": true
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.vexAttribDataId",
+        "label": "initial/topology",
+        "invocation_index": 7,
+        "stage": "target_return",
+        "target_return": {
+          "type": "tuple",
+          "length": 4,
+          "items": [
+            {
+              "type": "int",
+              "value": -464654701
+            },
+            {
+              "type": "int",
+              "value": 670274248
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 3
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Attrib.dataId",
+        "label": "initial",
+        "invocation_index": 8,
+        "stage": "target_return",
+        "target_return": {
+          "type": "AttribDataId"
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.isValid",
+        "label": "initial/point_attribute",
+        "invocation_index": 9,
+        "stage": "target_return",
+        "target_return": {
+          "type": "bool",
+          "value": true
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.vexAttribDataId",
+        "label": "initial/point_attribute",
+        "invocation_index": 10,
+        "stage": "target_return",
+        "target_return": {
+          "type": "tuple",
+          "length": 4,
+          "items": [
+            {
+              "type": "int",
+              "value": -464654701
+            },
+            {
+              "type": "int",
+              "value": 670274248
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 8
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.incrementModificationCounter",
+        "label": "incrementModificationCounter",
+        "invocation_index": 11,
+        "stage": "target_return",
+        "target_return": {
+          "type": "NoneType",
+          "value": null
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.modificationCounter",
+        "label": "after_incrementModificationCounter",
+        "invocation_index": 12,
+        "stage": "target_return",
+        "target_return": {
+          "type": "int",
+          "value": 1
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.vexAttribDataId",
+        "label": "after_incrementModificationCounter",
+        "invocation_index": 13,
+        "stage": "target_return",
+        "target_return": {
+          "type": "tuple",
+          "length": 6,
+          "items": [
+            {
+              "type": "int",
+              "value": -464654701
+            },
+            {
+              "type": "int",
+              "value": 670274248
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 1
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.primitiveIntrinsicsDataId",
+        "label": "after_incrementModificationCounter",
+        "invocation_index": 14,
+        "stage": "target_return",
+        "target_return": {
+          "type": "AttribDataId"
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.isValid",
+        "label": "after_incrementModificationCounter/primitive_intrinsics",
+        "invocation_index": 15,
+        "stage": "target_return",
+        "target_return": {
+          "type": "bool",
+          "value": true
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.vexAttribDataId",
+        "label": "after_incrementModificationCounter/primitive_intrinsics",
+        "invocation_index": 16,
+        "stage": "target_return",
+        "target_return": {
+          "type": "tuple",
+          "length": 4,
+          "items": [
+            {
+              "type": "int",
+              "value": -464654701
+            },
+            {
+              "type": "int",
+              "value": 670274248
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 7
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.topologyDataId",
+        "label": "after_incrementModificationCounter",
+        "invocation_index": 17,
+        "stage": "target_return",
+        "target_return": {
+          "type": "AttribDataId"
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.isValid",
+        "label": "after_incrementModificationCounter/topology",
+        "invocation_index": 18,
+        "stage": "target_return",
+        "target_return": {
+          "type": "bool",
+          "value": true
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.vexAttribDataId",
+        "label": "after_incrementModificationCounter/topology",
+        "invocation_index": 19,
+        "stage": "target_return",
+        "target_return": {
+          "type": "tuple",
+          "length": 4,
+          "items": [
+            {
+              "type": "int",
+              "value": -464654701
+            },
+            {
+              "type": "int",
+              "value": 670274248
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 3
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Attrib.dataId",
+        "label": "after_incrementModificationCounter",
+        "invocation_index": 20,
+        "stage": "target_return",
+        "target_return": {
+          "type": "AttribDataId"
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.isValid",
+        "label": "after_incrementModificationCounter/point_attribute",
+        "invocation_index": 21,
+        "stage": "target_return",
+        "target_return": {
+          "type": "bool",
+          "value": true
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.vexAttribDataId",
+        "label": "after_incrementModificationCounter/point_attribute",
+        "invocation_index": 22,
+        "stage": "target_return",
+        "target_return": {
+          "type": "tuple",
+          "length": 4,
+          "items": [
+            {
+              "type": "int",
+              "value": -464654701
+            },
+            {
+              "type": "int",
+              "value": 670274248
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 8
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.incrementAllDataIds",
+        "label": "incrementAllDataIds",
+        "invocation_index": 23,
+        "stage": "target_return",
+        "target_return": {
+          "type": "NoneType",
+          "value": null
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.modificationCounter",
+        "label": "after_incrementAllDataIds",
+        "invocation_index": 24,
+        "stage": "target_return",
+        "target_return": {
+          "type": "int",
+          "value": 2
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.vexAttribDataId",
+        "label": "after_incrementAllDataIds",
+        "invocation_index": 25,
+        "stage": "target_return",
+        "target_return": {
+          "type": "tuple",
+          "length": 6,
+          "items": [
+            {
+              "type": "int",
+              "value": -464654701
+            },
+            {
+              "type": "int",
+              "value": 670274248
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 2
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.primitiveIntrinsicsDataId",
+        "label": "after_incrementAllDataIds",
+        "invocation_index": 26,
+        "stage": "target_return",
+        "target_return": {
+          "type": "AttribDataId"
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.isValid",
+        "label": "after_incrementAllDataIds/primitive_intrinsics",
+        "invocation_index": 27,
+        "stage": "target_return",
+        "target_return": {
+          "type": "bool",
+          "value": true
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.vexAttribDataId",
+        "label": "after_incrementAllDataIds/primitive_intrinsics",
+        "invocation_index": 28,
+        "stage": "target_return",
+        "target_return": {
+          "type": "tuple",
+          "length": 4,
+          "items": [
+            {
+              "type": "int",
+              "value": -464654701
+            },
+            {
+              "type": "int",
+              "value": 670274248
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 16
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.topologyDataId",
+        "label": "after_incrementAllDataIds",
+        "invocation_index": 29,
+        "stage": "target_return",
+        "target_return": {
+          "type": "AttribDataId"
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.isValid",
+        "label": "after_incrementAllDataIds/topology",
+        "invocation_index": 30,
+        "stage": "target_return",
+        "target_return": {
+          "type": "bool",
+          "value": true
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.vexAttribDataId",
+        "label": "after_incrementAllDataIds/topology",
+        "invocation_index": 31,
+        "stage": "target_return",
+        "target_return": {
+          "type": "tuple",
+          "length": 4,
+          "items": [
+            {
+              "type": "int",
+              "value": -464654701
+            },
+            {
+              "type": "int",
+              "value": 670274248
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 13
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Attrib.dataId",
+        "label": "after_incrementAllDataIds",
+        "invocation_index": 32,
+        "stage": "target_return",
+        "target_return": {
+          "type": "AttribDataId"
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.isValid",
+        "label": "after_incrementAllDataIds/point_attribute",
+        "invocation_index": 33,
+        "stage": "target_return",
+        "target_return": {
+          "type": "bool",
+          "value": true
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.vexAttribDataId",
+        "label": "after_incrementAllDataIds/point_attribute",
+        "invocation_index": 34,
+        "stage": "target_return",
+        "target_return": {
+          "type": "tuple",
+          "length": 4,
+          "items": [
+            {
+              "type": "int",
+              "value": -464654701
+            },
+            {
+              "type": "int",
+              "value": 670274248
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 10
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.incrementDataIdsForAddOrRemove",
+        "label": "incrementDataIdsForAddOrRemove",
+        "invocation_index": 35,
+        "stage": "target_return",
+        "target_return": {
+          "type": "NoneType",
+          "value": null
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.modificationCounter",
+        "label": "after_incrementDataIdsForAddOrRemove",
+        "invocation_index": 36,
+        "stage": "target_return",
+        "target_return": {
+          "type": "int",
+          "value": 2
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.vexAttribDataId",
+        "label": "after_incrementDataIdsForAddOrRemove",
+        "invocation_index": 37,
+        "stage": "target_return",
+        "target_return": {
+          "type": "tuple",
+          "length": 6,
+          "items": [
+            {
+              "type": "int",
+              "value": -464654701
+            },
+            {
+              "type": "int",
+              "value": 670274248
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 2
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.primitiveIntrinsicsDataId",
+        "label": "after_incrementDataIdsForAddOrRemove",
+        "invocation_index": 38,
+        "stage": "target_return",
+        "target_return": {
+          "type": "AttribDataId"
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.isValid",
+        "label": "after_incrementDataIdsForAddOrRemove/primitive_intrinsics",
+        "invocation_index": 39,
+        "stage": "target_return",
+        "target_return": {
+          "type": "bool",
+          "value": true
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.vexAttribDataId",
+        "label": "after_incrementDataIdsForAddOrRemove/primitive_intrinsics",
+        "invocation_index": 40,
+        "stage": "target_return",
+        "target_return": {
+          "type": "tuple",
+          "length": 4,
+          "items": [
+            {
+              "type": "int",
+              "value": -464654701
+            },
+            {
+              "type": "int",
+              "value": 670274248
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 24
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.topologyDataId",
+        "label": "after_incrementDataIdsForAddOrRemove",
+        "invocation_index": 41,
+        "stage": "target_return",
+        "target_return": {
+          "type": "AttribDataId"
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.isValid",
+        "label": "after_incrementDataIdsForAddOrRemove/topology",
+        "invocation_index": 42,
+        "stage": "target_return",
+        "target_return": {
+          "type": "bool",
+          "value": true
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.vexAttribDataId",
+        "label": "after_incrementDataIdsForAddOrRemove/topology",
+        "invocation_index": 43,
+        "stage": "target_return",
+        "target_return": {
+          "type": "tuple",
+          "length": 4,
+          "items": [
+            {
+              "type": "int",
+              "value": -464654701
+            },
+            {
+              "type": "int",
+              "value": 670274248
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 21
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Attrib.dataId",
+        "label": "after_incrementDataIdsForAddOrRemove",
+        "invocation_index": 44,
+        "stage": "target_return",
+        "target_return": {
+          "type": "AttribDataId"
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.isValid",
+        "label": "after_incrementDataIdsForAddOrRemove/point_attribute",
+        "invocation_index": 45,
+        "stage": "target_return",
+        "target_return": {
+          "type": "bool",
+          "value": true
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.vexAttribDataId",
+        "label": "after_incrementDataIdsForAddOrRemove/point_attribute",
+        "invocation_index": 46,
+        "stage": "target_return",
+        "target_return": {
+          "type": "tuple",
+          "length": 4,
+          "items": [
+            {
+              "type": "int",
+              "value": -464654701
+            },
+            {
+              "type": "int",
+              "value": 670274248
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 18
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.incrementPrimitiveIntrinsicsDataId",
+        "label": "incrementPrimitiveIntrinsicsDataId",
+        "invocation_index": 47,
+        "stage": "target_return",
+        "target_return": {
+          "type": "NoneType",
+          "value": null
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.modificationCounter",
+        "label": "after_incrementPrimitiveIntrinsicsDataId",
+        "invocation_index": 48,
+        "stage": "target_return",
+        "target_return": {
+          "type": "int",
+          "value": 2
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.vexAttribDataId",
+        "label": "after_incrementPrimitiveIntrinsicsDataId",
+        "invocation_index": 49,
+        "stage": "target_return",
+        "target_return": {
+          "type": "tuple",
+          "length": 6,
+          "items": [
+            {
+              "type": "int",
+              "value": -464654701
+            },
+            {
+              "type": "int",
+              "value": 670274248
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 2
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.primitiveIntrinsicsDataId",
+        "label": "after_incrementPrimitiveIntrinsicsDataId",
+        "invocation_index": 50,
+        "stage": "target_return",
+        "target_return": {
+          "type": "AttribDataId"
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.isValid",
+        "label": "after_incrementPrimitiveIntrinsicsDataId/primitive_intrinsics",
+        "invocation_index": 51,
+        "stage": "target_return",
+        "target_return": {
+          "type": "bool",
+          "value": true
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.vexAttribDataId",
+        "label": "after_incrementPrimitiveIntrinsicsDataId/primitive_intrinsics",
+        "invocation_index": 52,
+        "stage": "target_return",
+        "target_return": {
+          "type": "tuple",
+          "length": 4,
+          "items": [
+            {
+              "type": "int",
+              "value": -464654701
+            },
+            {
+              "type": "int",
+              "value": 670274248
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 25
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.topologyDataId",
+        "label": "after_incrementPrimitiveIntrinsicsDataId",
+        "invocation_index": 53,
+        "stage": "target_return",
+        "target_return": {
+          "type": "AttribDataId"
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.isValid",
+        "label": "after_incrementPrimitiveIntrinsicsDataId/topology",
+        "invocation_index": 54,
+        "stage": "target_return",
+        "target_return": {
+          "type": "bool",
+          "value": true
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.vexAttribDataId",
+        "label": "after_incrementPrimitiveIntrinsicsDataId/topology",
+        "invocation_index": 55,
+        "stage": "target_return",
+        "target_return": {
+          "type": "tuple",
+          "length": 4,
+          "items": [
+            {
+              "type": "int",
+              "value": -464654701
+            },
+            {
+              "type": "int",
+              "value": 670274248
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 21
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Attrib.dataId",
+        "label": "after_incrementPrimitiveIntrinsicsDataId",
+        "invocation_index": 56,
+        "stage": "target_return",
+        "target_return": {
+          "type": "AttribDataId"
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.isValid",
+        "label": "after_incrementPrimitiveIntrinsicsDataId/point_attribute",
+        "invocation_index": 57,
+        "stage": "target_return",
+        "target_return": {
+          "type": "bool",
+          "value": true
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.vexAttribDataId",
+        "label": "after_incrementPrimitiveIntrinsicsDataId/point_attribute",
+        "invocation_index": 58,
+        "stage": "target_return",
+        "target_return": {
+          "type": "tuple",
+          "length": 4,
+          "items": [
+            {
+              "type": "int",
+              "value": -464654701
+            },
+            {
+              "type": "int",
+              "value": 670274248
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 18
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.incrementTopologyDataId",
+        "label": "incrementTopologyDataId",
+        "invocation_index": 59,
+        "stage": "target_return",
+        "target_return": {
+          "type": "NoneType",
+          "value": null
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.modificationCounter",
+        "label": "after_incrementTopologyDataId",
+        "invocation_index": 60,
+        "stage": "target_return",
+        "target_return": {
+          "type": "int",
+          "value": 2
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.vexAttribDataId",
+        "label": "after_incrementTopologyDataId",
+        "invocation_index": 61,
+        "stage": "target_return",
+        "target_return": {
+          "type": "tuple",
+          "length": 6,
+          "items": [
+            {
+              "type": "int",
+              "value": -464654701
+            },
+            {
+              "type": "int",
+              "value": 670274248
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 2
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.primitiveIntrinsicsDataId",
+        "label": "after_incrementTopologyDataId",
+        "invocation_index": 62,
+        "stage": "target_return",
+        "target_return": {
+          "type": "AttribDataId"
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.isValid",
+        "label": "after_incrementTopologyDataId/primitive_intrinsics",
+        "invocation_index": 63,
+        "stage": "target_return",
+        "target_return": {
+          "type": "bool",
+          "value": true
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.vexAttribDataId",
+        "label": "after_incrementTopologyDataId/primitive_intrinsics",
+        "invocation_index": 64,
+        "stage": "target_return",
+        "target_return": {
+          "type": "tuple",
+          "length": 4,
+          "items": [
+            {
+              "type": "int",
+              "value": -464654701
+            },
+            {
+              "type": "int",
+              "value": 670274248
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 25
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Geometry.topologyDataId",
+        "label": "after_incrementTopologyDataId",
+        "invocation_index": 65,
+        "stage": "target_return",
+        "target_return": {
+          "type": "AttribDataId"
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.isValid",
+        "label": "after_incrementTopologyDataId/topology",
+        "invocation_index": 66,
+        "stage": "target_return",
+        "target_return": {
+          "type": "bool",
+          "value": true
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.vexAttribDataId",
+        "label": "after_incrementTopologyDataId/topology",
+        "invocation_index": 67,
+        "stage": "target_return",
+        "target_return": {
+          "type": "tuple",
+          "length": 4,
+          "items": [
+            {
+              "type": "int",
+              "value": -464654701
+            },
+            {
+              "type": "int",
+              "value": 670274248
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 30
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Attrib.dataId",
+        "label": "after_incrementTopologyDataId",
+        "invocation_index": 68,
+        "stage": "target_return",
+        "target_return": {
+          "type": "AttribDataId"
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.isValid",
+        "label": "after_incrementTopologyDataId/point_attribute",
+        "invocation_index": 69,
+        "stage": "target_return",
+        "target_return": {
+          "type": "bool",
+          "value": true
+        }
+      },
+      {
+        "historical_identity": "hou.AttribDataId.vexAttribDataId",
+        "label": "after_incrementTopologyDataId/point_attribute",
+        "invocation_index": 70,
+        "stage": "target_return",
+        "target_return": {
+          "type": "tuple",
+          "length": 4,
+          "items": [
+            {
+              "type": "int",
+              "value": -464654701
+            },
+            {
+              "type": "int",
+              "value": 670274248
+            },
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "int",
+              "value": 18
+            }
+          ]
+        }
+      }
+    ],
+    "independent_states": [
+      {
+        "label": "initial",
+        "point_values": [
+          {
+            "index": 0,
+            "stage": "value",
+            "value": {
+              "type": "float",
+              "value": 10.5
+            }
+          },
+          {
+            "index": 1,
+            "stage": "value",
+            "value": {
+              "type": "float",
+              "value": 11.5
+            }
+          },
+          {
+            "index": 2,
+            "stage": "value",
+            "value": {
+              "type": "float",
+              "value": 12.5
+            }
+          },
+          {
+            "index": 3,
+            "stage": "value",
+            "value": {
+              "type": "float",
+              "value": 13.5
+            }
+          }
+        ],
+        "data_ids": [
+          {
+            "owner": "primitive_intrinsics",
+            "valid": true,
+            "vex_tuple": [
+              -464654701,
+              670274248,
+              0,
+              7
+            ]
+          },
+          {
+            "owner": "topology",
+            "valid": true,
+            "vex_tuple": [
+              -464654701,
+              670274248,
+              0,
+              3
+            ]
+          },
+          {
+            "owner": "point_attribute",
+            "valid": true,
+            "vex_tuple": [
+              -464654701,
+              670274248,
+              0,
+              8
+            ]
+          }
+        ],
+        "modification_counter": 0,
+        "geometry_vex_tuple": [
+          -464654701,
+          670274248,
+          0,
+          0,
+          0,
+          0
+        ],
+        "stage": "primitive_vertex_point_numbers",
+        "point_count": {
+          "type": "int",
+          "value": 4
+        },
+        "primitive_count": {
+          "type": "int",
+          "value": 2
+        },
+        "vertex_count": {
+          "type": "int",
+          "value": 6
+        },
+        "point_positions": {
+          "type": "tuple",
+          "length": 4,
+          "items": [
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        "primitive_vertex_point_numbers": {
+          "type": "tuple",
+          "length": 2,
+          "items": [
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "int",
+                  "value": 0
+                },
+                {
+                  "type": "int",
+                  "value": 1
+                },
+                {
+                  "type": "int",
+                  "value": 2
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "int",
+                  "value": 0
+                },
+                {
+                  "type": "int",
+                  "value": 2
+                },
+                {
+                  "type": "int",
+                  "value": 3
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "label": "after_incrementModificationCounter",
+        "point_values": [
+          {
+            "index": 0,
+            "stage": "value",
+            "value": {
+              "type": "float",
+              "value": 10.5
+            }
+          },
+          {
+            "index": 1,
+            "stage": "value",
+            "value": {
+              "type": "float",
+              "value": 11.5
+            }
+          },
+          {
+            "index": 2,
+            "stage": "value",
+            "value": {
+              "type": "float",
+              "value": 12.5
+            }
+          },
+          {
+            "index": 3,
+            "stage": "value",
+            "value": {
+              "type": "float",
+              "value": 13.5
+            }
+          }
+        ],
+        "data_ids": [
+          {
+            "owner": "primitive_intrinsics",
+            "valid": true,
+            "vex_tuple": [
+              -464654701,
+              670274248,
+              0,
+              7
+            ]
+          },
+          {
+            "owner": "topology",
+            "valid": true,
+            "vex_tuple": [
+              -464654701,
+              670274248,
+              0,
+              3
+            ]
+          },
+          {
+            "owner": "point_attribute",
+            "valid": true,
+            "vex_tuple": [
+              -464654701,
+              670274248,
+              0,
+              8
+            ]
+          }
+        ],
+        "modification_counter": 1,
+        "geometry_vex_tuple": [
+          -464654701,
+          670274248,
+          0,
+          0,
+          0,
+          1
+        ],
+        "stage": "primitive_vertex_point_numbers",
+        "point_count": {
+          "type": "int",
+          "value": 4
+        },
+        "primitive_count": {
+          "type": "int",
+          "value": 2
+        },
+        "vertex_count": {
+          "type": "int",
+          "value": 6
+        },
+        "point_positions": {
+          "type": "tuple",
+          "length": 4,
+          "items": [
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        "primitive_vertex_point_numbers": {
+          "type": "tuple",
+          "length": 2,
+          "items": [
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "int",
+                  "value": 0
+                },
+                {
+                  "type": "int",
+                  "value": 1
+                },
+                {
+                  "type": "int",
+                  "value": 2
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "int",
+                  "value": 0
+                },
+                {
+                  "type": "int",
+                  "value": 2
+                },
+                {
+                  "type": "int",
+                  "value": 3
+                }
+              ]
+            }
+          ]
+        },
+        "relationships": {
+          "counter_increased": true
+        }
+      },
+      {
+        "label": "after_incrementAllDataIds",
+        "point_values": [
+          {
+            "index": 0,
+            "stage": "value",
+            "value": {
+              "type": "float",
+              "value": 10.5
+            }
+          },
+          {
+            "index": 1,
+            "stage": "value",
+            "value": {
+              "type": "float",
+              "value": 11.5
+            }
+          },
+          {
+            "index": 2,
+            "stage": "value",
+            "value": {
+              "type": "float",
+              "value": 12.5
+            }
+          },
+          {
+            "index": 3,
+            "stage": "value",
+            "value": {
+              "type": "float",
+              "value": 13.5
+            }
+          }
+        ],
+        "data_ids": [
+          {
+            "owner": "primitive_intrinsics",
+            "valid": true,
+            "vex_tuple": [
+              -464654701,
+              670274248,
+              0,
+              16
+            ]
+          },
+          {
+            "owner": "topology",
+            "valid": true,
+            "vex_tuple": [
+              -464654701,
+              670274248,
+              0,
+              13
+            ]
+          },
+          {
+            "owner": "point_attribute",
+            "valid": true,
+            "vex_tuple": [
+              -464654701,
+              670274248,
+              0,
+              10
+            ]
+          }
+        ],
+        "modification_counter": 2,
+        "geometry_vex_tuple": [
+          -464654701,
+          670274248,
+          0,
+          0,
+          0,
+          2
+        ],
+        "stage": "primitive_vertex_point_numbers",
+        "point_count": {
+          "type": "int",
+          "value": 4
+        },
+        "primitive_count": {
+          "type": "int",
+          "value": 2
+        },
+        "vertex_count": {
+          "type": "int",
+          "value": 6
+        },
+        "point_positions": {
+          "type": "tuple",
+          "length": 4,
+          "items": [
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        "primitive_vertex_point_numbers": {
+          "type": "tuple",
+          "length": 2,
+          "items": [
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "int",
+                  "value": 0
+                },
+                {
+                  "type": "int",
+                  "value": 1
+                },
+                {
+                  "type": "int",
+                  "value": 2
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "int",
+                  "value": 0
+                },
+                {
+                  "type": "int",
+                  "value": 2
+                },
+                {
+                  "type": "int",
+                  "value": 3
+                }
+              ]
+            }
+          ]
+        },
+        "relationships": {
+          "counter_increased": true
+        }
+      },
+      {
+        "label": "after_incrementDataIdsForAddOrRemove",
+        "point_values": [
+          {
+            "index": 0,
+            "stage": "value",
+            "value": {
+              "type": "float",
+              "value": 10.5
+            }
+          },
+          {
+            "index": 1,
+            "stage": "value",
+            "value": {
+              "type": "float",
+              "value": 11.5
+            }
+          },
+          {
+            "index": 2,
+            "stage": "value",
+            "value": {
+              "type": "float",
+              "value": 12.5
+            }
+          },
+          {
+            "index": 3,
+            "stage": "value",
+            "value": {
+              "type": "float",
+              "value": 13.5
+            }
+          }
+        ],
+        "data_ids": [
+          {
+            "owner": "primitive_intrinsics",
+            "valid": true,
+            "vex_tuple": [
+              -464654701,
+              670274248,
+              0,
+              24
+            ]
+          },
+          {
+            "owner": "topology",
+            "valid": true,
+            "vex_tuple": [
+              -464654701,
+              670274248,
+              0,
+              21
+            ]
+          },
+          {
+            "owner": "point_attribute",
+            "valid": true,
+            "vex_tuple": [
+              -464654701,
+              670274248,
+              0,
+              18
+            ]
+          }
+        ],
+        "modification_counter": 2,
+        "geometry_vex_tuple": [
+          -464654701,
+          670274248,
+          0,
+          0,
+          0,
+          2
+        ],
+        "stage": "primitive_vertex_point_numbers",
+        "point_count": {
+          "type": "int",
+          "value": 4
+        },
+        "primitive_count": {
+          "type": "int",
+          "value": 2
+        },
+        "vertex_count": {
+          "type": "int",
+          "value": 6
+        },
+        "point_positions": {
+          "type": "tuple",
+          "length": 4,
+          "items": [
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        "primitive_vertex_point_numbers": {
+          "type": "tuple",
+          "length": 2,
+          "items": [
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "int",
+                  "value": 0
+                },
+                {
+                  "type": "int",
+                  "value": 1
+                },
+                {
+                  "type": "int",
+                  "value": 2
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "int",
+                  "value": 0
+                },
+                {
+                  "type": "int",
+                  "value": 2
+                },
+                {
+                  "type": "int",
+                  "value": 3
+                }
+              ]
+            }
+          ]
+        },
+        "relationships": {}
+      },
+      {
+        "label": "after_incrementPrimitiveIntrinsicsDataId",
+        "point_values": [
+          {
+            "index": 0,
+            "stage": "value",
+            "value": {
+              "type": "float",
+              "value": 10.5
+            }
+          },
+          {
+            "index": 1,
+            "stage": "value",
+            "value": {
+              "type": "float",
+              "value": 11.5
+            }
+          },
+          {
+            "index": 2,
+            "stage": "value",
+            "value": {
+              "type": "float",
+              "value": 12.5
+            }
+          },
+          {
+            "index": 3,
+            "stage": "value",
+            "value": {
+              "type": "float",
+              "value": 13.5
+            }
+          }
+        ],
+        "data_ids": [
+          {
+            "owner": "primitive_intrinsics",
+            "valid": true,
+            "vex_tuple": [
+              -464654701,
+              670274248,
+              0,
+              25
+            ]
+          },
+          {
+            "owner": "topology",
+            "valid": true,
+            "vex_tuple": [
+              -464654701,
+              670274248,
+              0,
+              21
+            ]
+          },
+          {
+            "owner": "point_attribute",
+            "valid": true,
+            "vex_tuple": [
+              -464654701,
+              670274248,
+              0,
+              18
+            ]
+          }
+        ],
+        "modification_counter": 2,
+        "geometry_vex_tuple": [
+          -464654701,
+          670274248,
+          0,
+          0,
+          0,
+          2
+        ],
+        "stage": "primitive_vertex_point_numbers",
+        "point_count": {
+          "type": "int",
+          "value": 4
+        },
+        "primitive_count": {
+          "type": "int",
+          "value": 2
+        },
+        "vertex_count": {
+          "type": "int",
+          "value": 6
+        },
+        "point_positions": {
+          "type": "tuple",
+          "length": 4,
+          "items": [
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        "primitive_vertex_point_numbers": {
+          "type": "tuple",
+          "length": 2,
+          "items": [
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "int",
+                  "value": 0
+                },
+                {
+                  "type": "int",
+                  "value": 1
+                },
+                {
+                  "type": "int",
+                  "value": 2
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "int",
+                  "value": 0
+                },
+                {
+                  "type": "int",
+                  "value": 2
+                },
+                {
+                  "type": "int",
+                  "value": 3
+                }
+              ]
+            }
+          ]
+        },
+        "relationships": {
+          "primitive_id_changed": true
+        }
+      },
+      {
+        "label": "after_incrementTopologyDataId",
+        "point_values": [
+          {
+            "index": 0,
+            "stage": "value",
+            "value": {
+              "type": "float",
+              "value": 10.5
+            }
+          },
+          {
+            "index": 1,
+            "stage": "value",
+            "value": {
+              "type": "float",
+              "value": 11.5
+            }
+          },
+          {
+            "index": 2,
+            "stage": "value",
+            "value": {
+              "type": "float",
+              "value": 12.5
+            }
+          },
+          {
+            "index": 3,
+            "stage": "value",
+            "value": {
+              "type": "float",
+              "value": 13.5
+            }
+          }
+        ],
+        "data_ids": [
+          {
+            "owner": "primitive_intrinsics",
+            "valid": true,
+            "vex_tuple": [
+              -464654701,
+              670274248,
+              0,
+              25
+            ]
+          },
+          {
+            "owner": "topology",
+            "valid": true,
+            "vex_tuple": [
+              -464654701,
+              670274248,
+              0,
+              30
+            ]
+          },
+          {
+            "owner": "point_attribute",
+            "valid": true,
+            "vex_tuple": [
+              -464654701,
+              670274248,
+              0,
+              18
+            ]
+          }
+        ],
+        "modification_counter": 2,
+        "geometry_vex_tuple": [
+          -464654701,
+          670274248,
+          0,
+          0,
+          0,
+          2
+        ],
+        "stage": "primitive_vertex_point_numbers",
+        "point_count": {
+          "type": "int",
+          "value": 4
+        },
+        "primitive_count": {
+          "type": "int",
+          "value": 2
+        },
+        "vertex_count": {
+          "type": "int",
+          "value": 6
+        },
+        "point_positions": {
+          "type": "tuple",
+          "length": 4,
+          "items": [
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "value": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        "primitive_vertex_point_numbers": {
+          "type": "tuple",
+          "length": 2,
+          "items": [
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "int",
+                  "value": 0
+                },
+                {
+                  "type": "int",
+                  "value": 1
+                },
+                {
+                  "type": "int",
+                  "value": 2
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "int",
+                  "value": 0
+                },
+                {
+                  "type": "int",
+                  "value": 2
+                },
+                {
+                  "type": "int",
+                  "value": 3
+                }
+              ]
+            }
+          ]
+        },
+        "relationships": {
+          "topology_id_changed": true
+        }
+      }
+    ],
+    "input_preservation": {
+      "repository/docs/adr/0001-houdini-integration.md": true,
+      "houdini/annotations/hou.pyi": true,
+      "houdini/stubs/hou-stubs/__init__.pyi": true,
+      "houdini/tests/integration/hou_retained_cleanup_native.py": true,
+      "HFS/toolkit/include/HOM/HOM_Geometry.h": true,
+      "HFS/houdini/python3.13libs/hou.py": true,
+      "HFS/houdini/python3.13libs/_hou.so": true,
+      "HFS/houdini/python3.13libs/_pdg.so": true,
+      "external-evidence/geometry_data_id_native.py": true,
+      "external-evidence/geometry_data_id_positive.py": true,
+      "external-evidence/geometry_data_id_negative.py": true,
+      "external-evidence/geometry-data-id-priority-review-20261208.json": true
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "native_process": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 14.796594936051406,
+    "plan_sha256": "cf9baaa35821a2dc22027bb2ce769a15ecfa24e2315a5f7a655e5abc438b36a9",
+    "source_revision": "43f18536a50bd62e0f332af1c210f794d2b24c4c",
+    "root": "external-evidence/geometry-data-id-efbe77631e734683866cb6eabee8690b",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "e91dd146758f7234bfd430d487d526fd928f6211e65135d4f28db7c01abb575f",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "36487fdcdc228aaee95eb2ddae462ddd740af50f2af7f74d02656543e6c2369b",
+    "source_input_custody_unchanged": true
+  },
+  "native_method_invocations": 71,
+  "native_attempts": 1,
+  "native_attempts_passed": 1,
+  "native_attempts_failed": 0,
+  "installed_static": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/geometry-data-id-installed-20261208/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/geometry_data_id_positive.py",
+      "external-evidence/geometry_data_id_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "provider": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+    "provider_sha256": "98db6b491c4cdfe58743e13a92657d63c1394329c837c2a246b6f5a31796941e",
+    "provider_log_lines": [
+      "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+    ],
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "d2a49927b039560de160dd4d88ee0d1ad3c6b8b7908858f1d01bbca1171b5011",
+    "diagnostics": [
+      [
+        "geometry_data_id_negative.py",
+        4,
+        38,
+        "arg-type"
+      ],
+      [
+        "geometry_data_id_negative.py",
+        5,
+        44,
+        "arg-type"
+      ],
+      [
+        "geometry_data_id_negative.py",
+        6,
+        5,
+        "call-arg"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "geometry_data_id_negative.py",
+        4,
+        38,
+        "arg-type"
+      ],
+      [
+        "geometry_data_id_negative.py",
+        5,
+        44,
+        "arg-type"
+      ],
+      [
+        "geometry_data_id_negative.py",
+        6,
+        5,
+        "call-arg"
+      ]
+    ],
+    "positive_assertions": 12,
+    "annotation_exclusions": 3,
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "preserved_installed_regressions": [
+      {
+        "file": "clone-image-size-final-installed-20261208/report.json",
+        "sha256": "e237e5eb0124c8d78b48144959fa67215a90bc26ab219a0078728f7c7fe79b57",
+        "passed": true
+      },
+      {
+        "file": "clone-image-size-default-installed-20261208/report.json",
+        "sha256": "6c97682e74e6f4b994c617a72d2fe6861f42bc18b2ecbee772bd5e2ab3923ea0",
+        "passed": true
+      }
+    ],
+    "limits": "Actual installed default consumer, twelve change-counter/data-id return assertions and two boolean flag and one no-argument exclusion only. Prior two-profile full regressions/provider/export results retained under unchanged wheel/source bytes; not rerun. Static exclusions are not native refusals.",
+    "input_custody_unchanged": true
+  },
+  "independent_outcome_review": {
+    "actor": "reviewer",
+    "role": "reviewer",
+    "verdict": "Go",
+    "recorder_sha256": "6a28070a437dc2f119984665618de33062afce7f611ec4799d8a2304378354dd",
+    "input_sha256": {
+      "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi": "98db6b491c4cdfe58743e13a92657d63c1394329c837c2a246b6f5a31796941e",
+      "external-evidence/candidate/houdini/.venv/pyvenv.cfg": "a96301341587980f8cb3e00e9e0177e35abdfed240006aafe06ba7fd5ab18801",
+      "external-evidence/clone-image-size-default-installed-20261208/report.json": "6c97682e74e6f4b994c617a72d2fe6861f42bc18b2ecbee772bd5e2ab3923ea0",
+      "external-evidence/clone-image-size-final-installed-20261208/report.json": "e237e5eb0124c8d78b48144959fa67215a90bc26ab219a0078728f7c7fe79b57",
+      "external-evidence/clone-image-size-installed-baseline-20261208/report.json": "ad4085662a813185ab75e06206f74690e00991ac0033b28fbbb6bdebe7aedd6e",
+      "external-evidence/geometry-data-id-efbe77631e734683866cb6eabee8690b/native.json": "ee3334074e8032c29272d31d29a9032828f403ccabda47ce3bf3781a2962def3",
+      "external-evidence/geometry-data-id-efbe77631e734683866cb6eabee8690b/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "external-evidence/geometry-data-id-efbe77631e734683866cb6eabee8690b/receipt.json": "36487fdcdc228aaee95eb2ddae462ddd740af50f2af7f74d02656543e6c2369b",
+      "external-evidence/geometry-data-id-inputs-20261208.json": "cf9baaa35821a2dc22027bb2ce769a15ecfa24e2315a5f7a655e5abc438b36a9",
+      "external-evidence/geometry-data-id-installed-20261208/process.json": "72e7b4a9b4fdfa1ffb2aef35525004a395ea78fd69c2c1d94898e6e0c038a892",
+      "external-evidence/geometry-data-id-installed-20261208/report.json": "47c2ebc4b8cd4463fc4aa5b29c43726cec4d327f8b556e76cf1cb76d8be69a40",
+      "external-evidence/geometry-data-id-installed-20261208/stderr": "f9135735d20a8bb0659c0ba7538dd63ae14baaf6eff6748d0322b089500be50a",
+      "external-evidence/geometry-data-id-installed-20261208/stdout": "269c40c231e1749357cdd020eeab5e53e9e4c228f223f45f2c42999c1d4dee03",
+      "external-evidence/geometry-data-id-installed-final-review-20261208.json": "f2d208074e6e956c1d5560fe41d9ea10b80a826d1b5872b7eeee037291fd52b1",
+      "external-evidence/geometry-data-id-installed-inputs-20261208.json": "dfe88db848646ca8737c483efa86a7539313e8357965b266d5259e82005ebc45",
+      "external-evidence/geometry-data-id-native-execution-review-20261208.json": "0b11fe7122e8add128969fb68c1eedc70e0fa092e5831b26e2e58ddefb6bf4cf",
+      "external-evidence/geometry-data-id-native-run-result-20261208.json": "38a3525fa7b289fa62e167fc698d803bb9b6fdda6033201abfcb264b7a26a8e4",
+      "external-evidence/geometry-data-id-priority-review-20261208.json": "c1392b10875c0b01355e93c58ca848893c8f3ac6cbacc00edc857127d7ef136e",
+      "external-evidence/geometry-data-id-task-20261208.json": "fd4f69f71c8eb13649fc066cc7a43591a67715f291279bcec269a55b41dbf374",
+      "external-evidence/geometry-data-id-task-outcome-reviewed-20261208.json": "fd4f69f71c8eb13649fc066cc7a43591a67715f291279bcec269a55b41dbf374",
+      "external-evidence/geometry_data_id_native.py": "1f57bcf900a5f63aa29fd89d75f0bf52df1b42b36a71b03d66647c1fc6d3491c",
+      "external-evidence/geometry_data_id_negative.py": "6a77edd7abd631085cb0668110a9c9935134e4b1d65b25bc24330b80d5c80dac",
+      "external-evidence/geometry_data_id_positive.py": "f3adb18c3284504f9038b060f7decfe4a0d82c1989f4c24a088adf674dbb0d4e",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini": "38178680a889efaec1f8e28514e7aa1588e29aa2d39cbe40f11e633f136d4913",
+      "external-evidence/record_geometry_data_id.py": "6a28070a437dc2f119984665618de33062afce7f611ec4799d8a2304378354dd",
+      "external-evidence/run_geometry_data_id_installed.py": "452ac101abfa85af6d15102900ec59bdf7f3dca0f002c2d02a2398bfe8274919",
+      "external-evidence/run_geometry_data_id_native.py": "e91dd146758f7234bfd430d487d526fd928f6211e65135d4f28db7c01abb575f",
+      "repository/docs/adr/0001-houdini-integration.md": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471",
+      "houdini/annotations/hou.pyi": "3dc478853ffac2b7a8b4ee063e26a74db4376a8dbb410fbf65cf58eecf58a8f4",
+      "houdini/stubs/hou-stubs/__init__.pyi": "98db6b491c4cdfe58743e13a92657d63c1394329c837c2a246b6f5a31796941e",
+      "houdini/tests/integration/hou_retained_cleanup_native.py": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+      "HFS/houdini/python3.13libs/_hou.so": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+      "HFS/houdini/python3.13libs/_pdg.so": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+      "HFS/houdini/python3.13libs/hou.py": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+      "HFS/toolkit/include/HOM/HOM_Geometry.h": "662ef1f39b5bd2f075cbb5415a5ebad57f2118c08c9dd24a03d2b544f2e61011",
+      "external-preparation/record_numeric_comparison.py": "1c98a2b23b3e428cc4b1b57908a9cf1c3d53ca6636d53086b98dd5a4971a2523"
+    },
+    "assessment": "One actual attempt passed twelve owners over 71 retained target invocations. Independently checked six states, 24 literal scalar readbacks, unchanged topology, counter membership and two documented increases, corresponding immutable identifier changes, observed validity types, provider/code/custody and owned clear/restoration. Actual installed report matches twelve return assertions and three exact exclusions over 2165 unchanged package files.",
+    "limits": [
+      "Twelve unique historical native/installed links only:957/1009;71 calls are not link delta. Typing166/live498/frozen499/new-target7/0 unchanged.",
+      "Variable integer tuples are same-session observations, not fixed layout, universal validity, exact +1, cross-session uniqueness or cache correctness.",
+      "No native refusal, false-flag or other attribute-context claim; all setup/topology/value/cleanup controls receive zero extra owner credit."
+    ]
+  },
+  "exercise_ref": {
+    "file": "tests/integration/geometry_data_id_native.py",
+    "sha256": "1f57bcf900a5f63aa29fd89d75f0bf52df1b42b36a71b03d66647c1fc6d3491c"
+  },
+  "caller_refs": [
+    {
+      "file": "tests/integration/geometry_data_id_positive.py",
+      "sha256": "f3adb18c3284504f9038b060f7decfe4a0d82c1989f4c24a088adf674dbb0d4e"
+    },
+    {
+      "file": "tests/integration/geometry_data_id_negative.py",
+      "sha256": "6a77edd7abd631085cb0668110a9c9935134e4b1d65b25bc24330b80d5c80dac"
+    }
+  ],
+  "raw_report_fingerprints": {
+    "geometry-data-id-inputs-20261208.json": "cf9baaa35821a2dc22027bb2ce769a15ecfa24e2315a5f7a655e5abc438b36a9",
+    "geometry-data-id-priority-review-20261208.json": "c1392b10875c0b01355e93c58ca848893c8f3ac6cbacc00edc857127d7ef136e",
+    "geometry-data-id-native-execution-review-20261208.json": "0b11fe7122e8add128969fb68c1eedc70e0fa092e5831b26e2e58ddefb6bf4cf",
+    "geometry-data-id-native-run-result-20261208.json": "38a3525fa7b289fa62e167fc698d803bb9b6fdda6033201abfcb264b7a26a8e4",
+    "geometry-data-id-installed-inputs-20261208.json": "dfe88db848646ca8737c483efa86a7539313e8357965b266d5259e82005ebc45",
+    "geometry-data-id-installed-final-review-20261208.json": "f2d208074e6e956c1d5560fe41d9ea10b80a826d1b5872b7eeee037291fd52b1",
+    "geometry-data-id-outcome-review-20261208.json": "5ef23a2d3571e942069fac47ae26ac0bd11409ba65c6198fe92c3f63351644a7",
+    "run_geometry_data_id_native.py": "e91dd146758f7234bfd430d487d526fd928f6211e65135d4f28db7c01abb575f",
+    "run_geometry_data_id_installed.py": "452ac101abfa85af6d15102900ec59bdf7f3dca0f002c2d02a2398bfe8274919",
+    "geometry-data-id-efbe77631e734683866cb6eabee8690b/native.json": "ee3334074e8032c29272d31d29a9032828f403ccabda47ce3bf3781a2962def3",
+    "geometry-data-id-efbe77631e734683866cb6eabee8690b/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "geometry-data-id-efbe77631e734683866cb6eabee8690b/receipt.json": "36487fdcdc228aaee95eb2ddae462ddd740af50f2af7f74d02656543e6c2369b",
+    "geometry-data-id-installed-20261208/report.json": "47c2ebc4b8cd4463fc4aa5b29c43726cec4d327f8b556e76cf1cb76d8be69a40",
+    "geometry-data-id-installed-20261208/process.json": "72e7b4a9b4fdfa1ffb2aef35525004a395ea78fd69c2c1d94898e6e0c038a892",
+    "geometry-data-id-installed-20261208/stdout": "269c40c231e1749357cdd020eeab5e53e9e4c228f223f45f2c42999c1d4dee03",
+    "geometry-data-id-installed-20261208/stderr": "f9135735d20a8bb0659c0ba7538dd63ae14baaf6eff6748d0322b089500be50a"
+  },
+  "current_counts": {
+    "historical_native_links": 957,
+    "historical_installed_links": 1009,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_installed": 7,
+    "new_target_native": 0,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "native_usage_delta": 12,
+    "installed_usage_delta": 12
+  },
+  "completed_ratios": {
+    "selected_native_methods": "12/12",
+    "selected_native_invocations": "71/71",
+    "selected_installed_assertions": "12/12",
+    "static_argument_exclusions": "3/3",
+    "owned_geometry_cleanup": "1/1",
+    "independent_attribute_states": "6/6",
+    "source_wheel_consumer_bytes": "2165/2165",
+    "full_public_unique_denominator": "unknown"
+  },
+  "newly_typed_delta": 0,
+  "existing_signature_improvements": 0,
+  "public_owner_discoveries": 0,
+  "native_usage_delta": 12,
+  "installed_usage_delta": 12,
+  "full_public_denominator_known": false,
+  "limits": [
+    "Twelve already-typed public geometry change-counter and attribute data-identifier methods are checked on one owned mutable four-point/two-triangle/six-vertex geometry with one float Point attribute. Six snapshots and five explicit identifier/counter mutations produce71selected invocations across12uniqueowners. Calls and owner links are separate measures; setup/readback controls earn no additional owner credit.",
+    "Snapshots retain integer modification counters, variable-length integer-tuple geometry identifiers, AttribDataId handles for primitive intrinsics/topology/one Point attribute, boolean validity and their immutable integer tuples. Validity values are observed rather than assumed universally true. Identifiers are compared only within this single process/session; no exact layout, universal+1, ordering, cross-geometry/session uniqueness or full cache correctness claim.",
+    "The documented modification counter increases after incrementModificationCounter and incrementAllDataIds; corresponding immutable identifiers change after incrementPrimitiveIntrinsicsDataId and incrementTopologyDataId. The default True/True add/remove flag branch is recorded without inventing other counter relationships. All five mutators return None. Other flag combinations, attribute contexts and invalid/refusal branches are not covered.",
+    "All six states independently preserve4/2/6counts, literal point positions, triangle vertex-point connectivity and four literal float Point values. Owned geometry is cleared with zero counts; scene, PDG contexts, alarm/helper/source/process/licensing endpoint state preserved. One reviewed licensed two-core child; no nodes, cooks, UI, jobs or services.",
+    "Actual installed consumer passes twelve return assertions and three static argument exclusions (two boolean flags, one no-argument counter method). Static exclusions do not establish native refusal. Actual hou provider and2165source/wheel/consumer files match. Prior full final/default provider/export/regression reports retain their original scope without rerun. No wheel build/install.",
+    "Zero newly typed unique owners, existing-signature improvements or discoveries. Twelve finite native and installed historical owner links; cumulative166newlytyped unchanged. Full public unique-owner denominator unknown;9246mapped/593selected coarse annotations,498live mappings and499frozen dispositions remain separate measures.",
+    "Retained precision/discovery/generation assessments support this finite public contract without establishing exhaustion. Graphical/Tractor prerequisites unchanged and held. Earlier fixed vexAttribDataId tuple-length narrowing lead remains rejected; variable tuples retained without binary sweep. Direct public hou scope only; Alembic evidence preserved without rerun or support-module expansion. All four full-goal milestones remain open."
+  ]
+}
