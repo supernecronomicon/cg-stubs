@@ -3425,3 +3425,13 @@ The unchanged actual installed wheel accepts all 16 original calls. It also acce
 Zero newly typed owners, existing-signature improvements, discoveries or first evidence links. Counts remain 877 native / 899 installed, cumulative newly typed 166, unresolved historical identities 499; new-target installed 5 / native 0 separate. No build or installation was needed. Prior PR489 provider, byte/export and regression checks are reused for unchanged inputs. The full public unique denominator is unknown; public inventory, annotation precision, independent usage and fresh whole generation remain open.
 
 Resume: Keep issue490 open for a compatibility-preserving recursive input correction. Assess and measure the smallest remaining recursive consumer boundary with the sole medium reviewer, then revisit a shared annotation design. Continue safe full public hou+pdg work autonomously; held UI prerequisites remain unchanged.
+
+### Check nested inputs to PDG dictionary setters
+
+The installed annotations accept nested mapping inputs that the six measured Dictionary setter branches refuse. One native run classified 24/24 calls: twelve concrete dict/subclass successes with exact stored meaning, six UserDict KeyError(0) exceptions and six proxy TypeError exceptions. All twelve refused receivers retained their prior contents; caller, peer and cleanup checks passed. Direct __setitem__ calls do not establish bracket-syntax usage.
+
+The unchanged actual installed wheel accepts all 24 calls, including the twelve refused natively. This recursive precision defect remains open. The prior simple recursive narrowing lost 20/32 valid constructor calls and stays rejected; no alias change, new build or installation occurred. Prior PR489 provider, byte/export and regression proof is reused for unchanged inputs. Inner mapping arrays, deeper inputs and AttributeOwner behavior are outside this native packet.
+
+Zero newly typed owners, existing-signature improvements, discoveries or first evidence links. Counts remain 877 native / 899 installed, cumulative newly typed 166, unresolved historical identities 499; new-target installed 5 / native 0 separate. The full public unique denominator remains unknown, and all four completion milestones remain open.
+
+Resume: Assess the separate top-level AttributeOwner.setDictAttrib input contract with the sole medium reviewer. Keep issue490 recursive precision open with the measured concrete-dict invariance limit; do not add artificial protocols or finite-depth overloads to exclude examples. Continue the full public hou+pdg goal autonomously; held UI prerequisites unchanged.

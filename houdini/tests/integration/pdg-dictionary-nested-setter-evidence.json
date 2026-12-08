@@ -1,0 +1,3778 @@
+{
+  "schema": 1,
+  "version": "22.0.508",
+  "task": "Check nested inputs to PDG dictionary setters",
+  "passed": true,
+  "measurement_complete": true,
+  "annotation_fixed": false,
+  "identities": [
+    "_pdg.Dictionary.set",
+    "_pdg.Dictionary.__setitem__",
+    "_pdg.Dictionary.setDict",
+    "_pdg.Dictionary.setDictArray"
+  ],
+  "native_measurement": {
+    "actual_providers": {
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      },
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "pdg": {
+        "path": "HFS/houdini/python3.13libs/pdg/__init__.py",
+        "sha256": "46b0413d2e4e92de506d192c2778318e4c88695e5797e7e0157153eec0441ffd"
+      }
+    },
+    "cleanup": {
+      "complete": true,
+      "contexts_preserved": true,
+      "libraries_preserved": true,
+      "owned_dictionary_references_released": true,
+      "scene_preserved": true
+    },
+    "complete": true,
+    "contract_completed": true,
+    "exercise_sha256": "b1576ed8f8e6fbc51293a66259da9fd48a3055c16982ae026861672d41a59561",
+    "newly_typed_delta": 0,
+    "observations": [
+      {
+        "after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 2,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              },
+              {
+                "key_length": 7,
+                "key_prefix": "payload",
+                "key_type": "builtins.str",
+                "value": {
+                  "count": 1,
+                  "depth": 1,
+                  "entries": [
+                    {
+                      "key_length": 5,
+                      "key_prefix": "inner",
+                      "key_type": "builtins.str",
+                      "value": {
+                        "count": 1,
+                        "depth": 2,
+                        "entries": [
+                          {
+                            "key_length": 6,
+                            "key_prefix": "answer",
+                            "key_type": "builtins.str",
+                            "value": {
+                              "bits": 6,
+                              "depth": 3,
+                              "type": "builtins.int",
+                              "value": 42
+                            }
+                          }
+                        ],
+                        "type": "builtins.dict"
+                      }
+                    }
+                  ],
+                  "type": "builtins.dict"
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "payload": {
+              "inner": {
+                "answer": 42
+              }
+            },
+            "prior": 7
+          }
+        },
+        "array": false,
+        "attempted": true,
+        "before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "caller_array_unchanged": true,
+        "caller_backing_unchanged": true,
+        "caller_mapping_unchanged": true,
+        "caller_outer_unchanged": true,
+        "case": "dict",
+        "complete": true,
+        "exact_none_result": true,
+        "matches_dictionary_payload_interpretation": true,
+        "method": "set",
+        "owned_dictionary_references_released": true,
+        "peer_after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_preserved": true,
+        "refused": false,
+        "returned": true
+      },
+      {
+        "after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 2,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              },
+              {
+                "key_length": 7,
+                "key_prefix": "payload",
+                "key_type": "builtins.str",
+                "value": {
+                  "count": 1,
+                  "depth": 1,
+                  "entries": [
+                    {
+                      "key_length": 5,
+                      "key_prefix": "inner",
+                      "key_type": "builtins.str",
+                      "value": {
+                        "count": 1,
+                        "depth": 2,
+                        "entries": [
+                          {
+                            "key_length": 6,
+                            "key_prefix": "answer",
+                            "key_type": "builtins.str",
+                            "value": {
+                              "bits": 6,
+                              "depth": 3,
+                              "type": "builtins.int",
+                              "value": 42
+                            }
+                          }
+                        ],
+                        "type": "builtins.dict"
+                      }
+                    }
+                  ],
+                  "type": "builtins.dict"
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "payload": {
+              "inner": {
+                "answer": 42
+              }
+            },
+            "prior": 7
+          }
+        },
+        "array": false,
+        "attempted": true,
+        "before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "caller_array_unchanged": true,
+        "caller_backing_unchanged": true,
+        "caller_mapping_unchanged": true,
+        "caller_outer_unchanged": true,
+        "case": "subclass",
+        "complete": true,
+        "exact_none_result": true,
+        "matches_dictionary_payload_interpretation": true,
+        "method": "set",
+        "owned_dictionary_references_released": true,
+        "peer_after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_preserved": true,
+        "refused": false,
+        "returned": true
+      },
+      {
+        "after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "array": false,
+        "attempted": true,
+        "before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "caller_array_unchanged": true,
+        "caller_backing_unchanged": true,
+        "caller_mapping_unchanged": true,
+        "caller_outer_unchanged": true,
+        "case": "userdict",
+        "complete": true,
+        "exception_key_is_zero": true,
+        "exception_type": "KeyError",
+        "method": "set",
+        "owned_dictionary_references_released": true,
+        "peer_after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_preserved": true,
+        "refusal_preserved_receiver": true,
+        "refused": true,
+        "returned": false
+      },
+      {
+        "after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "array": false,
+        "attempted": true,
+        "before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "caller_array_unchanged": true,
+        "caller_backing_unchanged": true,
+        "caller_mapping_unchanged": true,
+        "caller_outer_unchanged": true,
+        "case": "proxy",
+        "complete": true,
+        "exception_type": "TypeError",
+        "method": "set",
+        "owned_dictionary_references_released": true,
+        "peer_after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_preserved": true,
+        "refusal_preserved_receiver": true,
+        "refused": true,
+        "returned": false
+      },
+      {
+        "after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 2,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              },
+              {
+                "key_length": 7,
+                "key_prefix": "payload",
+                "key_type": "builtins.str",
+                "value": {
+                  "count": 1,
+                  "depth": 1,
+                  "entries": [
+                    {
+                      "count": 1,
+                      "depth": 2,
+                      "entries": [
+                        {
+                          "key_length": 5,
+                          "key_prefix": "inner",
+                          "key_type": "builtins.str",
+                          "value": {
+                            "count": 1,
+                            "depth": 3,
+                            "entries": [
+                              {
+                                "key_length": 6,
+                                "key_prefix": "answer",
+                                "key_type": "builtins.str",
+                                "value": {
+                                  "bits": 6,
+                                  "depth": 4,
+                                  "type": "builtins.int",
+                                  "value": 42
+                                }
+                              }
+                            ],
+                            "type": "builtins.dict"
+                          }
+                        }
+                      ],
+                      "type": "builtins.dict"
+                    }
+                  ],
+                  "type": "builtins.list"
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "payload": [
+              {
+                "inner": {
+                  "answer": 42
+                }
+              }
+            ],
+            "prior": 7
+          }
+        },
+        "array": true,
+        "attempted": true,
+        "before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "caller_array_unchanged": true,
+        "caller_backing_unchanged": true,
+        "caller_mapping_unchanged": true,
+        "caller_outer_unchanged": true,
+        "case": "dict",
+        "complete": true,
+        "exact_none_result": true,
+        "matches_dictionary_payload_interpretation": true,
+        "method": "set",
+        "owned_dictionary_references_released": true,
+        "peer_after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_preserved": true,
+        "refused": false,
+        "returned": true
+      },
+      {
+        "after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 2,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              },
+              {
+                "key_length": 7,
+                "key_prefix": "payload",
+                "key_type": "builtins.str",
+                "value": {
+                  "count": 1,
+                  "depth": 1,
+                  "entries": [
+                    {
+                      "count": 1,
+                      "depth": 2,
+                      "entries": [
+                        {
+                          "key_length": 5,
+                          "key_prefix": "inner",
+                          "key_type": "builtins.str",
+                          "value": {
+                            "count": 1,
+                            "depth": 3,
+                            "entries": [
+                              {
+                                "key_length": 6,
+                                "key_prefix": "answer",
+                                "key_type": "builtins.str",
+                                "value": {
+                                  "bits": 6,
+                                  "depth": 4,
+                                  "type": "builtins.int",
+                                  "value": 42
+                                }
+                              }
+                            ],
+                            "type": "builtins.dict"
+                          }
+                        }
+                      ],
+                      "type": "builtins.dict"
+                    }
+                  ],
+                  "type": "builtins.list"
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "payload": [
+              {
+                "inner": {
+                  "answer": 42
+                }
+              }
+            ],
+            "prior": 7
+          }
+        },
+        "array": true,
+        "attempted": true,
+        "before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "caller_array_unchanged": true,
+        "caller_backing_unchanged": true,
+        "caller_mapping_unchanged": true,
+        "caller_outer_unchanged": true,
+        "case": "subclass",
+        "complete": true,
+        "exact_none_result": true,
+        "matches_dictionary_payload_interpretation": true,
+        "method": "set",
+        "owned_dictionary_references_released": true,
+        "peer_after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_preserved": true,
+        "refused": false,
+        "returned": true
+      },
+      {
+        "after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "array": true,
+        "attempted": true,
+        "before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "caller_array_unchanged": true,
+        "caller_backing_unchanged": true,
+        "caller_mapping_unchanged": true,
+        "caller_outer_unchanged": true,
+        "case": "userdict",
+        "complete": true,
+        "exception_key_is_zero": true,
+        "exception_type": "KeyError",
+        "method": "set",
+        "owned_dictionary_references_released": true,
+        "peer_after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_preserved": true,
+        "refusal_preserved_receiver": true,
+        "refused": true,
+        "returned": false
+      },
+      {
+        "after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "array": true,
+        "attempted": true,
+        "before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "caller_array_unchanged": true,
+        "caller_backing_unchanged": true,
+        "caller_mapping_unchanged": true,
+        "caller_outer_unchanged": true,
+        "case": "proxy",
+        "complete": true,
+        "exception_type": "TypeError",
+        "method": "set",
+        "owned_dictionary_references_released": true,
+        "peer_after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_preserved": true,
+        "refusal_preserved_receiver": true,
+        "refused": true,
+        "returned": false
+      },
+      {
+        "after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 2,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              },
+              {
+                "key_length": 7,
+                "key_prefix": "payload",
+                "key_type": "builtins.str",
+                "value": {
+                  "count": 1,
+                  "depth": 1,
+                  "entries": [
+                    {
+                      "key_length": 5,
+                      "key_prefix": "inner",
+                      "key_type": "builtins.str",
+                      "value": {
+                        "count": 1,
+                        "depth": 2,
+                        "entries": [
+                          {
+                            "key_length": 6,
+                            "key_prefix": "answer",
+                            "key_type": "builtins.str",
+                            "value": {
+                              "bits": 6,
+                              "depth": 3,
+                              "type": "builtins.int",
+                              "value": 42
+                            }
+                          }
+                        ],
+                        "type": "builtins.dict"
+                      }
+                    }
+                  ],
+                  "type": "builtins.dict"
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "payload": {
+              "inner": {
+                "answer": 42
+              }
+            },
+            "prior": 7
+          }
+        },
+        "array": false,
+        "attempted": true,
+        "before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "caller_array_unchanged": true,
+        "caller_backing_unchanged": true,
+        "caller_mapping_unchanged": true,
+        "caller_outer_unchanged": true,
+        "case": "dict",
+        "complete": true,
+        "exact_none_result": true,
+        "matches_dictionary_payload_interpretation": true,
+        "method": "__setitem__",
+        "owned_dictionary_references_released": true,
+        "peer_after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_preserved": true,
+        "refused": false,
+        "returned": true
+      },
+      {
+        "after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 2,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              },
+              {
+                "key_length": 7,
+                "key_prefix": "payload",
+                "key_type": "builtins.str",
+                "value": {
+                  "count": 1,
+                  "depth": 1,
+                  "entries": [
+                    {
+                      "key_length": 5,
+                      "key_prefix": "inner",
+                      "key_type": "builtins.str",
+                      "value": {
+                        "count": 1,
+                        "depth": 2,
+                        "entries": [
+                          {
+                            "key_length": 6,
+                            "key_prefix": "answer",
+                            "key_type": "builtins.str",
+                            "value": {
+                              "bits": 6,
+                              "depth": 3,
+                              "type": "builtins.int",
+                              "value": 42
+                            }
+                          }
+                        ],
+                        "type": "builtins.dict"
+                      }
+                    }
+                  ],
+                  "type": "builtins.dict"
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "payload": {
+              "inner": {
+                "answer": 42
+              }
+            },
+            "prior": 7
+          }
+        },
+        "array": false,
+        "attempted": true,
+        "before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "caller_array_unchanged": true,
+        "caller_backing_unchanged": true,
+        "caller_mapping_unchanged": true,
+        "caller_outer_unchanged": true,
+        "case": "subclass",
+        "complete": true,
+        "exact_none_result": true,
+        "matches_dictionary_payload_interpretation": true,
+        "method": "__setitem__",
+        "owned_dictionary_references_released": true,
+        "peer_after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_preserved": true,
+        "refused": false,
+        "returned": true
+      },
+      {
+        "after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "array": false,
+        "attempted": true,
+        "before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "caller_array_unchanged": true,
+        "caller_backing_unchanged": true,
+        "caller_mapping_unchanged": true,
+        "caller_outer_unchanged": true,
+        "case": "userdict",
+        "complete": true,
+        "exception_key_is_zero": true,
+        "exception_type": "KeyError",
+        "method": "__setitem__",
+        "owned_dictionary_references_released": true,
+        "peer_after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_preserved": true,
+        "refusal_preserved_receiver": true,
+        "refused": true,
+        "returned": false
+      },
+      {
+        "after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "array": false,
+        "attempted": true,
+        "before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "caller_array_unchanged": true,
+        "caller_backing_unchanged": true,
+        "caller_mapping_unchanged": true,
+        "caller_outer_unchanged": true,
+        "case": "proxy",
+        "complete": true,
+        "exception_type": "TypeError",
+        "method": "__setitem__",
+        "owned_dictionary_references_released": true,
+        "peer_after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_preserved": true,
+        "refusal_preserved_receiver": true,
+        "refused": true,
+        "returned": false
+      },
+      {
+        "after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 2,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              },
+              {
+                "key_length": 7,
+                "key_prefix": "payload",
+                "key_type": "builtins.str",
+                "value": {
+                  "count": 1,
+                  "depth": 1,
+                  "entries": [
+                    {
+                      "count": 1,
+                      "depth": 2,
+                      "entries": [
+                        {
+                          "key_length": 5,
+                          "key_prefix": "inner",
+                          "key_type": "builtins.str",
+                          "value": {
+                            "count": 1,
+                            "depth": 3,
+                            "entries": [
+                              {
+                                "key_length": 6,
+                                "key_prefix": "answer",
+                                "key_type": "builtins.str",
+                                "value": {
+                                  "bits": 6,
+                                  "depth": 4,
+                                  "type": "builtins.int",
+                                  "value": 42
+                                }
+                              }
+                            ],
+                            "type": "builtins.dict"
+                          }
+                        }
+                      ],
+                      "type": "builtins.dict"
+                    }
+                  ],
+                  "type": "builtins.list"
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "payload": [
+              {
+                "inner": {
+                  "answer": 42
+                }
+              }
+            ],
+            "prior": 7
+          }
+        },
+        "array": true,
+        "attempted": true,
+        "before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "caller_array_unchanged": true,
+        "caller_backing_unchanged": true,
+        "caller_mapping_unchanged": true,
+        "caller_outer_unchanged": true,
+        "case": "dict",
+        "complete": true,
+        "exact_none_result": true,
+        "matches_dictionary_payload_interpretation": true,
+        "method": "__setitem__",
+        "owned_dictionary_references_released": true,
+        "peer_after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_preserved": true,
+        "refused": false,
+        "returned": true
+      },
+      {
+        "after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 2,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              },
+              {
+                "key_length": 7,
+                "key_prefix": "payload",
+                "key_type": "builtins.str",
+                "value": {
+                  "count": 1,
+                  "depth": 1,
+                  "entries": [
+                    {
+                      "count": 1,
+                      "depth": 2,
+                      "entries": [
+                        {
+                          "key_length": 5,
+                          "key_prefix": "inner",
+                          "key_type": "builtins.str",
+                          "value": {
+                            "count": 1,
+                            "depth": 3,
+                            "entries": [
+                              {
+                                "key_length": 6,
+                                "key_prefix": "answer",
+                                "key_type": "builtins.str",
+                                "value": {
+                                  "bits": 6,
+                                  "depth": 4,
+                                  "type": "builtins.int",
+                                  "value": 42
+                                }
+                              }
+                            ],
+                            "type": "builtins.dict"
+                          }
+                        }
+                      ],
+                      "type": "builtins.dict"
+                    }
+                  ],
+                  "type": "builtins.list"
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "payload": [
+              {
+                "inner": {
+                  "answer": 42
+                }
+              }
+            ],
+            "prior": 7
+          }
+        },
+        "array": true,
+        "attempted": true,
+        "before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "caller_array_unchanged": true,
+        "caller_backing_unchanged": true,
+        "caller_mapping_unchanged": true,
+        "caller_outer_unchanged": true,
+        "case": "subclass",
+        "complete": true,
+        "exact_none_result": true,
+        "matches_dictionary_payload_interpretation": true,
+        "method": "__setitem__",
+        "owned_dictionary_references_released": true,
+        "peer_after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_preserved": true,
+        "refused": false,
+        "returned": true
+      },
+      {
+        "after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "array": true,
+        "attempted": true,
+        "before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "caller_array_unchanged": true,
+        "caller_backing_unchanged": true,
+        "caller_mapping_unchanged": true,
+        "caller_outer_unchanged": true,
+        "case": "userdict",
+        "complete": true,
+        "exception_key_is_zero": true,
+        "exception_type": "KeyError",
+        "method": "__setitem__",
+        "owned_dictionary_references_released": true,
+        "peer_after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_preserved": true,
+        "refusal_preserved_receiver": true,
+        "refused": true,
+        "returned": false
+      },
+      {
+        "after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "array": true,
+        "attempted": true,
+        "before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "caller_array_unchanged": true,
+        "caller_backing_unchanged": true,
+        "caller_mapping_unchanged": true,
+        "caller_outer_unchanged": true,
+        "case": "proxy",
+        "complete": true,
+        "exception_type": "TypeError",
+        "method": "__setitem__",
+        "owned_dictionary_references_released": true,
+        "peer_after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_preserved": true,
+        "refusal_preserved_receiver": true,
+        "refused": true,
+        "returned": false
+      },
+      {
+        "after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 2,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              },
+              {
+                "key_length": 7,
+                "key_prefix": "payload",
+                "key_type": "builtins.str",
+                "value": {
+                  "count": 1,
+                  "depth": 1,
+                  "entries": [
+                    {
+                      "key_length": 5,
+                      "key_prefix": "inner",
+                      "key_type": "builtins.str",
+                      "value": {
+                        "count": 1,
+                        "depth": 2,
+                        "entries": [
+                          {
+                            "key_length": 6,
+                            "key_prefix": "answer",
+                            "key_type": "builtins.str",
+                            "value": {
+                              "bits": 6,
+                              "depth": 3,
+                              "type": "builtins.int",
+                              "value": 42
+                            }
+                          }
+                        ],
+                        "type": "builtins.dict"
+                      }
+                    }
+                  ],
+                  "type": "builtins.dict"
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "payload": {
+              "inner": {
+                "answer": 42
+              }
+            },
+            "prior": 7
+          }
+        },
+        "array": false,
+        "attempted": true,
+        "before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "caller_array_unchanged": true,
+        "caller_backing_unchanged": true,
+        "caller_mapping_unchanged": true,
+        "caller_outer_unchanged": true,
+        "case": "dict",
+        "complete": true,
+        "exact_none_result": true,
+        "matches_dictionary_payload_interpretation": true,
+        "method": "setDict",
+        "owned_dictionary_references_released": true,
+        "peer_after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_preserved": true,
+        "refused": false,
+        "returned": true
+      },
+      {
+        "after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 2,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              },
+              {
+                "key_length": 7,
+                "key_prefix": "payload",
+                "key_type": "builtins.str",
+                "value": {
+                  "count": 1,
+                  "depth": 1,
+                  "entries": [
+                    {
+                      "key_length": 5,
+                      "key_prefix": "inner",
+                      "key_type": "builtins.str",
+                      "value": {
+                        "count": 1,
+                        "depth": 2,
+                        "entries": [
+                          {
+                            "key_length": 6,
+                            "key_prefix": "answer",
+                            "key_type": "builtins.str",
+                            "value": {
+                              "bits": 6,
+                              "depth": 3,
+                              "type": "builtins.int",
+                              "value": 42
+                            }
+                          }
+                        ],
+                        "type": "builtins.dict"
+                      }
+                    }
+                  ],
+                  "type": "builtins.dict"
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "payload": {
+              "inner": {
+                "answer": 42
+              }
+            },
+            "prior": 7
+          }
+        },
+        "array": false,
+        "attempted": true,
+        "before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "caller_array_unchanged": true,
+        "caller_backing_unchanged": true,
+        "caller_mapping_unchanged": true,
+        "caller_outer_unchanged": true,
+        "case": "subclass",
+        "complete": true,
+        "exact_none_result": true,
+        "matches_dictionary_payload_interpretation": true,
+        "method": "setDict",
+        "owned_dictionary_references_released": true,
+        "peer_after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_preserved": true,
+        "refused": false,
+        "returned": true
+      },
+      {
+        "after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "array": false,
+        "attempted": true,
+        "before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "caller_array_unchanged": true,
+        "caller_backing_unchanged": true,
+        "caller_mapping_unchanged": true,
+        "caller_outer_unchanged": true,
+        "case": "userdict",
+        "complete": true,
+        "exception_key_is_zero": true,
+        "exception_type": "KeyError",
+        "method": "setDict",
+        "owned_dictionary_references_released": true,
+        "peer_after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_preserved": true,
+        "refusal_preserved_receiver": true,
+        "refused": true,
+        "returned": false
+      },
+      {
+        "after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "array": false,
+        "attempted": true,
+        "before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "caller_array_unchanged": true,
+        "caller_backing_unchanged": true,
+        "caller_mapping_unchanged": true,
+        "caller_outer_unchanged": true,
+        "case": "proxy",
+        "complete": true,
+        "exception_type": "TypeError",
+        "method": "setDict",
+        "owned_dictionary_references_released": true,
+        "peer_after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_preserved": true,
+        "refusal_preserved_receiver": true,
+        "refused": true,
+        "returned": false
+      },
+      {
+        "after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 2,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              },
+              {
+                "key_length": 7,
+                "key_prefix": "payload",
+                "key_type": "builtins.str",
+                "value": {
+                  "count": 1,
+                  "depth": 1,
+                  "entries": [
+                    {
+                      "count": 1,
+                      "depth": 2,
+                      "entries": [
+                        {
+                          "key_length": 5,
+                          "key_prefix": "inner",
+                          "key_type": "builtins.str",
+                          "value": {
+                            "count": 1,
+                            "depth": 3,
+                            "entries": [
+                              {
+                                "key_length": 6,
+                                "key_prefix": "answer",
+                                "key_type": "builtins.str",
+                                "value": {
+                                  "bits": 6,
+                                  "depth": 4,
+                                  "type": "builtins.int",
+                                  "value": 42
+                                }
+                              }
+                            ],
+                            "type": "builtins.dict"
+                          }
+                        }
+                      ],
+                      "type": "builtins.dict"
+                    }
+                  ],
+                  "type": "builtins.list"
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "payload": [
+              {
+                "inner": {
+                  "answer": 42
+                }
+              }
+            ],
+            "prior": 7
+          }
+        },
+        "array": true,
+        "attempted": true,
+        "before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "caller_array_unchanged": true,
+        "caller_backing_unchanged": true,
+        "caller_mapping_unchanged": true,
+        "caller_outer_unchanged": true,
+        "case": "dict",
+        "complete": true,
+        "exact_none_result": true,
+        "matches_dictionary_payload_interpretation": true,
+        "method": "setDictArray",
+        "owned_dictionary_references_released": true,
+        "peer_after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_preserved": true,
+        "refused": false,
+        "returned": true
+      },
+      {
+        "after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 2,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              },
+              {
+                "key_length": 7,
+                "key_prefix": "payload",
+                "key_type": "builtins.str",
+                "value": {
+                  "count": 1,
+                  "depth": 1,
+                  "entries": [
+                    {
+                      "count": 1,
+                      "depth": 2,
+                      "entries": [
+                        {
+                          "key_length": 5,
+                          "key_prefix": "inner",
+                          "key_type": "builtins.str",
+                          "value": {
+                            "count": 1,
+                            "depth": 3,
+                            "entries": [
+                              {
+                                "key_length": 6,
+                                "key_prefix": "answer",
+                                "key_type": "builtins.str",
+                                "value": {
+                                  "bits": 6,
+                                  "depth": 4,
+                                  "type": "builtins.int",
+                                  "value": 42
+                                }
+                              }
+                            ],
+                            "type": "builtins.dict"
+                          }
+                        }
+                      ],
+                      "type": "builtins.dict"
+                    }
+                  ],
+                  "type": "builtins.list"
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "payload": [
+              {
+                "inner": {
+                  "answer": 42
+                }
+              }
+            ],
+            "prior": 7
+          }
+        },
+        "array": true,
+        "attempted": true,
+        "before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "caller_array_unchanged": true,
+        "caller_backing_unchanged": true,
+        "caller_mapping_unchanged": true,
+        "caller_outer_unchanged": true,
+        "case": "subclass",
+        "complete": true,
+        "exact_none_result": true,
+        "matches_dictionary_payload_interpretation": true,
+        "method": "setDictArray",
+        "owned_dictionary_references_released": true,
+        "peer_after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_preserved": true,
+        "refused": false,
+        "returned": true
+      },
+      {
+        "after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "array": true,
+        "attempted": true,
+        "before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "caller_array_unchanged": true,
+        "caller_backing_unchanged": true,
+        "caller_mapping_unchanged": true,
+        "caller_outer_unchanged": true,
+        "case": "userdict",
+        "complete": true,
+        "exception_key_is_zero": true,
+        "exception_type": "KeyError",
+        "method": "setDictArray",
+        "owned_dictionary_references_released": true,
+        "peer_after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_preserved": true,
+        "refusal_preserved_receiver": true,
+        "refused": true,
+        "returned": false
+      },
+      {
+        "after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "array": true,
+        "attempted": true,
+        "before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 5,
+                "key_prefix": "prior",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 7
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "prior": 7
+          }
+        },
+        "caller_array_unchanged": true,
+        "caller_backing_unchanged": true,
+        "caller_mapping_unchanged": true,
+        "caller_outer_unchanged": true,
+        "case": "proxy",
+        "complete": true,
+        "exception_type": "TypeError",
+        "method": "setDictArray",
+        "owned_dictionary_references_released": true,
+        "peer_after": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_before": {
+          "attempted": true,
+          "complete": true,
+          "observation": {
+            "count": 1,
+            "depth": 0,
+            "entries": [
+              {
+                "key_length": 4,
+                "key_prefix": "peer",
+                "key_type": "builtins.str",
+                "value": {
+                  "bits": 3,
+                  "depth": 1,
+                  "type": "builtins.int",
+                  "value": 5
+                }
+              }
+            ],
+            "type": "builtins.dict"
+          },
+          "returned": true,
+          "stage": "complete",
+          "validated_state": {
+            "peer": 5
+          }
+        },
+        "peer_preserved": true,
+        "refusal_preserved_receiver": true,
+        "refused": true,
+        "returned": false
+      }
+    ],
+    "plan_sha256": "e834cedec9685bdcb76b25790022eef33fad5f075d11ad6bf59df93eaa253ee8",
+    "public_alias": true,
+    "public_owner_discoveries": 0,
+    "selected_bindings": {
+      "__setitem__": {
+        "descriptor_class": "builtins.instancemethod",
+        "has_python_code": false,
+        "module": "_pdg",
+        "public_owner_is_extension_owner": true
+      },
+      "asDictionary": {
+        "descriptor_class": "builtins.instancemethod",
+        "has_python_code": false,
+        "module": "_pdg",
+        "public_owner_is_extension_owner": true
+      },
+      "set": {
+        "descriptor_class": "builtins.instancemethod",
+        "has_python_code": false,
+        "module": "_pdg",
+        "public_owner_is_extension_owner": true
+      },
+      "setDict": {
+        "descriptor_class": "builtins.instancemethod",
+        "has_python_code": false,
+        "module": "_pdg",
+        "public_owner_is_extension_owner": true
+      },
+      "setDictArray": {
+        "descriptor_class": "builtins.instancemethod",
+        "has_python_code": false,
+        "module": "_pdg",
+        "public_owner_is_extension_owner": true
+      }
+    },
+    "target_calls_attempted": 24,
+    "target_calls_classified": 24,
+    "target_calls_expected": 24,
+    "target_calls_returned": 12
+  },
+  "native_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 14.136926874984056,
+    "plan_sha256": "e834cedec9685bdcb76b25790022eef33fad5f075d11ad6bf59df93eaa253ee8",
+    "source_revision": "781dcc6d6c9a0ee0fbe8cea71ef125d227423fbd",
+    "root": "external-evidence/pdg-dictionary-nested-setter-bda4066e98f3440892775131ca0818b3",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "a58b69eb381d4fd59aff7e9625d045165ed8723185165dcd2acbc1275253adf1",
+    "log_sha256": "d45cefbb7dea9feae460c731337a9fdc5649000b0448d1360bace609d94f8b7e",
+    "receipt_sha256": "6da0231555c75868ab6324104a91be68028539f2cd6399af152f0d7288935c8a",
+    "source_input_custody_unchanged": true
+  },
+  "actual_installed_baseline": {
+    "passed": true,
+    "source_shadow": false,
+    "installations": 0,
+    "native_runs": 0,
+    "checker_runs": 1,
+    "actor": "root",
+    "role": "pilot",
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "distribution_root": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages"
+    },
+    "include_system_site_packages": false,
+    "provider": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdg-stubs/__init__.pyi",
+    "provider_sha256": "67f820dece1c248f2f8dae4271630373f8b09bb1e4260a07223a2edf76128974",
+    "input_sha256_before": {
+      "external-evidence/pdg_dictionary_nested_setter_baseline.py": "50e722288ee6f679eb850c7a3a81cbd1977e35761f3160e9873f4d673a55802d",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini": "38178680a889efaec1f8e28514e7aa1588e29aa2d39cbe40f11e633f136d4913",
+      "houdini/stubs/_pdg-stubs/__init__.pyi": "67f820dece1c248f2f8dae4271630373f8b09bb1e4260a07223a2edf76128974",
+      "external-evidence/candidate/houdini/.venv/pyvenv.cfg": "a96301341587980f8cb3e00e9e0177e35abdfed240006aafe06ba7fd5ab18801",
+      "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdg-stubs/__init__.pyi": "67f820dece1c248f2f8dae4271630373f8b09bb1e4260a07223a2edf76128974"
+    },
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/pdg-dictionary-nested-setter-installed-baseline-20261208/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/pdg_dictionary_nested_setter_baseline.py"
+    ],
+    "returncode": 0,
+    "timed_out": false,
+    "diagnostics": [],
+    "provider_log_lines": [
+      "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdg-stubs/__init__.pyi (_pdg)"
+    ],
+    "checker_terminated": true,
+    "normalized_diagnostics": [],
+    "arbitrary_mapping_calls_accepted": 12,
+    "concrete_dict_controls_without_diagnostics": 12,
+    "native_outcome_unproved": true,
+    "evidence_limit": "Actual installed annotations accept twelve nested broader-mapping calls and twelve nested concrete dict controls. Native mapping acceptance is not yet proved or disproved.",
+    "input_custody_unchanged": true
+  },
+  "raw_report_fingerprints": {
+    "pdg-dictionary-nested-setter-native-run-result-20261208.json": "bcc43043cda4dfd5ac1891860ccb6d3db7531475e15a9f09b760ca6303d9a5b7",
+    "pdg-dictionary-nested-setter-inputs-20261208.json": "e834cedec9685bdcb76b25790022eef33fad5f075d11ad6bf59df93eaa253ee8",
+    "pdg-dictionary-nested-setter-proposal-20261208.md": "93540a3e3e726c335eba94c1287c18dfdb85b80f24823db81f59e0d1ded0aa43",
+    "pdg-dictionary-nested-setter-measurement-controls-20261208.json": "0aac60f518159338abe3da1e733b9d6d0e12a8c7689f0a870ab7ffd528cabdd4",
+    "pdg-dictionary-nested-setter-control-model-repair-20261208.json": "7df247d3495bbf83dfe4864c9ec15a4439b47047953ec5c2c2280c9106318f9d",
+    "pdg-dictionary-nested-setter-launch-review-20261208.json": "8b735d7beca6125cb7e51fc76df361dbb5524d60138feebc34fd2d7dc24cc5f8",
+    "check_nested_setter_measurement.py": "908d856aefbb73cb60b9237bbb9f063e9369401b67a90f0513f90db1c4b3168f",
+    "check_nested_setter_measurement_before_model_repair_20261208.py": "7ef8fcd5f792271de1c391b5c37e6eb08d99b2f87c768ef0d898061986e9d4b8",
+    "run_pdg_dictionary_nested_setter_native.py": "a58b69eb381d4fd59aff7e9625d045165ed8723185165dcd2acbc1275253adf1",
+    "run_pdg_dictionary_nested_setter_baseline.py": "69c3a27c553b275cd7189766222ba9e076225b27c2ad7fac0869b00a29fa8143",
+    "pdg-dictionary-nested-setter-installed-baseline-20261208/report.json": "03457eac3d2ba45325a8976a0580614c740b3022353bf6e7e02b6ce1a405bff1",
+    "pdg-dictionary-nested-setter-installed-baseline-20261208/callers.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pdg-dictionary-nested-setter-installed-baseline-20261208/callers.stderr": "fd3d7d4a6e78d206daa2182990e9cbc2ef8db6a3c1bd273081258e689f0d08e8",
+    "pdg-dictionary-nested-setter-bda4066e98f3440892775131ca0818b3/native.json": "9cb79dfb0a161214c3274d4dc9a6375caba81ac77badc728a8127dcd4409f41a",
+    "pdg-dictionary-nested-setter-bda4066e98f3440892775131ca0818b3/native.log": "d45cefbb7dea9feae460c731337a9fdc5649000b0448d1360bace609d94f8b7e",
+    "pdg-dictionary-nested-setter-bda4066e98f3440892775131ca0818b3/receipt.json": "6da0231555c75868ab6324104a91be68028539f2cd6399af152f0d7288935c8a",
+    "pdg-dictionary-setter-mappings-final-installed-20261208/report.json": "e2653ebde1391c708d640738e086d61401897c4400fe7dfca1de2b292b6f9190",
+    "pdg-dictionary-setter-mappings-default-installed-20261208/report.json": "0e14ec1413c20f9f69d5e046322a252d5d8195acddce335732a08f5e129a2b33"
+  },
+  "exercise_refs": [
+    {
+      "file": "tests/integration/pdg_dictionary_nested_setter_baseline.py",
+      "sha256": "50e722288ee6f679eb850c7a3a81cbd1977e35761f3160e9873f4d673a55802d"
+    },
+    {
+      "file": "tests/integration/pdg_dictionary_nested_setter_native.py",
+      "sha256": "b1576ed8f8e6fbc51293a66259da9fd48a3055c16982ae026861672d41a59561"
+    }
+  ],
+  "prior_precision_comparison_ref": {
+    "file": "tests/integration/pdg-dictionary-nested-mapping-evidence.json",
+    "sha256": "baa74c1075fed57bf00d03d11b2bbd1358d2e35faff41529fe0e43b70344f2dd"
+  },
+  "completed_ratios": {
+    "native_classifications": "24/24",
+    "native_concrete_successes": "12/12",
+    "native_broader_mapping_exceptions": "12/12",
+    "native_UserDict_KeyError_zero": "6/6",
+    "native_proxy_TypeError": "6/6",
+    "refused_receiver_preservation": "12/12",
+    "actual_installed_argument_acceptance": "24/24",
+    "accepted_source_corrections": 0,
+    "full_public_unique_denominator": "unknown",
+    "whole_fresh_hou_pdg_generation": "0/1"
+  },
+  "native_runs": 1,
+  "failed_native_attempts": 0,
+  "baseline_checker_runs": 1,
+  "source_shadow_checker_runs": 0,
+  "wheel_builds": 0,
+  "package_installations": 0,
+  "newly_typed_delta": 0,
+  "existing_signature_improvements": 0,
+  "public_owner_discoveries": 0,
+  "historical_native_link_delta": 0,
+  "historical_installed_link_delta": 0,
+  "historical_native_links": 877,
+  "historical_installed_links": 899,
+  "cumulative_newly_typed": 166,
+  "unresolved_historical_identities": 499,
+  "full_public_unique_denominator_known": false,
+  "whole_fresh_hou_pdg_generation_complete": false,
+  "remaining_precision_issue": "https://github.com/supernecronomicon/cg-stubs/issues/490",
+  "limits": [
+    "Finite precision assessment only; no source correction. Four existing owners already have target native and installed links, retained unchanged. Zero newly typed, signature improvement, discovery or first-link credit.",
+    "Six detached setter input branches each receive a concrete outer dictionary containing one direct nested mapping; only array branches wrap the outer dictionary in a list. Twelve dict/subclass cases succeed with exact None results and stored dictionary meaning. Six UserDict calls raise KeyError(0) and six proxy calls raise TypeError. All twelve refused receivers retain prior contents in these observations; no universal atomicity or mapping rejection claim.",
+    "Caller nested/backing/outer/list identity, peer, scene, contexts, libraries, source, owned child cleanup and license endpoint checks passed. Direct __setitem__ calls do not prove bracket-syntax usage. Inner arrays, deeper input shapes, other value families and AttributeOwner are not runtime evidence from this packet.",
+    "The unchanged actual installed wheel accepts all24 original argument calls, including twelve broader nested mappings refused natively. This exposes an unresolved recursive precision defect, not a successful type correction. The prior constructor source-shadow candidate lost20/32 valid concrete calls and remains rejected; it was not rerun, installed or adopted here.",
+    "One native run and one actual installed checker run; no build, source annotation change or installation. Prior PR489 full installed profiles,26 providers including hrecipes.rtypes, source/wheel/consumer bytes, exports and regressions are reused for unchanged inputs rather than repeated.",
+    "Six SDK-free control models distinguish refusal, alternate returned interpretation and non-atomic receivers. A first fake-model preparation failed because the fake cleared successful state; only fake exception behavior was repaired, child unchanged. SDK-free controls earn no native credit.",
+    "Historical links877 native/899 installed, cumulative newly typed166, unresolved historical identities499; new-target installed5/native0 separate. Full public denominator and fresh whole hou+pdg generation remain open; supported UI/public hou.qt and Tractor prerequisites unchanged."
+  ]
+}
