@@ -90765,7 +90765,7 @@ class VDB(Prim):
 
 
         """
-    def resolution(self) -> Tuple[int, ...]:
+    def resolution(self) -> tuple[int, int, int]:
         """
 
         resolution(self) -> hou.Vector3
@@ -90787,7 +90787,7 @@ class VDB(Prim):
 
 
         """
-    def posToIndex(self, position: _FloatSequence) -> Tuple[int, ...]:
+    def posToIndex(self, position: _FloatSequence) -> tuple[int, int, int]:
         """
 
         posToIndex(self, position) -> tuple of int
@@ -97437,7 +97437,7 @@ class Volume(Prim):
 
         '''
     def setVoxelSliceFromString(self, values: Buffer | str, plane: str, index: int) -> None: ...
-    def resolution(self) -> Tuple[int, ...]:
+    def resolution(self) -> tuple[int, int, int]:
         """
 
         resolution(self) -> tuple of int
@@ -97585,7 +97585,7 @@ class Volume(Prim):
 
 
         """
-    def posToIndex(self, position: _FloatSequence) -> Tuple[int, ...]:
+    def posToIndex(self, position: _FloatSequence) -> tuple[int, int, int]:
         """
 
         posToIndex(self, position) -> tuple of int

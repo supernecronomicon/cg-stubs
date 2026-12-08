@@ -3495,3 +3495,23 @@ Both actual installed profiles remove two original precision failures, pass two 
 Two newly linked historical rows per measure bring counts to 891 native / 913 installed. Cumulative newly typed stays 166; 499 unresolved historical identities is not an annotation-gap count. New-target installed 5/native 0 separate. Full unique denominator unknown; all four completion milestones remain open.
 
 Resume: Assess remaining named annotation defects against ready public-discovery and generation prerequisites with the sole medium reviewer. Full denominator and fresh whole generation remain open. Held UI/public hou.qt and Tractor prerequisites unchanged; no unchanged probe. Continue the full public hou+pdg goal autonomously above this draft tip; no merge or new third-party dependency.
+
+### Preserve three-component volume dimensions and voxel indices
+
+Four already typed returns improve: Volume and VDB resolution and posToIndex preserve integer triples. Four existing-signature improvements, zero newly typed owners or discoveries; parameters, setters and other declarations unchanged.
+
+Complete exact main/cold implementations separately establish successful three-integer layouts in the pinned current library. VDB.resolution SDK prose mentioning Vector3 conflicts with executable implementation and actual native tuple; no alias identity or future-build guarantee.
+
+One native attempt passed six finite results on two owned geometries. Dense volume resolution independently matches configured 2,3,4. Two positions per receiver establish integer-triple shape only, without a numerical transform correctness claim. Sparse receiver is one empty/uniform Float32 fog density grid with active voxels zero; no nonempty sparse behavior claim. Existing first SOP producer only, no COP or NanoVDB. Both geometries cleared and independently empty; provider/code/library, scene/context/source and endpoint checks passed.
+
+Both actual installed profiles remove four original precision failures, accept four exact assertions and four broad assignments, reject eight length/element mismatches. All 118 prior registered expectations preserved, including six intentionally obsolete broad state equalities; 120 additional and 122 total caller keys.
+
+Twenty-six actual providers include hrecipes.rtypes. All 2165 source/wheel/consumer files and 2168 RECORD entries verify. One combined own-wheel build and offline/no-dependencies uv installation in the existing isolated consumer. No source-shadow or third-party dependency approval inferred.
+
+Focused merge reapplication is byte-stable with exactly four return changes. Full public unique denominator and fresh whole hou+pdg generation remain open.
+
+Four newly linked historical rows per independent measure bring counts to 895 native and 917 installed. Cumulative newly typed remains 166; 499 unresolved historical identities is not an annotation-gap count. New-target installed 5/native 0 separate. All four completion milestones remain open; UI/public hou.qt and Tractor prerequisites unchanged.
+
+Completed: four return refinements, native 6/6 finite target observations, independently configured resolution 1/1, actual installed profiles 2/2, four exact assertions and four broad assignments plus eight exclusions per profile; preserved prior expectations 118/118.
+
+Resume: Assess remaining named annotation defects against ready public-discovery and generation prerequisites with the sole medium reviewer. Full denominator and fresh whole generation remain open. Held UI/public hou.qt and Tractor prerequisites unchanged; no unchanged probe. Continue the full public hou+pdg goal autonomously above this draft tip; no merge or new third-party dependency.
