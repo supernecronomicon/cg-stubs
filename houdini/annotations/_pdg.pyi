@@ -407,6 +407,103 @@ class Dictionary:
     def __getitem__(self, index: str) -> _DictValue: ...
     def __iter__(self) -> _DictionaryKeyIter: ...
 
+    @replace
+    @overload
+    def set(self, arg0: str, arg1: int) -> None:
+        ...
+    @replace
+    @overload
+    def set(self, arg0: str, arg1: float) -> None:
+        ...
+    @replace
+    @overload
+    def set(self, arg0: str, arg1: str) -> None:
+        ...
+    @replace
+    @overload
+    def set(self, arg0: str, arg1: Dictionary) -> None:
+        ...
+    @replace
+    @overload
+    def set(self, arg0: str, arg1: builtins.dict[str, _DictInputT]) -> None:
+        ...
+    @replace
+    @overload
+    def set(self, arg0: str, arg1: Sequence[int]) -> None:
+        ...
+    @replace
+    @overload
+    def set(self, arg0: str, arg1: Sequence[float]) -> None:
+        ...
+    @replace
+    @overload
+    def set(self, arg0: str, arg1: Sequence[str]) -> None:
+        ...
+    @replace
+    @overload
+    def set(self, arg0: str, arg1: Sequence[Dictionary]) -> None:
+        ...
+    @replace
+    @overload
+    def set(self, arg0: str, arg1: Sequence[builtins.dict[str, _DictInputT]]) -> None:
+        ...
+    @replace
+    @overload
+    def setDict(self, arg0: str, arg1: Dictionary) -> None:
+        ...
+    @replace
+    @overload
+    def setDict(self, arg0: str, arg1: builtins.dict[str, _DictInputT]) -> None:
+        ...
+    @replace
+    @overload
+    def setDictArray(self, arg0: str, arg1: Sequence[Dictionary]) -> None:
+        ...
+    @replace
+    @overload
+    def setDictArray(self, arg0: str, arg1: Sequence[builtins.dict[str, _DictInputT]]) -> None:
+        ...
+    @replace
+    @overload
+    def __setitem__(self, index: str, object: int) -> None:
+        ...
+    @replace
+    @overload
+    def __setitem__(self, index: str, object: float) -> None:
+        ...
+    @replace
+    @overload
+    def __setitem__(self, index: str, object: str) -> None:
+        ...
+    @replace
+    @overload
+    def __setitem__(self, index: str, object: Dictionary) -> None:
+        ...
+    @replace
+    @overload
+    def __setitem__(self, index: str, object: builtins.dict[str, _DictInputT]) -> None:
+        ...
+    @replace
+    @overload
+    def __setitem__(self, index: str, object: Sequence[int]) -> None:
+        ...
+    @replace
+    @overload
+    def __setitem__(self, index: str, object: Sequence[float]) -> None:
+        ...
+    @replace
+    @overload
+    def __setitem__(self, index: str, object: Sequence[str]) -> None:
+        ...
+    @replace
+    @overload
+    def __setitem__(self, index: str, object: Sequence[Dictionary]) -> None:
+        ...
+    @replace
+    @overload
+    def __setitem__(self, index: str, object: Sequence[builtins.dict[str, _DictInputT]]) -> None:
+        ...
+
 class _DictionaryItemIter:
     @replace
     def __init__(self, *, no_constructor: Never) -> None:
