@@ -3717,3 +3717,27 @@ Three concrete precision defects followed the delivered current hou cleanup and 
 Completed: three existing return corrections; actual installed profiles 2/2, three exact assertions and three broad controls plus six annotation exclusions per profile, prior expectations 134/134. Native graphical getter observations 0/held.
 
 Resume: Continue the next reviewed source/typing or justified finite usage gap against ready public-discovery and generation prerequisites. Full public denominator and fresh whole generation remain open. Native viewport and texture getters, color editor, public hou.qt and Tractor prerequisites remain held; no unchanged graphical probe. Continue autonomously on the single draft stack; no merge or new third-party dependency.
+
+### Preserve badge and text result components
+
+Four existing return signatures now retain component counts: both NetworkEditor badge methods return variable tuples of four-string rows, TextDrawable.size returns two floats, and ui.selectParmTag returns two strings including cancellation. Exactly four compiled return annotations and four overlay entries change; element types, parameters, defaults, decorators, documentation and unrelated AST are preserved. Zero newly typed owners or public discoveries.
+
+Pinned SDK source, three HOM headers, eight complete implementation main/cold bodies and four complete badge wrapper main/cold bodies were independently reviewed. Both badge implementations construct four strings and Python conversion retains all four, contradicting stale three-string prose. Other successful paths preserve pairs; error/cold paths do not supply alternate successful widths. This is source evidence, not observed native values or graphical lifecycle proof.
+
+No Hython, graphical bootstrap, badge/getter/chooser execution, fabricated receiver or private factory ran. Native graphical observations remain 0/held pending supported UI lifecycle. Generic null/huge-string conversion fallbacks do not prove an added normal return family. Existing string types are preserved.
+
+Actual installed pre-edit baseline rejected four exact-shape assertions and accepted four broad controls. Both candidate installed profiles accept eight positive statements and reject eight wrong-width/element assignments. Exclusions describe annotation policy, not native rejection; fixtures never execute against the SDK.
+
+Installed input preparation first failed on the nested implementation-body manifest key after writing the expected diagnostics and command, before creating the plan or running a checker/install. The failed driver/receipt are retained; corrected preparation passed with the same expectations. This was one failed preparation, not a failed source render, checker, build or install.
+
+One off-tree source render and repeated focused merge passed with exact full-AST differences. One combined own wheel changed only hou declarations and RECORD; installed offline without dependencies in the existing isolated uv consumer under standing authority. Source shadow checks earn no installed credit.
+
+All 136 prior registered additional expectations survive, including six intentionally obsolete broad state equalities; 138 additional and 140 total caller keys. Twenty-six actual providers include hrecipes.rtypes; 2165 source/wheel/consumer files and all 2168 RECORD entries match.
+
+Three historical rows gain first installed links: 900 native and 952 installed historical links. The separate already-annotated new-target ui.selectParmTag row gains its first installed link, increasing new-target installed six to seven; native stays zero. Cumulative newly typed remains 166 and unresolved historical identities 499. Full public unique denominator remains unknown. All four completion milestones stay open.
+
+Four concrete source-supported annotation defects outranked another usage-only slice. This does not establish global discovery exhaustion or whole-generation completion. Known graphical public hou.qt and Tractor prerequisites remain held; no unchanged probe. RopNode dependency-result prose transpose was rejected from its actual wrapper; clone imageSize remains held for public alias correspondence.
+
+Completed: four existing return corrections; actual installed profiles 2/2, four exact assertions and four broad controls plus eight annotation exclusions per profile, prior expectations 136/136. Native graphical getter observations 0/held.
+
+Resume: Continue the next reviewed source/typing or justified finite usage gap against ready public-discovery and generation prerequisites. Full public denominator and fresh whole generation remain open. Native viewport and texture getters, color editor, public hou.qt and Tractor prerequisites remain held; no unchanged graphical probe. Continue autonomously on the single draft stack; no merge or new third-party dependency.

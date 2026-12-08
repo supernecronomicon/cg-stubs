@@ -66946,7 +66946,7 @@ class NetworkEditor(PathBasedPaneTab):
 
 
         """
-    def badges(self) -> Tuple[Tuple[str, ...], ...]:
+    def badges(self) -> tuple[tuple[str, str, str, str], ...]:
         """
 
         badges(self) -> tuple of tuple of str
@@ -66962,7 +66962,7 @@ class NetworkEditor(PathBasedPaneTab):
 
 
         """
-    def textBadges(self) -> Tuple[Tuple[str, ...], ...]:
+    def textBadges(self) -> tuple[tuple[str, str, str, str], ...]:
         """
 
         textBadges(self) -> tuple of tuple of str
@@ -85287,7 +85287,7 @@ class TextDrawable(AdvancedDrawable):
 
 
         """
-    def size(self, text: str) -> Tuple[float, ...]:
+    def size(self, text: str) -> tuple[float, float]:
         """
 
         size(self, text) -> tuple of double
@@ -87157,7 +87157,7 @@ class ui:
 
         """
     @staticmethod
-    def selectParmTag(width: int = 0, height: int = 0) -> Tuple[str, ...]:
+    def selectParmTag(width: int = 0, height: int = 0) -> tuple[str, str]:
         """
 
         selectParmTag(width=0, height=0) -> tuple of str
