@@ -4122,3 +4122,24 @@ ADR0001 principle 4 scope is these direct public hou parameter-menu contracts. R
 Completed: native owners 40/40 and returns 56/56; installed assertions 40/40 and static exclusions 40/40; local template cases 3/3; source/wheel/consumer byte matches 2165/2165. Historical native/installed links 1113/1165, separate new-target installed/native 7/0. Zero newly typed owners or signature improvements.
 
 Resume: Select the next demonstrated public hou/pdg precision, discovery or finite usage gap using existing evidence. Reuse unchanged generation/native/installed proof. Keep full unique denominator unknown and four milestones open; no unrelated bundled module work or unchanged graphical/Tractor probe. Continue the sole-writer linear draft stack without merge or new third-party packages.
+
+
+### Check digital asset option flags without editing assets
+
+Twenty-four already typed direct public hou.HDAOptions defining methods are exercised through 96 returns on two fresh local data objects. Twelve exact bool getter/None setter pairs cover external links, compression flag, outside parameter links, locked contents, initial defaults, VEX parameter generation, dropped label/name prefixes, cached code, initial parameter/content saving, spare parameters and unlocking new instances. Constructors and custody controls earn no links.
+
+For each target flag, true and false have exact bool readbacks and setters return None. Each setter is followed by independently captured target and corresponding control getters before comparison guards. Twelve initial control getters, 48 target setter/getter calls, 24 intermediate control getters and twelve final control getters total 96 selected calls. All control values match the captured initial defaults; defaults are retained rather than guessed. Intermediate reads discriminate shared state even when a flag ends back at its default.
+
+The controls establish corresponding inter-object separation and final control preservation. They do not establish every cross-flag independence rule within the target. No digital asset is created or edited; HDADefinition.setOptions is never called. Actual link checking, compression, locking, saving or parameter generation is not exercised. Compression-type methods, equality/hash/representation, asset files, nodes and UI remain outside scope.
+
+Pinned SDK providers, defining wrapper code, defaults, globals, extension targets and bound receivers match before calls. Complete bounded results are retained before comparison guards. Unexpected errors, incomplete observations and deadlines fail without fallback. Scene, PDG contexts, time/FPS, alarm, source, process and licensed endpoint are preserved. Two local objects are discarded at child exit without allocation reclamation proof.
+
+One native attempt passes all 96 returns and 24 owners. One actual installed check passes 24 return assertions and 24 signature-constrained wrong-argument exclusions, with actual hou provider and all 2,165 source/wheel/consumer files matching. Static exclusions do not prove native refusal. Prior full provider/export/two-profile regression proof retains original scope without rerun. No wheel build or installation.
+
+Twenty-four additional historical native and installed usage links; zero newly typed owners, existing-signature improvements or public discoveries. Cumulative newly typed owners remain 166. Full public unique-owner denominator is unknown. The 9,246 mapped and 593 selected coarse declarations, 498 live mapping identities and 499 frozen dispositions remain separate measures. The prior callable-field topNode index omission is already resolved and is not a current missing implementation.
+
+ADR0001 principle 4 scope is these direct public hou option-data contracts. Existing precision, discovery and generation assessments are reused without exhaustion claims. Normal public hou.qt discovery and Tractor remain held at unchanged prerequisites. Preserve Alembic evidence without rerun; any future support-module task must name a concrete hou/pdg dependency or shared generator uncertainty required by hou/pdg. All four full-goal milestones remain open.
+
+Completed: native owners 24/24 and returns 96/96; installed assertions 24/24 and static exclusions 24/24; flag cases 12/12 and complete control snapshots 2/2; source/wheel/consumer byte matches 2165/2165. Historical native/installed links 1137/1189, separate new-target installed/native 7/0. Zero newly typed owners or existing-signature improvements.
+
+Resume: Select the next demonstrated public hou/pdg precision, discovery or finite usage gap using existing evidence. Reuse unchanged generation/native/installed proof. Keep full unique denominator unknown and four milestones open; no unrelated bundled module work or unchanged graphical/Tractor probe. Continue the sole-writer linear draft stack without merge or new third-party packages.
