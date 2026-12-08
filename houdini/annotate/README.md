@@ -3367,3 +3367,15 @@ The original installed package rejected four non-None checks; six default contro
 Historical links are 867 native / 889 installed; cumulative newly typed remains 166. The 499 unresolved historical identities are not an annotation-gap count. New-target installed 5/native 0 remains separate; full public unique denominator unknown. Canonical discovery, precision, independent finite usage and fresh whole hou+pdg generation remain open.
 
 Resume: At this safe boundary, use the sole medium reviewer to assess a named remaining annotation precision or ready discovery/generation prerequisite before another usage-only slice. The packaged PDG census is complete; actual public hou.qt discovery remains held on unchanged supported-root/graphics prerequisites. Preserve PR447 mixed-freshness and unpromoted-generation limits. Continue safe source work autonomously; no unchanged native/UI retry, merge or new third-party installation. Full public unique denominator and all four completion milestones remain open.
+
+### Expose six PDG types in Tractor scheduler type checks
+
+The Tractor scheduler stub now explicitly exposes CookError, attribFlag, scheduleResult, serviceState, tickResult and workItemExecutionType as aliases of their canonical PDG types. Six static export repairs; zero newly typed unique owners, signature improvements or discoveries.
+
+The installed baseline rejected all six aliases; six canonical controls passed. Both corrected installed profiles pass 12/12 alias/canonical assertions and 6/6 incompatible-result rejections, all 94/94 prior additional callers (96 additional/98 total),26 actual providers including prtractor and hrecipes.rtypes,2165 source/wheel/consumer files and 2168 RECORD entries. Source shadow is separate from actual installed proof.
+
+The guarded 59-source frontend and two selected packaging passes complete:59/59 fresh raw outputs match retained outputs,62/62 package files reproduce,4571/4571 declaration groups agree with shipped stubs, and all six aliases match generated context exactly once. The compiled frontend/cleanup artifact is reused. Fourteen unrelated typing-support import differences remain unpromoted; whole fresh hou+pdg generation stays open.
+
+Actual Tractor runtime alias admission remains 0/6 held; no SDK body or native process ran. Historical links stay 867 native/889 installed, cumulative newly typed 166 and unresolved historical 499 (not an annotation-gap count). New-target installed 5 / native 0 remains separate. Full public unique denominator is unknown; discovery, precision, independent finite usage and whole fresh generation remain open.
+
+Resume: At the next safe boundary assess a named remaining annotation precision or ready discovery/generation prerequisite with the sole medium reviewer. Keep full public owner discovery and unique denominator visible; no repeat of completed PDG census, unchanged UI/Tractor/native probe or whole-generation claim. Continue autonomous source work and meaningful managed own-wheel validation above this stack tip.

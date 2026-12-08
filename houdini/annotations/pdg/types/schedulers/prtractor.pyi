@@ -9,6 +9,12 @@ import _pdg
 import tractor.api.author as author
 from pdg.job.eventdispatch import _Event
 from pdg.job.mqrelay import MQRelay
+from pdg import CookError as CookError
+from pdg import attribFlag as attribFlag
+from pdg import scheduleResult as scheduleResult
+from pdg import serviceState as serviceState
+from pdg import tickResult as tickResult
+from pdg import workItemExecutionType as workItemExecutionType
 
 # A Tractor query row of a task that the last cook of the job expanded, stashed for retrying.
 class _TaskRow(TypedDict):
