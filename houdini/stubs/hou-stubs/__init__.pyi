@@ -47857,7 +47857,7 @@ class GeometryViewportSettings:
 
 
         """
-    def clipPlanes(self) -> Tuple[float, ...]:
+    def clipPlanes(self) -> tuple[float, float]:
         """
 
         clipPlanes(self) -> tuple of float
@@ -48249,7 +48249,7 @@ class GeometryViewportSettings:
 
 
         """
-    def headlightDirection(self) -> Tuple[float, ...]:
+    def headlightDirection(self) -> tuple[float, float, float]:
         """
 
         headlightDirection(self) -> tuple of double
@@ -48392,7 +48392,7 @@ class GeometryViewportSettings:
 
 
         """
-    def shadowSensitivity(self) -> Tuple[int, ...]:
+    def shadowSensitivity(self) -> tuple[int, int]:
         """
 
         shadowSensitivity(self) -> tuple of int
@@ -48992,7 +48992,7 @@ class GeometryViewportSettings:
 
 
         """
-    def getUniformFogColor(self) -> Tuple[float, ...]:
+    def getUniformFogColor(self) -> tuple[float, float, float]:
         """
 
         getUniformFogColor(self) -> tuple of float
@@ -49051,7 +49051,7 @@ class GeometryViewportSettings:
 
 
         """
-    def getUniformFogDepthRange(self) -> Tuple[float, ...]:
+    def getUniformFogDepthRange(self) -> tuple[float, float]:
         """
 
         getUniformFogDepthRange(self) -> tuple of float
@@ -49230,7 +49230,7 @@ class GeometryViewportSettings:
 
 
         """
-    def getVolumeFogColor(self) -> Tuple[float, ...]:
+    def getVolumeFogColor(self) -> tuple[float, float, float]:
         """
 
         getVolumeFogColor(self) -> tuple of float
@@ -49289,7 +49289,7 @@ class GeometryViewportSettings:
 
 
         """
-    def getVolumeFogDepthRange(self) -> Tuple[float, ...]:
+    def getVolumeFogDepthRange(self) -> tuple[float, float]:
         """
 
         getVolumeFogDepthRange(self) -> tuple of float
@@ -49420,7 +49420,7 @@ class GeometryViewportSettings:
 
 
         """
-    def getVolumeFogLightScattering(self) -> Tuple[float, ...]:
+    def getVolumeFogLightScattering(self) -> tuple[float, float]:
         """
 
         getVolumeFogLightScattering(self) -> tuple of float
@@ -49556,7 +49556,7 @@ class GeometryViewportSettings:
 
 
         """
-    def orthoGridOffset(self) -> Tuple[float, ...]:
+    def orthoGridOffset(self) -> tuple[float, float, float]:
         """
 
         orthoGridOffset(self) -> tuple of float
@@ -49575,7 +49575,7 @@ class GeometryViewportSettings:
 
 
         """
-    def orthoGridSpacing(self) -> Tuple[float, ...]:
+    def orthoGridSpacing(self) -> tuple[float, float]:
         """
 
         orthoGridSpacing(self) -> tuple of float
@@ -49595,7 +49595,7 @@ class GeometryViewportSettings:
 
 
         """
-    def orthoGridRuler(self) -> Tuple[int, ...]:
+    def orthoGridRuler(self) -> tuple[int, int]:
         """
 
         orthoGridRuler(self) -> tuple of int
@@ -49679,7 +49679,7 @@ class GeometryViewportSettings:
 
 
         """
-    def uvGridPixelSpacing(self) -> Tuple[int, ...]:
+    def uvGridPixelSpacing(self) -> tuple[int, int]:
         """
 
         uvGridPixelSpacing(self) -> tuple of float
@@ -49698,7 +49698,7 @@ class GeometryViewportSettings:
 
 
         """
-    def uvGridPixelOffset(self) -> Tuple[float, ...]:
+    def uvGridPixelOffset(self) -> tuple[float, float]:
         """
 
         uvGridPixelOffset(self) -> tuple of float
