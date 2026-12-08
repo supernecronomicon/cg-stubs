@@ -4198,3 +4198,24 @@ Prelaunch review rejected phase capture that could lose a failed transform and a
 Completed: retained compiled transform children 1/1; captured phases 13/13; constructor contracts 104/104; selected public owner parameter contracts 2/2; paths annotations 3/3; private helper members 4/4; classified differing AST groups 4/4. New public typing, existing-signature improvements, discoveries and usage links each have zero delta. Historical native/installed links remain 1,149/1,201; separate new-target installed/native remains 7/0; cumulative newly typed owners remain 166. The 9,246 mapped and 593 selected coarse declarations, 498 live mappings and 499 frozen dispositions are separate measures. Full unique-owner denominator remains unknown; discovery, precision, native/installed usage and required public generation milestones remain open. Normal graphical and Tractor prerequisites remain held unchanged.
 
 Resume: Select the next finite direct public hou/pdg discovery, precision or usage gap against the four open milestones. The current changed-overlay compiled boundary is evidenced; fresh whole-public generation and full unique-owner inventory remain unproved. Reuse unchanged evidence and held graphical/Tractor prerequisites; no bundled-support sweep or Alembic rerun. Continue autonomous sole-writer linear draft stack without merge.
+
+
+### Check PDG work item labels, frames and command strings
+
+Five already typed public pdg.WorkItem metadata owners are defined by _pdg.WorkItem. This adds five native and installed owner links; zero newly typed, signature-improvement or discovery credit.
+
+One licensed child records twelve successful calls: two label replacements, omitted/explicit frame-step cases, an inert common command and three platform command strings, with six platformCommand readbacks. Exact return values are captured before assertions; bool setter checks establish type, not a universal success guarantee.
+
+Nine property snapshots cover label, frame, frameStep and command; independent control checks cover these four properties only. Owned items, lock/context setup, enum properties and custody calls earn no owner credit. No graph cook, scheduler run or command execution was requested; shell=False, zero audited nested-process attempts and normal cleanup. This is metadata storage proof, not shell/farm/platform worker behavior.
+
+One actual installed focused consumer run records seven return assertions and six wrong-type exclusions, with actual pdg/_pdg/hrecipes.rtypes providers and 2,165 source/wheel/consumer matches. Static exclusions are not native refusals. Two unchanged full installed profiles retain 140 prior caller cases and 26 providers under their original scope; they are reused, not rerun. No wheel build, reinstall, dependency or source-shadow validation.
+
+The current combined own wheel remains aac26d82a0e8a8e35bb7cf2732c2246e17c216bb5ec484d6d2f6cc4691cafb55 in the isolated uv-managed consumer. Source annotations and shipped stubs are unchanged.
+
+Historical native/installed links become 1,154/1,206; separate new-target installed/native 7/0; cumulative newly typed 166. The 9,246 mapped and 593 selected coarse declarations, 498 live mappings and 499 frozen dispositions remain separate measures. Full public unique-owner denominator unknown; discovery, precision, usage and generation milestones open.
+
+ADR0001 principle 4 binds this task directly to public PDG contracts. Affected compiled generation boundary from PR575 is reused unchanged. Normal graphical owner discovery and Tractor prerequisites remain held; existing alias/star resolver capability does not justify another generic census closure ticket. Parent accounting and resolved source scouts are reused, without an exhaustion claim. Alembic evidence preserved without rerun.
+
+Completed: native owners 5/5, returns 12/12 and owned committed items 2/2; actual installed focused run 1/1, return assertions 7/7, static exclusions 6/6 and file matches 2165/2165. Newly typed/signature/discovery delta 0; native/installed links +5/+5.
+
+Resume: Select the next demonstrated direct public hou/pdg discovery, precision or finite usage gap against all four open milestones. Keep full public unique-owner denominator unknown, reuse unchanged generation/native/installed proof, and retain held graphical/Tractor prerequisites. No bundled support sweep, Alembic rerun, merge or third-party package. Continue autonomous sole-writer linear draft delivery.
