@@ -1,0 +1,2758 @@
+{
+  "schema": 1,
+  "version": "22.0.508",
+  "task": "Check geometry component selections and set operations",
+  "passed": true,
+  "source_revision": "24acf730bc10942ff96a73826d87708410012ef8",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/562",
+  "functions": [
+    "hou.Selection.freeze",
+    "hou.Selection.invert",
+    "hou.Selection.convert",
+    "hou.Selection.combine",
+    "hou.Selection.clear",
+    "hou.Selection.selectionType",
+    "hou.Selection.numSelected",
+    "hou.Selection.prims",
+    "hou.Selection.points",
+    "hou.Selection.vertices",
+    "hou.Selection.edges",
+    "hou.Selection.selectionString"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "5b7b104aafe8ffbed1a3adb179b2e8f3b0323afa628ff4acbb48981ecfb87b27",
+    "plan_sha256": "ab0bf730ef59a7083c419d886cd4e4ebee483a4ab85987800363f0a06de4e7d0",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "Geometry.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry_swiginit": {
+        "builtin_target": true
+      },
+      "Selection.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Selection_swiginit": {
+        "builtin_target": true
+      },
+      "Selection.freeze": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Selection.invert": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Selection.convert": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Selection.combine": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Selection.clear": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Selection.selectionType": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Selection.numSelected": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Selection.prims": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Selection.points": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Selection.vertices": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Selection.edges": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Selection.selectionString": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "methods": [
+      {
+        "historical_identity": "hou.Selection.freeze",
+        "gate_passed": true,
+        "calls": [
+          7
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Selection.invert",
+        "gate_passed": true,
+        "calls": [
+          13
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Selection.convert",
+        "gate_passed": true,
+        "calls": [
+          15
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Selection.combine",
+        "gate_passed": true,
+        "calls": [
+          20
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Selection.clear",
+        "gate_passed": true,
+        "calls": [
+          10
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Selection.selectionType",
+        "gate_passed": true,
+        "calls": [
+          4,
+          16
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Selection.numSelected",
+        "gate_passed": true,
+        "calls": [
+          5
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Selection.prims",
+        "gate_passed": true,
+        "calls": [
+          1
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Selection.points",
+        "gate_passed": true,
+        "calls": [
+          0,
+          8,
+          9,
+          11,
+          12,
+          14,
+          17,
+          18,
+          19,
+          21,
+          22
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Selection.vertices",
+        "gate_passed": true,
+        "calls": [
+          2
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Selection.edges",
+        "gate_passed": true,
+        "calls": [
+          3
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Selection.selectionString",
+        "gate_passed": true,
+        "calls": [
+          6
+        ],
+        "stage": "passed"
+      }
+    ],
+    "cleanup": {
+      "geometries": [
+        {
+          "index": 0,
+          "stage": "passed",
+          "observed_counts": {
+            "points": {
+              "type": "int",
+              "value": 0
+            },
+            "primitives": {
+              "type": "int",
+              "value": 0
+            },
+            "vertices": {
+              "type": "int",
+              "value": 0
+            }
+          }
+        }
+      ],
+      "owned_local_selections": 9,
+      "disposal_boundary": "Owned local selections discarded in isolated child; no allocation reclamation claim.",
+      "time_observed": {
+        "type": "float",
+        "value": 0.0
+      },
+      "time_preserved": true,
+      "fps_observed": {
+        "type": "float",
+        "value": 24.0
+      },
+      "fps_preserved": true,
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "owned_object_cleanup_errors": [],
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "target_calls_expected": 23,
+    "target_owners_expected": 12,
+    "runtime_version": "22.0.508",
+    "setup": {
+      "stage": "literal_edge",
+      "initial_time": {
+        "type": "float",
+        "path": "$",
+        "capture_complete": true,
+        "value": 0.0
+      },
+      "initial_fps": {
+        "type": "float",
+        "path": "$",
+        "capture_complete": true,
+        "value": 24.0
+      },
+      "geometry_constructor": {
+        "type": "Geometry",
+        "path": "$",
+        "capture_complete": true
+      },
+      "mutable": {
+        "type": "bool",
+        "path": "$",
+        "capture_complete": true,
+        "value": false
+      },
+      "create_points": {
+        "type": "tuple",
+        "path": "$",
+        "capture_complete": true,
+        "length": 4,
+        "items": [
+          {
+            "type": "Point",
+            "path": "$[0]",
+            "capture_complete": true
+          },
+          {
+            "type": "Point",
+            "path": "$[1]",
+            "capture_complete": true
+          },
+          {
+            "type": "Point",
+            "path": "$[2]",
+            "capture_complete": true
+          },
+          {
+            "type": "Point",
+            "path": "$[3]",
+            "capture_complete": true
+          }
+        ]
+      },
+      "polygons": [
+        {
+          "indices": [
+            0,
+            1,
+            2
+          ],
+          "vertices": [
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex",
+                "path": "$",
+                "capture_complete": true
+              }
+            },
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex",
+                "path": "$",
+                "capture_complete": true
+              }
+            },
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex",
+                "path": "$",
+                "capture_complete": true
+              }
+            }
+          ],
+          "stage": "create_polygon",
+          "create_polygon": {
+            "type": "Polygon",
+            "path": "$",
+            "capture_complete": true
+          }
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3
+          ],
+          "vertices": [
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex",
+                "path": "$",
+                "capture_complete": true
+              }
+            },
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex",
+                "path": "$",
+                "capture_complete": true
+              }
+            },
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex",
+                "path": "$",
+                "capture_complete": true
+              }
+            }
+          ],
+          "stage": "create_polygon",
+          "create_polygon": {
+            "type": "Polygon",
+            "path": "$",
+            "capture_complete": true
+          }
+        }
+      ],
+      "primitive_collection": {
+        "type": "tuple",
+        "path": "$",
+        "capture_complete": true,
+        "length": 2,
+        "items": [
+          {
+            "type": "Polygon",
+            "path": "$[0]",
+            "capture_complete": true
+          },
+          {
+            "type": "Polygon",
+            "path": "$[1]",
+            "capture_complete": true
+          }
+        ]
+      },
+      "first_triangle_vertices": {
+        "type": "tuple",
+        "path": "$",
+        "capture_complete": true,
+        "length": 3,
+        "items": [
+          {
+            "type": "Vertex",
+            "path": "$[0]",
+            "capture_complete": true
+          },
+          {
+            "type": "Vertex",
+            "path": "$[1]",
+            "capture_complete": true
+          },
+          {
+            "type": "Vertex",
+            "path": "$[2]",
+            "capture_complete": true
+          }
+        ]
+      },
+      "literal_edge": {
+        "type": "Edge",
+        "path": "$",
+        "capture_complete": true
+      },
+      "selections": [
+        {
+          "label": "point0",
+          "stage": "constructor",
+          "constructor": {
+            "type": "Selection",
+            "path": "$",
+            "capture_complete": true
+          }
+        },
+        {
+          "label": "primitive0",
+          "stage": "constructor",
+          "constructor": {
+            "type": "Selection",
+            "path": "$",
+            "capture_complete": true
+          }
+        },
+        {
+          "label": "vertex0",
+          "stage": "constructor",
+          "constructor": {
+            "type": "Selection",
+            "path": "$",
+            "capture_complete": true
+          }
+        },
+        {
+          "label": "edge01",
+          "stage": "constructor",
+          "constructor": {
+            "type": "Selection",
+            "path": "$",
+            "capture_complete": true
+          }
+        },
+        {
+          "label": "invert_point0",
+          "stage": "constructor",
+          "constructor": {
+            "type": "Selection",
+            "path": "$",
+            "capture_complete": true
+          }
+        },
+        {
+          "label": "convert_primitive0",
+          "stage": "constructor",
+          "constructor": {
+            "type": "Selection",
+            "path": "$",
+            "capture_complete": true
+          }
+        },
+        {
+          "label": "combine_point0",
+          "stage": "constructor",
+          "constructor": {
+            "type": "Selection",
+            "path": "$",
+            "capture_complete": true
+          }
+        },
+        {
+          "label": "combine_point1",
+          "stage": "constructor",
+          "constructor": {
+            "type": "Selection",
+            "path": "$",
+            "capture_complete": true
+          }
+        }
+      ]
+    },
+    "target_invocations": [
+      {
+        "historical_identity": "hou.Selection.points",
+        "label": "literal_point0",
+        "invocation_index": 0,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 1,
+          "items": [
+            {
+              "type": "Point",
+              "path": "$[0]",
+              "capture_complete": true
+            }
+          ]
+        },
+        "outcome": "return",
+        "component_classes": [
+          "Point"
+        ],
+        "component_identities": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 1,
+          "items": [
+            {
+              "type": "int",
+              "path": "$[0]",
+              "capture_complete": true,
+              "value": 0
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Selection.prims",
+        "label": "literal_primitive0",
+        "invocation_index": 1,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 1,
+          "items": [
+            {
+              "type": "Polygon",
+              "path": "$[0]",
+              "capture_complete": true
+            }
+          ]
+        },
+        "outcome": "return",
+        "component_classes": [
+          "Polygon"
+        ],
+        "component_identities": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 1,
+          "items": [
+            {
+              "type": "int",
+              "path": "$[0]",
+              "capture_complete": true,
+              "value": 0
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Selection.vertices",
+        "label": "literal_vertex0",
+        "invocation_index": 2,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 1,
+          "items": [
+            {
+              "type": "Vertex",
+              "path": "$[0]",
+              "capture_complete": true
+            }
+          ]
+        },
+        "outcome": "return",
+        "component_classes": [
+          "Vertex"
+        ],
+        "component_identities": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 1,
+          "items": [
+            {
+              "type": "tuple",
+              "path": "$[0]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "int",
+                  "path": "$[0][0]",
+                  "capture_complete": true,
+                  "value": 0
+                },
+                {
+                  "type": "int",
+                  "path": "$[0][1]",
+                  "capture_complete": true,
+                  "value": 0
+                },
+                {
+                  "type": "int",
+                  "path": "$[0][2]",
+                  "capture_complete": true,
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Selection.edges",
+        "label": "literal_edge01",
+        "invocation_index": 3,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 1,
+          "items": [
+            {
+              "type": "Edge",
+              "path": "$[0]",
+              "capture_complete": true
+            }
+          ]
+        },
+        "outcome": "return",
+        "component_classes": [
+          "Edge"
+        ],
+        "component_identities": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 1,
+          "items": [
+            {
+              "type": "tuple",
+              "path": "$[0]",
+              "capture_complete": true,
+              "length": 2,
+              "items": [
+                {
+                  "type": "int",
+                  "path": "$[0][0]",
+                  "capture_complete": true,
+                  "value": 0
+                },
+                {
+                  "type": "int",
+                  "path": "$[0][1]",
+                  "capture_complete": true,
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Selection.selectionType",
+        "label": "initial_point_type",
+        "invocation_index": 4,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "EnumValue",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return",
+        "matches_points_type": true
+      },
+      {
+        "historical_identity": "hou.Selection.numSelected",
+        "label": "initial_point_count",
+        "invocation_index": 5,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "int",
+          "path": "$",
+          "capture_complete": true,
+          "value": 1
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Selection.selectionString",
+        "label": "numeric_point0_string",
+        "invocation_index": 6,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "str",
+          "path": "$",
+          "capture_complete": true,
+          "value": "0",
+          "length": 1
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Selection.freeze",
+        "label": "owned_modifiable_copy",
+        "invocation_index": 7,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "Selection",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Selection.points",
+        "label": "original_before_copy_clear",
+        "invocation_index": 8,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 1,
+          "items": [
+            {
+              "type": "Point",
+              "path": "$[0]",
+              "capture_complete": true
+            }
+          ]
+        },
+        "outcome": "return",
+        "component_classes": [
+          "Point"
+        ],
+        "component_identities": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 1,
+          "items": [
+            {
+              "type": "int",
+              "path": "$[0]",
+              "capture_complete": true,
+              "value": 0
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Selection.points",
+        "label": "copy_before_clear",
+        "invocation_index": 9,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 1,
+          "items": [
+            {
+              "type": "Point",
+              "path": "$[0]",
+              "capture_complete": true
+            }
+          ]
+        },
+        "outcome": "return",
+        "component_classes": [
+          "Point"
+        ],
+        "component_identities": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 1,
+          "items": [
+            {
+              "type": "int",
+              "path": "$[0]",
+              "capture_complete": true,
+              "value": 0
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Selection.clear",
+        "label": "clear_copy_only",
+        "invocation_index": 10,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Selection.points",
+        "label": "original_preserved_after_copy_clear",
+        "invocation_index": 11,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 1,
+          "items": [
+            {
+              "type": "Point",
+              "path": "$[0]",
+              "capture_complete": true
+            }
+          ]
+        },
+        "outcome": "return",
+        "component_classes": [
+          "Point"
+        ],
+        "component_identities": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 1,
+          "items": [
+            {
+              "type": "int",
+              "path": "$[0]",
+              "capture_complete": true,
+              "value": 0
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Selection.points",
+        "label": "copy_empty_after_clear",
+        "invocation_index": 12,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 0,
+          "items": []
+        },
+        "outcome": "return",
+        "component_classes": [],
+        "component_identities": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 0,
+          "items": []
+        }
+      },
+      {
+        "historical_identity": "hou.Selection.invert",
+        "label": "point_complement",
+        "invocation_index": 13,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Selection.points",
+        "label": "complement_points123",
+        "invocation_index": 14,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 3,
+          "items": [
+            {
+              "type": "Point",
+              "path": "$[0]",
+              "capture_complete": true
+            },
+            {
+              "type": "Point",
+              "path": "$[1]",
+              "capture_complete": true
+            },
+            {
+              "type": "Point",
+              "path": "$[2]",
+              "capture_complete": true
+            }
+          ]
+        },
+        "outcome": "return",
+        "component_classes": [
+          "Point",
+          "Point",
+          "Point"
+        ],
+        "component_identities": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 3,
+          "items": [
+            {
+              "type": "int",
+              "path": "$[0]",
+              "capture_complete": true,
+              "value": 1
+            },
+            {
+              "type": "int",
+              "path": "$[1]",
+              "capture_complete": true,
+              "value": 2
+            },
+            {
+              "type": "int",
+              "path": "$[2]",
+              "capture_complete": true,
+              "value": 3
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Selection.convert",
+        "label": "primitive0_to_points",
+        "invocation_index": 15,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Selection.selectionType",
+        "label": "converted_point_type",
+        "invocation_index": 16,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "EnumValue",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return",
+        "matches_points_type": true
+      },
+      {
+        "historical_identity": "hou.Selection.points",
+        "label": "converted_points012",
+        "invocation_index": 17,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 3,
+          "items": [
+            {
+              "type": "Point",
+              "path": "$[0]",
+              "capture_complete": true
+            },
+            {
+              "type": "Point",
+              "path": "$[1]",
+              "capture_complete": true
+            },
+            {
+              "type": "Point",
+              "path": "$[2]",
+              "capture_complete": true
+            }
+          ]
+        },
+        "outcome": "return",
+        "component_classes": [
+          "Point",
+          "Point",
+          "Point"
+        ],
+        "component_identities": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 3,
+          "items": [
+            {
+              "type": "int",
+              "path": "$[0]",
+              "capture_complete": true,
+              "value": 0
+            },
+            {
+              "type": "int",
+              "path": "$[1]",
+              "capture_complete": true,
+              "value": 1
+            },
+            {
+              "type": "int",
+              "path": "$[2]",
+              "capture_complete": true,
+              "value": 2
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Selection.points",
+        "label": "combine_left_before",
+        "invocation_index": 18,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 1,
+          "items": [
+            {
+              "type": "Point",
+              "path": "$[0]",
+              "capture_complete": true
+            }
+          ]
+        },
+        "outcome": "return",
+        "component_classes": [
+          "Point"
+        ],
+        "component_identities": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 1,
+          "items": [
+            {
+              "type": "int",
+              "path": "$[0]",
+              "capture_complete": true,
+              "value": 0
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Selection.points",
+        "label": "combine_right_before",
+        "invocation_index": 19,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 1,
+          "items": [
+            {
+              "type": "Point",
+              "path": "$[0]",
+              "capture_complete": true
+            }
+          ]
+        },
+        "outcome": "return",
+        "component_classes": [
+          "Point"
+        ],
+        "component_identities": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 1,
+          "items": [
+            {
+              "type": "int",
+              "path": "$[0]",
+              "capture_complete": true,
+              "value": 1
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Selection.combine",
+        "label": "point_union",
+        "invocation_index": 20,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Selection.points",
+        "label": "union_points01",
+        "invocation_index": 21,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 2,
+          "items": [
+            {
+              "type": "Point",
+              "path": "$[0]",
+              "capture_complete": true
+            },
+            {
+              "type": "Point",
+              "path": "$[1]",
+              "capture_complete": true
+            }
+          ]
+        },
+        "outcome": "return",
+        "component_classes": [
+          "Point",
+          "Point"
+        ],
+        "component_identities": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 2,
+          "items": [
+            {
+              "type": "int",
+              "path": "$[0]",
+              "capture_complete": true,
+              "value": 0
+            },
+            {
+              "type": "int",
+              "path": "$[1]",
+              "capture_complete": true,
+              "value": 1
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Selection.points",
+        "label": "combine_right_after",
+        "invocation_index": 22,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 1,
+          "items": [
+            {
+              "type": "Point",
+              "path": "$[0]",
+              "capture_complete": true
+            }
+          ]
+        },
+        "outcome": "return",
+        "component_classes": [
+          "Point"
+        ],
+        "component_identities": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 1,
+          "items": [
+            {
+              "type": "int",
+              "path": "$[0]",
+              "capture_complete": true,
+              "value": 1
+            }
+          ]
+        }
+      }
+    ],
+    "independent_states": [
+      {
+        "label": "before_selection_operations",
+        "stage": "primitive_vertex_point_numbers",
+        "point_count": {
+          "type": "int",
+          "path": "$",
+          "capture_complete": true,
+          "value": 4
+        },
+        "primitive_count": {
+          "type": "int",
+          "path": "$",
+          "capture_complete": true,
+          "value": 2
+        },
+        "vertex_count": {
+          "type": "int",
+          "path": "$",
+          "capture_complete": true,
+          "value": 6
+        },
+        "point_positions": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 4,
+          "items": [
+            {
+              "type": "tuple",
+              "path": "$[0]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "path": "$[0][0]",
+                  "capture_complete": true,
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[0][1]",
+                  "capture_complete": true,
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[0][2]",
+                  "capture_complete": true,
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "path": "$[1]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "path": "$[1][0]",
+                  "capture_complete": true,
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[1][1]",
+                  "capture_complete": true,
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[1][2]",
+                  "capture_complete": true,
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "path": "$[2]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "path": "$[2][0]",
+                  "capture_complete": true,
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[2][1]",
+                  "capture_complete": true,
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[2][2]",
+                  "capture_complete": true,
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "path": "$[3]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "path": "$[3][0]",
+                  "capture_complete": true,
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[3][1]",
+                  "capture_complete": true,
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[3][2]",
+                  "capture_complete": true,
+                  "value": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        "primitive_vertex_point_numbers": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 2,
+          "items": [
+            {
+              "type": "tuple",
+              "path": "$[0]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "int",
+                  "path": "$[0][0]",
+                  "capture_complete": true,
+                  "value": 0
+                },
+                {
+                  "type": "int",
+                  "path": "$[0][1]",
+                  "capture_complete": true,
+                  "value": 1
+                },
+                {
+                  "type": "int",
+                  "path": "$[0][2]",
+                  "capture_complete": true,
+                  "value": 2
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "path": "$[1]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "int",
+                  "path": "$[1][0]",
+                  "capture_complete": true,
+                  "value": 0
+                },
+                {
+                  "type": "int",
+                  "path": "$[1][1]",
+                  "capture_complete": true,
+                  "value": 2
+                },
+                {
+                  "type": "int",
+                  "path": "$[1][2]",
+                  "capture_complete": true,
+                  "value": 3
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "label": "after_copy_clear",
+        "stage": "primitive_vertex_point_numbers",
+        "point_count": {
+          "type": "int",
+          "path": "$",
+          "capture_complete": true,
+          "value": 4
+        },
+        "primitive_count": {
+          "type": "int",
+          "path": "$",
+          "capture_complete": true,
+          "value": 2
+        },
+        "vertex_count": {
+          "type": "int",
+          "path": "$",
+          "capture_complete": true,
+          "value": 6
+        },
+        "point_positions": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 4,
+          "items": [
+            {
+              "type": "tuple",
+              "path": "$[0]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "path": "$[0][0]",
+                  "capture_complete": true,
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[0][1]",
+                  "capture_complete": true,
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[0][2]",
+                  "capture_complete": true,
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "path": "$[1]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "path": "$[1][0]",
+                  "capture_complete": true,
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[1][1]",
+                  "capture_complete": true,
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[1][2]",
+                  "capture_complete": true,
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "path": "$[2]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "path": "$[2][0]",
+                  "capture_complete": true,
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[2][1]",
+                  "capture_complete": true,
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[2][2]",
+                  "capture_complete": true,
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "path": "$[3]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "path": "$[3][0]",
+                  "capture_complete": true,
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[3][1]",
+                  "capture_complete": true,
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[3][2]",
+                  "capture_complete": true,
+                  "value": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        "primitive_vertex_point_numbers": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 2,
+          "items": [
+            {
+              "type": "tuple",
+              "path": "$[0]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "int",
+                  "path": "$[0][0]",
+                  "capture_complete": true,
+                  "value": 0
+                },
+                {
+                  "type": "int",
+                  "path": "$[0][1]",
+                  "capture_complete": true,
+                  "value": 1
+                },
+                {
+                  "type": "int",
+                  "path": "$[0][2]",
+                  "capture_complete": true,
+                  "value": 2
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "path": "$[1]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "int",
+                  "path": "$[1][0]",
+                  "capture_complete": true,
+                  "value": 0
+                },
+                {
+                  "type": "int",
+                  "path": "$[1][1]",
+                  "capture_complete": true,
+                  "value": 2
+                },
+                {
+                  "type": "int",
+                  "path": "$[1][2]",
+                  "capture_complete": true,
+                  "value": 3
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "label": "after_invert",
+        "stage": "primitive_vertex_point_numbers",
+        "point_count": {
+          "type": "int",
+          "path": "$",
+          "capture_complete": true,
+          "value": 4
+        },
+        "primitive_count": {
+          "type": "int",
+          "path": "$",
+          "capture_complete": true,
+          "value": 2
+        },
+        "vertex_count": {
+          "type": "int",
+          "path": "$",
+          "capture_complete": true,
+          "value": 6
+        },
+        "point_positions": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 4,
+          "items": [
+            {
+              "type": "tuple",
+              "path": "$[0]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "path": "$[0][0]",
+                  "capture_complete": true,
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[0][1]",
+                  "capture_complete": true,
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[0][2]",
+                  "capture_complete": true,
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "path": "$[1]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "path": "$[1][0]",
+                  "capture_complete": true,
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[1][1]",
+                  "capture_complete": true,
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[1][2]",
+                  "capture_complete": true,
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "path": "$[2]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "path": "$[2][0]",
+                  "capture_complete": true,
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[2][1]",
+                  "capture_complete": true,
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[2][2]",
+                  "capture_complete": true,
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "path": "$[3]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "path": "$[3][0]",
+                  "capture_complete": true,
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[3][1]",
+                  "capture_complete": true,
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[3][2]",
+                  "capture_complete": true,
+                  "value": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        "primitive_vertex_point_numbers": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 2,
+          "items": [
+            {
+              "type": "tuple",
+              "path": "$[0]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "int",
+                  "path": "$[0][0]",
+                  "capture_complete": true,
+                  "value": 0
+                },
+                {
+                  "type": "int",
+                  "path": "$[0][1]",
+                  "capture_complete": true,
+                  "value": 1
+                },
+                {
+                  "type": "int",
+                  "path": "$[0][2]",
+                  "capture_complete": true,
+                  "value": 2
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "path": "$[1]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "int",
+                  "path": "$[1][0]",
+                  "capture_complete": true,
+                  "value": 0
+                },
+                {
+                  "type": "int",
+                  "path": "$[1][1]",
+                  "capture_complete": true,
+                  "value": 2
+                },
+                {
+                  "type": "int",
+                  "path": "$[1][2]",
+                  "capture_complete": true,
+                  "value": 3
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "label": "after_convert",
+        "stage": "primitive_vertex_point_numbers",
+        "point_count": {
+          "type": "int",
+          "path": "$",
+          "capture_complete": true,
+          "value": 4
+        },
+        "primitive_count": {
+          "type": "int",
+          "path": "$",
+          "capture_complete": true,
+          "value": 2
+        },
+        "vertex_count": {
+          "type": "int",
+          "path": "$",
+          "capture_complete": true,
+          "value": 6
+        },
+        "point_positions": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 4,
+          "items": [
+            {
+              "type": "tuple",
+              "path": "$[0]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "path": "$[0][0]",
+                  "capture_complete": true,
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[0][1]",
+                  "capture_complete": true,
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[0][2]",
+                  "capture_complete": true,
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "path": "$[1]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "path": "$[1][0]",
+                  "capture_complete": true,
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[1][1]",
+                  "capture_complete": true,
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[1][2]",
+                  "capture_complete": true,
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "path": "$[2]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "path": "$[2][0]",
+                  "capture_complete": true,
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[2][1]",
+                  "capture_complete": true,
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[2][2]",
+                  "capture_complete": true,
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "path": "$[3]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "path": "$[3][0]",
+                  "capture_complete": true,
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[3][1]",
+                  "capture_complete": true,
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[3][2]",
+                  "capture_complete": true,
+                  "value": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        "primitive_vertex_point_numbers": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 2,
+          "items": [
+            {
+              "type": "tuple",
+              "path": "$[0]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "int",
+                  "path": "$[0][0]",
+                  "capture_complete": true,
+                  "value": 0
+                },
+                {
+                  "type": "int",
+                  "path": "$[0][1]",
+                  "capture_complete": true,
+                  "value": 1
+                },
+                {
+                  "type": "int",
+                  "path": "$[0][2]",
+                  "capture_complete": true,
+                  "value": 2
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "path": "$[1]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "int",
+                  "path": "$[1][0]",
+                  "capture_complete": true,
+                  "value": 0
+                },
+                {
+                  "type": "int",
+                  "path": "$[1][1]",
+                  "capture_complete": true,
+                  "value": 2
+                },
+                {
+                  "type": "int",
+                  "path": "$[1][2]",
+                  "capture_complete": true,
+                  "value": 3
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "label": "after_combine",
+        "stage": "primitive_vertex_point_numbers",
+        "point_count": {
+          "type": "int",
+          "path": "$",
+          "capture_complete": true,
+          "value": 4
+        },
+        "primitive_count": {
+          "type": "int",
+          "path": "$",
+          "capture_complete": true,
+          "value": 2
+        },
+        "vertex_count": {
+          "type": "int",
+          "path": "$",
+          "capture_complete": true,
+          "value": 6
+        },
+        "point_positions": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 4,
+          "items": [
+            {
+              "type": "tuple",
+              "path": "$[0]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "path": "$[0][0]",
+                  "capture_complete": true,
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[0][1]",
+                  "capture_complete": true,
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[0][2]",
+                  "capture_complete": true,
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "path": "$[1]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "path": "$[1][0]",
+                  "capture_complete": true,
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[1][1]",
+                  "capture_complete": true,
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[1][2]",
+                  "capture_complete": true,
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "path": "$[2]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "path": "$[2][0]",
+                  "capture_complete": true,
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[2][1]",
+                  "capture_complete": true,
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[2][2]",
+                  "capture_complete": true,
+                  "value": 0.0
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "path": "$[3]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "float",
+                  "path": "$[3][0]",
+                  "capture_complete": true,
+                  "value": 0.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[3][1]",
+                  "capture_complete": true,
+                  "value": 1.0
+                },
+                {
+                  "type": "float",
+                  "path": "$[3][2]",
+                  "capture_complete": true,
+                  "value": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        "primitive_vertex_point_numbers": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 2,
+          "items": [
+            {
+              "type": "tuple",
+              "path": "$[0]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "int",
+                  "path": "$[0][0]",
+                  "capture_complete": true,
+                  "value": 0
+                },
+                {
+                  "type": "int",
+                  "path": "$[0][1]",
+                  "capture_complete": true,
+                  "value": 1
+                },
+                {
+                  "type": "int",
+                  "path": "$[0][2]",
+                  "capture_complete": true,
+                  "value": 2
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "path": "$[1]",
+              "capture_complete": true,
+              "length": 3,
+              "items": [
+                {
+                  "type": "int",
+                  "path": "$[1][0]",
+                  "capture_complete": true,
+                  "value": 0
+                },
+                {
+                  "type": "int",
+                  "path": "$[1][1]",
+                  "capture_complete": true,
+                  "value": 2
+                },
+                {
+                  "type": "int",
+                  "path": "$[1][2]",
+                  "capture_complete": true,
+                  "value": 3
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "input_preservation": {
+      "repository/docs/adr/0001-houdini-integration.md": true,
+      "houdini/annotations/hou.pyi": true,
+      "houdini/stubs/hou-stubs/__init__.pyi": true,
+      "houdini/tests/integration/hou_retained_cleanup_native.py": true,
+      "HFS/houdini/python3.13libs/hou.py": true,
+      "HFS/houdini/python3.13libs/_hou.so": true,
+      "HFS/houdini/python3.13libs/_pdg.so": true,
+      "external-evidence/selection_components_native.py": true,
+      "external-evidence/selection_components_positive.py": true,
+      "external-evidence/selection_components_negative.py": true,
+      "external-evidence/selection-components-priority-review-20261208.json": true,
+      "HFS/toolkit/include/HOM/HOM_Selection.h": true
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "native_process": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 14.108330824994482,
+    "plan_sha256": "ab0bf730ef59a7083c419d886cd4e4ebee483a4ab85987800363f0a06de4e7d0",
+    "source_revision": "24acf730bc10942ff96a73826d87708410012ef8",
+    "root": "external-evidence/selection-components-30186ae2cbe34561bfcf4560e3da528d",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "eea58433e09fc490e8d3d2db5a992cc390b7045a4ea1027b3dfb28afb6fb21e2",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "5cb82c02053bb62a5a1925c8dcd0bf3223774456c2e25a6a2d8c1ef4b6e85071",
+    "source_input_custody_unchanged": true
+  },
+  "native_method_invocations": 23,
+  "native_attempts": 1,
+  "native_attempts_passed": 1,
+  "native_attempts_failed": 0,
+  "installed_static": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/selection-components-installed-20261208/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/selection_components_positive.py",
+      "external-evidence/selection_components_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "provider": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+    "provider_sha256": "98db6b491c4cdfe58743e13a92657d63c1394329c837c2a246b6f5a31796941e",
+    "provider_log_lines": [
+      "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+    ],
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "d2a49927b039560de160dd4d88ee0d1ad3c6b8b7908858f1d01bbca1171b5011",
+    "diagnostics": [
+      [
+        "selection_components_negative.py",
+        4,
+        5,
+        "call-arg"
+      ],
+      [
+        "selection_components_negative.py",
+        5,
+        14,
+        "arg-type"
+      ],
+      [
+        "selection_components_negative.py",
+        6,
+        15,
+        "arg-type"
+      ],
+      [
+        "selection_components_negative.py",
+        7,
+        15,
+        "arg-type"
+      ],
+      [
+        "selection_components_negative.py",
+        8,
+        5,
+        "call-arg"
+      ],
+      [
+        "selection_components_negative.py",
+        9,
+        5,
+        "call-arg"
+      ],
+      [
+        "selection_components_negative.py",
+        10,
+        5,
+        "call-arg"
+      ],
+      [
+        "selection_components_negative.py",
+        11,
+        13,
+        "arg-type"
+      ],
+      [
+        "selection_components_negative.py",
+        12,
+        14,
+        "arg-type"
+      ],
+      [
+        "selection_components_negative.py",
+        13,
+        16,
+        "arg-type"
+      ],
+      [
+        "selection_components_negative.py",
+        14,
+        13,
+        "arg-type"
+      ],
+      [
+        "selection_components_negative.py",
+        15,
+        23,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "selection_components_negative.py",
+        4,
+        5,
+        "call-arg"
+      ],
+      [
+        "selection_components_negative.py",
+        5,
+        14,
+        "arg-type"
+      ],
+      [
+        "selection_components_negative.py",
+        6,
+        15,
+        "arg-type"
+      ],
+      [
+        "selection_components_negative.py",
+        7,
+        15,
+        "arg-type"
+      ],
+      [
+        "selection_components_negative.py",
+        8,
+        5,
+        "call-arg"
+      ],
+      [
+        "selection_components_negative.py",
+        9,
+        5,
+        "call-arg"
+      ],
+      [
+        "selection_components_negative.py",
+        10,
+        5,
+        "call-arg"
+      ],
+      [
+        "selection_components_negative.py",
+        11,
+        13,
+        "arg-type"
+      ],
+      [
+        "selection_components_negative.py",
+        12,
+        14,
+        "arg-type"
+      ],
+      [
+        "selection_components_negative.py",
+        13,
+        16,
+        "arg-type"
+      ],
+      [
+        "selection_components_negative.py",
+        14,
+        13,
+        "arg-type"
+      ],
+      [
+        "selection_components_negative.py",
+        15,
+        23,
+        "arg-type"
+      ]
+    ],
+    "positive_assertions": 12,
+    "annotation_exclusions": 12,
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "preserved_installed_regressions": [
+      {
+        "file": "clone-image-size-final-installed-20261208/report.json",
+        "sha256": "e237e5eb0124c8d78b48144959fa67215a90bc26ab219a0078728f7c7fe79b57",
+        "passed": true
+      },
+      {
+        "file": "clone-image-size-default-installed-20261208/report.json",
+        "sha256": "6c97682e74e6f4b994c617a72d2fe6861f42bc18b2ecbee772bd5e2ab3923ea0",
+        "passed": true
+      }
+    ],
+    "limits": "Actual installed default consumer, twelve selection return assertions and twelve wrong-argument exclusions only. Prior two-profile full regressions/provider/export results retained under unchanged wheel/source bytes; not rerun. Static exclusions are not native refusals.",
+    "input_custody_unchanged": true
+  },
+  "independent_outcome_review": {
+    "actor": "reviewer",
+    "role": "reviewer",
+    "verdict": "Go",
+    "source_revision": "24acf730bc10942ff96a73826d87708410012ef8",
+    "recorder_sha256": "d5f328237d46d650ccf1aebef724237a3688e0f66b9cd2c452b76433941883b6",
+    "input_sha256": {
+      "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi": "98db6b491c4cdfe58743e13a92657d63c1394329c837c2a246b6f5a31796941e",
+      "external-evidence/candidate/houdini/.venv/pyvenv.cfg": "a96301341587980f8cb3e00e9e0177e35abdfed240006aafe06ba7fd5ab18801",
+      "external-evidence/clone-image-size-default-installed-20261208/report.json": "6c97682e74e6f4b994c617a72d2fe6861f42bc18b2ecbee772bd5e2ab3923ea0",
+      "external-evidence/clone-image-size-final-installed-20261208/report.json": "e237e5eb0124c8d78b48144959fa67215a90bc26ab219a0078728f7c7fe79b57",
+      "external-evidence/clone-image-size-installed-baseline-20261208/report.json": "ad4085662a813185ab75e06206f74690e00991ac0033b28fbbb6bdebe7aedd6e",
+      "external-evidence/clone-image-size-wheel-20261208/types_houdini-22.0.508.2-py3-none-any.whl": "d2a49927b039560de160dd4d88ee0d1ad3c6b8b7908858f1d01bbca1171b5011",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini": "38178680a889efaec1f8e28514e7aa1588e29aa2d39cbe40f11e633f136d4913",
+      "external-evidence/record_selection_components.py": "d5f328237d46d650ccf1aebef724237a3688e0f66b9cd2c452b76433941883b6",
+      "external-evidence/run_selection_components_installed.py": "70354c71786e5594180cd21e88514fcf7d0d0d80acefcb2887a4f5034c56e5fc",
+      "external-evidence/run_selection_components_native.py": "eea58433e09fc490e8d3d2db5a992cc390b7045a4ea1027b3dfb28afb6fb21e2",
+      "external-evidence/selection-components-30186ae2cbe34561bfcf4560e3da528d/native.json": "3b8e3e07be1d56bded08617b681b8f0b3ada295a60077b5923f8df40d258ae10",
+      "external-evidence/selection-components-30186ae2cbe34561bfcf4560e3da528d/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "external-evidence/selection-components-30186ae2cbe34561bfcf4560e3da528d/receipt.json": "5cb82c02053bb62a5a1925c8dcd0bf3223774456c2e25a6a2d8c1ef4b6e85071",
+      "external-evidence/selection-components-inputs-20261208.json": "ab0bf730ef59a7083c419d886cd4e4ebee483a4ab85987800363f0a06de4e7d0",
+      "external-evidence/selection-components-inputs-pre-review-repair-20261208.json": "46c5288c8c153b84f1222844b873f5cb5d702148db8e0f75ae087e96d0a9f666",
+      "external-evidence/selection-components-installed-20261208/process.json": "dabf61197d7f4fb5567ff6e156dcd19b19ac3d715c1d06594334b77c98d0b33f",
+      "external-evidence/selection-components-installed-20261208/report.json": "029cfb2367c5f8c4625a6cdc43fdf8e5165d3956f266d07f66ef50d56f4d9539",
+      "external-evidence/selection-components-installed-20261208/stderr": "9c1e93b9c4d7ec05a764c41cdd3d4c1b2535292abb9f74ce80829d72f0215936",
+      "external-evidence/selection-components-installed-20261208/stdout": "1cc817bff0c660b9a5759d5c7e99bc4e6de9e74f124ed6fd5b18727164b62842",
+      "external-evidence/selection-components-installed-final-review-20261208.json": "fb5779ec3448cc7ffb41fbc5bfef59fa9263b993b1238e4c69f5095c6b8b06ed",
+      "external-evidence/selection-components-installed-inputs-20261208.json": "00c41aa7748fc86cb4736569793be88999ffcafd9d239a90eaa2ff072a71305e",
+      "external-evidence/selection-components-methods-20261208.json": "7defa7621452d00dd5afa555a57896a0a79383cbf35825c6236e940710fd8165",
+      "external-evidence/selection-components-native-execution-review-20261208.json": "0c83a7cd709d6e36d4672b29a9f6fc6e0fc4cb53852783a0aba2457835a480a3",
+      "external-evidence/selection-components-native-execution-review-r2-20261208.json": "7854d5d051244089e1d7dd70225b0e212369fa211098e4f5edc92731e476c78f",
+      "external-evidence/selection-components-native-run-result-20261208.json": "2536e229dbc0f61580a4e2f6b080d25cd7ac14606657e8e23e55da011f63d56e",
+      "external-evidence/selection-components-outcome-task-snapshot-20261208.json": "14d9e1ee5bc9951e40d6d43a6d4057d94d1c32b29020e7a3411e051b0d9f6d62",
+      "external-evidence/selection-components-priority-review-20261208.json": "8076f6e6b127768e45579b4a6f1626f569f31d039395315f9928b514f484f694",
+      "external-evidence/selection-components-proposal-20261208.md": "81306007b574d209da65f4a68628c99ce8c068d0aeaf3479eae00ac8600271f5",
+      "external-evidence/selection-components-task-20261208.json": "14d9e1ee5bc9951e40d6d43a6d4057d94d1c32b29020e7a3411e051b0d9f6d62",
+      "external-evidence/selection_components_native.py": "5b7b104aafe8ffbed1a3adb179b2e8f3b0323afa628ff4acbb48981ecfb87b27",
+      "external-evidence/selection_components_native_pre_review_repair.py": "06435eb08836bfb7b761897e99be874b002fdcddb55d8da90f7d1479988311d4",
+      "external-evidence/selection_components_negative.py": "b10f5990d3cac609829ec1445125472e94530e37a3288e2dbbca5a193c85af1f",
+      "external-evidence/selection_components_positive.py": "70ba127cc381cfbd5eff7783d45973f2c0d712c9b6a13bffbc978432867dac7e",
+      "repository/docs/adr/0001-houdini-integration.md": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471",
+      "houdini/annotate/README.md": "20a533f328002d9bb2439e3411a2faa268c6448893155cb195123aef043f5ab2",
+      "houdini/annotate/public-integration-map.json": "1b23d2b8280d5af7e8c4fa8961e1fb882a393e77de2b7f7a29c80b59c44b5dc7",
+      "houdini/annotations/hou.pyi": "3dc478853ffac2b7a8b4ee063e26a74db4376a8dbb410fbf65cf58eecf58a8f4",
+      "houdini/stubs/hou-stubs/__init__.pyi": "98db6b491c4cdfe58743e13a92657d63c1394329c837c2a246b6f5a31796941e",
+      "houdini/tests/integration/annotation-priority-audit.json": "5a80d7622681c06a42b4d015e888a9f2988949166da759f1566dc4e047a5aa6e",
+      "houdini/tests/integration/hou_retained_cleanup_native.py": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+      "HFS/houdini/python3.13libs/_hou.so": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+      "HFS/houdini/python3.13libs/_pdg.so": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+      "HFS/houdini/python3.13libs/hou.py": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+      "HFS/toolkit/include/HOM/HOM_Selection.h": "298a073512643e2e809b3b819fbcca657262ab35fc9ba42ff2120affd5a0c1d5",
+      "external-preparation/record_numeric_comparison.py": "1c98a2b23b3e428cc4b1b57908a9cf1c3d53ca6636d53086b98dd5a4971a2523"
+    },
+    "assessment": [
+      "Independently read actual native report, receipt/log and parent result. First actual attempt passed in14.108330824994482s with23normal returns partitioned over12declaring owners. All provider/code/default/receiver checks, original inputs, source, process, endpoint and alarm custody pass; no children or cleanup errors remain.",
+      "Independently decoded fourteen complete membership observations against literal identities, including both original/copy before clear and both after clear,point complement1/2/3,primitive0-to-points0/1/2 and union0/1 with unchanged right operand1. Polygon concrete class is compatible with Prim. Five complete snapshots retain4/2/6counts,all four literal positions and both triangle connections; one owned clear reads zero counts. Nine local selections have no reclamation claim.",
+      "Actual focused installed process command and exit1 match its report. Independently parsed stdout yields exactly twelve predeclared negative diagnostics; positive file has none. Verbose provider record resolves the intended installed hou stub. Exact unchanged isolated wheel/source/consumer2165byte proof is retained,with prior full profiles under original scope and no new install/build.",
+      "Original source-review NoGo and exact rejected child/plan remain retained. R2 repaired constructor default and missing pre-clear copy oracle before the only native attempt; review refusal is not a failed native attempt.",
+      "Recorder is limited to seven evidence/caller/map/audit/README outputs and exactly twelve first native/installed row links:1033/1085 to1045/1097. No annotation/stub change,new typing,signature improvement,discovery or constructor/control credit."
+    ],
+    "limits": [
+      "One owned literal geometry and matching-component local selections only. No boundary/grow/shrink,implicit accessor conversion,mixed-type combination,other modifiers,group expressions,geometry-owned read-only behavior,viewport/UI or allocation reclamation proof.",
+      "Twelve static exclusions establish annotation behavior,not native rejection. Twenty-three calls and twelve owner links are different measures.",
+      "166cumulative newly typed,live498/frozen499,new-target7/0 unchanged; full public denominator unknown and all four milestones open.",
+      "Direct public hou.Selection scope only. Retained Alembic evidence unchanged; future support-module generation must name a concrete hou/pdg dependency or shared uncertainty required by hou/pdg. No SDK/checker/build/install or source mutation performed by reviewer.",
+      "Outcome review contains immutable input hashes only; prospective output hashes belong to separate conditional final sidecar to avoid evidence self-hash circularity."
+    ]
+  },
+  "exercise_ref": {
+    "file": "tests/integration/selection_components_native.py",
+    "sha256": "5b7b104aafe8ffbed1a3adb179b2e8f3b0323afa628ff4acbb48981ecfb87b27"
+  },
+  "caller_refs": [
+    {
+      "file": "tests/integration/selection_components_positive.py",
+      "sha256": "70ba127cc381cfbd5eff7783d45973f2c0d712c9b6a13bffbc978432867dac7e"
+    },
+    {
+      "file": "tests/integration/selection_components_negative.py",
+      "sha256": "b10f5990d3cac609829ec1445125472e94530e37a3288e2dbbca5a193c85af1f"
+    }
+  ],
+  "raw_report_fingerprints": {
+    "selection-components-inputs-20261208.json": "ab0bf730ef59a7083c419d886cd4e4ebee483a4ab85987800363f0a06de4e7d0",
+    "selection-components-priority-review-20261208.json": "8076f6e6b127768e45579b4a6f1626f569f31d039395315f9928b514f484f694",
+    "selection-components-native-execution-review-r2-20261208.json": "7854d5d051244089e1d7dd70225b0e212369fa211098e4f5edc92731e476c78f",
+    "selection-components-native-run-result-20261208.json": "2536e229dbc0f61580a4e2f6b080d25cd7ac14606657e8e23e55da011f63d56e",
+    "selection-components-installed-inputs-20261208.json": "00c41aa7748fc86cb4736569793be88999ffcafd9d239a90eaa2ff072a71305e",
+    "selection-components-installed-final-review-20261208.json": "fb5779ec3448cc7ffb41fbc5bfef59fa9263b993b1238e4c69f5095c6b8b06ed",
+    "selection-components-outcome-review-20261208.json": "3fc93f96cb8bcbbd3df839f331237f6131382fcb6e46a824180e787e7c8730f0",
+    "run_selection_components_native.py": "eea58433e09fc490e8d3d2db5a992cc390b7045a4ea1027b3dfb28afb6fb21e2",
+    "run_selection_components_installed.py": "70354c71786e5594180cd21e88514fcf7d0d0d80acefcb2887a4f5034c56e5fc",
+    "selection-components-30186ae2cbe34561bfcf4560e3da528d/native.json": "3b8e3e07be1d56bded08617b681b8f0b3ada295a60077b5923f8df40d258ae10",
+    "selection-components-30186ae2cbe34561bfcf4560e3da528d/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "selection-components-30186ae2cbe34561bfcf4560e3da528d/receipt.json": "5cb82c02053bb62a5a1925c8dcd0bf3223774456c2e25a6a2d8c1ef4b6e85071",
+    "selection-components-installed-20261208/report.json": "029cfb2367c5f8c4625a6cdc43fdf8e5165d3956f266d07f66ef50d56f4d9539",
+    "selection-components-installed-20261208/process.json": "dabf61197d7f4fb5567ff6e156dcd19b19ac3d715c1d06594334b77c98d0b33f",
+    "selection-components-installed-20261208/stdout": "1cc817bff0c660b9a5759d5c7e99bc4e6de9e74f124ed6fd5b18727164b62842",
+    "selection-components-installed-20261208/stderr": "9c1e93b9c4d7ec05a764c41cdd3d4c1b2535292abb9f74ce80829d72f0215936",
+    "selection-components-native-execution-review-20261208.json": "0c83a7cd709d6e36d4672b29a9f6fc6e0fc4cb53852783a0aba2457835a480a3",
+    "selection_components_native_pre_review_repair.py": "06435eb08836bfb7b761897e99be874b002fdcddb55d8da90f7d1479988311d4",
+    "selection-components-inputs-pre-review-repair-20261208.json": "46c5288c8c153b84f1222844b873f5cb5d702148db8e0f75ae087e96d0a9f666"
+  },
+  "current_counts": {
+    "historical_native_links": 1045,
+    "historical_installed_links": 1097,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_installed": 7,
+    "new_target_native": 0,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "native_usage_delta": 12,
+    "installed_usage_delta": 12
+  },
+  "completed_ratios": {
+    "selected_native_methods": "12/12",
+    "selected_native_invocations": "23/23",
+    "selected_returns": "23/23",
+    "selected_installed_assertions": "12/12",
+    "static_argument_exclusions": "12/12",
+    "independent_geometry_states": "5/5",
+    "owned_geometry_clear": "1/1",
+    "source_wheel_consumer_bytes": "2165/2165",
+    "full_public_unique_denominator": "unknown"
+  },
+  "newly_typed_delta": 0,
+  "existing_signature_improvements": 0,
+  "public_owner_discoveries": 0,
+  "native_usage_delta": 12,
+  "installed_usage_delta": 12,
+  "full_public_denominator_known": false,
+  "limits": [
+    "Twelve existing direct public hou.Selection methods are exercised through23selected returns against one owned geometry containing four literal points,two triangles and six vertices. Nine local selections support matching-type point,primitive,vertex and edge getters plus copy/clear,complement,explicit primitive-to-point conversion and same-type point union. Constructors and independent topology controls earn no owner links; every selected accessor readback is charged as an invocation.",
+    "Complete tuples are checked for declared component compatibility and independent number identities, retaining concrete wrapper classes. Initial members are point0,primitive0,first-triangle vertex0 at point0 and edge endpoints canonically(0,1); order and wrapper identity are not semantic oracles. Point selection type/count and numeric single-point string are checked. Both original and frozen copy contain point0 before copy clear; afterward original remains point0 and copy is empty. Complement gives points1,2,3; explicit primitive0 conversion gives points0,1,2; Add union gives points0,1 while preserving the other point1 operand. Both operands are captured before comparison guards.",
+    "Five independent geometry snapshots retain counts,all literal positions and both triangle connections before operations and after copy clear,invert,convert and combine. Only selections mutate. The first primitive vertex generator is boundedly materialized before indexing. One owned geometry clear has zero-count readback. Scene,PDG contexts,time/FPS,alarm,source,process and licensed endpoint are preserved. Local selections are discarded in the child; no allocation reclamation proof.",
+    "Actual defining wrapper code,defaults,globals,extension targets and bound receivers match pinned SDK sources/providers. Bounded observations are retained before guards; incomplete captures,unexpected errors and deadlines fail without fallback. The pre-execution refusal and exact prior child/plan are retained: initial copy membership observations were added,and Geometry constructor defaults corrected before any native attempt. One actual native attempt passes; review refusal is not a failed native run.",
+    "Actual installed callers check twelve exact return annotations and twelve constrained wrong arguments. Static exclusions do not prove native refusal. Actual hou provider and all2,165source/wheel/consumer files match; prior full provider,export and regression reports retain original scope without rerun. No wheel build or installation.",
+    "No boundary,grow,shrink,implicit getter conversion,mixed-type combination,other pick modifiers,group/attribute expressions,geometry-owned read-only selections,viewport or UI is tested. Zero newly typed owners,existing-signature improvements or public discoveries. Twelve additional historical native and installed owner links;cumulative newly typed166 is unchanged. Full public unique-owner denominator is unknown;9,246mapped/593selected coarse declarations,498live mappings and499frozen dispositions remain separate.",
+    "ADR0001 principle4 scope is these direct public hou component-selection contracts. Retained precision/discovery/public-generation assessments are reused,without exhaustion claims. Normal public hou.qt owner discovery and Tractor remain held at unchanged prerequisites. Alembic evidence is preserved without rerun; any future support-module work must identify a concrete hou/pdg dependency or a shared generator uncertainty required by hou/pdg. All four full-goal milestones remain open."
+  ]
+}
