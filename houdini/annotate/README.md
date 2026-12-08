@@ -4261,3 +4261,24 @@ Historical native/installed links become 1,164/1,216; separate new-target instal
 Completed: native owners 6/6, returns 12/12 and owned geometry 1/1; actual installed focused run 1/1, return assertions 12/12, static exclusions 12/12 and file matches 2165/2165. Newly typed/signature/discovery delta 0; native/installed links +6/+6.
 
 Resume: Select and execute the next demonstrated direct public hou/pdg discovery, precision or finite usage gap, under standing autonomy. Reuse unchanged generation/native/installed evidence; full public unique-owner denominator remains unknown and all four milestones remain open. Preserve held graphical and Tractor prerequisites, sole writer, resource caps and linear draft delivery; no merge or third-party dependency.
+
+
+### Check copying and merging point, primitive and edge groups
+
+Six already typed public hou.Geometry group-transfer owners add six native and six installed links. Newly typed, existing-signature improvement and discovery deltas are zero; cumulative newly typed unique owners stays 166.
+
+One licensed child passes twelve returns across copyPoints/copyPrims/copyEdges/mergePoints/mergePrims/mergeEdges, each with omitted group and explicit source-owned selected group. One four-point/two-triangle donor and twelve fresh marker destinations make observed replacement versus append behavior discriminating. Exact point memberships, primitive-coordinate memberships and multiplicities, and edge endpoint pairs are retained before guards. No result-numbering, point-sharing, primitive traversal order, winding, attribute transfer or data-ID guarantee is inferred.
+
+Thirteen donor snapshots preserve positions, topology and three group memberships after each target call. All thirteen owned geometries clear to zero point/primitive/vertex counts; scene, contexts, alarm, source/provider/default/keyword bindings and license endpoint are preserved. No node creation, cook, file operation, command or UI; zero audited nested-process attempts. Fixture and helper owners earn no new credit.
+
+One actual installed focused run passes twelve return assertions and twelve wrong-source/group-type exclusions using the actual hou stub provider in the isolated uv consumer. All 2,165 source/wheel/consumer files match. Static exclusions are not native refusals. Existing two full installed profiles retain their prior 140 caller cases, 26 providers and RECORD/export proof; reused, not rerun. No build, install, dependency or source-shadow validation.
+
+The six SDK wrappers explicitly bind geometry and nullable points/prims/edges defaults to distinct native targets. Omitted-group all-element behavior and copy replacement are finite observed results on this fixture, not universal promises for arbitrary geometry. The separate edge segments are checked against five literal donor edges or one selected edge. Existing group mutation/selection evidence is reused for fixture design only, with no duplicate transfer credit.
+
+Finite valid source-owned groups and detached geometry only; no cross-geometry invalid arguments, readonly destinations, conflict policy, arbitrary topology, shared-point layout, file IO, attribute/data-ID semantics or full public inventory claim. Current hou/PDG generation and unchanged installed regressions are reused. No support-module sweep, repeated generic audit, Alembic rerun or unchanged prerequisite probe.
+
+Historical native/installed links become 1,170/1,222; separate new-target installed/native remains 7/0. The 9,246 mapped and 593 selected coarse declarations, 498 live mappings and 499 frozen dispositions remain separate measures. Full public unique-owner denominator remains unknown; discovery, per-owner precision, native/installed usage and necessary generation milestones remain open. Graphical and Tractor prerequisites remain held unchanged.
+
+Completed: native owners 6/6, returns 12/12 and owned geometries 13/13 and donor snapshots 13/13; actual installed focused run 1/1, return assertions 12/12, static exclusions 12/12 and file matches 2165/2165. Newly typed/signature/discovery delta 0; native/installed links +6/+6.
+
+Resume: Select and execute the next demonstrated direct public hou/pdg discovery, precision or finite usage gap, under standing autonomy. Reuse unchanged generation/native/installed evidence; full public unique-owner denominator remains unknown and all four milestones remain open. Preserve held graphical and Tractor prerequisites, sole writer, resource caps and linear draft delivery; no merge or third-party dependency.
