@@ -3787,3 +3787,22 @@ Export reconciliation was explicitly deferred: zero export passes and one deferr
 New public function/method typing delta and existing-signature improvements are zero. Cumulative newly typed remains 166; mapped coarse annotations 9,246/9,246, selected new-target annotations 593/593, live unresolved mappings 498 and frozen dispositions 499 are unchanged. Historical native/installed links remain 901/953 and separate new-target installed/native links 7/0. Completed selected frontends 1/1, observed builtin functions 20/20 and pre-export transform 1/1; export reconciliation 0/deferred. These selected ratios do not supply the full public unique-owner denominator.
 
 Resume: reuse this exact retained proof for unchanged inputs. Assess a sufficient export context or a concrete remaining generation/discovery prerequisite before another usage-only slice. Canonical public inventory, per-owner precision, independent native/installed usage and fresh whole hou+pdg generation/package remain open. Public UI and Tractor prerequisites remain held; continue autonomously on the linear draft stack without merge or new third-party dependencies.
+
+
+### Check eight recent Houdini corrections through generation
+
+The task is bound to eight already delivered public hou return corrections. Only the canonical overlay and shipped comparison stub changed among 122 prior input/tool rows. Other bundled modules are outside this task; they require a concrete public hou/pdg dependency or necessary shared-generator uncertainty.
+
+Existing successful frontend and pre-overlay prefix are retained unchanged. Exactly five affected suffix stages ran; this is not fresh whole hou+pdg generation or full public owner discovery. Declaration groups are not unique owners.
+
+All 10,196 same-name declaration groups, including the eight changed groups, match. Full nonimport nodes including bodies/docs and ordered overloads match; distinct declaration placement and exact import multiplicity differences retain explicit observed dispositions. No generated output was promoted.
+
+One licensed two-core child passed the 8 GiB available-memory gate, exact provider/input and profile/helper/alarm/process/endpoint restoration checks. Eight builtin metadata observations are generation evidence, not API behavior. No target or expansion calls, constructor probes, frontend, graphical probe, checker, build or installation.
+
+The prior Alembic component observation remains preserved as finite shared-owner evidence. No public dependency justified a further isolated export check; none ran and no program to validate every bundled support module is selected.
+
+New public typing, existing-signature improvements, discoveries and native/installed API links are zero. Cumulative newly typed remains 166; 498 live mapping identities and frozen 499 dispositions remain separate. Full public unique denominator and all four milestones remain open.
+
+Completed: cleanup 5/5, changed public groups 8/8, whole-file same-name declaration groups 10,196/10,196, builtin metadata 8/8 and actual providers 118/118. Historical native/installed links remain 901/953; separate new-target installed/native 7/0. Runtime duration 57.989 seconds. No generated promotion or API-use credit.
+
+Resume: Select the next finite public hou/pdg contract or a shared generator uncertainty those contracts require. Bind support modules to a concrete dependency; do not validate every bundled module. Reuse unchanged frontend/PDG/native/installed proof; no further Alembic export work. Keep unknown unique denominator, four milestones and existing graphical/Tractor prerequisites visible; continue autonomously on one draft stack without merge or third-party installation.
