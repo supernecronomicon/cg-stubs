@@ -4219,3 +4219,24 @@ ADR0001 principle 4 binds this task directly to public PDG contracts. Affected c
 Completed: native owners 5/5, returns 12/12 and owned committed items 2/2; actual installed focused run 1/1, return assertions 7/7, static exclusions 6/6 and file matches 2165/2165. Newly typed/signature/discovery delta 0; native/installed links +5/+5.
 
 Resume: Select the next demonstrated direct public hou/pdg discovery, precision or finite usage gap against all four open milestones. Keep full public unique-owner denominator unknown, reuse unchanged generation/native/installed proof, and retain held graphical/Tractor prerequisites. No bundled support sweep, Alembic rerun, merge or third-party package. Continue autonomous sole-writer linear draft delivery.
+
+
+### Check geometry point, primitive, vertex and edge selections
+
+Four already typed public hou.Geometry selection owners add four native and four installed owner links. Newly typed, existing-signature improvement and public discovery deltas are zero; cumulative newly typed unique owners stays 166.
+
+One licensed child observes nine valid local pattern calls on one owned four-point/two-triangle geometry: point numbers, range, named group with omitted and explicit ordered option, an out-of-range point no-match, primitive numbers and named group, named vertex group and named edge group. Exact member identities and edge endpoints are checked. Concrete primitive subclasses are accepted through the declared Prim contract. Before/after positions, topology and four groups are preserved, then owned geometry is cleared. No node creation, cook, file import, command execution or UI; zero audited nested-process attempts.
+
+One actual installed focused check observes five return assertions and five wrong-type exclusions using the actual hou stub provider in the isolated uv consumer. All 2,165 source/wheel/consumer files match. Static exclusions are not native refusals. The two unchanged full installed profiles retain their prior 140 caller cases, 26 providers and RECORD/export results; they are reused, not rerun. No wheel build, install, dependency or source shadow validation.
+
+The SDK globPrims wrapper contains misplaced vertex prose; the help globVertices and globEdges cppname tags also name globPrims. Four distinct actual wrappers and native targets are bound explicitly. This documentation limit does not earn a typing correction or prove full selection grammar, exception semantics or arbitrary geometry behavior.
+
+The initial native packet was rejected before execution because Prim.vertices is a generator and observations could be lost during a failing member/state traversal. Original child, plan and launcher bytes were archived before repair; the separately reviewed repaired packet bounds the vertex materialization and captures incremental observations. Only the admitted actual child is runtime evidence.
+
+Current hou generation is reused under the source-only priority assessment: 122 current input pins, eight retained fresh-prefix and five current-overlay suffix artifacts verified, with 10,196 declaration groups and eight changed contracts equal. This is retained composition evidence, not a new generation run or whole-file byte equality. The older library drift is limited to the verified unchanged InProcessModuleInspect class and restored tool slots.
+
+Historical native/installed links become 1,158/1,210; separate new-target installed/native remains 7/0. The 9,246 mapped and 593 selected coarse declarations, 498 live mappings and 499 frozen dispositions are separate measures. Full public unique-owner denominator remains unknown; public discovery, per-owner precision, native/installed usage and necessary generation milestones remain open. Graphical discovery and Tractor prerequisites remain held unchanged; no support-module sweep, repeated generic audit or Alembic rerun.
+
+Completed: native owners 4/4, returns 9/9 and owned geometry 1/1; actual installed focused run 1/1, return assertions 5/5, static exclusions 5/5 and file matches 2165/2165. Newly typed/signature/discovery delta 0; native/installed links +4/+4.
+
+Resume: Select and execute the next demonstrated direct public hou/pdg discovery, precision or finite usage gap, under standing autonomy. Reuse unchanged generation/native/installed evidence; full public unique-owner denominator remains unknown and all four milestones remain open. Preserve held graphical and Tractor prerequisites, sole writer, resource caps and linear draft delivery; no merge or third-party dependency.

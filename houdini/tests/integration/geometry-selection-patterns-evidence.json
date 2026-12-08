@@ -1,0 +1,1632 @@
+{
+  "schema": 1,
+  "version": "22.0.508",
+  "task": "Check geometry point, primitive, vertex and edge selections",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/578",
+  "passed": true,
+  "source_revision": "c9badf460c31fb0445136113dec986b4dd7655e6",
+  "selected_public_owners": [
+    "hou.Geometry.globPoints",
+    "hou.Geometry.globPrims",
+    "hou.Geometry.globVertices",
+    "hou.Geometry.globEdges"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "528bb3a03cdad7a4226b7947f099d995b9ecd5969f94c2ae5f2eb9b7d48d821a",
+    "plan_sha256": "374e92d1972911d104e13c8cf7131812e71c21076eda1b7bd070b9664f20f984",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "Geometry.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry_swiginit": {
+        "builtin_target": true
+      },
+      "Geometry.globPoints": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.globPrims": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.globVertices": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.globEdges": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "methods": [
+      {
+        "historical_identity": "hou.Geometry.globPoints",
+        "gate_passed": true,
+        "calls": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Geometry.globPrims",
+        "gate_passed": true,
+        "calls": [
+          5,
+          6
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Geometry.globVertices",
+        "gate_passed": true,
+        "calls": [
+          7
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Geometry.globEdges",
+        "gate_passed": true,
+        "calls": [
+          8
+        ],
+        "stage": "passed"
+      }
+    ],
+    "cleanup": {
+      "geometries": [
+        {
+          "index": 0,
+          "stage": "passed",
+          "observed_counts": {
+            "points": {
+              "type": "int",
+              "value": 0
+            },
+            "primitives": {
+              "type": "int",
+              "value": 0
+            },
+            "vertices": {
+              "type": "int",
+              "value": 0
+            }
+          }
+        }
+      ],
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "owned_geometries": 1,
+      "owned_geometry_clear_errors": [],
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "target_calls_expected": 9,
+    "target_owners_expected": 4,
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "setup": {
+      "stage": "add_edge",
+      "geometry_constructor": {
+        "type": "Geometry"
+      },
+      "mutable": {
+        "type": "bool",
+        "value": false
+      },
+      "create_points": {
+        "type": "tuple",
+        "length": 4,
+        "items": [
+          {
+            "type": "Point"
+          },
+          {
+            "type": "Point"
+          },
+          {
+            "type": "Point"
+          },
+          {
+            "type": "Point"
+          }
+        ]
+      },
+      "polygons": [
+        {
+          "indices": [
+            0,
+            1,
+            2
+          ],
+          "vertices": [
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex"
+              }
+            },
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex"
+              }
+            },
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex"
+              }
+            }
+          ],
+          "stage": "create_polygon",
+          "create_polygon": {
+            "type": "Polygon"
+          }
+        },
+        {
+          "indices": [
+            0,
+            2,
+            3
+          ],
+          "vertices": [
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex"
+              }
+            },
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex"
+              }
+            },
+            {
+              "stage": "add_vertex",
+              "add_vertex": {
+                "type": "Vertex"
+              }
+            }
+          ],
+          "stage": "create_polygon",
+          "create_polygon": {
+            "type": "Polygon"
+          }
+        }
+      ],
+      "primitive_collection": {
+        "type": "tuple",
+        "length": 2,
+        "items": [
+          {
+            "type": "Polygon"
+          },
+          {
+            "type": "Polygon"
+          }
+        ]
+      },
+      "selected_primitive_vertices": {
+        "type": "tuple",
+        "length": 3,
+        "items": [
+          {
+            "type": "Vertex"
+          },
+          {
+            "type": "Vertex"
+          },
+          {
+            "type": "Vertex"
+          }
+        ]
+      },
+      "groups": [
+        {
+          "kind": "Point",
+          "stage": "create_group",
+          "create_group": {
+            "type": "PointGroup"
+          },
+          "adds": [
+            {
+              "stage": "add",
+              "add": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "stage": "add",
+              "add": {
+                "type": "NoneType",
+                "value": null
+              }
+            }
+          ]
+        },
+        {
+          "kind": "Prim",
+          "stage": "create_group",
+          "create_group": {
+            "type": "PrimGroup"
+          },
+          "adds": [
+            {
+              "stage": "add",
+              "add": {
+                "type": "NoneType",
+                "value": null
+              }
+            }
+          ]
+        },
+        {
+          "kind": "Vertex",
+          "stage": "create_group",
+          "create_group": {
+            "type": "VertexGroup"
+          },
+          "adds": [
+            {
+              "stage": "add",
+              "add": {
+                "type": "NoneType",
+                "value": null
+              }
+            },
+            {
+              "stage": "add",
+              "add": {
+                "type": "NoneType",
+                "value": null
+              }
+            }
+          ]
+        }
+      ],
+      "find_edge": {
+        "type": "Edge"
+      },
+      "create_edge_group": {
+        "type": "EdgeGroup"
+      },
+      "add_edge": {
+        "type": "NoneType",
+        "value": null
+      }
+    },
+    "fixture_before": {
+      "positions": [
+        {
+          "stage": "position",
+          "position": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              }
+            ]
+          }
+        },
+        {
+          "stage": "position",
+          "position": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "float",
+                "value": 1.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              }
+            ]
+          }
+        },
+        {
+          "stage": "position",
+          "position": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "float",
+                "value": 1.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              }
+            ]
+          }
+        },
+        {
+          "stage": "position",
+          "position": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              }
+            ]
+          }
+        }
+      ],
+      "topology": [
+        {
+          "vertices": [
+            {
+              "stage": "number",
+              "point": {
+                "type": "Point"
+              },
+              "number": {
+                "type": "int",
+                "value": 0
+              }
+            },
+            {
+              "stage": "number",
+              "point": {
+                "type": "Point"
+              },
+              "number": {
+                "type": "int",
+                "value": 1
+              }
+            },
+            {
+              "stage": "number",
+              "point": {
+                "type": "Point"
+              },
+              "number": {
+                "type": "int",
+                "value": 2
+              }
+            }
+          ]
+        },
+        {
+          "vertices": [
+            {
+              "stage": "number",
+              "point": {
+                "type": "Point"
+              },
+              "number": {
+                "type": "int",
+                "value": 0
+              }
+            },
+            {
+              "stage": "number",
+              "point": {
+                "type": "Point"
+              },
+              "number": {
+                "type": "int",
+                "value": 2
+              }
+            },
+            {
+              "stage": "number",
+              "point": {
+                "type": "Point"
+              },
+              "number": {
+                "type": "int",
+                "value": 3
+              }
+            }
+          ]
+        }
+      ],
+      "groups": {
+        "Point": [
+          {
+            "type": "Point",
+            "stage": "number",
+            "number": {
+              "type": "int",
+              "value": 3
+            }
+          },
+          {
+            "type": "Point",
+            "stage": "number",
+            "number": {
+              "type": "int",
+              "value": 1
+            }
+          }
+        ],
+        "Prim": [
+          {
+            "type": "Polygon",
+            "stage": "number",
+            "number": {
+              "type": "int",
+              "value": 1
+            }
+          }
+        ],
+        "Vertex": [
+          {
+            "type": "Vertex",
+            "stage": "local_number",
+            "primitive": {
+              "type": "Polygon"
+            },
+            "primitive_number": {
+              "type": "int",
+              "value": 1
+            },
+            "local_number": {
+              "type": "int",
+              "value": 0
+            }
+          },
+          {
+            "type": "Vertex",
+            "stage": "local_number",
+            "primitive": {
+              "type": "Polygon"
+            },
+            "primitive_number": {
+              "type": "int",
+              "value": 1
+            },
+            "local_number": {
+              "type": "int",
+              "value": 2
+            }
+          }
+        ],
+        "Edge": [
+          {
+            "type": "Edge",
+            "stage": "points",
+            "points": {
+              "type": "tuple",
+              "length": 2,
+              "items": [
+                {
+                  "type": "Point"
+                },
+                {
+                  "type": "Point"
+                }
+              ]
+            },
+            "endpoints": [
+              {
+                "stage": "number",
+                "number": {
+                  "type": "int",
+                  "value": 0
+                }
+              },
+              {
+                "stage": "number",
+                "number": {
+                  "type": "int",
+                  "value": 1
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "literal_state": {
+        "positions": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "topology": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        "groups": {
+          "Point": [
+            3,
+            1
+          ],
+          "Prim": [
+            1
+          ],
+          "Vertex": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "Edge": [
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      }
+    },
+    "target_invocations": [
+      {
+        "historical_identity": "hou.Geometry.globPoints",
+        "label": "point_numbers",
+        "invocation_index": 0,
+        "stage": "passed",
+        "expected": [
+          0,
+          2
+        ],
+        "ordered_comparison": false,
+        "return": {
+          "type": "tuple",
+          "length": 2,
+          "items": [
+            {
+              "type": "Point"
+            },
+            {
+              "type": "Point"
+            }
+          ]
+        },
+        "actual_members": [
+          0,
+          2
+        ],
+        "member_observations": [
+          {
+            "type": "Point",
+            "stage": "number",
+            "number": {
+              "type": "int",
+              "value": 0
+            }
+          },
+          {
+            "type": "Point",
+            "stage": "number",
+            "number": {
+              "type": "int",
+              "value": 2
+            }
+          }
+        ]
+      },
+      {
+        "historical_identity": "hou.Geometry.globPoints",
+        "label": "point_range",
+        "invocation_index": 1,
+        "stage": "passed",
+        "expected": [
+          1,
+          2,
+          3
+        ],
+        "ordered_comparison": false,
+        "return": {
+          "type": "tuple",
+          "length": 3,
+          "items": [
+            {
+              "type": "Point"
+            },
+            {
+              "type": "Point"
+            },
+            {
+              "type": "Point"
+            }
+          ]
+        },
+        "actual_members": [
+          1,
+          2,
+          3
+        ],
+        "member_observations": [
+          {
+            "type": "Point",
+            "stage": "number",
+            "number": {
+              "type": "int",
+              "value": 1
+            }
+          },
+          {
+            "type": "Point",
+            "stage": "number",
+            "number": {
+              "type": "int",
+              "value": 2
+            }
+          },
+          {
+            "type": "Point",
+            "stage": "number",
+            "number": {
+              "type": "int",
+              "value": 3
+            }
+          }
+        ]
+      },
+      {
+        "historical_identity": "hou.Geometry.globPoints",
+        "label": "named_group_default",
+        "invocation_index": 2,
+        "stage": "passed",
+        "expected": [
+          1,
+          3
+        ],
+        "ordered_comparison": false,
+        "return": {
+          "type": "tuple",
+          "length": 2,
+          "items": [
+            {
+              "type": "Point"
+            },
+            {
+              "type": "Point"
+            }
+          ]
+        },
+        "actual_members": [
+          3,
+          1
+        ],
+        "member_observations": [
+          {
+            "type": "Point",
+            "stage": "number",
+            "number": {
+              "type": "int",
+              "value": 3
+            }
+          },
+          {
+            "type": "Point",
+            "stage": "number",
+            "number": {
+              "type": "int",
+              "value": 1
+            }
+          }
+        ]
+      },
+      {
+        "historical_identity": "hou.Geometry.globPoints",
+        "label": "named_group_ordered",
+        "invocation_index": 3,
+        "stage": "passed",
+        "expected": [
+          3,
+          1
+        ],
+        "ordered_comparison": true,
+        "return": {
+          "type": "tuple",
+          "length": 2,
+          "items": [
+            {
+              "type": "Point"
+            },
+            {
+              "type": "Point"
+            }
+          ]
+        },
+        "actual_members": [
+          3,
+          1
+        ],
+        "member_observations": [
+          {
+            "type": "Point",
+            "stage": "number",
+            "number": {
+              "type": "int",
+              "value": 3
+            }
+          },
+          {
+            "type": "Point",
+            "stage": "number",
+            "number": {
+              "type": "int",
+              "value": 1
+            }
+          }
+        ]
+      },
+      {
+        "historical_identity": "hou.Geometry.globPoints",
+        "label": "out_of_range_no_match",
+        "invocation_index": 4,
+        "stage": "passed",
+        "expected": [],
+        "ordered_comparison": false,
+        "return": {
+          "type": "tuple",
+          "length": 0,
+          "items": []
+        },
+        "actual_members": [],
+        "member_observations": []
+      },
+      {
+        "historical_identity": "hou.Geometry.globPrims",
+        "label": "primitive_numbers",
+        "invocation_index": 5,
+        "stage": "passed",
+        "expected": [
+          0,
+          1
+        ],
+        "ordered_comparison": false,
+        "return": {
+          "type": "tuple",
+          "length": 2,
+          "items": [
+            {
+              "type": "Polygon"
+            },
+            {
+              "type": "Polygon"
+            }
+          ]
+        },
+        "actual_members": [
+          0,
+          1
+        ],
+        "member_observations": [
+          {
+            "type": "Polygon",
+            "stage": "number",
+            "number": {
+              "type": "int",
+              "value": 0
+            }
+          },
+          {
+            "type": "Polygon",
+            "stage": "number",
+            "number": {
+              "type": "int",
+              "value": 1
+            }
+          }
+        ]
+      },
+      {
+        "historical_identity": "hou.Geometry.globPrims",
+        "label": "named_group",
+        "invocation_index": 6,
+        "stage": "passed",
+        "expected": [
+          1
+        ],
+        "ordered_comparison": false,
+        "return": {
+          "type": "tuple",
+          "length": 1,
+          "items": [
+            {
+              "type": "Polygon"
+            }
+          ]
+        },
+        "actual_members": [
+          1
+        ],
+        "member_observations": [
+          {
+            "type": "Polygon",
+            "stage": "number",
+            "number": {
+              "type": "int",
+              "value": 1
+            }
+          }
+        ]
+      },
+      {
+        "historical_identity": "hou.Geometry.globVertices",
+        "label": "named_group",
+        "invocation_index": 7,
+        "stage": "passed",
+        "expected": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "ordered_comparison": false,
+        "return": {
+          "type": "tuple",
+          "length": 2,
+          "items": [
+            {
+              "type": "Vertex"
+            },
+            {
+              "type": "Vertex"
+            }
+          ]
+        },
+        "actual_members": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "member_observations": [
+          {
+            "type": "Vertex",
+            "stage": "local_number",
+            "primitive": {
+              "type": "Polygon"
+            },
+            "primitive_number": {
+              "type": "int",
+              "value": 1
+            },
+            "local_number": {
+              "type": "int",
+              "value": 0
+            }
+          },
+          {
+            "type": "Vertex",
+            "stage": "local_number",
+            "primitive": {
+              "type": "Polygon"
+            },
+            "primitive_number": {
+              "type": "int",
+              "value": 1
+            },
+            "local_number": {
+              "type": "int",
+              "value": 2
+            }
+          }
+        ]
+      },
+      {
+        "historical_identity": "hou.Geometry.globEdges",
+        "label": "named_group",
+        "invocation_index": 8,
+        "stage": "passed",
+        "expected": [
+          [
+            0,
+            1
+          ]
+        ],
+        "ordered_comparison": false,
+        "return": {
+          "type": "tuple",
+          "length": 1,
+          "items": [
+            {
+              "type": "Edge"
+            }
+          ]
+        },
+        "actual_members": [
+          [
+            0,
+            1
+          ]
+        ],
+        "member_observations": [
+          {
+            "type": "Edge",
+            "stage": "points",
+            "points": {
+              "type": "tuple",
+              "length": 2,
+              "items": [
+                {
+                  "type": "Point"
+                },
+                {
+                  "type": "Point"
+                }
+              ]
+            },
+            "endpoints": [
+              {
+                "stage": "number",
+                "number": {
+                  "type": "int",
+                  "value": 0
+                }
+              },
+              {
+                "stage": "number",
+                "number": {
+                  "type": "int",
+                  "value": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "fixture_after": {
+      "positions": [
+        {
+          "stage": "position",
+          "position": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              }
+            ]
+          }
+        },
+        {
+          "stage": "position",
+          "position": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "float",
+                "value": 1.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              }
+            ]
+          }
+        },
+        {
+          "stage": "position",
+          "position": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "float",
+                "value": 1.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              }
+            ]
+          }
+        },
+        {
+          "stage": "position",
+          "position": {
+            "type": "tuple",
+            "length": 3,
+            "items": [
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              }
+            ]
+          }
+        }
+      ],
+      "topology": [
+        {
+          "vertices": [
+            {
+              "stage": "number",
+              "point": {
+                "type": "Point"
+              },
+              "number": {
+                "type": "int",
+                "value": 0
+              }
+            },
+            {
+              "stage": "number",
+              "point": {
+                "type": "Point"
+              },
+              "number": {
+                "type": "int",
+                "value": 1
+              }
+            },
+            {
+              "stage": "number",
+              "point": {
+                "type": "Point"
+              },
+              "number": {
+                "type": "int",
+                "value": 2
+              }
+            }
+          ]
+        },
+        {
+          "vertices": [
+            {
+              "stage": "number",
+              "point": {
+                "type": "Point"
+              },
+              "number": {
+                "type": "int",
+                "value": 0
+              }
+            },
+            {
+              "stage": "number",
+              "point": {
+                "type": "Point"
+              },
+              "number": {
+                "type": "int",
+                "value": 2
+              }
+            },
+            {
+              "stage": "number",
+              "point": {
+                "type": "Point"
+              },
+              "number": {
+                "type": "int",
+                "value": 3
+              }
+            }
+          ]
+        }
+      ],
+      "groups": {
+        "Point": [
+          {
+            "type": "Point",
+            "stage": "number",
+            "number": {
+              "type": "int",
+              "value": 3
+            }
+          },
+          {
+            "type": "Point",
+            "stage": "number",
+            "number": {
+              "type": "int",
+              "value": 1
+            }
+          }
+        ],
+        "Prim": [
+          {
+            "type": "Polygon",
+            "stage": "number",
+            "number": {
+              "type": "int",
+              "value": 1
+            }
+          }
+        ],
+        "Vertex": [
+          {
+            "type": "Vertex",
+            "stage": "local_number",
+            "primitive": {
+              "type": "Polygon"
+            },
+            "primitive_number": {
+              "type": "int",
+              "value": 1
+            },
+            "local_number": {
+              "type": "int",
+              "value": 0
+            }
+          },
+          {
+            "type": "Vertex",
+            "stage": "local_number",
+            "primitive": {
+              "type": "Polygon"
+            },
+            "primitive_number": {
+              "type": "int",
+              "value": 1
+            },
+            "local_number": {
+              "type": "int",
+              "value": 2
+            }
+          }
+        ],
+        "Edge": [
+          {
+            "type": "Edge",
+            "stage": "points",
+            "points": {
+              "type": "tuple",
+              "length": 2,
+              "items": [
+                {
+                  "type": "Point"
+                },
+                {
+                  "type": "Point"
+                }
+              ]
+            },
+            "endpoints": [
+              {
+                "stage": "number",
+                "number": {
+                  "type": "int",
+                  "value": 0
+                }
+              },
+              {
+                "stage": "number",
+                "number": {
+                  "type": "int",
+                  "value": 1
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "literal_state": {
+        "positions": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "topology": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            3
+          ]
+        ],
+        "groups": {
+          "Point": [
+            3,
+            1
+          ],
+          "Prim": [
+            1
+          ],
+          "Vertex": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "Edge": [
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      }
+    },
+    "input_preservation": {
+      "repository/docs/adr/0001-houdini-integration.md": true,
+      "HFS/houdini/python3.13libs/hou.py": true,
+      "HFS/houdini/help/hom.zip": true,
+      "houdini/annotations/hou.pyi": true,
+      "houdini/stubs/hou-stubs/__init__.pyi": true,
+      "houdini/annotate/public-integration-map.json": true,
+      "external-evidence/hou-current-generation-priority-assessment-20261209.json": true,
+      "external-evidence/geometry_groups_native.py": true,
+      "external-evidence/geometry_data_id_native.py": true,
+      "external-evidence/geometry-selection-patterns-priority-review-20261209.json": true,
+      "external-evidence/geometry_selection_patterns_native.py": true,
+      "external-evidence/geometry_selection_patterns_positive.py": true,
+      "external-evidence/geometry_selection_patterns_negative.py": true,
+      "houdini/tests/integration/hou_retained_cleanup_native.py": true,
+      "HFS/houdini/python3.13libs/_hou.so": true,
+      "HFS/houdini/python3.13libs/_pdg.so": true
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 14.110698784003034,
+    "plan_sha256": "374e92d1972911d104e13c8cf7131812e71c21076eda1b7bd070b9664f20f984",
+    "source_revision": "c9badf460c31fb0445136113dec986b4dd7655e6",
+    "root": "external-evidence/geometry-selection-patterns-8804b78ae6f64323b0f67b62348c8606",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "84bef3d9c0ad7c8649072e9b72aa0c19ef2cfc7cd3d4e7c7a91b94b51a5bdf68",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "c84e3d08d38fccc9030497b1798aef8f5bfeadfa372d9b3095df2725e7bedb09",
+    "source_input_custody_unchanged": true
+  },
+  "actual_installed_focused_result": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/geometry-selection-patterns-installed-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/geometry_selection_patterns_positive.py",
+      "external-evidence/geometry_selection_patterns_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "98db6b491c4cdfe58743e13a92657d63c1394329c837c2a246b6f5a31796941e",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "aac26d82a0e8a8e35bb7cf2732c2246e17c216bb5ec484d6d2f6cc4691cafb55",
+    "diagnostics": [
+      [
+        "geometry_selection_patterns_negative.py",
+        4,
+        25,
+        "arg-type"
+      ],
+      [
+        "geometry_selection_patterns_negative.py",
+        5,
+        48,
+        "arg-type"
+      ],
+      [
+        "geometry_selection_patterns_negative.py",
+        6,
+        24,
+        "arg-type"
+      ],
+      [
+        "geometry_selection_patterns_negative.py",
+        7,
+        27,
+        "arg-type"
+      ],
+      [
+        "geometry_selection_patterns_negative.py",
+        8,
+        24,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "geometry_selection_patterns_negative.py",
+        4,
+        25,
+        "arg-type"
+      ],
+      [
+        "geometry_selection_patterns_negative.py",
+        5,
+        48,
+        "arg-type"
+      ],
+      [
+        "geometry_selection_patterns_negative.py",
+        6,
+        24,
+        "arg-type"
+      ],
+      [
+        "geometry_selection_patterns_negative.py",
+        7,
+        27,
+        "arg-type"
+      ],
+      [
+        "geometry_selection_patterns_negative.py",
+        8,
+        24,
+        "arg-type"
+      ]
+    ],
+    "positive_assertions": 5,
+    "annotation_exclusions": 5,
+    "notes": [],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "preserved_installed_regressions": [
+      {
+        "file": "pdg-output-path-collections-final-installed-finalized-20261209/report.json",
+        "sha256": "691d7df1d63248c47d3875aaf20d18d487f1206039593886c5fac28b8023a900",
+        "passed": true,
+        "scope": "Existing two actual installed profiles; unchanged exact current source/wheel/consumer bytes,140 preserved callers and26 providers. Reused, not rerun."
+      },
+      {
+        "file": "pdg-output-path-collections-default-installed-20261209/report.json",
+        "sha256": "b68f2186253a8be18a31577142c790447c3d9691a1670eb341ef1929706b1e7e",
+        "passed": true,
+        "scope": "Existing two actual installed profiles; unchanged exact current source/wheel/consumer bytes,140 preserved callers and26 providers. Reused, not rerun."
+      }
+    ],
+    "limits": "Actual installed default consumer, five return assertions and five static exclusions across four public geometry selection owners. Prior two-profile full regressions/provider/export results retained under unchanged wheel/source bytes; not rerun. Static exclusions are not native refusals.",
+    "input_custody_unchanged": true
+  },
+  "counts": {
+    "historical_native_links": 1158,
+    "historical_installed_links": 1210,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_installed": 7,
+    "new_target_native": 0,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "native_usage_delta": 4,
+    "installed_usage_delta": 4
+  },
+  "completed_ratios": {
+    "native_owners": "4/4",
+    "native_returns": "9/9",
+    "owned_geometry": "1/1",
+    "actual_installed_focused_checks": "1/1",
+    "return_assertions": "5/5",
+    "static_exclusions": "5/5",
+    "source_wheel_consumer_files": "2165/2165"
+  },
+  "limits": [
+    "Four already typed public hou.Geometry selection owners add four native and four installed owner links. Newly typed, existing-signature improvement and public discovery deltas are zero; cumulative newly typed unique owners stays 166.",
+    "One licensed child observes nine valid local pattern calls on one owned four-point/two-triangle geometry: point numbers, range, named group with omitted and explicit ordered option, an out-of-range point no-match, primitive numbers and named group, named vertex group and named edge group. Exact member identities and edge endpoints are checked. Concrete primitive subclasses are accepted through the declared Prim contract. Before/after positions, topology and four groups are preserved, then owned geometry is cleared. No node creation, cook, file import, command execution or UI; zero audited nested-process attempts.",
+    "One actual installed focused check observes five return assertions and five wrong-type exclusions using the actual hou stub provider in the isolated uv consumer. All 2,165 source/wheel/consumer files match. Static exclusions are not native refusals. The two unchanged full installed profiles retain their prior 140 caller cases, 26 providers and RECORD/export results; they are reused, not rerun. No wheel build, install, dependency or source shadow validation.",
+    "The SDK globPrims wrapper contains misplaced vertex prose; the help globVertices and globEdges cppname tags also name globPrims. Four distinct actual wrappers and native targets are bound explicitly. This documentation limit does not earn a typing correction or prove full selection grammar, exception semantics or arbitrary geometry behavior.",
+    "The initial native packet was rejected before execution because Prim.vertices is a generator and observations could be lost during a failing member/state traversal. Original child, plan and launcher bytes were archived before repair; the separately reviewed repaired packet bounds the vertex materialization and captures incremental observations. Only the admitted actual child is runtime evidence.",
+    "Current hou generation is reused under the source-only priority assessment: 122 current input pins, eight retained fresh-prefix and five current-overlay suffix artifacts verified, with 10,196 declaration groups and eight changed contracts equal. This is retained composition evidence, not a new generation run or whole-file byte equality. The older library drift is limited to the verified unchanged InProcessModuleInspect class and restored tool slots.",
+    "Historical native/installed links become 1,158/1,210; separate new-target installed/native remains 7/0. The 9,246 mapped and 593 selected coarse declarations, 498 live mappings and 499 frozen dispositions are separate measures. Full public unique-owner denominator remains unknown; public discovery, per-owner precision, native/installed usage and necessary generation milestones remain open. Graphical discovery and Tractor prerequisites remain held unchanged; no support-module sweep, repeated generic audit or Alembic rerun."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/geometry-selection-patterns-inputs-20261209.json": "374e92d1972911d104e13c8cf7131812e71c21076eda1b7bd070b9664f20f984",
+    "external-evidence/geometry-selection-patterns-priority-review-20261209.json": "330b372eae47b8410133ea7c4b2b471f650705852228fb8214799513e78faddb",
+    "external-evidence/geometry-selection-patterns-source-selection-20261209.json": "211f2cb84f94f9fc0ad5aee2cdded40ca30d30fabe814edec3f1f8619fc0fcb1",
+    "external-evidence/geometry-selection-patterns-native-execution-review-20261209.json": "ebc39145c8ca3c118a692cfa216830e9a75a6cb0c028148e2519e4d549764cde",
+    "external-evidence/geometry-selection-patterns-native-execution-review-r2-20261209.json": "ff4cde640451a0584b3c7a3c98e40881c837fb3df1a1379e881a8ad14dba0b01",
+    "external-evidence/geometry-selection-patterns-native-run-result-20261209.json": "0e0858aedd3e86aaedca4e2bf5ae8afd5585734f12e9f33dbf6e0a451185d646",
+    "external-evidence/geometry-selection-patterns-installed-final-review-20261209.json": "ff7763e0a4d89d7100bfb703df7dd934f1935578aac6df9d7a0e0e9166e31fe4",
+    "external-evidence/geometry-selection-patterns-installed-inputs-20261209.json": "eb6efc007e82e85dced7add2259aee22554ace76ee1526db5a37778ad64c3626",
+    "external-evidence/geometry-selection-patterns-installed-20261209/report.json": "ca35ac95ad6a4f4012fc7cb2b03571831e6a158ff4cc8ee7c7f4e69b76ac10aa",
+    "external-evidence/geometry-selection-patterns-installed-20261209/stdout": "651e2641b1733ceb2411142fd31b0944e2d99e432761554fee1bff754dd80597",
+    "external-evidence/geometry-selection-patterns-installed-20261209/stderr": "0f4e8882e6be563ae9360cb40205b6ddcf2bd9cc76f53ac0e4dbcd955c7bfda4",
+    "external-evidence/run_geometry_selection_patterns_native.py": "84bef3d9c0ad7c8649072e9b72aa0c19ef2cfc7cd3d4e7c7a91b94b51a5bdf68",
+    "external-evidence/run_geometry_selection_patterns_installed.py": "c9af8e45db86c21aadef29799a4c78a39cb2820c06ac3d3c31284b1539f98c87",
+    "external-evidence/geometry_selection_patterns_native_before_capture_repair.py": "2b2ef9b4d3f81d2cf1db58e2365ca1a9793f7c39a64691ded68353914e37b1b8",
+    "external-evidence/geometry-selection-patterns-inputs-before-capture-repair-20261209.json": "cb7224ca41dfdf465c7e01d607909ba767b0d91f9d9237f6ad93faa268d97d24",
+    "external-evidence/run_geometry_selection_patterns_native_before_r2_review.py": "2ab37233e58558213b63409950d7bed1da378991f6ea5630cb2397bc5c85ce51",
+    "external-evidence/hou-current-generation-priority-assessment-20261209.json": "58c587e2d2ca43415761e2a83cc5c03320f92d17cfd730e4f631259c76ac325f",
+    "external-evidence/geometry-selection-patterns-8804b78ae6f64323b0f67b62348c8606/native.json": "5d9e7f4824eee0f70afd34f29c16e565b2d0122c8ff904f591b498943a34fa33",
+    "external-evidence/geometry-selection-patterns-8804b78ae6f64323b0f67b62348c8606/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/geometry-selection-patterns-8804b78ae6f64323b0f67b62348c8606/receipt.json": "c84e3d08d38fccc9030497b1798aef8f5bfeadfa372d9b3095df2725e7bedb09"
+  },
+  "next_action": "Select and execute the next demonstrated direct public hou/pdg discovery, precision or finite usage gap, under standing autonomy. Reuse unchanged generation/native/installed evidence; full public unique-owner denominator remains unknown and all four milestones remain open. Preserve held graphical and Tractor prerequisites, sole writer, resource caps and linear draft delivery; no merge or third-party dependency."
+}
