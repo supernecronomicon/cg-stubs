@@ -4101,3 +4101,24 @@ ADR0001 principle 4 scope is these direct public hou numeric parameter-template 
 Completed: native owners 28/28 and returns 36/36; installed assertions 28/28 and static exclusions 28/28; local template cases 2/2; source/wheel/consumer byte matches 2165/2165. Historical native/installed links 1073/1125, separate new-target installed/native 7/0. Zero newly typed owners or signature improvements.
 
 Resume: Select the next demonstrated public hou/pdg precision, discovery or finite usage gap using existing evidence. Reuse unchanged generation/native/installed proof. Keep full unique denominator unknown and four milestones open; no unrelated bundled module work or unchanged graphical/Tractor probe. Continue the sole-writer linear draft stack without merge or new third-party packages.
+
+
+### Check parameter menu items and script storage
+
+Forty already typed defining methods on public hou.IntParmTemplate, hou.MenuParmTemplate and hou.StringParmTemplate are exercised through 56 returns on three fresh local templates. Fourteen integer, fourteen menu and twelve string-template methods cover menu items, labels, icon names, menu type, stored generator script and script language; integer/menu templates also cover token flags. Constructors and inherited controls earn no links.
+
+Before any generator script is stored, item tuples (a,b), labels (Alpha,Beta) and icon-name strings (MISC_python,MISC_python) match complete exact-string readbacks. Integer/menu types roundtrip Normal and Mini, string types StringReplace and StringToggle, with exact enum identities. Token flags roundtrip true and false on integer/menu templates. A harmless literal generator script is then stored and its complete text observed; stored language roundtrips Python and Hscript. No menu item/label/icon getter is called after script storage.
+
+Pinned SDK providers, defining wrapper code, defaults, globals, extension targets and bound receivers match before calls. Each selected call and complete bounded return is retained before comparison guards. Unexpected errors, incomplete observations and deadlines fail without fallback. Scene, PDG contexts, time/FPS, alarm, source, process and licensed endpoint are preserved. Three local templates are discarded at child exit; no allocation reclamation proof.
+
+One native attempt passes all 56 returns across forty owners. One actual installed check passes forty return assertions and forty independently constrained wrong-argument exclusions, with actual hou provider and all 2,165 source/wheel/consumer bytes matching. Static exclusions do not establish native refusal. Prior full provider, export and two-profile regression proof retains original scope without rerun; no wheel build or install.
+
+This checks local metadata storage only: no icon resolution/rendering, script or callback evaluation, actual token/index evaluation, created node/parameter, menu contents after script storage or UI behavior. No normalization, short/long/empty menu tuple branches, broader constructors or inherited methods are proved. Variable-length tuple annotations remain unchanged; two observed entries do not justify fixed-length types.
+
+Forty additional historical native and installed usage links; zero newly typed owners, signature improvements or public discoveries. Cumulative newly typed owners remain 166. Full public unique-owner denominator remains unknown. The 9,246 mapped and 593 selected coarse declarations, 498 live mappings and 499 frozen dispositions remain separate measures.
+
+ADR0001 principle 4 scope is these direct public hou parameter-menu contracts. Retained precision, discovery and public-generation assessments are reused without exhaustion claims. Normal public hou.qt discovery and Tractor remain held at unchanged prerequisites. Preserve Alembic evidence without rerun; any future support-module task must identify a concrete hou/pdg dependency or shared generator uncertainty required by hou/pdg. All four full-goal milestones remain open.
+
+Completed: native owners 40/40 and returns 56/56; installed assertions 40/40 and static exclusions 40/40; local template cases 3/3; source/wheel/consumer byte matches 2165/2165. Historical native/installed links 1113/1165, separate new-target installed/native 7/0. Zero newly typed owners or signature improvements.
+
+Resume: Select the next demonstrated public hou/pdg precision, discovery or finite usage gap using existing evidence. Reuse unchanged generation/native/installed proof. Keep full unique denominator unknown and four milestones open; no unrelated bundled module work or unchanged graphical/Tractor probe. Continue the sole-writer linear draft stack without merge or new third-party packages.
