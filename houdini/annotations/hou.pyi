@@ -3484,6 +3484,7 @@ class Pane:
     def splitVertically(self) -> Pane: ...
 
 class PaneTab:
+    def size(self) -> tuple[int, int]: ...
     @type_check_only
     def qtScreenGeometry(self) -> QtCore.QRect: ...
     @type_check_only
@@ -4532,6 +4533,7 @@ class clone:
 
 
 class ConstructionPlane:
+    def cellSize(self) -> tuple[float, float]: ...
     def sceneViewer(self) -> SceneViewer: ...
 
 
@@ -5058,6 +5060,7 @@ class RadialSubmenu:
 
 
 class ReferencePlane:
+    def cellSize(self) -> tuple[float, float]: ...
     def sceneViewer(self) -> SceneViewer: ...
 
 

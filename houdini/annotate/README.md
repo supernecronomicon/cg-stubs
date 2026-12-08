@@ -3695,3 +3695,25 @@ Zero newly typed unique owners, signature improvements, discoveries or native/in
 Completed: cleanup 5/5; current changed groups 72/72 and whole-file declaration groups 10,196/10,196; full same-name body/documentation groups match, exact import differences retained. No generated promotion or new API usage.
 
 Resume: Assess ready public-discovery and concrete precision prerequisites after current hou and PDG transform checkpoints. Full public unique denominator and all four milestones remain open. Keep graphical public hou.qt, viewport/color-editor and Tractor prerequisites explicit; no unchanged probe or frontend repeat. Continue autonomously above the single draft stack; no merge or new third-party dependency.
+
+### Preserve pane and grid size pairs
+
+Three already typed getters now preserve fixed pairs: hou.PaneTab.size returns two integers; hou.ConstructionPlane.cellSize and hou.ReferencePlane.cellSize return two floats. Exactly three compiled return annotations and three canonical overlay entries change; parameters, defaults, documentation, setters and unrelated syntax are unchanged. Three existing-signature improvements, zero newly typed owners or public discoveries.
+
+Pinned SDK wrappers, three HOM headers and all six complete main/cold implementation bodies were independently reviewed. Successful implementations append exactly two components, including allocation and lock/control alternatives; error/cold paths do not return alternate widths. This is source implementation evidence, not observed native values, numerical correctness, graphical lifecycle or cleanup proof.
+
+No Hython, SDK fixture, pane/grid getter, UI bootstrap or private factory ran. Native graphical observations remain 0/held pending a supported graphical pane/grid lifecycle. No fabricated receiver, injected SDK module or unchanged graphical prerequisite probe was substituted.
+
+The actual installed pre-edit baseline rejected three exact-pair assertions while accepting three broad tuple controls. Both installed candidate profiles accept all six positive statements and reject six wrong-width or wrong-element assignments. Exclusions describe annotation policy, not observed native refusal; fixtures receive typed arguments and never run against the SDK.
+
+One off-tree render passed with exact full-AST differences and stable focused reapplication through the existing merger. One combined wheel changed only hou declarations and archive manifest. One own wheel was installed offline without dependencies into the isolated uv consumer under standing authorization; source shadow checks earn no installed credit.
+
+All 134 prior registered additional expectations survive, including six intentionally obsolete broad state equalities; 136 additional and 138 total caller keys. Twenty-six actual providers include hrecipes.rtypes; all 2165 source/wheel/consumer files and 2168 RECORD entries match.
+
+Three existing historical rows gain their first actual installed links: 900 native and 949 installed historical links. Separate new-target installed six/native zero are unchanged. Cumulative newly typed stays 166 and unresolved historical identities 499. Full unique public denominator remains unknown; canonical discovery, per-owner precision, independent native/installed usage and fresh whole hou+pdg generation remain four open milestones.
+
+Three concrete precision defects followed the delivered current hou cleanup and PDG transform checks and outranked another usage-only slice. This does not establish that discovery or generation is complete or wholly UI-blocked. Public hou.qt discovery and graphical/Tractor prerequisites remain held. Configurable parm defaults and variable-width IPR pixels were excluded; internal clone imageSize awaits canonical public owner correspondence.
+
+Completed: three existing return corrections; actual installed profiles 2/2, three exact assertions and three broad controls plus six annotation exclusions per profile, prior expectations 134/134. Native graphical getter observations 0/held.
+
+Resume: Continue the next reviewed source/typing or justified finite usage gap against ready public-discovery and generation prerequisites. Full public denominator and fresh whole generation remain open. Native viewport and texture getters, color editor, public hou.qt and Tractor prerequisites remain held; no unchanged graphical probe. Continue autonomously on the single draft stack; no merge or new third-party dependency.
