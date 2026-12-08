@@ -44611,7 +44611,7 @@ class GeometryViewport:
 
 
         """
-    def size(self) -> Tuple[int, ...]:
+    def size(self) -> tuple[int, int, int, int]:
         """
 
         size(self) -> tuple of double
@@ -44629,7 +44629,7 @@ class GeometryViewport:
 
 
         """
-    def geometry(self) -> Tuple[int, ...]:
+    def geometry(self) -> tuple[int, int, int, int]:
         """
 
         geometry(self) -> tuple of int
@@ -47017,7 +47017,7 @@ class GeometryViewportSettings:
 
         """
     @typing.overload
-    def spriteTextureLimit(self) -> Tuple[int,...]:
+    def spriteTextureLimit(self) -> tuple[int, int]:
         """
 
         spriteTextureLimit(self) -> tuple of int
@@ -50178,7 +50178,7 @@ class GeometryViewportSettings:
 
 
         """
-    def textureMaxRes2D(self) -> Tuple[int, ...]:
+    def textureMaxRes2D(self) -> tuple[int, int]:
         """
 
         textureMaxRes2D(self) -> 2-tuple of int
@@ -50334,7 +50334,7 @@ class GeometryViewportSettings:
 
 
         """
-    def textureMaxRes3D(self) -> Tuple[int, ...]:
+    def textureMaxRes3D(self) -> tuple[int, int, int]:
         """
 
         textureMaxRes3D(self) -> 3-tuple of int
@@ -79973,7 +79973,7 @@ class SceneViewer(PathBasedPaneTab):
 
 
         """
-    def geometry(self) -> Tuple[int, ...]:
+    def geometry(self) -> tuple[int, int, int, int]:
         """
 
         geometry(self) -> tuple of int
