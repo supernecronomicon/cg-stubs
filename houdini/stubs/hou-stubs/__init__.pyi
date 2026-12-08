@@ -56720,7 +56720,7 @@ class ImageLayer:
 
 
         """
-    def pixelScale(self) -> Tuple[float, ...]:
+    def pixelScale(self) -> tuple[float, float]:
         """
 
         pixelScale(self) -> tuple of float
@@ -56818,7 +56818,7 @@ class ImageLayer:
 
 
         """
-    def cameraPosition(self) -> Tuple[float, ...]:
+    def cameraPosition(self) -> tuple[float, float, float]:
         """
 
         cameraPosition(self) -> tuple of float
@@ -56837,7 +56837,7 @@ class ImageLayer:
 
 
         """
-    def clippingRange(self) -> Tuple[float, ...]:
+    def clippingRange(self) -> tuple[float, float]:
         """
 
         clippingRange(self) -> tuple of float
@@ -56864,7 +56864,7 @@ class ImageLayer:
 
 
         """
-    def shutter(self) -> Tuple[float, ...]:
+    def shutter(self) -> tuple[float, float]:
         """
 
         shutter(self) -> tuple of float
