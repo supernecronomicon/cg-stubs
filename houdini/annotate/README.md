@@ -4322,3 +4322,20 @@ Full public unique-owner denominator remains unknown and all four milestones rem
 Completed: native owners 2/2, returns 3/3 and owned geometries 3/3; actual installed focused run 1/1, return assertions 3/3, static exclusions 6/6 and file matches 2165/2165. Newly typed/signature/discovery delta 0; native/installed links +2/+2.
 
 Resume: Select and execute the next demonstrated direct public hou/pdg discovery, precision or finite usage gap, under standing autonomy. Reuse unchanged generation/native/installed evidence; full public unique-owner denominator remains unknown and all four milestones remain open. Preserve held graphical and Tractor prerequisites, sole writer, resource caps and linear draft delivery; no merge or third-party dependency.
+
+
+### Check geometry serialization to bytes and loading from bytes
+
+Two already typed public geometry byte serialization owners gain two native and two actual installed links. Newly typed, existing-signature and discovery deltas are zero; cumulative newly typed unique owners remains 166.
+
+One licensed child captures Geometry.data returning exact nonempty bytes and Geometry.load returning None. One fresh detached six-point, two-disconnected-triangle donor with one primitive group and one empty destination check literal position/topology/group reconstruction and unchanged donor state. Three geometry state snapshots and cleanup of both owned geometries pass. Scene, contexts, alarm, source/code/provider identities and licensed endpoint are preserved; no audited nested processes.
+
+One actual installed focused check passes two return assertions and three invalid-argument exclusions. Actual hou provider and all 2,165 source/wheel/consumer files match the existing reviewed wheel. Both existing 154-file full installed profiles retain 26 providers and RECORD/export evidence under unchanged bytes, reused without rerun. No build, installation, dependency, generation rerun or source-shadow validation.
+
+One small trusted in-memory payload only. No geometry file operation, node creation, cook or UI. This does not establish stable encoding, deterministic serialization, arbitrary attribute/data-ID equivalence, invalid native inputs or arbitrary geometry support. The fixture payload size guard is a local resource bound, not an API limit. Static exclusions are checker refusals only; setup/helper owners earn no additional credit.
+
+Historical native/installed links become 1,175/1,227; cumulative newly typed 166 and separate new-target installed/native 7/0 remain unchanged. The 9,246 mapped and 593 selected coarse declarations, 498 live mappings and 499 frozen dispositions are separate measures. Full public unique-owner denominator is unknown; all four milestones remain open. Existing bounded saved-binding assessment does not establish inventory exhaustion. UI/Vulkan and Tractor deferrals remain held; no unchanged prerequisite probe or support-module sweep.
+
+Completed: native owners 2/2, returns 2/2 and owned geometries 2/2; actual installed focused run 1/1, return assertions 2/2, static exclusions 3/3 and file matches 2165/2165. Newly typed/signature/discovery delta 0; native/installed links +2/+2.
+
+Resume: Select and execute the next demonstrated direct public hou/pdg discovery, precision or finite usage gap, under standing autonomy. Reuse unchanged generation/native/installed evidence; full public unique-owner denominator remains unknown and all four milestones remain open. Preserve held graphical and Tractor prerequisites, sole writer, resource caps and linear draft delivery; no merge or third-party dependency.
