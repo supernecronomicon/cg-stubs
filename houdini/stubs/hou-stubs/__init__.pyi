@@ -89259,7 +89259,7 @@ class ui:
 
         """
     @staticmethod
-    def openColorEditor(color_changed_callback: Callable[[Color, float], object], include_alpha: bool = ..., initial_color: Color|None = ..., initial_alpha: float = ...) -> None:
+    def openColorEditor(color_changed_callback: Callable[[Color, float], object], include_alpha: bool = ..., initial_color: Color|None = ..., initial_alpha: float = ..., options: _ColorEditorOptionsArg = ...) -> None:
         '''
 
         openColorEditor( color_change_callback, include_alpha=False,

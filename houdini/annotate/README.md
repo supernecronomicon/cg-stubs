@@ -3557,3 +3557,23 @@ Three newly linked historical rows per independent measure bring counts to 899 n
 Completed: three return refinements, fresh camera native 4/4 configured pairs, reused empty NanoVDB resolution 1/1, no fresh NanoVDB run, actual installed profiles 2/2, three exact assertions and three broad assignments plus six exclusions per profile; preserved prior expectations 122/122.
 
 Resume: Assess remaining named annotation defects against ready public-discovery and generation prerequisites with the sole medium reviewer. Full denominator and fresh whole generation remain open. Held UI/public hou.qt and Tractor prerequisites unchanged; no unchanged probe. Continue the full public hou+pdg goal autonomously above this draft tip; no merge or new third-party dependency.
+
+### Accept color editor options in type checks
+
+One existing signature gains its fifth optional options argument, reusing the existing partial color-editor options TypedDict. First four parameters/defaults, callback and None return, helper and all other declarations are unchanged. One existing-signature improvement; zero newly typed owners or public discoveries.
+
+Primary source support is the executable SDK forwarding wrapper and public SWIG keyword header declaration: the fifth std::map argument defaults to an empty map and is forwarded unchanged. Explicit None remains unproved and is not added. Source evidence does not establish graphical behavior.
+
+No Hython, graphical bootstrap, UI call or callback was run. Native argument acceptance, callback dispatch and cleanup remain 0/held under the existing supported graphical lifecycle prerequisite. No native evidence link or acceptance/refusal claim. Reuse prior native evidence unchanged; do not repeat an unchanged UI probe.
+
+The actual installed baseline rejected four options calls and accepted two existing calls. Both candidate profiles accept all six calls: omitted options, existing four positional arguments, keyword empty map, documented boolean option, fifth positional map and typed options variable. Three checker exclusions preserve the existing TypedDict policy for unknown keys/wrong values and unproved None; these are annotation boundaries, not native refusal observations.
+
+All 124 prior registered additional expectations survive, including six intentionally obsolete broad state equalities; 126 additional and 128 total caller keys. Twenty-six actual providers include hrecipes.rtypes; all 2165 package source/wheel/consumer files and 2168 RECORD entries match. One reviewed own wheel was installed offline without dependencies in the existing isolated uv consumer; no source-shadow credit.
+
+The existing new-target declaration gains its first actual installed link: six separately installed new-target owners and zero native. Historical rows and links remain 9744 rows, 899 native and 921 installed. Cumulative newly typed remains 166; 499 unresolved historical identities are not 499 annotation defects. Full public denominator and all four completion milestones remain open.
+
+The known already-typed PDG Callable index representation limit remains deferred after sole medium cost review found a 49-path historical-reference migration. No API defect, source edit or new discovery was claimed for that assessment. Held UI/public hou.qt and Tractor prerequisites remain visible.
+
+Completed: one existing argument correction; actual installed profiles 2/2, six positive calls and three annotation exclusions per profile, prior expectations 124/124. Native graphical acceptance/callback/cleanup 0/held.
+
+Resume: Continue the next reviewed source/typing or justified finite usage gap against ready public-discovery and generation prerequisites. Full public denominator and fresh whole generation remain open. Native color editor, public hou.qt and Tractor prerequisites remain held; no unchanged graphical probe. Continue autonomously on the single draft stack; no merge or new third-party dependency.
