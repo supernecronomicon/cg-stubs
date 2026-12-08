@@ -1,0 +1,2025 @@
+{
+  "schema": 1,
+  "version": "22.0.508",
+  "task": "Check quaternion rotation construction and conversion",
+  "passed": true,
+  "source_revision": "520463214dd0d38eff95b8f5d1b807848188f05f",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/560",
+  "functions": [
+    "hou.Quaternion.setToRotationMatrix",
+    "hou.Quaternion.setToAngleAxis",
+    "hou.Quaternion.setToVectors",
+    "hou.Quaternion.setToEulerRotates",
+    "hou.Quaternion.slerp",
+    "hou.Quaternion.extractRotationMatrix3",
+    "hou.Quaternion.extractAngleAxis",
+    "hou.Quaternion.extractEulerRotates",
+    "hou.Quaternion.rotate"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "1ed0fef7ead03af4f1a1b57e35bd7a74018490e0bec6738cde892645f86b43e4",
+    "plan_sha256": "a9e911da576dd882ca64e6a37b73145a93f4d5682af186ff6f8f52ec77d71e1b",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "Quaternion.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Quaternion_swiginit": {
+        "builtin_target": true
+      },
+      "Vector3.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Vector3_swiginit": {
+        "builtin_target": true
+      },
+      "Matrix3.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Matrix3_swiginit": {
+        "builtin_target": true
+      },
+      "Quaternion.setToRotationMatrix": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Quaternion.setToAngleAxis": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Quaternion.setToVectors": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Quaternion.setToEulerRotates": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Quaternion.slerp": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Quaternion.extractRotationMatrix3": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Quaternion.extractAngleAxis": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Quaternion.extractEulerRotates": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Quaternion.rotate": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "methods": [
+      {
+        "historical_identity": "hou.Quaternion.setToRotationMatrix",
+        "gate_passed": true,
+        "calls": [
+          0
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Quaternion.setToAngleAxis",
+        "gate_passed": true,
+        "calls": [
+          4
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Quaternion.setToVectors",
+        "gate_passed": true,
+        "calls": [
+          8
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Quaternion.setToEulerRotates",
+        "gate_passed": true,
+        "calls": [
+          12
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Quaternion.slerp",
+        "gate_passed": true,
+        "calls": [
+          16,
+          20,
+          24
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Quaternion.extractRotationMatrix3",
+        "gate_passed": true,
+        "calls": [
+          28
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Quaternion.extractAngleAxis",
+        "gate_passed": true,
+        "calls": [
+          29
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Quaternion.extractEulerRotates",
+        "gate_passed": true,
+        "calls": [
+          30
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Quaternion.rotate",
+        "gate_passed": true,
+        "calls": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27
+        ],
+        "stage": "passed"
+      }
+    ],
+    "cleanup": {
+      "owned_local_fixtures": 10,
+      "disposal_boundary": "Owned local fixtures and returned objects discarded in isolated child; no allocation reclamation proof.",
+      "time_observed": {
+        "type": "float",
+        "value": 0.0
+      },
+      "time_preserved": true,
+      "fps_observed": {
+        "type": "float",
+        "value": 24.0
+      },
+      "fps_preserved": true,
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "owned_object_cleanup_errors": [],
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "target_calls_expected": 31,
+    "target_owners_expected": 9,
+    "runtime_version": "22.0.508",
+    "setup": {
+      "stage": "slerp_endpoint",
+      "initial_time": {
+        "type": "float",
+        "path": "$",
+        "capture_complete": true,
+        "value": 0.0
+      },
+      "initial_fps": {
+        "type": "float",
+        "path": "$",
+        "capture_complete": true,
+        "value": 24.0
+      },
+      "basis_0": {
+        "type": "Vector3",
+        "path": "$",
+        "capture_complete": true
+      },
+      "basis_1": {
+        "type": "Vector3",
+        "path": "$",
+        "capture_complete": true
+      },
+      "basis_2": {
+        "type": "Vector3",
+        "path": "$",
+        "capture_complete": true
+      },
+      "identity_matrix": {
+        "type": "Matrix3",
+        "path": "$",
+        "capture_complete": true
+      },
+      "slerp_identity": {
+        "type": "Quaternion",
+        "path": "$",
+        "capture_complete": true
+      },
+      "slerp_endpoint": {
+        "type": "Quaternion",
+        "path": "$",
+        "capture_complete": true
+      },
+      "slerp_start_before": {
+        "type": "Quaternion",
+        "components": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "component_types": [
+          "float",
+          "float",
+          "float",
+          "float"
+        ],
+        "length": 4,
+        "complete": true
+      },
+      "slerp_end_before": {
+        "type": "Quaternion",
+        "components": [
+          0.0,
+          0.0,
+          0.7071067811865476,
+          0.7071067811865476
+        ],
+        "component_types": [
+          "float",
+          "float",
+          "float",
+          "float"
+        ],
+        "length": 4,
+        "complete": true
+      },
+      "basis_0_after": {
+        "type": "Vector3",
+        "components": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "component_types": [
+          "float",
+          "float",
+          "float"
+        ],
+        "length": 3,
+        "complete": true
+      },
+      "basis_1_after": {
+        "type": "Vector3",
+        "components": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "component_types": [
+          "float",
+          "float",
+          "float"
+        ],
+        "length": 3,
+        "complete": true
+      },
+      "basis_2_after": {
+        "type": "Vector3",
+        "components": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "component_types": [
+          "float",
+          "float",
+          "float"
+        ],
+        "length": 3,
+        "complete": true
+      }
+    },
+    "target_invocations": [
+      {
+        "historical_identity": "hou.Quaternion.setToRotationMatrix",
+        "label": "identity_matrix3",
+        "invocation_index": 0,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Quaternion.rotate",
+        "label": "identity_matrix3_basis_0",
+        "invocation_index": 1,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "Vector3",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return",
+        "components": {
+          "type": "Vector3",
+          "components": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 3,
+          "complete": true
+        },
+        "expected_components": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "literal_oracle_passed": true
+      },
+      {
+        "historical_identity": "hou.Quaternion.rotate",
+        "label": "identity_matrix3_basis_1",
+        "invocation_index": 2,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "Vector3",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return",
+        "components": {
+          "type": "Vector3",
+          "components": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 3,
+          "complete": true
+        },
+        "expected_components": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "literal_oracle_passed": true
+      },
+      {
+        "historical_identity": "hou.Quaternion.rotate",
+        "label": "identity_matrix3_basis_2",
+        "invocation_index": 3,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "Vector3",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return",
+        "components": {
+          "type": "Vector3",
+          "components": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 3,
+          "complete": true
+        },
+        "expected_components": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "literal_oracle_passed": true
+      },
+      {
+        "historical_identity": "hou.Quaternion.setToAngleAxis",
+        "label": "positive_z_angle_axis",
+        "invocation_index": 4,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Quaternion.rotate",
+        "label": "positive_z_angle_axis_basis_0",
+        "invocation_index": 5,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "Vector3",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return",
+        "components": {
+          "type": "Vector3",
+          "components": [
+            2.220446049250313e-16,
+            1.0,
+            0.0
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 3,
+          "complete": true
+        },
+        "expected_components": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "literal_oracle_passed": true
+      },
+      {
+        "historical_identity": "hou.Quaternion.rotate",
+        "label": "positive_z_angle_axis_basis_1",
+        "invocation_index": 6,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "Vector3",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return",
+        "components": {
+          "type": "Vector3",
+          "components": [
+            -1.0,
+            2.220446049250313e-16,
+            0.0
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 3,
+          "complete": true
+        },
+        "expected_components": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "literal_oracle_passed": true
+      },
+      {
+        "historical_identity": "hou.Quaternion.rotate",
+        "label": "positive_z_angle_axis_basis_2",
+        "invocation_index": 7,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "Vector3",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return",
+        "components": {
+          "type": "Vector3",
+          "components": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 3,
+          "complete": true
+        },
+        "expected_components": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "literal_oracle_passed": true
+      },
+      {
+        "historical_identity": "hou.Quaternion.setToVectors",
+        "label": "x_to_y",
+        "invocation_index": 8,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Quaternion.rotate",
+        "label": "x_to_y_basis_0",
+        "invocation_index": 9,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "Vector3",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return",
+        "components": {
+          "type": "Vector3",
+          "components": [
+            0.0,
+            0.9999999999999998,
+            0.0
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 3,
+          "complete": true
+        },
+        "expected_components": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "literal_oracle_passed": true
+      },
+      {
+        "historical_identity": "hou.Quaternion.rotate",
+        "label": "x_to_y_basis_1",
+        "invocation_index": 10,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "Vector3",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return",
+        "components": {
+          "type": "Vector3",
+          "components": [
+            -0.9999999999999998,
+            0.0,
+            0.0
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 3,
+          "complete": true
+        },
+        "expected_components": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "literal_oracle_passed": true
+      },
+      {
+        "historical_identity": "hou.Quaternion.rotate",
+        "label": "x_to_y_basis_2",
+        "invocation_index": 11,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "Vector3",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return",
+        "components": {
+          "type": "Vector3",
+          "components": [
+            0.0,
+            0.0,
+            0.9999999999999998
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 3,
+          "complete": true
+        },
+        "expected_components": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "literal_oracle_passed": true
+      },
+      {
+        "historical_identity": "hou.Quaternion.setToEulerRotates",
+        "label": "positive_z_euler_xyz",
+        "invocation_index": 12,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Quaternion.rotate",
+        "label": "positive_z_euler_xyz_basis_0",
+        "invocation_index": 13,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "Vector3",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return",
+        "components": {
+          "type": "Vector3",
+          "components": [
+            2.220446049250313e-16,
+            1.0,
+            0.0
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 3,
+          "complete": true
+        },
+        "expected_components": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "literal_oracle_passed": true
+      },
+      {
+        "historical_identity": "hou.Quaternion.rotate",
+        "label": "positive_z_euler_xyz_basis_1",
+        "invocation_index": 14,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "Vector3",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return",
+        "components": {
+          "type": "Vector3",
+          "components": [
+            -1.0,
+            2.220446049250313e-16,
+            0.0
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 3,
+          "complete": true
+        },
+        "expected_components": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "literal_oracle_passed": true
+      },
+      {
+        "historical_identity": "hou.Quaternion.rotate",
+        "label": "positive_z_euler_xyz_basis_2",
+        "invocation_index": 15,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "Vector3",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return",
+        "components": {
+          "type": "Vector3",
+          "components": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 3,
+          "complete": true
+        },
+        "expected_components": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "literal_oracle_passed": true
+      },
+      {
+        "historical_identity": "hou.Quaternion.slerp",
+        "label": "quarter_turn_fraction_0.0",
+        "invocation_index": 16,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "Quaternion",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return",
+        "quaternion_components": {
+          "type": "Quaternion",
+          "components": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 4,
+          "complete": true
+        },
+        "start_after": {
+          "type": "Quaternion",
+          "components": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 4,
+          "complete": true
+        },
+        "end_after": {
+          "type": "Quaternion",
+          "components": [
+            0.0,
+            0.0,
+            0.7071067811865476,
+            0.7071067811865476
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 4,
+          "complete": true
+        },
+        "input_quaternions_preserved": true
+      },
+      {
+        "historical_identity": "hou.Quaternion.rotate",
+        "label": "slerp_0.0_basis_0",
+        "invocation_index": 17,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "Vector3",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return",
+        "components": {
+          "type": "Vector3",
+          "components": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 3,
+          "complete": true
+        },
+        "expected_components": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "literal_oracle_passed": true
+      },
+      {
+        "historical_identity": "hou.Quaternion.rotate",
+        "label": "slerp_0.0_basis_1",
+        "invocation_index": 18,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "Vector3",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return",
+        "components": {
+          "type": "Vector3",
+          "components": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 3,
+          "complete": true
+        },
+        "expected_components": [
+          -0.0,
+          1.0,
+          0.0
+        ],
+        "literal_oracle_passed": true
+      },
+      {
+        "historical_identity": "hou.Quaternion.rotate",
+        "label": "slerp_0.0_basis_2",
+        "invocation_index": 19,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "Vector3",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return",
+        "components": {
+          "type": "Vector3",
+          "components": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 3,
+          "complete": true
+        },
+        "expected_components": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "literal_oracle_passed": true
+      },
+      {
+        "historical_identity": "hou.Quaternion.slerp",
+        "label": "quarter_turn_fraction_0.5",
+        "invocation_index": 20,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "Quaternion",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return",
+        "quaternion_components": {
+          "type": "Quaternion",
+          "components": [
+            0.0,
+            0.0,
+            0.38268343236508984,
+            0.9238795325112868
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 4,
+          "complete": true
+        },
+        "start_after": {
+          "type": "Quaternion",
+          "components": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 4,
+          "complete": true
+        },
+        "end_after": {
+          "type": "Quaternion",
+          "components": [
+            0.0,
+            0.0,
+            0.7071067811865476,
+            0.7071067811865476
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 4,
+          "complete": true
+        },
+        "input_quaternions_preserved": true
+      },
+      {
+        "historical_identity": "hou.Quaternion.rotate",
+        "label": "slerp_0.5_basis_0",
+        "invocation_index": 21,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "Vector3",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return",
+        "components": {
+          "type": "Vector3",
+          "components": [
+            0.7071067811865477,
+            0.7071067811865477,
+            0.0
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 3,
+          "complete": true
+        },
+        "expected_components": [
+          0.7071067811865476,
+          0.7071067811865475,
+          0.0
+        ],
+        "literal_oracle_passed": true
+      },
+      {
+        "historical_identity": "hou.Quaternion.rotate",
+        "label": "slerp_0.5_basis_1",
+        "invocation_index": 22,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "Vector3",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return",
+        "components": {
+          "type": "Vector3",
+          "components": [
+            -0.7071067811865477,
+            0.7071067811865477,
+            0.0
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 3,
+          "complete": true
+        },
+        "expected_components": [
+          -0.7071067811865475,
+          0.7071067811865476,
+          0.0
+        ],
+        "literal_oracle_passed": true
+      },
+      {
+        "historical_identity": "hou.Quaternion.rotate",
+        "label": "slerp_0.5_basis_2",
+        "invocation_index": 23,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "Vector3",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return",
+        "components": {
+          "type": "Vector3",
+          "components": [
+            0.0,
+            0.0,
+            1.0000000000000002
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 3,
+          "complete": true
+        },
+        "expected_components": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "literal_oracle_passed": true
+      },
+      {
+        "historical_identity": "hou.Quaternion.slerp",
+        "label": "quarter_turn_fraction_1.0",
+        "invocation_index": 24,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "Quaternion",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return",
+        "quaternion_components": {
+          "type": "Quaternion",
+          "components": [
+            0.0,
+            0.0,
+            0.7071067811865476,
+            0.7071067811865476
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 4,
+          "complete": true
+        },
+        "start_after": {
+          "type": "Quaternion",
+          "components": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 4,
+          "complete": true
+        },
+        "end_after": {
+          "type": "Quaternion",
+          "components": [
+            0.0,
+            0.0,
+            0.7071067811865476,
+            0.7071067811865476
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 4,
+          "complete": true
+        },
+        "input_quaternions_preserved": true
+      },
+      {
+        "historical_identity": "hou.Quaternion.rotate",
+        "label": "slerp_1.0_basis_0",
+        "invocation_index": 25,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "Vector3",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return",
+        "components": {
+          "type": "Vector3",
+          "components": [
+            0.0,
+            1.0000000000000002,
+            0.0
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 3,
+          "complete": true
+        },
+        "expected_components": [
+          6.123233995736766e-17,
+          1.0,
+          0.0
+        ],
+        "literal_oracle_passed": true
+      },
+      {
+        "historical_identity": "hou.Quaternion.rotate",
+        "label": "slerp_1.0_basis_1",
+        "invocation_index": 26,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "Vector3",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return",
+        "components": {
+          "type": "Vector3",
+          "components": [
+            -1.0000000000000002,
+            0.0,
+            0.0
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 3,
+          "complete": true
+        },
+        "expected_components": [
+          -1.0,
+          6.123233995736766e-17,
+          0.0
+        ],
+        "literal_oracle_passed": true
+      },
+      {
+        "historical_identity": "hou.Quaternion.rotate",
+        "label": "slerp_1.0_basis_2",
+        "invocation_index": 27,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "Vector3",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return",
+        "components": {
+          "type": "Vector3",
+          "components": [
+            0.0,
+            0.0,
+            1.0000000000000002
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 3,
+          "complete": true
+        },
+        "expected_components": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "literal_oracle_passed": true
+      },
+      {
+        "historical_identity": "hou.Quaternion.extractRotationMatrix3",
+        "label": "identity_matrix_extraction",
+        "invocation_index": 28,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "Matrix3",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return",
+        "matrix_components": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 9,
+          "items": [
+            {
+              "type": "float",
+              "path": "$[0]",
+              "capture_complete": true,
+              "value": 1.0
+            },
+            {
+              "type": "float",
+              "path": "$[1]",
+              "capture_complete": true,
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "path": "$[2]",
+              "capture_complete": true,
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "path": "$[3]",
+              "capture_complete": true,
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "path": "$[4]",
+              "capture_complete": true,
+              "value": 1.0
+            },
+            {
+              "type": "float",
+              "path": "$[5]",
+              "capture_complete": true,
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "path": "$[6]",
+              "capture_complete": true,
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "path": "$[7]",
+              "capture_complete": true,
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "path": "$[8]",
+              "capture_complete": true,
+              "value": 1.0
+            }
+          ]
+        }
+      },
+      {
+        "historical_identity": "hou.Quaternion.extractAngleAxis",
+        "label": "identity_angle_axis_extraction",
+        "invocation_index": 29,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "tuple",
+          "path": "$",
+          "capture_complete": true,
+          "length": 2,
+          "items": [
+            {
+              "type": "float",
+              "path": "$[0]",
+              "capture_complete": true,
+              "value": 0.0
+            },
+            {
+              "type": "Vector3",
+              "path": "$[1]",
+              "capture_complete": true
+            }
+          ]
+        },
+        "outcome": "return",
+        "angle_type": "float",
+        "angle": 0.0,
+        "axis_components": {
+          "type": "Vector3",
+          "components": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 3,
+          "complete": true
+        },
+        "identity_rotation_passed": true
+      },
+      {
+        "historical_identity": "hou.Quaternion.extractEulerRotates",
+        "label": "identity_euler_xyz_extraction",
+        "invocation_index": 30,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "Vector3",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return",
+        "euler_components": {
+          "type": "Vector3",
+          "components": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "component_types": [
+            "float",
+            "float",
+            "float"
+          ],
+          "length": 3,
+          "complete": true
+        },
+        "reconstructed_basis": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    ],
+    "cases": [
+      {
+        "case": "identity_matrix3",
+        "stage": "constructor",
+        "constructor": {
+          "type": "Quaternion",
+          "path": "$",
+          "capture_complete": true
+        },
+        "gate_passed": true
+      },
+      {
+        "case": "positive_z_angle_axis",
+        "stage": "constructor",
+        "constructor": {
+          "type": "Quaternion",
+          "path": "$",
+          "capture_complete": true
+        },
+        "gate_passed": true
+      },
+      {
+        "case": "x_to_y",
+        "stage": "constructor",
+        "constructor": {
+          "type": "Quaternion",
+          "path": "$",
+          "capture_complete": true
+        },
+        "gate_passed": true
+      },
+      {
+        "case": "positive_z_euler_xyz",
+        "stage": "constructor",
+        "constructor": {
+          "type": "Quaternion",
+          "path": "$",
+          "capture_complete": true
+        },
+        "gate_passed": true
+      }
+    ],
+    "absolute_tolerance": 1e-06,
+    "input_preservation": {
+      "repository/docs/adr/0001-houdini-integration.md": true,
+      "houdini/annotations/hou.pyi": true,
+      "houdini/stubs/hou-stubs/__init__.pyi": true,
+      "houdini/tests/integration/hou_retained_cleanup_native.py": true,
+      "HFS/houdini/python3.13libs/hou.py": true,
+      "HFS/houdini/python3.13libs/_hou.so": true,
+      "HFS/houdini/python3.13libs/_pdg.so": true,
+      "external-evidence/quaternion_rotation_native.py": true,
+      "external-evidence/quaternion_rotation_positive.py": true,
+      "external-evidence/quaternion_rotation_negative.py": true,
+      "external-evidence/quaternion-rotation-priority-review-20261208.json": true,
+      "HFS/toolkit/include/HOM/HOM_Quaternion.h": true
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "native_process": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 14.229082440957427,
+    "plan_sha256": "a9e911da576dd882ca64e6a37b73145a93f4d5682af186ff6f8f52ec77d71e1b",
+    "source_revision": "520463214dd0d38eff95b8f5d1b807848188f05f",
+    "root": "external-evidence/quaternion-rotation-46f4bbccabd044dc90ce657871bab443",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "105f5d6a26563503423654480fae963115b8492d72df21d00b85f5b22dd8a1a2",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "86ea329e8da2d00083eed83b36e5536f3c7b52c71ae252e6a64e98991a854be6",
+    "source_input_custody_unchanged": true
+  },
+  "native_method_invocations": 31,
+  "native_attempts": 1,
+  "native_attempts_passed": 1,
+  "native_attempts_failed": 0,
+  "installed_static": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/quaternion-rotation-installed-20261208/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/quaternion_rotation_positive.py",
+      "external-evidence/quaternion_rotation_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "provider": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+    "provider_sha256": "98db6b491c4cdfe58743e13a92657d63c1394329c837c2a246b6f5a31796941e",
+    "provider_log_lines": [
+      "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+    ],
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "d2a49927b039560de160dd4d88ee0d1ad3c6b8b7908858f1d01bbca1171b5011",
+    "diagnostics": [
+      [
+        "quaternion_rotation_negative.py",
+        4,
+        27,
+        "arg-type"
+      ],
+      [
+        "quaternion_rotation_negative.py",
+        5,
+        22,
+        "arg-type"
+      ],
+      [
+        "quaternion_rotation_negative.py",
+        6,
+        20,
+        "arg-type"
+      ],
+      [
+        "quaternion_rotation_negative.py",
+        7,
+        43,
+        "arg-type"
+      ],
+      [
+        "quaternion_rotation_negative.py",
+        8,
+        16,
+        "arg-type"
+      ],
+      [
+        "quaternion_rotation_negative.py",
+        9,
+        5,
+        "call-arg"
+      ],
+      [
+        "quaternion_rotation_negative.py",
+        10,
+        5,
+        "call-arg"
+      ],
+      [
+        "quaternion_rotation_negative.py",
+        11,
+        27,
+        "arg-type"
+      ],
+      [
+        "quaternion_rotation_negative.py",
+        12,
+        14,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "quaternion_rotation_negative.py",
+        4,
+        27,
+        "arg-type"
+      ],
+      [
+        "quaternion_rotation_negative.py",
+        5,
+        22,
+        "arg-type"
+      ],
+      [
+        "quaternion_rotation_negative.py",
+        6,
+        20,
+        "arg-type"
+      ],
+      [
+        "quaternion_rotation_negative.py",
+        7,
+        43,
+        "arg-type"
+      ],
+      [
+        "quaternion_rotation_negative.py",
+        8,
+        16,
+        "arg-type"
+      ],
+      [
+        "quaternion_rotation_negative.py",
+        9,
+        5,
+        "call-arg"
+      ],
+      [
+        "quaternion_rotation_negative.py",
+        10,
+        5,
+        "call-arg"
+      ],
+      [
+        "quaternion_rotation_negative.py",
+        11,
+        27,
+        "arg-type"
+      ],
+      [
+        "quaternion_rotation_negative.py",
+        12,
+        14,
+        "arg-type"
+      ]
+    ],
+    "positive_assertions": 9,
+    "annotation_exclusions": 9,
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "preserved_installed_regressions": [
+      {
+        "file": "clone-image-size-final-installed-20261208/report.json",
+        "sha256": "e237e5eb0124c8d78b48144959fa67215a90bc26ab219a0078728f7c7fe79b57",
+        "passed": true
+      },
+      {
+        "file": "clone-image-size-default-installed-20261208/report.json",
+        "sha256": "6c97682e74e6f4b994c617a72d2fe6861f42bc18b2ecbee772bd5e2ab3923ea0",
+        "passed": true
+      }
+    ],
+    "limits": "Actual installed default consumer, nine quaternion rotation return assertions and nine wrong-argument exclusions only. Prior two-profile full regressions/provider/export results retained under unchanged wheel/source bytes; not rerun. Static exclusions are not native refusals.",
+    "input_custody_unchanged": true
+  },
+  "independent_outcome_review": {
+    "actor": "reviewer",
+    "role": "reviewer",
+    "verdict": "Go",
+    "source_revision": "520463214dd0d38eff95b8f5d1b807848188f05f",
+    "recorder_sha256": "bec105819bc837c065700826c9ea1ef6d74b853cb6a8411361217631f78db46f",
+    "input_sha256": {
+      "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi": "98db6b491c4cdfe58743e13a92657d63c1394329c837c2a246b6f5a31796941e",
+      "external-evidence/candidate/houdini/.venv/pyvenv.cfg": "a96301341587980f8cb3e00e9e0177e35abdfed240006aafe06ba7fd5ab18801",
+      "external-evidence/clone-image-size-default-installed-20261208/report.json": "6c97682e74e6f4b994c617a72d2fe6861f42bc18b2ecbee772bd5e2ab3923ea0",
+      "external-evidence/clone-image-size-final-installed-20261208/report.json": "e237e5eb0124c8d78b48144959fa67215a90bc26ab219a0078728f7c7fe79b57",
+      "external-evidence/clone-image-size-installed-baseline-20261208/report.json": "ad4085662a813185ab75e06206f74690e00991ac0033b28fbbb6bdebe7aedd6e",
+      "external-evidence/clone-image-size-wheel-20261208/types_houdini-22.0.508.2-py3-none-any.whl": "d2a49927b039560de160dd4d88ee0d1ad3c6b8b7908858f1d01bbca1171b5011",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini": "38178680a889efaec1f8e28514e7aa1588e29aa2d39cbe40f11e633f136d4913",
+      "external-evidence/quaternion-rotation-46f4bbccabd044dc90ce657871bab443/native.json": "bb51cca048e91bdf081ee50181452a098fe21ff0691f0c8fe351a7c0baedf7f8",
+      "external-evidence/quaternion-rotation-46f4bbccabd044dc90ce657871bab443/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "external-evidence/quaternion-rotation-46f4bbccabd044dc90ce657871bab443/receipt.json": "86ea329e8da2d00083eed83b36e5536f3c7b52c71ae252e6a64e98991a854be6",
+      "external-evidence/quaternion-rotation-inputs-20261208.json": "a9e911da576dd882ca64e6a37b73145a93f4d5682af186ff6f8f52ec77d71e1b",
+      "external-evidence/quaternion-rotation-installed-20261208/process.json": "59212a20ca6bda6b8eac3427e9bfa87fc1a48e0c64e0eee3bc7a88a05a201f87",
+      "external-evidence/quaternion-rotation-installed-20261208/report.json": "db4393ab87d147f1c6d067de75fc50081fe07d2485e1c7e85a8c27164dcaee73",
+      "external-evidence/quaternion-rotation-installed-20261208/stderr": "00e52a815aa537b9ed3eade6b31a70178f496f9d5facb7d1d12400063b1240f8",
+      "external-evidence/quaternion-rotation-installed-20261208/stdout": "dfa75726ab0243e1b21fd10509f9d1ecfe6e5bd7a893d76390b5e3918678f4b9",
+      "external-evidence/quaternion-rotation-installed-final-review-20261208.json": "b14caa45bf1ae63ab2ef83690d01d668e452e56cca7582d49c6298dca18b1f6e",
+      "external-evidence/quaternion-rotation-installed-inputs-20261208.json": "d92c85d7d56f8d5899e89666fe368c9c303fb2d02b20ad773e1f1fc8e836fd1f",
+      "external-evidence/quaternion-rotation-native-execution-review-20261208.json": "5babe747f4654f86b0f365f88eeb361bb991188640c176464cc064f0617c0cf1",
+      "external-evidence/quaternion-rotation-native-execution-review-r2-20261208.json": "3e06a82ca9362b86e670cb6b7cde94ea0dcbb9261845598588cff3ebca07894c",
+      "external-evidence/quaternion-rotation-native-run-result-20261208.json": "eb929f8ef5046455aca4c2d58819997aad9fba4f18abb289490dacdf8f1299a5",
+      "external-evidence/quaternion-rotation-priority-review-20261208.json": "865aba087b074a572ed7c970ab0abc0d63baf6eab0d7040ceab22e2010b55e0a",
+      "external-evidence/quaternion-rotation-task-20261208.json": "846caacbebeefabddc851a0a1000808cf618f3efe6e7f108976407ba0372beb2",
+      "external-evidence/quaternion-rotation-task-outcome-snapshot-20261208.json": "846caacbebeefabddc851a0a1000808cf618f3efe6e7f108976407ba0372beb2",
+      "external-evidence/quaternion_rotation_native.py": "1ed0fef7ead03af4f1a1b57e35bd7a74018490e0bec6738cde892645f86b43e4",
+      "external-evidence/quaternion_rotation_native_pre_review_repair.py": "56d86027f423bccc73756bbd3334cd7931e4a6be94809a25668477bf407f841d",
+      "external-evidence/quaternion_rotation_negative.py": "5dd0cbb0f72a1433dc8c5cb27228b926afc63182576d12f5b254d7209802f71c",
+      "external-evidence/quaternion_rotation_positive.py": "9e9f3e66652182959d0c5c2c36f0ab86e0d9b5cf1f2ec9ff3d75878e6e7b8a37",
+      "external-evidence/record_quaternion_rotation.py": "bec105819bc837c065700826c9ea1ef6d74b853cb6a8411361217631f78db46f",
+      "external-evidence/run_quaternion_rotation_installed.py": "a8995347fe2aeacb370c2f9f8f6b05556ed2b3ff0be6e25f9efb9dd1409a7cfc",
+      "external-evidence/run_quaternion_rotation_native.py": "105f5d6a26563503423654480fae963115b8492d72df21d00b85f5b22dd8a1a2",
+      "repository/docs/adr/0001-houdini-integration.md": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471",
+      "houdini/annotate/README.md": "096d0ee6bc899f2029e806c8603b8ca3ea421dde94c5dea96bf0870ab848e9f6",
+      "houdini/annotate/public-integration-map.json": "57077dc9a68c058c605707ca2e64f8baa7b41d2db89501fb96debf5494c6f937",
+      "houdini/annotations/hou.pyi": "3dc478853ffac2b7a8b4ee063e26a74db4376a8dbb410fbf65cf58eecf58a8f4",
+      "houdini/stubs/hou-stubs/__init__.pyi": "98db6b491c4cdfe58743e13a92657d63c1394329c837c2a246b6f5a31796941e",
+      "houdini/tests/integration/annotation-priority-audit.json": "0a9c7a88c1baac752f180155cfb73af25a5b6be1ddcd2175875e2a9aa96b1fb3",
+      "houdini/tests/integration/hou_retained_cleanup_native.py": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+      "HFS/houdini/python3.13libs/_hou.so": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+      "HFS/houdini/python3.13libs/_pdg.so": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+      "HFS/houdini/python3.13libs/hou.py": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+      "HFS/toolkit/include/HOM/HOM_Quaternion.h": "3594a2a286787d6c355a37188539ba17fda6b4cbd101ca931c09c1f80f56b0e5",
+      "external-preparation/record_numeric_comparison.py": "1c98a2b23b3e428cc4b1b57908a9cf1c3d53ca6636d53086b98dd5a4971a2523"
+    },
+    "assessment": [
+      "Actual single native attempt passed in 14.229082440957427 seconds:31 returns partitioned among nine defining owners, four setter cases,21 selected rotate calls,three interpolation fractions and three identity extractors. Independent literal/trigonometric basis expectations match actual complete finite observations within absolute1e-6/relative0.",
+      "Ten local fixtures and returned values remain owned within the child. Time0/FPS24,scene,PDGcontexts,alarm,source/input hashes,owned process and license endpoint custody pass. Source/provider/default/receiver bindings are all true.",
+      "Actual focused installed run has nine accepted exact return assertions and nine predeclared diagnostics at the exact AST-checked locations. Raw process/command/stdout/stderr and actual hou provider match the report;2165 actual source/wheel/consumer file bytes match unchanged wheel. No build/install/full-regression replay.",
+      "The original native NoGo and exact refused child are preserved as pre-execution history; r2 is the only actual native attempt. No failed native attempt is claimed. Nine first native and installed links may be recorded,1033/1085,with166 typing total and other cohorts unchanged."
+    ],
+    "limits": [
+      "Identity Matrix3 only;identity angle-axis and Euler extraction do not prove canonical representations or nonzero matrix conventions.",
+      "Quarter-turn normalized inputs and interpolation fractions0/.5/1 only;no broad accuracy,arbitrary order,antiparallel,invalid-native-input or rotation-composition claim.",
+      "Zero newly typed owners,signature changes or public discoveries;all four milestones open and full public unique denominator unknown. Direct public hou scope only;no support-module expansion.",
+      "Actual recording and deterministic delivery verification remain to be performed by the sole writer;this review contains no output hashes to avoid circular evidence."
+    ]
+  },
+  "exercise_ref": {
+    "file": "tests/integration/quaternion_rotation_native.py",
+    "sha256": "1ed0fef7ead03af4f1a1b57e35bd7a74018490e0bec6738cde892645f86b43e4"
+  },
+  "caller_refs": [
+    {
+      "file": "tests/integration/quaternion_rotation_positive.py",
+      "sha256": "9e9f3e66652182959d0c5c2c36f0ab86e0d9b5cf1f2ec9ff3d75878e6e7b8a37"
+    },
+    {
+      "file": "tests/integration/quaternion_rotation_negative.py",
+      "sha256": "5dd0cbb0f72a1433dc8c5cb27228b926afc63182576d12f5b254d7209802f71c"
+    }
+  ],
+  "raw_report_fingerprints": {
+    "quaternion-rotation-inputs-20261208.json": "a9e911da576dd882ca64e6a37b73145a93f4d5682af186ff6f8f52ec77d71e1b",
+    "quaternion-rotation-priority-review-20261208.json": "865aba087b074a572ed7c970ab0abc0d63baf6eab0d7040ceab22e2010b55e0a",
+    "quaternion-rotation-native-execution-review-r2-20261208.json": "3e06a82ca9362b86e670cb6b7cde94ea0dcbb9261845598588cff3ebca07894c",
+    "quaternion-rotation-native-run-result-20261208.json": "eb929f8ef5046455aca4c2d58819997aad9fba4f18abb289490dacdf8f1299a5",
+    "quaternion-rotation-installed-inputs-20261208.json": "d92c85d7d56f8d5899e89666fe368c9c303fb2d02b20ad773e1f1fc8e836fd1f",
+    "quaternion-rotation-installed-final-review-20261208.json": "b14caa45bf1ae63ab2ef83690d01d668e452e56cca7582d49c6298dca18b1f6e",
+    "quaternion-rotation-outcome-review-20261208.json": "388521d867ac317d2302508d2f30827a4f09caa01448eb0ea8925714eeddc79a",
+    "run_quaternion_rotation_native.py": "105f5d6a26563503423654480fae963115b8492d72df21d00b85f5b22dd8a1a2",
+    "run_quaternion_rotation_installed.py": "a8995347fe2aeacb370c2f9f8f6b05556ed2b3ff0be6e25f9efb9dd1409a7cfc",
+    "quaternion-rotation-46f4bbccabd044dc90ce657871bab443/native.json": "bb51cca048e91bdf081ee50181452a098fe21ff0691f0c8fe351a7c0baedf7f8",
+    "quaternion-rotation-46f4bbccabd044dc90ce657871bab443/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "quaternion-rotation-46f4bbccabd044dc90ce657871bab443/receipt.json": "86ea329e8da2d00083eed83b36e5536f3c7b52c71ae252e6a64e98991a854be6",
+    "quaternion-rotation-installed-20261208/report.json": "db4393ab87d147f1c6d067de75fc50081fe07d2485e1c7e85a8c27164dcaee73",
+    "quaternion-rotation-installed-20261208/process.json": "59212a20ca6bda6b8eac3427e9bfa87fc1a48e0c64e0eee3bc7a88a05a201f87",
+    "quaternion-rotation-installed-20261208/stdout": "dfa75726ab0243e1b21fd10509f9d1ecfe6e5bd7a893d76390b5e3918678f4b9",
+    "quaternion-rotation-installed-20261208/stderr": "00e52a815aa537b9ed3eade6b31a70178f496f9d5facb7d1d12400063b1240f8",
+    "quaternion-rotation-native-execution-review-20261208.json": "5babe747f4654f86b0f365f88eeb361bb991188640c176464cc064f0617c0cf1",
+    "quaternion_rotation_native_pre_review_repair.py": "56d86027f423bccc73756bbd3334cd7931e4a6be94809a25668477bf407f841d"
+  },
+  "current_counts": {
+    "historical_native_links": 1033,
+    "historical_installed_links": 1085,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_installed": 7,
+    "new_target_native": 0,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "native_usage_delta": 9,
+    "installed_usage_delta": 9
+  },
+  "completed_ratios": {
+    "selected_native_methods": "9/9",
+    "selected_native_invocations": "31/31",
+    "selected_returns": "31/31",
+    "selected_installed_assertions": "9/9",
+    "static_argument_exclusions": "9/9",
+    "setter_cases": "4/4",
+    "slerp_fractions": "3/3",
+    "basis_rotation_readbacks": "21/21",
+    "identity_extractors": "3/3",
+    "source_wheel_consumer_bytes": "2165/2165",
+    "full_public_unique_denominator": "unknown"
+  },
+  "newly_typed_delta": 0,
+  "existing_signature_improvements": 0,
+  "public_owner_discoveries": 0,
+  "native_usage_delta": 9,
+  "installed_usage_delta": 9,
+  "full_public_denominator_known": false,
+  "limits": [
+    "Nine existing direct public hou.Quaternion methods are exercised through 31 selected invocations, all returning normally. Four independent setter cases cover identity Matrix3, positive-Z quarter-turn angle/axis and explicit xyz Euler values, and positive-X to positive-Y vector alignment. Twelve selected rotate calls check all three basis vectors after those setters. Setup constructors and component/matrix controls earn no owner links.",
+    "Three slerp calls use explicit unit identity and positive-Z quarter-turn endpoints with positive dot product, avoiding half-turn direction ambiguity. Fractions 0, 0.5 and 1 produce independently expected 0, 45 and 90 degree rotation effects, checked by nine additional selected rotate invocations. Both endpoint component snapshots remain unchanged. Quaternion component signs are not a semantic oracle.",
+    "The three extractors use the established identity rotation only. Matrix3 extraction retains all nine finite float components and checks the identity matrix, without inferring nonzero matrix conventions. Angle/axis extraction retains the complete pair, finite float angle and three finite axis components; angle modulo a full turn proves identity, without claiming a canonical angle or meaningful unit axis in this degenerate case. Euler extraction retains three finite floats and reconstructs identity on all three basis vectors with elementary explicit xyz rotations; no unique angle tuple is assumed. Absolute component tolerance is 1e-6 with zero relative tolerance.",
+    "Exact defining wrapper code, defaults, globals, extension targets and bound receivers are checked against retained SDK sources/providers. Bounded observations are retained before guards; incomplete captures, unexpected errors and deadlines fail without fallback. Ten owned local fixtures plus returned objects remain in the isolated child; no allocation reclamation proof. Time, FPS, scene, PDG contexts, alarm, source, process and licensed endpoint state are preserved. No Matrix4 overload, general transform decomposition, antiparallel alignment, arbitrary rotation accuracy, scene channel or UI is tested.",
+    "Actual installed callers check nine exact return annotations and nine constrained wrong-argument exclusions. Static exclusions do not prove native refusal. Actual hou provider and all 2,165 files match across source, wheel and consumer; prior full provider, export and regression reports retain original scope without rerun. No wheel build or installation.",
+    "Zero newly typed owners, existing-signature improvements or public discoveries. Nine additional historical native and installed owner links; cumulative newly typed remains166. Full public unique-owner denominator is unknown; 9,246 mapped/593 selected coarse declarations, 498 live mappings and 499 frozen dispositions remain separate measures.",
+    "ADR0001 principle4 scope is these direct public hou rotation contracts. Retained precision/discovery/public-generation assessments establish no ready higher-priority defect, without claiming exhaustion. Normal public hou.qt owner discovery and Tractor remain held at unchanged prerequisites. Alembic evidence is preserved without rerun; future support-module work requires a concrete hou/pdg dependency or a shared generator uncertainty required by hou/pdg. All four full-goal milestones remain open."
+  ]
+}
