@@ -3935,3 +3935,24 @@ Retained precision/discovery/generation assessments support this finite public c
 Completed: native owners12/12 and invocations71/71, installed assertions12/12, static exclusions3/3, independent geometry/value states6/6, owned clear/readback1/1, source/wheel/consumer bytes2165/2165. Historical native/installed links957/1009; separate new-target installed/native7/0. Zero newly typed/signature improvements.
 
 Resume: Select the next demonstrated public hou/pdg precision, discovery or finite usage gap using existing evidence. Reuse unchanged generation/native/installed proof. Keep full unique denominator unknown and four milestones open; no unrelated bundled module work or unchanged graphical/Tractor probe. Continue the sole-writer linear draft stack without merge or new third-party packages.
+
+
+### Check geometry and primitive intrinsic metadata
+
+Eleven existing public methods read computed geometry and primitive metadata. One owned mutable geometry contains four points, two triangles and six vertices. Seventeen explicit calls cover three primitive-type catalogs and names, values, sizes and read-only flags on the geometry and its first triangle. Calls and distinct owner links are counted separately; setup and readback controls earn no extra owner credit.
+
+Geometry pointcount is the integer 4 and the first triangle vertexcount is the integer 3, each with scalar size 1. Both bounds are exact six-float tuples (0,1,0,1,0,0), in the documented minimum/maximum x,y,z order, with size 6. These values follow independently from literal point positions and triangle connections. Read-only flags are observed booleans; no writable-intrinsic or native-refusal claim.
+
+Primitive names, labels and icon identifiers are complete bounded string tuples for this process, with aligned lengths. Tuples are limited to 256 entries and strings to 128 characters. Their exact ordering, membership, registration completeness and icon rendering or file availability are not established. The catalog is not a public callable-owner inventory and earns no discovery credit.
+
+The actual Polygon receiver resolves the four selected methods to the verified Prim defining functions. Before and after the reads, counts, literal point positions and both triangle connections are preserved. The owned geometry is cleared with zero counts; scene, PDG contexts, alarm, source, process and licensing endpoint state are preserved. One licensed two-core child only; no nodes, cooking, UI, jobs or services.
+
+The actual installed consumer passes eleven exact return assertions, two narrowed integer-use assertions and six wrong-name argument exclusions. Static exclusions do not prove native refusal. The actual hou provider and all 2,165 files match across source, wheel and consumer. Prior full provider, export and regression reports retain their original scope without rerun. No wheel build or installation.
+
+Zero newly typed unique owners, signature improvements or public discoveries. Eleven additional historical native and installed owner links; the cumulative newly typed count remains 166. The full unique public-owner denominator is unknown. The 9,246 mapped and 593 selected coarse declarations, 498 live mappings and 499 frozen dispositions remain separate measurements.
+
+Existing precision, discovery and public-generation assessments support this finite task without showing that those milestones are exhausted. Graphical and Tractor prerequisites remain unchanged and held. Only direct public hou contracts are selected; Alembic evidence is preserved without rerun or support-module expansion. Packed, volume, custom HDK, dictionary-helper, missing-name and writable-intrinsic behavior remain outside this task. All four full-goal milestones remain open.
+
+Completed: native owners11/11 and invocations17/17, installed assertions13/13, static exclusions6/6, independent geometry states2/2, owned clear/readback1/1, source/wheel/consumer bytes2165/2165. Historical native/installed links968/1020; separate new-target installed/native7/0. Zero newly typed/signature improvements.
+
+Resume: Select the next demonstrated public hou/pdg precision, discovery or finite usage gap using existing evidence. Reuse unchanged generation/native/installed proof. Keep full unique denominator unknown and four milestones open; no unrelated bundled module work or unchanged graphical/Tractor probe. Continue the sole-writer linear draft stack without merge or new third-party packages.
