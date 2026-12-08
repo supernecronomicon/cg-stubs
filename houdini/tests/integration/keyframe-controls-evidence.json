@@ -1,0 +1,2609 @@
+{
+  "schema": 1,
+  "version": "22.0.508",
+  "task": "Check numerical keyframe values and curve controls",
+  "passed": true,
+  "source_revision": "522e6f46e61f039d1a37edd2845d525c5839c232",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/556",
+  "functions": [
+    "hou.Keyframe.evaluatedType",
+    "hou.Keyframe.setValue",
+    "hou.Keyframe.value",
+    "hou.Keyframe.isValueSet",
+    "hou.Keyframe.setInValue",
+    "hou.Keyframe.unsetInValue",
+    "hou.Keyframe.inValue",
+    "hou.Keyframe.isValueTied",
+    "hou.Keyframe.isValueUsed",
+    "hou.Keyframe.useValue",
+    "hou.Keyframe.setSlope",
+    "hou.Keyframe.slope",
+    "hou.Keyframe.isSlopeSet",
+    "hou.Keyframe.isSlopeUsed",
+    "hou.Keyframe.useSlope",
+    "hou.Keyframe.isSlopeAuto",
+    "hou.Keyframe.setSlopeAuto",
+    "hou.Keyframe.setInSlope",
+    "hou.Keyframe.unsetInSlope",
+    "hou.Keyframe.inSlope",
+    "hou.Keyframe.isSlopeTied",
+    "hou.Keyframe.isInSlopeAuto",
+    "hou.Keyframe.setInSlopeAuto",
+    "hou.Keyframe.setAccel",
+    "hou.Keyframe.accel",
+    "hou.Keyframe.isAccelSet",
+    "hou.Keyframe.isAccelUsed",
+    "hou.Keyframe.useAccel",
+    "hou.Keyframe.setInAccel",
+    "hou.Keyframe.unsetInAccel",
+    "hou.Keyframe.inAccel",
+    "hou.Keyframe.isAccelTied",
+    "hou.Keyframe.interpretAccelAsRatio",
+    "hou.Keyframe.isAccelInterpretedAsRatio"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "90f18197f5023c6bbc43855a11de647127e97f4239222d0a8af384604bc98541",
+    "plan_sha256": "efc754fe505744dc3035e12d17bafebdb0a921796ec2a336724ed0e7f2cb948d",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "Keyframe.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe_swiginit": {
+        "builtin_target": true
+      },
+      "Keyframe.evaluatedType": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.setValue": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.value": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.isValueSet": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.setInValue": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.unsetInValue": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.inValue": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.isValueTied": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.isValueUsed": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.useValue": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.setSlope": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.slope": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.isSlopeSet": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.isSlopeUsed": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.useSlope": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.isSlopeAuto": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.setSlopeAuto": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.setInSlope": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.unsetInSlope": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.inSlope": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.isSlopeTied": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.isInSlopeAuto": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.setInSlopeAuto": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.setAccel": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.accel": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.isAccelSet": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.isAccelUsed": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.useAccel": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.setInAccel": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.unsetInAccel": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.inAccel": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.isAccelTied": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.interpretAccelAsRatio": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Keyframe.isAccelInterpretedAsRatio": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "methods": [
+      {
+        "historical_identity": "hou.Keyframe.evaluatedType",
+        "gate_passed": true,
+        "calls": [
+          0
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.setValue",
+        "gate_passed": true,
+        "calls": [
+          8
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.value",
+        "gate_passed": true,
+        "calls": [
+          2,
+          4,
+          9,
+          18
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isValueSet",
+        "gate_passed": true,
+        "calls": [
+          1,
+          6
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.setInValue",
+        "gate_passed": true,
+        "calls": [
+          3
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.unsetInValue",
+        "gate_passed": true,
+        "calls": [
+          15
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.inValue",
+        "gate_passed": true,
+        "calls": [
+          5,
+          10,
+          17
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isValueTied",
+        "gate_passed": true,
+        "calls": [
+          7,
+          16
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isValueUsed",
+        "gate_passed": true,
+        "calls": [
+          12,
+          14
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.useValue",
+        "gate_passed": true,
+        "calls": [
+          11,
+          13
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.setSlope",
+        "gate_passed": true,
+        "calls": [
+          26
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.slope",
+        "gate_passed": true,
+        "calls": [
+          20,
+          22,
+          27,
+          36
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isSlopeSet",
+        "gate_passed": true,
+        "calls": [
+          19,
+          24
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isSlopeUsed",
+        "gate_passed": true,
+        "calls": [
+          30,
+          32
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.useSlope",
+        "gate_passed": true,
+        "calls": [
+          29,
+          31
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isSlopeAuto",
+        "gate_passed": true,
+        "calls": [
+          38,
+          40
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.setSlopeAuto",
+        "gate_passed": true,
+        "calls": [
+          37,
+          39
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.setInSlope",
+        "gate_passed": true,
+        "calls": [
+          21
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.unsetInSlope",
+        "gate_passed": true,
+        "calls": [
+          33
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.inSlope",
+        "gate_passed": true,
+        "calls": [
+          23,
+          28,
+          35
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isSlopeTied",
+        "gate_passed": true,
+        "calls": [
+          25,
+          34
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isInSlopeAuto",
+        "gate_passed": true,
+        "calls": [
+          42,
+          44
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.setInSlopeAuto",
+        "gate_passed": true,
+        "calls": [
+          41,
+          43
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.setAccel",
+        "gate_passed": true,
+        "calls": [
+          54
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.accel",
+        "gate_passed": true,
+        "calls": [
+          48,
+          50,
+          55,
+          64
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isAccelSet",
+        "gate_passed": true,
+        "calls": [
+          47,
+          52
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isAccelUsed",
+        "gate_passed": true,
+        "calls": [
+          58,
+          60
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.useAccel",
+        "gate_passed": true,
+        "calls": [
+          57,
+          59
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.setInAccel",
+        "gate_passed": true,
+        "calls": [
+          49
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.unsetInAccel",
+        "gate_passed": true,
+        "calls": [
+          61
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.inAccel",
+        "gate_passed": true,
+        "calls": [
+          51,
+          56,
+          63
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isAccelTied",
+        "gate_passed": true,
+        "calls": [
+          53,
+          62
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.interpretAccelAsRatio",
+        "gate_passed": true,
+        "calls": [
+          45,
+          65
+        ],
+        "stage": "passed"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isAccelInterpretedAsRatio",
+        "gate_passed": true,
+        "calls": [
+          46,
+          66
+        ],
+        "stage": "passed"
+      }
+    ],
+    "cleanup": {
+      "owned_unattached_keyframes": 3,
+      "disposal_boundary": "Owned local objects discarded when isolated child exits; no allocation reclamation proof.",
+      "time_observed": {
+        "type": "float",
+        "value": 0.0
+      },
+      "time_preserved": true,
+      "fps_observed": {
+        "type": "float",
+        "value": 24.0
+      },
+      "fps_preserved": true,
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "owned_object_cleanup_errors": [],
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "target_calls_expected": 67,
+    "target_owners_expected": 34,
+    "runtime_version": "22.0.508",
+    "setup": {
+      "stage": "initial_fps",
+      "initial_time": {
+        "type": "float",
+        "path": "$",
+        "capture_complete": true,
+        "value": 0.0
+      },
+      "initial_fps": {
+        "type": "float",
+        "path": "$",
+        "capture_complete": true,
+        "value": 24.0
+      }
+    },
+    "target_invocations": [
+      {
+        "historical_identity": "hou.Keyframe.evaluatedType",
+        "label": "numeric_type",
+        "invocation_index": 0,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "EnumValue",
+          "path": "$",
+          "capture_complete": true
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isValueSet",
+        "label": "initially_unset",
+        "invocation_index": 1,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "bool",
+          "path": "$",
+          "capture_complete": true,
+          "value": false
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.value",
+        "label": "initial_outgoing_unset",
+        "invocation_index": 2,
+        "expected_exception": true,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "exception": {
+          "type": "KeyframeValueNotSet",
+          "module": "hou",
+          "matches_KeyframeValueNotSet": true
+        },
+        "outcome": "expected_exception"
+      },
+      {
+        "historical_identity": "hou.Keyframe.setInValue",
+        "label": "initialize_incoming",
+        "invocation_index": 3,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.value",
+        "label": "incoming_initializes_outgoing",
+        "invocation_index": 4,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "float",
+          "path": "$",
+          "capture_complete": true,
+          "value": -2.5
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.inValue",
+        "label": "stored_incoming",
+        "invocation_index": 5,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "float",
+          "path": "$",
+          "capture_complete": true,
+          "value": -2.5
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isValueSet",
+        "label": "now_set",
+        "invocation_index": 6,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "bool",
+          "path": "$",
+          "capture_complete": true,
+          "value": true
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isValueTied",
+        "label": "untied_after_incoming",
+        "invocation_index": 7,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "bool",
+          "path": "$",
+          "capture_complete": true,
+          "value": false
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.setValue",
+        "label": "set_outgoing_literal",
+        "invocation_index": 8,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.value",
+        "label": "stored_outgoing",
+        "invocation_index": 9,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "float",
+          "path": "$",
+          "capture_complete": true,
+          "value": 1.25
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.inValue",
+        "label": "incoming_unchanged_by_outgoing_set",
+        "invocation_index": 10,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "float",
+          "path": "$",
+          "capture_complete": true,
+          "value": -2.5
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.useValue",
+        "label": "set_used_False",
+        "invocation_index": 11,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isValueUsed",
+        "label": "used_False",
+        "invocation_index": 12,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "bool",
+          "path": "$",
+          "capture_complete": true,
+          "value": false
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.useValue",
+        "label": "set_used_True",
+        "invocation_index": 13,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isValueUsed",
+        "label": "used_True",
+        "invocation_index": 14,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "bool",
+          "path": "$",
+          "capture_complete": true,
+          "value": true
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.unsetInValue",
+        "label": "unset_incoming",
+        "invocation_index": 15,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isValueTied",
+        "label": "tied_after_unset",
+        "invocation_index": 16,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "bool",
+          "path": "$",
+          "capture_complete": true,
+          "value": true
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.inValue",
+        "label": "incoming_unset_error",
+        "invocation_index": 17,
+        "expected_exception": true,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "exception": {
+          "type": "KeyframeValueNotSet",
+          "module": "hou",
+          "matches_KeyframeValueNotSet": true
+        },
+        "outcome": "expected_exception"
+      },
+      {
+        "historical_identity": "hou.Keyframe.value",
+        "label": "outgoing_preserved_after_unset",
+        "invocation_index": 18,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "float",
+          "path": "$",
+          "capture_complete": true,
+          "value": 1.25
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isSlopeSet",
+        "label": "initially_unset",
+        "invocation_index": 19,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "bool",
+          "path": "$",
+          "capture_complete": true,
+          "value": false
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.slope",
+        "label": "initial_outgoing_unset",
+        "invocation_index": 20,
+        "expected_exception": true,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "exception": {
+          "type": "KeyframeValueNotSet",
+          "module": "hou",
+          "matches_KeyframeValueNotSet": true
+        },
+        "outcome": "expected_exception"
+      },
+      {
+        "historical_identity": "hou.Keyframe.setInSlope",
+        "label": "initialize_incoming",
+        "invocation_index": 21,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.slope",
+        "label": "incoming_initializes_outgoing",
+        "invocation_index": 22,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "float",
+          "path": "$",
+          "capture_complete": true,
+          "value": -0.5
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.inSlope",
+        "label": "stored_incoming",
+        "invocation_index": 23,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "float",
+          "path": "$",
+          "capture_complete": true,
+          "value": -0.5
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isSlopeSet",
+        "label": "now_set",
+        "invocation_index": 24,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "bool",
+          "path": "$",
+          "capture_complete": true,
+          "value": true
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isSlopeTied",
+        "label": "untied_after_incoming",
+        "invocation_index": 25,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "bool",
+          "path": "$",
+          "capture_complete": true,
+          "value": false
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.setSlope",
+        "label": "set_outgoing_literal",
+        "invocation_index": 26,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.slope",
+        "label": "stored_outgoing",
+        "invocation_index": 27,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "float",
+          "path": "$",
+          "capture_complete": true,
+          "value": 0.75
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.inSlope",
+        "label": "incoming_unchanged_by_outgoing_set",
+        "invocation_index": 28,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "float",
+          "path": "$",
+          "capture_complete": true,
+          "value": -0.5
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.useSlope",
+        "label": "set_used_False",
+        "invocation_index": 29,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isSlopeUsed",
+        "label": "used_False",
+        "invocation_index": 30,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "bool",
+          "path": "$",
+          "capture_complete": true,
+          "value": false
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.useSlope",
+        "label": "set_used_True",
+        "invocation_index": 31,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isSlopeUsed",
+        "label": "used_True",
+        "invocation_index": 32,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "bool",
+          "path": "$",
+          "capture_complete": true,
+          "value": true
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.unsetInSlope",
+        "label": "unset_incoming",
+        "invocation_index": 33,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isSlopeTied",
+        "label": "tied_after_unset",
+        "invocation_index": 34,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "bool",
+          "path": "$",
+          "capture_complete": true,
+          "value": true
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.inSlope",
+        "label": "incoming_unset_error",
+        "invocation_index": 35,
+        "expected_exception": true,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "exception": {
+          "type": "KeyframeValueNotSet",
+          "module": "hou",
+          "matches_KeyframeValueNotSet": true
+        },
+        "outcome": "expected_exception"
+      },
+      {
+        "historical_identity": "hou.Keyframe.slope",
+        "label": "outgoing_preserved_after_unset",
+        "invocation_index": 36,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "float",
+          "path": "$",
+          "capture_complete": true,
+          "value": 0.75
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.setSlopeAuto",
+        "label": "set_isSlopeAuto_False",
+        "invocation_index": 37,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isSlopeAuto",
+        "label": "isSlopeAuto_False",
+        "invocation_index": 38,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "bool",
+          "path": "$",
+          "capture_complete": true,
+          "value": false
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.setSlopeAuto",
+        "label": "set_isSlopeAuto_True",
+        "invocation_index": 39,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isSlopeAuto",
+        "label": "isSlopeAuto_True",
+        "invocation_index": 40,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "bool",
+          "path": "$",
+          "capture_complete": true,
+          "value": true
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.setInSlopeAuto",
+        "label": "set_isInSlopeAuto_False",
+        "invocation_index": 41,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isInSlopeAuto",
+        "label": "isInSlopeAuto_False",
+        "invocation_index": 42,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "bool",
+          "path": "$",
+          "capture_complete": true,
+          "value": false
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.setInSlopeAuto",
+        "label": "set_isInSlopeAuto_True",
+        "invocation_index": 43,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isInSlopeAuto",
+        "label": "isInSlopeAuto_True",
+        "invocation_index": 44,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "bool",
+          "path": "$",
+          "capture_complete": true,
+          "value": true
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.interpretAccelAsRatio",
+        "label": "disable_ratio",
+        "invocation_index": 45,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isAccelInterpretedAsRatio",
+        "label": "ratio_disabled",
+        "invocation_index": 46,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "bool",
+          "path": "$",
+          "capture_complete": true,
+          "value": false
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isAccelSet",
+        "label": "initially_unset",
+        "invocation_index": 47,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "bool",
+          "path": "$",
+          "capture_complete": true,
+          "value": false
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.accel",
+        "label": "initial_outgoing_unset",
+        "invocation_index": 48,
+        "expected_exception": true,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "exception": {
+          "type": "KeyframeValueNotSet",
+          "module": "hou",
+          "matches_KeyframeValueNotSet": true
+        },
+        "outcome": "expected_exception"
+      },
+      {
+        "historical_identity": "hou.Keyframe.setInAccel",
+        "label": "initialize_incoming",
+        "invocation_index": 49,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.accel",
+        "label": "incoming_initializes_outgoing",
+        "invocation_index": 50,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "float",
+          "path": "$",
+          "capture_complete": true,
+          "value": 0.5
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.inAccel",
+        "label": "stored_incoming",
+        "invocation_index": 51,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "float",
+          "path": "$",
+          "capture_complete": true,
+          "value": 0.5
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isAccelSet",
+        "label": "now_set",
+        "invocation_index": 52,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "bool",
+          "path": "$",
+          "capture_complete": true,
+          "value": true
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isAccelTied",
+        "label": "untied_after_incoming",
+        "invocation_index": 53,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "bool",
+          "path": "$",
+          "capture_complete": true,
+          "value": false
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.setAccel",
+        "label": "set_outgoing_literal",
+        "invocation_index": 54,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.accel",
+        "label": "stored_outgoing",
+        "invocation_index": 55,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "float",
+          "path": "$",
+          "capture_complete": true,
+          "value": 1.5
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.inAccel",
+        "label": "incoming_unchanged_by_outgoing_set",
+        "invocation_index": 56,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "float",
+          "path": "$",
+          "capture_complete": true,
+          "value": 0.5
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.useAccel",
+        "label": "set_used_False",
+        "invocation_index": 57,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isAccelUsed",
+        "label": "used_False",
+        "invocation_index": 58,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "bool",
+          "path": "$",
+          "capture_complete": true,
+          "value": false
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.useAccel",
+        "label": "set_used_True",
+        "invocation_index": 59,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isAccelUsed",
+        "label": "used_True",
+        "invocation_index": 60,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "bool",
+          "path": "$",
+          "capture_complete": true,
+          "value": true
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.unsetInAccel",
+        "label": "unset_incoming",
+        "invocation_index": 61,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isAccelTied",
+        "label": "tied_after_unset",
+        "invocation_index": 62,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "bool",
+          "path": "$",
+          "capture_complete": true,
+          "value": true
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.inAccel",
+        "label": "incoming_unset_error",
+        "invocation_index": 63,
+        "expected_exception": true,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "exception": {
+          "type": "KeyframeValueNotSet",
+          "module": "hou",
+          "matches_KeyframeValueNotSet": true
+        },
+        "outcome": "expected_exception"
+      },
+      {
+        "historical_identity": "hou.Keyframe.accel",
+        "label": "outgoing_preserved_after_unset",
+        "invocation_index": 64,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "float",
+          "path": "$",
+          "capture_complete": true,
+          "value": 1.5
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.interpretAccelAsRatio",
+        "label": "enable_ratio",
+        "invocation_index": 65,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "NoneType",
+          "path": "$",
+          "capture_complete": true,
+          "value": null
+        },
+        "outcome": "return"
+      },
+      {
+        "historical_identity": "hou.Keyframe.isAccelInterpretedAsRatio",
+        "label": "ratio_enabled",
+        "invocation_index": 66,
+        "expected_exception": false,
+        "receiver_binding": {
+          "method_type": true,
+          "owner_function": true,
+          "same_receiver": true
+        },
+        "target_return": {
+          "type": "bool",
+          "path": "$",
+          "capture_complete": true,
+          "value": true
+        },
+        "outcome": "return"
+      }
+    ],
+    "families": [
+      {
+        "family": "Value",
+        "literal_incoming": -2.5,
+        "literal_outgoing": 1.25,
+        "stage": "constructor",
+        "constructor": {
+          "type": "Keyframe",
+          "path": "$",
+          "capture_complete": true
+        },
+        "evaluated_type_matches_float": true,
+        "gate_passed": true
+      },
+      {
+        "family": "Slope",
+        "literal_incoming": -0.5,
+        "literal_outgoing": 0.75,
+        "stage": "constructor",
+        "constructor": {
+          "type": "Keyframe",
+          "path": "$",
+          "capture_complete": true
+        },
+        "gate_passed": true
+      },
+      {
+        "family": "Accel",
+        "literal_incoming": 0.5,
+        "literal_outgoing": 1.5,
+        "stage": "constructor",
+        "constructor": {
+          "type": "Keyframe",
+          "path": "$",
+          "capture_complete": true
+        },
+        "gate_passed": true
+      }
+    ],
+    "input_preservation": {
+      "repository/docs/adr/0001-houdini-integration.md": true,
+      "houdini/annotations/hou.pyi": true,
+      "houdini/stubs/hou-stubs/__init__.pyi": true,
+      "houdini/tests/integration/hou_retained_cleanup_native.py": true,
+      "HFS/houdini/python3.13libs/hou.py": true,
+      "HFS/houdini/python3.13libs/_hou.so": true,
+      "HFS/houdini/python3.13libs/_pdg.so": true,
+      "external-evidence/keyframe_controls_native.py": true,
+      "external-evidence/keyframe_controls_positive.py": true,
+      "external-evidence/keyframe_controls_negative.py": true,
+      "external-evidence/keyframe-controls-priority-review-20261208.json": true,
+      "HFS/toolkit/include/HOM/HOM_Keyframe.h": true
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "native_process": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 14.082301518996246,
+    "plan_sha256": "efc754fe505744dc3035e12d17bafebdb0a921796ec2a336724ed0e7f2cb948d",
+    "source_revision": "522e6f46e61f039d1a37edd2845d525c5839c232",
+    "root": "external-evidence/keyframe-controls-0bfcc831969641088db9184c1f8b01d0",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "ee7f8c2800b24f9e83232764458f730d8feae8d83baa1814b386dbe4bc774ac8",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "6f224fb216ba357547ad96812e5be5d8d1d99092255857ed31e54c51912731fc",
+    "source_input_custody_unchanged": true
+  },
+  "native_method_invocations": 67,
+  "native_attempts": 1,
+  "native_attempts_passed": 1,
+  "native_attempts_failed": 0,
+  "installed_static": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/keyframe-controls-installed-20261208/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/keyframe_controls_positive.py",
+      "external-evidence/keyframe_controls_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "provider": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+    "provider_sha256": "98db6b491c4cdfe58743e13a92657d63c1394329c837c2a246b6f5a31796941e",
+    "provider_log_lines": [
+      "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+    ],
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "d2a49927b039560de160dd4d88ee0d1ad3c6b8b7908858f1d01bbca1171b5011",
+    "diagnostics": [
+      [
+        "keyframe_controls_negative.py",
+        4,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        5,
+        16,
+        "arg-type"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        6,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        7,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        8,
+        18,
+        "arg-type"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        9,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        10,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        11,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        12,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        13,
+        16,
+        "arg-type"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        14,
+        16,
+        "arg-type"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        15,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        16,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        17,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        18,
+        16,
+        "arg-type"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        19,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        20,
+        20,
+        "arg-type"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        21,
+        18,
+        "arg-type"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        22,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        23,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        24,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        25,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        26,
+        22,
+        "arg-type"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        27,
+        16,
+        "arg-type"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        28,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        29,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        30,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        31,
+        16,
+        "arg-type"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        32,
+        18,
+        "arg-type"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        33,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        34,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        35,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        36,
+        29,
+        "arg-type"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        37,
+        5,
+        "call-arg"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "keyframe_controls_negative.py",
+        4,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        5,
+        16,
+        "arg-type"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        6,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        7,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        8,
+        18,
+        "arg-type"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        9,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        10,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        11,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        12,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        13,
+        16,
+        "arg-type"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        14,
+        16,
+        "arg-type"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        15,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        16,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        17,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        18,
+        16,
+        "arg-type"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        19,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        20,
+        20,
+        "arg-type"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        21,
+        18,
+        "arg-type"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        22,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        23,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        24,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        25,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        26,
+        22,
+        "arg-type"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        27,
+        16,
+        "arg-type"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        28,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        29,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        30,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        31,
+        16,
+        "arg-type"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        32,
+        18,
+        "arg-type"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        33,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        34,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        35,
+        5,
+        "call-arg"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        36,
+        29,
+        "arg-type"
+      ],
+      [
+        "keyframe_controls_negative.py",
+        37,
+        5,
+        "call-arg"
+      ]
+    ],
+    "positive_assertions": 34,
+    "annotation_exclusions": 34,
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "preserved_installed_regressions": [
+      {
+        "file": "clone-image-size-final-installed-20261208/report.json",
+        "sha256": "e237e5eb0124c8d78b48144959fa67215a90bc26ab219a0078728f7c7fe79b57",
+        "passed": true
+      },
+      {
+        "file": "clone-image-size-default-installed-20261208/report.json",
+        "sha256": "6c97682e74e6f4b994c617a72d2fe6861f42bc18b2ecbee772bd5e2ab3923ea0",
+        "passed": true
+      }
+    ],
+    "limits": "Actual installed default consumer, thirty-four keyframe return assertions and thirty-four wrong-argument exclusions only. Prior two-profile full regressions/provider/export results retained under unchanged wheel/source bytes; not rerun. Static exclusions are not native refusals.",
+    "input_custody_unchanged": true
+  },
+  "independent_outcome_review": {
+    "actor": "reviewer",
+    "role": "reviewer",
+    "verdict": "Go",
+    "source_revision": "522e6f46e61f039d1a37edd2845d525c5839c232",
+    "recorder_sha256": "522a1dfec26e53b7950f3b70fd82c5f38fb8f3ef0e15f2a3af0136e68324cca3",
+    "input_sha256": {
+      "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi": "98db6b491c4cdfe58743e13a92657d63c1394329c837c2a246b6f5a31796941e",
+      "external-evidence/candidate/houdini/.venv/pyvenv.cfg": "a96301341587980f8cb3e00e9e0177e35abdfed240006aafe06ba7fd5ab18801",
+      "external-evidence/clone-image-size-default-installed-20261208/report.json": "6c97682e74e6f4b994c617a72d2fe6861f42bc18b2ecbee772bd5e2ab3923ea0",
+      "external-evidence/clone-image-size-final-installed-20261208/report.json": "e237e5eb0124c8d78b48144959fa67215a90bc26ab219a0078728f7c7fe79b57",
+      "external-evidence/clone-image-size-installed-baseline-20261208/report.json": "ad4085662a813185ab75e06206f74690e00991ac0033b28fbbb6bdebe7aedd6e",
+      "external-evidence/keyframe-controls-0bfcc831969641088db9184c1f8b01d0/native.json": "b8494652d1a9aa2c416bb6c1e1d7ceba5fb128aa91fc4ccf40c6e2fcce34202f",
+      "external-evidence/keyframe-controls-0bfcc831969641088db9184c1f8b01d0/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "external-evidence/keyframe-controls-0bfcc831969641088db9184c1f8b01d0/receipt.json": "6f224fb216ba357547ad96812e5be5d8d1d99092255857ed31e54c51912731fc",
+      "external-evidence/keyframe-controls-inputs-20261208.json": "efc754fe505744dc3035e12d17bafebdb0a921796ec2a336724ed0e7f2cb948d",
+      "external-evidence/keyframe-controls-installed-20261208/process.json": "c44816a73a40a79163541a06e63a56962c21e83a5e7aefe24e14d15b17c4465d",
+      "external-evidence/keyframe-controls-installed-20261208/report.json": "dce37ab02535e1623219afa63f2e9dac49c611e9fa8b3024c4f9aa65b102c843",
+      "external-evidence/keyframe-controls-installed-20261208/stderr": "5fe7a8b4038fe512b92cae48bc9aa33084f43ba5bb487b522018871ae94d0fac",
+      "external-evidence/keyframe-controls-installed-20261208/stdout": "97252f98da4d4a5f8ed70290c4c4b9b586e4bc2d60434c5fcd69d98a3dce730c",
+      "external-evidence/keyframe-controls-installed-final-review-20261208.json": "fb9330ff77d2f8a5a787c162cce6310f7a692a99f657bb5cb6f17c13c0a68a3d",
+      "external-evidence/keyframe-controls-installed-inputs-20261208.json": "7bc33f1ab9f9d1b998db7d4a8c75b83c122d410ffb42dd4baab03c2d84151e9d",
+      "external-evidence/keyframe-controls-native-execution-review-20261208.json": "c5879f464545f88c734df968f768031fa7f0b035a8ce537c57c947b9ee4cabe4",
+      "external-evidence/keyframe-controls-native-run-result-20261208.json": "c114e765434b6d3ebca9fe836608e46c2616d64135abb40a1b6c9b9013f243dc",
+      "external-evidence/keyframe-controls-priority-review-20261208.json": "a399a18b8166479188c27eb93110916f59f5184c1a9fb0b1f26ee67606645660",
+      "external-evidence/keyframe-controls-task-20261208.json": "651f247024389d8509b229d752d1a8c1d053b9ee840989054eb393174e4cfb13",
+      "external-evidence/keyframe-controls-task-outcome-snapshot-20261208.json": "651f247024389d8509b229d752d1a8c1d053b9ee840989054eb393174e4cfb13",
+      "external-evidence/keyframe_controls_native.py": "90f18197f5023c6bbc43855a11de647127e97f4239222d0a8af384604bc98541",
+      "external-evidence/keyframe_controls_negative.py": "14b6379ca2527742b3c77d558cd1de189e6439f908806efdb401858391017049",
+      "external-evidence/keyframe_controls_positive.py": "844ccaeeb95cb8f55953f1b07aff5cdbac28ff941969ab2f9fb140e3825120bd",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini": "38178680a889efaec1f8e28514e7aa1588e29aa2d39cbe40f11e633f136d4913",
+      "external-evidence/record_keyframe_controls.py": "522a1dfec26e53b7950f3b70fd82c5f38fb8f3ef0e15f2a3af0136e68324cca3",
+      "external-evidence/run_keyframe_controls_installed.py": "fa8351b3f8699520b56f93f856755bb94b85c89b67f651540214de68013a2de8",
+      "external-evidence/run_keyframe_controls_native.py": "ee7f8c2800b24f9e83232764458f730d8feae8d83baa1814b386dbe4bc774ac8",
+      "repository/docs/adr/0001-houdini-integration.md": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471",
+      "houdini/annotations/hou.pyi": "3dc478853ffac2b7a8b4ee063e26a74db4376a8dbb410fbf65cf58eecf58a8f4",
+      "houdini/stubs/hou-stubs/__init__.pyi": "98db6b491c4cdfe58743e13a92657d63c1394329c837c2a246b6f5a31796941e",
+      "houdini/tests/integration/hou_retained_cleanup_native.py": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+      "HFS/houdini/python3.13libs/_hou.so": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+      "HFS/houdini/python3.13libs/_pdg.so": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+      "HFS/houdini/python3.13libs/hou.py": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+      "HFS/toolkit/include/HOM/HOM_Keyframe.h": "d950ed0f277bd372bd399c584c6150d14b8039859bef412c3b6b3e04d1038314",
+      "external-preparation/record_numeric_comparison.py": "1c98a2b23b3e428cc4b1b57908a9cf1c3d53ca6636d53086b98dd5a4971a2523"
+    },
+    "assessment": "Actual first native attempt completed67 selected events across34 direct public hou.Keyframe owners:61 returns and six recorded hou.KeyframeValueNotSet errors. All wrapper/provider/bound receiver, complete observation, literal incoming/outgoing and flag oracles, time/FPS/scene/context/alarm/input/process/endpoint custody gates passed. Actual isolated installed run matched34 assertions and34 exact annotation exclusions using unchanged2165 source/wheel/consumer files.",
+    "limits": [
+      "Three unattached numeric objects and literal storage/control sequences only; no editor/interpolation/channel or allocation reclamation claim.",
+      "Thirty-four owner links are distinct from67 calls,61 returns and six errors. Constructors/custody controls receive no links. Static exclusions do not establish native refusal.",
+      "Zero typing/signature/discovery delta;166 cumulative,live498/frozen499,separate7installed/0native unchanged. Full denominator unknown;four milestones open.",
+      "Direct public hou contracts only;no support-module expansion,build/install or repeated full-profile checker."
+    ]
+  },
+  "exercise_ref": {
+    "file": "tests/integration/keyframe_controls_native.py",
+    "sha256": "90f18197f5023c6bbc43855a11de647127e97f4239222d0a8af384604bc98541"
+  },
+  "caller_refs": [
+    {
+      "file": "tests/integration/keyframe_controls_positive.py",
+      "sha256": "844ccaeeb95cb8f55953f1b07aff5cdbac28ff941969ab2f9fb140e3825120bd"
+    },
+    {
+      "file": "tests/integration/keyframe_controls_negative.py",
+      "sha256": "14b6379ca2527742b3c77d558cd1de189e6439f908806efdb401858391017049"
+    }
+  ],
+  "raw_report_fingerprints": {
+    "keyframe-controls-inputs-20261208.json": "efc754fe505744dc3035e12d17bafebdb0a921796ec2a336724ed0e7f2cb948d",
+    "keyframe-controls-priority-review-20261208.json": "a399a18b8166479188c27eb93110916f59f5184c1a9fb0b1f26ee67606645660",
+    "keyframe-controls-native-execution-review-20261208.json": "c5879f464545f88c734df968f768031fa7f0b035a8ce537c57c947b9ee4cabe4",
+    "keyframe-controls-native-run-result-20261208.json": "c114e765434b6d3ebca9fe836608e46c2616d64135abb40a1b6c9b9013f243dc",
+    "keyframe-controls-installed-inputs-20261208.json": "7bc33f1ab9f9d1b998db7d4a8c75b83c122d410ffb42dd4baab03c2d84151e9d",
+    "keyframe-controls-installed-final-review-20261208.json": "fb9330ff77d2f8a5a787c162cce6310f7a692a99f657bb5cb6f17c13c0a68a3d",
+    "keyframe-controls-outcome-review-20261208.json": "ded983f317dd36f3540704e73fb409211153c58b7c53746dec25945cc8713288",
+    "run_keyframe_controls_native.py": "ee7f8c2800b24f9e83232764458f730d8feae8d83baa1814b386dbe4bc774ac8",
+    "run_keyframe_controls_installed.py": "fa8351b3f8699520b56f93f856755bb94b85c89b67f651540214de68013a2de8",
+    "keyframe-controls-0bfcc831969641088db9184c1f8b01d0/native.json": "b8494652d1a9aa2c416bb6c1e1d7ceba5fb128aa91fc4ccf40c6e2fcce34202f",
+    "keyframe-controls-0bfcc831969641088db9184c1f8b01d0/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "keyframe-controls-0bfcc831969641088db9184c1f8b01d0/receipt.json": "6f224fb216ba357547ad96812e5be5d8d1d99092255857ed31e54c51912731fc",
+    "keyframe-controls-installed-20261208/report.json": "dce37ab02535e1623219afa63f2e9dac49c611e9fa8b3024c4f9aa65b102c843",
+    "keyframe-controls-installed-20261208/process.json": "c44816a73a40a79163541a06e63a56962c21e83a5e7aefe24e14d15b17c4465d",
+    "keyframe-controls-installed-20261208/stdout": "97252f98da4d4a5f8ed70290c4c4b9b586e4bc2d60434c5fcd69d98a3dce730c",
+    "keyframe-controls-installed-20261208/stderr": "5fe7a8b4038fe512b92cae48bc9aa33084f43ba5bb487b522018871ae94d0fac"
+  },
+  "current_counts": {
+    "historical_native_links": 1013,
+    "historical_installed_links": 1065,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_installed": 7,
+    "new_target_native": 0,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "native_usage_delta": 34,
+    "installed_usage_delta": 34
+  },
+  "completed_ratios": {
+    "selected_native_methods": "34/34",
+    "selected_native_invocations": "67/67",
+    "selected_returns": "61/61",
+    "documented_unset_errors": "6/6",
+    "selected_installed_assertions": "34/34",
+    "static_argument_exclusions": "34/34",
+    "keyframe_families": "3/3",
+    "source_wheel_consumer_bytes": "2165/2165",
+    "full_public_unique_denominator": "unknown"
+  },
+  "newly_typed_delta": 0,
+  "existing_signature_improvements": 0,
+  "public_owner_discoveries": 0,
+  "native_usage_delta": 34,
+  "installed_usage_delta": 34,
+  "full_public_denominator_known": false,
+  "limits": [
+    "Thirty-four existing direct public hou.Keyframe methods are exercised on three fresh, owned, unattached numerical keyframes: value, slope and acceleration. Sixty-seven selected invocations comprise 61 returns and six documented KeyframeValueNotSet errors. Constructors, clock reads and other controls earn no extra owner links.",
+    "Exact binary literals check incoming values initialize unset outgoing values, later outgoing edits preserve incoming values, and unsetting incoming values restores tied state while preserving outgoing values. Set, tied and used flags are checked. Outgoing and incoming slope auto flags are toggled after literal tests. Acceleration ratio interpretation is disabled before literal edits and enabled afterward; this proves the flag, not Animation Editor adjustment semantics. evaluatedType matches the numerical Float enum by type and equality, without requiring wrapper identity.",
+    "Every selected receiver is bound to its actual defining function. Wrapper code, defaults, globals and extension targets are bound to the retained SDK sources and providers. Results and documented or unexpected errors are retained before classification; incomplete bounded observations fail. Unexpected errors and deadlines propagate. Three local objects are discarded at isolated child exit; there is no allocation reclamation claim. Time, FPS, scene, PDG contexts, alarm, source, process and license endpoint state are preserved.",
+    "Actual installed validation checks 34 exact return annotations and 34 wrong-argument exclusions. Static exclusions do not prove native argument refusal. The actual hou provider and all 2,165 files match across source, wheel and consumer. Prior full provider, export and regression reports retain their original scope without rerun. No wheel build or installation is needed.",
+    "Zero newly typed unique owners, existing-signature improvements or public discoveries. Thirty-four additional historical native and installed owner links; cumulative newly typed remains 166. The full public unique-owner denominator remains unknown. The 9,246 mapped and 593 selected coarse declarations, 498 live mappings and 499 frozen dispositions are separate measurements.",
+    "ADR0001 principle 4 binds this task directly to public hou.Keyframe contracts. Companion discovery and public generation assessments are reused, without claiming exhaustion. Graphical and Tractor prerequisites remain held unchanged. Alembic evidence is preserved without rerun; any future support-module export or generation task must name a concrete hou/pdg dependency or a shared generator uncertainty required by hou/pdg. All four full-goal milestones remain open."
+  ]
+}

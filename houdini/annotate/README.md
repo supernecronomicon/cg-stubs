@@ -4000,3 +4000,22 @@ ADR0001 principle4 binds this task directly to public hou group contracts. Exist
 Completed: native owners8/8 and invocations12/12, installed assertions8/8, static exclusions8/8, independent geometry states5/5, group membership readbacks20/20, identifier changes4/4, owned clear/readback1/1, source/wheel/consumer bytes2165/2165. Historical native/installed links979/1031; separate new-target installed/native7/0. Zero newly typed/signature improvements.
 
 Resume: Select the next demonstrated public hou/pdg precision, discovery or finite usage gap using existing evidence. Reuse unchanged generation/native/installed proof. Keep full unique denominator unknown and four milestones open; no unrelated bundled module work or unchanged graphical/Tractor probe. Continue the sole-writer linear draft stack without merge or new third-party packages.
+
+
+### Check numerical keyframe values and curve controls
+
+Thirty-four existing direct public hou.Keyframe methods are exercised on three fresh, owned, unattached numerical keyframes: value, slope and acceleration. Sixty-seven selected invocations comprise 61 returns and six documented KeyframeValueNotSet errors. Constructors, clock reads and other controls earn no extra owner links.
+
+Exact binary literals check incoming values initialize unset outgoing values, later outgoing edits preserve incoming values, and unsetting incoming values restores tied state while preserving outgoing values. Set, tied and used flags are checked. Outgoing and incoming slope auto flags are toggled after literal tests. Acceleration ratio interpretation is disabled before literal edits and enabled afterward; this proves the flag, not Animation Editor adjustment semantics. evaluatedType matches the numerical Float enum by type and equality, without requiring wrapper identity.
+
+Every selected receiver is bound to its actual defining function. Wrapper code, defaults, globals and extension targets are bound to the retained SDK sources and providers. Results and documented or unexpected errors are retained before classification; incomplete bounded observations fail. Unexpected errors and deadlines propagate. Three local objects are discarded at isolated child exit; there is no allocation reclamation claim. Time, FPS, scene, PDG contexts, alarm, source, process and license endpoint state are preserved.
+
+Actual installed validation checks 34 exact return annotations and 34 wrong-argument exclusions. Static exclusions do not prove native argument refusal. The actual hou provider and all 2,165 files match across source, wheel and consumer. Prior full provider, export and regression reports retain their original scope without rerun. No wheel build or installation is needed.
+
+Zero newly typed unique owners, existing-signature improvements or public discoveries. Thirty-four additional historical native and installed owner links; cumulative newly typed remains 166. The full public unique-owner denominator remains unknown. The 9,246 mapped and 593 selected coarse declarations, 498 live mappings and 499 frozen dispositions are separate measurements.
+
+ADR0001 principle 4 binds this task directly to public hou.Keyframe contracts. Companion discovery and public generation assessments are reused, without claiming exhaustion. Graphical and Tractor prerequisites remain held unchanged. Alembic evidence is preserved without rerun; any future support-module export or generation task must name a concrete hou/pdg dependency or a shared generator uncertainty required by hou/pdg. All four full-goal milestones remain open.
+
+Completed: native owners 34/34 and invocations 67/67 (61 returns, six documented errors), installed assertions 34/34, static exclusions 34/34, three keyframe families 3/3, source/wheel/consumer bytes 2165/2165. Historical native/installed links 1013/1065; separate new-target installed/native 7/0. Zero newly typed owners or signature improvements.
+
+Resume: Select the next demonstrated public hou/pdg precision, discovery or finite usage gap using existing evidence. Reuse unchanged generation/native/installed proof. Keep full unique denominator unknown and four milestones open; no unrelated bundled module work or unchanged graphical/Tractor probe. Continue the sole-writer linear draft stack without merge or new third-party packages.
