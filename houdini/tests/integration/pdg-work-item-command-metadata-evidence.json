@@ -1,0 +1,858 @@
+{
+  "schema": 1,
+  "version": "22.0.508",
+  "task": "Check PDG work item labels, frames and command strings",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/576",
+  "passed": true,
+  "source_revision": "ce87e8de426906e2f8f9f58b519954e3ff4a5750",
+  "selected_public_owners": [
+    "_pdg.WorkItem.setLabel",
+    "_pdg.WorkItem.setFrame",
+    "_pdg.WorkItem.setCommand",
+    "_pdg.WorkItem.setPlatformCommands",
+    "_pdg.WorkItem.platformCommand"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "e1f5ff94d07820a56e062c6291c60e2241adb8be22a866a2041f9a9138b8a4df",
+    "plan_sha256": "e95ac68e5455d9830627f269cff1726a1f2b808b5b8ae534d7f73f47d06920e8",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "pdg": {
+        "path": "HFS/houdini/python3.13libs/pdg/__init__.py",
+        "sha256": "46b0413d2e4e92de506d192c2778318e4c88695e5797e7e0157153eec0441ffd"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "methods": [
+      {
+        "historical_identity": "_pdg.WorkItem.setLabel",
+        "gate_passed": true,
+        "calls": [
+          0,
+          1
+        ]
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.setFrame",
+        "gate_passed": true,
+        "calls": [
+          2,
+          3
+        ]
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.setCommand",
+        "gate_passed": true,
+        "calls": [
+          4
+        ]
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.setPlatformCommands",
+        "gate_passed": true,
+        "calls": [
+          7
+        ]
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.platformCommand",
+        "gate_passed": true,
+        "calls": [
+          5,
+          6,
+          8,
+          9,
+          10,
+          11
+        ]
+      }
+    ],
+    "target_invocations": [
+      {
+        "historical_identity": "_pdg.WorkItem.setLabel",
+        "label": "label_typing first label",
+        "invocation_index": 0,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.NoneType",
+          "capture_complete": true,
+          "value": null
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.setLabel",
+        "label": "label_typing replacement label",
+        "invocation_index": 1,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.NoneType",
+          "capture_complete": true,
+          "value": null
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.setFrame",
+        "label": "frame_default_step",
+        "invocation_index": 2,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.bool",
+          "capture_complete": true,
+          "value": true
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.setFrame",
+        "label": "frame_explicit_step",
+        "invocation_index": 3,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.bool",
+          "capture_complete": true,
+          "value": true
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.setCommand",
+        "label": "common_inert_command",
+        "invocation_index": 4,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.bool",
+          "capture_complete": true,
+          "value": true
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.platformCommand",
+        "label": "common_default",
+        "invocation_index": 5,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.str",
+          "capture_complete": true,
+          "value": "typing_common_metadata",
+          "length": 22
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.platformCommand",
+        "label": "common_linux",
+        "invocation_index": 6,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.str",
+          "capture_complete": true,
+          "value": "typing_common_metadata",
+          "length": 22
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.setPlatformCommands",
+        "label": "platform_specific_inert_commands",
+        "invocation_index": 7,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.bool",
+          "capture_complete": true,
+          "value": true
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.platformCommand",
+        "label": "platform_Linux",
+        "invocation_index": 8,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.str",
+          "capture_complete": true,
+          "value": "typing_linux_metadata",
+          "length": 21
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.platformCommand",
+        "label": "platform_Mac",
+        "invocation_index": 9,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.str",
+          "capture_complete": true,
+          "value": "typing_mac_metadata",
+          "length": 19
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.platformCommand",
+        "label": "platform_Windows",
+        "invocation_index": 10,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.str",
+          "capture_complete": true,
+          "value": "typing_windows_metadata",
+          "length": 23
+        }
+      },
+      {
+        "historical_identity": "_pdg.WorkItem.platformCommand",
+        "label": "platform_Undefined",
+        "invocation_index": 11,
+        "receiver_binding": {
+          "defining_owner_is_WorkItem": true,
+          "compiled_descriptor_unchanged": true,
+          "bound_receiver": true,
+          "bound_method_name": true
+        },
+        "outcome": "return",
+        "target_return": {
+          "type": "builtins.str",
+          "capture_complete": true,
+          "value": "typing_linux_metadata",
+          "length": 21
+        }
+      }
+    ],
+    "cleanup": {
+      "errors": [],
+      "owned_item_references_released": true,
+      "owned_network_destroyed": true,
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "libraries_preserved": true,
+      "time_preserved": true,
+      "fps_preserved": true,
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true,
+      "complete": true
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "target_calls_expected": 12,
+    "target_owners_expected": 5,
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "selected_bindings": {
+      "setLabel": {
+        "descriptor_type": "builtins.instancemethod",
+        "compiled_descriptor": true,
+        "has_python_code": false
+      },
+      "setFrame": {
+        "descriptor_type": "builtins.instancemethod",
+        "compiled_descriptor": true,
+        "has_python_code": false
+      },
+      "setCommand": {
+        "descriptor_type": "builtins.instancemethod",
+        "compiled_descriptor": true,
+        "has_python_code": false
+      },
+      "setPlatformCommands": {
+        "descriptor_type": "builtins.instancemethod",
+        "compiled_descriptor": true,
+        "has_python_code": false
+      },
+      "platformCommand": {
+        "descriptor_type": "builtins.instancemethod",
+        "compiled_descriptor": true,
+        "has_python_code": false
+      }
+    },
+    "processor_representation": "Python wrapper with compiled backing",
+    "independent_items": true,
+    "committed_items": 2,
+    "context_cooking_before": false,
+    "platform_enum_members": {
+      "Linux": {
+        "name": "Linux",
+        "value": 0
+      },
+      "Mac": {
+        "name": "Mac",
+        "value": 1
+      },
+      "Windows": {
+        "name": "Windows",
+        "value": 2
+      },
+      "Undefined": {
+        "name": "Undefined",
+        "value": -1
+      }
+    },
+    "state_readbacks": [
+      {
+        "label": "control_before",
+        "item_id": 2,
+        "values": {
+          "label": {
+            "type": "builtins.str",
+            "capture_complete": true,
+            "value": "owned_metadata_2",
+            "length": 16
+          },
+          "frame": {
+            "type": "builtins.float",
+            "capture_complete": true,
+            "value": 0.0
+          },
+          "frameStep": {
+            "type": "builtins.float",
+            "capture_complete": true,
+            "value": 1.0
+          },
+          "command": {
+            "type": "builtins.str",
+            "capture_complete": true,
+            "value": "",
+            "length": 0
+          }
+        }
+      },
+      {
+        "label": "target_before",
+        "item_id": 1,
+        "values": {
+          "label": {
+            "type": "builtins.str",
+            "capture_complete": true,
+            "value": "owned_metadata_1",
+            "length": 16
+          },
+          "frame": {
+            "type": "builtins.float",
+            "capture_complete": true,
+            "value": 0.0
+          },
+          "frameStep": {
+            "type": "builtins.float",
+            "capture_complete": true,
+            "value": 1.0
+          },
+          "command": {
+            "type": "builtins.str",
+            "capture_complete": true,
+            "value": "",
+            "length": 0
+          }
+        }
+      },
+      {
+        "label": "label_readback",
+        "item_id": 1,
+        "values": {
+          "label": {
+            "type": "builtins.str",
+            "capture_complete": true,
+            "value": "typing first label",
+            "length": 18
+          },
+          "frame": {
+            "type": "builtins.float",
+            "capture_complete": true,
+            "value": 0.0
+          },
+          "frameStep": {
+            "type": "builtins.float",
+            "capture_complete": true,
+            "value": 1.0
+          },
+          "command": {
+            "type": "builtins.str",
+            "capture_complete": true,
+            "value": "",
+            "length": 0
+          }
+        }
+      },
+      {
+        "label": "label_readback",
+        "item_id": 1,
+        "values": {
+          "label": {
+            "type": "builtins.str",
+            "capture_complete": true,
+            "value": "typing replacement label",
+            "length": 24
+          },
+          "frame": {
+            "type": "builtins.float",
+            "capture_complete": true,
+            "value": 0.0
+          },
+          "frameStep": {
+            "type": "builtins.float",
+            "capture_complete": true,
+            "value": 1.0
+          },
+          "command": {
+            "type": "builtins.str",
+            "capture_complete": true,
+            "value": "",
+            "length": 0
+          }
+        }
+      },
+      {
+        "label": "frame_default_step_readback",
+        "item_id": 1,
+        "values": {
+          "label": {
+            "type": "builtins.str",
+            "capture_complete": true,
+            "value": "typing replacement label",
+            "length": 24
+          },
+          "frame": {
+            "type": "builtins.float",
+            "capture_complete": true,
+            "value": 12.5
+          },
+          "frameStep": {
+            "type": "builtins.float",
+            "capture_complete": true,
+            "value": 1.0
+          },
+          "command": {
+            "type": "builtins.str",
+            "capture_complete": true,
+            "value": "",
+            "length": 0
+          }
+        }
+      },
+      {
+        "label": "frame_explicit_step_readback",
+        "item_id": 1,
+        "values": {
+          "label": {
+            "type": "builtins.str",
+            "capture_complete": true,
+            "value": "typing replacement label",
+            "length": 24
+          },
+          "frame": {
+            "type": "builtins.float",
+            "capture_complete": true,
+            "value": 13.25
+          },
+          "frameStep": {
+            "type": "builtins.float",
+            "capture_complete": true,
+            "value": 0.25
+          },
+          "command": {
+            "type": "builtins.str",
+            "capture_complete": true,
+            "value": "",
+            "length": 0
+          }
+        }
+      },
+      {
+        "label": "common_command_readback",
+        "item_id": 1,
+        "values": {
+          "label": {
+            "type": "builtins.str",
+            "capture_complete": true,
+            "value": "typing replacement label",
+            "length": 24
+          },
+          "frame": {
+            "type": "builtins.float",
+            "capture_complete": true,
+            "value": 13.25
+          },
+          "frameStep": {
+            "type": "builtins.float",
+            "capture_complete": true,
+            "value": 0.25
+          },
+          "command": {
+            "type": "builtins.str",
+            "capture_complete": true,
+            "value": "typing_common_metadata",
+            "length": 22
+          }
+        }
+      },
+      {
+        "label": "target_final",
+        "item_id": 1,
+        "values": {
+          "label": {
+            "type": "builtins.str",
+            "capture_complete": true,
+            "value": "typing replacement label",
+            "length": 24
+          },
+          "frame": {
+            "type": "builtins.float",
+            "capture_complete": true,
+            "value": 13.25
+          },
+          "frameStep": {
+            "type": "builtins.float",
+            "capture_complete": true,
+            "value": 0.25
+          },
+          "command": {
+            "type": "builtins.str",
+            "capture_complete": true,
+            "value": "typing_linux_metadata",
+            "length": 21
+          }
+        }
+      },
+      {
+        "label": "control_after",
+        "item_id": 2,
+        "values": {
+          "label": {
+            "type": "builtins.str",
+            "capture_complete": true,
+            "value": "owned_metadata_2",
+            "length": 16
+          },
+          "frame": {
+            "type": "builtins.float",
+            "capture_complete": true,
+            "value": 0.0
+          },
+          "frameStep": {
+            "type": "builtins.float",
+            "capture_complete": true,
+            "value": 1.0
+          },
+          "command": {
+            "type": "builtins.str",
+            "capture_complete": true,
+            "value": "",
+            "length": 0
+          }
+        }
+      }
+    ],
+    "control_preserved": true,
+    "context_cooking_after": false,
+    "contract_completed": true
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 13.62415120494552,
+    "plan_sha256": "e95ac68e5455d9830627f269cff1726a1f2b808b5b8ae534d7f73f47d06920e8",
+    "source_revision": "ce87e8de426906e2f8f9f58b519954e3ff4a5750",
+    "root": "external-evidence/pdg-work-item-command-metadata-6d938c027f654b13ba50aae94a26ca85",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "d4ffce6d38bb9f924373663fb7738d91736eb930c492910456c18197ca277707",
+    "log_sha256": "0a4c667984a4461f7c45ec2bec1c69f062056efde65b41089796768fffe4bd3c",
+    "receipt_sha256": "9e39199d63dc17a8a507df7db74bc4b3720bc1c87e0a35b0402a158ba49852ac",
+    "source_input_custody_unchanged": true
+  },
+  "actual_installed_focused_result": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/pdg-work-item-command-metadata-installed-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/pdg_work_item_command_metadata_positive.py",
+      "external-evidence/pdg_work_item_command_metadata_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "pdg": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/__init__.pyi",
+        "sha256": "42ef34e027905e8cddcec15a8b8826e763fd4e1f0e6a86122a12c02d865bd089",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/pdg-stubs/__init__.pyi (pdg)"
+        ]
+      },
+      "_pdg": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdg-stubs/__init__.pyi",
+        "sha256": "1e70a9a3327dee9f116c9c0c0d93081b1523ecfd49b92ff1dc13f3cc1158d74b",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/_pdg-stubs/__init__.pyi (_pdg)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "aac26d82a0e8a8e35bb7cf2732c2246e17c216bb5ec484d6d2f6cc4691cafb55",
+    "diagnostics": [
+      [
+        "pdg_work_item_command_metadata_negative.py",
+        4,
+        19,
+        "arg-type"
+      ],
+      [
+        "pdg_work_item_command_metadata_negative.py",
+        5,
+        5,
+        "call-overload"
+      ],
+      [
+        "pdg_work_item_command_metadata_negative.py",
+        6,
+        5,
+        "call-overload"
+      ],
+      [
+        "pdg_work_item_command_metadata_negative.py",
+        7,
+        21,
+        "arg-type"
+      ],
+      [
+        "pdg_work_item_command_metadata_negative.py",
+        8,
+        39,
+        "arg-type"
+      ],
+      [
+        "pdg_work_item_command_metadata_negative.py",
+        9,
+        26,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "pdg_work_item_command_metadata_negative.py",
+        4,
+        19,
+        "arg-type"
+      ],
+      [
+        "pdg_work_item_command_metadata_negative.py",
+        5,
+        5,
+        "call-overload"
+      ],
+      [
+        "pdg_work_item_command_metadata_negative.py",
+        6,
+        5,
+        "call-overload"
+      ],
+      [
+        "pdg_work_item_command_metadata_negative.py",
+        7,
+        21,
+        "arg-type"
+      ],
+      [
+        "pdg_work_item_command_metadata_negative.py",
+        8,
+        39,
+        "arg-type"
+      ],
+      [
+        "pdg_work_item_command_metadata_negative.py",
+        9,
+        26,
+        "arg-type"
+      ]
+    ],
+    "positive_assertions": 7,
+    "annotation_exclusions": 6,
+    "notes": [
+      "pdg_work_item_command_metadata_negative.py:5:5: note: Possible overload variants:",
+      "pdg_work_item_command_metadata_negative.py:5:5: note:     def setFrame(self, arg0: float) -> bool",
+      "pdg_work_item_command_metadata_negative.py:5:5: note:     def setFrame(self, arg0: float, arg1: float) -> bool",
+      "pdg_work_item_command_metadata_negative.py:6:5: note: Possible overload variants:",
+      "pdg_work_item_command_metadata_negative.py:6:5: note:     def setFrame(self, arg0: float) -> bool",
+      "pdg_work_item_command_metadata_negative.py:6:5: note:     def setFrame(self, arg0: float, arg1: float) -> bool"
+    ],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "preserved_installed_regressions": [
+      {
+        "file": "pdg-output-path-collections-final-installed-finalized-20261209/report.json",
+        "sha256": "691d7df1d63248c47d3875aaf20d18d487f1206039593886c5fac28b8023a900",
+        "passed": true,
+        "scope": "Existing two actual installed profiles; unchanged exact current source/wheel/consumer bytes,140 preserved callers and26 providers. Reused, not rerun."
+      },
+      {
+        "file": "pdg-output-path-collections-default-installed-20261209/report.json",
+        "sha256": "b68f2186253a8be18a31577142c790447c3d9691a1670eb341ef1929706b1e7e",
+        "passed": true,
+        "scope": "Existing two actual installed profiles; unchanged exact current source/wheel/consumer bytes,140 preserved callers and26 providers. Reused, not rerun."
+      }
+    ],
+    "limits": "Actual installed default consumer, seven return assertions and six static exclusions across five public PDG metadata owners. Prior two-profile full regressions/provider/export results retained under unchanged wheel/source bytes; not rerun. Static exclusions are not native refusals.",
+    "input_custody_unchanged": true
+  },
+  "counts": {
+    "historical_native_links": 1154,
+    "historical_installed_links": 1206,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_installed": 7,
+    "new_target_native": 0,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "native_usage_delta": 5,
+    "installed_usage_delta": 5
+  },
+  "completed_ratios": {
+    "native_owners": "5/5",
+    "native_returns": "12/12",
+    "owned_committed_items": "2/2",
+    "actual_installed_focused_checks": "1/1",
+    "return_assertions": "7/7",
+    "static_exclusions": "6/6",
+    "source_wheel_consumer_files": "2165/2165"
+  },
+  "limits": [
+    "Five already typed public pdg.WorkItem metadata owners are defined by _pdg.WorkItem. This adds five native and installed owner links; zero newly typed, signature-improvement or discovery credit.",
+    "One licensed child records twelve successful calls: two label replacements, omitted/explicit frame-step cases, an inert common command and three platform command strings, with six platformCommand readbacks. Exact return values are captured before assertions; bool setter checks establish type, not a universal success guarantee.",
+    "Nine property snapshots cover label, frame, frameStep and command; independent control checks cover these four properties only. Owned items, lock/context setup, enum properties and custody calls earn no owner credit. No graph cook, scheduler run or command execution was requested; shell=False, zero audited nested-process attempts and normal cleanup. This is metadata storage proof, not shell/farm/platform worker behavior.",
+    "One actual installed focused consumer run records seven return assertions and six wrong-type exclusions, with actual pdg/_pdg/hrecipes.rtypes providers and 2,165 source/wheel/consumer matches. Static exclusions are not native refusals. Two unchanged full installed profiles retain 140 prior caller cases and 26 providers under their original scope; they are reused, not rerun. No wheel build, reinstall, dependency or source-shadow validation.",
+    "The current combined own wheel remains aac26d82a0e8a8e35bb7cf2732c2246e17c216bb5ec484d6d2f6cc4691cafb55 in the isolated uv-managed consumer. Source annotations and shipped stubs are unchanged.",
+    "Historical native/installed links become 1,154/1,206; separate new-target installed/native 7/0; cumulative newly typed 166. The 9,246 mapped and 593 selected coarse declarations, 498 live mappings and 499 frozen dispositions remain separate measures. Full public unique-owner denominator unknown; discovery, precision, usage and generation milestones open.",
+    "ADR0001 principle 4 binds this task directly to public PDG contracts. Affected compiled generation boundary from PR575 is reused unchanged. Normal graphical owner discovery and Tractor prerequisites remain held; existing alias/star resolver capability does not justify another generic census closure ticket. Parent accounting and resolved source scouts are reused, without an exhaustion claim. Alembic evidence preserved without rerun."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/pdg-work-item-command-metadata-inputs-20261209.json": "e95ac68e5455d9830627f269cff1726a1f2b808b5b8ae534d7f73f47d06920e8",
+    "external-evidence/pdg-work-item-command-metadata-native-execution-review-20261209.json": "3e5bc19d54d6833ed1e7dd62e1419256ce9d85ff3830833a8df653fcb77091cf",
+    "external-evidence/pdg-work-item-command-metadata-native-run-result-20261209.json": "39003c9dd93bd9cecfdf6458f508c93ae2e0a914ccaed3d7a0568148f0b54961",
+    "external-evidence/pdg-work-item-command-metadata-installed-final-review-20261209.json": "781c2b1640344f4242c552c4ad8c6c802afffbe27c42c8f4ab32340c78c36146",
+    "external-evidence/pdg-work-item-command-metadata-installed-inputs-20261209.json": "15531c37ec7715892c06384ef7510b4b5416a885ea9183655e8974ac6e806897",
+    "external-evidence/pdg-work-item-command-metadata-installed-20261209/report.json": "e387b5a5a5bf4ce9c2c0523952cf69941e4b6c8d6711881e6e414b97ee0551c6",
+    "external-evidence/pdg-work-item-command-metadata-installed-20261209/stdout": "a7fb7d94fd9d738424ebd5f7d5475949e466d3a11bd010aea9be0005563b07d4",
+    "external-evidence/pdg-work-item-command-metadata-installed-20261209/stderr": "06ea7f2de04eb8a611a32978a8fe6bf0d7c43a6099352a7332a5bd51639ced2c",
+    "external-evidence/run_pdg_work_item_command_metadata_native.py": "d4ffce6d38bb9f924373663fb7738d91736eb930c492910456c18197ca277707",
+    "external-evidence/run_pdg_work_item_command_metadata_installed.py": "a2e6a30bc751d8a020f68eb8859079455aaced77fc4c7d61b466612ea36aae50",
+    "external-evidence/pdg-work-item-command-metadata-6d938c027f654b13ba50aae94a26ca85/native.json": "169b19d5d637f2e814d3418f2d4a63a95d3a585b3d404a8ece06ab1ed86b8aab",
+    "external-evidence/pdg-work-item-command-metadata-6d938c027f654b13ba50aae94a26ca85/native.log": "0a4c667984a4461f7c45ec2bec1c69f062056efde65b41089796768fffe4bd3c",
+    "external-evidence/pdg-work-item-command-metadata-6d938c027f654b13ba50aae94a26ca85/receipt.json": "9e39199d63dc17a8a507df7db74bc4b3720bc1c87e0a35b0402a158ba49852ac"
+  },
+  "next_action": "Select the next demonstrated direct public hou/pdg discovery, precision or finite usage gap against all four open milestones. Keep full public unique-owner denominator unknown, reuse unchanged generation/native/installed proof, and retain held graphical/Tractor prerequisites. No bundled support sweep, Alembic rerun, merge or third-party package. Continue autonomous sole-writer linear draft delivery."
+}
