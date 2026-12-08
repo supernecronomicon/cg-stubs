@@ -1,0 +1,1136 @@
+{
+  "schema": 1,
+  "version": "22.0.508",
+  "task": "Check creation of Houdini curves and surfaces",
+  "passed": true,
+  "source_revision": "392beb087742c3c391fa3d0a614f0c0d0a9f7715",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/536",
+  "functions": [
+    "hou.Geometry.createNURBSCurve",
+    "hou.Geometry.createBezierCurve",
+    "hou.Geometry.createNURBSSurface",
+    "hou.Geometry.createBezierSurface",
+    "hou.Geometry.createMeshSurface"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "9cd3cb38a63a8e896082721f4488761abbb738ab7abf8c2a46af07df36bf08d8",
+    "plan_sha256": "bab0b3b32cb9c3761340db87427563cbd385ea03de3c968c09244bbcf1c4d34a",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry_swiginit": {
+        "builtin_target": true
+      },
+      "createNURBSCurve": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "createBezierCurve": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "createNURBSSurface": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "createBezierSurface": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "createMeshSurface": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "methods": [
+      {
+        "historical_identity": "hou.Geometry.createNURBSCurve",
+        "gate_passed": true,
+        "stage": "passed",
+        "observed": {
+          "initial_read_only": {
+            "type": "bool",
+            "value": false
+          },
+          "initial_points": {
+            "type": "int",
+            "value": 0
+          },
+          "initial_primitives": {
+            "type": "int",
+            "value": 0
+          },
+          "initial_vertices": {
+            "type": "int",
+            "value": 0
+          },
+          "return_type": {
+            "type": "str",
+            "value": "Face"
+          },
+          "expected_public_base": {
+            "type": "bool",
+            "value": true
+          },
+          "geometry_wrapper_equality": {
+            "type": "bool",
+            "value": false
+          },
+          "geometry_return_type": {
+            "type": "bool",
+            "value": true
+          },
+          "returned_geometry_primitives": {
+            "type": "int",
+            "value": 1
+          },
+          "owned_primitive": {
+            "type": "bool",
+            "value": true
+          },
+          "primitives": {
+            "type": "int",
+            "value": 1
+          },
+          "points": {
+            "type": "int",
+            "value": 4
+          },
+          "vertices": {
+            "type": "int",
+            "value": 4
+          },
+          "vertex_container": {
+            "type": "str",
+            "value": "_VertexTupleGenerator"
+          },
+          "consumed_vertices": {
+            "type": "int",
+            "value": 4
+          },
+          "is_closed": {
+            "type": "bool",
+            "value": false
+          }
+        },
+        "case": "default_open_four_point_curve"
+      },
+      {
+        "historical_identity": "hou.Geometry.createBezierCurve",
+        "gate_passed": true,
+        "stage": "passed",
+        "observed": {
+          "initial_read_only": {
+            "type": "bool",
+            "value": false
+          },
+          "initial_points": {
+            "type": "int",
+            "value": 0
+          },
+          "initial_primitives": {
+            "type": "int",
+            "value": 0
+          },
+          "initial_vertices": {
+            "type": "int",
+            "value": 0
+          },
+          "return_type": {
+            "type": "str",
+            "value": "Face"
+          },
+          "expected_public_base": {
+            "type": "bool",
+            "value": true
+          },
+          "geometry_wrapper_equality": {
+            "type": "bool",
+            "value": false
+          },
+          "geometry_return_type": {
+            "type": "bool",
+            "value": true
+          },
+          "returned_geometry_primitives": {
+            "type": "int",
+            "value": 1
+          },
+          "owned_primitive": {
+            "type": "bool",
+            "value": true
+          },
+          "primitives": {
+            "type": "int",
+            "value": 1
+          },
+          "points": {
+            "type": "int",
+            "value": 4
+          },
+          "vertices": {
+            "type": "int",
+            "value": 4
+          },
+          "vertex_container": {
+            "type": "str",
+            "value": "_VertexTupleGenerator"
+          },
+          "consumed_vertices": {
+            "type": "int",
+            "value": 4
+          },
+          "is_closed": {
+            "type": "bool",
+            "value": false
+          }
+        },
+        "case": "default_open_four_point_curve"
+      },
+      {
+        "historical_identity": "hou.Geometry.createNURBSSurface",
+        "gate_passed": true,
+        "stage": "passed",
+        "observed": {
+          "initial_read_only": {
+            "type": "bool",
+            "value": false
+          },
+          "initial_points": {
+            "type": "int",
+            "value": 0
+          },
+          "initial_primitives": {
+            "type": "int",
+            "value": 0
+          },
+          "initial_vertices": {
+            "type": "int",
+            "value": 0
+          },
+          "return_type": {
+            "type": "str",
+            "value": "Surface"
+          },
+          "expected_public_base": {
+            "type": "bool",
+            "value": true
+          },
+          "geometry_wrapper_equality": {
+            "type": "bool",
+            "value": false
+          },
+          "geometry_return_type": {
+            "type": "bool",
+            "value": true
+          },
+          "returned_geometry_primitives": {
+            "type": "int",
+            "value": 1
+          },
+          "owned_primitive": {
+            "type": "bool",
+            "value": true
+          },
+          "primitives": {
+            "type": "int",
+            "value": 1
+          },
+          "points": {
+            "type": "int",
+            "value": 16
+          },
+          "vertices": {
+            "type": "int",
+            "value": 16
+          },
+          "vertex_container": {
+            "type": "str",
+            "value": "_VertexTupleGenerator"
+          },
+          "consumed_vertices": {
+            "type": "int",
+            "value": 16
+          },
+          "rows": {
+            "type": "int",
+            "value": 4
+          },
+          "cols": {
+            "type": "int",
+            "value": 4
+          },
+          "is_closed_in_u": {
+            "type": "bool",
+            "value": false
+          },
+          "is_closed_in_v": {
+            "type": "bool",
+            "value": false
+          }
+        },
+        "case": "keyword_4x4_open_surface"
+      },
+      {
+        "historical_identity": "hou.Geometry.createBezierSurface",
+        "gate_passed": true,
+        "stage": "passed",
+        "observed": {
+          "initial_read_only": {
+            "type": "bool",
+            "value": false
+          },
+          "initial_points": {
+            "type": "int",
+            "value": 0
+          },
+          "initial_primitives": {
+            "type": "int",
+            "value": 0
+          },
+          "initial_vertices": {
+            "type": "int",
+            "value": 0
+          },
+          "return_type": {
+            "type": "str",
+            "value": "Surface"
+          },
+          "expected_public_base": {
+            "type": "bool",
+            "value": true
+          },
+          "geometry_wrapper_equality": {
+            "type": "bool",
+            "value": false
+          },
+          "geometry_return_type": {
+            "type": "bool",
+            "value": true
+          },
+          "returned_geometry_primitives": {
+            "type": "int",
+            "value": 1
+          },
+          "owned_primitive": {
+            "type": "bool",
+            "value": true
+          },
+          "primitives": {
+            "type": "int",
+            "value": 1
+          },
+          "points": {
+            "type": "int",
+            "value": 16
+          },
+          "vertices": {
+            "type": "int",
+            "value": 16
+          },
+          "vertex_container": {
+            "type": "str",
+            "value": "_VertexTupleGenerator"
+          },
+          "consumed_vertices": {
+            "type": "int",
+            "value": 16
+          },
+          "rows": {
+            "type": "int",
+            "value": 4
+          },
+          "cols": {
+            "type": "int",
+            "value": 4
+          },
+          "is_closed_in_u": {
+            "type": "bool",
+            "value": false
+          },
+          "is_closed_in_v": {
+            "type": "bool",
+            "value": false
+          }
+        },
+        "case": "keyword_4x4_open_surface"
+      },
+      {
+        "historical_identity": "hou.Geometry.createMeshSurface",
+        "gate_passed": true,
+        "stage": "passed",
+        "observed": {
+          "initial_read_only": {
+            "type": "bool",
+            "value": false
+          },
+          "initial_points": {
+            "type": "int",
+            "value": 0
+          },
+          "initial_primitives": {
+            "type": "int",
+            "value": 0
+          },
+          "initial_vertices": {
+            "type": "int",
+            "value": 0
+          },
+          "return_type": {
+            "type": "str",
+            "value": "Surface"
+          },
+          "expected_public_base": {
+            "type": "bool",
+            "value": true
+          },
+          "geometry_wrapper_equality": {
+            "type": "bool",
+            "value": false
+          },
+          "geometry_return_type": {
+            "type": "bool",
+            "value": true
+          },
+          "returned_geometry_primitives": {
+            "type": "int",
+            "value": 1
+          },
+          "owned_primitive": {
+            "type": "bool",
+            "value": true
+          },
+          "primitives": {
+            "type": "int",
+            "value": 1
+          },
+          "points": {
+            "type": "int",
+            "value": 16
+          },
+          "vertices": {
+            "type": "int",
+            "value": 16
+          },
+          "vertex_container": {
+            "type": "str",
+            "value": "_VertexTupleGenerator"
+          },
+          "consumed_vertices": {
+            "type": "int",
+            "value": 16
+          },
+          "rows": {
+            "type": "int",
+            "value": 4
+          },
+          "cols": {
+            "type": "int",
+            "value": 4
+          },
+          "is_closed_in_u": {
+            "type": "bool",
+            "value": false
+          },
+          "is_closed_in_v": {
+            "type": "bool",
+            "value": false
+          }
+        },
+        "case": "keyword_4x4_open_surface"
+      }
+    ],
+    "cleanup": {
+      "geometries": [
+        {
+          "index": 0,
+          "stage": "passed",
+          "observed_counts": {
+            "points": {
+              "type": "int",
+              "value": 0
+            },
+            "primitives": {
+              "type": "int",
+              "value": 0
+            },
+            "vertices": {
+              "type": "int",
+              "value": 0
+            }
+          }
+        },
+        {
+          "index": 1,
+          "stage": "passed",
+          "observed_counts": {
+            "points": {
+              "type": "int",
+              "value": 0
+            },
+            "primitives": {
+              "type": "int",
+              "value": 0
+            },
+            "vertices": {
+              "type": "int",
+              "value": 0
+            }
+          }
+        },
+        {
+          "index": 2,
+          "stage": "passed",
+          "observed_counts": {
+            "points": {
+              "type": "int",
+              "value": 0
+            },
+            "primitives": {
+              "type": "int",
+              "value": 0
+            },
+            "vertices": {
+              "type": "int",
+              "value": 0
+            }
+          }
+        },
+        {
+          "index": 3,
+          "stage": "passed",
+          "observed_counts": {
+            "points": {
+              "type": "int",
+              "value": 0
+            },
+            "primitives": {
+              "type": "int",
+              "value": 0
+            },
+            "vertices": {
+              "type": "int",
+              "value": 0
+            }
+          }
+        },
+        {
+          "index": 4,
+          "stage": "passed",
+          "observed_counts": {
+            "points": {
+              "type": "int",
+              "value": 0
+            },
+            "primitives": {
+              "type": "int",
+              "value": 0
+            },
+            "vertices": {
+              "type": "int",
+              "value": 0
+            }
+          }
+        }
+      ],
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "owned_geometries": 5,
+      "owned_geometry_clear_errors": [],
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "target_calls_expected": 5,
+    "target_owners_expected": 5,
+    "runtime_version": "22.0.508",
+    "input_preservation": {
+      "external-evidence/geometry_creation_native.py": true,
+      "external-evidence/geometry_creation_positive.py": true,
+      "external-evidence/geometry_creation_negative.py": true,
+      "external-evidence/geometry-creation-priority-review-20261208.json": true,
+      "repository/docs/adr/0001-houdini-integration.md": true,
+      "houdini/annotations/hou.pyi": true,
+      "houdini/stubs/hou-stubs/__init__.pyi": true,
+      "houdini/tests/integration/hou_retained_cleanup_native.py": true,
+      "HFS/toolkit/include/HOM/HOM_Geometry.h": true,
+      "HFS/houdini/python3.13libs/hou.py": true,
+      "HFS/houdini/python3.13libs/_hou.so": true,
+      "HFS/houdini/python3.13libs/_pdg.so": true
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "native_process": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 14.081778264953755,
+    "plan_sha256": "bab0b3b32cb9c3761340db87427563cbd385ea03de3c968c09244bbcf1c4d34a",
+    "source_revision": "392beb087742c3c391fa3d0a614f0c0d0a9f7715",
+    "root": "external-evidence/geometry-creation-47488cee2bea40aa96dec6fa2aee4039",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "0afdf4a06b2b9044997209d4dda0e4c5db939db0ac85fbd93143dd72cb3d7014",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "0ee61361b1f4fb0e7be65f7eb49b82e1c682f8dfa1ef8cbe66355d343cd4279a",
+    "source_input_custody_unchanged": true
+  },
+  "failed_native_attempt": {
+    "process": {
+      "timed_out": false,
+      "parent_interrupted": false,
+      "returncode": 1,
+      "owned_group_remaining": [],
+      "endpoint_restoration": {
+        "lock_acquired": true,
+        "restore_command_ok": true,
+        "cloud_endpoint_selected": true,
+        "verified_restoration": true
+      },
+      "cleanup_errors": [],
+      "seconds": 13.944614475010894,
+      "plan_sha256": "e756af193af782b356d093e4b976b596ff8821a5de2901cf24799b62338576ea",
+      "source_revision": "392beb087742c3c391fa3d0a614f0c0d0a9f7715",
+      "root": "external-evidence/geometry-creation-5cc47cfabf234414a3affefbc5dd59da",
+      "complete": false,
+      "native_children_after": [],
+      "source_unchanged": true,
+      "launcher_sha256": "c375cb065081a589ab632c2a0ab5c82dd80f80ea1730265a07412706e812b8dc",
+      "log_sha256": "84f3efdd0106b9f3ce713dd0dfb3d05ae6354e6cbf1b023bd6c830ea2f38b1be",
+      "receipt_sha256": "273dcf7fc93e9549dc6837cd16917735fc21c8251a7ba579776ab91f53f5cca3",
+      "source_input_custody_unchanged": true
+    },
+    "result": {
+      "actor": "root",
+      "role": "pilot",
+      "complete": false,
+      "exercise_sha256": "3b6dd3521cc026f24dcd987dcfc0ee26f3667205f2394f55ec8558192d9476b4",
+      "plan_sha256": "e756af193af782b356d093e4b976b596ff8821a5de2901cf24799b62338576ea",
+      "actual_providers": {
+        "hou": {
+          "path": "HFS/houdini/python3.13libs/hou.py",
+          "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+        },
+        "_hou": {
+          "path": "HFS/houdini/python3.13libs/_hou.so",
+          "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+        },
+        "_pdg": {
+          "path": "HFS/houdini/python3.13libs/_pdg.so",
+          "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+        }
+      },
+      "source_bindings": {
+        "__init__": {
+          "exact_function": true,
+          "globals_are_hou": true,
+          "extension_binding": true,
+          "defaults": true,
+          "no_closure": true,
+          "source_code": true,
+          "builtin_target": true
+        },
+        "Geometry_swiginit": {
+          "builtin_target": true
+        },
+        "createNURBSCurve": {
+          "exact_function": true,
+          "globals_are_hou": true,
+          "extension_binding": true,
+          "defaults": true,
+          "no_closure": true,
+          "source_code": true,
+          "builtin_target": true
+        },
+        "createBezierCurve": {
+          "exact_function": true,
+          "globals_are_hou": true,
+          "extension_binding": true,
+          "defaults": true,
+          "no_closure": true,
+          "source_code": true,
+          "builtin_target": true
+        },
+        "createNURBSSurface": {
+          "exact_function": true,
+          "globals_are_hou": true,
+          "extension_binding": true,
+          "defaults": true,
+          "no_closure": true,
+          "source_code": true,
+          "builtin_target": true
+        },
+        "createBezierSurface": {
+          "exact_function": true,
+          "globals_are_hou": true,
+          "extension_binding": true,
+          "defaults": true,
+          "no_closure": true,
+          "source_code": true,
+          "builtin_target": true
+        },
+        "createMeshSurface": {
+          "exact_function": true,
+          "globals_are_hou": true,
+          "extension_binding": true,
+          "defaults": true,
+          "no_closure": true,
+          "source_code": true,
+          "builtin_target": true
+        }
+      },
+      "methods": [
+        {
+          "historical_identity": "hou.Geometry.createNURBSCurve",
+          "gate_passed": false,
+          "stage": "owned_geometry",
+          "observed": {
+            "initial_read_only": {
+              "type": "bool",
+              "value": false
+            },
+            "initial_points": {
+              "type": "int",
+              "value": 0
+            },
+            "initial_primitives": {
+              "type": "int",
+              "value": 0
+            },
+            "initial_vertices": {
+              "type": "int",
+              "value": 0
+            },
+            "return_type": {
+              "type": "str",
+              "value": "Face"
+            },
+            "expected_public_base": {
+              "type": "bool",
+              "value": true
+            },
+            "owned_geometry": {
+              "type": "bool",
+              "value": false
+            }
+          }
+        }
+      ],
+      "cleanup": {
+        "geometries": [
+          {
+            "index": 0,
+            "stage": "passed",
+            "observed_counts": {
+              "points": {
+                "type": "int",
+                "value": 0
+              },
+              "primitives": {
+                "type": "int",
+                "value": 0
+              },
+              "vertices": {
+                "type": "int",
+                "value": 0
+              }
+            }
+          }
+        ],
+        "scene_preserved": true,
+        "contexts_preserved": true,
+        "owned_geometries": 1,
+        "owned_geometry_clear_errors": [],
+        "alarm_cancelled": true,
+        "alarm_handler_restored": true
+      },
+      "newly_typed_delta": 0,
+      "existing_signature_improvements": 0,
+      "public_owner_discoveries": 0,
+      "target_calls_expected": 5,
+      "target_owners_expected": 5,
+      "runtime_version": "22.0.508",
+      "fatal_type": "AssertionError",
+      "input_preservation": {
+        "external-evidence/geometry_creation_native.py": true,
+        "external-evidence/geometry_creation_positive.py": true,
+        "external-evidence/geometry_creation_negative.py": true,
+        "external-evidence/geometry-creation-priority-review-20261208.json": true,
+        "repository/docs/adr/0001-houdini-integration.md": true,
+        "houdini/annotations/hou.pyi": true,
+        "houdini/stubs/hou-stubs/__init__.pyi": true,
+        "houdini/tests/integration/hou_retained_cleanup_native.py": true,
+        "HFS/toolkit/include/HOM/HOM_Geometry.h": true,
+        "HFS/houdini/python3.13libs/hou.py": true,
+        "HFS/houdini/python3.13libs/_hou.so": true,
+        "HFS/houdini/python3.13libs/_pdg.so": true
+      },
+      "exercise_unchanged": true,
+      "plan_unchanged": true
+    },
+    "completed_method_links": 0
+  },
+  "native_attempts": 2,
+  "native_attempts_passed": 1,
+  "native_attempts_failed": 1,
+  "installed_static": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/geometry-creation-installed-20261208/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/geometry_creation_positive.py",
+      "external-evidence/geometry_creation_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "provider": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+    "provider_sha256": "98db6b491c4cdfe58743e13a92657d63c1394329c837c2a246b6f5a31796941e",
+    "provider_log_lines": [
+      "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+    ],
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "d2a49927b039560de160dd4d88ee0d1ad3c6b8b7908858f1d01bbca1171b5011",
+    "diagnostics": [
+      [
+        "geometry_creation_negative.py",
+        5,
+        42,
+        "arg-type"
+      ],
+      [
+        "geometry_creation_negative.py",
+        6,
+        43,
+        "arg-type"
+      ],
+      [
+        "geometry_creation_negative.py",
+        7,
+        38,
+        "arg-type"
+      ],
+      [
+        "geometry_creation_negative.py",
+        8,
+        39,
+        "arg-type"
+      ],
+      [
+        "geometry_creation_negative.py",
+        9,
+        37,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "geometry_creation_negative.py",
+        5,
+        42,
+        "arg-type"
+      ],
+      [
+        "geometry_creation_negative.py",
+        6,
+        43,
+        "arg-type"
+      ],
+      [
+        "geometry_creation_negative.py",
+        7,
+        38,
+        "arg-type"
+      ],
+      [
+        "geometry_creation_negative.py",
+        8,
+        39,
+        "arg-type"
+      ],
+      [
+        "geometry_creation_negative.py",
+        9,
+        37,
+        "arg-type"
+      ]
+    ],
+    "positive_assertions": 5,
+    "annotation_exclusions": 5,
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "preserved_installed_regressions": [
+      {
+        "file": "clone-image-size-final-installed-20261208/report.json",
+        "sha256": "e237e5eb0124c8d78b48144959fa67215a90bc26ab219a0078728f7c7fe79b57",
+        "passed": true
+      },
+      {
+        "file": "clone-image-size-default-installed-20261208/report.json",
+        "sha256": "6c97682e74e6f4b994c617a72d2fe6861f42bc18b2ecbee772bd5e2ab3923ea0",
+        "passed": true
+      }
+    ],
+    "limits": "Actual installed default consumer, five Face/Surface assertions and five text-count exclusions only. Prior two-profile full regressions/provider/export results retained under unchanged wheel/source bytes; not rerun. Static exclusions are not native refusals.",
+    "input_custody_unchanged": true
+  },
+  "independent_outcome_review": {
+    "verdict": "Go",
+    "source_revision": "392beb087742c3c391fa3d0a614f0c0d0a9f7715",
+    "recorder_sha256": "3132c74026bee7d51497e1e2fc3c463f01fe890b74bcaf44658deac32273d729",
+    "input_sha256": {
+      "external-evidence/record_geometry_creation.py": "3132c74026bee7d51497e1e2fc3c463f01fe890b74bcaf44658deac32273d729",
+      "external-preparation/record_numeric_comparison.py": "1c98a2b23b3e428cc4b1b57908a9cf1c3d53ca6636d53086b98dd5a4971a2523",
+      "external-evidence/geometry-creation-inputs-20261208.json": "bab0b3b32cb9c3761340db87427563cbd385ea03de3c968c09244bbcf1c4d34a",
+      "external-evidence/geometry-creation-priority-review-20261208.json": "af6dac618d9c3622ead433accd90765e852e82d0ca7a1a7c172b325417891578",
+      "external-evidence/geometry-creation-launch-review-20261208.json": "19262a0b3629adc1a82ea138e8887b3ebe06286c1b356d0df049231dd01e8888",
+      "external-evidence/geometry-creation-launch-repair-review-20261208.json": "6709c7dafbd412c24d4f9ac25cee2c13c20bd1fe44f0e83a5e46cbb8e5b70105",
+      "external-evidence/geometry-creation-launch-final-review-20261208.json": "cced77015c5fa6f99e03f0c812ad715bd884fefbffd5b021b7e1297ca28db93b",
+      "external-evidence/geometry-creation-ownership-repair-review-20261208.json": "a20920abb9421e383a8af274ea79c00363b69fbbc5481e15b1c226af093471de",
+      "external-evidence/geometry-creation-native-run-result-20261208.json": "3f39610fa265e19034779a361fd2322e449cb5e994ef686ad4a30b2d89f0534c",
+      "external-evidence/geometry-creation-installed-inputs-20261208.json": "d233aca2872e8b0ff0d31c2c07d660b40e55f6287d89d20f7f63f2fb4a4836a2",
+      "external-evidence/geometry-creation-installed-review-20261208.json": "ecc731b48726da08b31b06b0242e0554b01dbbea305bd013051cda33f065f234",
+      "external-evidence/geometry-creation-installed-final-review-20261208.json": "3dfc2c1111d26de490f15f6e8fd731a5f24d4b96909d96fe202f770311815a09",
+      "external-evidence/run_geometry_creation_native.py": "0afdf4a06b2b9044997209d4dda0e4c5db939db0ac85fbd93143dd72cb3d7014",
+      "external-evidence/run_geometry_creation_installed.py": "d32261cddc75f4ed02b538ca7538c17a801cc09940dea4d7a7b6be06f072dd1e",
+      "external-evidence/geometry_creation_native.py": "9cd3cb38a63a8e896082721f4488761abbb738ab7abf8c2a46af07df36bf08d8",
+      "external-evidence/geometry_creation_positive.py": "9d81696bae2dac34c15f2af9ff9f8e836d9fafe272a65f3d153a203a962fd334",
+      "external-evidence/geometry_creation_negative.py": "3c3e9cccbbe5739a9e883f4676458817e990820b9535f95457d5a535413f805f",
+      "external-evidence/geometry_creation_native-first-attempt.py": "3b6dd3521cc026f24dcd987dcfc0ee26f3667205f2394f55ec8558192d9476b4",
+      "external-evidence/geometry-creation-inputs-20261208-first-attempt.json": "e756af193af782b356d093e4b976b596ff8821a5de2901cf24799b62338576ea",
+      "external-evidence/run_geometry_creation_native-first-attempt.py": "c375cb065081a589ab632c2a0ab5c82dd80f80ea1730265a07412706e812b8dc",
+      "external-evidence/geometry-creation-native-run-result-20261208-first-attempt.json": "f030b268b4382e205d21a60549021eeec16c535cf685ef5759ac97d901ae6ede",
+      "external-evidence/geometry-creation-task-20261208.json": "237f5143ae8026743319a2b8db34e9dbc49feb32cefb4739e330463390be758d",
+      "external-evidence/geometry-creation-47488cee2bea40aa96dec6fa2aee4039/native.json": "d8dcd66441683342334fb3b5214b007a4cb12af40b5800c3f051f1cfbba2d5c3",
+      "external-evidence/geometry-creation-47488cee2bea40aa96dec6fa2aee4039/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "external-evidence/geometry-creation-47488cee2bea40aa96dec6fa2aee4039/receipt.json": "0ee61361b1f4fb0e7be65f7eb49b82e1c682f8dfa1ef8cbe66355d343cd4279a",
+      "external-evidence/geometry-creation-5cc47cfabf234414a3affefbc5dd59da/native.json": "2167193f1dadf21ad4192ab8d7966f6fe25b710e800c06dccb8ba86c4ae90cc7",
+      "external-evidence/geometry-creation-5cc47cfabf234414a3affefbc5dd59da/native.log": "84f3efdd0106b9f3ce713dd0dfb3d05ae6354e6cbf1b023bd6c830ea2f38b1be",
+      "external-evidence/geometry-creation-5cc47cfabf234414a3affefbc5dd59da/receipt.json": "273dcf7fc93e9549dc6837cd16917735fc21c8251a7ba579776ab91f53f5cca3",
+      "external-evidence/geometry-creation-installed-20261208/report.json": "e671cba8c11068f0ccc72fac78b65bb38fe32adf8ac9751b98fb090bd2fe49a0",
+      "external-evidence/geometry-creation-installed-20261208/process.json": "3ddfabe0a8316da2ad6e1648aad21e731d6b7d67baf9477d65df6c3f74c8b561",
+      "external-evidence/geometry-creation-installed-20261208/stdout": "8418d32f6710e81633b2d400fa389025bacb06e6a03d21488428d72e68184f17",
+      "external-evidence/geometry-creation-installed-20261208/stderr": "12bee2e439c9f1fbd89871017c08d68116409750aeb8546f85c60c1cfeb4c161",
+      "repository/docs/adr/0001-houdini-integration.md": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471",
+      "houdini/annotations/hou.pyi": "3dc478853ffac2b7a8b4ee063e26a74db4376a8dbb410fbf65cf58eecf58a8f4",
+      "houdini/stubs/hou-stubs/__init__.pyi": "98db6b491c4cdfe58743e13a92657d63c1394329c837c2a246b6f5a31796941e",
+      "houdini/tests/integration/hou_retained_cleanup_native.py": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+      "HFS/toolkit/include/HOM/HOM_Geometry.h": "662ef1f39b5bd2f075cbb5415a5ebad57f2118c08c9dd24a03d2b544f2e61011",
+      "HFS/houdini/python3.13libs/hou.py": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+      "HFS/houdini/python3.13libs/_hou.so": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+      "HFS/houdini/python3.13libs/_pdg.so": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+      "external-evidence/clone-image-size-final-installed-20261208/report.json": "e237e5eb0124c8d78b48144959fa67215a90bc26ab219a0078728f7c7fe79b57",
+      "external-evidence/clone-image-size-default-installed-20261208/report.json": "6c97682e74e6f4b994c617a72d2fe6861f42bc18b2ecbee772bd5e2ab3923ea0",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini": "38178680a889efaec1f8e28514e7aa1588e29aa2d39cbe40f11e633f136d4913",
+      "external-evidence/clone-image-size-installed-baseline-20261208/report.json": "ad4085662a813185ab75e06206f74690e00991ac0033b28fbbb6bdebe7aedd6e",
+      "external-evidence/candidate/houdini/.venv/pyvenv.cfg": "a96301341587980f8cb3e00e9e0177e35abdfed240006aafe06ba7fd5ab18801",
+      "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi": "98db6b491c4cdfe58743e13a92657d63c1394329c837c2a246b6f5a31796941e",
+      "external-evidence/clone-image-size-wheel-20261208/types_houdini-22.0.508.2-py3-none-any.whl": "d2a49927b039560de160dd4d88ee0d1ad3c6b8b7908858f1d01bbca1171b5011"
+    },
+    "admitted_identities": [
+      "hou.Geometry.createNURBSCurve",
+      "hou.Geometry.createBezierCurve",
+      "hou.Geometry.createNURBSSurface",
+      "hou.Geometry.createBezierSurface",
+      "hou.Geometry.createMeshSurface"
+    ],
+    "actual_outcomes": {
+      "native_attempts": 2,
+      "passed": 1,
+      "failed": 1,
+      "first_seconds": 13.944614475010894,
+      "corrected_seconds": 14.081778264953755,
+      "first_selected_calls_attempted": 1,
+      "first_completed_method_links": 0,
+      "corrected_method_links": 5,
+      "installed_runs": 1,
+      "installed_positive_assertions": 5,
+      "installed_annotation_exclusions": 5,
+      "package_installations": 0
+    },
+    "findings": [],
+    "limits": [
+      "Finite default-open curves and4x4 surfaces only; no dimensions/orders/closed/read-only/invalid native variants or numeric shape claim.",
+      "Geometry wrapper equality false remains observed in all corrected cases; native Prim equality and original-geometry topology establish the selected ownership control.",
+      "The first failed native attempt retains zero completed owner-link credit; two attempts and one passed/one failed must remain explicit.",
+      "Only five existing historical native and installed links may be added:906/958; cumulative166, live498/frozen499 and newtarget7/0 unchanged.",
+      "Current focused installed proof is5positive/5exclusions; prior full profiles and26-provider/export proofs remain reused under unchanged source/wheel bytes, not freshly rerun.",
+      "No annotation/source contract change, new typing/discovery, whole public denominator or milestone closure."
+    ],
+    "intercepted_recorder": {
+      "repository_write_count": 7,
+      "external_summary_manifest_writes": 2,
+      "files": [
+        "houdini/tests/integration/geometry_creation_native.py",
+        "houdini/tests/integration/geometry_creation_positive.py",
+        "houdini/tests/integration/geometry_creation_negative.py",
+        "houdini/tests/integration/geometry-creation-evidence.json",
+        "houdini/annotate/public-integration-map.json",
+        "houdini/tests/integration/annotation-priority-audit.json",
+        "houdini/annotate/README.md"
+      ],
+      "historical_rows_changed": 5,
+      "nonselected_rows_and_row_order_unchanged": true,
+      "portable_outputs_checked": true,
+      "actual_source_writes": false
+    }
+  },
+  "exercise_ref": {
+    "file": "tests/integration/geometry_creation_native.py",
+    "sha256": "9cd3cb38a63a8e896082721f4488761abbb738ab7abf8c2a46af07df36bf08d8"
+  },
+  "caller_refs": [
+    {
+      "file": "tests/integration/geometry_creation_positive.py",
+      "sha256": "9d81696bae2dac34c15f2af9ff9f8e836d9fafe272a65f3d153a203a962fd334"
+    },
+    {
+      "file": "tests/integration/geometry_creation_negative.py",
+      "sha256": "3c3e9cccbbe5739a9e883f4676458817e990820b9535f95457d5a535413f805f"
+    }
+  ],
+  "raw_report_fingerprints": {
+    "geometry-creation-inputs-20261208.json": "bab0b3b32cb9c3761340db87427563cbd385ea03de3c968c09244bbcf1c4d34a",
+    "geometry-creation-priority-review-20261208.json": "af6dac618d9c3622ead433accd90765e852e82d0ca7a1a7c172b325417891578",
+    "geometry-creation-launch-final-review-20261208.json": "cced77015c5fa6f99e03f0c812ad715bd884fefbffd5b021b7e1297ca28db93b",
+    "geometry-creation-ownership-repair-review-20261208.json": "a20920abb9421e383a8af274ea79c00363b69fbbc5481e15b1c226af093471de",
+    "geometry-creation-native-run-result-20261208.json": "3f39610fa265e19034779a361fd2322e449cb5e994ef686ad4a30b2d89f0534c",
+    "geometry-creation-installed-inputs-20261208.json": "d233aca2872e8b0ff0d31c2c07d660b40e55f6287d89d20f7f63f2fb4a4836a2",
+    "geometry-creation-installed-final-review-20261208.json": "3dfc2c1111d26de490f15f6e8fd731a5f24d4b96909d96fe202f770311815a09",
+    "geometry-creation-outcome-review-20261208.json": "6dfcdccc8082414c6012028a8be8b5a047085fbfa04460d6d0acfb8613083f5e",
+    "run_geometry_creation_native.py": "0afdf4a06b2b9044997209d4dda0e4c5db939db0ac85fbd93143dd72cb3d7014",
+    "run_geometry_creation_installed.py": "d32261cddc75f4ed02b538ca7538c17a801cc09940dea4d7a7b6be06f072dd1e",
+    "geometry-creation-47488cee2bea40aa96dec6fa2aee4039/native.json": "d8dcd66441683342334fb3b5214b007a4cb12af40b5800c3f051f1cfbba2d5c3",
+    "geometry-creation-47488cee2bea40aa96dec6fa2aee4039/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "geometry-creation-47488cee2bea40aa96dec6fa2aee4039/receipt.json": "0ee61361b1f4fb0e7be65f7eb49b82e1c682f8dfa1ef8cbe66355d343cd4279a",
+    "geometry-creation-installed-20261208/report.json": "e671cba8c11068f0ccc72fac78b65bb38fe32adf8ac9751b98fb090bd2fe49a0",
+    "geometry-creation-installed-20261208/process.json": "3ddfabe0a8316da2ad6e1648aad21e731d6b7d67baf9477d65df6c3f74c8b561",
+    "geometry-creation-installed-20261208/stdout": "8418d32f6710e81633b2d400fa389025bacb06e6a03d21488428d72e68184f17",
+    "geometry-creation-installed-20261208/stderr": "12bee2e439c9f1fbd89871017c08d68116409750aeb8546f85c60c1cfeb4c161",
+    "geometry_creation_native-first-attempt.py": "3b6dd3521cc026f24dcd987dcfc0ee26f3667205f2394f55ec8558192d9476b4",
+    "geometry-creation-inputs-20261208-first-attempt.json": "e756af193af782b356d093e4b976b596ff8821a5de2901cf24799b62338576ea",
+    "run_geometry_creation_native-first-attempt.py": "c375cb065081a589ab632c2a0ab5c82dd80f80ea1730265a07412706e812b8dc",
+    "geometry-creation-native-run-result-20261208-first-attempt.json": "f030b268b4382e205d21a60549021eeec16c535cf685ef5759ac97d901ae6ede",
+    "geometry-creation-5cc47cfabf234414a3affefbc5dd59da/native.json": "2167193f1dadf21ad4192ab8d7966f6fe25b710e800c06dccb8ba86c4ae90cc7",
+    "geometry-creation-5cc47cfabf234414a3affefbc5dd59da/native.log": "84f3efdd0106b9f3ce713dd0dfb3d05ae6354e6cbf1b023bd6c830ea2f38b1be",
+    "geometry-creation-5cc47cfabf234414a3affefbc5dd59da/receipt.json": "273dcf7fc93e9549dc6837cd16917735fc21c8251a7ba579776ab91f53f5cca3"
+  },
+  "current_counts": {
+    "historical_native_links": 906,
+    "historical_installed_links": 958,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_installed": 7,
+    "new_target_native": 0,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "native_usage_delta": 5,
+    "installed_usage_delta": 5
+  },
+  "completed_ratios": {
+    "selected_native_methods": "5/5",
+    "selected_installed_returns": "5/5",
+    "static_text_count_exclusions": "5/5",
+    "owned_geometry_cleanup": "5/5",
+    "source_wheel_consumer_bytes": "2165/2165",
+    "full_public_unique_denominator": "unknown"
+  },
+  "newly_typed_delta": 0,
+  "existing_signature_improvements": 0,
+  "public_owner_discoveries": 0,
+  "native_usage_delta": 5,
+  "installed_usage_delta": 5,
+  "full_public_denominator_known": false,
+  "limits": [
+    "The first native attempt stopped after one accepted Face return because an auxiliary Geometry-wrapper equality assertion was false. The pinned SDK Geometry has object base and no equality override; a reviewed oracle repair retains that observation and checks original-geometry primitive equality instead. The failed result/log/receipt/child/plan are preserved separately and earn zero completed native links. The corrected five-case attempt is distinct.",
+    "Five existing direct-public hou.Geometry creation contracts: two default four-point/order4 open curves and three keyword4x4 default-open surfaces on separate owned mutable Geometry. Two Face and three Surface returns, ownership, one primitive, point/vertex counts and open state observed; surface4x4 dimensions do not discriminate transposition.",
+    "Independent actual installed consumer: five exact return assertions and five text-count argument exclusions. Native cases establish acceptance only; static exclusions do not establish runtime refusal. Exact unchanged wheel/source/consumer2165bytes match; two prior full-profile provider/export/regression reports retain original scope and are not rerun.",
+    "Constructors, wrapper metadata, topology readbacks and cleanup are controls, not additional owner credit. Each geometry cleared with empty readback; scene/context/alarm and owned-process/license endpoint custody preserved. No nodes, UI, cooks, jobs, rendering, closed/invalid/read-only branches or arbitrary size/order coverage.",
+    "Zero newly typed unique owners, signature improvements or discoveries. Five finite native/installed historical owner links only; cumulative newly typed166 unchanged. Full public unique denominator unknown,9246mapped/593selected annotation cohorts not full target. Live498 mapping identities and frozen499 dispositions remain separate.",
+    "ADR4 binds this task directly to public hou contracts. Preserved Alembic shared-generator evidence is not rerun; no bundled-module validation program is selected. All four completion milestones and existing graphical/Tractor prerequisites remain open."
+  ]
+}
