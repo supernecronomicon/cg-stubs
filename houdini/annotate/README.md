@@ -3895,3 +3895,22 @@ Priority reviewed at completed scalar delivery against existing public precision
 Completed: native methods9/9, installed assertions9/9, static exclusions18/18, independent attribute states10/10, owned clear/readback1/1, source/wheel/consumer bytes2165/2165. Historical native/installed links937/989; separate new-target installed/native7/0. Zero newly typed/signature improvements.
 
 Resume: Select the next demonstrated public hou/pdg precision, discovery or finite usage gap using existing evidence. Reuse unchanged generation/native/installed proof. Keep full unique denominator unknown and four milestones open; no unrelated bundled module work or unchanged graphical/Tractor probe. Continue the sole-writer linear draft stack without merge or new third-party packages.
+
+
+### Check geometry attribute creation, renaming, copying and removal
+
+Eight already-typed public attribute contracts cover one integer Point array creation, four scalar-owner renames, matching-topology copy of one float Point and two integer Prim/string Vertex attributes, and removal of the owned non-P/Pw array attribute. Two independently owned mutable geometries have four points, two triangles and six vertices each. Only selected literal values/types and matching contexts are covered; no coercion, mismatch/conflict, missing destination, invalid/read-only, nonunit array size or other array type claim.
+
+Nine independent before/after snapshots each read four scalar attributes on both source and destination geometries, retaining names, ownership/data-type/size and literal values, plus4/2/6counts, literal point positions and triangle vertex-point connectivity. Fresh name lookups verify old-name absence and new-name presence. Destination values after copies and unchanged source/unrelated values are checked directly through original owned geometries/elements. Array creation records metadata and selected per-element array values; removal uses fresh absence lookup and never dereferences the deleted handle. Setup/control methods receive no additional target owner credit.
+
+Actual installed consumer checks one Attrib creation return and seven None mutation returns, with seven wrong-argument exclusions. These static exclusions do not establish native refusal. Actual hou provider and2165source/wheel/consumer files match. Prior full final/default provider/export/regression reports retain their original scope without rerun. No wheel build or install.
+
+Both owned geometries are cleared with zero point/primitive/vertex readbacks. Scene, PDG contexts, alarm/helper/source/process/licensing endpoint state preserved. One reviewed licensed two-core native child and one focused installed checker; no nodes, cook, UI, job or service.
+
+Zero newly typed unique owners, existing-signature improvements and discoveries. Eight additional distinct native and installed historical owner links; cumulative166newlytyped unchanged. Full public unique-owner denominator unknown. Coarse9246mapped/593selected declarations,498live mappings and499frozen dispositions remain separate measures.
+
+Priority reviewed against retained annotation/owner/public-generation composition evidence. No concrete ready higher-priority defect established, without claiming those milestones exhausted. Graphical/Tractor prerequisites unchanged and held. Only direct public hou contracts selected; preserved Alembic evidence is not rerun and support modules are not expanded. All four full-goal milestones remain open.
+
+Completed: native methods8/8, installed assertions8/8, static exclusions7/7, independent attribute states9/9, owned clear/readback2/2, source/wheel/consumer bytes2165/2165. Historical native/installed links945/997; separate new-target installed/native7/0. Zero newly typed/signature improvements.
+
+Resume: Select the next demonstrated public hou/pdg precision, discovery or finite usage gap using existing evidence. Reuse unchanged generation/native/installed proof. Keep full unique denominator unknown and four milestones open; no unrelated bundled module work or unchanged graphical/Tractor probe. Continue the sole-writer linear draft stack without merge or new third-party packages.
