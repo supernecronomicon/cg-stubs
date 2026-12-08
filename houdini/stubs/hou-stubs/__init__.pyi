@@ -44885,7 +44885,7 @@ class GeometryViewportCamera:
 
 
         """
-    def translation(self) -> Tuple[float, ...]:
+    def translation(self) -> tuple[float, float, float]:
         """
 
         translation(self) -> 3-tuple of float
@@ -44901,7 +44901,7 @@ class GeometryViewportCamera:
 
 
         """
-    def pivot(self) -> Tuple[float, ...]:
+    def pivot(self) -> tuple[float, float, float]:
         """
 
         pivot(self) -> 3-tuple of float
@@ -44917,7 +44917,7 @@ class GeometryViewportCamera:
 
 
         """
-    def clipPlanes(self) -> Tuple[float, ...]:
+    def clipPlanes(self) -> tuple[float, float]:
         """
 
         clipPlanes(self) -> 2-tuple of float
@@ -44933,7 +44933,7 @@ class GeometryViewportCamera:
 
 
         """
-    def windowOffset(self) -> Tuple[float, ...]:
+    def windowOffset(self) -> tuple[float, float]:
         """
 
         windowOffset(self) -> 2-tuple of float
@@ -44949,7 +44949,7 @@ class GeometryViewportCamera:
 
 
         """
-    def windowSize(self) -> Tuple[float, ...]:
+    def windowSize(self) -> tuple[float, float]:
         """
 
         windowSize(self) -> 2-tuple of float

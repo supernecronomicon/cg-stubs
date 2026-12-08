@@ -3599,3 +3599,25 @@ One first historical link per independent measure brings counts to 900 native an
 Completed: one method precision improvement, native 7/7 shape cases (four singletons/three broad controls), pre-cook readbacks 2/2, owned-node cleanup 2/2, actual installed profiles 2/2, four singleton assertions/four broad controls/two exclusions per profile; preserved 126/126 prior expectations.
 
 Resume: Assess remaining named annotation defects against ready public-discovery and generation prerequisites with the sole medium reviewer. Full denominator and fresh whole generation remain open. Held UI/public hou.qt and Tractor prerequisites unchanged; no unchanged probe. Continue the full public hou+pdg goal autonomously above this draft tip; no merge or new third-party dependency.
+
+### Preserve component counts in viewport camera results
+
+Five existing viewport camera return annotations now preserve component counts: translation and pivot return three floats; clipPlanes, windowOffset and windowSize return two. Parameters, defaults, docstrings, setters and unrelated declarations are unchanged. Five existing-signature improvements; zero newly typed unique owners or public discoveries.
+
+Pinned SDK wrappers describe these dimensions. All five complete main implementation bodies allocate a fixed three-double or two-double vector before either stored-value or live-view branch; both paths preserve the length. All five cold bodies only free and unwind. This is source implementation evidence, not a native getter observation or numerical correctness proof.
+
+No Hython, SDK fixture execution, UI bootstrap, viewport factory or getter was run. Native graphical usage remains 0/held because a supported graphical viewport lifecycle has not been admitted. The public class has no constructor. No injected module, fabricated receiver or private factory was substituted; no unchanged graphical probe or new native link.
+
+The actual installed pre-edit baseline rejected five exact-tuple assertions while accepting five broad tuple assignment controls. Both installed candidate profiles accept all ten positive statements and reject ten wrong-dimension or wrong-element assignments. These exclusions describe annotation policy, not observed native refusal. The checker-only fixtures receive an already typed camera argument and are never executed against the SDK.
+
+The first off-tree renderer stopped before writing a candidate because its expected annotation AST appended methods after stash while its text inserted them before stash. The original renderer and failure receipt are retained. A versioned renderer corrected only the expected insertion order and passed exact five-return AST and byte-stable focused merge checks. No source was adopted from the failed preparation; the baseline was not rerun.
+
+All 128 prior registered additional expectations survive, including six intentionally obsolete broad state equalities; 130 additional and 132 total caller keys. Twenty-six actual providers include hrecipes.rtypes; all 2165 source/wheel/consumer package files and 2168 RECORD entries match. One own wheel was installed offline without dependencies in the isolated uv consumer under standing authorization; source shadow checks receive no installed credit.
+
+Five existing historical rows gain their first actual installed links: 900 native and 927 installed historical links. Six separate new-target installed owners and zero native remain unchanged. Cumulative newly typed stays 166; 499 unresolved historical identities are not 499 annotation defects. Full public unique denominator and canonical discovery, per-owner precision, independent native/installed usage and fresh whole hou+pdg generation remain four open milestones.
+
+This concrete annotation correction outranked another usage-only slice. The known already-typed PDG Callable index representation limit remains deferred after the sole medium review found a 49-path historical-reference migration. Actual public hou.qt discovery, color-editor graphical native acceptance and Tractor prerequisites remain held; no ready discovery prerequisite was replaced by another finite inventory.
+
+Completed: five existing return corrections; actual installed profiles 2/2, five exact assertions and five broad controls plus ten annotation exclusions per profile, prior expectations 128/128. Native graphical getter observations 0/held.
+
+Resume: Continue the next reviewed source/typing or justified finite usage gap against ready public-discovery and generation prerequisites. Full public denominator and fresh whole generation remain open. Native viewport camera, color editor, public hou.qt and Tractor prerequisites remain held; no unchanged graphical probe. Continue autonomously on the single draft stack; no merge or new third-party dependency.
