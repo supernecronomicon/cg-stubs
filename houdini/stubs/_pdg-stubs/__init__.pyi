@@ -3875,6 +3875,28 @@ class File:
 
         Returns true if this file is ordered strictly after or equal to the string
         """
+    @typing.overload
+    def __getitem__(self, index: Literal[0, 1]) -> str:
+        """__getitem__(self: _pdg.File, arg0: int) -> object
+
+        Index-based acessor for file components, for compatibility with
+        older APIs
+        """
+    @typing.overload
+    def __getitem__(self, index: Literal[2]) -> int:
+        """__getitem__(self: _pdg.File, arg0: int) -> object
+
+        Index-based acessor for file components, for compatibility with
+        older APIs
+        """
+    @typing.overload
+    def __getitem__(self, index: Literal[3]) -> bool:
+        """__getitem__(self: _pdg.File, arg0: int) -> object
+
+        Index-based acessor for file components, for compatibility with
+        older APIs
+        """
+    @typing.overload
     def __getitem__(self, index: int) -> str | int | bool:
         """__getitem__(self: _pdg.File, arg0: int) -> object
 
