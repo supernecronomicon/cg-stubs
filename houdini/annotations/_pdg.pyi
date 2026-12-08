@@ -351,17 +351,21 @@ class WorkItemList:
     def __iter__(self) -> Iterator[WorkItem]: ...
 
 class Dictionary:
+    @replace
     @overload
     def __init__(self) -> None: ...
+    @replace
     @overload
     def __init__(self, arg0: str) -> None: ...
+    @replace
     @overload
     def __init__(
-        self, dict: Mapping[str, _DictArg], skip_invalid: bool = ..., default_array_type: attribType = ...
+        self, dict: builtins.dict[str, _DictInputT], skip_invalid: bool = ..., default_array_type: attribType = ...
     ) -> None: ...
+    @replace
     @overload
     def __init__(
-        self, dict: Mapping[str, object], skip_invalid: Literal[True], default_array_type: attribType = ...
+        self, dict: builtins.dict[str, _T] | _DictionarySkipInvalidInput, skip_invalid: Literal[True], default_array_type: attribType = ...
     ) -> None: ...
     @overload
     def asDictionary(self, recursive: Literal[True] = ...) -> dict[str, _PlainDictValue]: ...
@@ -369,18 +373,20 @@ class Dictionary:
     def asDictionary(self, recursive: Literal[False]) -> dict[str, _DictValue]: ...
     @overload
     def asDictionary(self, recursive: bool = ...) -> dict[str, _PlainDictValue] | dict[str, _DictValue]: ...
+    @replace
     @overload
     def fromDictionary(
         self,
-        dict: Mapping[str, _DictArg],
+        dict: builtins.dict[str, _DictInputT],
         clear: bool = ...,
         skip_invalid: bool = ...,
         default_array_type: attribType = ...,
     ) -> None: ...
+    @replace
     @overload
     def fromDictionary(
         self,
-        dict: Mapping[str, object],
+        dict: builtins.dict[str, _T] | _DictionarySkipInvalidInput,
         clear: bool = ...,
         *,
         skip_invalid: Literal[True],
@@ -2219,3 +2225,9 @@ class _DictionaryValueView:
     @replace
     def __init__(self, *, no_constructor: Never) -> None:
         ...
+
+_DictInputT = TypeVar("_DictInputT", bound="_DictArg")
+
+# TypedDict values may be arbitrary only when skip_invalid=True.
+class _DictionarySkipInvalidInput(TypedDict):
+    pass
