@@ -3806,3 +3806,22 @@ New public typing, existing-signature improvements, discoveries and native/insta
 Completed: cleanup 5/5, changed public groups 8/8, whole-file same-name declaration groups 10,196/10,196, builtin metadata 8/8 and actual providers 118/118. Historical native/installed links remain 901/953; separate new-target installed/native 7/0. Runtime duration 57.989 seconds. No generated promotion or API-use credit.
 
 Resume: Select the next finite public hou/pdg contract or a shared generator uncertainty those contracts require. Bind support modules to a concrete dependency; do not validate every bundled module. Reuse unchanged frontend/PDG/native/installed proof; no further Alembic export work. Keep unknown unique denominator, four milestones and existing graphical/Tractor prerequisites visible; continue autonomously on one draft stack without merge or third-party installation.
+
+
+### Check creation of Houdini curves and surfaces
+
+The first native attempt stopped after one accepted Face return because an auxiliary Geometry-wrapper equality assertion was false. The pinned SDK Geometry has object base and no equality override; a reviewed oracle repair retains that observation and checks original-geometry primitive equality instead. The failed result/log/receipt/child/plan are preserved separately and earn zero completed native links. The corrected five-case attempt is distinct.
+
+Five existing direct-public hou.Geometry creation contracts: two default four-point/order4 open curves and three keyword4x4 default-open surfaces on separate owned mutable Geometry. Two Face and three Surface returns, ownership, one primitive, point/vertex counts and open state observed; surface4x4 dimensions do not discriminate transposition.
+
+Independent actual installed consumer: five exact return assertions and five text-count argument exclusions. Native cases establish acceptance only; static exclusions do not establish runtime refusal. Exact unchanged wheel/source/consumer2165bytes match; two prior full-profile provider/export/regression reports retain original scope and are not rerun.
+
+Constructors, wrapper metadata, topology readbacks and cleanup are controls, not additional owner credit. Each geometry cleared with empty readback; scene/context/alarm and owned-process/license endpoint custody preserved. No nodes, UI, cooks, jobs, rendering, closed/invalid/read-only branches or arbitrary size/order coverage.
+
+Zero newly typed unique owners, signature improvements or discoveries. Five finite native/installed historical owner links only; cumulative newly typed166 unchanged. Full public unique denominator unknown,9246mapped/593selected annotation cohorts not full target. Live498 mapping identities and frozen499 dispositions remain separate.
+
+ADR4 binds this task directly to public hou contracts. Preserved Alembic shared-generator evidence is not rerun; no bundled-module validation program is selected. All four completion milestones and existing graphical/Tractor prerequisites remain open.
+
+Completed: native methods5/5, installed returns5/5, static exclusions5/5, owned clear/readback5/5, source/wheel/consumer bytes2165/2165. Historical native/installed links906/958; separate new-target installed/native7/0. Zero newly typed/signature improvements.
+
+Resume: Select the next demonstrated public hou/pdg precision, discovery or finite usage gap using existing evidence. Reuse unchanged generation/native/installed proof. Keep full unique denominator unknown and four milestones open; no unrelated bundled module work or unchanged graphical/Tractor probe. Continue the sole-writer linear draft stack without merge or new third-party packages.
