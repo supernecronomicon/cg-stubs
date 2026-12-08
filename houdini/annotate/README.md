@@ -3838,3 +3838,22 @@ The assessment read61 public-context modules and retained phase artifacts. Exact
 Zero newly typed owners, signature improvements, discoveries or native/installed API links. Cumulative newly typed166; historical native/installed906/958, separate new-target installed/native7/0, live498 mapping identities and frozen499 dispositions unchanged. The full public unique-owner denominator remains unknown. No native, generator, checker, package build or installation ran. Existing graphical and Tractor limits retain their exact scopes.
 
 Resume: Reuse the reconciled current PDG two-pass context and latest hou suffix; do not rerun frontends or packaging for the older-reader omission. Within this delivery retain direct/external dependency and graphical/Tractor limits explicitly. Next select only a demonstrated public hou/pdg defect or genuinely uncovered selected dependency boundary; neither wholemain/all22 negative historical prose nor the three already-bound PythonCallback requests creates a new execution requirement. Keep the unknown unique denominator and other three progress measures separate; no bundled-module validation program.
+
+
+### Check creation of tetrahedra and hexahedra
+
+Four existing direct public Geometry methods create tetrahedra and hexahedra on four separate owned mutable geometries. Ordinary methods allocate four/eight points; InPlace methods reuse supplied nondegenerate points. Prim families, primitive kinds, original geometry ownership, point/vertex counts and supplied point identities observed. Vertex iteration order is an observation only, not an annotation requirement.
+
+Independent actual installed consumer checks four Prim return assertions and two text-instead-of-Point argument exclusions. Static exclusions are not runtime refusal evidence. Exact unchanged wheel/source/consumer2165bytes match; prior full final/default provider/export/regression reports retain their original scope without rerun.
+
+Point creation, constructors, wrapper metadata, topology and coordinate readbacks, and cleanup are controls, not additional owner credit. Supplied coordinates are retained before and after each InPlace target. Four geometries are cleared with empty readbacks; scene/context/alarm/process/license endpoint custody is checked. No node/UI/cook/job/service, invalid/read-only/degenerate geometry or arbitrary topology claim.
+
+The first native packet review refused incomplete failure observations during point setup. It was repaired before execution and the NoGo is retained as preparation history; it is not a failed native attempt. Prior Geometry-wrapper equality failure informs this fixture: wrapper comparison is observation only; original geometry primitive equality establishes ownership.
+
+Zero newly typed owners, existing-signature improvements and discoveries. Four finite native/installed historical owner links only; cumulative newly typed166 unchanged. Full public unique denominator unknown. Coarse annotation cohorts9246mapped/593selected do not supply that denominator;498 live mapping identities differ from499 frozen dispositions.
+
+Priority follows the source-only public generation assessment: latest current PDG packaging and hou suffix are retained; no missing replay boundary was established. Discovery/UI/Tractor prerequisites remain held and unchanged. This task uses direct public hou contracts; no support-module expansion or Alembic replay. All four full-goal measures remain separate and open.
+
+Completed: native methods4/4, installed returns4/4, static exclusions2/2, owned clear/readback4/4, source/wheel/consumer bytes2165/2165. Historical native/installed links910/962; separate new-target installed/native7/0. Zero newly typed/signature improvements.
+
+Resume: Select the next demonstrated public hou/pdg precision, discovery or finite usage gap using existing evidence. Reuse unchanged generation/native/installed proof. Keep full unique denominator unknown and four milestones open; no unrelated bundled module work or unchanged graphical/Tractor probe. Continue the sole-writer linear draft stack without merge or new third-party packages.
