@@ -3677,3 +3677,21 @@ This concrete annotation correction followed the delivered current-transform PDG
 Completed: thirteen existing return corrections; actual installed profiles 2/2, thirteen exact assertions and thirteen broad controls plus twenty-six annotation exclusions per profile, prior expectations 132/132. Native graphical getter observations 0/held.
 
 Resume: Continue the next reviewed source/typing or justified finite usage gap against ready public-discovery and generation prerequisites. Full public denominator and fresh whole generation remain open. Native viewport and texture getters, color editor, public hou.qt and Tractor prerequisites remain held; no unchanged graphical probe. Continue autonomously on the single draft stack; no merge or new third-party dependency.
+
+### Check current Houdini corrections through generation
+
+Five current cleanup suffix steps reproduce all 10,196 shipped declaration groups and all 72 groups changed since the previous proof. Frontend and preceding cleanup output are retained verified inputs, not new frontend runs. Declaration groups are not a unique public owner denominator.
+
+Full non-import syntax, documentation and bodies match within same-name declaration groups, preserving overload order. Distinct declarations move at six recorded scopes; two more than the earlier proof. All imports are top-level, with exact unchanged binding multiplicity differences: one duplicate typing import added, duplicate Callable and MutableMapping bindings and unused type_check_only omitted. No generated file was promoted.
+
+One licensed two-core child completed in 57.67 seconds, passed the 8 GiB available-memory gate and restored source/tool inputs, process group, profile, helpers, alarm and license endpoint. Eight builtin metadata records and 118 actual providers are generation evidence; no SDK API usage, constructor probe, frontend, UI probe, checker, wheel build or installation. The unchanged exercise and controls are reused.
+
+The comparison review caught a missing nested-import boundary before first comparator execution. The comparator now explicitly rejects nested imports and pins the reused comparison functions, source assessment and corrected prior disposition. Its first execution passed. The earlier multiplicity comparison failure remains historical and is not relabeled.
+
+Actual installed proof from PR521 remains unchanged under its original limits: both profiles, 26 providers including hrecipes.rtypes, 134 additional and 136 total caller keys, and 2165 source/wheel/consumer files. This task reuses that proof; it does not claim installed validation of the unpromoted generated file.
+
+Zero newly typed unique owners, signature improvements, discoveries or native/installed API links. Historical native 900 / installed 946, cumulative newly typed 166, unresolved historical identities 499 and separate new-target installed 6 / native 0 remain unchanged. Full public unique denominator and canonical discovery, precision, independent usage and fresh whole hou+pdg generation are four open milestones. Graphical public hou.qt/viewport/color-editor lifecycle and Tractor prerequisites remain held.
+
+Completed: cleanup 5/5; current changed groups 72/72 and whole-file declaration groups 10,196/10,196; full same-name body/documentation groups match, exact import differences retained. No generated promotion or new API usage.
+
+Resume: Assess ready public-discovery and concrete precision prerequisites after current hou and PDG transform checkpoints. Full public unique denominator and all four milestones remain open. Keep graphical public hou.qt, viewport/color-editor and Tractor prerequisites explicit; no unchanged probe or frontend repeat. Continue autonomously above the single draft stack; no merge or new third-party dependency.
