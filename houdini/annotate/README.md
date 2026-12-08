@@ -4460,3 +4460,20 @@ Historical native/installed links become 1,204/1,256. Cumulative newly typed 166
 Completed: native owners 3/3, returns 8/8, center positions 2/2, independent scalar samples 4/4, finite positive gradient directions 2/2, complete 64-value states 2/2, one owned geometry clear 1/1. Actual installed focused check 1/1, return assertions 3/3, static exclusions 3/3, matching files 2165/2165. Newly typed/signature/discovery delta 0; native/installed links +3/+3.
 
 Resume: Continue the full public hou/pdg discovery, precision, finite usage and necessary generation goal under standing autonomy. Four integer-extrema questions remain at a primary-supported public integer-producer prerequisite; no unchanged retry or guessed mutation. Full public unique-owner denominator remains unknown and all four milestones remain open. No merge or third-party dependency.
+
+
+### Check whether integer VDB conversion preserves dense volume storage
+
+Two exact shipped node types supply 63 parameter templates and static menu identifiers; menu generators were not executed. The read-only metadata proof has one preserved failed category guard followed by one changed successful run; r3 was held and never executed. The parent helper established insufficient documentary storage-preservation specification, not route rejection. Metadata/helper observations earn no new owner/type/usage credit.
+
+One separately reviewed licensed two-core child executes two public geometry verbs on three detached geometries. The intermediate primitive is Int VDB with eight active voxels, active resolution 2x2x2 and exclusive active bounds (0,0,0)..(2,2,2). Both count and extent were bounded before dense conversion. The converted primitive is dense Volume with Float storage. This exact route does not establish an integer dense producer; no extrema calls or annotation correction follow. It does not rule out other public routes.
+
+Two complete literal eight-value source states and both verb configuration readbacks are preserved; all three geometries clear to zero counts. Geometry-wrapper equality is observed false and is not an ownership gate. Retained primitive membership, code/default/provider, source custody, scene/context/alarm/process/license-endpoint controls pass. Original unexecuted conversion NoGo and repaired admission bytes remain immutable.
+
+No annotations, shipped stubs, generator, current own wheel or consumer change. No new checker, build, installation, third-party dependency or unaffected native replay. Prior actual installed full profiles and byte/provider/export/RECORD evidence retain their original finite scopes; no installed proof is claimed for this prerequisite. Newly typed, existing-signature, public-owner discovery, native/installed owner-link deltas are zero.
+
+Historical native/installed links remain1204/1256 and cumulative newly typed166; separate new-target installed/native7/0. Mapped9246 and selected593 coarse declarations, live498 mappings and frozen499 dispositions are separate measures. Full public unique-owner denominator remains unknown and all four completion milestones remain open. Existing UI/Vulkan, Tractor and recursive Mapping limits remain unchanged.
+
+Completed: metadata types2/2 and templates63/63, one failed and one successful metadata attempt; conversion packet1/1 with operations2/2, integer VDB witness1/1, bounded region1/1 and clears3/3. Integer dense producer0/1 and integer extrema owners0/4 (returns0/8) remain unresolved. Typing/signature/discovery/native/installed-link deltas0.
+
+Resume: Keep the four integer-extrema precision questions open with this exact negative route evidence. No unchanged conversion retry, guessed storage mutation or global route rejection. At the next boundary assess a distinct supported correction or concrete discovery lead; otherwise continue the preserved reviewed finite volume-slice task. Full public hou/pdg discovery, precision, usage and necessary generation milestones remain open; unique denominator unknown. No merge or unrelated module/dependency.

@@ -10190,6 +10190,53 @@
       "existing_signature_improvements": 0,
       "historical_native_link_delta": 3,
       "historical_installed_link_delta": 3
+    },
+    {
+      "file": "tests/integration/volume-integer-vdb-conversion-evidence.json",
+      "sha256": "a0deaeb955bfa6550ddb279fd0cfd7b41042deee31115f73b585f2ae0c8419d9",
+      "version": "22.0.508",
+      "identities": [
+        "hou.Volume.computeMin",
+        "hou.Volume.computeMax",
+        "hou.Volume.volumeMin",
+        "hou.Volume.volumeMax"
+      ],
+      "scope": "Integer VDB to dense Float conversion prerequisite, not integer extrema proof. No row annotations or owner evidence links changed.",
+      "remaining_precision_question": {
+        "owners": [
+          "hou.Volume.computeMin",
+          "hou.Volume.computeMax",
+          "hou.Volume.volumeMin",
+          "hou.Volume.volumeMax"
+        ],
+        "current_annotation": "float",
+        "sdk_documentation": "int or float",
+        "state": "exact_vdb_route_returns_dense_float_integer_producer_unresolved",
+        "observed_storage_name": "Float",
+        "observed_channel_count": 1,
+        "observed_storage_intrinsic": {
+          "name": "volumetypeid",
+          "value": 1,
+          "read_only": true
+        },
+        "annotation_defect_proved": false,
+        "public_integer_producer_established": false,
+        "required_next_fact": "A distinct primary-supported public route to integer dense Volume storage, with exact supported settings and independent finite data witness. This exact integer VDB conversion returns dense Float; do not repeat unchanged or infer global unavailability.",
+        "latest_route": "Convert VDB via two public detached-geometry verbs: Float source to Int VDB then dense Float Volume.",
+        "integer_vdb_established": true
+      },
+      "historical_native_links": 1204,
+      "historical_installed_links": 1256,
+      "cumulative_newly_typed_unique_owners": 166,
+      "unresolved_historical_identities": 498,
+      "saved_disposition_cohort": 499,
+      "new_target_installed": 7,
+      "new_target_native": 0,
+      "newly_typed_delta": 0,
+      "existing_signature_improvements": 0,
+      "public_owner_discoveries": 0,
+      "native_usage_delta": 0,
+      "installed_usage_delta": 0
     }
   ],
   "mapping_updates": [
