@@ -19392,7 +19392,7 @@ class PaneTab:
 
 
         """
-    def size(self) -> Tuple[int, ...]:
+    def size(self) -> tuple[int, int]:
         """
 
         contentSize() -> tuple of int
@@ -30481,7 +30481,7 @@ class ConstructionPlane:
           >     return hou.Vector3(0, 0, 0) * construction_plane.transform()
 
         """
-    def cellSize(self) -> Tuple[float, ...]:
+    def cellSize(self) -> tuple[float, float]:
         """
 
         cellSize(self) -> tuple of float
@@ -77635,7 +77635,7 @@ class ReferencePlane:
           >     return hou.Vector3(0, 0, 0) * reference_plane.transform()
 
         """
-    def cellSize(self) -> Tuple[float, ...]:
+    def cellSize(self) -> tuple[float, float]:
         """
 
         cellSize(self) -> tuple of float
