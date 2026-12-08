@@ -4080,3 +4080,24 @@ ADR0001 principle4 scope is these direct public hou component-selection contract
 Completed: native owners12/12 and invocations23/23,installed assertions12/12,static exclusions12/12,independent geometry states5/5 and owned clear/readback1/1, source/wheel/consumer bytes 2165/2165. Historical native/installed links1045/1097; separate new-target installed/native 7/0. Zero newly typed owners or signature improvements.
 
 Resume: Select the next demonstrated public hou/pdg precision, discovery or finite usage gap using existing evidence. Reuse unchanged generation/native/installed proof. Keep full unique denominator unknown and four milestones open; no unrelated bundled module work or unchanged graphical/Tractor probe. Continue the sole-writer linear draft stack without merge or new third-party packages.
+
+
+### Check numeric parameter defaults and limits
+
+Twenty-eight already typed defining methods on public hou.IntParmTemplate and hou.FloatParmTemplate are exercised through 36 returns on two fresh local three-component templates. Each class contributes fourteen distinct owners: minimum/maximum values and strict flags, default values, stored expressions and stored expression languages, with their setters. Constructors and inherited controls earn no owner links.
+
+Integer limits -7 and 23 and float limits -2.5 and 4.25 have exact scalar-kind and literal readbacks. Each strict flag is set true then false and observed both ways. Complete default tuples are (2,-3,5) and (0.5,-1.25,2.75). Three nonempty numeric expression strings are stored before explicit Python/Hscript/Python language tuples. Both stored string and language tuples match all three entries. No expressions are executed; no node or parameter is created, and actual clamping is not tested.
+
+Pinned SDK providers, defining wrapper code, defaults, globals, extension targets and bound receivers are checked before calls. Every selected invocation has a bounded complete result recorded before assertions. Unexpected exceptions, incomplete observations and deadlines fail without fallback. Scene, PDG contexts, clock/FPS, alarm, source, process and licensed endpoint are preserved. Two local templates are discarded at child exit; no allocation reclamation proof.
+
+One actual native attempt passes all 36 selected returns and 28 owners. One actual installed check passes 28 return assertions and 28 independently constrained wrong-argument exclusions. The initial report parser rejected five supporting notes attached to an expected error; exact finalization reuses the retained completed checker output with no second checker run. Static exclusions do not establish native refusal. The actual installed hou provider and all 2,165 source/wheel/consumer files match. Prior full provider, export and two-profile regression reports retain their original scope without rerun. No wheel is built or installed.
+
+Only local three-component numeric templates and the recorded complete tuples are covered. Empty, short or long tuple normalization, invalid runtime inputs, menu properties, callbacks, expression evaluation, created parameter behavior, UI, broader constructors and inherited methods remain unproved. Variable-length tuple annotations are preserved; three observed entries do not justify a fixed-length annotation.
+
+Twenty-eight additional historical native and installed usage links; zero newly typed owners, signature improvements or public discoveries. Cumulative newly typed owners remain 166. The full public unique-owner denominator is unknown; 9,246 mapped and 593 selected coarse declarations, 498 live mappings and 499 frozen dispositions remain separate measures.
+
+ADR0001 principle 4 scope is these direct public hou numeric parameter-template contracts. Retained precision, discovery and generation assessments are reused without exhaustion claims. Normal public hou.qt discovery and Tractor stay held at unchanged prerequisites. Alembic evidence is preserved without rerun; future support-module work must identify a concrete hou/pdg dependency or shared generator uncertainty required by hou/pdg. All four completion milestones remain open.
+
+Completed: native owners 28/28 and returns 36/36; installed assertions 28/28 and static exclusions 28/28; local template cases 2/2; source/wheel/consumer byte matches 2165/2165. Historical native/installed links 1073/1125, separate new-target installed/native 7/0. Zero newly typed owners or signature improvements.
+
+Resume: Select the next demonstrated public hou/pdg precision, discovery or finite usage gap using existing evidence. Reuse unchanged generation/native/installed proof. Keep full unique denominator unknown and four milestones open; no unrelated bundled module work or unchanged graphical/Tractor probe. Continue the sole-writer linear draft stack without merge or new third-party packages.
