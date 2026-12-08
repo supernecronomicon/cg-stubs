@@ -3471,3 +3471,15 @@ Both actual installed profiles remove four original precision failures, pass fou
 Four newly linked historical rows per independent measure bring counts to 882 native / 904 installed. Cumulative newly typed stays 166; 499 unresolved historical identities is not an annotation-gap count. New-target installed 5/native 0 separate; full unique denominator unknown and all four milestones remain open.
 
 Resume: Assess the seven separately unproved ImageLayer coordinate-factor getter layouts against ready public-discovery/generation prerequisites with the sole medium reviewer before selecting another usage-only slice. Full denominator and fresh whole generation remain open. Held UI/public hou.qt and Tractor prerequisites unchanged; no unchanged probe. Continue autonomously above this draft tip, with no merge or third-party dependency.
+
+### Preserve two-component image-layer coordinate factors
+
+Seven existing ImageLayer coordinate getter returns now preserve float pairs. Seven existing-signature improvements; zero newly typed owners or discoveries. Setters and unrelated declarations remain unchanged.
+
+Exact current main/cold implementations establish successful pair layouts. One native attempt passed 14/14 finite tuple-pair and float-kind observations over two owned layers, with both closes and provider, scene, graph-context, source and endpoint restoration checks passing. Only bufferToPixelScale=(2,3) and textureToBufferScale=(3,2) have independent configured value expectations; other values remain observations. Shared native code does not establish Python alias identity or merge owners.
+
+Both actual installed profiles remove seven original precision failures, pass seven exact assertions and seven compatible assignments, and reject fourteen dimension/element mismatches. All 114 prior registered expectations remain unchanged, including six intentionally obsolete historical broad state equalities. There are 116 additional/118 total keys, 26 actual providers including hrecipes.rtypes, 2165 matching source/wheel/consumer files and 2168 verified RECORD entries. One combined own-wheel build and offline/no-dependencies uv installation. No source-shadow validation or fresh whole-generation claim.
+
+Seven newly linked historical rows per measure bring counts to 889 native / 911 installed. Cumulative newly typed stays 166; 499 unresolved historical identities is not an annotation-gap count. New-target installed 5/native 0 separate. Full unique denominator unknown; all four completion milestones remain open.
+
+Resume: Assess remaining named annotation defects against ready public-discovery and generation prerequisites with the sole medium reviewer. Full denominator and fresh whole generation remain open. Held UI/public hou.qt and Tractor prerequisites unchanged; no unchanged probe. Continue the full public hou+pdg goal autonomously above this draft tip; no merge or new third-party dependency.

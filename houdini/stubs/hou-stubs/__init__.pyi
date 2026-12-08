@@ -57015,7 +57015,7 @@ class ImageLayer:
 
 
         """
-    def imageToPixelScale(self) -> Tuple[float, ...]:
+    def imageToPixelScale(self) -> tuple[float, float]:
         """
 
         imageToPixelScale(self) -> tuple of float
@@ -57024,7 +57024,7 @@ class ImageLayer:
 
 
         """
-    def imageToPixelTranslate(self) -> Tuple[float, ...]:
+    def imageToPixelTranslate(self) -> tuple[float, float]:
         """
 
         imageToPixelTranslate(self) -> tuple of float
@@ -57033,7 +57033,7 @@ class ImageLayer:
 
 
         """
-    def imageToBufferScale(self) -> Tuple[float, ...]:
+    def imageToBufferScale(self) -> tuple[float, float]:
         """
 
         imageToBufferScale(self) -> tuple of float
@@ -57042,7 +57042,7 @@ class ImageLayer:
 
 
         """
-    def imageToBufferTranslate(self) -> Tuple[float, ...]:
+    def imageToBufferTranslate(self) -> tuple[float, float]:
         """
 
         imageToBufferTranslate(self) -> tuple of float
@@ -57051,7 +57051,7 @@ class ImageLayer:
 
 
         """
-    def bufferToPixelScale(self) -> Tuple[float, ...]:
+    def bufferToPixelScale(self) -> tuple[float, float]:
         """
 
         bufferToPixelScale(self) -> tuple of float
@@ -57060,7 +57060,7 @@ class ImageLayer:
 
 
         """
-    def bufferToPixelTranslate(self) -> Tuple[float, ...]:
+    def bufferToPixelTranslate(self) -> tuple[float, float]:
         """
 
         bufferToPixelTranslate(self) -> tuple of float
@@ -57069,7 +57069,7 @@ class ImageLayer:
 
 
         """
-    def textureToBufferScale(self) -> Tuple[float, ...]:
+    def textureToBufferScale(self) -> tuple[float, float]:
         """
 
         textureToBufferScale(self) -> tuple of float
