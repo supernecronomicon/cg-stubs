@@ -1,0 +1,1530 @@
+{
+  "schema": 1,
+  "version": "22.0.508",
+  "task": "Check one compiled extension through current generation",
+  "issue": "https://github.com/supernecronomicon/cg-stubs/issues/532",
+  "passed": true,
+  "measurement_passed": true,
+  "generation_promotion_gate_passed": false,
+  "source_revision_before_change": "5caebc2b297c3d2c7e219dc6c46c6bac7d806fc1",
+  "selected_module": "_alembic_hom_extensions",
+  "exercise_ref": {
+    "file": "tests/integration/alembic_generation_native.py",
+    "sha256": "89a39cfb774c915629e652072b37df81b431cce23091f7ac51127e5cd521a8f8"
+  },
+  "generator_ref": {
+    "file": "stubgen_houdini_libs.py",
+    "sha256": "c69745e4e4aa973ca86a3939a377343467ee7e6f96e2a8dd0d97c887418f39a6"
+  },
+  "merger_ref": {
+    "file": "annotation_overlays.py",
+    "sha256": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1"
+  },
+  "overlay_ref": {
+    "file": "annotations/_alembic_hom_extensions.pyi",
+    "sha256": "16ab390332675dcc9f6184d9f342e15536a44762d7b67af08b9726559449b2ac"
+  },
+  "shipped_ref": {
+    "file": "stubs/_alembic_hom_extensions-stubs/__init__.pyi",
+    "sha256": "7919f1d81b59df8a2519633174869d0624780726f6b3451c72418da3995f919a"
+  },
+  "raw_report_fingerprints": {
+    "alembic-generation-source-admission-review-20261208.json": "9fb0d5ffde583549bdd27aad3db7e4c64ef48b02405468f70287886d361e960d",
+    "alembic-generation-launch-review-20261208.json": "2437bf1e93959de3945bb09beebb362e3ad193cd15190bc44d7c3c681bc898f5",
+    "alembic-generation-inputs-20261208.json": "754ec7456fdc58df7f90d9079801001877489eb5c79688e233468a8ea841a445",
+    "run_alembic_generation_native.py": "e095ef52390da93d7e369d10d054893264374c2ce61e141faf407e1f3c49d932",
+    "check_alembic_generation_result.py": "67cc0e7c0fd9d845b7937b40876a9181b627ddc1f728963e03d0648fdfc4c587",
+    "alembic-generation-native-run-result-20261208.json": "d3af171c0c95ca362c3872793362e7da22e041783286c1ceb3b54dd1b3864158",
+    "alembic-generation-result-checks-20261208.json": "023f2262f366a75a4473e8bcb475d8b30cdbbd51f8f156a1d517ebef1032fe2b",
+    "alembic-retained-evidence-match-fields-20261208.json": "dd98a269b10c90394590bf54e5c7e4a89687b244889d6912b4f8b2afb2deb936",
+    "alembic-extension-dynamic-section-20261208.txt": "1ea60a564122bd05e730a94f053c70107ce75dfd99ddcad549076c69ba93774c",
+    "alembic-extension-python-initializer-20261208.txt": "602a05cbd23d1da66b4f0e46f2b74bb7348635711de8ad935bca918a470f571b",
+    "alembic-generation-shipped-diff-20261208.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "alembic-generation-21654fe42c7e4b52b89dddbcf91f696a/native.json": "463df4626186e7a34d644b9659830e983f54a5772e5b4abd40fbf3b1c34fc5db",
+    "alembic-generation-21654fe42c7e4b52b89dddbcf91f696a/receipt.json": "df840056a34659f5e134c6f460a18af2729723bc31643d0df7cb3d1cb01d080c",
+    "alembic-generation-21654fe42c7e4b52b89dddbcf91f696a/native.log": "25ef2ea9571215060c7666385b51f38b5f62af725c96d26f55406b6fd181e6c7",
+    "alembic-generation-21654fe42c7e4b52b89dddbcf91f696a/declaration-comparison.json": "d72749708a739bb4ceb6efed0b24d182002f72afca37950eb52c6dbdc11f2a4c",
+    "alembic-generation-21654fe42c7e4b52b89dddbcf91f696a/raw/_alembic_hom_extensions.pyi": "cf31bdd70533da61d665d76f1f04bb2dcf4b5bafb56798c57bd54a6bddcb4bc7",
+    "alembic-generation-21654fe42c7e4b52b89dddbcf91f696a/pre-export-stubs/_alembic_hom_extensions-stubs/__init__.pyi": "7919f1d81b59df8a2519633174869d0624780726f6b3451c72418da3995f919a",
+    "alembic-generation-21654fe42c7e4b52b89dddbcf91f696a/pre-export-stubs/_alembic_hom_extensions-stubs/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "result": {
+    "complete": true,
+    "phase": "selected_pre_export_generation_captured",
+    "exercise_sha256": "89a39cfb774c915629e652072b37df81b431cce23091f7ac51127e5cd521a8f8",
+    "plan_sha256": "754ec7456fdc58df7f90d9079801001877489eb5c79688e233468a8ea841a445",
+    "frontend_runs": 1,
+    "target_api_call_attempts": [],
+    "constructor_probe_attempts": 0,
+    "constructor_lookup_attempts": 0,
+    "forbidden_process_attempts": [],
+    "forbidden_import_attempts": [],
+    "export_passes": 0,
+    "export_owner_deferrals": 1,
+    "export_status": "deferred_pre_export_only",
+    "newly_typed": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "native_usage_delta": 0,
+    "installed_usage_delta": 0,
+    "full_hou_pdg_generation_complete": false,
+    "uncredited_setup_queries": [
+      "hou.applicationVersion",
+      "hou.isUIAvailable"
+    ],
+    "implicit_import_catalog": [
+      "EC2",
+      "__pycache__",
+      "_alembic_hom_extensions",
+      "_apex",
+      "_apexscene",
+      "_cop",
+      "_gltf_hom_extensions",
+      "_haio",
+      "_houfs",
+      "_houqt",
+      "_houshfs",
+      "_hwebserver",
+      "_kinefx",
+      "_parsepeakusagelog",
+      "_pdg",
+      "_pdgd",
+      "_pdgutils",
+      "_shotbuilder",
+      "_texturepaint",
+      "alignutils",
+      "apex",
+      "apexscript",
+      "apextoolutils",
+      "assetauthortools",
+      "assetdownload",
+      "assettools",
+      "autorig",
+      "autorigs",
+      "bakeanimation",
+      "baseinfowindow",
+      "bookish",
+      "bvhviewer",
+      "camerastate",
+      "canvaseventtypes",
+      "channelwranglesnippet",
+      "charactertoolutils",
+      "charpicker",
+      "chopnettoolutils",
+      "choptoolutils",
+      "cloneconfigdialog",
+      "clonecontrol",
+      "clonelauncher",
+      "cloud",
+      "cloudEULA",
+      "cloudsubmit",
+      "cloudtoolutils",
+      "colorschemeutils",
+      "constraint_browser",
+      "contextoptions",
+      "cop",
+      "cop2toolutils",
+      "copnettoolutils",
+      "coptoolutils",
+      "coputils",
+      "crowds",
+      "crowdstoolutils",
+      "curvestate",
+      "curveutils",
+      "dashbox",
+      "dbg",
+      "defaultstatetools",
+      "defaulttoolmenus",
+      "defaulttools",
+      "digitalassetsupport",
+      "displaymessage",
+      "dopclothproxy",
+      "dopclothtoolutils",
+      "dopfemtoolutils",
+      "dopgeofiltertoolutils",
+      "dopinstance",
+      "dopparticlefluidtoolutils",
+      "doppoptoolutils",
+      "doppyrotoolutils",
+      "doprbdtoolutils",
+      "dopreltoolutils",
+      "dopsbdtoolutils",
+      "dopsmoketoolutils",
+      "dopsparsepyrotools",
+      "dopstatictoolutils",
+      "doptoolutils",
+      "dopwiretoolutils",
+      "dragdroputils",
+      "drawable2d",
+      "drivertoolutils",
+      "edit",
+      "eventutils",
+      "expression_functions",
+      "expressionmenu",
+      "fbxexportpreset",
+      "fileutils",
+      "frameworkstate",
+      "furtoolutils",
+      "furutils",
+      "gasresizedynamic",
+      "generateHDAToolsForOTL",
+      "generate_proto",
+      "gltfutils",
+      "groom",
+      "groomingradial",
+      "haio",
+      "handleutils",
+      "hapi",
+      "hdefereval",
+      "hjson",
+      "hjsonrpc",
+      "hotkeys",
+      "hotkeys_legacy",
+      "houcppportion",
+      "houdiniInterpreter",
+      "houdiniengineutils",
+      "houdinihelp",
+      "houdiniinternals",
+      "houpythonportion",
+      "houshfs",
+      "houxmlrpc",
+      "hpackage",
+      "hqrop",
+      "hqueue",
+      "hrecipes",
+      "hrpyc",
+      "hscp",
+      "hudinfohandler",
+      "husd",
+      "husdui",
+      "husktrace",
+      "hutil",
+      "hwebserver",
+      "hydrascenedebugger",
+      "imagefilterlist",
+      "images2gif",
+      "infopanel",
+      "inlinecpp",
+      "insertionpointutils",
+      "introspect",
+      "jsonpathfx",
+      "karma_precompile_xpu",
+      "karma_stats",
+      "keymaputils",
+      "keysequenceui",
+      "kinefx",
+      "kinefx__skeletonstate",
+      "landmarking",
+      "layout",
+      "lightlinker",
+      "lightmixer",
+      "lightstate",
+      "loadHelpcardOTLExample",
+      "logviewer",
+      "lopcamutils",
+      "loplightandcamutils",
+      "lopmenuutils",
+      "lopshaderutils",
+      "loptoolutils",
+      "loputils",
+      "lpetags",
+      "mantra",
+      "materiallinker",
+      "metaexpr",
+      "modelview",
+      "mssbuild",
+      "mtlx2hda",
+      "mtlx2karma",
+      "muscletoolutils",
+      "mvexportutils",
+      "newcontextoptions",
+      "nodegraph",
+      "nodegraphalign",
+      "nodegraphautoscroll",
+      "nodegraphbase",
+      "nodegraphconnect",
+      "nodegraphdisplay",
+      "nodegraphdispopts",
+      "nodegraphdrop",
+      "nodegraphedittext",
+      "nodegraphfastfind",
+      "nodegraphflags",
+      "nodegraphfurutils",
+      "nodegraphgestures",
+      "nodegraphhooks",
+      "nodegraphhotkeys",
+      "nodegraphinfo",
+      "nodegraphlayout",
+      "nodegraphpalettes",
+      "nodegraphpopupmenus",
+      "nodegraphprefs",
+      "nodegraphquicknav",
+      "nodegraphradialmenu",
+      "nodegraphrename",
+      "nodegraphselectitems",
+      "nodegraphselectpos",
+      "nodegraphselectposhooks",
+      "nodegraphsnap",
+      "nodegraphstates",
+      "nodegraphtitle",
+      "nodegraphtopui",
+      "nodegraphui",
+      "nodegraphutils",
+      "nodegraphvellumutils",
+      "nodegraphview",
+      "nodesearch",
+      "nodeselectionutil",
+      "nodethemes",
+      "nodeutils",
+      "objecttoolutils",
+      "ocio",
+      "opnode_sum",
+      "packfoldermenu",
+      "paginate",
+      "paintinstances",
+      "parmutils",
+      "parsepeakuserlog",
+      "particletoolutils",
+      "pdg",
+      "pdgd",
+      "pdgdatalayer",
+      "pdgjob",
+      "pdgpathmap",
+      "pdgservicepanel",
+      "pdgstateserver",
+      "pdgutils",
+      "perfmon_sum",
+      "pluginutils",
+      "poselib",
+      "posespacedeform",
+      "poster",
+      "pygmentshighlighter",
+      "pyro2",
+      "pythonscriptmenu",
+      "quickplanes",
+      "radialmenu",
+      "ready",
+      "recipedatamerger",
+      "recipegenutils",
+      "recipeutils",
+      "renderstats",
+      "rendertracker",
+      "resourceui",
+      "resourceutils",
+      "rigtoolutils",
+      "rmands",
+      "roptoolutils",
+      "roputils",
+      "sas",
+      "scenegraphdetails",
+      "scenegraphlayers",
+      "sceneviewerhooks",
+      "sculpt",
+      "sculpt2",
+      "searchbox",
+      "shaderhda",
+      "shadingutils",
+      "shelfutils",
+      "shfs_repair",
+      "shopclerks",
+      "shoptoolutils",
+      "shotbuilder",
+      "shotbuilderproject",
+      "shotload",
+      "shotsculpt",
+      "sidefx_pylint_plugin",
+      "sidefxlabs",
+      "simtracker",
+      "skytoolutils",
+      "snippetmenu",
+      "sop",
+      "soptoolutils",
+      "soputils",
+      "spriteutils",
+      "stagemanager",
+      "statehud",
+      "staterecordutils",
+      "stateutils",
+      "stroketoolutils",
+      "taskgraphtable",
+      "taskgraphtablepanel",
+      "terraintoolutils",
+      "texturepaint",
+      "toolprompts",
+      "toolutils",
+      "top",
+      "topnettoolutils",
+      "toptoolutils",
+      "toputils",
+      "uiready",
+      "uiutils",
+      "unimenuutils",
+      "unitoolutils",
+      "usdinlinelayermenu",
+      "usdprimicons",
+      "usdrenderers",
+      "usdroputils",
+      "usdshadematerials",
+      "vexpressionmenu",
+      "view_to_camera",
+      "viewerhandle",
+      "viewerstate",
+      "volumetoolutils",
+      "vop2mtlx",
+      "vopcallbacks",
+      "vopfxmenu",
+      "vopnettoolutils",
+      "voptoolutils",
+      "webapiclient"
+    ],
+    "module_observation": {
+      "type": "builtins.module",
+      "provider": "HFS/houdini/python3.13libs/_alembic_hom_extensions.so",
+      "member_count": 26,
+      "classes": [],
+      "custom_lookup_names": [],
+      "members": {
+        "alembicArbGeometry": {
+          "type": "builtins.builtin_function_or_method"
+        },
+        "alembicBoundingBox": {
+          "type": "builtins.builtin_function_or_method"
+        },
+        "alembicClearArchiveCache": {
+          "type": "builtins.builtin_function_or_method"
+        },
+        "alembicGetArchiveMaxCacheSize": {
+          "type": "builtins.builtin_function_or_method"
+        },
+        "alembicGetCameraDict": {
+          "type": "builtins.builtin_function_or_method"
+        },
+        "alembicGetCameraResolution": {
+          "type": "builtins.builtin_function_or_method"
+        },
+        "alembicGetChildrenHash": {
+          "type": "builtins.builtin_function_or_method"
+        },
+        "alembicGetLocalXform": {
+          "type": "builtins.builtin_function_or_method"
+        },
+        "alembicGetObjectPathListForMenu": {
+          "type": "builtins.builtin_function_or_method"
+        },
+        "alembicGetSceneHierarchy": {
+          "type": "builtins.builtin_function_or_method"
+        },
+        "alembicHasUserProperties": {
+          "type": "builtins.builtin_function_or_method"
+        },
+        "alembicSetArchiveMaxCacheSize": {
+          "type": "builtins.builtin_function_or_method"
+        },
+        "alembicTimeRange": {
+          "type": "builtins.builtin_function_or_method"
+        },
+        "alembicUserProperty": {
+          "type": "builtins.builtin_function_or_method"
+        },
+        "alembicUserPropertyMetadata": {
+          "type": "builtins.builtin_function_or_method"
+        },
+        "alembicUserPropertyValues": {
+          "type": "builtins.builtin_function_or_method"
+        },
+        "alembicUserPropertyValuesAndMetadata": {
+          "type": "builtins.builtin_function_or_method"
+        },
+        "alembicVisibility": {
+          "type": "builtins.builtin_function_or_method"
+        },
+        "getLocalXform": {
+          "type": "builtins.builtin_function_or_method"
+        },
+        "getWorldXform": {
+          "type": "builtins.builtin_function_or_method"
+        }
+      }
+    },
+    "frontend_arguments": [
+      "--inspect-mode",
+      "--include-docstrings",
+      "-o",
+      "external-evidence/alembic-generation-21654fe42c7e4b52b89dddbcf91f696a/raw",
+      "-m",
+      "_alembic_hom_extensions"
+    ],
+    "raw_sha256": "cf31bdd70533da61d665d76f1f04bb2dcf4b5bafb56798c57bd54a6bddcb4bc7",
+    "raw_classes": [],
+    "raw_functions": [
+      "alembicArbGeometry",
+      "alembicBoundingBox",
+      "alembicClearArchiveCache",
+      "alembicGetArchiveMaxCacheSize",
+      "alembicGetCameraDict",
+      "alembicGetCameraResolution",
+      "alembicGetChildrenHash",
+      "alembicGetLocalXform",
+      "alembicGetObjectPathListForMenu",
+      "alembicGetSceneHierarchy",
+      "alembicHasUserProperties",
+      "alembicSetArchiveMaxCacheSize",
+      "alembicTimeRange",
+      "alembicUserProperty",
+      "alembicUserPropertyMetadata",
+      "alembicUserPropertyValues",
+      "alembicUserPropertyValuesAndMetadata",
+      "alembicVisibility",
+      "getLocalXform",
+      "getWorldXform"
+    ],
+    "pre_export_files": {
+      "_alembic_hom_extensions-stubs/__init__.pyi": "7919f1d81b59df8a2519633174869d0624780726f6b3451c72418da3995f919a",
+      "_alembic_hom_extensions-stubs/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "pre_export_comparison": {
+      "byte_equal": true,
+      "declarations_equal": true,
+      "changed_statement_categories": []
+    },
+    "actual_providers": {
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_houshfs": {
+        "path": "HFS/houdini/python3.13libs/_houshfs.so",
+        "sha256": "d543cfd114c4dc7e872d4a47f31592ae9b1ab9007e62117926ded7927b2b8c2e"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      },
+      "_pdgutils": {
+        "path": "HFS/houdini/python3.13libs/_pdgutils.so",
+        "sha256": "2fa14f6e5b4fca0afb22f05a2262141b175ac5c07a7ce9a62828be517fc0e9e9"
+      },
+      "_pdgd": {
+        "path": "HFS/houdini/python3.13libs/_pdgd.so",
+        "sha256": "b2d283072a250ea89016879631946e035caa942c95ed9ae88766049fcfd3c02d"
+      },
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "mypy": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/__init__.py",
+        "sha256": "e32a78dea340659d15881a559f9e8173b300e07d943177b459354f7643833fa9"
+      },
+      "mypy.state": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/state.py",
+        "sha256": "c867d3752b5123d049dcca45bd94bcf6ebd538bbaa5b1372f43098f920c7c1cc"
+      },
+      "mypy_extensions": {
+        "path": ".venv/lib/python3.13/site-packages/mypy_extensions.py",
+        "sha256": "198ee22e5da53ea6cb0fdd0f4e6d94fd2c40e0c6afbf0bf3a4cf0c112620a919"
+      },
+      "mypy.errorcodes": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/errorcodes.py",
+        "sha256": "e6880791489157bf82f540f6d3fe3536ed9109b8174d1c49bfe634e00e4e0d8a"
+      },
+      "mypy.defaults": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/defaults.py",
+        "sha256": "76f38ef9464cfc4b4393d95d4e1f1e2450b098d640c0db867efd2b596bb46dc5"
+      },
+      "mypy.util": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/util.py",
+        "sha256": "bd27d80994453a27a2f3cf8a7a2bf30ee76d75b5b5554108569ea0607cd3ebab"
+      },
+      "mypy.options": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/options.py",
+        "sha256": "6de870e0ec2c08575609ba520b3fe87fd11fc98121cabf7aedc886b6e26f4400"
+      },
+      "mypy.visitor": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/visitor.py",
+        "sha256": "0f89b668ab0a4a486f5fbde10f9e5f3c040efee37387bcf5200152cac3f1fa20"
+      },
+      "mypy.strconv": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/strconv.py",
+        "sha256": "f3f8a501dc9d95838f6eae7d73cb1398169af17db8ed8a9a5a2f9e9393c442e9"
+      },
+      "mypy.nodes": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/nodes.py",
+        "sha256": "e6b4832d611c1b52d8280285c2853d1da74f375d3b5d23dfb08cc15fede7c7b6"
+      },
+      "mypy.bogus_type": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/bogus_type.py",
+        "sha256": "c371abb16a23e4529b7c452c73cece5453bcd761c2f41be75a749a5764f8bb57"
+      },
+      "mypy.type_visitor": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/type_visitor.py",
+        "sha256": "aaa569892e60c95f990a0f3c305e41dda546d9c7b671ef29667808bd9f874913"
+      },
+      "mypy.typetraverser": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/typetraverser.py",
+        "sha256": "8b720353f43d8cfb2d44b7200c4a41887262557dadd9909e98d38ccb35c08b0e"
+      },
+      "mypy.typevartuples": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/typevartuples.py",
+        "sha256": "8e8e85d69bb7f6f71aa21237f016e456182d9af4b2fb66a80371fc5985f37c92"
+      },
+      "mypy.expandtype": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/expandtype.py",
+        "sha256": "22e2bc17386dac9b45fc5c6738cc59afcb91e736d0cf5fe55c8facd5cf5c627d"
+      },
+      "mypy.types": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/types.py",
+        "sha256": "0105f503cc4778beebab035b8c8f1a37240b39d64127b0b2ca54bd8989f92c20"
+      },
+      "mypy.copytype": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/copytype.py",
+        "sha256": "1abf85c42afb4ac4275a7b7ba2800ae3237288c563d06192774ec39ca7f68c3d"
+      },
+      "mypy.maptype": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/maptype.py",
+        "sha256": "512120dcdff82c27ac7a439538b870168abae6eae1711e42a2d4a4a6b70995e5"
+      },
+      "mypy.erasetype": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/erasetype.py",
+        "sha256": "4e355b935afc56f43584049a489edf4d0fc2a341f85c6106230e9cf74e446dff"
+      },
+      "mypy.typevars": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/typevars.py",
+        "sha256": "f2ac399007c268a9b986493965ed3c1c7f72333b134993a305e9e3c9d4f0e4e0"
+      },
+      "mypy.typeops": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/typeops.py",
+        "sha256": "1154740e1ad2e9398ff016bd5f419e004af66e8f2f4bd70515fe02611d58057d"
+      },
+      "mypy.argmap": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/argmap.py",
+        "sha256": "67319d0226de7b4ba3fd75497059b299ee41ce3ff80b1b5d204148e7dc2e41cb"
+      },
+      "mypy.types_utils": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/types_utils.py",
+        "sha256": "e2d89b517e58b0b2d55977d65f584af439f694b472d2f1b9416a930360b8871a"
+      },
+      "mypy.server": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/server/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "mypy.server.trigger": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/server/trigger.py",
+        "sha256": "aafa38b422f2ae1238f283d37c33bf9d639565f8cc7188e831d1a05aca1c10a8"
+      },
+      "mypy.typestate": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/typestate.py",
+        "sha256": "3f51a62e709d9e1b4edb5411d406d7e77b44f5afab2141120a2ad0df25f0eeaa"
+      },
+      "mypy.constraints": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/constraints.py",
+        "sha256": "9471b268df3151554e2ef41b958e2fad81b7c3d684177b57ce5728c5c8418862"
+      },
+      "mypy.subtypes": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/subtypes.py",
+        "sha256": "12d7a68c4387fd7ca205468a21a5c3bae50fe35c2ffecfe280572a82360e601d"
+      },
+      "mypy.applytype": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/applytype.py",
+        "sha256": "5e2680b5d420b743984a7234e7f02b3656c7edd0c1243951229c9f1c7f801781"
+      },
+      "mypy.join": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/join.py",
+        "sha256": "c2b78d9f4118a6771a2d517dc2e3454e37b07dfdfef2c6d7e1298c3c7da0a875"
+      },
+      "mypy.message_registry": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/message_registry.py",
+        "sha256": "921d47c1d7c792419b65f41c2e88aa16e787c0681ec22c09cb63302b5ec4a2d2"
+      },
+      "mypy.operators": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/operators.py",
+        "sha256": "04769faf610d6583e6532b4480a398312d46c0f28579b581b39a6793ca72664f"
+      },
+      "mypy.error_formatter": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/error_formatter.py",
+        "sha256": "21c65b66bebb81fef3474f03c43d8ae2b2d5fc46f7eddb7aa32ecb412ab96a2e"
+      },
+      "mypy.scope": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/scope.py",
+        "sha256": "7248897bbccf951c772069b0eea81aed53ab0aaf1fed2886bc9d164da03cf2f1"
+      },
+      "mypy.version": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/version.py",
+        "sha256": "be109590ea4fe3d43086faad203a7023db3261b9b17bbd97d8bdfb90f79819aa"
+      },
+      "mypy.errors": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/errors.py",
+        "sha256": "bc880524874d245dbfc7b852140c165f0df1bcb58d7cba581bb4a898720cb2d1"
+      },
+      "mypy.lookup": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/lookup.py",
+        "sha256": "b2993ee1eea12b0260a1d9bd0ebf5033bfd7aad5f615e716009805839ea6750d"
+      },
+      "mypy.messages": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/messages.py",
+        "sha256": "9ffc0378b0b93a2a11b8c9952d2bc6ba632afbfcfcd54c3e6216e6e74a6caa1a"
+      },
+      "mypy.tvar_scope": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/tvar_scope.py",
+        "sha256": "3ef93464d56e824baf0ba069b26dee2588e81bec8508673096404088a3e49103"
+      },
+      "mypy.plugin": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/plugin.py",
+        "sha256": "8196dc4fe3744aff6be93ba2c85b6d17050954fea7224389d95b97cd6793ca66"
+      },
+      "mypy.checker_shared": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/checker_shared.py",
+        "sha256": "7325cb7eb3495fe4d2f680bce0d2c19aedd9dcdd79b9a61cb78238db71f5c442"
+      },
+      "mypy.checkmember": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/checkmember.py",
+        "sha256": "920e17478671c96635b6f323fddcb65e9eb2fe6e9e132198c888d1730a8d2d71"
+      },
+      "mypy.parse": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/parse.py",
+        "sha256": "8e3ed1a985f01b3502794eacf729ccb52ae4eaaecf49609b06182dfd423a6bc5"
+      },
+      "mypy.checkstrformat": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/checkstrformat.py",
+        "sha256": "94f962ec4dc38d5ee95e497540593f19cb6a07883fee647e8a377d5981a41dce"
+      },
+      "mypy.graph_utils": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/graph_utils.py",
+        "sha256": "5b871354971e587cc66406cebbe71ea8c7c11bdb2ce8a19ce616aa717d021c44"
+      },
+      "mypy.meet": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/meet.py",
+        "sha256": "cff49475830ff9be3aa3d9b136b6564023f9a9b78c161e2c458d935cec223ba1"
+      },
+      "mypy.solve": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/solve.py",
+        "sha256": "2392c8a658e1d541c3978097a02d23f8377a85cd38aac8dbcf6126c70479b624"
+      },
+      "mypy.infer": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/infer.py",
+        "sha256": "27c6dc0a36055fb559e148dacdb602f529804762c0f1e733b0bbe1d40cb5e18c"
+      },
+      "mypy.literals": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/literals.py",
+        "sha256": "9da5789f9260ee899a490b5b8ffb410b1a2d4acddd6c366bf0656a0417b40e7d"
+      },
+      "mypy.semanal_shared": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/semanal_shared.py",
+        "sha256": "8c23fa319715484b3f97582dcdeb7a0438662cc62750910951466d74da96ebb9"
+      },
+      "mypy.semanal_enum": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/semanal_enum.py",
+        "sha256": "35f1de5bbae51eed2acee5ce3961640ab213087b0d70c2716436f9f213686c2c"
+      },
+      "mypy.patterns": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/patterns.py",
+        "sha256": "7a94bf47d16fe669d2006b1ce84b54c6d9a8df8fc30f5949e417af4dd327f009"
+      },
+      "mypy.traverser": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/traverser.py",
+        "sha256": "8184e36781b1a183c70f73fe38f676689e05c4af8ea513b8338b9222536e7138"
+      },
+      "mypy.typeanal": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/typeanal.py",
+        "sha256": "212635613688d7be9a347f129df6b7dd4546f5be8001162317a056985f9a38e9"
+      },
+      "mypy.checkexpr": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/checkexpr.py",
+        "sha256": "b56960811d2fd7c189c19f14971d4c49b3a386fa9c51c8094fef49295a32e840"
+      },
+      "mypy.binder": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/binder.py",
+        "sha256": "433334fbe7f9215eba9c447c14a4998991ec2cac975bbb73cd7ba18ee02f818e"
+      },
+      "mypy.checkpattern": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/checkpattern.py",
+        "sha256": "5557117cf12cebfaa9711739682809d9e10f951ce0747e456ebc222a95df4d07"
+      },
+      "mypy.mro": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/mro.py",
+        "sha256": "323ffa29ee96facda8add7a82d64be2c0c9adfe2d4353bfea7688715ccb11750"
+      },
+      "mypy.plugins": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/plugins/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "mypy.fixup": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/fixup.py",
+        "sha256": "1e4a68dd858ed43254e0c5be0a775abf1e9d54dfa1dc1abc7b507f2327a785e2"
+      },
+      "mypy.plugins.common": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/plugins/common.py",
+        "sha256": "2d69e234d894eb19af741b249e1fc5b90d214b0f51573b54508411707355c88e"
+      },
+      "mypy.plugins.dataclasses": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/plugins/dataclasses.py",
+        "sha256": "a1ffc7b93715da9adae583d2fa5673feb8688b5ae7717de845421754c0924502"
+      },
+      "mypy.constant_fold": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/constant_fold.py",
+        "sha256": "b4092f97db2f2c238a3116509e750a74c5215396c40599ad04af3d76dacf2a6a"
+      },
+      "mypy.reachability": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/reachability.py",
+        "sha256": "e1919ed7247d40de618f9eb4db3f9c62f2ab62b9b9132e416f70040bcc999a92"
+      },
+      "mypy.sharedparse": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/sharedparse.py",
+        "sha256": "7c36962723b7ed3e6fe953d1f2efc7c3ed6c146a1f2b5794c7d475ecca03b285"
+      },
+      "mypy.fastparse": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/fastparse.py",
+        "sha256": "9f2abe037df29388e0542bd61a8561d658e5d8a850cd1ac09509bef4c2637b53"
+      },
+      "mypy.exprtotype": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/exprtotype.py",
+        "sha256": "e4891539f5e3d09997ffa1ce63c9b01b9d2ed30668da250dcc18e17c1ecb7fe1"
+      },
+      "mypy.semanal_namedtuple": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/semanal_namedtuple.py",
+        "sha256": "68edca758991eb01bb1d7a526155fbfc142b9b1c1ff989b8e5aebf60ae1efa1d"
+      },
+      "mypy.semanal_newtype": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/semanal_newtype.py",
+        "sha256": "fa429dcdb62f4ee52946a28c37d1a915206a90a199a8520329fe7ba64a2c714b"
+      },
+      "mypy.semanal_typeddict": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/semanal_typeddict.py",
+        "sha256": "75b8a420a38df184369b0aaf25f5facee2d117dbd7539467246503835e95ea33"
+      },
+      "mypy.semanal": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/semanal.py",
+        "sha256": "4cbc1817aca03218c4b7b91fb0992519f253270edbb8c658271f08fbc159bf10"
+      },
+      "mypy.treetransform": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/treetransform.py",
+        "sha256": "9acfdfad4bf9460ecdf569b8be9486a84b922c10faa408153fd38b7af5d06446"
+      },
+      "mypy.checker": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/checker.py",
+        "sha256": "f97dccf13a6d05e49f8722ce6bbe28ee495d4c6ef784b795ab9d6bc1fc37b30d"
+      },
+      "mypy.semanal_classprop": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/semanal_classprop.py",
+        "sha256": "f350a5475280dbb4c3108974e2f3777292cf4d5304269845886a789fcee44636"
+      },
+      "mypy.semanal_infer": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/semanal_infer.py",
+        "sha256": "d398bf1f6d23c15704097b455d7a1601598102a5cde427b673999d8c29f2d350"
+      },
+      "mypy.mixedtraverser": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/mixedtraverser.py",
+        "sha256": "d73f8c3cca785fe66016a50a2bda7260049dea44d2f1fec05aa55ba8bb06d815"
+      },
+      "mypy.semanal_typeargs": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/semanal_typeargs.py",
+        "sha256": "fc0139415d098a65144393aac4feb2d7eb033bd12d16bb0e151580444a73b36f"
+      },
+      "mypy.server.aststrip": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/server/aststrip.py",
+        "sha256": "82f1f1b6e371f007866ccb583f46d484f6a20f83b31be305d43c0fcb1e215271"
+      },
+      "mypy.semanal_main": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/semanal_main.py",
+        "sha256": "4763561610e7ce4d2f5c4be19b3927181a75c5f165619447432bf3339bce58a1"
+      },
+      "mypy.indirection": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/indirection.py",
+        "sha256": "8c79ee39ebabbcd9b7da22519006c32bec3e3869a9d3b70d223ed361961b3d4b"
+      },
+      "mypy.partially_defined": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/partially_defined.py",
+        "sha256": "332f1638a28dc71068feb8872cb9e9a32a75ccfa2cbeddcf6a9e628287ae6081"
+      },
+      "mypy.semanal_pass1": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/semanal_pass1.py",
+        "sha256": "c7f3eab85cf8ead3a548ec7fd1ba9a978ea4cc41d828fd2940729ab62c3a7952"
+      },
+      "mypy.config_parser": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/config_parser.py",
+        "sha256": "fd0326276aceeaaccc5269a75e31c2c478bc1f5d605a9ec0fa7e038daf91bafc"
+      },
+      "mypy.freetree": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/freetree.py",
+        "sha256": "cb3e3f654abc25af3dd7bea76c310088193e12dda73fbe3f297c8271a5b88a70"
+      },
+      "mypy.fscache": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/fscache.py",
+        "sha256": "5ba0b03e85d6b6ba24cfc2a4b6812503006fdc06dacdc0847f8788ba5fb87986"
+      },
+      "mypy.metastore": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/metastore.py",
+        "sha256": "6551c68e22f2f1e0da3690509ae6d40b9d20e38be6bbeec6da690ac0ef335adb"
+      },
+      "mypy.pyinfo": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/pyinfo.py",
+        "sha256": "511b4c42ae05c4f92b3d60768ddf304060de81916822f3bc8ccfc05936b23a26"
+      },
+      "mypy.stubinfo": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/stubinfo.py",
+        "sha256": "0141b8ebb097539ee628db5f2368292b870d91d1b73a48a1c2ef80ee832442fb"
+      },
+      "mypy.modulefinder": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/modulefinder.py",
+        "sha256": "56aab359ef0deaa96f337aba9c8cf38cf81417f4386feff91e0ef4f311fadb82"
+      },
+      "mypy.plugins.default": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/plugins/default.py",
+        "sha256": "00939319056d29ad9151cd37c07758c28320b8d7294b18fd16bb09fe1f4b23d6"
+      },
+      "mypy.renaming": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/renaming.py",
+        "sha256": "f89bb734aa549c9caf53c152cd947e2a08a9500229461acb888544db7f79355a"
+      },
+      "mypy.stats": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/stats.py",
+        "sha256": "00498db9d73c56a80102de01a7aa78847e04e891eddfc200c05a9e4fd6265546"
+      },
+      "mypy.build": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/build.py",
+        "sha256": "e1ad8bef735c2d430e80da5763dd9170c2879832a2c93bed43fa43f39b4921d3"
+      },
+      "mypy.find_sources": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/find_sources.py",
+        "sha256": "3cb6aa306daa6c313f0ba5cf0c9338deed499581938740cd03957f42bb5b7e95"
+      },
+      "mypy.moduleinspect": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/moduleinspect.py",
+        "sha256": "1c2108ef25bad4e90c345a94aa3b91074f477130e96a5726b550588e559fc72a"
+      },
+      "mypy.stubdoc": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/stubdoc.py",
+        "sha256": "23bd4907bc5e666ed312a8f7f080a49a39147339d2ebd214c58cbf19fae79611"
+      },
+      "mypy.stubutil": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/stubutil.py",
+        "sha256": "1ebe0fda4b7bdb33b94ed3c01b4bdfb2b487b536dcb030493cb94a11668f591e"
+      },
+      "mypy.stubgenc": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/stubgenc.py",
+        "sha256": "4ce79c6a850027ebb942f657103aa4c05c2f3c8fbb7e80cadcd7d5f5f02c978b"
+      },
+      "mypy.stubgen": {
+        "path": ".venv/lib/python3.13/site-packages/mypy/stubgen.py",
+        "sha256": "2a5664be4c6226da78872ed44a1ab23a03d3489969d87b40748dd86413d1ba13"
+      },
+      "libcst": {
+        "path": ".venv/lib/python3.13/site-packages/libcst/__init__.py",
+        "sha256": "e207a29546d61442a9ab52955736b6e73cbcebc5f30b1ad68cc652b7e1976512"
+      },
+      "annotation_overlays": {
+        "path": "annotation_overlays.py",
+        "sha256": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1"
+      },
+      "stubgenlib": {
+        "path": ".venv/lib/python3.13/site-packages/stubgenlib/__init__.py",
+        "sha256": "3fdefa7c1d1e683ea29d6675f4271780a5a5a8e429a7f6a795d858c6aa49aabc"
+      },
+      "stubgenlib.siggen.advanced": {
+        "path": ".venv/lib/python3.13/site-packages/stubgenlib/siggen/advanced.py",
+        "sha256": "2c0f7ea8fd639a7d0c67ad2991bf7b74ff149f5cf7de81c714083c2f3f5dff7c"
+      },
+      "stubgenlib.siggen.boost": {
+        "path": ".venv/lib/python3.13/site-packages/stubgenlib/siggen/boost.py",
+        "sha256": "e95cad369b46942410aa236ddada6ed4de5814d990ccc94770e217b585b0ae46"
+      },
+      "stubgenlib.siggen.default": {
+        "path": ".venv/lib/python3.13/site-packages/stubgenlib/siggen/default.py",
+        "sha256": "a4c5d8d18ff0644120fac5dd657fb47f43257d7c3494bd82e9d56b0dc8853e82"
+      },
+      "stubgenlib.siggen.docstring": {
+        "path": ".venv/lib/python3.13/site-packages/stubgenlib/siggen/docstring.py",
+        "sha256": "8986f0b135c4179cb64788d5664bab086873c989e80322b7d979310e9a56c645"
+      },
+      "stubgenlib.utils": {
+        "path": ".venv/lib/python3.13/site-packages/stubgenlib/utils.py",
+        "sha256": "c44c7c36c29e24ed077518c1d43244b69adcc2202b9bdede71ad5f9c2c174826"
+      },
+      "stubgenlib.siggen.sigfixer": {
+        "path": ".venv/lib/python3.13/site-packages/stubgenlib/siggen/sigfixer.py",
+        "sha256": "1a80e5a148bda157d2ef4060762d00b9ef1fd91b06a2f5948aab289e822eb9aa"
+      },
+      "stubgenlib.siggen": {
+        "path": ".venv/lib/python3.13/site-packages/stubgenlib/siggen/__init__.py",
+        "sha256": "57917d93599a42b867511c56c9a5be6ca9c61041c0eb744153453c55bb19a7f3"
+      },
+      "stubgen_houdini_libs": {
+        "path": "stubgen_houdini_libs.py",
+        "sha256": "c69745e4e4aa973ca86a3939a377343467ee7e6f96e2a8dd0d97c887418f39a6"
+      },
+      "_alembic_hom_extensions": {
+        "path": "HFS/houdini/python3.13libs/_alembic_hom_extensions.so",
+        "sha256": "3d3a2af883713bcd0c85f39805207a425d1953306908ceab8a042ba492901771"
+      }
+    },
+    "provider_errors": [],
+    "implicit_import_catalog_at_exit": [
+      "EC2",
+      "__pycache__",
+      "_alembic_hom_extensions",
+      "_apex",
+      "_apexscene",
+      "_cop",
+      "_gltf_hom_extensions",
+      "_haio",
+      "_houfs",
+      "_houqt",
+      "_houshfs",
+      "_hwebserver",
+      "_kinefx",
+      "_parsepeakusagelog",
+      "_pdg",
+      "_pdgd",
+      "_pdgutils",
+      "_shotbuilder",
+      "_texturepaint",
+      "alignutils",
+      "apex",
+      "apexscript",
+      "apextoolutils",
+      "assetauthortools",
+      "assetdownload",
+      "assettools",
+      "autorig",
+      "autorigs",
+      "bakeanimation",
+      "baseinfowindow",
+      "bookish",
+      "bvhviewer",
+      "camerastate",
+      "canvaseventtypes",
+      "channelwranglesnippet",
+      "charactertoolutils",
+      "charpicker",
+      "chopnettoolutils",
+      "choptoolutils",
+      "cloneconfigdialog",
+      "clonecontrol",
+      "clonelauncher",
+      "cloud",
+      "cloudEULA",
+      "cloudsubmit",
+      "cloudtoolutils",
+      "colorschemeutils",
+      "constraint_browser",
+      "contextoptions",
+      "cop",
+      "cop2toolutils",
+      "copnettoolutils",
+      "coptoolutils",
+      "coputils",
+      "crowds",
+      "crowdstoolutils",
+      "curvestate",
+      "curveutils",
+      "dashbox",
+      "dbg",
+      "defaultstatetools",
+      "defaulttoolmenus",
+      "defaulttools",
+      "digitalassetsupport",
+      "displaymessage",
+      "dopclothproxy",
+      "dopclothtoolutils",
+      "dopfemtoolutils",
+      "dopgeofiltertoolutils",
+      "dopinstance",
+      "dopparticlefluidtoolutils",
+      "doppoptoolutils",
+      "doppyrotoolutils",
+      "doprbdtoolutils",
+      "dopreltoolutils",
+      "dopsbdtoolutils",
+      "dopsmoketoolutils",
+      "dopsparsepyrotools",
+      "dopstatictoolutils",
+      "doptoolutils",
+      "dopwiretoolutils",
+      "dragdroputils",
+      "drawable2d",
+      "drivertoolutils",
+      "edit",
+      "eventutils",
+      "expression_functions",
+      "expressionmenu",
+      "fbxexportpreset",
+      "fileutils",
+      "frameworkstate",
+      "furtoolutils",
+      "furutils",
+      "gasresizedynamic",
+      "generateHDAToolsForOTL",
+      "generate_proto",
+      "gltfutils",
+      "groom",
+      "groomingradial",
+      "haio",
+      "handleutils",
+      "hapi",
+      "hdefereval",
+      "hjson",
+      "hjsonrpc",
+      "hotkeys",
+      "hotkeys_legacy",
+      "houcppportion",
+      "houdiniInterpreter",
+      "houdiniengineutils",
+      "houdinihelp",
+      "houdiniinternals",
+      "houpythonportion",
+      "houshfs",
+      "houxmlrpc",
+      "hpackage",
+      "hqrop",
+      "hqueue",
+      "hrecipes",
+      "hrpyc",
+      "hscp",
+      "hudinfohandler",
+      "husd",
+      "husdui",
+      "husktrace",
+      "hutil",
+      "hwebserver",
+      "hydrascenedebugger",
+      "imagefilterlist",
+      "images2gif",
+      "infopanel",
+      "inlinecpp",
+      "insertionpointutils",
+      "introspect",
+      "jsonpathfx",
+      "karma_precompile_xpu",
+      "karma_stats",
+      "keymaputils",
+      "keysequenceui",
+      "kinefx",
+      "kinefx__skeletonstate",
+      "landmarking",
+      "layout",
+      "lightlinker",
+      "lightmixer",
+      "lightstate",
+      "loadHelpcardOTLExample",
+      "logviewer",
+      "lopcamutils",
+      "loplightandcamutils",
+      "lopmenuutils",
+      "lopshaderutils",
+      "loptoolutils",
+      "loputils",
+      "lpetags",
+      "mantra",
+      "materiallinker",
+      "metaexpr",
+      "modelview",
+      "mssbuild",
+      "mtlx2hda",
+      "mtlx2karma",
+      "muscletoolutils",
+      "mvexportutils",
+      "newcontextoptions",
+      "nodegraph",
+      "nodegraphalign",
+      "nodegraphautoscroll",
+      "nodegraphbase",
+      "nodegraphconnect",
+      "nodegraphdisplay",
+      "nodegraphdispopts",
+      "nodegraphdrop",
+      "nodegraphedittext",
+      "nodegraphfastfind",
+      "nodegraphflags",
+      "nodegraphfurutils",
+      "nodegraphgestures",
+      "nodegraphhooks",
+      "nodegraphhotkeys",
+      "nodegraphinfo",
+      "nodegraphlayout",
+      "nodegraphpalettes",
+      "nodegraphpopupmenus",
+      "nodegraphprefs",
+      "nodegraphquicknav",
+      "nodegraphradialmenu",
+      "nodegraphrename",
+      "nodegraphselectitems",
+      "nodegraphselectpos",
+      "nodegraphselectposhooks",
+      "nodegraphsnap",
+      "nodegraphstates",
+      "nodegraphtitle",
+      "nodegraphtopui",
+      "nodegraphui",
+      "nodegraphutils",
+      "nodegraphvellumutils",
+      "nodegraphview",
+      "nodesearch",
+      "nodeselectionutil",
+      "nodethemes",
+      "nodeutils",
+      "objecttoolutils",
+      "ocio",
+      "opnode_sum",
+      "packfoldermenu",
+      "paginate",
+      "paintinstances",
+      "parmutils",
+      "parsepeakuserlog",
+      "particletoolutils",
+      "pdg",
+      "pdgd",
+      "pdgdatalayer",
+      "pdgjob",
+      "pdgpathmap",
+      "pdgservicepanel",
+      "pdgstateserver",
+      "pdgutils",
+      "perfmon_sum",
+      "pluginutils",
+      "poselib",
+      "posespacedeform",
+      "poster",
+      "pygmentshighlighter",
+      "pyro2",
+      "pythonscriptmenu",
+      "quickplanes",
+      "radialmenu",
+      "ready",
+      "recipedatamerger",
+      "recipegenutils",
+      "recipeutils",
+      "renderstats",
+      "rendertracker",
+      "resourceui",
+      "resourceutils",
+      "rigtoolutils",
+      "rmands",
+      "roptoolutils",
+      "roputils",
+      "sas",
+      "scenegraphdetails",
+      "scenegraphlayers",
+      "sceneviewerhooks",
+      "sculpt",
+      "sculpt2",
+      "searchbox",
+      "shaderhda",
+      "shadingutils",
+      "shelfutils",
+      "shfs_repair",
+      "shopclerks",
+      "shoptoolutils",
+      "shotbuilder",
+      "shotbuilderproject",
+      "shotload",
+      "shotsculpt",
+      "sidefx_pylint_plugin",
+      "sidefxlabs",
+      "simtracker",
+      "skytoolutils",
+      "snippetmenu",
+      "sop",
+      "soptoolutils",
+      "soputils",
+      "spriteutils",
+      "stagemanager",
+      "statehud",
+      "staterecordutils",
+      "stateutils",
+      "stroketoolutils",
+      "taskgraphtable",
+      "taskgraphtablepanel",
+      "terraintoolutils",
+      "texturepaint",
+      "toolprompts",
+      "toolutils",
+      "top",
+      "topnettoolutils",
+      "toptoolutils",
+      "toputils",
+      "uiready",
+      "uiutils",
+      "unimenuutils",
+      "unitoolutils",
+      "usdinlinelayermenu",
+      "usdprimicons",
+      "usdrenderers",
+      "usdroputils",
+      "usdshadematerials",
+      "vexpressionmenu",
+      "view_to_camera",
+      "viewerhandle",
+      "viewerstate",
+      "volumetoolutils",
+      "vop2mtlx",
+      "vopcallbacks",
+      "vopfxmenu",
+      "vopnettoolutils",
+      "voptoolutils",
+      "webapiclient"
+    ],
+    "inputs_unchanged": true,
+    "helpers_restored": true,
+    "tool_globals_restored": true,
+    "alarm_cancelled": true,
+    "imported_module_names": [
+      "_alembic_hom_extensions",
+      "_ctypes",
+      "_curses",
+      "annotation_overlays",
+      "ctypes",
+      "ctypes._endian",
+      "curses",
+      "gc",
+      "importlib.readers",
+      "importlib.resources._adapters",
+      "importlib.resources._itertools",
+      "importlib.resources.readers",
+      "libcst",
+      "libcst._add_slots",
+      "libcst._batched_visitor",
+      "libcst._exceptions",
+      "libcst._flatten_sentinel",
+      "libcst._maybe_sentinel",
+      "libcst._metadata_dependent",
+      "libcst._nodes",
+      "libcst._nodes.base",
+      "libcst._nodes.deep_equals",
+      "libcst._nodes.expression",
+      "libcst._nodes.internal",
+      "libcst._nodes.module",
+      "libcst._nodes.op",
+      "libcst._nodes.statement",
+      "libcst._nodes.whitespace",
+      "libcst._parser",
+      "libcst._parser.detect_config",
+      "libcst._parser.entrypoints",
+      "libcst._parser.parso",
+      "libcst._parser.parso.python",
+      "libcst._parser.parso.python.py_token",
+      "libcst._parser.parso.python.token",
+      "libcst._parser.parso.python.tokenize",
+      "libcst._parser.parso.utils",
+      "libcst._parser.types",
+      "libcst._parser.types.config",
+      "libcst._parser.types.py_config",
+      "libcst._parser.types.py_token",
+      "libcst._parser.types.py_whitespace_state",
+      "libcst._parser.types.token",
+      "libcst._parser.types.whitespace_state",
+      "libcst._parser.wrapped_tokenize",
+      "libcst._position",
+      "libcst._removal_sentinel",
+      "libcst._tabs",
+      "libcst._type_enforce",
+      "libcst._typed_visitor",
+      "libcst._typed_visitor_base",
+      "libcst._types",
+      "libcst._version",
+      "libcst._visitors",
+      "libcst.helpers",
+      "libcst.helpers._template",
+      "libcst.helpers.common",
+      "libcst.helpers.expression",
+      "libcst.helpers.module",
+      "libcst.helpers.node_fields",
+      "libcst.metadata",
+      "libcst.metadata.accessor_provider",
+      "libcst.metadata.base_provider",
+      "libcst.metadata.expression_context_provider",
+      "libcst.metadata.file_path_provider",
+      "libcst.metadata.full_repo_manager",
+      "libcst.metadata.name_provider",
+      "libcst.metadata.parent_node_provider",
+      "libcst.metadata.position_provider",
+      "libcst.metadata.reentrant_codegen",
+      "libcst.metadata.scope_provider",
+      "libcst.metadata.span_provider",
+      "libcst.metadata.type_inference_provider",
+      "libcst.metadata.wrapper",
+      "libcst.native",
+      "mypy",
+      "mypy.applytype",
+      "mypy.argmap",
+      "mypy.binder",
+      "mypy.bogus_type",
+      "mypy.build",
+      "mypy.checker",
+      "mypy.checker_shared",
+      "mypy.checkexpr",
+      "mypy.checkmember",
+      "mypy.checkpattern",
+      "mypy.checkstrformat",
+      "mypy.config_parser",
+      "mypy.constant_fold",
+      "mypy.constraints",
+      "mypy.copytype",
+      "mypy.defaults",
+      "mypy.erasetype",
+      "mypy.error_formatter",
+      "mypy.errorcodes",
+      "mypy.errors",
+      "mypy.expandtype",
+      "mypy.exprtotype",
+      "mypy.fastparse",
+      "mypy.find_sources",
+      "mypy.fixup",
+      "mypy.freetree",
+      "mypy.fscache",
+      "mypy.graph_utils",
+      "mypy.indirection",
+      "mypy.infer",
+      "mypy.join",
+      "mypy.literals",
+      "mypy.lookup",
+      "mypy.maptype",
+      "mypy.meet",
+      "mypy.message_registry",
+      "mypy.messages",
+      "mypy.metastore",
+      "mypy.mixedtraverser",
+      "mypy.modulefinder",
+      "mypy.moduleinspect",
+      "mypy.mro",
+      "mypy.nodes",
+      "mypy.operators",
+      "mypy.options",
+      "mypy.parse",
+      "mypy.partially_defined",
+      "mypy.patterns",
+      "mypy.plugin",
+      "mypy.plugins",
+      "mypy.plugins.common",
+      "mypy.plugins.dataclasses",
+      "mypy.plugins.default",
+      "mypy.pyinfo",
+      "mypy.reachability",
+      "mypy.renaming",
+      "mypy.scope",
+      "mypy.semanal",
+      "mypy.semanal_classprop",
+      "mypy.semanal_enum",
+      "mypy.semanal_infer",
+      "mypy.semanal_main",
+      "mypy.semanal_namedtuple",
+      "mypy.semanal_newtype",
+      "mypy.semanal_pass1",
+      "mypy.semanal_shared",
+      "mypy.semanal_typeargs",
+      "mypy.semanal_typeddict",
+      "mypy.server",
+      "mypy.server.aststrip",
+      "mypy.server.trigger",
+      "mypy.sharedparse",
+      "mypy.solve",
+      "mypy.state",
+      "mypy.stats",
+      "mypy.strconv",
+      "mypy.stubdoc",
+      "mypy.stubgen",
+      "mypy.stubgenc",
+      "mypy.stubinfo",
+      "mypy.stubutil",
+      "mypy.subtypes",
+      "mypy.traverser",
+      "mypy.treetransform",
+      "mypy.tvar_scope",
+      "mypy.type_visitor",
+      "mypy.typeanal",
+      "mypy.typeops",
+      "mypy.types",
+      "mypy.types_utils",
+      "mypy.typestate",
+      "mypy.typetraverser",
+      "mypy.typevars",
+      "mypy.typevartuples",
+      "mypy.util",
+      "mypy.version",
+      "mypy.visitor",
+      "mypy_extensions",
+      "pathspec",
+      "pathspec._meta",
+      "pathspec.gitignore",
+      "pathspec.pathspec",
+      "pathspec.pattern",
+      "pathspec.patterns",
+      "pathspec.patterns.gitwildmatch",
+      "pathspec.util",
+      "stubgen_houdini_libs",
+      "stubgenlib",
+      "stubgenlib.siggen",
+      "stubgenlib.siggen.advanced",
+      "stubgenlib.siggen.boost",
+      "stubgenlib.siggen.default",
+      "stubgenlib.siggen.docstring",
+      "stubgenlib.siggen.sigfixer",
+      "stubgenlib.utils",
+      "tomllib",
+      "tomllib._parser",
+      "tomllib._re",
+      "tomllib._types",
+      "typing_extensions"
+    ],
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "owned_launch_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 14.743978339945897,
+    "plan_sha256": "754ec7456fdc58df7f90d9079801001877489eb5c79688e233468a8ea841a445",
+    "source_revision": "5caebc2b297c3d2c7e219dc6c46c6bac7d806fc1",
+    "root": "external-evidence/alembic-generation-21654fe42c7e4b52b89dddbcf91f696a",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "e095ef52390da93d7e369d10d054893264374c2ce61e141faf407e1f3c49d932",
+    "log_sha256": "25ef2ea9571215060c7666385b51f38b5f62af725c96d26f55406b6fd181e6c7",
+    "receipt_sha256": "df840056a34659f5e134c6f460a18af2729723bc31643d0df7cb3d1cb01d080c",
+    "source_input_custody_unchanged": true
+  },
+  "completed_ratios": {
+    "selected_frontends": "1/1",
+    "observed_builtin_functions": "20/20",
+    "pre_export_transforms": "1/1",
+    "export_reconciliation": "0/deferred"
+  },
+  "current_counts": {
+    "mapped_annotated_historical_rows": 9246,
+    "unresolved_historical_mapping_identities": 498,
+    "saved_disposition_cohort": 499,
+    "cumulative_newly_typed_unique_owners": 166,
+    "native_historical_links": 901,
+    "installed_historical_links": 953,
+    "new_target_installed": 7,
+    "new_target_native": 0
+  },
+  "newly_typed_delta": 0,
+  "existing_signature_improvements": 0,
+  "public_owner_discoveries": 0,
+  "native_usage_delta": 0,
+  "installed_usage_delta": 0,
+  "full_public_denominator_known": false,
+  "preparation_repairs": [
+    "Before launch, corrected export counter to zero actual passes and one explicit deferred owner invocation.",
+    "Before launch, pinned/captured/checked the existing 303-name implicit import catalog before transforms and uncached at exit.",
+    "Qualified declaration comparison to exclude function bodies and compare ordering within statement categories; byte comparison separately passed."
+  ],
+  "limits": [
+    "One selected current raw/frontend and pre-export transform observation. Exactly twenty builtin functions, zero classes, zero target API calls or constructor probes; no runtime API-use proof.",
+    "Actual generated pre-export declaration file and marker exactly equal shipped bytes. Export reconciliation was not executed; no whole-package/export closure or promotion claim.",
+    "Python audit/profile traps and owned process restoration do not universally sandbox native initializer/transitive effects. Target-call profile starts after import.",
+    "No source annotations, public-map rows, wheel, installed consumer, checker, public-owner discovery or coarse annotation cohorts changed.",
+    "Full public unique runtime-owner denominator remains unknown. All four milestones remain open. No all-module generator/main, graphical bootstrap or third-party dependency operation."
+  ],
+  "next_action": "Use this retained exact selected generation proof rather than rerunning unchanged inputs. Assess a sufficient export context or another concrete generation/discovery prerequisite before further usage-only slices. Keep normal public UI/Tractor prerequisite deferrals and all four full-goal milestones visible; continue autonomous single-stack delivery."
+}
