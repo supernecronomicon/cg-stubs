@@ -1354,8 +1354,8 @@ class AttributeOwner:
 
         Sets the flag on the specified attribute
         """
-    @overload
-    def setDictAttrib(self, name: str, value: Dictionary | Mapping[str, _DictArg], index: int = ..., overwrite: attribOverwrite = ...) -> None:
+    @typing.overload
+    def setDictAttrib(self, name: str, value: Dictionary, index: int=..., overwrite: attribOverwrite=...) -> None:
         """setDictAttrib(*args, **kwargs)
         Overloaded function.
 
@@ -1379,8 +1379,58 @@ class AttributeOwner:
         Sets a dict attribute array value. If the
         attribute does not exist, it will be created
         """
-    @overload
-    def setDictAttrib(self, name: str, value: Sequence[Dictionary] | Sequence[Mapping[str, _DictArg]], overwrite: attribOverwrite = ...) -> None:
+    @typing.overload
+    def setDictAttrib(self, name: str, value: builtins.dict[str, _DictInputT], index: int=..., overwrite: attribOverwrite=...) -> None:
+        """setDictAttrib(*args, **kwargs)
+        Overloaded function.
+
+        1. setDictAttrib(self: _pdg.AttributeOwner, name: str, value: UT_OptionsHolder, index: int = 0, overwrite: _pdg.attribOverwrite = <attribOverwrite.Match: 1>) -> None
+
+        Sets a dictionary attribute value at the specified index. If
+        the attribute not exist, it will be created
+
+        2. setDictAttrib(self: _pdg.AttributeOwner, name: str, value: dict, index: int = 0, overwrite: _pdg.attribOverwrite = <attribOverwrite.Match: 1>) -> None
+
+        Sets a dictionary attribute value at the specified index. If
+        the attribute not exist, it will be created
+
+        3. setDictAttrib(self: _pdg.AttributeOwner, name: str, value: UT_Array[UT_OptionsHolder], overwrite: _pdg.attribOverwrite = <attribOverwrite.Match: 1>) -> None
+
+        Sets a dict attribute array value. If the
+        attribute does not exist, it will be created
+
+        4. setDictAttrib(self: _pdg.AttributeOwner, name: str, value: UT_Array[dict], overwrite: _pdg.attribOverwrite = <attribOverwrite.Match: 1>) -> None
+
+        Sets a dict attribute array value. If the
+        attribute does not exist, it will be created
+        """
+    @typing.overload
+    def setDictAttrib(self, name: str, value: Sequence[Dictionary], overwrite: attribOverwrite=...) -> None:
+        """setDictAttrib(*args, **kwargs)
+        Overloaded function.
+
+        1. setDictAttrib(self: _pdg.AttributeOwner, name: str, value: UT_OptionsHolder, index: int = 0, overwrite: _pdg.attribOverwrite = <attribOverwrite.Match: 1>) -> None
+
+        Sets a dictionary attribute value at the specified index. If
+        the attribute not exist, it will be created
+
+        2. setDictAttrib(self: _pdg.AttributeOwner, name: str, value: dict, index: int = 0, overwrite: _pdg.attribOverwrite = <attribOverwrite.Match: 1>) -> None
+
+        Sets a dictionary attribute value at the specified index. If
+        the attribute not exist, it will be created
+
+        3. setDictAttrib(self: _pdg.AttributeOwner, name: str, value: UT_Array[UT_OptionsHolder], overwrite: _pdg.attribOverwrite = <attribOverwrite.Match: 1>) -> None
+
+        Sets a dict attribute array value. If the
+        attribute does not exist, it will be created
+
+        4. setDictAttrib(self: _pdg.AttributeOwner, name: str, value: UT_Array[dict], overwrite: _pdg.attribOverwrite = <attribOverwrite.Match: 1>) -> None
+
+        Sets a dict attribute array value. If the
+        attribute does not exist, it will be created
+        """
+    @typing.overload
+    def setDictAttrib(self, name: str, value: Sequence[builtins.dict[str, _DictInputT]], overwrite: attribOverwrite=...) -> None:
         """setDictAttrib(*args, **kwargs)
         Overloaded function.
 
