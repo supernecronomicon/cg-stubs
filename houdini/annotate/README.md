@@ -3515,3 +3515,23 @@ Four newly linked historical rows per independent measure bring counts to 895 na
 Completed: four return refinements, native 6/6 finite target observations, independently configured resolution 1/1, actual installed profiles 2/2, four exact assertions and four broad assignments plus eight exclusions per profile; preserved prior expectations 118/118.
 
 Resume: Assess remaining named annotation defects against ready public-discovery and generation prerequisites with the sole medium reviewer. Full denominator and fresh whole generation remain open. Held UI/public hou.qt and Tractor prerequisites unchanged; no unchanged probe. Continue the full public hou+pdg goal autonomously above this draft tip; no merge or new third-party dependency.
+
+### Preserve three-component HSV pixel results
+
+One already typed return improves: Cop2Node.getPixelHSVByUV preserves three floats. One existing-signature improvement, zero newly typed owners or discoveries; both inputs, interpolation default, setters and all other declarations unchanged.
+
+Complete exact main/cold implementations separately establish successful three-float layout in the pinned current library. No alias identity or future-build guarantee.
+
+One native attempt passed two finite results on an owned built-in color image. Parameter metadata, bounded one-by-one size configuration and both readbacks passed before cook-causing calls. Actual resolution was one by one and C plane had three components. Default interpolation and explicit False sampled separately. Values are observations, without independent numerical HSV or interpolation-correctness claims. The child and container were independently destroyed; provider/code/library, scene/context/source and endpoint checks passed.
+
+Both actual installed profiles remove the original precision failure, accept one exact assertion and one broad assignment, and reject two length/element mismatches. All 120 prior registered expectations preserved, including six intentionally obsolete broad state equalities; 122 additional and 124 total caller keys.
+
+Twenty-six actual providers include hrecipes.rtypes. All 2165 source/wheel/consumer files and 2168 RECORD entries verify. One own-wheel build and offline/no-dependencies uv installation in the existing isolated consumer. No source-shadow or third-party dependency approval inferred.
+
+Focused merge reapplication is byte-stable with exactly one return change. Full public unique denominator and fresh whole hou+pdg generation remain open.
+
+One newly linked historical row per independent measure brings counts to 896 native and 918 installed. Cumulative newly typed remains 166; 499 unresolved historical identities is not an annotation-gap count. New-target installed 5/native 0 separate. All four completion milestones remain open; UI/public hou.qt and Tractor prerequisites unchanged.
+
+Completed: one return refinement, native 2/2 finite target observations, pre-cook parameter readbacks 2/2, independent owned-node cleanup 2/2, actual installed profiles 2/2, one exact assertion and one broad assignment plus two exclusions per profile; preserved prior expectations 120/120.
+
+Resume: Assess remaining named annotation defects against ready public-discovery and generation prerequisites with the sole medium reviewer. Full denominator and fresh whole generation remain open. Held UI/public hou.qt and Tractor prerequisites unchanged; no unchanged probe. Continue the full public hou+pdg goal autonomously above this draft tip; no merge or new third-party dependency.
