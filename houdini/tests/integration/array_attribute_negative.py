@@ -1,0 +1,21 @@
+import hou
+
+def check(g: hou.Geometry, a: hou.Attrib) -> None:
+    g.pointFloatListAttribValues(1)
+    g.pointFloatListAttribValues(a)
+    g.pointIntListAttribValues(1)
+    g.pointIntListAttribValues(a)
+    g.pointStringListAttribValues(1)
+    g.pointStringListAttribValues(a)
+    g.primFloatListAttribValues(1)
+    g.primFloatListAttribValues(a)
+    g.primIntListAttribValues(1)
+    g.primIntListAttribValues(a)
+    g.primStringListAttribValues(1)
+    g.primStringListAttribValues(a)
+    g.vertexFloatListAttribValues(1)
+    g.vertexFloatListAttribValues(a)
+    g.vertexIntListAttribValues(1)
+    g.vertexIntListAttribValues(a)
+    g.vertexStringListAttribValues(1)
+    g.vertexStringListAttribValues(a)

@@ -3876,3 +3876,22 @@ This related public usage gap follows the existing priority audits and current g
 Completed: native methods18/18, installed assertions18/18, static exclusions18/18, independent attribute states10/10, owned clear/readback1/1, source/wheel/consumer bytes2165/2165. Historical native/installed links928/980; separate new-target installed/native7/0. Zero newly typed/signature improvements.
 
 Resume: Select the next demonstrated public hou/pdg precision, discovery or finite usage gap using existing evidence. Reuse unchanged generation/native/installed proof. Keep full unique denominator unknown and four milestones open; no unrelated bundled module work or unchanged graphical/Tractor probe. Continue the sole-writer linear draft stack without merge or new third-party packages.
+
+
+### Check bulk reads of geometry array attributes
+
+Nine already-typed public Geometry getters return nested tuples for float/integer/string array attributes on points, primitives and vertices. One owned geometry has four points, two triangles and six vertices. Point/vertex arrays cover inner lengths0/1/2; primitive arrays cover0/1 only. Literal scalar types and element boundaries are observed; no coercion, nonunit tuple_size, dictionary/buffer, invalid/read-only or arbitrary topology claim.
+
+Independent per-element attribValue reads verify all nine attributes at ten states, including initial empty arrays and after each attribute is populated through per-element setter controls. Literal expected values and unrelated attribute preservation are independent of bulk getter returns. Setup, metadata, element writes/reads, topology and cleanup earn no additional target owner credit.
+
+Actual installed consumer checks nine nested-tuple return assertions and eighteen integer/Attrib argument exclusions for string-only attribute names. Static exclusions do not establish native refusals. Actual hou provider and2165source/wheel/consumer files match. Prior full final/default provider/export/regression reports retain their original scope without rerun. No wheel build or install.
+
+One owned Geometry cleared with zero point/primitive/vertex readbacks; scene/PDG contexts, alarm, source/process and licensing endpoint state preserved. One licensed two-core native child and one focused installed checker only. No nodes, cook, UI, job or service.
+
+Zero newly typed unique owners, existing-signature improvements and discoveries. Nine finite native and nine installed historical method links only; cumulative166newlytyped unchanged. Full public unique-owner denominator unknown; mapped9246/selected593 coarse annotations and498live/499frozen dispositions are separate measures.
+
+Priority reviewed at completed scalar delivery against existing public precision/discovery/generation assessment. No concrete ready higher-priority defect established; held graphical/Tractor prerequisites unchanged. This is not discovery/precision exhaustion. Direct public hou contracts only, no support-module expansion or Alembic replay. All four full-goal milestones remain open.
+
+Completed: native methods9/9, installed assertions9/9, static exclusions18/18, independent attribute states10/10, owned clear/readback1/1, source/wheel/consumer bytes2165/2165. Historical native/installed links937/989; separate new-target installed/native7/0. Zero newly typed/signature improvements.
+
+Resume: Select the next demonstrated public hou/pdg precision, discovery or finite usage gap using existing evidence. Reuse unchanged generation/native/installed proof. Keep full unique denominator unknown and four milestones open; no unrelated bundled module work or unchanged graphical/Tractor probe. Continue the sole-writer linear draft stack without merge or new third-party packages.
