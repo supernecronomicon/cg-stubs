@@ -4722,3 +4722,22 @@ Historical native/installed links become1,244/1,298; cumulative first-time typed
 Completed: native owners3/3, returns6/6, input states12/12; actual installed focused check1/1, assertions6/6, checker exclusions9/9, file matches2165/2165. Typing/signature/discovery0; native/installed links+3/+3.
 
 Resume: Reassess a concrete primary-supported public annotation/precision defect or owner-producing inventory boundary before another usage family. Keep exact current/source contracts and expected edits or missing evidence explicit; no generic census or inherited typing credit. Full unique public denominator remains unknown and four milestones open. Continue direct public hou/pdg work autonomously, sole writer, medium review, one two-core Hython child/8 GiB gate, managed own-wheel validation and linear draft chain; no merge or new third-party dependency.
+
+
+### Check already loaded public hou extension callbacks
+
+One licensed child checked the same 91 plugin paths. Each of the 64 already loaded handles returned an undefined-symbol error for HOMextendLibrary, and all 64 handle references closed successfully. The other 27 paths had no loaded handle and remain unobserved. They are not proved callback-free. No HOM callback or startup hook was invoked, and no absent plugin was loaded.
+
+Loaded file-backed mappings before/after match. Exact SDK providers, startup wrapper code/default/builtin target, ctypes Python and native _ctypes bridge, five actual libc API providers, source/input custody, immediate /obj children, named PDG contexts, alarm handler, owned process cleanup and licensed endpoint restoration pass. This is partial preservation, not whole-scene or historical cache proof.
+
+dlsym can run a GNU IFUNC resolver; no claim that no code can execute. The HOM callback address is never called. The query occurs after normal import and ctypes setup and does not reproduce startup lookup history, discover public function owners or traverse dependency namespaces/directories.
+
+Original execution NoGo exposed late provider observation attachment and missing native _ctypes identity. Original packet bytes and review remain preserved. Repaired packet receives distinct review; four inert pure retention controls reproduce old lost observations and preserve new records. Controls are not SDK or ABI behavior proof.
+
+This task adds zero first-time typed owners, signature improvements, property refinements, public-owner discoveries or native/installed usage links. It runs no checker, generation, build or installation and adds no dependency. Historical links remain 1,244 native and 1,298 installed; cumulative first-time typed owners remain 166. The full public unique-owner denominator remains unknown and all four completion milestones remain open.
+
+Five current public return contracts and the retained ten-owner extrema family have scoped source/evidence dispositions, not a complete remaining-annotation worklist. The known color-editor explicit-None question needs normal graphical initialization. The retained graphics log already lists both SwiftShader and llvmpipe and the required missing semaphore extension; no unchanged UI or driver retry is justified.
+
+Completed: 91/91 candidate observations; 64/64 symbol lookups, all with undefined-symbol outcomes; 64/64 balanced closes; 27 absent, unobserved handles; 5/5 loader-provider checks; 7/7 startup-wrapper guards. First-time typing, signature improvements, discovery and native/installed usage deltas are all zero.
+
+Resume: Continue the full public hou/pdg goal by assessing a concrete annotation defect or a finite unresolved inventory boundary before another usage family. Preserve the 64 negative handle lookups and leave the 27 absent handles unobserved; do not repeat the query, force loading or invoke callbacks. This narrows one registration question but does not close normal UI registration, the complete startup cache, its history or configuration, or the full unique public inventory. These exact contracts establish no ready annotation edit. Keep cumulative first-time typing at 166, usage links at 1,244 native and 1,298 installed, and all four milestones open. Continue with one writer, medium review, managed environments, one Hython child on two cores, at least 8 GiB available memory and linear draft delivery. No merge or new third-party dependency.
