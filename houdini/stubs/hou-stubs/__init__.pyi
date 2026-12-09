@@ -20336,7 +20336,7 @@ class ParmTemplate:
 
 
         """
-    def setTags(self, tags: Mapping[str, str]) -> None:
+    def setTags(self, tags: dict[str, str]) -> None:
         """
 
         setTags(self, tags)
