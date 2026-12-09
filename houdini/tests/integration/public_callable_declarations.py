@@ -130,6 +130,165 @@ def census(houdini):
     }
 
 
+# Insert into the existing public_callable_declarations report owner.
+def reconcile_binding_groups(rows, declarations, aliases, stars, *, version, native_result_sha256, relations=(), derived=()):
+    """Crosswalk one saved capture; spelling/code matches never merge groups."""
+    if version != "22.0.508" or not isinstance(native_result_sha256, str) or len(native_result_sha256) != 64 or set(native_result_sha256) - set("0123456789abcdef"):
+        raise ValueError("Invalid capture/version key")
+    grouped, seen = defaultdict(list), set()
+    for row in rows:
+        route = row['identity']
+        if not route.startswith('hou.') or row['kind'] not in ('callable', 'function'):
+            continue
+        if row['provenance'] not in ('sdk_defined', 'sdk_inherited', 'foreign_defined_or_imported', 'foreign_inherited'):
+            raise ValueError('Unclassified saved provenance: ' + route)
+        key = row.get('canonical_binding')
+        if not isinstance(key, str) or not key or not all(part.isidentifier() for part in key.split('.')):
+            raise ValueError('Invalid saved canonical binding: ' + route)
+        if route in seen:
+            raise ValueError('Duplicate saved route: ' + route)
+        seen.add(route)
+        grouped[key].append(row)
+    relation_index = defaultdict(list)
+    for relation in relations:
+        relation_index[relation['route']].append(relation)
+    aliases_by_group = defaultdict(list)
+    for row in derived:
+        if not row['identity'].startswith('hou.') or not public(row['identity']):
+            continue
+        key = row['canonical_binding']
+        if key not in grouped:
+            raise ValueError('Alias has no saved group: ' + row['identity'])
+        observed = row['observed_member_identity']
+        if not any(r['identity'] == observed for r in grouped[key]):
+            raise ValueError('Alias has no representative in its saved group: ' + observed)
+        aliases_by_group[key].append(row)
+    groups, unresolved = [], []
+    for key, members in sorted(grouped.items()):
+        route_rows, targets, established = [], set(), set()
+        sdk = any(r['provenance'].startswith('sdk_') for r in members)
+        for row in sorted(members, key=lambda r: r['identity']):
+            route = row['identity']
+            route_target = resolve(route, declarations, aliases, stars)
+            owner = row.get('defining_owner_identity')
+            owner_target = resolve(owner, declarations, aliases, stars) if owner else None
+            frozen = {k: row.get(k) for k in (
+                'provenance', 'defining_owner_identity', 'route_target',
+                'defining_owner_target', 'established_sdk_owner',
+                'reconciliation_status', 'annotation_status')}
+            conflict = bool(route_target and owner_target and route_target != owner_target)
+            foreign = row['provenance'].startswith('foreign_')
+            current_owner = (owner_target if row['provenance'].startswith('sdk_') and row['kind'] != 'function'
+                             and not conflict else None)
+            status = ('foreign_contract' if foreign else 'conflicting_targets' if conflict
+                      else 'resolved_sdk_owner' if current_owner
+                      else 'metadata_index_correspondence' if owner_target
+                      else 'route_only' if route_target else 'unresolved')
+            targets.update(t for t in (route_target, owner_target) if t)
+            if current_owner:
+                established.add(current_owner)
+            related = []
+            for spelling in dict.fromkeys((route, owner)):
+                related.extend(relation_index.get(spelling, []))
+            route_rows.append({'identity': route, 'kind': row['kind'], 'frozen': frozen,
+                               'current': {'route_target': route_target,
+                                           'defining_owner_target': owner_target,
+                                           'established_sdk_owner': current_owner,
+                                           'reconciliation_status': status},
+                               'evidence_relations': related})
+        derived_rows = []
+        for row in sorted(aliases_by_group[key], key=lambda r: r['identity']):
+            target = resolve(row['identity'], declarations, aliases, stars)
+            derived_rows.append({**row, 'current_route_target': target,
+                                 'current_declaration': declarations.get(target)})
+        group = {'canonical_binding': key, 'observed_routes': route_rows,
+                 'provenance_counts': dict(sorted(Counter(r['provenance'] for r in members).items())),
+                 'frozen_established_declaration_owners': sorted({r['established_sdk_owner'] for r in members
+                                                                if r.get('established_sdk_owner')}),
+                 'current_established_declaration_owners': sorted(established),
+                 'current_declarations': {t: declarations[t] for t in sorted(targets)},
+                 'derived_alias_routes': derived_rows,
+                 'exclusion': None if sdk else 'foreign_only_saved_binding_group'}
+        groups.append(group)
+        residual = [r for r in route_rows if r['current']['reconciliation_status'] != 'resolved_sdk_owner']
+        if sdk and residual:
+            unresolved.append({'canonical_binding': key,
+                               'routes': [{'identity': r['identity'],
+                                           'reason': r['current']['reconciliation_status'],
+                                           'evidence_relations': r['evidence_relations']} for r in residual],
+                               'is_annotation_defect': False})
+    counts = {'saved_exposure_routes': len(seen), 'same_child_binding_groups': len(groups),
+              'SDK_provenance_binding_groups': sum(g['exclusion'] is None for g in groups),
+              'foreign_only_binding_groups': sum(g['exclusion'] is not None for g in groups),
+              'groups_without_frozen_established_owner': sum(g['exclusion'] is None and not g['frozen_established_declaration_owners'] for g in groups),
+              'groups_with_unresolved_correspondence': len(unresolved),
+              'current_distinct_established_declaration_owners': len({t for g in groups for t in g['current_established_declaration_owners']}),
+              'derived_alias_routes': sum(len(g['derived_alias_routes']) for g in groups)}
+    return {'capture_key': {'version': version, 'native_result_sha256': native_result_sha256}, 'groups': groups, 'unresolved_queue': unresolved, 'counts': counts}
+
+
+BINDING_BASIS = {
+    'hou-source-census-evidence.json': ('name_comparison', ('identity',)),
+    'hou-forwarding-discovery-evidence.json': ('factory_routes', ('identity',)),
+    'companion-source-evidence.json': ('registration_candidates', ('projected_identity',)),
+    'function-code-provenance-evidence.json': ('function_records', ('identity',)),
+    'inherited-route-conflicts-evidence.json': ('rows', ('identity',)),
+}
+
+
+def binding_inventory(houdini):
+    """Reuse saved route membership and current AST declarations, without SDK imports."""
+    tests = houdini / 'tests/integration'
+    basis = tests / 'loaded-provenance-metadata-evidence.json'
+    capture = json.loads(basis.read_text())
+    declarations, aliases, stars, fingerprints = declaration_index(houdini / 'stubs')
+    refs = {'loaded-provenance-metadata-evidence.json': digest(basis)}
+    relations = []
+    for name, (section, keys) in BINDING_BASIS.items():
+        path = tests / name
+        refs[name] = digest(path)
+        for index, row in enumerate(json.loads(path.read_text())[section]):
+            for key in keys:
+                route = row.get(key)
+                if not route or not route.startswith('hou.'):
+                    continue
+                relations.append({'route': route,
+                                  'evidence': name, 'section': section, 'record_index': index,
+                                  'original_status': row.get('status', row.get('classification', row.get('source_code_status'))),
+                                  'relation_only_not_binding_identity': True})
+    alias_name = 'class-alias-reconciliation-evidence.json'
+    alias_data = json.loads((tests / alias_name).read_text())
+    assert alias_data['metadata_basis_ref']['sha256'] == refs[basis.name]
+    refs[alias_name] = digest(tests / alias_name)
+    derived = [{k: row[k] for k in ('identity', 'canonical_binding', 'observed_member_identity', 'derivation', 'observed_identity_collision')}
+               | {'evidence': alias_name, 'section': 'callables', 'record_index': index}
+               for index, row in enumerate(alias_data['callables'])]
+    result = reconcile_binding_groups(capture['callables'], declarations, aliases, stars, version=capture['version'], native_result_sha256=capture['native_result_sha256'], relations=relations, derived=derived)
+    for name in ('namespace-object-dispositions-evidence.json', 'class-type-alias-evidence.json',
+                 'module-alias-exports-evidence.json', 'callable-field-index-evidence.json',
+                 'pdg-source-reverse-crosswalk-evidence.json'):
+        refs[name] = digest(tests / name)
+    return {'schema': 1, 'version': capture['version'],
+            'native_result_sha256': capture['native_result_sha256'],
+            'canonical_key': ['version', 'native_result_sha256', 'canonical_binding'],
+            'scope': 'Saved hou callable/function routes in one pinned capture; properties and unobserved routes excluded',
+            'basis_refs': refs, 'current_stub_fingerprints': fingerprints,
+            'resolver_sha256': digest(houdini / 'annotate/compare_public_versions.py'),
+            **result, 'frontiers': [
+                {'boundary': 'properties/constants/classes/modules', 'status': 'outside_this_callable_cohort'},
+                {'boundary': 'normal public UI/Qt registration', 'status': 'retained_graphical_prerequisite'},
+                {'boundary': 'Tractor', 'status': 'retained_unavailable_external_runtime'},
+                {'boundary': 'compiled/lazy/dynamic and source-only public routes', 'status': 'not_exhaustively_observed'}],
+            'newly_typed_delta': 0, 'existing_signature_improvements': 0,
+            'public_owner_discoveries': 0, 'native_usage_delta': 0, 'installed_usage_delta': 0,
+            'full_public_unique_owner_denominator': None,
+            'limits': ['Same-child binding groups and public declaration owners are different sets.',
+                       'Current declaration/source/alias correspondence is not new runtime identity or usage.',
+                       'Unresolved correspondence does not establish a missing or incorrect annotation.',
+                       'Known specialization relations remain attached without reopening them as defects.',
+                       'Full public unique denominator remains unknown; all four milestones remain open.']}
+
+
 if __name__ == '__main__':
     result = census(Path(__file__).resolve().parents[2])
     Path(sys.argv[1]).write_text(json.dumps(result, indent=2) + '\n')
