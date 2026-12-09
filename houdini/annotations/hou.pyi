@@ -7787,6 +7787,8 @@ class logging:
     LogEntry: TypeAlias = _logging_LogEntry
     MemorySink: TypeAlias = _logging_MemorySink
     Sink: TypeAlias = _logging_Sink
+    @staticmethod
+    def saveLogsToFile(logs: Sequence[_logging_LogEntry], filepath: str) -> None: ...
 
 
 class SopVerb:
