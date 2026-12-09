@@ -1,0 +1,969 @@
+{
+  "schema": 1,
+  "actor": "root",
+  "role": "pilot",
+  "version": "22.0.508",
+  "task": "Keep scalar and color ramp values separate",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/659",
+  "passed": true,
+  "source_revision": "09a3afcc18b22df9472cb0ec3d9ad021290ebcc7",
+  "selected_public_owners": [
+    "hou.Ramp.values"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "42cc749fefba08b7628a86ee16458e5263082e8259df091a5ef7ddc0162a600e",
+    "plan_sha256": "eb5bd23f0036d515788eecde7a947c86f3a90968b64936f7206dbb9cf24127c7",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "Node.children": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Ramp.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Ramp_swiginit": {
+        "builtin_target": true
+      },
+      "Ramp.values": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "methods": [],
+    "cleanup": {
+      "environment_unchanged": true,
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true,
+      "errors": []
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "target_calls_expected": 2,
+    "target_owners_expected": 1,
+    "observations": [
+      {
+        "owner": "hou.Ramp.values",
+        "case": "scalar",
+        "expected_input_values": [
+          2.5,
+          4.5
+        ],
+        "observed_kind": "return",
+        "return_type": "tuple",
+        "returned_value": [
+          2.5,
+          4.5
+        ],
+        "item_types": [
+          "float",
+          "float"
+        ],
+        "inner_item_types": null,
+        "matches_owned_input_shape_and_values": true,
+        "hip_dirty_preserved": true
+      },
+      {
+        "owner": "hou.Ramp.values",
+        "case": "color",
+        "expected_input_values": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.2
+          ]
+        ],
+        "observed_kind": "return",
+        "return_type": "tuple",
+        "returned_value": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.20000000298023224
+          ]
+        ],
+        "item_types": [
+          "tuple",
+          "tuple"
+        ],
+        "inner_item_types": [
+          [
+            "float",
+            "float",
+            "float"
+          ],
+          [
+            "float",
+            "float",
+            "float"
+          ]
+        ],
+        "matches_owned_input_shape_and_values": true,
+        "hip_dirty_preserved": true
+      }
+    ],
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "hip_dirty_before": true,
+    "constructor_setup": {
+      "owned_ramps": 2,
+      "basis": "Linear/Linear",
+      "keys": [
+        0.0,
+        1.0
+      ],
+      "scalar_input": [
+        2.5,
+        4.5
+      ],
+      "color_input": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.2
+        ]
+      ],
+      "setup_owner_credit": 0
+    },
+    "all_results_captured": true,
+    "homogeneous_results_observed": true,
+    "owned_input_tuples_preserved": true,
+    "diagnostic_limit": "Two owned two-key Linear ramps only: one scalar and one RGB input, one values read each. Exact tuple/item types and1e-6 numeric tolerance against independent input literals. No lookup/interpolation/equality/default-ramp/state mutators, universal basis or malformed-input claim. Original native evidence preserved; this new capture records missing provider/binding custody for a documented precision question. Both owner links already existed, so zero first-link/new-typing credit.",
+    "hip_dirty_after": true,
+    "hip_dirty_preserved": true,
+    "input_preservation": {
+      "external-evidence/ramp-values-homogeneity-priority-review-20261209.json": {
+        "expected_sha256": "34327c6c27df1b83de1b14c6184172e20b54cefa4e43694d36cad81ca8a51b8f",
+        "passed": true,
+        "observed_sha256": "34327c6c27df1b83de1b14c6184172e20b54cefa4e43694d36cad81ca8a51b8f"
+      },
+      "external-evidence/ramp-values-homogeneity-publication-review-20261209.json": {
+        "expected_sha256": "e8d49c295a5ba24bb5ba211a2bf3247387f8a81658b9a112e5007f9e5c9a2b4d",
+        "passed": true,
+        "observed_sha256": "e8d49c295a5ba24bb5ba211a2bf3247387f8a81658b9a112e5007f9e5c9a2b4d"
+      },
+      "external-evidence/ramp-values-homogeneity-issue-readback-20261209.json": {
+        "expected_sha256": "168b395513cc510f6da85062a7236e6480e5dd279a91e3d015831075813a30cf",
+        "passed": true,
+        "observed_sha256": "168b395513cc510f6da85062a7236e6480e5dd279a91e3d015831075813a30cf"
+      },
+      "external-evidence/ramp-values-homogeneity-installed-baseline-20261209/report.json": {
+        "expected_sha256": "7712b484d824a4f83cf3fa043b8705b854c0389eb7a91aac22adbfa93002b489",
+        "passed": true,
+        "observed_sha256": "7712b484d824a4f83cf3fa043b8705b854c0389eb7a91aac22adbfa93002b489"
+      },
+      "external-evidence/external-evidence/ramp-values-old-native-provenance-assessment-20261209.json": {
+        "expected_sha256": "96010a7aa261d905c2be9a3fd7063026eec0a5ecf67aa071f2db0034860cda97",
+        "passed": true,
+        "observed_sha256": "96010a7aa261d905c2be9a3fd7063026eec0a5ecf67aa071f2db0034860cda97"
+      },
+      "houdini/annotations/hou.pyi": {
+        "expected_sha256": "6e9d04c55552892623e1a64e9e52e6f5419556651d68623a602b76022409cee1",
+        "passed": true,
+        "observed_sha256": "6e9d04c55552892623e1a64e9e52e6f5419556651d68623a602b76022409cee1"
+      },
+      "houdini/stubs/hou-stubs/__init__.pyi": {
+        "expected_sha256": "18fd29867795b60c74426a6c13eb8d33cdf1ab7583bddc90bac837f53cd69f3f",
+        "passed": true,
+        "observed_sha256": "18fd29867795b60c74426a6c13eb8d33cdf1ab7583bddc90bac837f53cd69f3f"
+      },
+      "houdini/annotate/public-integration-map.json": {
+        "expected_sha256": "70b0e63e4af5ef747789073fe58ac3b3c3216b6abae14f00ec395e76355c7419",
+        "passed": true,
+        "observed_sha256": "70b0e63e4af5ef747789073fe58ac3b3c3216b6abae14f00ec395e76355c7419"
+      },
+      "houdini/tests/integration/ramps-evidence.json": {
+        "expected_sha256": "6a736305b9535cfcc9c8df510db80cc4d5f1a75e34b4f8ba730fd0811f694659",
+        "passed": true,
+        "observed_sha256": "6a736305b9535cfcc9c8df510db80cc4d5f1a75e34b4f8ba730fd0811f694659"
+      },
+      "houdini/tests/integration/hou_retained_cleanup_native.py": {
+        "expected_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+        "passed": true,
+        "observed_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024"
+      },
+      "HFS/toolkit/include/HOM/HOM_Ramp.h": {
+        "expected_sha256": "1c3e1502a5537c215b37902ccb8d15037a7ae0bf57b6f145a2bce1a67376d2f9",
+        "passed": true,
+        "observed_sha256": "1c3e1502a5537c215b37902ccb8d15037a7ae0bf57b6f145a2bce1a67376d2f9"
+      },
+      "agent-tools/houdini-licensed-run.py": {
+        "expected_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c",
+        "passed": true,
+        "observed_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c"
+      },
+      "external-evidence/run_ui_prerequisite.py": {
+        "expected_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124",
+        "passed": true,
+        "observed_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124"
+      },
+      "HFS/houdini/python3.13libs/hou.py": {
+        "expected_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+        "passed": true,
+        "observed_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "HFS/houdini/python3.13libs/_hou.so": {
+        "expected_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+        "passed": true,
+        "observed_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "HFS/houdini/python3.13libs/_pdg.so": {
+        "expected_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+        "passed": true,
+        "observed_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      },
+      "external-evidence/ramp_values_homogeneity_native_r2.py": {
+        "expected_sha256": "42cc749fefba08b7628a86ee16458e5263082e8259df091a5ef7ddc0162a600e",
+        "passed": true,
+        "observed_sha256": "42cc749fefba08b7628a86ee16458e5263082e8259df091a5ef7ddc0162a600e"
+      },
+      "external-evidence/run_ramp_values_homogeneity_native_r2.py": {
+        "expected_sha256": "87a380db0c8a255a8c48b02b89925d5d4bbef56cc5f01810e6b01e3cc782dbf5",
+        "passed": true,
+        "observed_sha256": "87a380db0c8a255a8c48b02b89925d5d4bbef56cc5f01810e6b01e3cc782dbf5"
+      },
+      "external-evidence/ramp-values-homogeneity-inputs-20261209.json": {
+        "expected_sha256": "7106615f6b7bc19ace9c3935629007760c07dd439af1f339cce3e5dd8f1e67b0",
+        "passed": true,
+        "observed_sha256": "7106615f6b7bc19ace9c3935629007760c07dd439af1f339cce3e5dd8f1e67b0"
+      },
+      "external-evidence/ramp-values-homogeneity-native-execution-review-20261209.json": {
+        "expected_sha256": "2ab9c0ea1b3f8bc5c95a7560aedf50c32ce7b9a8eb49b3d6d8503a12c0a062a9",
+        "passed": true,
+        "observed_sha256": "2ab9c0ea1b3f8bc5c95a7560aedf50c32ce7b9a8eb49b3d6d8503a12c0a062a9"
+      },
+      "external-evidence/ramp-values-homogeneity-native-run-result-20261209.json": {
+        "expected_sha256": "b83735316d593e108a8c77432952c13e5a083a73ed95b4b444d1db1c7e83429e",
+        "passed": true,
+        "observed_sha256": "b83735316d593e108a8c77432952c13e5a083a73ed95b4b444d1db1c7e83429e"
+      },
+      "external-evidence/ramp-values-homogeneity-0371656efcbc4dae97b90679ac1c94a8/native.log": {
+        "expected_sha256": "24771b5c1985ea6631b6c3bf3b715621b1b3d6e66b7bcee7ddd4eaa7554d2e3e",
+        "passed": true,
+        "observed_sha256": "24771b5c1985ea6631b6c3bf3b715621b1b3d6e66b7bcee7ddd4eaa7554d2e3e"
+      },
+      "external-evidence/ramp-values-homogeneity-0371656efcbc4dae97b90679ac1c94a8/receipt.json": {
+        "expected_sha256": "19aa767492db871ff888f47683ae72d5e7c9c119c078c91fafe50d47d6067925",
+        "passed": true,
+        "observed_sha256": "19aa767492db871ff888f47683ae72d5e7c9c119c078c91fafe50d47d6067925"
+      }
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 14.337454461026937,
+    "plan_sha256": "eb5bd23f0036d515788eecde7a947c86f3a90968b64936f7206dbb9cf24127c7",
+    "source_revision": "09a3afcc18b22df9472cb0ec3d9ad021290ebcc7",
+    "root": "external-evidence/ramp-values-homogeneity-da90a1246a4b4da59fbb2236bb96ac4c",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "87a380db0c8a255a8c48b02b89925d5d4bbef56cc5f01810e6b01e3cc782dbf5",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "4682b0f95cbd50a6b2b8e7a996e39ab993e050447199e816e1bc2eb6b69ed969",
+    "source_input_custody_unchanged": true
+  },
+  "failed_initial_native_attempt": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 1,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 14.782687554019503,
+    "plan_sha256": "7106615f6b7bc19ace9c3935629007760c07dd439af1f339cce3e5dd8f1e67b0",
+    "source_revision": "09a3afcc18b22df9472cb0ec3d9ad021290ebcc7",
+    "root": "external-evidence/ramp-values-homogeneity-0371656efcbc4dae97b90679ac1c94a8",
+    "complete": false,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "25714e77da252422f8da073f1b1830e704dfc8b64c184aae9099dbf7f1df2e42",
+    "log_sha256": "24771b5c1985ea6631b6c3bf3b715621b1b3d6e66b7bcee7ddd4eaa7554d2e3e",
+    "receipt_sha256": "19aa767492db871ff888f47683ae72d5e7c9c119c078c91fafe50d47d6067925",
+    "source_input_custody_unchanged": true
+  },
+  "actual_installed_before_state": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/ramp-values-homogeneity-installed-baseline-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/ramp_values_homogeneity_positive.py",
+      "external-evidence/ramp_values_homogeneity_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "18fd29867795b60c74426a6c13eb8d33cdf1ab7583bddc90bac837f53cd69f3f",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "85df5e2bbc76bc933daff0463f236358a96940f945a25f817633d2f2701d3e36",
+    "diagnostics": [
+      [
+        "ramp_values_homogeneity_negative.py",
+        5,
+        33,
+        "assignment"
+      ],
+      [
+        "ramp_values_homogeneity_negative.py",
+        6,
+        53,
+        "assignment"
+      ],
+      [
+        "ramp_values_homogeneity_positive.py",
+        13,
+        5,
+        "assert-type"
+      ],
+      [
+        "ramp_values_homogeneity_positive.py",
+        14,
+        30,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "ramp_values_homogeneity_positive.py",
+        13,
+        5,
+        "assert-type"
+      ],
+      [
+        "ramp_values_homogeneity_positive.py",
+        14,
+        30,
+        "arg-type"
+      ],
+      [
+        "ramp_values_homogeneity_negative.py",
+        5,
+        33,
+        "assignment"
+      ],
+      [
+        "ramp_values_homogeneity_negative.py",
+        6,
+        53,
+        "assignment"
+      ]
+    ],
+    "positive_assertions_attempted": 1,
+    "expected_result_assertion_mismatches": 1,
+    "expected_practical_consumer_false_rejections": 1,
+    "retained_unsafe_single_kind_assignment_refusals": 2,
+    "broad_result_assignment_preserved": true,
+    "baseline_red_kind": "Old tuple-element union prevents a documented homogeneous-result consumer and fails the precise whole-result assertion; both unsafe scalar-only/color-only assumptions stay rejected.",
+    "notes": [],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "preserved_installed_regressions": {
+      "final": {
+        "report_file": "external-evidence/category-asset-noop-final-regression-installed-20261209/report.json",
+        "sha256": "88cfa67a3602de087393e04a93a8d26895775be051a8853642a398bee4a8c8d3",
+        "scope": "Unchanged85df166caller26provider2165byte installed profile retained; no before-state repeat."
+      },
+      "default": {
+        "report_file": "external-evidence/category-asset-noop-default-regression-installed-20261209/report.json",
+        "sha256": "ad156c916a99b434488920caa3d6dfbd7ce483bca4debfbac8e8fa08011068de",
+        "scope": "Unchanged85df166caller26provider2165byte installed profile retained; no before-state repeat."
+      }
+    },
+    "limits": "Actual installed before-state only, using unchanged85df package and prepared two caller files. Practical consumer has compatible str overload results; exact checker diagnostics pre-reviewed from current mypy source and caller AST. No native run, source edit, build, installation, native credit or annotation credit. Old native provider gap is separately recorded; a new capture needs exact execution review. Full public unique denominator unknown.",
+    "input_custody_unchanged": true
+  },
+  "actual_installed_focused_result": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/ramp-values-homogeneity-installed-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/ramp_values_homogeneity_positive.py",
+      "external-evidence/ramp_values_homogeneity_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "7223f56cf600fd513a4435ea1f4ce32b2165ea22d18c2256f6ec622d1b82f1d5",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "e2c619f1e9aeeaeed823e3932b63abce98095858570cbc9aea81d7bda42f6425",
+    "diagnostics": [
+      [
+        "ramp_values_homogeneity_negative.py",
+        5,
+        33,
+        "assignment"
+      ],
+      [
+        "ramp_values_homogeneity_negative.py",
+        6,
+        53,
+        "assignment"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "ramp_values_homogeneity_negative.py",
+        5,
+        33,
+        "assignment"
+      ],
+      [
+        "ramp_values_homogeneity_negative.py",
+        6,
+        53,
+        "assignment"
+      ]
+    ],
+    "positive_result_assertions": 1,
+    "practical_consumer_call_accepted": true,
+    "broad_result_assignment_preserved": true,
+    "retained_unsafe_single_kind_assignment_refusals": 2,
+    "candidate_existing_signature_improvements": 1,
+    "notes": [],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "preserved_installed_regressions": "Pending changed-wheel profiles; prior unchanged wheel proof remains history only.",
+    "limits": "Actual installed focused check only: one whole-result assertion, practical homogeneous consumer accepted, broader return assignment preserved, two unsafe single-kind assignments refused. Both owner links already exist, zero first-link/new-typing credit. Finite native two ramp results, not universal basis/inputs. Separate installation receipt records one own-wheel offline/no-deps install. Preserved profiles pending. Full public denominator unknown.",
+    "input_custody_unchanged": true
+  },
+  "installation": {
+    "actor": "root",
+    "role": "pilot",
+    "status": "installed",
+    "authority": "Standing human authorization for generated local Houdini stubs in existing managed uv test environments; no third-party dependency selection.",
+    "wheel_sha256": "e2c619f1e9aeeaeed823e3932b63abce98095858570cbc9aea81d7bda42f6425",
+    "managed_interpreter": "external-evidence/candidate/houdini/.venv/bin/python",
+    "environment_root": "external-evidence/candidate/houdini/.venv",
+    "include_system_site_packages": false,
+    "operator_text": "You should not ever have to ask me to install the packages that you produce a dynamic environment tool.",
+    "before": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "previous_wheel_sha256": "85df5e2bbc76bc933daff0463f236358a96940f945a25f817633d2f2701d3e36",
+    "previous_wheel_consumer_byte_matches": 2165,
+    "command": [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--offline",
+      "--no-deps",
+      "--no-python-downloads",
+      "--reinstall-package",
+      "types-houdini",
+      "external-evidence/ramp-values-homogeneity-wheel-20261209/types_houdini-22.0.508.2-py3-none-any.whl"
+    ],
+    "returncode": 0,
+    "after": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "destination_identity_and_other_packages_unchanged": true,
+    "wheel_hash_unchanged": true,
+    "validation_passed": true,
+    "focused_report_sha256": "305d463209c0cbed5b6a2267a328ceefbaeaa3ec6dafd0220b703266552e4712",
+    "current_next_action": "Run two reviewed preserved installed profiles plus current retained ramp callers on this changed wheel; no further native run."
+  },
+  "wheel_checks": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "wheel": "external-evidence/ramp-values-homogeneity-wheel-20261209/types_houdini-22.0.508.2-py3-none-any.whl",
+    "wheel_sha256": "e2c619f1e9aeeaeed823e3932b63abce98095858570cbc9aea81d7bda42f6425",
+    "source_revision": "09a3afcc18b22df9472cb0ec3d9ad021290ebcc7",
+    "source_branch": "houdini/ramp-values-homogeneity",
+    "outputs": {
+      "overlay": {
+        "relative": "annotations/hou.pyi",
+        "before": "external-evidence/ramp-values-homogeneity-wheel-20261209/overlay-before.pyi",
+        "before_sha256": "6e9d04c55552892623e1a64e9e52e6f5419556651d68623a602b76022409cee1",
+        "candidate": "external-evidence/ramp-values-homogeneity-wheel-20261209/overlay-candidate.pyi",
+        "candidate_sha256": "050ad40b3244916bc0c6d9977a2ceaa286aa77db1c60b1aa1061cf4c6db8562f",
+        "only_one_existing_owner_return_changed": true
+      },
+      "shipped": {
+        "relative": "stubs/hou-stubs/__init__.pyi",
+        "before": "external-evidence/ramp-values-homogeneity-wheel-20261209/shipped-before.pyi",
+        "before_sha256": "18fd29867795b60c74426a6c13eb8d33cdf1ab7583bddc90bac837f53cd69f3f",
+        "candidate": "external-evidence/ramp-values-homogeneity-wheel-20261209/shipped-candidate.pyi",
+        "candidate_sha256": "7223f56cf600fd513a4435ea1f4ce32b2165ea22d18c2256f6ec622d1b82f1d5",
+        "only_one_existing_owner_return_changed": true
+      }
+    },
+    "packaged_files": 2165,
+    "RECORD_entries_verified": 2168,
+    "changed_members": [
+      "hou-stubs/__init__.pyi",
+      "types_houdini-22.0.508.2.dist-info/RECORD"
+    ],
+    "all_package_bytes_match_source": true,
+    "selected_overlay_merge_report": "external-evidence/ramp-values-homogeneity-wheel-20261209/overlay-merge-report.json",
+    "selected_overlay_merge_sha256": "d93ede2de1f0382fbd42c9c5b6bdc14486f24a879bc803db97f1b1df3c32187e",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "conditional_existing_signature_improvements": 1,
+    "cumulative_newly_typed": 166,
+    "builds": 1,
+    "installations": 0,
+    "native_runs": 0,
+    "checker_runs": 0,
+    "build_identity": {
+      "executable": "managed-build-environment/bin/python",
+      "prefix": "managed-build-environment",
+      "base_prefix": "managed-cpython/cpython-3.14.8-linux-x86_64-gnu"
+    },
+    "plan_sha256": "ffbceb866834c85a2851be3967deb877bbb89e5202d30315355a2bbffd60c5d4",
+    "driver_sha256": "604c6f9130ab995c037fc8ecdf94b4f17981ce0ed0d063ddd0b9872136ae1df1",
+    "limits": "Only one existing Ramp.values return annotation gains whole scalar-tuple or whole RGB-tuple homogeneity. All inputs/constructors/other AST/docs preserved. Two finite native samples, no universal basis or malformed-input claim. Installed afterstate and preserved profiles pending. Zero first-link/new-typing credit."
+  },
+  "preserved_installed_profiles": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "profiles": {
+      "final": {
+        "passed": true,
+        "report_file": "external-evidence/ramp-values-homogeneity-final-regression-installed-20261209/report.json",
+        "report_sha256": "14c7a23fe9f8b39939552a78f17a34129df2ade1628da08358491dc389f438dd",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 170,
+        "checker_runs": 1,
+        "source_shadow": false
+      },
+      "default": {
+        "passed": true,
+        "report_file": "external-evidence/ramp-values-homogeneity-default-regression-installed-20261209/report.json",
+        "report_sha256": "d16775c7b4b314390ecd87a3ebe3ae70bbcf7c2b4a8bb9110575b52b975c5bb2",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 170,
+        "checker_runs": 1,
+        "source_shadow": false
+      }
+    },
+    "wheel_sha256": "e2c619f1e9aeeaeed823e3932b63abce98095858570cbc9aea81d7bda42f6425",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "property_precision_improvements": 0,
+    "native_runs": 0,
+    "installations": 0,
+    "limits": "Two unchanged caller cohorts rechecked because hou package bytes changed. Focused Ramp.values homogeneity proof remains separate; no new method usage or native run credited.",
+    "plan_sha256": "9e29ebaa8826fc5a32a041167bbfad32c18bab280a312c7d9c49eb8416e2bc17",
+    "driver_sha256": "f1afa8f3b4c34d820b435b5c6f6e3bee0438826d29975161d8e3424322acaddf"
+  },
+  "prior_owner_evidence_and_boundaries": {
+    "target_native_evidence_ref": {
+      "file": "tests/integration/ramps-evidence.json",
+      "sha256": "6a736305b9535cfcc9c8df510db80cc4d5f1a75e34b4f8ba730fd0811f694659",
+      "version": "22.0.508",
+      "section": "native"
+    },
+    "target_static_evidence_ref": {
+      "file": "tests/integration/ramps-installed-evidence.json",
+      "sha256": "264e0405cfd34264574f1c579fa0fae7fe41ef7e2bec0825747c23650f709a08",
+      "version": "22.0.508",
+      "section": "installed_static"
+    },
+    "remaining_boundary": {
+      "owner": "annotations/hou.pyi",
+      "needed": [
+        "Ten existing typed unique Ramp methods receive usage evidence. Zero new typing, existing-signature/property improvements, inherited or setup credit.",
+        "Only owned scalar/color ramps with two Linear keys. Default constructor has type acceptance only. Finite scalar/color endpoint and midpoint lookup samples use 1e-6 relative/absolute tolerance and exact built-in return/container/item types. No general basis, malformed input, out-of-domain or empty lookup guarantee.",
+        "Stored keys, values and basis are read independently; scalar/color flags and enum default RGB are checked. Color mode round-trips HSV then RGB without changing stored inputs or scalar controls. No HSV/LAB interpolation algorithm or external color configuration is established.",
+        "Four separately constructed equal/changed scalar/color pairs check direct equality/inequality and operators, exact boolean results, and independent stored-data expectations. No representation, hash consistency or mutable key safety claim.",
+        "Owned values, scene, graph contexts and protected source are preserved. No nodes, parameters, UI, network, files, jobs or scheduler work. The unchanged installed wheel needs no build, installation or added dependency; source shadows earn no installed credit.",
+        "Annotation inspection covered all 499 unresolved historical attributes and 571 representation candidates; four concrete export defects were repaired first. No demonstrated unblocked annotation defect remains in those inspected cohorts. Full public discovery and denominator remain unknown; UI, Tractor, usable iterator and shell callback prerequisites remain separate."
+      ],
+      "other_usage_branches": "unvalidated"
+    }
+  },
+  "counts": {
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 1,
+    "property_annotation_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "historical_native_links": 1251,
+    "historical_installed_links": 1305,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_native": 0,
+    "new_target_installed": 7,
+    "prior_public_cvar_lookup_domain_precision_projections": 1098,
+    "full_public_unique_owner_denominator": null,
+    "native_runs": 2,
+    "native_successful_children": 1,
+    "native_failed_parse_children": 1,
+    "native_target_calls": 2,
+    "builds": 1,
+    "installations": 1,
+    "checker_runs": 4
+  },
+  "completed_ratios": {
+    "corrected_existing_public_owners": "1/1",
+    "native_homogeneous_results": "2/2",
+    "successful_native_children": "1/2",
+    "installed_before_state_reproductions": "1/1",
+    "actual_installed_after_state_checks": "1/1",
+    "installed_whole_result_assertions": "1/1",
+    "practical_homogeneous_consumers": "1/1",
+    "broad_result_assignment_preserved": "1/1",
+    "unsafe_single_kind_assignments_refused": "2/2",
+    "actual_focused_provider_paths": "2/2",
+    "source_wheel_installed_files": "2165/2165",
+    "preserved_installed_profiles": "2/2",
+    "caller_keys_per_profile": "170/170",
+    "providers_per_profile": "26/26",
+    "retained_ramp_positive_assertions": "14/14",
+    "retained_ramp_negative_exclusions": "10/10"
+  },
+  "limits": [
+    "One existing public method, hou.Ramp.values, now returns either a whole tuple of floats or a whole tuple of RGB float triples. The previous element union admitted mixed result kinds. No generic Ramp, constructor/input narrowing, other method, documentation or body changes.",
+    "One successful licensed child read values once from each of two owned two-key Linear ramps. It captured exact tuple/item types, independent input values within 1e-6 tolerance, actual hou/_hou/_pdg providers and exact wrapper/builtin bindings. Scene, graph contexts, dirty state, environment, source, process and license restoration passed. Owned input tuple preservation is not full Ramp identity or a universal basis/malformed-input claim.",
+    "There were two native child attempts: the first failed script parsing before SDK imports or target calls because two spaces were missing. Its original child, plan, Go review, raw log and receipt remain preserved. The changed r2 scripts passed SDK-free parse/compile and a fresh exact review before the successful child. No unchanged native retry or receipt-repair runtime run occurred.",
+    "The old actual installed wheel failed the whole-result assertion and wrongly rejected a homogeneous consumer; it already rejected both unsafe single-kind assumptions. The changed actual installed wheel passes the precise assertion, accepts the consumer and broader result assignment, and preserves both refusals. This is actual installed proof, with both hou and hrecipes.rtypes parser providers verified.",
+    "One generated own wheel was built and installed offline/no-deps in the prepared uv consumer, system packages disabled and unrelated distributions unchanged. All 2,165 package files agree across source/wheel/consumer and all 2,168 RECORD entries verify. Both preserved profiles pass 170 caller keys and 26 providers each: all 166 prior callers plus two focused and two retained ramp callers. The retained 14-assertion positive changes only the selected expectation; historical original callers remain immutable. Ten original negative exclusions remain. Selected existing-merger full-AST proof passed; no new whole-frontend claim.",
+    "One existing signature improves, zero first-time typed owners and 166 cumulative. Both Ramp.values owner links already existed, so zero first native/installed links: totals remain 1,251 native / 1,305 installed. The 1,098 prior cvar lookup projections stay separate. Full public unique-owner denominator is unknown and all four completion milestones remain open.",
+    "On resume, derive current facts and compatibility aliases from this task and actual reports; classify unknown current fields before writing and preserve authority/history/preimages. Reuse only named environment constants in future execution packets, not entire previous task dictionaries. This bounded finite writer repair is UNPROVEN as general prevention."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/ramp-values-homogeneity-priority-inputs-20261209.json": "1f5249f4089a931e6253e00c26bc38143014c59a35ad5c0914079a44b1d907a5",
+    "external-evidence/ramp-values-homogeneity-priority-review-20261209.json": "34327c6c27df1b83de1b14c6184172e20b54cefa4e43694d36cad81ca8a51b8f",
+    "external-evidence/ramp-values-homogeneity-publication-inputs-20261209.json": "83c6d30cd788788a9f3147c48bf9c5713e81799ec6b9b4eb570cd79a93993ad2",
+    "external-evidence/ramp-values-homogeneity-publication-review-20261209.json": "e8d49c295a5ba24bb5ba211a2bf3247387f8a81658b9a112e5007f9e5c9a2b4d",
+    "external-evidence/ramp-values-homogeneity-issue-readback-20261209.json": "168b395513cc510f6da85062a7236e6480e5dd279a91e3d015831075813a30cf",
+    "external-evidence/ramp-values-homogeneity-inputs-20261209.json": "7106615f6b7bc19ace9c3935629007760c07dd439af1f339cce3e5dd8f1e67b0",
+    "external-evidence/ramp-values-homogeneity-native-execution-review-20261209.json": "2ab9c0ea1b3f8bc5c95a7560aedf50c32ce7b9a8eb49b3d6d8503a12c0a062a9",
+    "external-evidence/ramp-values-homogeneity-native-run-result-20261209.json": "b83735316d593e108a8c77432952c13e5a083a73ed95b4b444d1db1c7e83429e",
+    "external-evidence/ramp-values-homogeneity-inputs-r2-20261209.json": "eb5bd23f0036d515788eecde7a947c86f3a90968b64936f7206dbb9cf24127c7",
+    "external-evidence/ramp-values-homogeneity-native-execution-review-r2-20261209.json": "9441564f817fc031a23c6c5cad92ca6b5806f62d0efe9eef7eb09c591620fc6c",
+    "external-evidence/ramp-values-homogeneity-native-run-result-r2-20261209.json": "38bf269e351d4e210bdd851ea3916271284ec1191527715ec68f245e5968a7c7",
+    "external-evidence/ramp-values-homogeneity-installed-baseline-inputs-20261209.json": "5b42019b7c9c4b804d750e45632ea1539599a4ba96e44293491f9d3bb9932d94",
+    "external-evidence/ramp-values-homogeneity-installed-baseline-review-20261209.json": "ca12fb2e5ce406736a01a742a2038eb688522da215c3179a7127fb85b836e294",
+    "external-evidence/ramp-values-homogeneity-implementation-inputs-20261209.json": "ffbceb866834c85a2851be3967deb877bbb89e5202d30315355a2bbffd60c5d4",
+    "external-evidence/ramp-values-homogeneity-implementation-review-20261209.json": "d86d906bdafe36e7515d3698a722f81bd1e62fa46464e5fcaeafa478cd5c775a",
+    "external-evidence/ramp-values-homogeneity-wheel-checks-20261209.json": "bdcfd387ab251a55bad7fbf564fce214692e77bb6934f5cd1f7d1fc14e8bf833",
+    "external-evidence/ramp-values-homogeneity-installed-inputs-20261209.json": "5aeac73e85c0d32475d1855699fe2de578247b262a97a2fc2d4299783fb2172b",
+    "external-evidence/ramp-values-homogeneity-installed-execution-review-20261209.json": "6f394c156ae7b749a4cedbe96a5f133d8ad5b5bdb3f06a7785fb4e83055c0b5b",
+    "external-evidence/ramp-values-homogeneity-install-20261209.json": "443bf09142c92f8cce949ff5285ae0ba7ecb0e1fb584bd775f08cee4e7a62c6b",
+    "external-evidence/ramp-values-homogeneity-regressions-inputs-20261209.json": "9e29ebaa8826fc5a32a041167bbfad32c18bab280a312c7d9c49eb8416e2bc17",
+    "external-evidence/ramp-values-homogeneity-regressions-execution-review-20261209.json": "6e94dbb3b451423efb37159cb3f09d47788c768509b177c9e7c3d9c1faf0c10f",
+    "external-evidence/ramp-values-homogeneity-regressions-outcomes-20261209.json": "48bc24b0c81cedec84697affd02ac5694c7ea3e04e4b62d21d0f2fe667be07b9",
+    "external-evidence/ramp-values-homogeneity-outcome-review-20261209.json": "fb2d5accfb485ecf446cd43a12748c4c60f07b63eb8fd17cf8b52b5777ffa072",
+    "external-evidence/ramp-values-homogeneity-da90a1246a4b4da59fbb2236bb96ac4c/native.json": "1e2d38cad24116de674b9fa63734faacbd69eeaf8b6768a77b419d99fd641978",
+    "external-evidence/ramp-values-homogeneity-da90a1246a4b4da59fbb2236bb96ac4c/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/ramp-values-homogeneity-da90a1246a4b4da59fbb2236bb96ac4c/receipt.json": "4682b0f95cbd50a6b2b8e7a996e39ab993e050447199e816e1bc2eb6b69ed969",
+    "external-evidence/ramp-values-homogeneity-0371656efcbc4dae97b90679ac1c94a8/native.log": "24771b5c1985ea6631b6c3bf3b715621b1b3d6e66b7bcee7ddd4eaa7554d2e3e",
+    "external-evidence/ramp-values-homogeneity-0371656efcbc4dae97b90679ac1c94a8/receipt.json": "19aa767492db871ff888f47683ae72d5e7c9c119c078c91fafe50d47d6067925",
+    "external-evidence/ramp-values-homogeneity-installed-baseline-20261209/report.json": "7712b484d824a4f83cf3fa043b8705b854c0389eb7a91aac22adbfa93002b489",
+    "external-evidence/ramp-values-homogeneity-installed-baseline-20261209/stdout": "73e194235779139b82c903dce62c2adc2aaa5dac9260fc07b88dc140603af6d9",
+    "external-evidence/ramp-values-homogeneity-installed-baseline-20261209/stderr": "c45ec213090b187eb8ea153f6f4217a08fb1641939b43a8a18f9f774c85ca43a",
+    "external-evidence/ramp-values-homogeneity-installed-baseline-20261209/process.json": "5b0d7f0d19a4aaa3b43c199720a75455c687088a497164fc5d7b396974516a6c",
+    "external-evidence/ramp-values-homogeneity-installed-20261209/report.json": "305d463209c0cbed5b6a2267a328ceefbaeaa3ec6dafd0220b703266552e4712",
+    "external-evidence/ramp-values-homogeneity-installed-20261209/stdout": "cdd9dcee8e8ed81b38b4c29a8eb0cd30b39f07a99f507b665ff64dbc369ca101",
+    "external-evidence/ramp-values-homogeneity-installed-20261209/stderr": "6c86978711bab0aee089731217a14c993b6eef8b8aa83871f6505887502e692d",
+    "external-evidence/ramp-values-homogeneity-installed-20261209/process.json": "13190c24bfa8ae52e3e30fe1c2ec2f4e830219c2aba01299219575e571c8244f",
+    "external-evidence/ramp-values-homogeneity-final-regression-installed-20261209/report.json": "14c7a23fe9f8b39939552a78f17a34129df2ade1628da08358491dc389f438dd",
+    "external-evidence/ramp-values-homogeneity-final-regression-installed-20261209/installed-callers.stdout": "c6652a3f6b7d610e8f274016d694e6bf0daaf5d642c94dc9210f912ab7789b9b",
+    "external-evidence/ramp-values-homogeneity-final-regression-installed-20261209/installed-callers.stderr": "d0295292e5361e84443f69cc57b021557fbbfd786af4da26b213a3c29654b37a",
+    "external-evidence/ramp-values-homogeneity-default-regression-installed-20261209/report.json": "d16775c7b4b314390ecd87a3ebe3ae70bbcf7c2b4a8bb9110575b52b975c5bb2",
+    "external-evidence/ramp-values-homogeneity-default-regression-installed-20261209/installed-callers.stdout": "5dc92e50d3878a77510448bded6ffa406c898302581a3665bc43334808fbb732",
+    "external-evidence/ramp-values-homogeneity-default-regression-installed-20261209/installed-callers.stderr": "17b5c9476d5815bf02ab10641144d7d01da289f101caa3ede224cc78c0ce3475",
+    "external-evidence/ramp-values-homogeneity-wheel-20261209/overlay-merge-report.json": "d93ede2de1f0382fbd42c9c5b6bdc14486f24a879bc803db97f1b1df3c32187e",
+    "external-evidence/implement_ramp_values_homogeneity.py": "604c6f9130ab995c037fc8ecdf94b4f17981ce0ed0d063ddd0b9872136ae1df1",
+    "external-evidence/project_ramp_values_homogeneity.py": "8b1a98994f625568b74a812b95ce80566378df016efe1164b00af66116e13ef8",
+    "external-evidence/check_ramp_values_homogeneity_overlays.py": "7476bc749b8fe82f0e58116f22b65f658b825d7752ed7c8d469799d679551f7c",
+    "external-evidence/install_and_check_ramp_values_homogeneity.py": "c62d1463ddb92de68466055a727101ae1001900466a728b150f1242e40939dbe",
+    "external-evidence/run_ramp_values_homogeneity_regressions.py": "f1afa8f3b4c34d820b435b5c6f6e3bee0438826d29975161d8e3424322acaddf",
+    "external-evidence/record_ramp_values_homogeneity.py": "26b61ba3f1921e68ee2ea3d53636eeecd9df75a5f330aa097115b4cd2beafbc6",
+    "external-evidence/ramp_values_homogeneity_native.py": "ee52cab057fdf908a60c060b188ff5231fff0ca4be0dd60c2a87953dc1de0bd8",
+    "external-evidence/ramp_values_homogeneity_native_r2.py": "42cc749fefba08b7628a86ee16458e5263082e8259df091a5ef7ddc0162a600e",
+    "external-evidence/ramp_values_homogeneity_positive.py": "cbef1bb18c1073284c9b249e15af399f8713aeb98aa2d2366957f62478836c54",
+    "external-evidence/ramp_values_homogeneity_negative.py": "2e67c3264371d417dccaf27d535cdc0a4a2901abe940bb83dda9dcdbdc03d5ef",
+    "external-evidence/ramp_values_homogeneity_retained_positive.py": "4203abc3c635ee2b3e4c42c5d5a24c2f10d72f38cf5fc03452cb8888530b4885",
+    "external-evidence/external-evidence/ramp-values-old-native-provenance-assessment-20261209.json": "96010a7aa261d905c2be9a3fd7063026eec0a5ecf67aa071f2db0034860cda97"
+  },
+  "next_action": "Continue bounded primary-supported public annotation precision and discovery before another usage-only family. Reuse completed loader/export/native proof and inspect only a concrete supported gap. Retain normal-UI options prerequisite, Tractor runtime and compiled/lazy/dynamic registration limits. Saved 9,847 callable groups are not a full public unique-owner denominator; all four completion milestones stay open. No generic census, metric-only edits or dependency expansion."
+}
