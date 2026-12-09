@@ -1,0 +1,4129 @@
+{
+  "schema": 1,
+  "actor": "root",
+  "role": "pilot",
+  "version": "22.0.508",
+  "task": "Check dictionary arguments for locked geometry registration",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/715",
+  "passed": true,
+  "source_revision": "5fcf4dd67da0b32392e57fc1c26906acb27c2b65",
+  "selected_public_owners": [
+    "hou.lop.addLockedGeometry",
+    "hou.LopNode.addLockedGeometry"
+  ],
+  "native_composite": {
+    "actor": "root",
+    "role": "pilot",
+    "selected_observations_complete": true,
+    "target_calls": 12,
+    "successful_returns": 6,
+    "TypeError_refusals": 6,
+    "fully_postchecked_cases": 12,
+    "newly_typed_delta": 0,
+    "existing_precision_candidates": 2,
+    "cumulative_newly_typed": 166,
+    "full_public_unique_denominator": null,
+    "input_sha256": {
+      "external-evidence/locked-geometry-map-global-native-run-result-20261210.json": "d40aedc09f3c92cc3e8479fef5fdbff3a3f46a63dfae9f593d919b7f6afab502",
+      "external-evidence/locked-geometry-map-global-native-inputs-20261210.json": "5591ece665e6dadf55fa859219ef5d0c6d432b05f7a10d21c08cbce9e9aa04e8",
+      "external-evidence/locked-geometry-map-global-a3d7c764f0394cff82e8dc45b73b9020/native.json": "b67c1e1b6c95eaa97a3b6176a86ece1f9ef3f77e50f84b5b666e2a1f9b19fbb8",
+      "external-evidence/locked-geometry-map-global-a3d7c764f0394cff82e8dc45b73b9020/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "external-evidence/locked-geometry-map-global-a3d7c764f0394cff82e8dc45b73b9020/receipt.json": "07400645ec94fbb7e64adcec07e274a42e7d845a4f7a7d87e37f9f13fea0843b",
+      "external-evidence/locked-geometry-map-publication-body-20261210.md": "b427274a7631e87f72d61598843a59d40047f212b9a5a219ed382dc6b5dfdf11",
+      "external-evidence/locked-geometry-map-issue-readback-20261210.json": "d2ebf5073f3f8be4218d91ac486e3225c046d9c07bf8f01690ef90cf43d067a7",
+      "external-evidence/external-evidence/locked-geometry-map-selection-20261210.json": "16d31944c53d28307e0bcb9bfba2840c6f4a51f5639d1b87c7cc3691aadad28d",
+      "external-evidence/external-evidence/locked-geometry-map-cleanup-boundary-assessment-20261210.json": "ef683b82e6543689262f191e2d4358a226d1b22136d9e24c5b85ddbf366b4fe9",
+      "external-evidence/external-evidence/locked-geometry-map-next-selection-review-20261210.json": "dd136d08832918bb17c0a60efb587ee8679c3dfaa8fe6badf74bf06a30f16ce1",
+      "houdini/annotations/hou.pyi": "8f57fe11eb43aa941b29b9991649ba160e3159f73211eee97d9aa9241ee77b9b",
+      "houdini/stubs/hou-stubs/__init__.pyi": "e0c66fba1a9fc2182030fe6d79a7fc4f0bd493e8ee00b2b3fd527430bcd0efef",
+      "houdini/annotate/public-integration-map.json": "d020425181d96d88a620fd4ec6f7145aeaed9921cb25e915ac5e3480debb5efd",
+      "HFS/toolkit/include/HOM/HOM_LopNode.h": "4a39dc3613f6472910a4dbc929039fba1da782d0af8645a0ef322fe3436c9b59",
+      "HFS/toolkit/include/HOM/HOM_lop.h": "a973edf3d3649cf1d54df80110ac25ac46aadeaeb51977a0aa6542d748d7b92a",
+      "houdini/tests/integration/hou_retained_cleanup_native.py": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+      "HFS/houdini/python3.13libs/hou.py": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+      "HFS/houdini/python3.13libs/_hou.so": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+      "HFS/houdini/python3.13libs/_pdg.so": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+      "external-evidence/locked_geometry_map_native.py": "cda239a7a4524884247b80316c242cc42c2139ae7c662212a1117ada80f43c83",
+      "external-evidence/run_locked_geometry_map_native.py": "24302a02d0ac28fe9e29e2a402792906777e60a653942882108ad768ebfec0e2",
+      "external-evidence/locked-geometry-map-native-inputs-20261210.json": "95cecc1dcf92cbfd73d1dd5562193b3cc533c3ad1c890ccb1b5e0fec1a36e9c3",
+      "external-evidence/locked-geometry-map-native-execution-review-20261210.json": "1d2130acd8a7f07d9babfa3aa3e5941f2989a3f2bda766fb50d3ee1225ee189d",
+      "external-evidence/locked-geometry-map-native-run-result-20261210.json": "d4311fee044d6e5d303b085134ccdfdd47a95f70de8ee7aab7ce81321bce1ca6",
+      "external-evidence/locked-geometry-map-36b1456b1d434fe0be521072007d3c20/native.json": "a252e40439be23a64d8900cb1ad9fedd11725873a5cf6376ba86fb0ad77a4ecb",
+      "external-evidence/locked-geometry-map-36b1456b1d434fe0be521072007d3c20/native.log": "19abdaa716954afc7dff85b8544da7b1212730f39d86eebc1f32a7ca680aa8a0",
+      "external-evidence/locked-geometry-map-36b1456b1d434fe0be521072007d3c20/receipt.json": "6b954b30ff64216cd1d69b77e63bfeca91a8d3e9d9c76524c1bddb3cd2574eab",
+      "external-evidence/locked-geometry-map-global-native-execution-review-20261210.json": "14fcd20675252665ce7fa9fd11dd2c6b46ed2424350ec1d554e0e1ec2a51d01c",
+      "external-evidence/locked-geometry-map-node-cook-native-run-result-20261210.json": "d635a24d120f4131e543257ced50d4ffbcb54d871b3cc3c5b8ae82e6a86fe0d6",
+      "external-evidence/locked-geometry-map-node-cook-inputs-20261210.json": "b192d2f542e07fd3ce9fa791b6811b8eac8b25d6265675cd716132f65ae8d5eb",
+      "external-evidence/locked-geometry-map-node-cook-e586283e0bc5480e95ef656349484373/native.json": "ce27a32478a90a14e6a49da6d4a61f0ac527dd0b88ab05162199f4ed7d184dd5",
+      "external-evidence/locked-geometry-map-node-cook-e586283e0bc5480e95ef656349484373/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "external-evidence/locked-geometry-map-node-cook-e586283e0bc5480e95ef656349484373/receipt.json": "ad3268320e2d1a71e75312436d6665c55710d5f43b856f04713a677c4ff38c8f",
+      "HFS/houdini/python3.13libs/houpythonportion/Parm.py": "6a21dd970e03c6447d7d835888889820a23acfee2b8c50a81b0f1617ead1caf8",
+      "HFS/houdini/python3.13libs/houpythonportion/__utils__.py": "bcf45c642563f767698552e69e9c7ff09bf8445abd77f7f2076f8a787510b5be",
+      "HFS/houdini/PythonScripts.txt": "10204ee5cd9a22ff9e9e8b3db5771a7b07ac84339eaac72c94614542d9194293",
+      "external-evidence/external-evidence/locked-geometry-map-python-code-parameter-primary-20261210.json": "5ba9fc9975cdd1ff6b998ba8088b026ae8bac83c0aca36457800252bec6bf9c8",
+      "external-evidence/external-evidence/locked-geometry-map-python-lop-metadata-path-decision-20261210.json": "bafe56fc7437c09eea065dbb961a1f5e918616ae59164e9efde708b1c8c3a32b",
+      "external-evidence/locked_geometry_map_global_native.py": "6ae171e0364f66c87ec08c32b39e69fa9289931268695fd534a340e0dd1ad891",
+      "external-evidence/run_locked_geometry_map_global_native.py": "fd83cb2fb3ad4a6c9ff1dfe8cf5da3396d4d2dcb6b0e49f40387b62000fe2aee",
+      "external-evidence/locked-geometry-map-baseline-outcomes-20261210.json": "eba4369c7a97f87aa9a9d076f8ca698230346d043309eb5c17deefa26ccc758e",
+      "external-evidence/locked-geometry-map-baseline-installed-20261210/report.json": "b55f002fa373584ab542fe9048500ab0391c24310e402137c079a14bf7e6d532",
+      "external-evidence/locked-geometry-map-python-lop-primary-20261210/manifest.json": "6581a07ad0ca81286908eaff8a8820792009366c221bab72be354e8fc5e4a6ce",
+      "external-evidence/locked-geometry-map-python-lop-primary-20261210/pythonscript.txt": "e22e0cac2a698fe71688dcadc1cbe2d83092963aa78e79effa17c1477f7a1ac9",
+      "external-evidence/locked-geometry-map-node-cook-native-execution-review-20261210.json": "a6f685832192011a086dfb5f74151712f7084dabac6830809da4f45433dbee2f"
+    },
+    "native_results": [
+      {
+        "result_file": "external-evidence/locked-geometry-map-global-native-run-result-20261210.json",
+        "timed_out": false,
+        "parent_interrupted": false,
+        "returncode": 0,
+        "owned_group_remaining": [],
+        "endpoint_restoration": {
+          "lock_acquired": true,
+          "restore_command_ok": true,
+          "cloud_endpoint_selected": true,
+          "verified_restoration": true
+        },
+        "cleanup_errors": [],
+        "seconds": 14.218332419986837,
+        "plan_sha256": "5591ece665e6dadf55fa859219ef5d0c6d432b05f7a10d21c08cbce9e9aa04e8",
+        "source_revision": "5fcf4dd67da0b32392e57fc1c26906acb27c2b65",
+        "root": "external-evidence/locked-geometry-map-global-a3d7c764f0394cff82e8dc45b73b9020",
+        "complete": true,
+        "native_children_after": [],
+        "source_unchanged": true,
+        "launcher_sha256": "fd83cb2fb3ad4a6c9ff1dfe8cf5da3396d4d2dcb6b0e49f40387b62000fe2aee",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_sha256": "07400645ec94fbb7e64adcec07e274a42e7d845a4f7a7d87e37f9f13fea0843b",
+        "source_input_custody_unchanged": true
+      },
+      {
+        "result_file": "external-evidence/locked-geometry-map-node-cook-native-run-result-20261210.json",
+        "timed_out": false,
+        "parent_interrupted": false,
+        "returncode": 0,
+        "owned_group_remaining": [],
+        "endpoint_restoration": {
+          "lock_acquired": true,
+          "restore_command_ok": true,
+          "cloud_endpoint_selected": true,
+          "verified_restoration": true
+        },
+        "cleanup_errors": [],
+        "seconds": 15.759914013906382,
+        "plan_sha256": "b192d2f542e07fd3ce9fa791b6811b8eac8b25d6265675cd716132f65ae8d5eb",
+        "source_revision": "5fcf4dd67da0b32392e57fc1c26906acb27c2b65",
+        "root": "external-evidence/locked-geometry-map-node-cook-e586283e0bc5480e95ef656349484373",
+        "complete": true,
+        "native_children_after": [],
+        "source_unchanged": true,
+        "launcher_sha256": "3793108d8644c9351cd119956f1e8c1384487f5d31a7f8e5b9cb4c8e2c493685",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "receipt_sha256": "ad3268320e2d1a71e75312436d6665c55710d5f43b856f04713a677c4ff38c8f",
+        "source_input_custody_unchanged": true
+      }
+    ],
+    "observations": [
+      {
+        "owner": "hou.lop.addLockedGeometry",
+        "label": "dictionary",
+        "identifier": "typing_locked_d59b10093c434a8b91f8e61a68d3421c",
+        "input_before_raw": {
+          "type": "builtins.dict",
+          "length": 1,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "t"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "1.0"
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "observed_kind": "return",
+        "return_kind": "builtins.str",
+        "raw_return_capture": {
+          "type": "builtins.str",
+          "payload": {
+            "type": "str",
+            "value": "op:typing_locked_d59b10093c434a8b91f8e61a68d3421c.sop:SDF_FORMAT_ARGS:t=1.0"
+          },
+          "complete": true
+        },
+        "input_after_raw": {
+          "type": "builtins.dict",
+          "length": 1,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "t"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "1.0"
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "input_preserved": true,
+        "geometry_after": {
+          "point_count": 1,
+          "primitive_count": 0,
+          "point_types": [
+            "hou.Point"
+          ],
+          "positions_raw": {
+            "type": "builtins.tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            ],
+            "complete": true,
+            "capture_limit": "First64entries/depth8; exact built-in containers only."
+          },
+          "capture_complete": true,
+          "capture_limit": "At most64points; exact Point only, source-bound Vector3 fixed components0/1/2, no vector iterator."
+        },
+        "source_geometry_preserved": true,
+        "owned_node_errors_raw": {
+          "type": "builtins.tuple",
+          "length": 0,
+          "items": [],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        }
+      },
+      {
+        "owner": "hou.lop.addLockedGeometry",
+        "label": "dictionary_subclass",
+        "identifier": "typing_locked_e238216b8b7a4713b9dff3894488942d",
+        "input_before_raw": {
+          "type": "builtins.dict",
+          "length": 1,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "t"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "1.0"
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "observed_kind": "return",
+        "return_kind": "builtins.str",
+        "raw_return_capture": {
+          "type": "builtins.str",
+          "payload": {
+            "type": "str",
+            "value": "op:typing_locked_e238216b8b7a4713b9dff3894488942d.sop:SDF_FORMAT_ARGS:t=1.0"
+          },
+          "complete": true
+        },
+        "input_after_raw": {
+          "type": "builtins.dict",
+          "length": 1,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "t"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "1.0"
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "input_preserved": true,
+        "geometry_after": {
+          "point_count": 1,
+          "primitive_count": 0,
+          "point_types": [
+            "hou.Point"
+          ],
+          "positions_raw": {
+            "type": "builtins.tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            ],
+            "complete": true,
+            "capture_limit": "First64entries/depth8; exact built-in containers only."
+          },
+          "capture_complete": true,
+          "capture_limit": "At most64points; exact Point only, source-bound Vector3 fixed components0/1/2, no vector iterator."
+        },
+        "source_geometry_preserved": true,
+        "owned_node_errors_raw": {
+          "type": "builtins.tuple",
+          "length": 0,
+          "items": [],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        }
+      },
+      {
+        "owner": "hou.lop.addLockedGeometry",
+        "label": "read_only_proxy",
+        "identifier": "typing_locked_5804689b69b94286abc191d64c29ada8",
+        "input_before_raw": {
+          "type": "builtins.dict",
+          "length": 1,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "t"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "1.0"
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exception_module": "builtins",
+        "exception_message": "in method 'lop_addLockedGeometry', argument 4 of type 'std::map< std::string,std::string,std::less< std::string >,std::allocator< std::pair< std::string const,std::string > > > const &'\nAdditional information:\nWrong number or type of arguments for overloaded function 'lop_addLockedGeometry'.\n  Possible C/C++ prototypes are:\n    HOM_lop::addLockedGeometry(char const *,HOM_Geometry &,std::map< std::string,std::string,std::less< std::string >,std::allocator< std::pair< std::string const,std::string > > > const &)\n    HOM_lop::addLockedGeometry(char const *,HOM_Geometry &)\n",
+        "input_after_raw": {
+          "type": "builtins.dict",
+          "length": 1,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "t"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "1.0"
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "input_preserved": true,
+        "geometry_after": {
+          "point_count": 1,
+          "primitive_count": 0,
+          "point_types": [
+            "hou.Point"
+          ],
+          "positions_raw": {
+            "type": "builtins.tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            ],
+            "complete": true,
+            "capture_limit": "First64entries/depth8; exact built-in containers only."
+          },
+          "capture_complete": true,
+          "capture_limit": "At most64points; exact Point only, source-bound Vector3 fixed components0/1/2, no vector iterator."
+        },
+        "source_geometry_preserved": true,
+        "owned_node_errors_raw": {
+          "type": "builtins.tuple",
+          "length": 0,
+          "items": [],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        }
+      },
+      {
+        "owner": "hou.lop.addLockedGeometry",
+        "label": "user_dictionary",
+        "identifier": "typing_locked_635c7ee9191642528b81fe4ffbf40353",
+        "input_before_raw": {
+          "type": "builtins.dict",
+          "length": 1,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "t"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "1.0"
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exception_module": "builtins",
+        "exception_message": "in method 'lop_addLockedGeometry', argument 4 of type 'std::map< std::string,std::string,std::less< std::string >,std::allocator< std::pair< std::string const,std::string > > > const &'\nAdditional information:\nWrong number or type of arguments for overloaded function 'lop_addLockedGeometry'.\n  Possible C/C++ prototypes are:\n    HOM_lop::addLockedGeometry(char const *,HOM_Geometry &,std::map< std::string,std::string,std::less< std::string >,std::allocator< std::pair< std::string const,std::string > > > const &)\n    HOM_lop::addLockedGeometry(char const *,HOM_Geometry &)\n",
+        "input_after_raw": {
+          "type": "builtins.dict",
+          "length": 1,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "t"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "1.0"
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "input_preserved": true,
+        "geometry_after": {
+          "point_count": 1,
+          "primitive_count": 0,
+          "point_types": [
+            "hou.Point"
+          ],
+          "positions_raw": {
+            "type": "builtins.tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            ],
+            "complete": true,
+            "capture_limit": "First64entries/depth8; exact built-in containers only."
+          },
+          "capture_complete": true,
+          "capture_limit": "At most64points; exact Point only, source-bound Vector3 fixed components0/1/2, no vector iterator."
+        },
+        "source_geometry_preserved": true,
+        "owned_node_errors_raw": {
+          "type": "builtins.tuple",
+          "length": 0,
+          "items": [],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        }
+      },
+      {
+        "owner": "hou.lop.addLockedGeometry",
+        "label": "omitted",
+        "identifier": "typing_locked_6a3a409e27f54b23b5142c4e3f2664b8",
+        "input_before_raw": {
+          "type": "builtins.NoneType",
+          "payload": {
+            "type": "NoneType",
+            "value": null
+          },
+          "complete": true
+        },
+        "observed_kind": "return",
+        "return_kind": "builtins.str",
+        "raw_return_capture": {
+          "type": "builtins.str",
+          "payload": {
+            "type": "str",
+            "value": "op:typing_locked_6a3a409e27f54b23b5142c4e3f2664b8.sop"
+          },
+          "complete": true
+        },
+        "input_after_raw": {
+          "type": "builtins.NoneType",
+          "payload": {
+            "type": "NoneType",
+            "value": null
+          },
+          "complete": true
+        },
+        "input_preserved": true,
+        "geometry_after": {
+          "point_count": 1,
+          "primitive_count": 0,
+          "point_types": [
+            "hou.Point"
+          ],
+          "positions_raw": {
+            "type": "builtins.tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            ],
+            "complete": true,
+            "capture_limit": "First64entries/depth8; exact built-in containers only."
+          },
+          "capture_complete": true,
+          "capture_limit": "At most64points; exact Point only, source-bound Vector3 fixed components0/1/2, no vector iterator."
+        },
+        "source_geometry_preserved": true,
+        "owned_node_errors_raw": {
+          "type": "builtins.tuple",
+          "length": 0,
+          "items": [],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        }
+      },
+      {
+        "owner": "hou.lop.addLockedGeometry",
+        "label": "explicit_none",
+        "identifier": "typing_locked_78cc8346b3d049798695a8bfd2a32d0e",
+        "input_before_raw": {
+          "type": "builtins.NoneType",
+          "payload": {
+            "type": "NoneType",
+            "value": null
+          },
+          "complete": true
+        },
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exception_module": "builtins",
+        "exception_message": "in method 'lop_addLockedGeometry', argument 4 of type 'std::map< std::string,std::string,std::less< std::string >,std::allocator< std::pair< std::string const,std::string > > > const &'\nAdditional information:\nWrong number or type of arguments for overloaded function 'lop_addLockedGeometry'.\n  Possible C/C++ prototypes are:\n    HOM_lop::addLockedGeometry(char const *,HOM_Geometry &,std::map< std::string,std::string,std::less< std::string >,std::allocator< std::pair< std::string const,std::string > > > const &)\n    HOM_lop::addLockedGeometry(char const *,HOM_Geometry &)\n",
+        "input_after_raw": {
+          "type": "builtins.NoneType",
+          "payload": {
+            "type": "NoneType",
+            "value": null
+          },
+          "complete": true
+        },
+        "input_preserved": true,
+        "geometry_after": {
+          "point_count": 1,
+          "primitive_count": 0,
+          "point_types": [
+            "hou.Point"
+          ],
+          "positions_raw": {
+            "type": "builtins.tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            ],
+            "complete": true,
+            "capture_limit": "First64entries/depth8; exact built-in containers only."
+          },
+          "capture_complete": true,
+          "capture_limit": "At most64points; exact Point only, source-bound Vector3 fixed components0/1/2, no vector iterator."
+        },
+        "source_geometry_preserved": true,
+        "owned_node_errors_raw": {
+          "type": "builtins.tuple",
+          "length": 0,
+          "items": [],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        }
+      },
+      {
+        "owner": "hou.LopNode.addLockedGeometry",
+        "label": "dictionary",
+        "identifier": "typing_locked_b4eeda2ff66146d89612dce4368b6c68",
+        "input_before_raw": {
+          "type": "builtins.dict",
+          "length": 1,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "t"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "1.0"
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "observed_kind": "return",
+        "return_kind": "builtins.str",
+        "raw_return_capture": {
+          "type": "builtins.str",
+          "payload": {
+            "type": "str",
+            "value": "op:typing_locked_b4eeda2ff66146d89612dce4368b6c68.sop:SDF_FORMAT_ARGS:t=1.0"
+          },
+          "complete": true
+        },
+        "input_after_raw": {
+          "type": "builtins.dict",
+          "length": 1,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "t"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "1.0"
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "input_preserved": true,
+        "geometry_after": {
+          "point_count": 1,
+          "primitive_count": 0,
+          "point_types": [
+            "hou.Point"
+          ],
+          "positions_raw": {
+            "type": "builtins.tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            ],
+            "complete": true,
+            "capture_limit": "First64entries/depth8; exact built-in containers only."
+          },
+          "capture_complete": true,
+          "capture_limit": "At most64points; exact Point only, source-bound Vector3 fixed components0/1/2, no vector iterator."
+        },
+        "source_geometry_preserved": true,
+        "owned_node_errors_raw": {
+          "type": "builtins.tuple",
+          "length": 0,
+          "items": [],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        }
+      },
+      {
+        "owner": "hou.LopNode.addLockedGeometry",
+        "label": "dictionary_subclass",
+        "identifier": "typing_locked_67518a0f95c8441abe0bad68b6bb73dd",
+        "input_before_raw": {
+          "type": "builtins.dict",
+          "length": 1,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "t"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "1.0"
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "observed_kind": "return",
+        "return_kind": "builtins.str",
+        "raw_return_capture": {
+          "type": "builtins.str",
+          "payload": {
+            "type": "str",
+            "value": "op:typing_locked_67518a0f95c8441abe0bad68b6bb73dd.sop:SDF_FORMAT_ARGS:t=1.0"
+          },
+          "complete": true
+        },
+        "input_after_raw": {
+          "type": "builtins.dict",
+          "length": 1,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "t"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "1.0"
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "input_preserved": true,
+        "geometry_after": {
+          "point_count": 1,
+          "primitive_count": 0,
+          "point_types": [
+            "hou.Point"
+          ],
+          "positions_raw": {
+            "type": "builtins.tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            ],
+            "complete": true,
+            "capture_limit": "First64entries/depth8; exact built-in containers only."
+          },
+          "capture_complete": true,
+          "capture_limit": "At most64points; exact Point only, source-bound Vector3 fixed components0/1/2, no vector iterator."
+        },
+        "source_geometry_preserved": true,
+        "owned_node_errors_raw": {
+          "type": "builtins.tuple",
+          "length": 0,
+          "items": [],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        }
+      },
+      {
+        "owner": "hou.LopNode.addLockedGeometry",
+        "label": "read_only_proxy",
+        "identifier": "typing_locked_04f5053636fe4cf39494b9d43e5171f3",
+        "input_before_raw": {
+          "type": "builtins.dict",
+          "length": 1,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "t"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "1.0"
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exception_module": "builtins",
+        "exception_message": "in method 'LopNode_addLockedGeometry', argument 4 of type 'std::map< std::string,std::string,std::less< std::string >,std::allocator< std::pair< std::string const,std::string > > > const &'\nAdditional information:\nWrong number or type of arguments for overloaded function 'LopNode_addLockedGeometry'.\n  Possible C/C++ prototypes are:\n    HOM_LopNode::addLockedGeometry(char const *,HOM_Geometry &,std::map< std::string,std::string,std::less< std::string >,std::allocator< std::pair< std::string const,std::string > > > const &)\n    HOM_LopNode::addLockedGeometry(char const *,HOM_Geometry &)\n",
+        "input_after_raw": {
+          "type": "builtins.dict",
+          "length": 1,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "t"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "1.0"
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "input_preserved": true,
+        "geometry_after": {
+          "point_count": 1,
+          "primitive_count": 0,
+          "point_types": [
+            "hou.Point"
+          ],
+          "positions_raw": {
+            "type": "builtins.tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            ],
+            "complete": true,
+            "capture_limit": "First64entries/depth8; exact built-in containers only."
+          },
+          "capture_complete": true,
+          "capture_limit": "At most64points; exact Point only, source-bound Vector3 fixed components0/1/2, no vector iterator."
+        },
+        "source_geometry_preserved": true,
+        "owned_node_errors_raw": {
+          "type": "builtins.tuple",
+          "length": 0,
+          "items": [],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        }
+      },
+      {
+        "owner": "hou.LopNode.addLockedGeometry",
+        "label": "user_dictionary",
+        "identifier": "typing_locked_2620c0b6bfa34bf0bf7a983610b0fb4b",
+        "input_before_raw": {
+          "type": "builtins.dict",
+          "length": 1,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "t"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "1.0"
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exception_module": "builtins",
+        "exception_message": "in method 'LopNode_addLockedGeometry', argument 4 of type 'std::map< std::string,std::string,std::less< std::string >,std::allocator< std::pair< std::string const,std::string > > > const &'\nAdditional information:\nWrong number or type of arguments for overloaded function 'LopNode_addLockedGeometry'.\n  Possible C/C++ prototypes are:\n    HOM_LopNode::addLockedGeometry(char const *,HOM_Geometry &,std::map< std::string,std::string,std::less< std::string >,std::allocator< std::pair< std::string const,std::string > > > const &)\n    HOM_LopNode::addLockedGeometry(char const *,HOM_Geometry &)\n",
+        "input_after_raw": {
+          "type": "builtins.dict",
+          "length": 1,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "t"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "1.0"
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "input_preserved": true,
+        "geometry_after": {
+          "point_count": 1,
+          "primitive_count": 0,
+          "point_types": [
+            "hou.Point"
+          ],
+          "positions_raw": {
+            "type": "builtins.tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            ],
+            "complete": true,
+            "capture_limit": "First64entries/depth8; exact built-in containers only."
+          },
+          "capture_complete": true,
+          "capture_limit": "At most64points; exact Point only, source-bound Vector3 fixed components0/1/2, no vector iterator."
+        },
+        "source_geometry_preserved": true,
+        "owned_node_errors_raw": {
+          "type": "builtins.tuple",
+          "length": 0,
+          "items": [],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        }
+      },
+      {
+        "owner": "hou.LopNode.addLockedGeometry",
+        "label": "omitted",
+        "identifier": "typing_locked_30ba4c9f5b0546129379ad81f9279a7b",
+        "input_before_raw": {
+          "type": "builtins.NoneType",
+          "payload": {
+            "type": "NoneType",
+            "value": null
+          },
+          "complete": true
+        },
+        "observed_kind": "return",
+        "return_kind": "builtins.str",
+        "raw_return_capture": {
+          "type": "builtins.str",
+          "payload": {
+            "type": "str",
+            "value": "op:typing_locked_30ba4c9f5b0546129379ad81f9279a7b.sop"
+          },
+          "complete": true
+        },
+        "input_after_raw": {
+          "type": "builtins.NoneType",
+          "payload": {
+            "type": "NoneType",
+            "value": null
+          },
+          "complete": true
+        },
+        "input_preserved": true,
+        "geometry_after": {
+          "point_count": 1,
+          "primitive_count": 0,
+          "point_types": [
+            "hou.Point"
+          ],
+          "positions_raw": {
+            "type": "builtins.tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            ],
+            "complete": true,
+            "capture_limit": "First64entries/depth8; exact built-in containers only."
+          },
+          "capture_complete": true,
+          "capture_limit": "At most64points; exact Point only, source-bound Vector3 fixed components0/1/2, no vector iterator."
+        },
+        "source_geometry_preserved": true,
+        "owned_node_errors_raw": {
+          "type": "builtins.tuple",
+          "length": 0,
+          "items": [],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        }
+      },
+      {
+        "owner": "hou.LopNode.addLockedGeometry",
+        "label": "explicit_none",
+        "identifier": "typing_locked_4d0741bdf80c4e4b8f4bbc00e764a04e",
+        "input_before_raw": {
+          "type": "builtins.NoneType",
+          "payload": {
+            "type": "NoneType",
+            "value": null
+          },
+          "complete": true
+        },
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exception_module": "builtins",
+        "exception_message": "in method 'LopNode_addLockedGeometry', argument 4 of type 'std::map< std::string,std::string,std::less< std::string >,std::allocator< std::pair< std::string const,std::string > > > const &'\nAdditional information:\nWrong number or type of arguments for overloaded function 'LopNode_addLockedGeometry'.\n  Possible C/C++ prototypes are:\n    HOM_LopNode::addLockedGeometry(char const *,HOM_Geometry &,std::map< std::string,std::string,std::less< std::string >,std::allocator< std::pair< std::string const,std::string > > > const &)\n    HOM_LopNode::addLockedGeometry(char const *,HOM_Geometry &)\n",
+        "input_after_raw": {
+          "type": "builtins.NoneType",
+          "payload": {
+            "type": "NoneType",
+            "value": null
+          },
+          "complete": true
+        },
+        "input_preserved": true,
+        "geometry_after": {
+          "point_count": 1,
+          "primitive_count": 0,
+          "point_types": [
+            "hou.Point"
+          ],
+          "positions_raw": {
+            "type": "builtins.tuple",
+            "length": 1,
+            "items": [
+              {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            ],
+            "complete": true,
+            "capture_limit": "First64entries/depth8; exact built-in containers only."
+          },
+          "capture_complete": true,
+          "capture_limit": "At most64points; exact Point only, source-bound Vector3 fixed components0/1/2, no vector iterator."
+        },
+        "source_geometry_preserved": true,
+        "owned_node_errors_raw": {
+          "type": "builtins.tuple",
+          "length": 0,
+          "items": [],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        }
+      }
+    ],
+    "confirmed_input_precision_owners": [
+      "hou.lop.addLockedGeometry",
+      "hou.LopNode.addLockedGeometry"
+    ],
+    "unsupported_none_owners": [
+      "hou.lop.addLockedGeometry",
+      "hou.LopNode.addLockedGeometry"
+    ],
+    "original_outside_cook_failed": true,
+    "original_outside_cook_target_calls": 1,
+    "task_native_children": 3,
+    "passed_native_children": 2,
+    "failed_native_children": 1,
+    "all_target_attempts": 13,
+    "standalone_metadata_child_status": "skipped_not_launched",
+    "native_setup_calls": 9,
+    "native_scene_mutating_setup_calls": 4,
+    "limits": "Twelve supported-context cases across two passed children,6returns6TypeErrors12freshpostchecks. Prior outside-cook OperationFailed remains failed prerequisite observation, not container refusal and not part of12 accepted controls. Global returned IDs removed True then False; node-owned registry absence not observed, documented owner lifetime plus node destruction/scene restoration/normal child exit only. OnefreshPythonLOPcook after editableStage, no USD content edits. No full registry,inventory,unique denominator or newlytyped claim."
+  },
+  "native_observations": [
+    {
+      "owner": "hou.lop.addLockedGeometry",
+      "label": "dictionary",
+      "identifier": "typing_locked_d59b10093c434a8b91f8e61a68d3421c",
+      "input_before_raw": {
+        "type": "builtins.dict",
+        "length": 1,
+        "items": [
+          {
+            "key": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "t"
+              },
+              "complete": true
+            },
+            "value": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "1.0"
+              },
+              "complete": true
+            }
+          }
+        ],
+        "complete": true,
+        "capture_limit": "First64entries/depth8; exact built-in containers only."
+      },
+      "observed_kind": "return",
+      "return_kind": "builtins.str",
+      "raw_return_capture": {
+        "type": "builtins.str",
+        "payload": {
+          "type": "str",
+          "value": "op:typing_locked_d59b10093c434a8b91f8e61a68d3421c.sop:SDF_FORMAT_ARGS:t=1.0"
+        },
+        "complete": true
+      },
+      "input_after_raw": {
+        "type": "builtins.dict",
+        "length": 1,
+        "items": [
+          {
+            "key": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "t"
+              },
+              "complete": true
+            },
+            "value": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "1.0"
+              },
+              "complete": true
+            }
+          }
+        ],
+        "complete": true,
+        "capture_limit": "First64entries/depth8; exact built-in containers only."
+      },
+      "input_preserved": true,
+      "geometry_after": {
+        "point_count": 1,
+        "primitive_count": 0,
+        "point_types": [
+          "hou.Point"
+        ],
+        "positions_raw": {
+          "type": "builtins.tuple",
+          "length": 1,
+          "items": [
+            {
+              "type": "builtins.tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                },
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                },
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                }
+              ],
+              "complete": true,
+              "capture_limit": "First64entries/depth8; exact built-in containers only."
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "capture_complete": true,
+        "capture_limit": "At most64points; exact Point only, source-bound Vector3 fixed components0/1/2, no vector iterator."
+      },
+      "source_geometry_preserved": true,
+      "owned_node_errors_raw": {
+        "type": "builtins.tuple",
+        "length": 0,
+        "items": [],
+        "complete": true,
+        "capture_limit": "First64entries/depth8; exact built-in containers only."
+      }
+    },
+    {
+      "owner": "hou.lop.addLockedGeometry",
+      "label": "dictionary_subclass",
+      "identifier": "typing_locked_e238216b8b7a4713b9dff3894488942d",
+      "input_before_raw": {
+        "type": "builtins.dict",
+        "length": 1,
+        "items": [
+          {
+            "key": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "t"
+              },
+              "complete": true
+            },
+            "value": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "1.0"
+              },
+              "complete": true
+            }
+          }
+        ],
+        "complete": true,
+        "capture_limit": "First64entries/depth8; exact built-in containers only."
+      },
+      "observed_kind": "return",
+      "return_kind": "builtins.str",
+      "raw_return_capture": {
+        "type": "builtins.str",
+        "payload": {
+          "type": "str",
+          "value": "op:typing_locked_e238216b8b7a4713b9dff3894488942d.sop:SDF_FORMAT_ARGS:t=1.0"
+        },
+        "complete": true
+      },
+      "input_after_raw": {
+        "type": "builtins.dict",
+        "length": 1,
+        "items": [
+          {
+            "key": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "t"
+              },
+              "complete": true
+            },
+            "value": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "1.0"
+              },
+              "complete": true
+            }
+          }
+        ],
+        "complete": true,
+        "capture_limit": "First64entries/depth8; exact built-in containers only."
+      },
+      "input_preserved": true,
+      "geometry_after": {
+        "point_count": 1,
+        "primitive_count": 0,
+        "point_types": [
+          "hou.Point"
+        ],
+        "positions_raw": {
+          "type": "builtins.tuple",
+          "length": 1,
+          "items": [
+            {
+              "type": "builtins.tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                },
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                },
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                }
+              ],
+              "complete": true,
+              "capture_limit": "First64entries/depth8; exact built-in containers only."
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "capture_complete": true,
+        "capture_limit": "At most64points; exact Point only, source-bound Vector3 fixed components0/1/2, no vector iterator."
+      },
+      "source_geometry_preserved": true,
+      "owned_node_errors_raw": {
+        "type": "builtins.tuple",
+        "length": 0,
+        "items": [],
+        "complete": true,
+        "capture_limit": "First64entries/depth8; exact built-in containers only."
+      }
+    },
+    {
+      "owner": "hou.lop.addLockedGeometry",
+      "label": "read_only_proxy",
+      "identifier": "typing_locked_5804689b69b94286abc191d64c29ada8",
+      "input_before_raw": {
+        "type": "builtins.dict",
+        "length": 1,
+        "items": [
+          {
+            "key": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "t"
+              },
+              "complete": true
+            },
+            "value": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "1.0"
+              },
+              "complete": true
+            }
+          }
+        ],
+        "complete": true,
+        "capture_limit": "First64entries/depth8; exact built-in containers only."
+      },
+      "observed_kind": "exception",
+      "exception_type": "TypeError",
+      "exception_module": "builtins",
+      "exception_message": "in method 'lop_addLockedGeometry', argument 4 of type 'std::map< std::string,std::string,std::less< std::string >,std::allocator< std::pair< std::string const,std::string > > > const &'\nAdditional information:\nWrong number or type of arguments for overloaded function 'lop_addLockedGeometry'.\n  Possible C/C++ prototypes are:\n    HOM_lop::addLockedGeometry(char const *,HOM_Geometry &,std::map< std::string,std::string,std::less< std::string >,std::allocator< std::pair< std::string const,std::string > > > const &)\n    HOM_lop::addLockedGeometry(char const *,HOM_Geometry &)\n",
+      "input_after_raw": {
+        "type": "builtins.dict",
+        "length": 1,
+        "items": [
+          {
+            "key": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "t"
+              },
+              "complete": true
+            },
+            "value": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "1.0"
+              },
+              "complete": true
+            }
+          }
+        ],
+        "complete": true,
+        "capture_limit": "First64entries/depth8; exact built-in containers only."
+      },
+      "input_preserved": true,
+      "geometry_after": {
+        "point_count": 1,
+        "primitive_count": 0,
+        "point_types": [
+          "hou.Point"
+        ],
+        "positions_raw": {
+          "type": "builtins.tuple",
+          "length": 1,
+          "items": [
+            {
+              "type": "builtins.tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                },
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                },
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                }
+              ],
+              "complete": true,
+              "capture_limit": "First64entries/depth8; exact built-in containers only."
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "capture_complete": true,
+        "capture_limit": "At most64points; exact Point only, source-bound Vector3 fixed components0/1/2, no vector iterator."
+      },
+      "source_geometry_preserved": true,
+      "owned_node_errors_raw": {
+        "type": "builtins.tuple",
+        "length": 0,
+        "items": [],
+        "complete": true,
+        "capture_limit": "First64entries/depth8; exact built-in containers only."
+      }
+    },
+    {
+      "owner": "hou.lop.addLockedGeometry",
+      "label": "user_dictionary",
+      "identifier": "typing_locked_635c7ee9191642528b81fe4ffbf40353",
+      "input_before_raw": {
+        "type": "builtins.dict",
+        "length": 1,
+        "items": [
+          {
+            "key": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "t"
+              },
+              "complete": true
+            },
+            "value": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "1.0"
+              },
+              "complete": true
+            }
+          }
+        ],
+        "complete": true,
+        "capture_limit": "First64entries/depth8; exact built-in containers only."
+      },
+      "observed_kind": "exception",
+      "exception_type": "TypeError",
+      "exception_module": "builtins",
+      "exception_message": "in method 'lop_addLockedGeometry', argument 4 of type 'std::map< std::string,std::string,std::less< std::string >,std::allocator< std::pair< std::string const,std::string > > > const &'\nAdditional information:\nWrong number or type of arguments for overloaded function 'lop_addLockedGeometry'.\n  Possible C/C++ prototypes are:\n    HOM_lop::addLockedGeometry(char const *,HOM_Geometry &,std::map< std::string,std::string,std::less< std::string >,std::allocator< std::pair< std::string const,std::string > > > const &)\n    HOM_lop::addLockedGeometry(char const *,HOM_Geometry &)\n",
+      "input_after_raw": {
+        "type": "builtins.dict",
+        "length": 1,
+        "items": [
+          {
+            "key": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "t"
+              },
+              "complete": true
+            },
+            "value": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "1.0"
+              },
+              "complete": true
+            }
+          }
+        ],
+        "complete": true,
+        "capture_limit": "First64entries/depth8; exact built-in containers only."
+      },
+      "input_preserved": true,
+      "geometry_after": {
+        "point_count": 1,
+        "primitive_count": 0,
+        "point_types": [
+          "hou.Point"
+        ],
+        "positions_raw": {
+          "type": "builtins.tuple",
+          "length": 1,
+          "items": [
+            {
+              "type": "builtins.tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                },
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                },
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                }
+              ],
+              "complete": true,
+              "capture_limit": "First64entries/depth8; exact built-in containers only."
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "capture_complete": true,
+        "capture_limit": "At most64points; exact Point only, source-bound Vector3 fixed components0/1/2, no vector iterator."
+      },
+      "source_geometry_preserved": true,
+      "owned_node_errors_raw": {
+        "type": "builtins.tuple",
+        "length": 0,
+        "items": [],
+        "complete": true,
+        "capture_limit": "First64entries/depth8; exact built-in containers only."
+      }
+    },
+    {
+      "owner": "hou.lop.addLockedGeometry",
+      "label": "omitted",
+      "identifier": "typing_locked_6a3a409e27f54b23b5142c4e3f2664b8",
+      "input_before_raw": {
+        "type": "builtins.NoneType",
+        "payload": {
+          "type": "NoneType",
+          "value": null
+        },
+        "complete": true
+      },
+      "observed_kind": "return",
+      "return_kind": "builtins.str",
+      "raw_return_capture": {
+        "type": "builtins.str",
+        "payload": {
+          "type": "str",
+          "value": "op:typing_locked_6a3a409e27f54b23b5142c4e3f2664b8.sop"
+        },
+        "complete": true
+      },
+      "input_after_raw": {
+        "type": "builtins.NoneType",
+        "payload": {
+          "type": "NoneType",
+          "value": null
+        },
+        "complete": true
+      },
+      "input_preserved": true,
+      "geometry_after": {
+        "point_count": 1,
+        "primitive_count": 0,
+        "point_types": [
+          "hou.Point"
+        ],
+        "positions_raw": {
+          "type": "builtins.tuple",
+          "length": 1,
+          "items": [
+            {
+              "type": "builtins.tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                },
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                },
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                }
+              ],
+              "complete": true,
+              "capture_limit": "First64entries/depth8; exact built-in containers only."
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "capture_complete": true,
+        "capture_limit": "At most64points; exact Point only, source-bound Vector3 fixed components0/1/2, no vector iterator."
+      },
+      "source_geometry_preserved": true,
+      "owned_node_errors_raw": {
+        "type": "builtins.tuple",
+        "length": 0,
+        "items": [],
+        "complete": true,
+        "capture_limit": "First64entries/depth8; exact built-in containers only."
+      }
+    },
+    {
+      "owner": "hou.lop.addLockedGeometry",
+      "label": "explicit_none",
+      "identifier": "typing_locked_78cc8346b3d049798695a8bfd2a32d0e",
+      "input_before_raw": {
+        "type": "builtins.NoneType",
+        "payload": {
+          "type": "NoneType",
+          "value": null
+        },
+        "complete": true
+      },
+      "observed_kind": "exception",
+      "exception_type": "TypeError",
+      "exception_module": "builtins",
+      "exception_message": "in method 'lop_addLockedGeometry', argument 4 of type 'std::map< std::string,std::string,std::less< std::string >,std::allocator< std::pair< std::string const,std::string > > > const &'\nAdditional information:\nWrong number or type of arguments for overloaded function 'lop_addLockedGeometry'.\n  Possible C/C++ prototypes are:\n    HOM_lop::addLockedGeometry(char const *,HOM_Geometry &,std::map< std::string,std::string,std::less< std::string >,std::allocator< std::pair< std::string const,std::string > > > const &)\n    HOM_lop::addLockedGeometry(char const *,HOM_Geometry &)\n",
+      "input_after_raw": {
+        "type": "builtins.NoneType",
+        "payload": {
+          "type": "NoneType",
+          "value": null
+        },
+        "complete": true
+      },
+      "input_preserved": true,
+      "geometry_after": {
+        "point_count": 1,
+        "primitive_count": 0,
+        "point_types": [
+          "hou.Point"
+        ],
+        "positions_raw": {
+          "type": "builtins.tuple",
+          "length": 1,
+          "items": [
+            {
+              "type": "builtins.tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                },
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                },
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                }
+              ],
+              "complete": true,
+              "capture_limit": "First64entries/depth8; exact built-in containers only."
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "capture_complete": true,
+        "capture_limit": "At most64points; exact Point only, source-bound Vector3 fixed components0/1/2, no vector iterator."
+      },
+      "source_geometry_preserved": true,
+      "owned_node_errors_raw": {
+        "type": "builtins.tuple",
+        "length": 0,
+        "items": [],
+        "complete": true,
+        "capture_limit": "First64entries/depth8; exact built-in containers only."
+      }
+    },
+    {
+      "owner": "hou.LopNode.addLockedGeometry",
+      "label": "dictionary",
+      "identifier": "typing_locked_b4eeda2ff66146d89612dce4368b6c68",
+      "input_before_raw": {
+        "type": "builtins.dict",
+        "length": 1,
+        "items": [
+          {
+            "key": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "t"
+              },
+              "complete": true
+            },
+            "value": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "1.0"
+              },
+              "complete": true
+            }
+          }
+        ],
+        "complete": true,
+        "capture_limit": "First64entries/depth8; exact built-in containers only."
+      },
+      "observed_kind": "return",
+      "return_kind": "builtins.str",
+      "raw_return_capture": {
+        "type": "builtins.str",
+        "payload": {
+          "type": "str",
+          "value": "op:typing_locked_b4eeda2ff66146d89612dce4368b6c68.sop:SDF_FORMAT_ARGS:t=1.0"
+        },
+        "complete": true
+      },
+      "input_after_raw": {
+        "type": "builtins.dict",
+        "length": 1,
+        "items": [
+          {
+            "key": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "t"
+              },
+              "complete": true
+            },
+            "value": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "1.0"
+              },
+              "complete": true
+            }
+          }
+        ],
+        "complete": true,
+        "capture_limit": "First64entries/depth8; exact built-in containers only."
+      },
+      "input_preserved": true,
+      "geometry_after": {
+        "point_count": 1,
+        "primitive_count": 0,
+        "point_types": [
+          "hou.Point"
+        ],
+        "positions_raw": {
+          "type": "builtins.tuple",
+          "length": 1,
+          "items": [
+            {
+              "type": "builtins.tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                },
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                },
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                }
+              ],
+              "complete": true,
+              "capture_limit": "First64entries/depth8; exact built-in containers only."
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "capture_complete": true,
+        "capture_limit": "At most64points; exact Point only, source-bound Vector3 fixed components0/1/2, no vector iterator."
+      },
+      "source_geometry_preserved": true,
+      "owned_node_errors_raw": {
+        "type": "builtins.tuple",
+        "length": 0,
+        "items": [],
+        "complete": true,
+        "capture_limit": "First64entries/depth8; exact built-in containers only."
+      }
+    },
+    {
+      "owner": "hou.LopNode.addLockedGeometry",
+      "label": "dictionary_subclass",
+      "identifier": "typing_locked_67518a0f95c8441abe0bad68b6bb73dd",
+      "input_before_raw": {
+        "type": "builtins.dict",
+        "length": 1,
+        "items": [
+          {
+            "key": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "t"
+              },
+              "complete": true
+            },
+            "value": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "1.0"
+              },
+              "complete": true
+            }
+          }
+        ],
+        "complete": true,
+        "capture_limit": "First64entries/depth8; exact built-in containers only."
+      },
+      "observed_kind": "return",
+      "return_kind": "builtins.str",
+      "raw_return_capture": {
+        "type": "builtins.str",
+        "payload": {
+          "type": "str",
+          "value": "op:typing_locked_67518a0f95c8441abe0bad68b6bb73dd.sop:SDF_FORMAT_ARGS:t=1.0"
+        },
+        "complete": true
+      },
+      "input_after_raw": {
+        "type": "builtins.dict",
+        "length": 1,
+        "items": [
+          {
+            "key": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "t"
+              },
+              "complete": true
+            },
+            "value": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "1.0"
+              },
+              "complete": true
+            }
+          }
+        ],
+        "complete": true,
+        "capture_limit": "First64entries/depth8; exact built-in containers only."
+      },
+      "input_preserved": true,
+      "geometry_after": {
+        "point_count": 1,
+        "primitive_count": 0,
+        "point_types": [
+          "hou.Point"
+        ],
+        "positions_raw": {
+          "type": "builtins.tuple",
+          "length": 1,
+          "items": [
+            {
+              "type": "builtins.tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                },
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                },
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                }
+              ],
+              "complete": true,
+              "capture_limit": "First64entries/depth8; exact built-in containers only."
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "capture_complete": true,
+        "capture_limit": "At most64points; exact Point only, source-bound Vector3 fixed components0/1/2, no vector iterator."
+      },
+      "source_geometry_preserved": true,
+      "owned_node_errors_raw": {
+        "type": "builtins.tuple",
+        "length": 0,
+        "items": [],
+        "complete": true,
+        "capture_limit": "First64entries/depth8; exact built-in containers only."
+      }
+    },
+    {
+      "owner": "hou.LopNode.addLockedGeometry",
+      "label": "read_only_proxy",
+      "identifier": "typing_locked_04f5053636fe4cf39494b9d43e5171f3",
+      "input_before_raw": {
+        "type": "builtins.dict",
+        "length": 1,
+        "items": [
+          {
+            "key": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "t"
+              },
+              "complete": true
+            },
+            "value": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "1.0"
+              },
+              "complete": true
+            }
+          }
+        ],
+        "complete": true,
+        "capture_limit": "First64entries/depth8; exact built-in containers only."
+      },
+      "observed_kind": "exception",
+      "exception_type": "TypeError",
+      "exception_module": "builtins",
+      "exception_message": "in method 'LopNode_addLockedGeometry', argument 4 of type 'std::map< std::string,std::string,std::less< std::string >,std::allocator< std::pair< std::string const,std::string > > > const &'\nAdditional information:\nWrong number or type of arguments for overloaded function 'LopNode_addLockedGeometry'.\n  Possible C/C++ prototypes are:\n    HOM_LopNode::addLockedGeometry(char const *,HOM_Geometry &,std::map< std::string,std::string,std::less< std::string >,std::allocator< std::pair< std::string const,std::string > > > const &)\n    HOM_LopNode::addLockedGeometry(char const *,HOM_Geometry &)\n",
+      "input_after_raw": {
+        "type": "builtins.dict",
+        "length": 1,
+        "items": [
+          {
+            "key": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "t"
+              },
+              "complete": true
+            },
+            "value": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "1.0"
+              },
+              "complete": true
+            }
+          }
+        ],
+        "complete": true,
+        "capture_limit": "First64entries/depth8; exact built-in containers only."
+      },
+      "input_preserved": true,
+      "geometry_after": {
+        "point_count": 1,
+        "primitive_count": 0,
+        "point_types": [
+          "hou.Point"
+        ],
+        "positions_raw": {
+          "type": "builtins.tuple",
+          "length": 1,
+          "items": [
+            {
+              "type": "builtins.tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                },
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                },
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                }
+              ],
+              "complete": true,
+              "capture_limit": "First64entries/depth8; exact built-in containers only."
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "capture_complete": true,
+        "capture_limit": "At most64points; exact Point only, source-bound Vector3 fixed components0/1/2, no vector iterator."
+      },
+      "source_geometry_preserved": true,
+      "owned_node_errors_raw": {
+        "type": "builtins.tuple",
+        "length": 0,
+        "items": [],
+        "complete": true,
+        "capture_limit": "First64entries/depth8; exact built-in containers only."
+      }
+    },
+    {
+      "owner": "hou.LopNode.addLockedGeometry",
+      "label": "user_dictionary",
+      "identifier": "typing_locked_2620c0b6bfa34bf0bf7a983610b0fb4b",
+      "input_before_raw": {
+        "type": "builtins.dict",
+        "length": 1,
+        "items": [
+          {
+            "key": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "t"
+              },
+              "complete": true
+            },
+            "value": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "1.0"
+              },
+              "complete": true
+            }
+          }
+        ],
+        "complete": true,
+        "capture_limit": "First64entries/depth8; exact built-in containers only."
+      },
+      "observed_kind": "exception",
+      "exception_type": "TypeError",
+      "exception_module": "builtins",
+      "exception_message": "in method 'LopNode_addLockedGeometry', argument 4 of type 'std::map< std::string,std::string,std::less< std::string >,std::allocator< std::pair< std::string const,std::string > > > const &'\nAdditional information:\nWrong number or type of arguments for overloaded function 'LopNode_addLockedGeometry'.\n  Possible C/C++ prototypes are:\n    HOM_LopNode::addLockedGeometry(char const *,HOM_Geometry &,std::map< std::string,std::string,std::less< std::string >,std::allocator< std::pair< std::string const,std::string > > > const &)\n    HOM_LopNode::addLockedGeometry(char const *,HOM_Geometry &)\n",
+      "input_after_raw": {
+        "type": "builtins.dict",
+        "length": 1,
+        "items": [
+          {
+            "key": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "t"
+              },
+              "complete": true
+            },
+            "value": {
+              "type": "builtins.str",
+              "payload": {
+                "type": "str",
+                "value": "1.0"
+              },
+              "complete": true
+            }
+          }
+        ],
+        "complete": true,
+        "capture_limit": "First64entries/depth8; exact built-in containers only."
+      },
+      "input_preserved": true,
+      "geometry_after": {
+        "point_count": 1,
+        "primitive_count": 0,
+        "point_types": [
+          "hou.Point"
+        ],
+        "positions_raw": {
+          "type": "builtins.tuple",
+          "length": 1,
+          "items": [
+            {
+              "type": "builtins.tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                },
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                },
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                }
+              ],
+              "complete": true,
+              "capture_limit": "First64entries/depth8; exact built-in containers only."
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "capture_complete": true,
+        "capture_limit": "At most64points; exact Point only, source-bound Vector3 fixed components0/1/2, no vector iterator."
+      },
+      "source_geometry_preserved": true,
+      "owned_node_errors_raw": {
+        "type": "builtins.tuple",
+        "length": 0,
+        "items": [],
+        "complete": true,
+        "capture_limit": "First64entries/depth8; exact built-in containers only."
+      }
+    },
+    {
+      "owner": "hou.LopNode.addLockedGeometry",
+      "label": "omitted",
+      "identifier": "typing_locked_30ba4c9f5b0546129379ad81f9279a7b",
+      "input_before_raw": {
+        "type": "builtins.NoneType",
+        "payload": {
+          "type": "NoneType",
+          "value": null
+        },
+        "complete": true
+      },
+      "observed_kind": "return",
+      "return_kind": "builtins.str",
+      "raw_return_capture": {
+        "type": "builtins.str",
+        "payload": {
+          "type": "str",
+          "value": "op:typing_locked_30ba4c9f5b0546129379ad81f9279a7b.sop"
+        },
+        "complete": true
+      },
+      "input_after_raw": {
+        "type": "builtins.NoneType",
+        "payload": {
+          "type": "NoneType",
+          "value": null
+        },
+        "complete": true
+      },
+      "input_preserved": true,
+      "geometry_after": {
+        "point_count": 1,
+        "primitive_count": 0,
+        "point_types": [
+          "hou.Point"
+        ],
+        "positions_raw": {
+          "type": "builtins.tuple",
+          "length": 1,
+          "items": [
+            {
+              "type": "builtins.tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                },
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                },
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                }
+              ],
+              "complete": true,
+              "capture_limit": "First64entries/depth8; exact built-in containers only."
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "capture_complete": true,
+        "capture_limit": "At most64points; exact Point only, source-bound Vector3 fixed components0/1/2, no vector iterator."
+      },
+      "source_geometry_preserved": true,
+      "owned_node_errors_raw": {
+        "type": "builtins.tuple",
+        "length": 0,
+        "items": [],
+        "complete": true,
+        "capture_limit": "First64entries/depth8; exact built-in containers only."
+      }
+    },
+    {
+      "owner": "hou.LopNode.addLockedGeometry",
+      "label": "explicit_none",
+      "identifier": "typing_locked_4d0741bdf80c4e4b8f4bbc00e764a04e",
+      "input_before_raw": {
+        "type": "builtins.NoneType",
+        "payload": {
+          "type": "NoneType",
+          "value": null
+        },
+        "complete": true
+      },
+      "observed_kind": "exception",
+      "exception_type": "TypeError",
+      "exception_module": "builtins",
+      "exception_message": "in method 'LopNode_addLockedGeometry', argument 4 of type 'std::map< std::string,std::string,std::less< std::string >,std::allocator< std::pair< std::string const,std::string > > > const &'\nAdditional information:\nWrong number or type of arguments for overloaded function 'LopNode_addLockedGeometry'.\n  Possible C/C++ prototypes are:\n    HOM_LopNode::addLockedGeometry(char const *,HOM_Geometry &,std::map< std::string,std::string,std::less< std::string >,std::allocator< std::pair< std::string const,std::string > > > const &)\n    HOM_LopNode::addLockedGeometry(char const *,HOM_Geometry &)\n",
+      "input_after_raw": {
+        "type": "builtins.NoneType",
+        "payload": {
+          "type": "NoneType",
+          "value": null
+        },
+        "complete": true
+      },
+      "input_preserved": true,
+      "geometry_after": {
+        "point_count": 1,
+        "primitive_count": 0,
+        "point_types": [
+          "hou.Point"
+        ],
+        "positions_raw": {
+          "type": "builtins.tuple",
+          "length": 1,
+          "items": [
+            {
+              "type": "builtins.tuple",
+              "length": 3,
+              "items": [
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                },
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                },
+                {
+                  "type": "builtins.float",
+                  "payload": {
+                    "type": "float",
+                    "bits": "0000000000000000"
+                  },
+                  "complete": true
+                }
+              ],
+              "complete": true,
+              "capture_limit": "First64entries/depth8; exact built-in containers only."
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "capture_complete": true,
+        "capture_limit": "At most64points; exact Point only, source-bound Vector3 fixed components0/1/2, no vector iterator."
+      },
+      "source_geometry_preserved": true,
+      "owned_node_errors_raw": {
+        "type": "builtins.tuple",
+        "length": 0,
+        "items": [],
+        "complete": true,
+        "capture_limit": "First64entries/depth8; exact built-in containers only."
+      }
+    }
+  ],
+  "native_source_bindings": [
+    {
+      "LopNode.addLockedGeometry": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "lop.addLockedGeometry": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "lop.removeLockedGeometry": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry_swiginit": {
+        "builtin_target": true
+      },
+      "Geometry.createPoint": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.points": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.prims": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Point.position": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Node.createNode": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Node.destroy": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Node.children": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Node.errors": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "NetworkMovableItem.path": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "NetworkMovableItem.name": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Vector3.__getitem__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "node": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "source_code": true,
+        "no_closure": true,
+        "builtin_target": true
+      },
+      "contextOptionNames": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "source_code": true,
+        "no_closure": true,
+        "builtin_target": true
+      },
+      "contextOption": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "source_code": true,
+        "no_closure": true,
+        "builtin_target": true
+      }
+    },
+    {
+      "LopNode.addLockedGeometry": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "lop.addLockedGeometry": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "lop.removeLockedGeometry": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry_swiginit": {
+        "builtin_target": true
+      },
+      "Geometry.createPoint": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.points": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.prims": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Point.position": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Node.createNode": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Node.destroy": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Node.children": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Node.errors": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "NetworkMovableItem.path": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "NetworkMovableItem.name": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Vector3.__getitem__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "OpNode.parm": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "OpNode.parmTemplateGroup": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "OpNode.cook": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Parm.parmTemplate": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Parm.unexpandedString": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Parm._set": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "ParmTemplate.name": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "ParmTemplate.label": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "ParmTemplateGroup.entries": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "StringParmTemplate.defaultValue": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "ToggleParmTemplate.defaultValue": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "LopNode.editableStage": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "node": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "source_code": true,
+        "no_closure": true,
+        "builtin_target": true
+      },
+      "pwd": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "source_code": true,
+        "no_closure": true,
+        "builtin_target": true
+      },
+      "contextOptionNames": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "source_code": true,
+        "no_closure": true,
+        "builtin_target": true
+      },
+      "contextOption": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "source_code": true,
+        "no_closure": true,
+        "builtin_target": true
+      },
+      "Parm.set_pythonportion": {
+        "exact_function": true,
+        "module_binding": true,
+        "globals_are_portion": true,
+        "hou_binding": true,
+        "source_code": true,
+        "defaults": true,
+        "no_closure": true,
+        "supported_value_classes": true
+      }
+    }
+  ],
+  "native_providers": [
+    {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    }
+  ],
+  "native_cleanup": [
+    {
+      "global_owned_returned_ids_cleared": true,
+      "owned_node_destroyed": true,
+      "owned_node_path_absent": true,
+      "node_registry_absence_observed": false,
+      "in_process_registry_absence_proved": false,
+      "full_registry_restoration_proved": false,
+      "node_registry_lifetime_basis": "Primary SDK documentation ties node-owned entries to node destruction; no registry absence observation. Normal disposable-child exit is an additional boundary.",
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "hip_dirty_before": true,
+      "hip_dirty_after": true,
+      "hip_dirty_unchanged": true,
+      "environment_unchanged": true,
+      "global_options_preserved": true,
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true,
+      "errors": []
+    },
+    {
+      "global_owned_returned_ids_cleared": true,
+      "owned_node_destroyed": true,
+      "owned_node_path_absent": true,
+      "node_registry_absence_observed": false,
+      "in_process_registry_absence_proved": false,
+      "full_registry_restoration_proved": false,
+      "node_registry_lifetime_basis": "Primary SDK documentation ties node-owned entries to node destruction; no registry absence observation. Normal disposable-child exit is an additional boundary.",
+      "owned_callback_module_removed": true,
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "hip_dirty_before": true,
+      "hip_dirty_after": true,
+      "hip_dirty_unchanged": true,
+      "environment_unchanged": true,
+      "global_options_preserved": true,
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true,
+      "errors": []
+    }
+  ],
+  "actual_installed_before_state": {
+    "passed": true,
+    "consumer": {
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "purelib": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages"
+    },
+    "command": [
+      "houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/locked-geometry-map-installed-baseline-fixtures-20261210/mypy.ini",
+      "--python-executable",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--strict",
+      "--follow-imports=silent",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/locked-geometry-map-baseline-installed-20261210/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/locked-geometry-map-installed-baseline-fixtures-20261210/locked_geometry_map_baseline_positive.py",
+      "external-evidence/locked-geometry-map-installed-baseline-fixtures-20261210/locked_geometry_map_baseline_negative.py"
+    ],
+    "returncode": 1,
+    "diagnostics": {
+      "locked_geometry_map_baseline_positive.py": [],
+      "locked_geometry_map_baseline_negative.py": [
+        [
+          6,
+          47,
+          "arg-type"
+        ],
+        [
+          7,
+          47,
+          "arg-type"
+        ],
+        [
+          8,
+          50,
+          "arg-type"
+        ],
+        [
+          9,
+          50,
+          "arg-type"
+        ]
+      ]
+    },
+    "expected": {
+      "locked_geometry_map_baseline_positive.py": [],
+      "locked_geometry_map_baseline_negative.py": [
+        [
+          6,
+          47,
+          "arg-type"
+        ],
+        [
+          7,
+          47,
+          "arg-type"
+        ],
+        [
+          8,
+          50,
+          "arg-type"
+        ],
+        [
+          9,
+          50,
+          "arg-type"
+        ]
+      ]
+    },
+    "unexpected": [],
+    "installed_provider_checks": {
+      "hou": true,
+      "hrecipes.rtypes": true
+    },
+    "limits": "Combined isolated family callers only; reused native evidence, no full-generation proof."
+  },
+  "actual_installed_focused_result": {
+    "passed": true,
+    "consumer": {
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "purelib": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages"
+    },
+    "command": [
+      "houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/locked-geometry-map-installed-final-fixtures-20261210/mypy.ini",
+      "--python-executable",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--strict",
+      "--follow-imports=silent",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/locked-geometry-map-candidate-installed-20261210/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/locked-geometry-map-installed-final-fixtures-20261210/locked_geometry_map_positive.py",
+      "external-evidence/locked-geometry-map-installed-final-fixtures-20261210/locked_geometry_map_negative.py"
+    ],
+    "returncode": 1,
+    "diagnostics": {
+      "locked_geometry_map_positive.py": [],
+      "locked_geometry_map_negative.py": [
+        [
+          11,
+          47,
+          "arg-type"
+        ],
+        [
+          12,
+          47,
+          "arg-type"
+        ],
+        [
+          13,
+          47,
+          "arg-type"
+        ],
+        [
+          14,
+          47,
+          "arg-type"
+        ],
+        [
+          15,
+          5,
+          "type-var"
+        ],
+        [
+          16,
+          50,
+          "arg-type"
+        ],
+        [
+          17,
+          50,
+          "arg-type"
+        ],
+        [
+          18,
+          50,
+          "arg-type"
+        ],
+        [
+          19,
+          50,
+          "arg-type"
+        ],
+        [
+          20,
+          5,
+          "type-var"
+        ]
+      ]
+    },
+    "expected": {
+      "locked_geometry_map_positive.py": [],
+      "locked_geometry_map_negative.py": [
+        [
+          11,
+          47,
+          "arg-type"
+        ],
+        [
+          12,
+          47,
+          "arg-type"
+        ],
+        [
+          13,
+          47,
+          "arg-type"
+        ],
+        [
+          14,
+          47,
+          "arg-type"
+        ],
+        [
+          15,
+          5,
+          "type-var"
+        ],
+        [
+          16,
+          50,
+          "arg-type"
+        ],
+        [
+          17,
+          50,
+          "arg-type"
+        ],
+        [
+          18,
+          50,
+          "arg-type"
+        ],
+        [
+          19,
+          50,
+          "arg-type"
+        ],
+        [
+          20,
+          5,
+          "type-var"
+        ]
+      ]
+    },
+    "unexpected": [],
+    "installed_provider_checks": {
+      "hou": true,
+      "hrecipes.rtypes": true
+    },
+    "limits": "Combined isolated family callers only; reused native evidence, no full-generation proof."
+  },
+  "installation": {
+    "actor": "root",
+    "role": "pilot",
+    "status": "installed",
+    "operator_text": "You should not ever have to ask me to install the packages that you produce a dynamic environment tool",
+    "relayed_scope": "Standing approval for generated local Houdini stubs in managed uv test environments only. No third-party dependency selection.",
+    "wheel_sha256": "4db92ad5249fef2a818272786f8f513f2acadb00e2c9bf706f9cdf873fef2df4",
+    "managed_interpreter": "external-evidence/candidate/houdini/.venv/bin/python",
+    "environment_root": "external-evidence/candidate/houdini/.venv",
+    "include_system_site_packages": false,
+    "before": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "previous_wheel_sha256": "4429bda1948081123bdd963f79221f160ab47e99a26953ff119d05ad4e43927e",
+    "previous_consumer_byte_matches": 2165,
+    "command": [
+      "uv",
+      "--no-config",
+      "pip",
+      "install",
+      "--python",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--offline",
+      "--no-deps",
+      "--no-build",
+      "--no-python-downloads",
+      "--reinstall-package",
+      "types-houdini",
+      "external-evidence/locked-geometry-map-wheel-20261210/types_houdini-22.0.508.2-py3-none-any.whl"
+    ],
+    "returncode": 0,
+    "after": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "destination_identity_other_distributions_unchanged": true,
+    "wheel_hash_preserved": true,
+    "validation_passed": true,
+    "source_wheel_consumer_files": 2165,
+    "focused_report_sha256": "7e788961f76780ef0a3241dce9e815b4171cd41769eeccf62d1babe74477f6ad",
+    "profiles": {
+      "final": {
+        "passed": true,
+        "report_file": "external-evidence/locked-geometry-map-final-regression-installed-20261210/report.json",
+        "report_sha256": "ba8d0eb38997bb2713cfe02fef61db4f7f26d5ebae56681170a08181949f0071",
+        "total_caller_keys": 222,
+        "preserved_prior_keys": 220,
+        "providers": 26,
+        "wheel_installed_source_byte_matches": 2165
+      },
+      "default": {
+        "passed": true,
+        "report_file": "external-evidence/locked-geometry-map-default-regression-installed-20261210/report.json",
+        "report_sha256": "68fc4b5b6efbced8ef06eadd09b6f0527044992f25a1d2540e7cad4d0275f29e",
+        "total_caller_keys": 222,
+        "preserved_prior_keys": 220,
+        "providers": 26,
+        "wheel_installed_source_byte_matches": 2165
+      }
+    },
+    "current_next_action": "Review evidence/map and deliver child above PR714; continue full public goal."
+  },
+  "wheel_checks": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "wheel": "external-evidence/locked-geometry-map-wheel-20261210/types_houdini-22.0.508.2-py3-none-any.whl",
+    "wheel_sha256": "4db92ad5249fef2a818272786f8f513f2acadb00e2c9bf706f9cdf873fef2df4",
+    "source_branch": "houdini/locked-geometry-map",
+    "source_revision": "5fcf4dd67da0b32392e57fc1c26906acb27c2b65",
+    "selected_generation_report": "external-evidence/locked-geometry-map-wheel-20261210/overlay-merge-report.json",
+    "packaged_files": 2165,
+    "RECORD_entries_verified": 2168,
+    "changed_members": [
+      "hou-stubs/__init__.pyi",
+      "types_houdini-22.0.508.2.dist-info/RECORD"
+    ],
+    "builds": 1,
+    "installations": 0,
+    "newly_typed_delta": 0,
+    "candidate_existing_signature_improvements": 2,
+    "cumulative_newly_typed": 166,
+    "full_public_unique_denominator": null,
+    "limits": "Two existing dictionary-only inputs and unsupported None corrected; private str-bound TypeVar preserves narrower string-valued dictionaries. Native12supported cases/6returns6TypeErrors12postchecks from two passed children; original outside-cook failure retained without container credit. One generated candidate, actual installed gates pending. Node registry absence not observed; no full inventory/generation claim."
+  },
+  "preserved_installed_profiles": {
+    "final": {
+      "passed": true,
+      "report_file": "external-evidence/locked-geometry-map-final-regression-installed-20261210/report.json",
+      "report_sha256": "ba8d0eb38997bb2713cfe02fef61db4f7f26d5ebae56681170a08181949f0071",
+      "total_caller_keys": 222,
+      "preserved_prior_keys": 220,
+      "providers": 26,
+      "wheel_installed_source_byte_matches": 2165
+    },
+    "default": {
+      "passed": true,
+      "report_file": "external-evidence/locked-geometry-map-default-regression-installed-20261210/report.json",
+      "report_sha256": "68fc4b5b6efbced8ef06eadd09b6f0527044992f25a1d2540e7cad4d0275f29e",
+      "total_caller_keys": 222,
+      "preserved_prior_keys": 220,
+      "providers": 26,
+      "wheel_installed_source_byte_matches": 2165
+    }
+  },
+  "counts": {
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 2,
+    "unsupported_none_input_domains_corrected": 2,
+    "property_annotation_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 2,
+    "historical_installed_link_delta": 2,
+    "historical_native_links": 1297,
+    "historical_installed_links": 1351,
+    "new_target_native_link_delta": 0,
+    "new_target_installed_link_delta": 0,
+    "new_target_native": 2,
+    "new_target_installed": 9,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "full_public_unique_owner_denominator": null,
+    "native_runs": 3,
+    "native_successful_children": 2,
+    "native_failed_children": 1,
+    "native_contributing_target_children": 2,
+    "native_target_calls": 12,
+    "native_all_target_attempts": 13,
+    "native_target_returns": 6,
+    "native_expected_TypeError_calls": 6,
+    "native_fully_postchecked_cases": 12,
+    "native_setup_calls": 12,
+    "native_scene_mutating_setup_calls": 5,
+    "passed_native_setup_calls": 9,
+    "passed_native_scene_mutating_setup_calls": 4,
+    "builds": 1,
+    "installations": 1,
+    "checker_runs": 4,
+    "successful_baseline_checks": 1,
+    "provider_observations": 0,
+    "failed_baseline_checks": 0,
+    "failed_profile_aggregations": 0,
+    "failed_profile_checker_runs": 0,
+    "failed_prebuild_projection_attempts": 0,
+    "failed_receipt_preparation_attempts": 0,
+    "failed_publisher_preparation_attempts": 1
+  },
+  "completed_ratios": {
+    "corrected_existing_public_owners": "2/2",
+    "supported_native_cases": "12/12",
+    "supported_native_fresh_postchecks": "12/12",
+    "supported_native_string_returns": "6/6",
+    "supported_native_TypeError_refusals": "6/6",
+    "native_children_passed": "2/3; original outside-cook prerequisite attempt remains failed",
+    "native_all_target_attempts": "13 total;12 supported-context cases and1 failed prerequisite",
+    "installed_string_assertions": "10/10 (6 native controls;4 static narrow-domain checks)",
+    "installed_invalid_argument_refusals": "10/10",
+    "installed_false_acceptances_corrected": "6/6 (4 generic mappings;2 None)",
+    "focused_provider_paths": "2/2",
+    "source_wheel_installed_files": "2165/2165",
+    "preserved_installed_profiles": "2/2",
+    "caller_keys_per_profile": "222/222",
+    "prior_caller_keys_preserved_per_profile": "220/220",
+    "providers_per_profile": "26/26",
+    "historical_first_native_installed_links": "2/2 each"
+  },
+  "limits": [
+    "Two existing public locked-geometry registration inputs now require dictionaries and reject explicit None, matching native behavior. A private str-bound TypeVar retains narrower string-valued dictionaries and subclasses; omitted defaults, argument kinds, names, other arguments and return annotations remain unchanged. These are two owner precision improvements, with zero newly typed owners and166 cumulative; the two None removals are part of those same owners.",
+    "Twelve supported-context cases passed across two children:each owner returned a nonempty string for dictionary,dictionary subclass and omitted arguments,and refused MappingProxyType,UserDict and explicit None with TypeError. All twelve have fresh input,source geometry and node-error postchecks. The node method ran inside one fresh documented Python LOP cook after editableStage; the global function ran separately. An earlier outside-cook node dictionary call failed OperationFailed and remains failed prerequisite evidence,not a container refusal. There were three native children,two passed and one failed,thirteen total target attempts. Task-wide setup counts are12 and5 scene mutations; passed-child counts are separately9 and4. The standalone metadata child was skipped because bundled PythonScripts.txt supplied the exact python code parameter ID.",
+    "Global returned identifiers were removed successfully,then refused a second removal; this observes owned removal and non-removability,not the whole registry. Node-owned registry absence is not directly observed and in-process/full-registry restoration remains unproved. The finite cleanup basis is documented node-bound lifetime,observed node destruction and path absence,restored immediate scene children and normal disposable-child exit. All child process/license restoration and source-custody checks passed; environment,named PDG contexts and global context options were preserved. No USD content edit or external file work was performed.",
+    "Actual installed-before checking passed16 string assertions and four existing wrong-key/value refusals while accepting four runtime-refused generic mapping calls and two None calls. The combined candidate passes10 string assertions:six native container controls and four STATIC narrower string-value checks,plus ten exact diagnostics. One generated wheel was built and installed once into the existing isolated uv-managed consumer,offline without dependencies,builds or downloads. System packages remain disabled and interpreter/other-distribution identities unchanged. All2165 source/wheel/consumer files and2168 RECORD entries match; only the Houdini stub and RECORD changed. Actual hou and hrecipes.rtypes providers pass. Both222-key/26-provider profiles preserve all220 prior entries. The existing selected-overlay merger and float pass reproduce the exact candidate; no native or baseline cases were replayed. One pure off-tree publisher preparation failed parsing before any write; its repaired selector and failure receipt are preserved. One recorder review refused a mutable-map fingerprint before execution; the repair pins an immutable map preimage,not the rewritten output. Neither event reran accepted gates.",
+    "Two historical owners gain first native and installed links,bringing separate totals to1297 and1351. New-target links remain2 native and9 installed. These are evidence-link measures,not the full public unique denominator; it remains unknown,498 unresolved historical identities and all four completion milestones remain open. Other argument dictionaries,geometry contents,scene branches,registry behavior,UI contracts and complete API/generation behavior remain unproved."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/agent_clip_copy_name_negative.py": "8f608f2b6530cc111c8a3554b2049d1a92939d14af779a44014b1ed0b1b969a0",
+    "external-evidence/agent_clip_copy_name_positive.py": "616dcc342e573e578615743bc01116aa178325e12222db44ca0ec54941aabaa5",
+    "external-evidence/agent_clip_transform_sequence_negative.py": "b6dc71cdeae8977caac82325823ae510fc966c1b51ab6bdaa56a445325c33830",
+    "external-evidence/agent_clip_transform_sequence_positive.py": "d8a47fb25a66f04325a0d0596ca684aa7c26e9249d58b3e47095ab7ca2a7f733",
+    "external-evidence/agent_definition_metadata_null_negative.py": "7d57d76a7a1144e7ae91c1fd27755f0712e824e51b0912263ab7f70d0e8c43f8",
+    "external-evidence/agent_definition_metadata_null_positive.py": "8d4767b5cd3da55c549be24a3cba584114a540928ed8a31b805fa7797dec49b2",
+    "external-evidence/agent_layer_bindings_argument_negative.py": "f37ba0d5da11e63312a3e232df195b41df0da001979e0a7463cf6bd06c3d4707",
+    "external-evidence/agent_layer_bindings_argument_positive.py": "11ef3461e1645f8203f564ae6119c4d2801baa94078aa8bcd2de142bafcc114d",
+    "external-evidence/agent_shape_library_geometry_name_negative.py": "052f60a561bd5fc083251bae65427d7a72a7c2765936a181cf0b7bac4899913c",
+    "external-evidence/agent_shape_library_geometry_name_positive.py": "03c9d83657e51434a3191b43fbd5a87b44be0583a10701cc568f36e6106852d2",
+    "external-evidence/agent_transform_group_values_negative.py": "a64fe9e6c9e536d29d5a60acc66cb0dbb68e83b376835d957dda6bc7557e927d",
+    "external-evidence/agent_transform_group_values_positive.py": "964f653fc8bf27550b7dd9b6b897d5a4dbb2505a2eb39758ee31688c24d456ce",
+    "external-evidence/agent_transform_sequence_controls_negative.py": "e55d6463c0764c8253bf9752767221b8f4979ad35f7ba46aeb776ac6a491c7b4",
+    "external-evidence/agent_transform_sequence_controls_positive.py": "749168ac86dd879382a2d4b8b13b90a8e11a9e3692b1c64320b8d8ceae0ae1b6",
+    "external-evidence/badge_text_components_negative.py": "7fd129df5b5f0c3ad18800557415470150c4605b873b001e797992539fda3a94",
+    "external-evidence/badge_text_components_positive.py": "8f9784dda808e7b9ff4674d2e0c43489c0f5a08ff7b8d048faeffa1b1a159594",
+    "external-evidence/binary_archive_readers_controls_negative.py": "b6235334334a33754ac873a8b9468fea3d50a15fdcbdb44c796b65c23673d9cc",
+    "external-evidence/binary_archive_readers_controls_positive.py": "69df0fd683f46fec03dc68d046c21252c9921aa225f7b9cf758daee7b9e24056",
+    "external-evidence/camera_nanovdb_resolution_precision_baseline.py": "5fd1db946788035b9c1633b95fe5ca72ad12c7acff65286e6f0d3cbdfd24744c",
+    "external-evidence/camera_nanovdb_resolution_precision_negative.py": "ca467a52240fe0e1afde1b0b3e7c7f10a979d0a6725be833ad5ca774356fbc4c",
+    "external-evidence/category_asset_noop_negative.py": "dc00167567d4a26148ff45c068143dec984c2d7393e1f0193746f7bda7950964",
+    "external-evidence/category_asset_noop_positive.py": "67baca5424c7fc13b775ea7b572c4e2125df534119afeb2164cf58855763ee8d",
+    "external-evidence/clone_image_size_negative.py": "c22fcd1d83b38e418386c97c72c925b4d8f5646d408e13b37873b496f92db2c0",
+    "external-evidence/clone_image_size_positive.py": "0707cc0fc590aa8a7b41e5278f17ea931447d8b5d13a18183477c1539ae2ae1c",
+    "external-evidence/color_editor_options_negative.py": "2b2cd6ab00ccb6c70edfeeacc3f8dde93a4d09c22bb06b1235081cdeabce38fe",
+    "external-evidence/color_editor_options_positive.py": "6445656cf79648baa57d4ea6a574b66df35c59896b85c8e21f4b770581b1de8d",
+    "external-evidence/connection_result_precision_inherited_positive.py": "859b16bd1cfcbf80fc35f712901138ff6e057dc3a677b72abe3de4bd578333dd",
+    "external-evidence/connection_result_precision_negative.py": "d61234b3624174d3472d345c526ebec1cd154ee8b3c3d67daf9479a081a5aa66",
+    "external-evidence/connection_result_precision_positive.py": "b7bf82f4ab6a29d90c27c7f47b8b12d19534d280cead633c612284d56699523e",
+    "external-evidence/constructor_condition_mappings_negative.py": "aa1b70bc9d622b792b3b303ef15be8fab02a017ddf6f3913b1cb07f564d7b3f1",
+    "external-evidence/constructor_condition_mappings_positive.py": "1b0e0e0f8cdd71895816362617bacd654c74005df24aca5d4ff20c83f2a191ec",
+    "external-evidence/cop2_component_tuple_negative_v2.py": "35dc3b019df60cfc0717b14ed72b2a9fffff88a68ce1c6e13d019f3129217087",
+    "external-evidence/cop2_component_tuple_positive_v2.py": "18e1c4186eb27afa63ddbde2e7078d934ef814f65a1b28ed0f4de992f5cc377b",
+    "external-evidence/cop2_cooking_plane_buffer_negative.py": "b118f63fd8a4f4c78d0d303966e1001c95922388d20280ec782caeedb6f784c4",
+    "external-evidence/cop2_cooking_plane_buffer_positive.py": "a03135612c55d1b566233cab7d73fbdf47129788264df5149a99498b3ddc07ae",
+    "external-evidence/cop2_hsv_tuple_precision_baseline.py": "e447acee17855e5ccdbd97f7946252f4f51847cd6cf32c63d7fb88027be4d787",
+    "external-evidence/cop2_hsv_tuple_precision_negative.py": "b6b2f8df84215d9408cebd94cc594826b0015425b09f076e2199ae8e53fcde38",
+    "external-evidence/cpio_sequence_controls_negative.py": "bf9066e97f91ad4ffcdc0f4a836a43031a24bd575a596b28f601b0de6f276b86",
+    "external-evidence/cpio_sequence_controls_positive.py": "f69ddb8f289ba93455ac1daa41b49971228c37da9039bf23c89f7ebaeb4b9aee",
+    "external-evidence/crowds_bake_prototype_negative.py": "9af51bce28b4690770f19e8f2d5e42d488a81915905fbf23683f69f4cda2788a",
+    "external-evidence/crowds_bake_prototype_positive.py": "d0693bf523dcf13e212e1c0a58a96aad88e51a12e95c8dabfa252c35460abaf3",
+    "external-evidence/detached_attrib_buffer_negative.py": "b45921c266c343aef091bd7b004a8b498c9b6fa4b21339396d7bb5934e36b852",
+    "external-evidence/detached_attrib_buffer_positive.py": "33a7333131288ed4c2b4196191136988503b92aaedb481a38440d48c2ddb169b",
+    "external-evidence/dirty_handler_callback_negative.py": "1bbda8c2fcc809503b8c98c73ee773f8d483a719450fda12d6310d977ea2a114",
+    "external-evidence/dirty_handler_callback_positive.py": "f42c85982594b483856454d03f4870874d033bda4b37aa31198017acca799314",
+    "external-evidence/environment_read_default_types_negative.py": "dcf6f5b9b193f986c7724abb5325ed8f2480e1d8c7892708c5e0c6c3ca072402",
+    "external-evidence/environment_read_default_types_positive.py": "9f62b55a86119ceadac10d2aefcb489f3ec72cbb2fdfcdfcbbb45703af60386b",
+    "external-evidence/external-evidence/locked-geometry-map-cleanup-boundary-assessment-20261210.json": "ef683b82e6543689262f191e2d4358a226d1b22136d9e24c5b85ddbf366b4fe9",
+    "external-evidence/external-evidence/locked-geometry-map-next-selection-review-20261210.json": "dd136d08832918bb17c0a60efb587ee8679c3dfaa8fe6badf74bf06a30f16ce1",
+    "external-evidence/external-evidence/locked-geometry-map-python-code-parameter-primary-20261210.json": "5ba9fc9975cdd1ff6b998ba8088b026ae8bac83c0aca36457800252bec6bf9c8",
+    "external-evidence/external-evidence/locked-geometry-map-python-lop-metadata-path-decision-20261210.json": "bafe56fc7437c09eea065dbb961a1f5e918616ae59164e9efde708b1c8c3a32b",
+    "external-evidence/external-evidence/locked-geometry-map-selection-20261210.json": "16d31944c53d28307e0bcb9bfba2840c6f4a51f5639d1b87c7cc3691aadad28d",
+    "external-evidence/file_component_index_negative.py": "c64b2e24f6f0d47997da92a6379711c845c87539d29c0d97a4751b94b278fffe",
+    "external-evidence/file_component_index_positive.py": "ce96dad0ba3154450a5b197af4679f6e900a5dbf5fdda36b2c5c8e7c56cfbd2f",
+    "external-evidence/fixed_state_tuple_precision_baseline.py": "285104bd8fdb3ac5f7d93d80b472c07a2dd71c261d1a6c7d19b45501eaf64e1f",
+    "external-evidence/fixed_state_tuple_precision_negative.py": "e02f8a048c03c78041017c272a15a1e988d9743d15954e8e952c1e37cc7d3575",
+    "external-evidence/fixed_vector_length_negative.py": "b935e5e8159b04998500b73014643ecbc2e8f12d51f08d071c475c91c63ab0dd",
+    "external-evidence/fixed_vector_length_positive.py": "8a26c4211136e8e94154b1c36c92ec6cc81c49761af0b8e3d4a5c65d20ae4205",
+    "external-evidence/float_constructor_tag_mappings_negative.py": "50fb58de70305c27dede7364fa3ded51413d6d656d0b1e9ba2b121785786b5c5",
+    "external-evidence/float_constructor_tag_mappings_positive.py": "5e69502ea6f51d0bbf7467be5dcf5a7742fa2a47e8347d38c6eb6a10ee107c15",
+    "external-evidence/folder_label_indices_negative.py": "fd7fba4c7e2eef3ce0a925075a7dc3a88656c56f80b43c9dc3dd963bb715068b",
+    "external-evidence/folder_label_indices_positive.py": "f240e5bf5d03801d22ddd4e0d84491160da028e507702c9447d6a9d4e63ace34",
+    "external-evidence/geometric_predicates_negative.py": "edfd2ae84202ca91175a7e554743ce25e38a164481bb351deed2a628a9579cd6",
+    "external-evidence/geometric_predicates_positive.py": "5446efc0a3081ed68e05d849324b1016051406d01190459062f63089b52766f3",
+    "external-evidence/geometry_attribute_buffer_negative.py": "5d1fa576b13c5c1e62eba4acde9ddf609381763abcc18f2a4bfb4d477dbd25d5",
+    "external-evidence/geometry_attribute_buffer_positive.py": "4b56e53d7b0f6cc566a82f83ee995f8758956104931e3827014636cab5f68b79",
+    "external-evidence/geometry_binary_attribute_reads_negative.py": "a1c8e2ad6dd8adf9e602c9060296e1257d613de83e423a5e982c81964ce96afe",
+    "external-evidence/geometry_binary_attribute_reads_positive.py": "44e67fd0d58e1c5fc6bd3676c5908c2e4db19e38e735dca92281ab4826ba2032",
+    "external-evidence/geometry_delta_buffer_negative.py": "1c69f8aecd2f658c93434002d353b9893caf02d5b8cb7d6437129b109124e63f",
+    "external-evidence/geometry_delta_buffer_positive.py": "e54cd7cfcba066787ee922dbcb47fa111e2c38207c813e20f7f1d94e338c24e2",
+    "external-evidence/geometry_group_transfers_negative.py": "f33646a9c769af1e153be2bc313e23cece4bad80ca4276813241a9779e24e92a",
+    "external-evidence/geometry_group_transfers_positive.py": "b07e072a003a2d4141ffd8d1e9b439ae261baf9bb92a00bf7acfb5d63f0488c6",
+    "external-evidence/geometry_normal_tuples_negative.py": "d99b5da4dbf2304e9ba7f39a1e2e2856c5a2fb3891d40e2e94bcc7fa29416ba9",
+    "external-evidence/geometry_normal_tuples_positive.py": "c1b8d31a899edf1f04d8a2436229bd2052764700eebd2e21d91ecd2cb5da4c95",
+    "external-evidence/geometry_selection_patterns_negative.py": "1af243f4d6e4f7adfd5335099b3f4ec4da0f86d1469b1575fd4381104ad19309",
+    "external-evidence/geometry_selection_patterns_positive.py": "9e6373a434e0a70d83f439625fbd3af371faebd201d0e09162d5fd95cba23bb4",
+    "external-evidence/identity_z_axis_negative.py": "81aa90de7e44baa29b70ea1b55b87290ea96397a7cc014d800b1a1683988671b",
+    "external-evidence/identity_z_axis_positive.py": "b588ce0a7ec00f45944dc259bf2052dc0fcfb86a2825632bbb836728ed0b6bda",
+    "external-evidence/image_layer_buffer_negative.py": "48eac5fc9c4421cbdb0178f8bd557eb4880356301a39be8a222690f11df32691",
+    "external-evidence/image_layer_buffer_positive.py": "1d321b7f623357cacfc5ce0e027d388122e8c31fb5bd21998b01a96ee70d3a63",
+    "external-evidence/image_layer_coordinate_precision_baseline.py": "ff74b6adcb80cae908eda7456fb6e5e2f03ae8cc3f01e2e677e90e837a75d5aa",
+    "external-evidence/image_layer_coordinate_precision_negative.py": "9ae7bddb8dcf27fe29e765dfcc9624a675ab19d7b4cbb01cf4e594ed70aa44a6",
+    "external-evidence/image_layer_metadata_precision_baseline.py": "dcf4f26b7cae7949ded64a0fd7a6b49cbd0bfb77379f78a8e86eb40e6ba580d4",
+    "external-evidence/image_layer_metadata_precision_negative.py": "a88f10fbcc03676b5fd8756ef620c23cf1c23953aa59b56fcfc0f2e9bec0857e",
+    "external-evidence/image_save_flip_negative.py": "4e4e63b6769a344a2e56771cc64ff2173c699f4163ad67e706ec478c87424651",
+    "external-evidence/image_save_flip_positive.py": "5dfbeb156aa83e25ca6c1f80a9468ac8f285365434ee60a411721a61591fc2e1",
+    "external-evidence/implement_locked_geometry_map.py": "adfb4817167168209fd546e01527f65b269bdef7d581992475ff07bc913ca547",
+    "external-evidence/install_and_check_locked_geometry_map.py": "7b44ea4fb623488994b8b41b9b2a43f622a985c9fedf3e7a562d3638123d7ca1",
+    "external-evidence/local_transform_keywords_negative.py": "1e3581ca83690de21507c011f2ccccf99ab141bf9f474f9fe502274ff14a5193",
+    "external-evidence/local_transform_keywords_positive.py": "875603900f4cd7c523d1ac4c0ad21e2397ec22c07a293cae4b7a51952b07bc37",
+    "external-evidence/locked-geometry-map-36b1456b1d434fe0be521072007d3c20/native.json": "a252e40439be23a64d8900cb1ad9fedd11725873a5cf6376ba86fb0ad77a4ecb",
+    "external-evidence/locked-geometry-map-36b1456b1d434fe0be521072007d3c20/native.log": "19abdaa716954afc7dff85b8544da7b1212730f39d86eebc1f32a7ca680aa8a0",
+    "external-evidence/locked-geometry-map-36b1456b1d434fe0be521072007d3c20/receipt.json": "6b954b30ff64216cd1d69b77e63bfeca91a8d3e9d9c76524c1bddb3cd2574eab",
+    "external-evidence/locked-geometry-map-additional-profile-diagnostics-20261210.json": "6c87cc6ba07b6f9b84fb53d7955c825a3c6f6111b40cf71f9a315a850ec1f713",
+    "external-evidence/locked-geometry-map-baseline-execution-review-20261210.json": "126b6a1999e584f8eac2e24cf734d90a15b9631ea6faf36c0f9d4a44d6ec922a",
+    "external-evidence/locked-geometry-map-baseline-inputs-20261210.json": "d73012b28f891111b48287aaccb97a9759a1242023bd1bf7eb916cd5542df2b6",
+    "external-evidence/locked-geometry-map-baseline-installed-20261210/report.json": "b55f002fa373584ab542fe9048500ab0391c24310e402137c079a14bf7e6d532",
+    "external-evidence/locked-geometry-map-baseline-installed-20261210/stderr.txt": "5a929420c03a005c0ca3e68eb06ac32a3105d1a782e52d3253a05914bd0cbae3",
+    "external-evidence/locked-geometry-map-baseline-installed-20261210/stdout.txt": "41a7ebd55fa5517795054d1cc32bdfe569bfea0c0e3de66a36502e55852e681e",
+    "external-evidence/locked-geometry-map-baseline-outcomes-20261210.json": "eba4369c7a97f87aa9a9d076f8ca698230346d043309eb5c17deefa26ccc758e",
+    "external-evidence/locked-geometry-map-before-cleanup-isolation-20261210/locked-geometry-map-native-inputs-20261210.json": "8898ec1487726ad3f9004a4328439108011b700041c0bf32c90e60ca66c09aa6",
+    "external-evidence/locked-geometry-map-before-cleanup-isolation-20261210/locked_geometry_map_native.py": "a2d34d6e49ed83d61cfd647ca92fc1eba95e093c830fcc4dc8fc4065b370463a",
+    "external-evidence/locked-geometry-map-before-mutable-map-fingerprint-20261210/locked-geometry-map-outcome-review-20261210.json": "309adedb357f726ae26e9b66c7be249816ba14296453f1a036b5aeeb0ead2189",
+    "external-evidence/locked-geometry-map-before-mutable-map-fingerprint-20261210/record_locked_geometry_map.py": "57769bd52ff4f0521765625a835ba3326127078098f4b7bd7d3bd05d76e97011",
+    "external-evidence/locked-geometry-map-before-postcheck-error-recording-20261210/locked-geometry-map-native-inputs-20261210.json": "acf6e2e2133d26097de828845e898fa7314f2d8d05cf2f3c10bd2186769c5798",
+    "external-evidence/locked-geometry-map-before-postcheck-error-recording-20261210/locked_geometry_map_native.py": "3df01bac180672ca20ea5b7739286224ce8a38d5e445b15d8a08fd20107e5b01",
+    "external-evidence/locked-geometry-map-before-raw-geometry-capture-20261210/locked-geometry-map-native-execution-review-20261210.json": "51b43daf95bb904fc7371560ca98855f7155acc2b59dc0f7ee6722dfe6b200df",
+    "external-evidence/locked-geometry-map-before-raw-geometry-capture-20261210/locked-geometry-map-native-inputs-20261210.json": "554fa474f5860b7c44cf23f4b999d1374b7fa6fb6e660b9d4f71a3fd3540ca68",
+    "external-evidence/locked-geometry-map-before-raw-geometry-capture-20261210/locked_geometry_map_native.py": "1a6f70b7eb7f1cbac5d788bdf52f4a358838ecee3a9b81f8887c6dee5fb3d3e8",
+    "external-evidence/locked-geometry-map-before-raw-geometry-capture-20261210/run_locked_geometry_map_native.py": "91132d2977530a4db0dd0894244b6555ce07546198b6127ffdca1183df87cb61",
+    "external-evidence/locked-geometry-map-candidate-installed-20261210/report.json": "7e788961f76780ef0a3241dce9e815b4171cd41769eeccf62d1babe74477f6ad",
+    "external-evidence/locked-geometry-map-candidate-installed-20261210/stderr.txt": "63a8b454d21e0e904fcfa2dfeff113e48b406f872b1a65020bdbbd1ff56d6106",
+    "external-evidence/locked-geometry-map-candidate-installed-20261210/stdout.txt": "b03b99f76b1d2f838802300d7d603aeea50531cd272bf498cb1cad955243f8ac",
+    "external-evidence/locked-geometry-map-candidate-installed-execution-review-20261210.json": "bd42461676070059b1263022053219cfe48b3e4314fe8d81730a970099782ffa",
+    "external-evidence/locked-geometry-map-candidate-installed-inputs-20261210.json": "47c5160e4a1a441edf2db0ceed0f2d5786896964d6cb33f00f357990f82a045f",
+    "external-evidence/locked-geometry-map-composite-native-20261210.json": "0ad3f050490caea9acdf01e4bef332cafba64e83084a1cf059180fd403a09db5",
+    "external-evidence/locked-geometry-map-default-regression-installed-20261210/installed-callers.stderr": "1ba8f03f956f1bab6283cd864c8333eb33805322c0b707e5e1f87f39ceb80bce",
+    "external-evidence/locked-geometry-map-default-regression-installed-20261210/installed-callers.stdout": "77ebd4af4cdc3a4400446902340dd0c4bc319e8c9138bdf07a8f7573906f64f1",
+    "external-evidence/locked-geometry-map-default-regression-installed-20261210/report.json": "68fc4b5b6efbced8ef06eadd09b6f0527044992f25a1d2540e7cad4d0275f29e",
+    "external-evidence/locked-geometry-map-final-regression-installed-20261210/installed-callers.stderr": "ed11a27b0cb9244fe68fb8536cc3a64a9bb82d4086a9494b9b2a465eacd01caf",
+    "external-evidence/locked-geometry-map-final-regression-installed-20261210/installed-callers.stdout": "3ed051e29ec8faba6d42e0e0b90d04a0a2e1fc7b43fe59a460c87dd3733dca40",
+    "external-evidence/locked-geometry-map-final-regression-installed-20261210/report.json": "ba8d0eb38997bb2713cfe02fef61db4f7f26d5ebae56681170a08181949f0071",
+    "external-evidence/locked-geometry-map-global-a3d7c764f0394cff82e8dc45b73b9020/native.json": "b67c1e1b6c95eaa97a3b6176a86ece1f9ef3f77e50f84b5b666e2a1f9b19fbb8",
+    "external-evidence/locked-geometry-map-global-a3d7c764f0394cff82e8dc45b73b9020/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/locked-geometry-map-global-a3d7c764f0394cff82e8dc45b73b9020/receipt.json": "07400645ec94fbb7e64adcec07e274a42e7d845a4f7a7d87e37f9f13fea0843b",
+    "external-evidence/locked-geometry-map-global-native-execution-review-20261210.json": "14fcd20675252665ce7fa9fd11dd2c6b46ed2424350ec1d554e0e1ec2a51d01c",
+    "external-evidence/locked-geometry-map-global-native-inputs-20261210.json": "5591ece665e6dadf55fa859219ef5d0c6d432b05f7a10d21c08cbce9e9aa04e8",
+    "external-evidence/locked-geometry-map-global-native-run-result-20261210.json": "d40aedc09f3c92cc3e8479fef5fdbff3a3f46a63dfae9f593d919b7f6afab502",
+    "external-evidence/locked-geometry-map-implementation-inputs-20261210.json": "5f267384f0136c912c05ad2094093565a77dc77c6b9f08282926e94014906724",
+    "external-evidence/locked-geometry-map-implementation-review-20261210.json": "b277f312a13bc44132aca479390b6c58e72d4ebf8aa8fe5e3157483bb596b09e",
+    "external-evidence/locked-geometry-map-install-20261210.json": "9fd5dc32215d1af30629351bb552667599d7de5a5d6e2e3ac4254a3adc749ef5",
+    "external-evidence/locked-geometry-map-installed-final-fixtures-20261210/check_callers.py": "45fb02fc5f776aaf50282b1c748f553201461b6e8c7baa8a3f9313e96e1744b9",
+    "external-evidence/locked-geometry-map-installed-final-fixtures-20261210/expected.json": "0ae1a7d42bcd001889f6b0b2ecf115eb2a80eedeaaeff920db890d47027b7bf8",
+    "external-evidence/locked-geometry-map-installed-final-fixtures-20261210/locked_geometry_map_negative.py": "9f2f3f5b1bfd4a6b23cf3ebb8c1e82f66e412265da77f9c58f3d13b33948a96c",
+    "external-evidence/locked-geometry-map-installed-final-fixtures-20261210/locked_geometry_map_positive.py": "973af1e915b52cc46c5c4e2ddccd5594c11621de15082712a3334976d3de8415",
+    "external-evidence/locked-geometry-map-installed-final-fixtures-20261210/mypy.ini": "c650fcb12279a925ed71de92965c253f5ef933b384d27c4b17cfbb831629b387",
+    "external-evidence/locked-geometry-map-installed-outcomes-20261210.json": "78425e01547cea886c33c26ff69664c18921ff529edf6146f65f9eb36a3e8bcd",
+    "external-evidence/locked-geometry-map-issue-readback-20261210.json": "d2ebf5073f3f8be4218d91ac486e3225c046d9c07bf8f01690ef90cf43d067a7",
+    "external-evidence/locked-geometry-map-native-execution-review-20261210.json": "1d2130acd8a7f07d9babfa3aa3e5941f2989a3f2bda766fb50d3ee1225ee189d",
+    "external-evidence/locked-geometry-map-native-inputs-20261210.json": "95cecc1dcf92cbfd73d1dd5562193b3cc533c3ad1c890ccb1b5e0fec1a36e9c3",
+    "external-evidence/locked-geometry-map-native-run-result-20261210.json": "d4311fee044d6e5d303b085134ccdfdd47a95f70de8ee7aab7ce81321bce1ca6",
+    "external-evidence/locked-geometry-map-node-cook-before-scope-cleanup-20261210/locked_geometry_map_node_cook_native.py": "e7f90a20efdc1df84eeb632d1978612d918913dd8a35a6cac7d87812c3a03829",
+    "external-evidence/locked-geometry-map-node-cook-e586283e0bc5480e95ef656349484373/native.json": "ce27a32478a90a14e6a49da6d4a61f0ac527dd0b88ab05162199f4ed7d184dd5",
+    "external-evidence/locked-geometry-map-node-cook-e586283e0bc5480e95ef656349484373/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/locked-geometry-map-node-cook-e586283e0bc5480e95ef656349484373/receipt.json": "ad3268320e2d1a71e75312436d6665c55710d5f43b856f04713a677c4ff38c8f",
+    "external-evidence/locked-geometry-map-node-cook-inputs-20261210.json": "b192d2f542e07fd3ce9fa791b6811b8eac8b25d6265675cd716132f65ae8d5eb",
+    "external-evidence/locked-geometry-map-node-cook-native-execution-review-20261210.json": "a6f685832192011a086dfb5f74151712f7084dabac6830809da4f45433dbee2f",
+    "external-evidence/locked-geometry-map-node-cook-native-run-result-20261210.json": "d635a24d120f4131e543257ced50d4ffbcb54d871b3cc3c5b8ae82e6a86fe0d6",
+    "external-evidence/locked-geometry-map-outcome-review-20261210.json": "cfb4a24b8efa5ebcfa42e7bc0497ed83b3ba7438716e107f068a4015ec0fb048",
+    "external-evidence/locked-geometry-map-public-map-preimage-20261210.json": "d020425181d96d88a620fd4ec6f7145aeaed9921cb25e915ac5e3480debb5efd",
+    "external-evidence/locked-geometry-map-publication-body-20261210.md": "b427274a7631e87f72d61598843a59d40047f212b9a5a219ed382dc6b5dfdf11",
+    "external-evidence/locked-geometry-map-publisher-preparation-repair-20261210.json": "157376babd5a3c3bd600038d7b132ffae9c01200419a068f9958dcf8a478ed5e",
+    "external-evidence/locked-geometry-map-python-lop-primary-20261210/manifest.json": "6581a07ad0ca81286908eaff8a8820792009366c221bab72be354e8fc5e4a6ce",
+    "external-evidence/locked-geometry-map-python-lop-primary-20261210/pythonscript.txt": "e22e0cac2a698fe71688dcadc1cbe2d83092963aa78e79effa17c1477f7a1ac9",
+    "external-evidence/locked-geometry-map-wheel-20261210/overlay-merge-report.json": "731c2bd1a4e3cd9f12984a4c063f4c34b9bff5d97f8bc4c6ec311fc43760d51c",
+    "external-evidence/locked-geometry-map-wheel-20261210/selected-overlay.pyi": "396665f46c7868182e9383063d263b523f1d59e02e9b9365d188e5f76845a0d4",
+    "external-evidence/locked-geometry-map-wheel-checks-20261210.json": "4ce53dfd3f22a1905ae4acc5f622bf1a887248dbd55f9d918187e3b869fcebc3",
+    "external-evidence/locked_geometry_map_global_native.py": "6ae171e0364f66c87ec08c32b39e69fa9289931268695fd534a340e0dd1ad891",
+    "external-evidence/locked_geometry_map_native.py": "cda239a7a4524884247b80316c242cc42c2139ae7c662212a1117ada80f43c83",
+    "external-evidence/locked_geometry_map_negative.py": "9f2f3f5b1bfd4a6b23cf3ebb8c1e82f66e412265da77f9c58f3d13b33948a96c",
+    "external-evidence/locked_geometry_map_node_cook_native.py": "9b45259222054c8ddf8f35ff2a3f4761f91f8d6d4b5c7f25da4eb2ee7f6f5892",
+    "external-evidence/locked_geometry_map_positive.py": "973af1e915b52cc46c5c4e2ddccd5594c11621de15082712a3334976d3de8415",
+    "external-evidence/log_file_sequence_controls_negative.py": "fe38ea08a56e52edf8c2ceafa7675278ce3e5fbf0549159cf20da701a60a73cf",
+    "external-evidence/log_file_sequence_controls_positive.py": "1483ce6a0798b1e397804fe5360bc3740ecae628583743353354c2d3d908834d",
+    "external-evidence/lookat_negative.py": "62af7dc04b97f62e1b6efe43258118672f778b72d737ccace731b8fbad2f9041",
+    "external-evidence/lookat_positive.py": "c95274193a35c9090db850739701d5a47316720d4de3c82b78be238a3d6cc1c9",
+    "external-evidence/lop-context-option-map-default-regression-installed-20261210/report.json": "4e5c52f1677d50d3229b57b9fcd2d25d3b71f3664f4b0027fab9d2193cb72043",
+    "external-evidence/lop-context-option-map-final-regression-installed-20261210/report.json": "2091a79c0cc6e4cdba3aa02d53d99aba9ef0834e637e55a90d2d56bfac94e2e2",
+    "external-evidence/main_thread_variable_wait_positive.py": "f622139abac3ec732893d0cdaa25ee0b3df1fce3ca506343b67b6365f7bcf15a",
+    "external-evidence/matrix_binary_negative.py": "2446600093650435dac12598d271ee1b83ac3b973284e9206851b4c2b08c86e2",
+    "external-evidence/matrix_binary_positive.py": "6ef0129d56ab26d1881ec17eae205754022670db6fbb773dd98041bd2602bdef",
+    "external-evidence/matrix_flat_constructor_negative.py": "e03d1beb99cfce943b4efbd39bf64cdfe7ad7cd2e2b387f4085ae61096788d2a",
+    "external-evidence/matrix_flat_constructor_positive.py": "bdbbb3f1c6ad802bb180ae8c1bf4ef543d49c765f1f4d144ef4184101935205f",
+    "external-evidence/matrix_reset_negative.py": "9545e69894d41bb80f65a038fa9f1d1df054a26be35cb94dad19f693f7c3edbb",
+    "external-evidence/matrix_reset_positive.py": "762d33787c015967c6d3e89ff275a748676ddaf75d03ba2bb144d423189cfb51",
+    "external-evidence/nanovdb_buffer_negative.py": "7e6f12c7554b662642c1594fb15ea31558aa101e1312fcd84d369e732f6bf612",
+    "external-evidence/nanovdb_buffer_positive.py": "bdad20d678c208c6a90f16bbbd54bc7bdcd0678ec09dd92a381f4c13e03fd07a",
+    "external-evidence/node_clipboard_generator_negative.py": "b019dcf468cfb92a8a1cfa244dcae494edff36b1a82a1d2a939ab3989c12ead7",
+    "external-evidence/node_clipboard_generator_positive.py": "8ef9fd8380fcaa548b275f0f8b2c023e9252d4ab6d07556851c344919473d8b8",
+    "external-evidence/node_delete_empty_sequence_negative.py": "af730b1f4ad954f66037e26e138b516b288f0b993a7ddec785b6f4adf87abd78",
+    "external-evidence/node_delete_empty_sequence_positive.py": "d78110e78575cf5c15b20c30c5847b226af9ad4a13f8b449ecfddc5363e19f1c",
+    "external-evidence/node_type_lookup_argument_forms_negative.py": "19f720dff4c9a89fae7b32781dccc6f99dc840a639d60947a6a64548b5af0211",
+    "external-evidence/node_type_lookup_argument_forms_positive.py": "6aed33337cc34829dae4b4a6bd2778a8a8f71dd463efec016d7963fe648b23e0",
+    "external-evidence/numeric_comparison_negative.py": "94e82f721a32d3c3639899c4ad18881063f3bcd8241c990c8b8d89a054d6896f",
+    "external-evidence/numeric_comparison_positive.py": "0cf772bf377c46e795d0068a9831f1c367cda5c718cf5be1dd809976ff162237",
+    "external-evidence/oriented_rectangle_sequence_controls_negative.py": "bf8aa2e730d1cb8947d05ca5221b4f0104be8b7d5a3c9d87c51050a01a9fe8d2",
+    "external-evidence/oriented_rectangle_sequence_controls_positive.py": "cf6abe5e5077953425fde4c1c4ffcad0ecc90a718144467c6a68aa1fb2963869",
+    "external-evidence/pane_grid_components_negative.py": "5cf04e3023a6768f603c806ff36ef71dc4cab58a1ed65de9a7cebc1018065559",
+    "external-evidence/pane_grid_components_positive.py": "7c0d0525c3b61d01f623d4e9166950bf5fa16c211ce1018ea9818351c61e4d86",
+    "external-evidence/parameter_callback_contract_negative.py": "fc72b6b1c6e7459c9acf941e2298fcfdbbb5e478d6f5bd815bc539025b3a9c2a",
+    "external-evidence/parameter_callback_contract_positive.py": "314811e707f6a9031c0ced36150c46c6bdac938a53ca0a347adbfeb614c949e7",
+    "external-evidence/parm_template_tag_mappings_negative.py": "94fb97b5a2bdcf3ff36a581aa987e9e8942fdeeb24a76269967868612e1aa14f",
+    "external-evidence/parm_template_tag_mappings_positive.py": "52e1b32b39f0ff5f37e974094afd60a942dc056dcc0c1858963bcf6e9ff17a61",
+    "external-evidence/pdg_attribute_owner_dictionary_baseline_draft.py": "7188e0fc02c7c6c0ea8c9e086b9851644dd13019fcb6fb7a35186c8112c8c994",
+    "external-evidence/pdg_attribute_owner_dictionary_compatibility_draft.py": "a73303123b109fb6b6ea1faa9b0af8fd415dc302c37b81b019709b5dc54fe3f9",
+    "external-evidence/pdg_dictionary_default_negative.py": "2fbcd169b837b8fb10bd8514ceeb8d0d31e7badb2bdcd671fcb3142f72291391",
+    "external-evidence/pdg_dictionary_default_positive.py": "5b4b19b81c1f9f8145e9bbed1c24b12bb17f797c77789e5d447ca91bb8cad532",
+    "external-evidence/pdg_dictionary_mapping_baseline.py": "a7b25a7f83189cd1f7bc911830f44317a60aa71eb34c1a871fca7308f1193293",
+    "external-evidence/pdg_dictionary_mapping_compatibility.py": "fa7fbd6c83514c7586ebd227481b3dafeb0981316c944ce6560dcae47803ac80",
+    "external-evidence/pdg_dictionary_mapping_inference.py": "a6b16f6535079c83c56c099216f58d372e1c09e775528510d8a2fef03c4e5854",
+    "external-evidence/pdg_dictionary_nested_mapping_baseline.py": "abd8d3e6b2b387b5d7a27b552b66194a3e75e5a538b28da871f000c61c7776da",
+    "external-evidence/pdg_dictionary_nested_mapping_compatibility.py": "bc8f7ea069391cbd8406ac60a716594cd9614e4c3cf7121d38a1a063773d5b23",
+    "external-evidence/pdg_dictionary_nested_setter_baseline.py": "50e722288ee6f679eb850c7a3a81cbd1977e35761f3160e9873f4d673a55802d",
+    "external-evidence/pdg_dictionary_setter_mappings_baseline.py": "c4a3836e0355a65e253062d48b8094ec7d4996f56327ea3d96e6824a8b3c259a",
+    "external-evidence/pdg_dictionary_setter_mappings_compatibility.py": "7f8bfc97cbb052c157fd626097e580edefec9e82a664c4f7aae9c930e3d27d0e",
+    "external-evidence/pdg_dictionary_setter_mappings_inference.py": "a9e48171af83ce25b9423a57c132e12da0a251f74d33945f81e144bd9b8f00af",
+    "external-evidence/pdg_dictionary_views_negative.py": "473a27207623a17c7250ab569f9538982d4332dcaaf75d6a2b87f91fe4928aab",
+    "external-evidence/pdg_dictionary_views_positive.py": "b1f6911cf075417a46c0cc17fe2de880960799284a0c96e0d1824fa9a9916259",
+    "external-evidence/pdg_output_path_collections_negative.py": "0a3371c80feb60b0634da219fa2f5314880b184cd90f7ea10c346786eb9d54a5",
+    "external-evidence/pdg_output_path_collections_positive.py": "482872269af573ecec081d33b857375861ea44b64341bc5e2fff1409ceeb848a",
+    "external-evidence/pdg_work_item_command_metadata_negative.py": "0d93fba611d8d887b8cd14def5fb637ebecb1518065c786310bbb800b8fe5efb",
+    "external-evidence/pdg_work_item_command_metadata_positive.py": "79958fc011238e229c66769d51cf14b63507eb9e82c7f81f7f961c30c14f1711",
+    "external-evidence/pixel_event_tuple_precision_baseline.py": "992ed71a128c2e5750631e99da05ac7510946a84383ac2351cd2093f56e9c045",
+    "external-evidence/pixel_event_tuple_precision_negative.py": "0c7c2b6b3feaf70913242caff31cefb69d28fc63f2161b916b3422ac372ba766",
+    "external-evidence/plane_transform_negative.py": "e75cba8f346051ed479907fc8d8ebfdb04bf5d2b4039bb09c7d3d31807a7dd06",
+    "external-evidence/plane_transform_positive.py": "9a4c34e85a976bcf0dba64f160b9e7ca9c241153cc42e023ef682a5f4dfddf8e",
+    "external-evidence/polling_route_negative.py": "b7a1249da0db114634e3e89616a9ef84355c05e10fa6678bc66b2ef1a7ae08b8",
+    "external-evidence/polling_route_positive.py": "5d3c5b46dfa6fb6e2568c8cc75187e9e05028705cb8847b8d188686978d87085",
+    "external-evidence/prepare_locked_geometry_map_candidate.py": "eed86cb74be304b1858cd968b1b9bda71bedae0b8122b862d23d3b024f4fbf56",
+    "external-evidence/prepare_locked_geometry_map_installed_packet.py": "afd94afeb0746553c83a148541c94db4e6ccbb2573ae18e5f6bee82bdb9c0b4b",
+    "external-evidence/project_locked_geometry_map_candidate.py": "111678ed9542b0aaedbbac5edb7207c26a87c621af9f04772bb8cd6f291cc64c",
+    "external-evidence/quaternion_component_operations_negative.py": "ec795f453c9f7568919f3549fc5a5d8345a5d405858282f155f0b7aeee6f7e4e",
+    "external-evidence/quaternion_component_operations_positive.py": "7a06d0fccb436005bbb0f1bacf9b16acedf8766436ab2ea7affdd18c2ffbaf4b",
+    "external-evidence/quaternion_numeric_negative.py": "8153a37e7f4292246f2761eaf60925b8dec238de69f10b34856a0a2c97127f09",
+    "external-evidence/quaternion_numeric_positive.py": "773b15e354c360dddbeb7eeae164afa383389fb17785ec6cf6a43ef592648549",
+    "external-evidence/quaternion_sequence_reuse_negative.py": "8932f444bafc7fc1e9b714c8a86ed56d251d3b969526c38101389be938cac1f0",
+    "external-evidence/quaternion_sequence_reuse_positive.py": "00ae179f7d4e533a95ae288b7e5f14affb5beedc8bb1f7cab6d21b17b465d0eb",
+    "external-evidence/ramp_values_homogeneity_negative.py": "2e67c3264371d417dccaf27d535cdc0a4a2901abe940bb83dda9dcdbdc03d5ef",
+    "external-evidence/ramp_values_homogeneity_positive.py": "cbef1bb18c1073284c9b249e15af399f8713aeb98aa2d2366957f62478836c54",
+    "external-evidence/ramp_values_homogeneity_retained_positive.py": "4203abc3c635ee2b3e4c42c5d5a24c2f10d72f38cf5fc03452cb8888530b4885",
+    "external-evidence/random_seed_negative.py": "40c080fcbd2dca44a4ccdd784f6ec9856b296e619fa5163f79fafc246fd42ca4",
+    "external-evidence/random_seed_positive.py": "e116e425a27b5273bad4593fef79588311eb58ec6d5becc38f9b2856391cdfa8",
+    "external-evidence/record_locked_geometry_map.py": "28af689912770e2753b318db571ddab926846b183399e5e2d5428a4c3707f69c",
+    "external-evidence/remaining_constructor_tag_mappings_negative.py": "9b89e1df4d2be00b27ee3c2c3afb30e2158e5a1bced864a8ea7fc4c5c951e785",
+    "external-evidence/remaining_constructor_tag_mappings_positive.py": "cd8e0000513aebcb84fe0b90fbe5c2d60826df8e45a07dad01e479e2e5306055",
+    "external-evidence/remaining_template_map_arguments_negative.py": "888ba982358c1954f357de065f41373c3320c0eec74fcc3bf40b7061335731f9",
+    "external-evidence/remaining_template_map_arguments_positive.py": "9a5ebcb6e8703d65065f223032422002045b8430e6600d1947c5477186abb3f0",
+    "external-evidence/run_locked_geometry_map_global_native.py": "fd83cb2fb3ad4a6c9ff1dfe8cf5da3396d4d2dcb6b0e49f40387b62000fe2aee",
+    "external-evidence/run_locked_geometry_map_native.py": "24302a02d0ac28fe9e29e2a402792906777e60a653942882108ad768ebfec0e2",
+    "external-evidence/run_locked_geometry_map_node_cook_native.py": "3793108d8644c9351cd119956f1e8c1384487f5d31a7f8e5b9cb4c8e2c493685",
+    "external-evidence/scalar_math_negative.py": "54768ee685337067e5ab25997866c56a6fe76486083b2e8dcc99d593bd1e6105",
+    "external-evidence/scalar_math_positive.py": "80d4aebbcacf078cce0d40389c2c77bafee2259bdb339ac5d8e68c89be7139ac",
+    "external-evidence/scheduler_relay_positive.py": "141d907a59880d35d34bbec6113feffb176c065066990f2dd22114e8f9ee82f8",
+    "external-evidence/scheduler_relay_visibility.py": "996273561dea129c70aeb08777af93cb6b4966a4b63800eec8dbc8b49f1066ed",
+    "external-evidence/seven_constructor_tag_mappings_negative.py": "ebe3141ce9cbc0af38353ee3d7972243e26e1c7ca13da7646dedb1b19bff4b1f",
+    "external-evidence/seven_constructor_tag_mappings_positive.py": "2e5ca96c22c6a097298de7df90ba94e5346a52d267b72cbb63f3bb320df78586",
+    "external-evidence/stamp_value_overloads_negative.py": "e047663446ce6edf2772f0b5b47a0e5442e4af5a62650c6c27d22ddf475f1913",
+    "external-evidence/stamp_value_overloads_positive.py": "145583089de704555ea342043250ea8d654e3601a049b4be9883184fddb668d7",
+    "external-evidence/tractor_exports_negative.py": "4d0682b62f9174b03c8099cfd17591630f6bb260bcd26ede862e2aa23b32997f",
+    "external-evidence/tractor_exports_positive.py": "47c967ae18336fa0aeb93f129f5418773b73e0939ce94c8321baf2c4df684e70",
+    "external-evidence/transform_blend_modes_negative.py": "90600ff1385d90f81dba7899bffdc477183fac5d8b8cc00dfe84aea02cfa346e",
+    "external-evidence/transform_blend_modes_positive.py": "4a133754caa608670a54350486463e9321cc9fd2416110434fff5740b87e4368",
+    "external-evidence/transport_address_result_negative.py": "df55ccf6b6a8e56af906eb4b23698811fdf9c4e927f2fe4a60c253a51e94f597",
+    "external-evidence/transport_address_result_positive.py": "39b163cb9d334025c5071672c52b689e6971c9f6e0b6fa0bf5b6d4f5adc4ab08",
+    "external-evidence/transport_blocking_rejection_negative.py": "014565af86c0285f1cf57e7d2101927b6b564ec787244b014cf8b0efa013ade1",
+    "external-evidence/transport_blocking_rejection_positive.py": "53e87b175884d670d9235de9f645568197986aea0ef1d22c97f45c15c8a5a075",
+    "external-evidence/transport_eof_negative.py": "c99d1712657e3eab91871af58a905f15678a17350f380bac6e3d15424eb4d829",
+    "external-evidence/transport_eof_positive.py": "6d4d5fd58f7261798aa246e961256eebc7bf01887f71643fdd4739a308d31476",
+    "external-evidence/transport_inheritance_negative.py": "ece5a6b3b3acefcfd179fdf8fa82f4a728ebcaa22bcf630cd046a6608f263d10",
+    "external-evidence/transport_inheritance_positive.py": "7620eb6023caf705767d8ed7a857188416e4b9cb1cf65b85bcda444c0abf9b94",
+    "external-evidence/transport_timeout_negative.py": "b26a6dc3f62fc0bea3b46082150f81840452566e7d5a3ea2f9b8ab607f981edd",
+    "external-evidence/transport_timeout_positive.py": "2da676cf98582bc0a40d4fcf8576aa5cbfbec61989988688ce3f5fc5f5bf7ee8",
+    "external-evidence/variant_fallback_sequence_controls_negative.py": "c93a8e63f6ab540dc10fcbb682fc9e858955d0dddd99a96fa8441ba03d2c4712",
+    "external-evidence/variant_fallback_sequence_controls_positive.py": "33966c6d83d19edcb4988bda5dbdcd1b4c0430ba4104d8ec83fa97c7638a6dc0",
+    "external-evidence/vector_length_negative.py": "6cb9204ebaa949ad23331be339cd25c14e4159eb88796dc50b2314c712e2d173",
+    "external-evidence/vector_length_positive.py": "bffd4e38b7b275e875bbc15af32cfe198b1f43387507ff7bd45e12ade24f0036",
+    "external-evidence/vector_scalar_arithmetic_negative.py": "2a48052bdbb210f691e489b3857a320c89f3a78f756f4efd273a0aad1b24608c",
+    "external-evidence/vector_scalar_arithmetic_positive.py": "e30a71854ea7f4938516100f3c23b7efde332069197b56b1f67556592e18465e",
+    "external-evidence/vector_sequence_negative.py": "6178640c4b2a775ac4ea5b58468b9b4b23ff9aee0401ec382b9e0848c88a7b60",
+    "external-evidence/vector_sequence_positive.py": "55768718ce615a8c5351ab7b64d41169faaa2575cea383dae06168927a590a34",
+    "external-evidence/viewport_camera_tuple_negative.py": "14d1b1f365aebb2ba8d1e4f8891279bbd1701ab4ebcba7a9ce660ccda0215a3f",
+    "external-evidence/viewport_camera_tuple_positive.py": "2e6f0026028496f3fdc942da52452518c6e0bafe6384c2b3f1386feb16590e5c",
+    "external-evidence/viewport_dimensions_negative.py": "8235394bfb2bc90eb7c2f45f64561d6f2c7d3224c2aebc1c61f5ac67266783c5",
+    "external-evidence/viewport_dimensions_positive.py": "696835b1fde5c6f44cdeb695621c057d50f9fc30ac6866c58707e99f40886b8f",
+    "external-evidence/viewport_settings_vectors_negative.py": "ed2301283dbd6cfb49a9bc98d8e31ba5bb96b25927d12c6876af34e42c0abe32",
+    "external-evidence/viewport_settings_vectors_positive.py": "62705622a3d7285e04ddb57986d9a4dd715dd17c224cf3f9b4c9815320a648c4",
+    "external-evidence/volume_buffer_negative.py": "7bbe2b59e3ce66edd9884b7001c92cb1f873f40decf74327d88b4106ec17f23e",
+    "external-evidence/volume_buffer_positive.py": "c29ab13d1256ded5f65e8a2fca3ee2d797fa768fbe0efafdcfbfbae300a1788d",
+    "external-evidence/volume_index_tuple_precision_baseline.py": "4e91f052f83f958067aeff0cc3c9168258b04c210fd2b4a210a8bc74458af53e",
+    "external-evidence/volume_index_tuple_precision_negative.py": "8f619fe76864a2861b08178016f212bec70fc080bc8ea1e207344c724170e54d",
+    "external-evidence/volume_integer_extrema_negative.py": "512c0ae97a4a7c41086e8c764a8fbb3cefabb926303de2c6820a8bfec06eb53d",
+    "external-evidence/volume_integer_extrema_positive.py": "4ff06ad9064050871676184f56b5a81974fce0eefc7ee038b62f0815cc00d5ce",
+    "external-evidence/write_pipe_constructor_negative.py": "1595f33075162ee9d673b5366ba0fe134bbf5c5a549a58d53fba5f99298142ff",
+    "external-evidence/write_pipe_constructor_positive.py": "00a78fd03f34974502f2e6c73951374eb3efbbb542a4753617cf4e72647a5813",
+    "houdini/annotation_overlays.py": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1",
+    "houdini/annotations/hou.pyi": "3066dfb6cb3a7a5c0d1a998e2d5f0860c4e9c31427cb66bb0ff06927c2be6149",
+    "houdini/stubgen_houdini.py": "ae586a8bdb8194eb696177aadfefde29c264f932d497f4b7b9b1993b0930f4e8",
+    "houdini/stubs/hou-stubs/__init__.pyi": "e980b290c547d410a29472a64da1dc4fd43799fd45dc20175993de7fd26e9ba2",
+    "houdini/tests/integration/apex_mapping_positive.py": "18754fbb634c7984361b4643e9fb38fc3fafc0a0086d49c021f05f80709f89be",
+    "houdini/tests/integration/check_installed.py": "9183bda254a465b18b5a26f44881d71ac1ea885414593c10ad9ad0cb434d060f",
+    "houdini/tests/integration/geometry_state_positive.py": "d6548c8ca8130f9baf8eaece11bc3d141e70cd8a66b017d438a7ddb23fb5e41d",
+    "houdini/tests/integration/hmath_build_transform_map_negative.py": "09a34a0281951929cbe6e521590f2ecc8c9dcb56a775ef7447ebe318238cb637",
+    "houdini/tests/integration/hmath_build_transform_map_positive.py": "83eddcae0734bcdb76cdb72c8d15bf8058c3be50a2db8626205c495366fb3deb",
+    "houdini/tests/integration/hmath_translate_negative.py": "6726acc22b7b2485427fbab174a8b29074b67d26b25fd59575d8d45a06301174",
+    "houdini/tests/integration/hmath_translate_positive.py": "0ac79a4a359618fe574dff7a9c883884f248bc5545efd78af53bf367b75b2a43",
+    "houdini/tests/integration/hou_retained_cleanup_native.py": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+    "houdini/tests/integration/locked-geometry-map-expected-diagnostics.json": "0ae1a7d42bcd001889f6b0b2ecf115eb2a80eedeaaeff920db890d47027b7bf8",
+    "houdini/tests/integration/locked_geometry_map_negative.py": "9f2f3f5b1bfd4a6b23cf3ebb8c1e82f66e412265da77f9c58f3d13b33948a96c",
+    "houdini/tests/integration/locked_geometry_map_positive.py": "973af1e915b52cc46c5c4e2ddccd5594c11621de15082712a3334976d3de8415",
+    "houdini/tests/integration/lop_context_option_map_negative.py": "b7c4d725be28f18aa501fa4fd5d3fc549b92a196f3109ae23740b3c7c72d1f3c",
+    "houdini/tests/integration/lop_context_option_map_positive.py": "0a3ce8b03124d53105ae2ae316f8bc930ea71acff9110782a29bf8f4650df916",
+    "houdini/tests/integration/main_thread_forwarding_negative.py": "782a7a2d506bb5f31b5f86d4d280d738f96a46297fbbbbb9c6b36bc5f84c888c",
+    "houdini/tests/integration/main_thread_forwarding_positive.py": "a63b1c2a80e9401e0a9c1a5830ae0c04e37eac72b53cd592cb1f847c31deb1ba",
+    "houdini/tests/integration/mq_callback_class_exports_negative.py": "e357ebfd7aa7b0f30191cc3312c56c634d0379eed1f04944e1357a867b829b03",
+    "houdini/tests/integration/mq_callback_class_exports_positive.py": "ee8552dd94be9d78666a60892be70db3df3c044c26f15aa4e70b940902d3b3da",
+    "houdini/tests/integration/mq_relay_exports_positive.py": "b06ee7c8693b2f398135387c66121fb3149da013e59469a194edc845fc2ad743",
+    "houdini/tests/integration/op_verb_map_input_negative.py": "3c5a07781a6c5ac29b24b9b08d9f90b07712acff320eabbff5fb4884c57f7cbb",
+    "houdini/tests/integration/op_verb_map_input_positive.py": "202b683b95159bf6d32105d88e972d92349a074e59f12f34acc6f935a2162924",
+    "houdini/tests/integration/parm_press_button_map_negative.py": "c4fc118a7d2be03229616ef80c096a76ccd95fe22cc23d40f5271e1ef81d9ef5",
+    "houdini/tests/integration/parm_press_button_map_positive.py": "bffe896df1045692fcd36a0ff9f7500213b1d855192a1d6975cfaf4624f19a49",
+    "houdini/tests/integration/ramps_negative.py": "129a9d54496668bd68ff7b3ae6f183acb0cb080bb46d3ab271aec7ec5d39a300",
+    "houdini/tests/integration/scale_shear_negative.py": "fa6c66a39a8c08e0effd401e00f5fbd385f010c91b56fd64fad6bb451fc590bd",
+    "houdini/tests/integration/scale_shear_positive.py": "233d9df99fabf2cf2ceaafc142c820c45782cabb36133fc14f8ea34ee43ba1db",
+    "houdini/tests/integration/uniform_axis_negative.py": "e75320d103beb4d21fb6789192015c27fb7e7966f919f5725e9118905d8de31f",
+    "houdini/tests/integration/uniform_axis_positive.py": "42850e771039f4190bec47c8c8a594efa7ae7cf529a30400c39f2096c6d197d9",
+    "HFS/houdini/PythonScripts.txt": "10204ee5cd9a22ff9e9e8b3db5771a7b07ac84339eaac72c94614542d9194293",
+    "HFS/houdini/python3.13libs/_hou.so": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+    "HFS/houdini/python3.13libs/_pdg.so": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+    "HFS/houdini/python3.13libs/hou.py": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+    "HFS/houdini/python3.13libs/houpythonportion/Parm.py": "6a21dd970e03c6447d7d835888889820a23acfee2b8c50a81b0f1617ead1caf8",
+    "HFS/houdini/python3.13libs/houpythonportion/__utils__.py": "bcf45c642563f767698552e69e9c7ff09bf8445abd77f7f2076f8a787510b5be",
+    "HFS/toolkit/include/HOM/HOM_LopNode.h": "4a39dc3613f6472910a4dbc929039fba1da782d0af8645a0ef322fe3436c9b59",
+    "HFS/toolkit/include/HOM/HOM_lop.h": "a973edf3d3649cf1d54df80110ac25ac46aadeaeb51977a0aa6542d748d7b92a"
+  },
+  "next_action": "Select the next concrete public annotation-precision or unique-inventory completion task under sole medium review. Continue autonomously with managed generated-wheel validation and linear draft delivery. Keep all four milestones open,498 unresolved historical identities and the unknown full public unique denominator visible; preserve held UI/prerequisite limits and no merge."
+}
