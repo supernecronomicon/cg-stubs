@@ -79480,7 +79480,7 @@ class Ramp:
 
 
         """
-    def values(self) -> Tuple[float|Tuple[float, float, float],...]:
+    def values(self) -> tuple[float, ...] | tuple[tuple[float, float, float], ...]:
         """
 
         values(self) -> tuple of float or tuple of tuple of float
