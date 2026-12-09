@@ -1,0 +1,983 @@
+{
+  "schema": 1,
+  "actor": "root",
+  "role": "pilot",
+  "version": "22.0.508",
+  "task": "Check which arguments select agent layer bindings",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/669",
+  "passed": true,
+  "source_revision": "22e378640d3a4e90b78310c4ec0f46ee874c0548",
+  "selected_public_owners": [
+    "hou.AgentLayer.bindings"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "87c6b445094cd1106351f2e55c2c5e94146d9139f17d336c7a46610f1992e40d",
+    "plan_sha256": "4cb511bae1c3441dfc3306c8e5b974ee5987dd2247a26a62b5eb2b8f350f5d64",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "Node.children": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentRig.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentRig_swiginit": {
+        "builtin_target": true
+      },
+      "AgentRig.name": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentRig.transformCount": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentShapeLibrary.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentShapeLibrary_swiginit": {
+        "builtin_target": true
+      },
+      "AgentShapeLibrary.name": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentShapeLibrary.shapes": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentLayer.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentLayer_swiginit": {
+        "builtin_target": true
+      },
+      "AgentLayer.name": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentLayer.bindings": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "methods": [],
+    "cleanup": {
+      "environment_unchanged": true,
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true,
+      "errors": []
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "target_calls_expected": 3,
+    "target_owners_expected": 1,
+    "observations": [
+      {
+        "owner": "hou.AgentLayer.bindings",
+        "case": "omitted_control",
+        "observed_kind": "return",
+        "return_type": "tuple",
+        "empty_tuple": true,
+        "support_state_after": {
+          "rig_name": "owned_bindings_rig",
+          "transform_count": 3,
+          "library_name": "",
+          "shape_count": 0,
+          "layer_name": "owned_bindings_layer",
+          "names": [
+            "a",
+            "b",
+            "c"
+          ],
+          "hierarchy": [
+            [
+              1,
+              2
+            ],
+            [],
+            []
+          ],
+          "input_bindings": []
+        },
+        "finite_support_preserved": true,
+        "hip_dirty_preserved": true
+      },
+      {
+        "owner": "hou.AgentLayer.bindings",
+        "case": "integer_zero_control",
+        "observed_kind": "return",
+        "return_type": "tuple",
+        "empty_tuple": true,
+        "support_state_after": {
+          "rig_name": "owned_bindings_rig",
+          "transform_count": 3,
+          "library_name": "",
+          "shape_count": 0,
+          "layer_name": "owned_bindings_layer",
+          "names": [
+            "a",
+            "b",
+            "c"
+          ],
+          "hierarchy": [
+            [
+              1,
+              2
+            ],
+            [],
+            []
+          ],
+          "input_bindings": []
+        },
+        "finite_support_preserved": true,
+        "hip_dirty_preserved": true
+      },
+      {
+        "owner": "hou.AgentLayer.bindings",
+        "case": "explicit_None",
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exact_TypeError": true,
+        "overload_dispatch_TypeError": true,
+        "exception_text": "in method 'AgentLayer_bindings', argument 2 of type 'int'\nAdditional information:\nWrong number or type of arguments for overloaded function 'AgentLayer_bindings'.\n  Possible C/C++ prototypes are:\n    HOM_AgentLayer::bindings() const\n    HOM_AgentLayer::bindings(int) const\n",
+        "support_state_after": {
+          "rig_name": "owned_bindings_rig",
+          "transform_count": 3,
+          "library_name": "",
+          "shape_count": 0,
+          "layer_name": "owned_bindings_layer",
+          "names": [
+            "a",
+            "b",
+            "c"
+          ],
+          "hierarchy": [
+            [
+              1,
+              2
+            ],
+            [],
+            []
+          ],
+          "input_bindings": []
+        },
+        "finite_support_preserved": true,
+        "hip_dirty_preserved": true
+      }
+    ],
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "hip_dirty_before": true,
+    "constructor_setup": {
+      "owned_rigs": 1,
+      "owned_libraries": 1,
+      "owned_layers": 1,
+      "finite_support_state_before": {
+        "rig_name": "owned_bindings_rig",
+        "transform_count": 3,
+        "library_name": "",
+        "shape_count": 0,
+        "layer_name": "owned_bindings_layer",
+        "names": [
+          "a",
+          "b",
+          "c"
+        ],
+        "hierarchy": [
+          [
+            1,
+            2
+          ],
+          [],
+          []
+        ],
+        "input_bindings": []
+      },
+      "setup_owner_credit": 0,
+      "readback_owner_credit": 0
+    },
+    "omitted_and_integer_controls_passed": true,
+    "explicit_None_accepted": false,
+    "explicit_None_refused_with_TypeError": true,
+    "all_results_captured": true,
+    "diagnostic_limit": "One owned empty in-memory layer: omitted argument and integer zero controls, then explicit None. Every return/exception captured before support readback. Narrow existing parameter to int only after both controls succeed and None raises exact TypeError; preserve Optional if None succeeds. No setup/oracle alterations. Empty tuple controls prove no nonempty filtering or shape binding value types. Finite names/counts/input vectors only, not full state/identity/crowd behavior. Three constructors and support readbacks add zero owner credit. No files, nodes, cooks, external objects or retry.",
+    "hip_dirty_after": true,
+    "hip_dirty_preserved": true,
+    "input_preservation": {
+      "houdini/annotations/hou.pyi": {
+        "expected_sha256": "2d8324a2776aa29da68d33b93103bc798fe56e13009cd72f7fb2449fdad26ac3",
+        "passed": true,
+        "observed_sha256": "2d8324a2776aa29da68d33b93103bc798fe56e13009cd72f7fb2449fdad26ac3"
+      },
+      "houdini/stubs/hou-stubs/__init__.pyi": {
+        "expected_sha256": "3b48afe96f3bb7ab6c0526528ce2aa08dbe02fb04e6607972af39bd8235ad1a6",
+        "passed": true,
+        "observed_sha256": "3b48afe96f3bb7ab6c0526528ce2aa08dbe02fb04e6607972af39bd8235ad1a6"
+      },
+      "houdini/annotate/public-integration-map.json": {
+        "expected_sha256": "07c9ce1b6350700cb66e58c05a4d70b612aab4368f4db9f966f2429bceecd4eb",
+        "passed": true,
+        "observed_sha256": "07c9ce1b6350700cb66e58c05a4d70b612aab4368f4db9f966f2429bceecd4eb"
+      },
+      "repository/docs/adr/0001-houdini-integration.md": {
+        "expected_sha256": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471",
+        "passed": true,
+        "observed_sha256": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471"
+      },
+      "HFS/toolkit/include/HOM/HOM_AgentLayer.h": {
+        "expected_sha256": "7458e857310d744b91d9f59440a2444653702a3d03ae31f5ad55c177c09b6719",
+        "passed": true,
+        "observed_sha256": "7458e857310d744b91d9f59440a2444653702a3d03ae31f5ad55c177c09b6719"
+      },
+      "HFS/toolkit/include/HOM/HOM_IterableList.h": {
+        "expected_sha256": "5025c96693695a6dd581810192fb5583f09fa42b1455713a1915c7a749a46609",
+        "passed": true,
+        "observed_sha256": "5025c96693695a6dd581810192fb5583f09fa42b1455713a1915c7a749a46609"
+      },
+      "HFS/houdini/python3.13libs/hou.py": {
+        "expected_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+        "passed": true,
+        "observed_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "HFS/houdini/python3.13libs/houpythonportion/AgentLayer.py": {
+        "expected_sha256": "4ecfff6bcc392f24b19bc0b573eb29e3ee6c4ecfd78fab9c97cf7eee5eb9cfd9",
+        "passed": true,
+        "observed_sha256": "4ecfff6bcc392f24b19bc0b573eb29e3ee6c4ecfd78fab9c97cf7eee5eb9cfd9"
+      },
+      "HFS/houdini/help/hom.zip": {
+        "expected_sha256": "ae2f56f5d23b6569a3302aafd84854ee0c88165e825f0f6485cca9a94fefd03f",
+        "passed": true,
+        "observed_sha256": "ae2f56f5d23b6569a3302aafd84854ee0c88165e825f0f6485cca9a94fefd03f"
+      },
+      "external-evidence/agent_layer_bindings_argument_native.py": {
+        "expected_sha256": "87c6b445094cd1106351f2e55c2c5e94146d9139f17d336c7a46610f1992e40d",
+        "passed": true,
+        "observed_sha256": "87c6b445094cd1106351f2e55c2c5e94146d9139f17d336c7a46610f1992e40d"
+      },
+      "external-evidence/run_agent_layer_bindings_argument_native.py": {
+        "expected_sha256": "52f02505e5b3b4e394154009fd44cfd77368e7a2b8c8d7bf3a750bea989afcf3",
+        "passed": true,
+        "observed_sha256": "52f02505e5b3b4e394154009fd44cfd77368e7a2b8c8d7bf3a750bea989afcf3"
+      },
+      "external-evidence/run_ui_prerequisite.py": {
+        "expected_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124",
+        "passed": true,
+        "observed_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124"
+      },
+      "agent-tools/houdini-licensed-run.py": {
+        "expected_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c",
+        "passed": true,
+        "observed_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c"
+      },
+      "houdini/tests/integration/hou_retained_cleanup_native.py": {
+        "expected_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+        "passed": true,
+        "observed_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024"
+      },
+      "external-evidence/agent-layer-bindings-argument-priority-inputs-20261209.json": {
+        "expected_sha256": "97a5b59f09f4dd3f3f8aac0070d602a163386696a36b3262716a0d1f8136c2c7",
+        "passed": true,
+        "observed_sha256": "97a5b59f09f4dd3f3f8aac0070d602a163386696a36b3262716a0d1f8136c2c7"
+      },
+      "external-evidence/agent-layer-bindings-argument-priority-review-20261209.json": {
+        "expected_sha256": "9c8778e98961ad0a8407790246a4daf1676d7b7fc041500a2201265f0e3434dc",
+        "passed": true,
+        "observed_sha256": "9c8778e98961ad0a8407790246a4daf1676d7b7fc041500a2201265f0e3434dc"
+      },
+      "external-evidence/agent-layer-bindings-argument-publication-review-20261209.json": {
+        "expected_sha256": "6013a33e8dffdd7e270a81c02d87ffbdf63607dd1e42df3f045bc952d3f030b5",
+        "passed": true,
+        "observed_sha256": "6013a33e8dffdd7e270a81c02d87ffbdf63607dd1e42df3f045bc952d3f030b5"
+      },
+      "external-evidence/agent-layer-bindings-argument-issue-readback-20261209.json": {
+        "expected_sha256": "3c19ce876e72f95503a698d31b3a0932eb51ee1b4a5f0c96e4d0c39f59ca47f2",
+        "passed": true,
+        "observed_sha256": "3c19ce876e72f95503a698d31b3a0932eb51ee1b4a5f0c96e4d0c39f59ca47f2"
+      },
+      "external-evidence/external-evidence/agent-layer-bindings-argument-source-question-20261209.json": {
+        "expected_sha256": "b87c184a39abfb920ac02f5f203c71ad6053a644bbc1e41e0eb2945eb9e399c2",
+        "passed": true,
+        "observed_sha256": "b87c184a39abfb920ac02f5f203c71ad6053a644bbc1e41e0eb2945eb9e399c2"
+      },
+      "HFS/houdini/python3.13libs/_hou.so": {
+        "expected_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+        "passed": true,
+        "observed_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "HFS/houdini/python3.13libs/_pdg.so": {
+        "expected_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+        "passed": true,
+        "observed_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 14.395537697011605,
+    "plan_sha256": "4cb511bae1c3441dfc3306c8e5b974ee5987dd2247a26a62b5eb2b8f350f5d64",
+    "source_revision": "22e378640d3a4e90b78310c4ec0f46ee874c0548",
+    "root": "external-evidence/agent-layer-bindings-argument-637b8df033f54b5d898e4b478808a717",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "52f02505e5b3b4e394154009fd44cfd77368e7a2b8c8d7bf3a750bea989afcf3",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "42c20ed865b2353ffca37e8c9a24c5648365608b0cbbb2584f6c9866b8208544",
+    "source_input_custody_unchanged": true
+  },
+  "actual_installed_before_state": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/agent-layer-bindings-argument-installed-baseline-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/agent_layer_bindings_argument_positive.py",
+      "external-evidence/agent_layer_bindings_argument_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "wheel_sha256": "df2388373b4a2a00fab39835795be724cfcfe37da338dc06e532346e268246e6",
+    "source_wheel_consumer_byte_matches": 2165,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "3b48afe96f3bb7ab6c0526528ce2aa08dbe02fb04e6607972af39bd8235ad1a6",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "provider_errors": [],
+    "diagnostics": [
+      [
+        "agent_layer_bindings_argument_negative.py",
+        6,
+        20,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "agent_layer_bindings_argument_negative.py",
+        6,
+        20,
+        "arg-type"
+      ]
+    ],
+    "notes": [],
+    "unparsed_output_lines": [],
+    "valid_omitted_integer_control_assertions": 2,
+    "explicit_optional_None_arguments_accepted": 2,
+    "unsafe_string_argument_refusals": 1,
+    "checker_runs": 1,
+    "native_runs": 0,
+    "builds": 0,
+    "installations": 0,
+    "source_changes": 0,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "source_shadow": false,
+    "preserved_profiles": {
+      "final": {
+        "report_file": "external-evidence/agent-definition-metadata-null-final-regression-installed-20261209/report.json",
+        "sha256": "c9185f77808517743d283716f41a2c29f124b794e9f464ff416bdf823449d640"
+      },
+      "default": {
+        "report_file": "external-evidence/agent-definition-metadata-null-default-regression-installed-20261209/report.json",
+        "sha256": "31fbe83d03655baa8186b00ed771a238103667a3812192acd47e63504c1626da"
+      }
+    },
+    "input_custody_unchanged": true,
+    "limits": "Before-state only: omitted/integer return assertions; explicit None and optional-index arguments accepted, invalid string refused. Nullable acceptance is not called wrong unless separate native controls and None TypeError establish the mismatch. Actual installed providers and all bytes checked on unchanged own wheel; no source shadow, edit, build, installation or profile rerun. Full public unique denominator unknown."
+  },
+  "actual_installed_focused_result": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/agent-layer-bindings-argument-installed-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/agent_layer_bindings_argument_positive.py",
+      "external-evidence/agent_layer_bindings_argument_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "f7cb0af45715a01c4f762c957383339ec79f1cb8101e7f3a79c4077385179485",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "b7fcbc51a2537cc8f07bc7cbf4353fa853c42c6d3aa79a93a763cd3631772e5d",
+    "diagnostics": [
+      [
+        "agent_layer_bindings_argument_negative.py",
+        4,
+        20,
+        "arg-type"
+      ],
+      [
+        "agent_layer_bindings_argument_negative.py",
+        5,
+        20,
+        "arg-type"
+      ],
+      [
+        "agent_layer_bindings_argument_negative.py",
+        6,
+        20,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "agent_layer_bindings_argument_negative.py",
+        4,
+        20,
+        "arg-type"
+      ],
+      [
+        "agent_layer_bindings_argument_negative.py",
+        5,
+        20,
+        "arg-type"
+      ],
+      [
+        "agent_layer_bindings_argument_negative.py",
+        6,
+        20,
+        "arg-type"
+      ]
+    ],
+    "positive_control_assertions": 2,
+    "explicit_and_optional_None_calls_refused": true,
+    "retained_invalid_argument_refusals": 1,
+    "candidate_existing_signature_improvements": 1,
+    "notes": [],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "preserved_installed_regressions": "Pending changed-wheel profiles; prior unchanged wheel proof remains history only.",
+    "limits": "Actual installed focused check only: omitted/integer return assertions accepted, explicit and optional None refused, invalid string refusal retained. Native owned empty-layer controls and explicit None overload TypeError prove only this argument boundary, not nonempty filtering/shape elements/full state/identity/crowd. Separate installation receipt records one own-wheel offline/no-deps install. Preserved profiles and owner-link/annotation delivery accounting pending. Full public unique-owner denominator unknown.",
+    "input_custody_unchanged": true
+  },
+  "installation": {
+    "actor": "root",
+    "role": "pilot",
+    "status": "installed",
+    "authority": "Standing human authorization for generated local Houdini stubs in existing managed uv test environments; no third-party dependency selection.",
+    "wheel_sha256": "b7fcbc51a2537cc8f07bc7cbf4353fa853c42c6d3aa79a93a763cd3631772e5d",
+    "managed_interpreter": "external-evidence/candidate/houdini/.venv/bin/python",
+    "environment_root": "external-evidence/candidate/houdini/.venv",
+    "include_system_site_packages": false,
+    "operator_text": "You should not ever have to ask me to install the packages that you produce a dynamic environment tool.",
+    "before": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "previous_wheel_sha256": "df2388373b4a2a00fab39835795be724cfcfe37da338dc06e532346e268246e6",
+    "previous_wheel_consumer_byte_matches": 2165,
+    "command": [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--offline",
+      "--no-deps",
+      "--no-python-downloads",
+      "--reinstall-package",
+      "types-houdini",
+      "external-evidence/agent-layer-bindings-argument-wheel-20261209/types_houdini-22.0.508.2-py3-none-any.whl"
+    ],
+    "returncode": 0,
+    "after": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "destination_identity_and_other_packages_unchanged": true,
+    "wheel_hash_unchanged": true,
+    "validation_passed": true,
+    "focused_report_sha256": "efdd325d481e7257f705ae4899af03be9db7c5d8490537fc72fcc00f06699e91",
+    "current_next_action": "Run two reviewed 180-key/26-provider changed-wheel profiles: preserve all178 prior profile keys and add two current binding-argument caller keys; no further native run."
+  },
+  "wheel_checks": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "wheel": "external-evidence/agent-layer-bindings-argument-wheel-20261209/types_houdini-22.0.508.2-py3-none-any.whl",
+    "wheel_sha256": "b7fcbc51a2537cc8f07bc7cbf4353fa853c42c6d3aa79a93a763cd3631772e5d",
+    "source_revision": "22e378640d3a4e90b78310c4ec0f46ee874c0548",
+    "source_branch": "houdini/agent-layer-bindings-argument",
+    "outputs": {
+      "overlay": {
+        "relative": "annotations/hou.pyi",
+        "before": "external-evidence/agent-layer-bindings-argument-wheel-20261209/overlay-before.pyi",
+        "before_sha256": "2d8324a2776aa29da68d33b93103bc798fe56e13009cd72f7fb2449fdad26ac3",
+        "candidate": "external-evidence/agent-layer-bindings-argument-wheel-20261209/overlay-candidate.pyi",
+        "candidate_sha256": "f8923d132a987e3da1b6d554b747adc5a2c797c6678f1beb9a0da6ab8faa4699",
+        "only_bindings_parameter_annotation_changed": true
+      },
+      "shipped": {
+        "relative": "stubs/hou-stubs/__init__.pyi",
+        "before": "external-evidence/agent-layer-bindings-argument-wheel-20261209/shipped-before.pyi",
+        "before_sha256": "3b48afe96f3bb7ab6c0526528ce2aa08dbe02fb04e6607972af39bd8235ad1a6",
+        "candidate": "external-evidence/agent-layer-bindings-argument-wheel-20261209/shipped-candidate.pyi",
+        "candidate_sha256": "f7cb0af45715a01c4f762c957383339ec79f1cb8101e7f3a79c4077385179485",
+        "only_bindings_parameter_annotation_changed": true
+      }
+    },
+    "packaged_files": 2165,
+    "RECORD_entries_verified": 2168,
+    "changed_members": [
+      "hou-stubs/__init__.pyi",
+      "types_houdini-22.0.508.2.dist-info/RECORD"
+    ],
+    "all_package_bytes_match_source": true,
+    "selected_overlay_merge_report": "external-evidence/agent-layer-bindings-argument-wheel-20261209/overlay-merge-report.json",
+    "selected_overlay_merge_sha256": "814c3b3673c4fb4329699c266e8de7541166fb6af30babfed8eeb8e2488a9517",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "conditional_existing_signature_improvements": 1,
+    "cumulative_newly_typed": 166,
+    "builds": 1,
+    "installations": 0,
+    "native_runs": 0,
+    "checker_runs": 0,
+    "build_identity": {
+      "executable": "managed-build-environment/bin/python",
+      "prefix": "managed-build-environment",
+      "base_prefix": "managed-cpython/cpython-3.14.8-linux-x86_64-gnu"
+    },
+    "plan_sha256": "2c881c7daa7de549711be31520f06a84411abc12b7e7623671c41fdf13002aa6",
+    "driver_sha256": "492a29ca003ba22478a5de18090d4223be604c778eaafbc9442b57550a145912",
+    "limits": "Only existing optional bindings parameter int|None -> int. Omitted default, positional rule, return, docs and all unrelated AST preserved. Native owned empty-layer omitted/integer controls and explicit None overload TypeError prove only this argument boundary; no nonempty filtering or shape element evidence. Actual installed afterstate and preserved profiles pending; no first-link/new-typing credit yet."
+  },
+  "preserved_installed_profiles": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "profiles": {
+      "final": {
+        "passed": true,
+        "report_file": "external-evidence/agent-layer-bindings-argument-final-regression-installed-20261209/report.json",
+        "report_sha256": "287dbb990b19d5269b9fa9a1b2ba9a90d8263e62de945f0614b381b6e2bcedbd",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 180,
+        "checker_runs": 1,
+        "source_shadow": false
+      },
+      "default": {
+        "passed": true,
+        "report_file": "external-evidence/agent-layer-bindings-argument-default-regression-installed-20261209/report.json",
+        "report_sha256": "99122cd4691145f6678256a9d8770cb41680a3319c6164ccb5b84adfcd860a33",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 180,
+        "checker_runs": 1,
+        "source_shadow": false
+      }
+    },
+    "wheel_sha256": "b7fcbc51a2537cc8f07bc7cbf4353fa853c42c6d3aa79a93a763cd3631772e5d",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "property_precision_improvements": 0,
+    "native_runs": 0,
+    "installations": 0,
+    "limits": "Two unchanged caller cohorts rechecked because hou package bytes changed. Focused AgentLayer bindings argument proof remains separate; no new method usage or native run credited.",
+    "plan_sha256": "8bba7c6890b23fb705ce0b62e6861a26c22153787e3c2e21e3688e1191fd5be9",
+    "driver_sha256": "0e0fc4e6f7b22d026c3cee8d67b2c7be1458e6a0fde7e2f35be556d2ca1a3884"
+  },
+  "prior_owner_evidence_and_boundaries": {
+    "target_native_evidence_ref": null,
+    "target_static_evidence_ref": null,
+    "remaining_boundary": {
+      "owner": "annotations/hou.pyi",
+      "needed": [
+        "validate matching installed-package callers on build 508",
+        "observe bounded build-508 runtime behavior"
+      ],
+      "other_usage_branches": "unvalidated"
+    }
+  },
+  "counts": {
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 1,
+    "property_annotation_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 1,
+    "historical_installed_link_delta": 1,
+    "historical_native_links": 1259,
+    "historical_installed_links": 1313,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_native": 0,
+    "new_target_installed": 7,
+    "prior_public_cvar_lookup_domain_precision_projections": 1098,
+    "full_public_unique_owner_denominator": null,
+    "native_runs": 1,
+    "native_successful_children": 1,
+    "native_failed_parse_children": 0,
+    "native_target_calls": 3,
+    "native_valid_control_calls": 2,
+    "native_expected_TypeError_calls": 1,
+    "builds": 1,
+    "installations": 1,
+    "checker_runs": 4
+  },
+  "completed_ratios": {
+    "corrected_existing_public_owners": "1/1",
+    "native_argument_forms_observed": "3/3",
+    "successful_native_children": "1/1",
+    "native_omitted_integer_controls": "2/2",
+    "native_explicit_None_overload_refusal": "1/1",
+    "installed_before_after_checks": "2/2",
+    "omitted_integer_result_assertions": "2/2",
+    "explicit_and_optional_None_calls_refused": "2/2",
+    "invalid_string_calls_refused": "1/1",
+    "actual_focused_provider_paths": "2/2",
+    "source_wheel_installed_files": "2165/2165",
+    "preserved_installed_profiles": "2/2",
+    "caller_keys_per_profile": "180/180",
+    "providers_per_profile": "26/26"
+  },
+  "limits": [
+    "The existing AgentLayer.bindings transform parameter now requires int when supplied. Its omitted default and positional-only rule remain, along with return type, docs and every unrelated source AST. One existing signature improves; zero newly typed owners and 166 cumulative first-time typed owners.",
+    "One owned empty in-memory layer: omitted argument and integer zero controls, then explicit None. Every return/exception captured before support readback. Narrow existing parameter to int only after both controls succeed and None raises exact TypeError; preserve Optional if None succeeds. No setup/oracle alterations. Empty tuple controls prove no nonempty filtering or shape binding value types. Finite names/counts/input vectors only, not full state/identity/crowd behavior. Three constructors and support readbacks add zero owner credit. No files, nodes, cooks, external objects or retry.",
+    "One licensed two-core child queried one owned empty layer without an argument and with integer zero; both returned exact empty tuples. Explicit None raised an exact TypeError at native overload dispatch. Each target outcome was captured before support readback. All three observations satisfy the independent diagnostic; the expected None exception is not a failed child. Actual hou/_hou/_pdg providers, exact wrapper/native bindings and scene/context/dirty/environment/source/process/license restoration passed. Empty tuples do not validate nonempty filtering or shape element types. Three setup constructors and readbacks earn no owner credit.",
+    "The old actual installed wheel accepted explicit None and optional int|None. The corrected actual installed wheel refuses both, preserves two omitted/integer return assertions and still refuses a string argument. Both hou and hrecipes.rtypes parser providers and all 2,165 source/wheel/installed bytes match. Source shadows are not installed proof.",
+    "One generated own wheel was built and installed offline/no-deps in the existing uv consumer with system packages disabled and unrelated packages unchanged. All 2,168 RECORD entries verify; only hou-stubs and RECORD changed. Both changed-wheel profiles preserve all 178 previous caller keys and append two current keys: 180 keys and 26 providers each. No fresh native rerun or whole-generation claim.",
+    "One first native and one first installed owner link bring historical totals to 1,259 native and 1,313 installed. Usage totals stay separate from typing, 1098 prior public cvar projections and the unknown full public unique-owner denominator. The frozen 499 disposition cohort is not 499 missing annotations; 498 unresolved historical identities and all four milestones remain open.",
+    "Project current receipt facts and compatibility aliases once from actual task/reports. Preserve immutable history/operator authority and classify unknown current aliases before writing. Keep installation-stage next actions historical and completed-task actions current. Recurrence prevention remains UNPROVEN without an untouched holdout; no runtime repeats for receipts."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/agent-layer-bindings-argument-priority-inputs-20261209.json": "97a5b59f09f4dd3f3f8aac0070d602a163386696a36b3262716a0d1f8136c2c7",
+    "external-evidence/agent-layer-bindings-argument-priority-review-20261209.json": "9c8778e98961ad0a8407790246a4daf1676d7b7fc041500a2201265f0e3434dc",
+    "external-evidence/agent-layer-bindings-argument-publication-inputs-20261209.json": "e1fedb4207d68c70f888a1d412cfd96c3c40d632238c89eb8610f8f8de302c57",
+    "external-evidence/agent-layer-bindings-argument-publication-review-20261209.json": "6013a33e8dffdd7e270a81c02d87ffbdf63607dd1e42df3f045bc952d3f030b5",
+    "external-evidence/agent-layer-bindings-argument-issue-readback-20261209.json": "3c19ce876e72f95503a698d31b3a0932eb51ee1b4a5f0c96e4d0c39f59ca47f2",
+    "external-evidence/agent-layer-bindings-argument-inputs-20261209.json": "4cb511bae1c3441dfc3306c8e5b974ee5987dd2247a26a62b5eb2b8f350f5d64",
+    "external-evidence/agent-layer-bindings-argument-native-execution-review-20261209.json": "7e925399e072dc719b40c98da27aa0221d8dc485082e16fc7d7adc78342366de",
+    "external-evidence/agent-layer-bindings-argument-native-run-result-20261209.json": "69c89f2664b492f9cd7fdf8e1c083cbe01b1b4d599cb4f1dd20347a098b614b0",
+    "external-evidence/agent-layer-bindings-argument-installed-baseline-inputs-20261209.json": "6573108df75f4043e082c3c4cd5a73492550249ab537904eafadeeee25045b20",
+    "external-evidence/agent-layer-bindings-argument-installed-baseline-review-20261209.json": "bea76e507e6c496fc36750e47d499a8110cdfd161a89fe11431d49340f085ebd",
+    "external-evidence/agent-layer-bindings-argument-implementation-inputs-20261209.json": "2c881c7daa7de549711be31520f06a84411abc12b7e7623671c41fdf13002aa6",
+    "external-evidence/agent-layer-bindings-argument-implementation-review-20261209.json": "bd4a6d83e1e78cff2f4a77817ada2ac1d2288b0a5e88e8a91659cf0a70927c4d",
+    "external-evidence/agent-layer-bindings-argument-wheel-checks-20261209.json": "bf756905a9f585f1ca3ea96b85bdf4b882efadf7f9ecc991627e815e64478b88",
+    "external-evidence/agent-layer-bindings-argument-installed-inputs-20261209.json": "c33175c3d74464ce05cbbcff1f0bd0bb637930588066a6614909f9b3a762cc1f",
+    "external-evidence/agent-layer-bindings-argument-installed-execution-review-20261209.json": "0af9a566ebd273536f7d0238852e6f50f379daba1ecc46504fa6e8ed662a0995",
+    "external-evidence/agent-layer-bindings-argument-install-20261209.json": "ab74e25337e11278bdcec6effba0e61f329a5c30c5086210684b24f770993432",
+    "external-evidence/agent-layer-bindings-argument-regressions-inputs-20261209.json": "8bba7c6890b23fb705ce0b62e6861a26c22153787e3c2e21e3688e1191fd5be9",
+    "external-evidence/agent-layer-bindings-argument-regressions-execution-review-20261209.json": "b5960bff55a9aa3f8db3fe10509dc3cee5890e0c00b22f974988cd9b82951803",
+    "external-evidence/agent-layer-bindings-argument-regressions-outcomes-20261209.json": "c7e929d6aafed483e7d45ace64bc8eb9998fb55ee461f85e929289ed5f2287fc",
+    "external-evidence/agent-layer-bindings-argument-outcome-review-20261209.json": "08181572418b9d9e14b623f9ad555e031e06d4b2b9ca794508e72aa960f756f7",
+    "external-evidence/agent-layer-bindings-argument-637b8df033f54b5d898e4b478808a717/native.json": "d26548a81d1b5dcc5753a3afa5f891f7d79cf8a7947bc5cb740b78bce2739635",
+    "external-evidence/agent-layer-bindings-argument-637b8df033f54b5d898e4b478808a717/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/agent-layer-bindings-argument-637b8df033f54b5d898e4b478808a717/receipt.json": "42c20ed865b2353ffca37e8c9a24c5648365608b0cbbb2584f6c9866b8208544",
+    "external-evidence/agent-layer-bindings-argument-installed-baseline-20261209/report.json": "ff980ec2832a1c627251c6d43464d217ec93db79bdba8b17d325d120b2d029ec",
+    "external-evidence/agent-layer-bindings-argument-installed-baseline-20261209/stdout": "4eff5e0d5be82e97a997810c971301b521dd72833fc131651834531d232b9509",
+    "external-evidence/agent-layer-bindings-argument-installed-baseline-20261209/stderr": "b8a3dbbb7318dd5c3041c42f79dcc246b1b58711840a0a2a128cb2693b533c5c",
+    "external-evidence/agent-layer-bindings-argument-installed-baseline-20261209/process.json": "1cd073763351df47d2e0a8a96f4a76223611b70b6394ba98655b50b029882854",
+    "external-evidence/agent-layer-bindings-argument-installed-20261209/report.json": "efdd325d481e7257f705ae4899af03be9db7c5d8490537fc72fcc00f06699e91",
+    "external-evidence/agent-layer-bindings-argument-installed-20261209/stdout": "010a6a0b86c035fbf64a51c6d4579cb3dc087b0ed5a4ebb84097805652101332",
+    "external-evidence/agent-layer-bindings-argument-installed-20261209/stderr": "6c8fb71783a73c1d74c696344232f5a390286adff7f93b3d56e016c9b5509243",
+    "external-evidence/agent-layer-bindings-argument-installed-20261209/process.json": "a0048cc09c8359f9699be34b10ee79411901ae9aaf511ca8e0be8f9ef81f8456",
+    "external-evidence/agent-layer-bindings-argument-final-regression-installed-20261209/report.json": "287dbb990b19d5269b9fa9a1b2ba9a90d8263e62de945f0614b381b6e2bcedbd",
+    "external-evidence/agent-layer-bindings-argument-final-regression-installed-20261209/installed-callers.stdout": "be2c53507547cbb4582a4319de14e7bc6d65fab23be2f3c6fed9259f7b8a0116",
+    "external-evidence/agent-layer-bindings-argument-final-regression-installed-20261209/installed-callers.stderr": "5b4e91ced67f082245be5b7dd087f4dfe5613540de7b334921747fc7c6096fc2",
+    "external-evidence/agent-layer-bindings-argument-default-regression-installed-20261209/report.json": "99122cd4691145f6678256a9d8770cb41680a3319c6164ccb5b84adfcd860a33",
+    "external-evidence/agent-layer-bindings-argument-default-regression-installed-20261209/installed-callers.stdout": "4fc3d4e413f0e9d96209a0984a05580474a42a1ffedc2c00e752809a9d32982b",
+    "external-evidence/agent-layer-bindings-argument-default-regression-installed-20261209/installed-callers.stderr": "0290bf0422e9e7bd34c2d6be5a2b7523a798c7e39ad896b97e37cdbdf46349a8",
+    "external-evidence/agent-layer-bindings-argument-wheel-20261209/overlay-merge-report.json": "814c3b3673c4fb4329699c266e8de7541166fb6af30babfed8eeb8e2488a9517",
+    "external-evidence/implement_agent_layer_bindings_argument.py": "492a29ca003ba22478a5de18090d4223be604c778eaafbc9442b57550a145912",
+    "external-evidence/project_agent_layer_bindings_argument.py": "bd553337e50f7e5d5311bea9aca820406485b63d412b080440d1bb730d44da20",
+    "external-evidence/check_agent_layer_bindings_argument_overlays.py": "824fa1c2c73613176c8a49329b284052b31f044086c2dba3071e4893bf59a7dd",
+    "external-evidence/install_and_check_agent_layer_bindings_argument.py": "0c63908e87e5f79cf7b6bb0cfde228041464c25b93dd6ca2fb31963efcbc7f97",
+    "external-evidence/run_agent_layer_bindings_argument_regressions.py": "0e0fc4e6f7b22d026c3cee8d67b2c7be1458e6a0fde7e2f35be556d2ca1a3884",
+    "external-evidence/run_agent_layer_bindings_argument_native.py": "52f02505e5b3b4e394154009fd44cfd77368e7a2b8c8d7bf3a750bea989afcf3",
+    "external-evidence/check_agent_layer_bindings_argument_baseline.py": "5fffdec750b71e75c61638b21fef38a85bf1fa370cd64f5e204978f948293526",
+    "external-evidence/agent_layer_bindings_argument_native.py": "87c6b445094cd1106351f2e55c2c5e94146d9139f17d336c7a46610f1992e40d",
+    "external-evidence/agent_layer_bindings_argument_positive.py": "11ef3461e1645f8203f564ae6119c4d2801baa94078aa8bcd2de142bafcc114d",
+    "external-evidence/agent_layer_bindings_argument_negative.py": "f37ba0d5da11e63312a3e232df195b41df0da001979e0a7463cf6bd06c3d4707",
+    "external-evidence/external-evidence/agent-layer-bindings-argument-source-question-20261209.json": "b87c184a39abfb920ac02f5f203c71ad6053a644bbc1e41e0eb2945eb9e399c2",
+    "external-evidence/record_agent_layer_bindings_argument.py": "8ca27974f008be0126a575ce443cdc54a04ee76c3bba639f86e00ba15c657066"
+  },
+  "next_action": "Continue exact primary-supported public annotation precision and finite discovery before another usage-only family. Preserve completed omitted/integer versus explicit None binding-argument evidence, all unchanged native/loader proof and the 180-key profiles. Full public unique-owner denominator remains unknown and all four completion milestones remain open. Keep UI/Tractor/compiled-lazy-dynamic limits visible; no metric-only edits, generic census or unrelated dependency expansion."
+}
