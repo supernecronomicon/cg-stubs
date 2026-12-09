@@ -102668,7 +102668,7 @@ def contextOption(opt: str) -> float|str|None:
 
 
     """
-def loadCPIODataFromString(data: bytes) -> Tuple[Tuple[str, bytes],...]:
+def loadCPIODataFromString(data: bytes | str) -> Tuple[Tuple[str, bytes],...]:
     """
 
     hou.loadCPIODataFromString
