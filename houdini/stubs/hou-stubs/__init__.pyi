@@ -1,3 +1,4 @@
+_VerbParmArgT = TypeVar("_VerbParmArgT", bound="OptionMultiArgType | Ramp | Sequence[Mapping[str, OptionMultiArgType | Ramp]]")
 from collections.abc import Sequence
 from typing import TypeVar
 _VariantFallbackValueT = TypeVar("_VariantFallbackValueT", bound=Sequence[str])
@@ -16599,7 +16600,7 @@ class OpVerb:
 
 
         """
-    def setParms(self, p: Mapping[str, OptionMultiArgType | Ramp | Sequence[Mapping[str, OptionMultiArgType | Ramp]]]) -> None:
+    def setParms(self, p: dict[str, _VerbParmArgT]) -> None:
         """
 
         setParms(self, parmdictionary)
