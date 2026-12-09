@@ -1,0 +1,1156 @@
+{
+  "schema": 1,
+  "actor": "root",
+  "role": "pilot",
+  "version": "22.0.508",
+  "task": "Check iterable inputs when editing agent clips",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/671",
+  "passed": true,
+  "source_revision": "a33cff72fb6e43f4793136b1e56921d72cef9acd",
+  "selected_public_owners": [
+    "hou.AgentClip.setLocalTransforms"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "589d17b450cdef08533ad64cf8ccf0e5dcff98474ea5ef4a8b38638250304c07",
+    "plan_sha256": "01f562691233d9cc3f25c6388fb12156b47d0d428985a3dfb919782b5265e173",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "Node.children": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentRig.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentRig_swiginit": {
+        "builtin_target": true
+      },
+      "AgentRig.name": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentRig.transformCount": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentClip.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentClip_swiginit": {
+        "builtin_target": true
+      },
+      "AgentClip.name": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentClip.sampleCount": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentClip.localTransforms": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentClip.setLocalTransforms": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Matrix4.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Matrix4_swiginit": {
+        "builtin_target": true
+      },
+      "Matrix4.asTuple": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "methods": [],
+    "cleanup": {
+      "environment_unchanged": true,
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true,
+      "errors": []
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "target_calls_expected": 3,
+    "target_owners_expected": 1,
+    "observations": [
+      {
+        "owner": "hou.AgentClip.setLocalTransforms",
+        "case": "list_control",
+        "input_type": "list",
+        "observed_kind": "return",
+        "return_type": "NoneType",
+        "exact_None": true,
+        "support_state_after": {
+          "rig_name": "owned_transform_input_rig",
+          "transform_count": 1,
+          "clip_name": "owned_transform_input_clip",
+          "sample_count": 1,
+          "transforms": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "input_matrix": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "names": [
+            "root"
+          ],
+          "hierarchy": [
+            []
+          ]
+        },
+        "finite_support_preserved": true,
+        "hip_dirty_preserved": true
+      },
+      {
+        "owner": "hou.AgentClip.setLocalTransforms",
+        "case": "tuple_control",
+        "input_type": "tuple",
+        "observed_kind": "return",
+        "return_type": "NoneType",
+        "exact_None": true,
+        "support_state_after": {
+          "rig_name": "owned_transform_input_rig",
+          "transform_count": 1,
+          "clip_name": "owned_transform_input_clip",
+          "sample_count": 1,
+          "transforms": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "input_matrix": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "names": [
+            "root"
+          ],
+          "hierarchy": [
+            []
+          ]
+        },
+        "finite_support_preserved": true,
+        "hip_dirty_preserved": true
+      },
+      {
+        "owner": "hou.AgentClip.setLocalTransforms",
+        "case": "generator",
+        "input_type": "generator",
+        "generator_before": {
+          "exact_generator": true,
+          "frame_closed": false,
+          "suspended": false,
+          "running": false,
+          "frame_offset": 2
+        },
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exact_TypeError": true,
+        "exception_text": "in method 'AgentClip_setLocalTransforms', argument 3 of type 'std::vector< HOM_Matrix4,std::allocator< HOM_Matrix4 > > const &'",
+        "generator_after": {
+          "exact_generator": true,
+          "frame_closed": false,
+          "suspended": false,
+          "running": false,
+          "frame_offset": 2
+        },
+        "support_state_after": {
+          "rig_name": "owned_transform_input_rig",
+          "transform_count": 1,
+          "clip_name": "owned_transform_input_clip",
+          "sample_count": 1,
+          "transforms": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "input_matrix": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "names": [
+            "root"
+          ],
+          "hierarchy": [
+            []
+          ]
+        },
+        "finite_support_preserved": true,
+        "hip_dirty_preserved": true
+      }
+    ],
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "hip_dirty_before": true,
+    "constructor_setup": {
+      "owned_rigs": 1,
+      "owned_clips": 1,
+      "owned_matrices": 1,
+      "finite_support_state_before": {
+        "rig_name": "owned_transform_input_rig",
+        "transform_count": 1,
+        "clip_name": "owned_transform_input_clip",
+        "sample_count": 1,
+        "transforms": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "input_matrix": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "names": [
+          "root"
+        ],
+        "hierarchy": [
+          []
+        ]
+      },
+      "setup_owner_credit": 0,
+      "readback_owner_credit": 0
+    },
+    "sequence_controls_passed": true,
+    "generator_accepted": false,
+    "generator_refused_unconsumed": true,
+    "diagnostic_conclusive": true,
+    "all_results_captured": true,
+    "diagnostic_limit": "One owned modifiable clip, one sample and one rig joint; list/tuple controls and one fresh generator of the same identity Matrix4 object. Every return/exception and generator frame/consumption state captured before finite readback. Identity preservation is not a nontrivial write or arbitrary iterable guarantee. Narrowing requires independent source/counterexample/installed review; generator success retains Iterable. Other outcomes are honest unmet checkpoints with no fixture changes or retry. Three setup constructors and support readbacks add zero owner credit. No files, nodes, cooks, external clips or full state/identity claim.",
+    "hip_dirty_after": true,
+    "hip_dirty_preserved": true,
+    "input_preservation": {
+      "houdini/stubs/hou-stubs/__init__.pyi": {
+        "expected_sha256": "f7cb0af45715a01c4f762c957383339ec79f1cb8101e7f3a79c4077385179485",
+        "passed": true,
+        "observed_sha256": "f7cb0af45715a01c4f762c957383339ec79f1cb8101e7f3a79c4077385179485"
+      },
+      "houdini/annotations/hou.pyi": {
+        "expected_sha256": "f8923d132a987e3da1b6d554b747adc5a2c797c6678f1beb9a0da6ab8faa4699",
+        "passed": true,
+        "observed_sha256": "f8923d132a987e3da1b6d554b747adc5a2c797c6678f1beb9a0da6ab8faa4699"
+      },
+      "HFS/toolkit/include/HOM/HOM_AgentClip.h": {
+        "expected_sha256": "faf3bb3235aaeafefdf20fa2bf20b2c593e4204f8dc53b222397cb974fe60fe1",
+        "passed": true,
+        "observed_sha256": "faf3bb3235aaeafefdf20fa2bf20b2c593e4204f8dc53b222397cb974fe60fe1"
+      },
+      "HFS/toolkit/include/HOM/HOM_Defines.h": {
+        "expected_sha256": "5c1e527bef14a202d805606e58028ed1120b19c574944ba3ca5cc3c611aadcad",
+        "passed": true,
+        "observed_sha256": "5c1e527bef14a202d805606e58028ed1120b19c574944ba3ca5cc3c611aadcad"
+      },
+      "HFS/houdini/python3.13libs/hou.py": {
+        "expected_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+        "passed": true,
+        "observed_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "HFS/houdini/python3.13libs/houpythonportion/AgentClip.py": {
+        "expected_sha256": "684850fb2f10c4758dca576783eba97ddc54c460657583d1d4753bbdbab8f305",
+        "passed": true,
+        "observed_sha256": "684850fb2f10c4758dca576783eba97ddc54c460657583d1d4753bbdbab8f305"
+      },
+      "HFS/houdini/help/hom.zip": {
+        "expected_sha256": "ae2f56f5d23b6569a3302aafd84854ee0c88165e825f0f6485cca9a94fefd03f",
+        "passed": true,
+        "observed_sha256": "ae2f56f5d23b6569a3302aafd84854ee0c88165e825f0f6485cca9a94fefd03f"
+      },
+      "external-evidence/external-evidence/post-bindings-inventory-overlap-selection-20261209.json": {
+        "expected_sha256": "374cbaa13443a9976ce7083aa2bdc6a88ec5a73e00f163b56929a9aa54f42be4",
+        "passed": true,
+        "observed_sha256": "374cbaa13443a9976ce7083aa2bdc6a88ec5a73e00f163b56929a9aa54f42be4"
+      },
+      "external-evidence/agent-layer-bindings-argument-task-20261209.json": {
+        "expected_sha256": "8d482694875a42501fb76e0295df4c48698afe20eb8475905b8707fbb0f67d1c",
+        "passed": true,
+        "observed_sha256": "8d482694875a42501fb76e0295df4c48698afe20eb8475905b8707fbb0f67d1c"
+      },
+      "repository/docs/adr/0001-houdini-integration.md": {
+        "expected_sha256": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471",
+        "passed": true,
+        "observed_sha256": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471"
+      },
+      "external-evidence/agent_clip_transform_input_native.py": {
+        "expected_sha256": "589d17b450cdef08533ad64cf8ccf0e5dcff98474ea5ef4a8b38638250304c07",
+        "passed": true,
+        "observed_sha256": "589d17b450cdef08533ad64cf8ccf0e5dcff98474ea5ef4a8b38638250304c07"
+      },
+      "external-evidence/run_agent_clip_transform_input_native.py": {
+        "expected_sha256": "f9eb309040ac04cead571b7ec4fe5b32cfe584644422b9dea5e95ee079cd0840",
+        "passed": true,
+        "observed_sha256": "f9eb309040ac04cead571b7ec4fe5b32cfe584644422b9dea5e95ee079cd0840"
+      },
+      "houdini/tests/integration/hou_retained_cleanup_native.py": {
+        "expected_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+        "passed": true,
+        "observed_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024"
+      },
+      "external-evidence/run_ui_prerequisite.py": {
+        "expected_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124",
+        "passed": true,
+        "observed_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124"
+      },
+      "agent-tools/houdini-licensed-run.py": {
+        "expected_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c",
+        "passed": true,
+        "observed_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c"
+      },
+      "HFS/toolkit/include/HOM/HOM_AgentRig.h": {
+        "expected_sha256": "524f54d5923bbc14162772fb1af87c51ff960812b39c301436ec9e5d8044ed1f",
+        "passed": true,
+        "observed_sha256": "524f54d5923bbc14162772fb1af87c51ff960812b39c301436ec9e5d8044ed1f"
+      },
+      "HFS/toolkit/include/HOM/HOM_Matrix4.h": {
+        "expected_sha256": "bc353d9ac0964e020adde479c57f9d5dd975d92385e91fd7ad28ab81c1fb0aad",
+        "passed": true,
+        "observed_sha256": "bc353d9ac0964e020adde479c57f9d5dd975d92385e91fd7ad28ab81c1fb0aad"
+      },
+      "external-evidence/external-evidence/agent-clip-transform-input-source-question-20261209.json": {
+        "expected_sha256": "2c0697b095aa8ad96638e8614f8af48e8d7ac2007006c4000f6820f69b34de4c",
+        "passed": true,
+        "observed_sha256": "2c0697b095aa8ad96638e8614f8af48e8d7ac2007006c4000f6820f69b34de4c"
+      },
+      "external-evidence/external-evidence/agent-clip-transform-input-readonly-assessment-20261209.json": {
+        "expected_sha256": "c137afa84b1fb2e631b4b5e624eb2fde0562dc11ab2cec373de897630fa99376",
+        "passed": true,
+        "observed_sha256": "c137afa84b1fb2e631b4b5e624eb2fde0562dc11ab2cec373de897630fa99376"
+      },
+      "external-evidence/agent-clip-transform-input-publication-inputs-20261209.json": {
+        "expected_sha256": "489bd6487b7aabee58979f24ed26a7bad2838bceed272bf1bc582f25188a503d",
+        "passed": true,
+        "observed_sha256": "489bd6487b7aabee58979f24ed26a7bad2838bceed272bf1bc582f25188a503d"
+      },
+      "external-evidence/agent-clip-transform-input-publication-review-20261209.json": {
+        "expected_sha256": "c878797acb5d398832fcd2e5766294a3b1ca3dd17c63f9d18c05e03573426ac7",
+        "passed": true,
+        "observed_sha256": "c878797acb5d398832fcd2e5766294a3b1ca3dd17c63f9d18c05e03573426ac7"
+      },
+      "external-evidence/agent-clip-transform-input-issue-readback-20261209.json": {
+        "expected_sha256": "1c4ba5674140af9df91d2ad1fc32c531d14df45582ff38c22d5af9d3ed707251",
+        "passed": true,
+        "observed_sha256": "1c4ba5674140af9df91d2ad1fc32c531d14df45582ff38c22d5af9d3ed707251"
+      },
+      "HFS/houdini/python3.13libs/_hou.so": {
+        "expected_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+        "passed": true,
+        "observed_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "HFS/houdini/python3.13libs/_pdg.so": {
+        "expected_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+        "passed": true,
+        "observed_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 14.202765662106685,
+    "plan_sha256": "01f562691233d9cc3f25c6388fb12156b47d0d428985a3dfb919782b5265e173",
+    "source_revision": "a33cff72fb6e43f4793136b1e56921d72cef9acd",
+    "root": "external-evidence/agent-clip-transform-input-492b8054e13e4f8daad311560b485777",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "f9eb309040ac04cead571b7ec4fe5b32cfe584644422b9dea5e95ee079cd0840",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "31a157d343d1b1183bdfe4ef265fb34659886b99c3c5cca60f54e18188f70aeb",
+    "source_input_custody_unchanged": true
+  },
+  "actual_installed_before_state": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/agent-clip-transform-input-installed-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/agent_clip_transform_input_positive.py",
+      "external-evidence/agent_clip_transform_input_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "wheel_sha256": "b7fcbc51a2537cc8f07bc7cbf4353fa853c42c6d3aa79a93a763cd3631772e5d",
+    "source_wheel_consumer_byte_matches": 2165,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "f7cb0af45715a01c4f762c957383339ec79f1cb8101e7f3a79c4077385179485",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "provider_errors": [],
+    "diagnostics": [
+      [
+        "agent_clip_transform_input_negative.py",
+        4,
+        29,
+        "arg-type"
+      ],
+      [
+        "agent_clip_transform_input_negative.py",
+        5,
+        33,
+        "list-item"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "agent_clip_transform_input_negative.py",
+        4,
+        29,
+        "arg-type"
+      ],
+      [
+        "agent_clip_transform_input_negative.py",
+        5,
+        33,
+        "list-item"
+      ]
+    ],
+    "notes": [],
+    "unparsed_output_lines": [],
+    "positive_return_assertions": 3,
+    "sequence_control_calls_accepted": 2,
+    "generator_call_accepted": true,
+    "invalid_argument_refusals": 2,
+    "checker_runs": 1,
+    "native_runs": 0,
+    "builds": 0,
+    "installations": 0,
+    "source_changes": 0,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "source_shadow": false,
+    "preserved_profiles": {
+      "final": {
+        "report_file": "external-evidence/agent-layer-bindings-argument-final-regression-installed-20261209/report.json",
+        "sha256": "287dbb990b19d5269b9fa9a1b2ba9a90d8263e62de945f0614b381b6e2bcedbd"
+      },
+      "default": {
+        "report_file": "external-evidence/agent-layer-bindings-argument-default-regression-installed-20261209/report.json",
+        "sha256": "99122cd4691145f6678256a9d8770cb41680a3319c6164ccb5b84adfcd860a33"
+      }
+    },
+    "input_custody_unchanged": true,
+    "limits": "Actual installed typing only: three None return assertions on list/tuple/generator calls, two checker-only refusals for string sample/float element. Generator acceptance is not labeled wrong without independent native evidence. Exact providers and all2165 source/wheel/consumer bytes on unchanged own wheel; no source shadow, mutation, build, install or profile replay. Full public unique denominator unknown."
+  },
+  "actual_installed_focused_result": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/agent-clip-transform-input-candidate-installed-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/agent_clip_transform_sequence_positive.py",
+      "external-evidence/agent_clip_transform_sequence_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "72c85735838efd84b15324a5e91befef98692017dc275abd483e49b70bc8034d",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "c69a2f4862848b19704ed2a0519e28c7db3494329841b6e108b619e3f15110d9",
+    "diagnostics": [
+      [
+        "agent_clip_transform_sequence_negative.py",
+        4,
+        29,
+        "arg-type"
+      ],
+      [
+        "agent_clip_transform_sequence_negative.py",
+        5,
+        33,
+        "list-item"
+      ],
+      [
+        "agent_clip_transform_sequence_negative.py",
+        7,
+        32,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "agent_clip_transform_sequence_negative.py",
+        4,
+        29,
+        "arg-type"
+      ],
+      [
+        "agent_clip_transform_sequence_negative.py",
+        5,
+        33,
+        "list-item"
+      ],
+      [
+        "agent_clip_transform_sequence_negative.py",
+        7,
+        32,
+        "arg-type"
+      ]
+    ],
+    "positive_control_assertions": 2,
+    "generator_call_refused": true,
+    "retained_invalid_argument_refusals": 2,
+    "candidate_existing_signature_improvements": 1,
+    "notes": [],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "preserved_installed_regressions": "Pending changed-wheel profiles; previous wheel proof remains history only.",
+    "limits": "Actual installed focused check only: list/tuple None return assertions accepted, generator refused, string-index/float-element refusals retained. Separate native owned clip controls and unconsumed generator input-conversion TypeError prove this finite argument boundary; identity preservation is no nontrivial write or arbitrary custom Sequence guarantee. Installation receipt records one own-wheel offline/no-deps install. Profiles and owner-link/precision delivery accounting pending. Full public unique-owner denominator unknown.",
+    "input_custody_unchanged": true
+  },
+  "installation": {
+    "actor": "root",
+    "role": "pilot",
+    "status": "installed",
+    "authority": "Standing human authorization for generated local Houdini stubs in existing managed uv test environments; no third-party dependency selection.",
+    "wheel_sha256": "c69a2f4862848b19704ed2a0519e28c7db3494329841b6e108b619e3f15110d9",
+    "managed_interpreter": "external-evidence/candidate/houdini/.venv/bin/python",
+    "environment_root": "external-evidence/candidate/houdini/.venv",
+    "include_system_site_packages": false,
+    "operator_text": "You should not ever have to ask me to install the packages that you produce a dynamic environment tool.",
+    "before": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "previous_wheel_sha256": "b7fcbc51a2537cc8f07bc7cbf4353fa853c42c6d3aa79a93a763cd3631772e5d",
+    "previous_wheel_consumer_byte_matches": 2165,
+    "command": [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--offline",
+      "--no-deps",
+      "--no-python-downloads",
+      "--reinstall-package",
+      "types-houdini",
+      "external-evidence/agent-clip-transform-input-wheel-20261209/types_houdini-22.0.508.2-py3-none-any.whl"
+    ],
+    "returncode": 0,
+    "after": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "destination_identity_and_other_packages_unchanged": true,
+    "wheel_hash_unchanged": true,
+    "validation_passed": true,
+    "focused_report_sha256": "b9b2f25af70ccbf65bcdb4cfce166ad7081f3ac88dfd69de4d52bb0fc50baa7a",
+    "current_next_action": "Run two reviewed182-key/26-provider changed-wheel profiles: preserve all180 prior profile keys and add two current sequence-input caller keys; no further native run."
+  },
+  "wheel_checks": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "wheel": "external-evidence/agent-clip-transform-input-wheel-20261209/types_houdini-22.0.508.2-py3-none-any.whl",
+    "wheel_sha256": "c69a2f4862848b19704ed2a0519e28c7db3494329841b6e108b619e3f15110d9",
+    "source_revision": "a33cff72fb6e43f4793136b1e56921d72cef9acd",
+    "source_branch": "houdini/agent-clip-transform-input",
+    "outputs": {
+      "overlay": {
+        "relative": "annotations/hou.pyi",
+        "before": "external-evidence/agent-clip-transform-input-wheel-20261209/overlay-before.pyi",
+        "before_sha256": "f8923d132a987e3da1b6d554b747adc5a2c797c6678f1beb9a0da6ab8faa4699",
+        "candidate": "external-evidence/agent-clip-transform-input-wheel-20261209/overlay-candidate.pyi",
+        "candidate_sha256": "4cee291916189e1aea24114594c847651ae4eafb365e83c6f4546061743d1995",
+        "only_selected_setter_contract_changed": true
+      },
+      "shipped": {
+        "relative": "stubs/hou-stubs/__init__.pyi",
+        "before": "external-evidence/agent-clip-transform-input-wheel-20261209/shipped-before.pyi",
+        "before_sha256": "f7cb0af45715a01c4f762c957383339ec79f1cb8101e7f3a79c4077385179485",
+        "candidate": "external-evidence/agent-clip-transform-input-wheel-20261209/shipped-candidate.pyi",
+        "candidate_sha256": "72c85735838efd84b15324a5e91befef98692017dc275abd483e49b70bc8034d",
+        "only_selected_setter_contract_changed": true
+      }
+    },
+    "packaged_files": 2165,
+    "RECORD_entries_verified": 2168,
+    "changed_members": [
+      "hou-stubs/__init__.pyi",
+      "types_houdini-22.0.508.2.dist-info/RECORD"
+    ],
+    "all_package_bytes_match_source": true,
+    "selected_overlay_merge_report": "external-evidence/agent-clip-transform-input-wheel-20261209/overlay-merge-report.json",
+    "selected_overlay_merge_sha256": "707eaca80f131e85dbf0111ce17a6768db0cae76ff0fe7bbc713d8a430cacef3",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "conditional_existing_signature_improvements": 1,
+    "cumulative_newly_typed": 166,
+    "builds": 1,
+    "installations": 0,
+    "native_runs": 0,
+    "checker_runs": 0,
+    "build_identity": {
+      "executable": "managed-build-environment/bin/python",
+      "prefix": "managed-build-environment",
+      "base_prefix": "managed-cpython/cpython-3.14.8-linux-x86_64-gnu"
+    },
+    "plan_sha256": "34e40300acf95c87dfdb48a37bc3b35d3c93b403dd181a249a6b03dbf48133e0",
+    "driver_sha256": "4f1bd060673a9f5b35bce22c1f653efc667675dfa73f1ea7289aaba7d31356cf",
+    "limits": "Only existing setter input Iterable[Matrix4] -> Sequence[Matrix4], adding its overlay replacement. Sample, return, argument rules, docs and unrelated shipped AST preserved. Native list/tuple controls succeeded; generator refused unconsumed at argument conversion with finite identity values preserved. No nontrivial write or arbitrary custom Sequence guarantee. Actual installed afterstate and preserved profiles pending; no first-link/new-typing credit yet."
+  },
+  "preserved_installed_profiles": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "profiles": {
+      "final": {
+        "passed": true,
+        "report_file": "external-evidence/agent-clip-transform-input-final-regression-installed-20261209/report.json",
+        "report_sha256": "4718c49187b71926282ae9e555216aa462f0a291e881e32b6b34a4029ce6d4ae",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 182,
+        "checker_runs": 1,
+        "source_shadow": false
+      },
+      "default": {
+        "passed": true,
+        "report_file": "external-evidence/agent-clip-transform-input-default-regression-installed-20261209/report.json",
+        "report_sha256": "f3b0cc313a484bc73ce486fd33ed83c8ee2a6211df4dc30616b4a4bb249bb4b9",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 182,
+        "checker_runs": 1,
+        "source_shadow": false
+      }
+    },
+    "wheel_sha256": "c69a2f4862848b19704ed2a0519e28c7db3494329841b6e108b619e3f15110d9",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "property_precision_improvements": 0,
+    "native_runs": 0,
+    "installations": 0,
+    "limits": "Two unchanged caller cohorts rechecked because hou package bytes changed. Focused AgentClip sequence-input proof remains separate; no new method usage or native run credited.",
+    "plan_sha256": "aeb829eb046bc87264347d491e40bc410cee1ea1427931a0f296ec25ea6884d8",
+    "driver_sha256": "c2d6e4e9b8dfb9fe3cd8b4dd91577f3675c3728e94d3693a699b2c8a0966fa60"
+  },
+  "prior_owner_evidence_and_boundaries": {
+    "target_native_evidence_ref": null,
+    "target_static_evidence_ref": null,
+    "remaining_boundary": {
+      "owner": "annotations/hou.pyi",
+      "needed": [
+        "validate matching installed-package callers on build 508",
+        "observe bounded build-508 runtime behavior"
+      ],
+      "other_usage_branches": "unvalidated"
+    }
+  },
+  "counts": {
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 1,
+    "property_annotation_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 1,
+    "historical_installed_link_delta": 1,
+    "historical_native_links": 1260,
+    "historical_installed_links": 1314,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_native": 0,
+    "new_target_installed": 7,
+    "prior_public_cvar_lookup_domain_precision_projections": 1098,
+    "full_public_unique_owner_denominator": null,
+    "native_runs": 1,
+    "native_successful_children": 1,
+    "native_failed_parse_children": 0,
+    "native_target_calls": 3,
+    "native_valid_control_calls": 2,
+    "native_expected_TypeError_calls": 1,
+    "builds": 1,
+    "installations": 1,
+    "checker_runs": 4
+  },
+  "completed_ratios": {
+    "corrected_existing_public_owners": "1/1",
+    "native_argument_forms_observed": "3/3",
+    "successful_native_children": "1/1",
+    "native_sequence_controls": "2/2",
+    "native_unconsumed_generator_conversion_refusal": "1/1",
+    "installed_before_after_checks": "2/2",
+    "sequence_result_assertions": "2/2",
+    "generator_calls_refused": "1/1",
+    "retained_invalid_calls_refused": "2/2",
+    "actual_focused_provider_paths": "2/2",
+    "source_wheel_installed_files": "2165/2165",
+    "preserved_installed_profiles": "2/2",
+    "caller_keys_per_profile": "182/182",
+    "providers_per_profile": "26/26"
+  },
+  "limits": [
+    "The existing AgentClip.setLocalTransforms xforms parameter now uses Sequence[Matrix4] rather than Iterable[Matrix4]. An exact override is added to the existing AgentClip overlay; sample, return, argument rules, docs and every unrelated shipped AST are preserved. One existing signature improves; zero newly typed owners and 166 cumulative first-time typed owners.",
+    "One owned modifiable clip, one sample and one rig joint; list/tuple controls and one fresh generator of the same identity Matrix4 object. Every return/exception and generator frame/consumption state captured before finite readback. Identity preservation is not a nontrivial write or arbitrary iterable guarantee. Narrowing requires independent source/counterexample/installed review; generator success retains Iterable. Other outcomes are honest unmet checkpoints with no fixture changes or retry. Three setup constructors and support readbacks add zero owner credit. No files, nodes, cooks, external clips or full state/identity claim.",
+    "One licensed two-core child tested an owned modifiable clip with one sample and one rig joint. Finite list and tuple controls returned None; a fresh generator of the same identity matrix raised TypeError at native argument3 vector conversion without advancing its frame. Each return/exception and generator frame state was captured before complete finite transform readback. All three observations satisfy the independent diagnostic; expected refusal is not a failed child. Exact hou/_hou/_pdg providers, wrapper/native bindings and scene/context/dirty/environment/source/process/license restoration passed. Identity preservation proves no nontrivial write or arbitrary custom Sequence implementation. Three setup constructors and support readbacks earn no extra owner credit.",
+    "The old actual installed wheel accepted the generator. The corrected actual installed wheel refuses it, preserves two list/tuple return assertions and retains invalid string-sample and float-element refusals. Actual hou and hrecipes.rtypes parser providers and all 2,165 source/wheel/installed bytes match. Source shadows are not installed proof.",
+    "One generated own wheel was built and installed offline/no-deps in the existing uv consumer with system packages disabled and unrelated package identities unchanged. All 2,168 RECORD entries verify; only hou-stubs and RECORD changed. Both changed-wheel profiles preserve all 180 previous caller keys and append two current keys: 182 keys and 26 providers each. No native rerun or whole-generation claim.",
+    "One first native and one first installed owner link bring historical totals to 1,260 native and 1,314 installed. Usage totals remain separate from typing, 1098 prior public cvar projections and the unknown full public unique-owner denominator. The frozen 499 disposition cohort is not 499 missing annotations; 498 unresolved historical identities and all four milestones remain open.",
+    "The 32 shared hou/pdg binding groups already have the same capture-qualified key and explicit merged memberships, union 9,847. A recapture would repeat resolved work. This concrete parameter-domain discrepancy was independently assessed before another usage family; it does not exhaust remaining discovery or precision work.",
+    "Project current receipt facts and compatibility aliases once from actual task/reports. Preserve immutable history/operator authority and classify unknown current aliases before writing. Keep installation-stage next actions historical and completed-task actions current. Recurrence prevention remains UNPROVEN without an untouched holdout; no runtime repeats for receipts."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/agent-clip-transform-input-publication-inputs-20261209.json": "489bd6487b7aabee58979f24ed26a7bad2838bceed272bf1bc582f25188a503d",
+    "external-evidence/agent-clip-transform-input-publication-review-20261209.json": "c878797acb5d398832fcd2e5766294a3b1ca3dd17c63f9d18c05e03573426ac7",
+    "external-evidence/agent-clip-transform-input-issue-readback-20261209.json": "1c4ba5674140af9df91d2ad1fc32c531d14df45582ff38c22d5af9d3ed707251",
+    "external-evidence/agent-clip-transform-input-inputs-20261209.json": "01f562691233d9cc3f25c6388fb12156b47d0d428985a3dfb919782b5265e173",
+    "external-evidence/agent-clip-transform-input-native-execution-review-20261209.json": "f0a8cc8d73c7d01aa8b1b51c139e34b070f458d88fa3498836dcb1f7a8a51144",
+    "external-evidence/agent-clip-transform-input-native-run-result-20261209.json": "5063b2e692ab6e72e0b1eaa754dcdf04d646ebbc95c554fc7194d5f1dcfece45",
+    "external-evidence/agent-clip-transform-input-installed-inputs-20261209.json": "fce89149f8b22cd2b80b8e3d5c44a29385af8271a0982dd50db83ef2096e553d",
+    "external-evidence/agent-clip-transform-input-installed-execution-review-20261209.json": "3af0a3a4ffdfbacd723bcb8f9cd695637c1595c694c1cc2074f1cbeb10b0ddbb",
+    "external-evidence/agent-clip-transform-input-implementation-inputs-20261209.json": "34e40300acf95c87dfdb48a37bc3b35d3c93b403dd181a249a6b03dbf48133e0",
+    "external-evidence/agent-clip-transform-input-implementation-review-20261209.json": "b2e6aea4b5b25f8a26057efbce62d9e587d7c26de21cff66dcd0e99f7d9ae924",
+    "external-evidence/agent-clip-transform-input-wheel-checks-20261209.json": "dd21e0cdc98fc73aab8f4bb11d6c49f9ddc6d44df13b92866ac946dabd71cbd0",
+    "external-evidence/agent-clip-transform-input-candidate-installed-inputs-20261209.json": "40938f855b7e5443f8d5c08dbcf1e7b3604bf933210b3e09798009b8c54d8eec",
+    "external-evidence/agent-clip-transform-input-candidate-installed-execution-review-20261209.json": "f619d4dfd3d11ba1e8af8d551900f72fbab533a15b24863050056b27ae66941a",
+    "external-evidence/agent-clip-transform-input-install-20261209.json": "e09d007fd75a20619625d69489bd448bb0869baf61541542ac3147429311f8c8",
+    "external-evidence/agent-clip-transform-input-regressions-inputs-20261209.json": "aeb829eb046bc87264347d491e40bc410cee1ea1427931a0f296ec25ea6884d8",
+    "external-evidence/agent-clip-transform-input-regressions-execution-review-20261209.json": "e598aa9ccdc2fb049d18fd198b36599dc880c400e36a2f892e44b9465e73d7db",
+    "external-evidence/agent-clip-transform-input-regressions-outcomes-20261209.json": "143fff47ef236c181ed3a7aad325aa07f1e738244218eb18d0dda2a5acd852c6",
+    "external-evidence/agent-clip-transform-input-outcome-review-20261209.json": "80c12f8f83a25072572200c9c3bae7f475774123442258e7f19baaecd794d748",
+    "external-evidence/agent-clip-transform-input-492b8054e13e4f8daad311560b485777/native.json": "a84a2d4ec4e65fa42d21c5b710fd7b53763ec0c24003fa76a5326b27774a7b33",
+    "external-evidence/agent-clip-transform-input-492b8054e13e4f8daad311560b485777/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/agent-clip-transform-input-492b8054e13e4f8daad311560b485777/receipt.json": "31a157d343d1b1183bdfe4ef265fb34659886b99c3c5cca60f54e18188f70aeb",
+    "external-evidence/agent-clip-transform-input-installed-20261209/report.json": "94d40c78e75c2db7f84d9e82ac19a7330524da18565f891f4c544666b624e429",
+    "external-evidence/agent-clip-transform-input-installed-20261209/stdout": "9c353bb49be3dfe2e8a9bebfff0e1d485d1f04f05dec7fb6f717e516eaf2cced",
+    "external-evidence/agent-clip-transform-input-installed-20261209/stderr": "e3beadb4ad571fcd944b83b13f865b9ca2f4f9e36cc4607928151b746c2c7e88",
+    "external-evidence/agent-clip-transform-input-installed-20261209/process.json": "1dd68f02752ae93cc7b994f03bfa066ef9e0defabf559fd6691bb9221be8353b",
+    "external-evidence/agent-clip-transform-input-candidate-installed-20261209/report.json": "b9b2f25af70ccbf65bcdb4cfce166ad7081f3ac88dfd69de4d52bb0fc50baa7a",
+    "external-evidence/agent-clip-transform-input-candidate-installed-20261209/stdout": "8d93b9bc4324224da4ae02f3c3cfeba74db6122ab6f17912b06fd1a0cd6e841d",
+    "external-evidence/agent-clip-transform-input-candidate-installed-20261209/stderr": "47514b38a47c95e01640fe4f306701f1e8ca0d8f7d92b74b27664e06587818f8",
+    "external-evidence/agent-clip-transform-input-candidate-installed-20261209/process.json": "833b4d7cbfc4e3da3ba11963ce7ec51cbfe500e5b15aa64db488e67613c71170",
+    "external-evidence/agent-clip-transform-input-final-regression-installed-20261209/report.json": "4718c49187b71926282ae9e555216aa462f0a291e881e32b6b34a4029ce6d4ae",
+    "external-evidence/agent-clip-transform-input-final-regression-installed-20261209/installed-callers.stdout": "f6eb80170b43e693fcd17024898363923d0f4862a80369c53473847b0b6fe2cf",
+    "external-evidence/agent-clip-transform-input-final-regression-installed-20261209/installed-callers.stderr": "a50d8dc0c5f03d086ef7826e0dbf6ee6a43a7418ee4340b6fcdf21c8fb650e52",
+    "external-evidence/agent-clip-transform-input-default-regression-installed-20261209/report.json": "f3b0cc313a484bc73ce486fd33ed83c8ee2a6211df4dc30616b4a4bb249bb4b9",
+    "external-evidence/agent-clip-transform-input-default-regression-installed-20261209/installed-callers.stdout": "3aaf61637de385a21f7afdc4a3ce6eb8ffa297ed102b4088c87d99f77a5e2c59",
+    "external-evidence/agent-clip-transform-input-default-regression-installed-20261209/installed-callers.stderr": "156976ff7146aa5d46db4efc709655eb1b433269b4bdce0bd7c606d45c4bd962",
+    "external-evidence/agent-clip-transform-input-wheel-20261209/overlay-merge-report.json": "707eaca80f131e85dbf0111ce17a6768db0cae76ff0fe7bbc713d8a430cacef3",
+    "external-evidence/implement_agent_clip_transform_input.py": "4f1bd060673a9f5b35bce22c1f653efc667675dfa73f1ea7289aaba7d31356cf",
+    "external-evidence/project_agent_clip_transform_input.py": "b2d3349ffc6d96456a6545d584057439728e9f4f9194ca43c2f60ffa65384630",
+    "external-evidence/check_agent_clip_transform_input_overlays.py": "c85a36b2d947078039931cffc987d00ae517c02cacb533e1aa3eaccc025b51ba",
+    "external-evidence/install_and_check_agent_clip_transform_input.py": "f8b5effaf96f6f96a06b1a390c9b600d2c483741e5bf7e550eb5d14aa495989c",
+    "external-evidence/run_agent_clip_transform_input_regressions.py": "c2d6e4e9b8dfb9fe3cd8b4dd91577f3675c3728e94d3693a699b2c8a0966fa60",
+    "external-evidence/run_agent_clip_transform_input_native.py": "f9eb309040ac04cead571b7ec4fe5b32cfe584644422b9dea5e95ee079cd0840",
+    "external-evidence/check_agent_clip_transform_input_installed.py": "452ee21c57a1de2b353feaa6ee661643c33cb96f3637f7259c7875503c03a629",
+    "external-evidence/agent_clip_transform_input_native.py": "589d17b450cdef08533ad64cf8ccf0e5dcff98474ea5ef4a8b38638250304c07",
+    "external-evidence/agent_clip_transform_input_positive.py": "6e35b661a17cb0a8f22a8ef0d043108d180f90c86a4f2c4b8f484a488ef916a2",
+    "external-evidence/agent_clip_transform_input_negative.py": "17890b9ece469db4d43a0921ebcbd0a7e34d4c2e8bdc92e72a7dc585ff1d5384",
+    "external-evidence/agent_clip_transform_sequence_positive.py": "d8a47fb25a66f04325a0d0596ca684aa7c26e9249d58b3e47095ab7ca2a7f733",
+    "external-evidence/agent_clip_transform_sequence_negative.py": "b6dc71cdeae8977caac82325823ae510fc966c1b51ab6bdaa56a445325c33830",
+    "external-evidence/external-evidence/agent-clip-transform-input-source-question-20261209.json": "2c0697b095aa8ad96638e8614f8af48e8d7ac2007006c4000f6820f69b34de4c",
+    "external-evidence/external-evidence/agent-clip-transform-input-readonly-assessment-20261209.json": "c137afa84b1fb2e631b4b5e624eb2fde0562dc11ab2cec373de897630fa99376",
+    "external-evidence/external-evidence/post-bindings-inventory-overlap-selection-20261209.json": "374cbaa13443a9976ce7083aa2bdc6a88ec5a73e00f163b56929a9aa54f42be4",
+    "external-evidence/record_agent_clip_transform_input.py": "59e3f32d0918e0ccaf8f6b97722caceaba396e7cf981a2dd1a423ffbb34f3d4d"
+  },
+  "next_action": "Continue primary-supported public annotation precision and finite discovery before another usage-only family. Preserve completed list/tuple controls, unconsumed generator conversion refusal, actual installed before/after and 182-key profiles without unchanged runtime repeats. The 32 shared saved inventory groups are already reconciled, not a recapture task. Full public unique-owner denominator remains unknown and four milestones open. Keep UI/Tractor/compiled-lazy-dynamic limits visible; no metric-only edits, generic census or unrelated dependency expansion."
+}
