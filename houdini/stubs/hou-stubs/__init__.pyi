@@ -1,3 +1,4 @@
+_LopContextValueT = TypeVar("_LopContextValueT", bound="str | float")
 _ButtonArgumentT = TypeVar("_ButtonArgumentT", bound="int | bool | float | str")
 _TransformComponentT = TypeVar("_TransformComponentT", bound="_FloatSequence")
 _VerbParmArgT = TypeVar("_VerbParmArgT", bound="OptionMultiArgType | Ramp | Sequence[Mapping[str, OptionMultiArgType | Ramp]]")
@@ -63102,7 +63103,7 @@ class LopNode(OpNode):
 
 
         """
-    def activeLayer(self, output_index: int = ..., ignore_errors: bool = ..., use_last_cook_context_options: bool = ..., frame: float | None = ..., context_options: Mapping[str, str | float] = ...) -> pxr.Sdf.Layer | None:
+    def activeLayer(self, output_index: int = ..., ignore_errors: bool = ..., use_last_cook_context_options: bool = ..., frame: float | None = ..., context_options: dict[str, _LopContextValueT] = ...) -> pxr.Sdf.Layer | None:
         """
 
         activeLayer(self, output_index = -1, ignore_errors = False,
@@ -63176,7 +63177,7 @@ class LopNode(OpNode):
 
 
         """
-    def stage(self, output_index: int = ..., apply_viewport_overrides: bool = ..., ignore_errors: bool = ..., use_last_cook_context_options: bool = ..., apply_post_layers: bool = ..., frame: float | None = ..., context_options: Mapping[str, str | float] = ...) -> pxr.Usd.Stage | None:
+    def stage(self, output_index: int = ..., apply_viewport_overrides: bool = ..., ignore_errors: bool = ..., use_last_cook_context_options: bool = ..., apply_post_layers: bool = ..., frame: float | None = ..., context_options: dict[str, _LopContextValueT] = ...) -> pxr.Usd.Stage | None:
         """
 
         stage(self, output_index = -1, apply_viewport_overrides = False,
@@ -63231,7 +63232,7 @@ class LopNode(OpNode):
 
 
         """
-    def sourceLayer(self, layer_index: int = ..., output_index: int = ..., use_last_cook_context_options: bool = ..., frame: float | None = ..., context_options: Mapping[str, str | float] = ...) -> pxr.Sdf.Layer | None:
+    def sourceLayer(self, layer_index: int = ..., output_index: int = ..., use_last_cook_context_options: bool = ..., frame: float | None = ..., context_options: dict[str, _LopContextValueT] = ...) -> pxr.Sdf.Layer | None:
         """
 
         sourceLayer(self, layer_index = 0, output_index = -1,
@@ -63268,7 +63269,7 @@ class LopNode(OpNode):
 
 
         """
-    def stagePrimStats(self, primpath: str|None = ..., output_index: int = ..., apply_viewport_overrides: bool = ..., ignore_errors: bool = ..., do_geometry_counts: bool = ..., do_separate_purposes: bool = ..., use_last_cook_context_options: bool = ..., apply_post_layers: bool = ..., frame: float|None = ..., context_options: Mapping[str, str|float]|None = ..., do_kind_counts: bool = ..., include_root: bool = ...) -> dict[str, int]:
+    def stagePrimStats(self, primpath: str|None = ..., output_index: int = ..., apply_viewport_overrides: bool = ..., ignore_errors: bool = ..., do_geometry_counts: bool = ..., do_separate_purposes: bool = ..., use_last_cook_context_options: bool = ..., apply_post_layers: bool = ..., frame: float|None = ..., context_options: dict[str, _LopContextValueT] = ..., do_kind_counts: bool = ..., include_root: bool = ...) -> dict[str, int]:
         """
 
         stagePrimStats(self, primpath = None, output_index = -1,
@@ -63380,7 +63381,7 @@ class LopNode(OpNode):
 
 
         """
-    def loadMasks(self, output_index: int = ..., force_cook: bool = ..., use_last_cook_context_options: bool = ..., frame: float|None = ..., context_options: Mapping[str, str|float]|None = ...) -> LopViewportLoadMasks:
+    def loadMasks(self, output_index: int = ..., force_cook: bool = ..., use_last_cook_context_options: bool = ..., frame: float|None = ..., context_options: dict[str, _LopContextValueT] = ...) -> LopViewportLoadMasks:
         """
 
         loadMasks(self, output_index = -1, force_cook = False,
@@ -63422,7 +63423,7 @@ class LopNode(OpNode):
 
 
         """
-    def sourceLayerCount(self, output_index: int = ..., use_last_cook_context_options: bool = ..., frame: float|None = ..., context_options: Mapping[str, str|float]|None = ...) -> int:
+    def sourceLayerCount(self, output_index: int = ..., use_last_cook_context_options: bool = ..., frame: float|None = ..., context_options: dict[str, _LopContextValueT] = ...) -> int:
         """
 
         sourceLayerCount(self, output_index = -1, use_last_cook_context_options
@@ -63459,7 +63460,7 @@ class LopNode(OpNode):
 
 
         """
-    def layersAboveLayerBreak(self, output_index: int = ..., use_last_cook_context_options: bool = ..., frame: float|None = ..., context_options: Mapping[str, str|float]|None = ...) -> Tuple[str,...]:
+    def layersAboveLayerBreak(self, output_index: int = ..., use_last_cook_context_options: bool = ..., frame: float|None = ..., context_options: dict[str, _LopContextValueT] = ...) -> Tuple[str,...]:
         """
 
         layersAboveLayerBreak(self, output_index = -1,
@@ -63497,7 +63498,7 @@ class LopNode(OpNode):
 
 
         """
-    def bestRenderSettings(self, explicit_path: str | None = ..., renderpass_path: str | None = ..., pick_first_of_many: bool = ..., output_index: int = ..., use_last_cook_context_options: bool = ..., frame: float | None = ..., context_options: Mapping[str, str | float] = ...) -> str:
+    def bestRenderSettings(self, explicit_path: str | None = ..., renderpass_path: str | None = ..., pick_first_of_many: bool = ..., output_index: int = ..., use_last_cook_context_options: bool = ..., frame: float | None = ..., context_options: dict[str, _LopContextValueT] = ...) -> str:
         """
 
         bestRenderSettings(self, explicit_path = None, renderpass_path = None,
@@ -63549,7 +63550,7 @@ class LopNode(OpNode):
 
 
         """
-    def bestCamera(self, explicit_path: str | None = ..., rendersettings_path: str | None = ..., pick_first_of_many: bool = ..., output_index: int = ..., use_last_cook_context_options: bool = ..., frame: float | None = ..., context_options: Mapping[str, str | float] = ...) -> str:
+    def bestCamera(self, explicit_path: str | None = ..., rendersettings_path: str | None = ..., pick_first_of_many: bool = ..., output_index: int = ..., use_last_cook_context_options: bool = ..., frame: float | None = ..., context_options: dict[str, _LopContextValueT] = ...) -> str:
         """
 
         bestCamera(self, explicit_path = None, rendersettings_path = None,
