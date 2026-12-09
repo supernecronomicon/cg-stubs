@@ -34644,7 +34644,7 @@ class DataParmTemplate(ParmTemplate):
 
     """
     thisown: bool
-    def __init__(self, name: str, label: str, num_components: int, look: EnumValue[parmLook] = ..., naming_scheme: EnumValue[parmNamingScheme] = ..., data_parm_type: EnumValue[hou.dataParmType] = ..., disable_when: str|None = ..., is_hidden: bool = ..., is_label_hidden: bool = ..., join_with_next: bool = ..., help: str|None = ..., script_callback: str|None = ..., script_callback_language: EnumValue[scriptLanguage] = ..., tags: Mapping[str, str] = ..., conditionals: Mapping[EnumValue[parmCondType], str] = ..., default_expression: Sequence[str] = ..., default_expression_language: Sequence[EnumValue[scriptLanguage]] = ...) -> None:
+    def __init__(self, name: str, label: str, num_components: int, look: EnumValue[parmLook]=..., naming_scheme: EnumValue[parmNamingScheme]=..., data_parm_type: EnumValue[hou.dataParmType]=..., disable_when: str | None=..., is_hidden: bool=..., is_label_hidden: bool=..., join_with_next: bool=..., help: str | None=..., script_callback: str | None=..., script_callback_language: EnumValue[scriptLanguage]=..., tags: dict[str, str]=..., conditionals: Mapping[EnumValue[parmCondType], str]=..., default_expression: Sequence[str]=..., default_expression_language: Sequence[EnumValue[scriptLanguage]]=...) -> None:
         """
 
         __init__(self, name, label, num_components, look=hou.parmLook.Regular,
@@ -40200,7 +40200,7 @@ class FolderSetParmTemplate(ParmTemplate):
 
     """
     thisown: bool
-    def __init__(self, name: str, folder_names: Sequence[str], folder_type: EnumValue[hou.folderType] = ..., tags: Mapping[str, str] = ...) -> None:
+    def __init__(self, name: str, folder_names: Sequence[str], folder_type: EnumValue[hou.folderType]=..., tags: dict[str, str]=...) -> None:
         """
 
         hou.FolderSetParmTemplate
@@ -79506,7 +79506,7 @@ class RampParmTemplate(ParmTemplate):
 
     """
     thisown: bool
-    def __init__(self, name: str, label: str, ramp_parm_type: EnumValue[rampParmType], default_value: int = ..., default_basis: EnumValue[rampBasis]|None = ..., show_controls: bool = ..., color_type: EnumValue[hou.colorType]|None = ..., disable_when: str|None = ..., is_hidden: bool = ..., help: str|None = ..., script_callback: str|None = ..., script_callback_language: EnumValue[scriptLanguage] = ..., tags: Mapping[str, str] = ..., conditionals: Mapping[EnumValue[parmCondType], str] = ..., default_expression: str = ..., default_expression_language: EnumValue[scriptLanguage] = ...) -> None:
+    def __init__(self, name: str, label: str, ramp_parm_type: EnumValue[rampParmType], default_value: int=..., default_basis: EnumValue[rampBasis] | None=..., show_controls: bool=..., color_type: EnumValue[hou.colorType] | None=..., disable_when: str | None=..., is_hidden: bool=..., help: str | None=..., script_callback: str | None=..., script_callback_language: EnumValue[scriptLanguage]=..., tags: dict[str, str]=..., conditionals: Mapping[EnumValue[parmCondType], str]=..., default_expression: str=..., default_expression_language: EnumValue[scriptLanguage]=...) -> None:
         '''
 
         __init__(self, name, label, ramp_parm_type, default_value=2,
@@ -83951,7 +83951,7 @@ class SeparatorParmTemplate(ParmTemplate):
 
     """
     thisown: bool
-    def __init__(self, name: str, is_hidden: bool = ..., tags: Mapping[str, str] = ..., conditionals: Mapping[EnumValue[parmCondType], str] = ...) -> None:
+    def __init__(self, name: str, is_hidden: bool=..., tags: dict[str, str]=..., conditionals: Mapping[EnumValue[parmCondType], str]=...) -> None:
         """
 
         __init__(self, name, is_hidden=False, tags={})
