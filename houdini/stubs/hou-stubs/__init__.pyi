@@ -71091,7 +71091,7 @@ class OrientedBoundingRect:
 
     """
     thisown: bool
-    def __init__(self, points: typing.Iterable[Vector2]) -> None:
+    def __init__(self, points: Sequence[Vector2]) -> None:
         """
 
         __init__(self, points)
