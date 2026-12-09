@@ -1,0 +1,885 @@
+{
+  "schema": 1,
+  "actor": "root",
+  "role": "pilot",
+  "version": "22.0.508",
+  "task": "Check parameter-change callback argument types",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/649",
+  "passed": true,
+  "source_revision": "43c2a8079a8ffb25e39942e307f0a6165831ff28",
+  "selected_public_owners": [
+    "hou.OpNode.addParmCallback"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "835b421bc8189f154127efce91259ca5e6d68e8408f56d6bcb87c26f4362169a",
+    "plan_sha256": "ec4d05e43712e7e7ed64d6adb8d3a8a9039e98ec2772fd4ae20ed857df86cf64",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "Node.createNode": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Node.children": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Node.destroy": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "NetworkMovableItem.path": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "NetworkMovableItem.name": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "OpNode.parmTemplateGroup": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "OpNode.setParmTemplateGroup": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "OpNode.parmTuple": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "OpNode.addParmCallback": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "OpNode.removeAllEventCallbacks": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "ParmTemplateGroup.append": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "FloatParmTemplate.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "FloatParmTemplate_swiginit": {
+        "builtin_target": true
+      },
+      "ParmTuple._set": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "ParmTuple.eval": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "ParmTuple.name": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "ParmTuple.node": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "ParmTuple.set_companion": {
+        "source_code": true,
+        "globals_hou": true,
+        "defaults": true,
+        "closure": true
+      }
+    },
+    "methods": [],
+    "cleanup": {
+      "owned_node_destroyed": true,
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "owned_geometries": 0,
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true,
+      "errors": []
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "target_calls_expected": 1,
+    "target_owners_expected": 1,
+    "observations": [
+      {
+        "phase": "changed_value",
+        "positional_count": 0,
+        "keyword_count": 3,
+        "keyword_names": [
+          "event_type",
+          "node",
+          "parm_tuple"
+        ],
+        "positional_types": [],
+        "keyword_types": {
+          "node": "hou.ObjNode",
+          "event_type": "hou.EnumValue",
+          "parm_tuple": "hou.ParmTuple"
+        },
+        "selected_values": {
+          "node": {
+            "type": "hou.ObjNode",
+            "path": "/obj/typing_parm_callback_53f77fb4da414cf88cea6e6cfc79ad06",
+            "owned_node": true
+          },
+          "event_type": {
+            "type": "hou.EnumValue",
+            "is_ParmTupleChanged": true
+          },
+          "parm_tuple": {
+            "type": "hou.ParmTuple",
+            "name": "typing_callback_value",
+            "path": "/obj/typing_parm_callback_53f77fb4da414cf88cea6e6cfc79ad06",
+            "owned_parameter": true
+          }
+        },
+        "captured": true
+      }
+    ],
+    "callback_overflow": 0,
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "hip_dirty_before": true,
+    "owned_node_name": "typing_parm_callback_53f77fb4da414cf88cea6e6cfc79ad06",
+    "owned_node_path": "/obj/typing_parm_callback_53f77fb4da414cf88cea6e6cfc79ad06",
+    "initial_values": [
+      0.0
+    ],
+    "registration_return_none": true,
+    "before_update_notifications": 0,
+    "updated_values": [
+      1.25
+    ],
+    "after_update_notifications": 1,
+    "dispatch_observed": true,
+    "capture_failures": [],
+    "removal_return_none": true,
+    "before_removed_update_notifications": 1,
+    "after_removed_values": [
+      2.5
+    ],
+    "after_removed_update_notifications": 1,
+    "removal_verified": true,
+    "diagnostic_limit": "One selected parameter change only; absent/different dispatch is a diagnostic negative. No typing correction or first-link credit is admitted by this packet. Full scene-content or dirty-flag restoration is not claimed; isolated child state is discarded after owned-node cleanup.",
+    "hip_dirty_after": true,
+    "hip_dirty_preserved": true,
+    "input_preservation": {
+      "external-evidence/parameter_callback_contract_native.py": {
+        "expected_sha256": "835b421bc8189f154127efce91259ca5e6d68e8408f56d6bcb87c26f4362169a",
+        "passed": true,
+        "observed_sha256": "835b421bc8189f154127efce91259ca5e6d68e8408f56d6bcb87c26f4362169a"
+      },
+      "HFS/houdini/python3.13libs/houpythonportion/ParmTuple.py": {
+        "expected_sha256": "61d40dc824ab219fadc70f5a5b60c6c8f91175e39c7bb13e1e704de02ae4a447",
+        "passed": true,
+        "observed_sha256": "61d40dc824ab219fadc70f5a5b60c6c8f91175e39c7bb13e1e704de02ae4a447"
+      },
+      "HFS/toolkit/include/HOM/HOM_OpNode.h": {
+        "expected_sha256": "b5839a04718c16dcdda0a930beb5095d300bda879d545388400bb5464f0aad21",
+        "passed": true,
+        "observed_sha256": "b5839a04718c16dcdda0a930beb5095d300bda879d545388400bb5464f0aad21"
+      },
+      "external-evidence/parameter-callback-contract-issue-draft-20261209.md": {
+        "expected_sha256": "d1066734731ad679ca823af9940467ef62e43583b21e284ffbae91678a40c398",
+        "passed": true,
+        "observed_sha256": "d1066734731ad679ca823af9940467ef62e43583b21e284ffbae91678a40c398"
+      },
+      "external-evidence/parameter-callback-contract-priority-review-20261209.json": {
+        "expected_sha256": "30eefd1a7880f691ccf974090fd5e466cd90bbc4fcb4fa95dc5bbc59840be455",
+        "passed": true,
+        "observed_sha256": "30eefd1a7880f691ccf974090fd5e466cd90bbc4fcb4fa95dc5bbc59840be455"
+      },
+      "external-evidence/parameter-callback-contract-issue-readback-20261209.json": {
+        "expected_sha256": "1782e62399818824dfdae172d9edb35963e91183abd73e3745790de76262a174",
+        "passed": true,
+        "observed_sha256": "1782e62399818824dfdae172d9edb35963e91183abd73e3745790de76262a174"
+      },
+      "external-evidence/external-evidence/post-matrix-parameter-callback-priority-20261209.json": {
+        "expected_sha256": "2794faafd7e26f34ce72ae60cc4d51a2fced20ce8bc9fdcccd090540f9b502e8",
+        "passed": true,
+        "observed_sha256": "2794faafd7e26f34ce72ae60cc4d51a2fced20ce8bc9fdcccd090540f9b502e8"
+      },
+      "houdini/annotations/hou.pyi": {
+        "expected_sha256": "0c7b2c82b04845caa7911e76767ac518bee3e686fb2bb6e8ea942e8b1871fc97",
+        "passed": true,
+        "observed_sha256": "0c7b2c82b04845caa7911e76767ac518bee3e686fb2bb6e8ea942e8b1871fc97"
+      },
+      "houdini/stubs/hou-stubs/__init__.pyi": {
+        "expected_sha256": "41a9afef01cba75b611e7595e918f74b1d01fe9c2486eee2413995cb23039366",
+        "passed": true,
+        "observed_sha256": "41a9afef01cba75b611e7595e918f74b1d01fe9c2486eee2413995cb23039366"
+      },
+      "houdini/annotate/public-integration-map.json": {
+        "expected_sha256": "1595251c5760c0762766a07321878439d53079c81a6fb9cd9d78454058ba3cd5",
+        "passed": true,
+        "observed_sha256": "1595251c5760c0762766a07321878439d53079c81a6fb9cd9d78454058ba3cd5"
+      },
+      "houdini/tests/integration/hou_retained_cleanup_native.py": {
+        "expected_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+        "passed": true,
+        "observed_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024"
+      },
+      "HFS/houdini/python3.13libs/hou.py": {
+        "expected_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+        "passed": true,
+        "observed_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "HFS/houdini/python3.13libs/_hou.so": {
+        "expected_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+        "passed": true,
+        "observed_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "HFS/houdini/python3.13libs/_pdg.so": {
+        "expected_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+        "passed": true,
+        "observed_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 22.287223867955618,
+    "plan_sha256": "ec4d05e43712e7e7ed64d6adb8d3a8a9039e98ec2772fd4ae20ed857df86cf64",
+    "source_revision": "43c2a8079a8ffb25e39942e307f0a6165831ff28",
+    "root": "external-evidence/parameter-callback-contract-02a54f9eb2fb4515b70a77f3176a3d86",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "efd96b8a21c35e38a5221e13ecaa1b9429164e86b1c73c9e1180e6b520068c8c",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "421cbdb4cebdad4f794b0642b8086de68650bac22752ee44a009e35ffe158ee1",
+    "source_input_custody_unchanged": true
+  },
+  "actual_installed_before_state": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/parameter-callback-contract-installed-baseline-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/parameter_callback_contract_positive.py",
+      "external-evidence/parameter_callback_contract_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "41a9afef01cba75b611e7595e918f74b1d01fe9c2486eee2413995cb23039366",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "28678b07cdb4c639e91d315e146493bf99113332eed07603f807e436a0338db7",
+    "diagnostics": [
+      [
+        "parameter_callback_contract_positive.py",
+        11,
+        38,
+        "arg-type"
+      ],
+      [
+        "parameter_callback_contract_positive.py",
+        12,
+        38,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "parameter_callback_contract_positive.py",
+        11,
+        38,
+        "arg-type"
+      ],
+      [
+        "parameter_callback_contract_positive.py",
+        12,
+        38,
+        "arg-type"
+      ]
+    ],
+    "positive_assertions": 2,
+    "annotation_exclusions": 0,
+    "valid_callback_forms_rejected": 2,
+    "incompatible_positional_callback_accepted": true,
+    "baseline_expected_failure": true,
+    "notes": [],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "preserved_installed_regressions": {
+      "external-evidence/public-cvar-precision-final-regression-installed-20261209/report.json": "8e68f19480c9732fb01ec5d422c54a25f654dfe8c1104c9e56d880a6679398f6",
+      "external-evidence/public-cvar-precision-default-regression-installed-20261209/report.json": "85a1248cf411489d9450baebbcfb878a01ab3167cefe210e4e1252dcb3e7e129"
+    },
+    "limits": "Actual installed before-state baseline: two documented keyword-compatible callback forms are rejected, while the positional-only two-argument callback is accepted. This is a RED baseline, not successful installed callback usage. No annotation change or package installation. Native dispatch must separately justify the callback forms; retained profiles are not replayed.",
+    "input_custody_unchanged": true
+  },
+  "actual_installed_focused_result": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/parameter-callback-contract-installed-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/parameter_callback_contract_positive.py",
+      "external-evidence/parameter_callback_contract_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "c0dbcc5484c3fa4849aa46fcf6d5aaeb0754bb9234f4632328ec7467953acc18",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "3fd2d1845098629e055ae7176c0b0ad89aa31e3f8a2c5d0e44395e4a220be502",
+    "diagnostics": [
+      [
+        "parameter_callback_contract_negative.py",
+        7,
+        26,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "parameter_callback_contract_negative.py",
+        7,
+        26,
+        "arg-type"
+      ]
+    ],
+    "positive_assertions": 2,
+    "annotation_exclusions": 1,
+    "candidate_existing_signature_improvements": 1,
+    "notes": [
+      "parameter_callback_contract_negative.py:7:26: note: \"_NodeEventParmTuple.__call__\" has type \"Callable[[NamedArg(EnumValue[nodeEventType], 'event_type'), NamedArg(OpNode, 'node'), NamedArg(ParmTuple | None, 'parm_tuple')], object]\""
+    ],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "preserved_installed_regressions": "Pending recheck on changed wheel; old wheel profiles retained only as history",
+    "limits": "Actual changed own-wheel installed after-state: two keyword-compatible callback forms accepted and positional-only two-argument form refused. Two return assertions, two actual providers and2165byte matches. None for parm_tuple is primary documented broader event behavior, not observed in this single selected notification. Preserved profiles still require recheck; static exclusion is not a native error.",
+    "input_custody_unchanged": true
+  },
+  "installation": {
+    "actor": "root",
+    "role": "pilot",
+    "status": "installed",
+    "authority": "Standing human authorization for generated local Houdini stubs in existing managed uv test environments; no third-party dependency selection.",
+    "wheel_sha256": "3fd2d1845098629e055ae7176c0b0ad89aa31e3f8a2c5d0e44395e4a220be502",
+    "managed_interpreter": "external-evidence/candidate/houdini/.venv/bin/python",
+    "environment_root": "external-evidence/candidate/houdini/.venv",
+    "include_system_site_packages": false,
+    "before": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "command": [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--offline",
+      "--no-deps",
+      "--no-python-downloads",
+      "--reinstall-package",
+      "types-houdini",
+      "external-evidence/parameter-callback-contract-wheel-20261209/types_houdini-22.0.508.2-py3-none-any.whl"
+    ],
+    "returncode": 0,
+    "after": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "destination_identity_and_other_packages_unchanged": true,
+    "wheel_hash_unchanged": true,
+    "validation_passed": true,
+    "focused_report_sha256": "f537ebed219004fb1291821dfac644bee5c86cdbdcca86ab24c3d0a632449465",
+    "current_next_action": "Run the two reviewed preserved installed profiles on this changed wheel; no further native run."
+  },
+  "wheel_checks": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "wheel": "external-evidence/parameter-callback-contract-wheel-20261209/types_houdini-22.0.508.2-py3-none-any.whl",
+    "wheel_sha256": "3fd2d1845098629e055ae7176c0b0ad89aa31e3f8a2c5d0e44395e4a220be502",
+    "source_revision": "43c2a8079a8ffb25e39942e307f0a6165831ff28",
+    "source_branch": "houdini/parameter-callback-contract",
+    "outputs": {
+      "overlay": {
+        "relative": "annotations/hou.pyi",
+        "before": "external-evidence/parameter-callback-contract-wheel-20261209/overlay-before.pyi",
+        "before_sha256": "0c7b2c82b04845caa7911e76767ac518bee3e686fb2bb6e8ea942e8b1871fc97",
+        "candidate": "external-evidence/parameter-callback-contract-wheel-20261209/overlay-candidate.pyi",
+        "candidate_sha256": "d6c5617773df555e40669f9a1814fee4b028d2c32aa14f3b85d57bf01f6244b4",
+        "only_callback_annotation_changed": true
+      },
+      "shipped": {
+        "relative": "stubs/hou-stubs/__init__.pyi",
+        "before": "external-evidence/parameter-callback-contract-wheel-20261209/shipped-before.pyi",
+        "before_sha256": "41a9afef01cba75b611e7595e918f74b1d01fe9c2486eee2413995cb23039366",
+        "candidate": "external-evidence/parameter-callback-contract-wheel-20261209/shipped-candidate.pyi",
+        "candidate_sha256": "c0dbcc5484c3fa4849aa46fcf6d5aaeb0754bb9234f4632328ec7467953acc18",
+        "only_callback_annotation_changed": true
+      }
+    },
+    "packaged_files": 2165,
+    "RECORD_entries_verified": 2168,
+    "changed_members": [
+      "hou-stubs/__init__.pyi",
+      "types_houdini-22.0.508.2.dist-info/RECORD"
+    ],
+    "all_package_bytes_match_source": true,
+    "selected_overlay_merge_report": "external-evidence/parameter-callback-contract-wheel-20261209/overlay-merge-report.json",
+    "selected_overlay_merge_sha256": "931c482604d9e4a31ae9352bb49c1fa6fd96e1d6b6f872c8546a2b6c072a328b",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "conditional_existing_signature_improvements": 1,
+    "cumulative_newly_typed": 166,
+    "builds": 1,
+    "installations": 0,
+    "native_runs": 0,
+    "checker_runs": 0,
+    "build_identity": {
+      "executable": "managed-build-environment/bin/python",
+      "prefix": "managed-build-environment",
+      "base_prefix": "managed-cpython/cpython-3.14.8-linux-x86_64-gnu"
+    },
+    "plan_sha256": "e89cc8c2ca693de8417b7091fb08a3c740f39ca6d32674ba4be29ebfae540d32",
+    "driver_sha256": "890f7fc1a6a50f959a494c6e19be4e5326e82ec2d10af5a4b9277faf282299a7",
+    "limits": "Two existing annotation references only. One selected overlay merge through full shipped AST, not fresh whole generation. Precision delivery awaits actual installed after-state and affected regressions; no native replay or first-time typing credit."
+  },
+  "preserved_installed_profiles": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "profiles": {
+      "final": {
+        "passed": true,
+        "report_file": "external-evidence/parameter-callback-contract-final-regression-installed-20261209/report.json",
+        "report_sha256": "9640d96dad2fdb20f10d53002311290252eb82b748e4e2cf86f060328245cffe",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 158,
+        "checker_runs": 1,
+        "source_shadow": false
+      },
+      "default": {
+        "passed": true,
+        "report_file": "external-evidence/parameter-callback-contract-default-regression-installed-20261209/report.json",
+        "report_sha256": "e8f2e6789fed32f0fcd4643951b69ca56f7cf2bd3220f802303e697551ff1faa",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 158,
+        "checker_runs": 1,
+        "source_shadow": false
+      }
+    },
+    "wheel_sha256": "3fd2d1845098629e055ae7176c0b0ad89aa31e3f8a2c5d0e44395e4a220be502",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "property_precision_improvements": 0,
+    "native_runs": 0,
+    "installations": 0,
+    "limits": "Two unchanged caller cohorts rechecked because hou package bytes changed. Focused two-callback proof remains separate; no new method usage or native run credited.",
+    "plan_sha256": "b0714ad018e730af77ffe42802a4434caf52cd81ca5a06fd8775a4b57324134c",
+    "driver_sha256": "5299e2bb76c1e16889daa6d0fad65cb17520d10c071e06166a6d4f2cc80651d9"
+  },
+  "counts": {
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 1,
+    "property_annotation_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 1,
+    "historical_installed_link_delta": 1,
+    "historical_native_links": 1246,
+    "historical_installed_links": 1300,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_native": 0,
+    "new_target_installed": 7,
+    "prior_public_cvar_lookup_domain_precision_projections": 1098,
+    "full_public_unique_owner_denominator": null,
+    "native_runs": 1,
+    "builds": 1,
+    "installations": 1,
+    "checker_runs": 4
+  },
+  "completed_ratios": {
+    "corrected_existing_public_owners": "1/1",
+    "observed_callback_notifications": "1/1",
+    "observed_keyword_arguments": "3/3",
+    "native_registration_and_removal_returns": "2/2",
+    "installed_before_state_reproductions": "1/1",
+    "actual_installed_after_state_checks": "1/1",
+    "installed_return_assertions": "2/2",
+    "checker_only_exclusions": "1/1",
+    "actual_focused_provider_paths": "2/2",
+    "source_wheel_installed_files": "2165/2165",
+    "preserved_installed_profiles": "2/2",
+    "caller_keys_per_profile": "158/158",
+    "providers_per_profile": "26/26"
+  },
+  "limits": [
+    "One existing public owner, hou.OpNode.addParmCallback, changes from a two-positional-argument Callable to the existing _NodeEventParmTuple protocol. Native dispatch used zero positional arguments and the three named keywords event_type, node and parm_tuple. Both authoritative annotation and shipped stub reuse the same protocol; no other signature or protocol changes.",
+    "One owned scalar spare-parameter change produced one notification. Callback registration and removal returned None; a further change after removal produced no notification. The owned node was destroyed, immediate scene children and PDG context names were preserved, and licensing/process cleanup passed. Full scene content restoration and every callback event are not established.",
+    "The protocol permits parm_tuple=None because primary documentation describes grouped parameter changes. This child observed one non-None ParmTuple only; the broader documented case is not labelled native proof.",
+    "Actual installed before-state rejected both valid keyword-compatible callbacks and accepted the incompatible positional-only callback. After the correction, both valid forms are accepted and only the positional-only form is rejected. Two return assertions and one checker refusal are finite static proof; the refusal is not a native exception observation.",
+    "One generated local wheel was built and installed offline without dependencies in the existing uv-managed consumer with system packages disabled. All 2,165 package files match source, wheel and consumer; wheel RECORD/export checks passed. Both preserved profiles were rerun on these changed bytes, each with 158 caller keys and 26 actual providers. No new third-party dependency or fresh native rerun.",
+    "This is one existing-signature precision improvement and zero first-time typed owners. Cumulative newly typed owners remain 166; the prior 1,098 cvar lookup-domain projections remain separate. One first native and one first installed link are admitted for this owner after outcome review, not inferred from the original diagnostic packet.",
+    "The full public unique-owner denominator remains unknown. The saved 9,847 callable-group union and selected usage counters are finite captures, not inventory completion. Exact remaining frontiers include source-only UI spellings and Qt classes, unavailable Tractor runtime functions, and compiled/lazy/dynamic export registration uncertainty; these do not establish that every unknown is blocked."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/parameter-callback-contract-inputs-20261209.json": "ec4d05e43712e7e7ed64d6adb8d3a8a9039e98ec2772fd4ae20ed857df86cf64",
+    "external-evidence/parameter-callback-contract-priority-review-20261209.json": "30eefd1a7880f691ccf974090fd5e466cd90bbc4fcb4fa95dc5bbc59840be455",
+    "external-evidence/parameter-callback-contract-native-execution-r2-review-20261209.json": "3ede7a771128f53bd457e3cb647a802370c16a04f5b586d38178695d7e99c5a5",
+    "external-evidence/parameter-callback-contract-native-run-result-20261209.json": "9fe4a83ca86b54b1f576646c9b12d35f33fdc6246a7fd9703704ecc28b7514b5",
+    "external-evidence/parameter-callback-contract-installed-baseline-inputs-20261209.json": "7fb51924ee2e0ca79bc34b41f241dd339dbfe9c53e46a7af9d70bcf4f764e7b1",
+    "external-evidence/parameter-callback-contract-installed-baseline-review-20261209.json": "9ab502fb53b88f9e3219ef0a6a2bcec614179145ee398b11294176b2cd0c9bc1",
+    "external-evidence/parameter-callback-contract-implementation-inputs-20261209.json": "e89cc8c2ca693de8417b7091fb08a3c740f39ca6d32674ba4be29ebfae540d32",
+    "external-evidence/parameter-callback-contract-implementation-review-20261209.json": "81c5fff833d7b9a46514b6795bda10db14d3aebd803ea694708741edfb33bbf4",
+    "external-evidence/parameter-callback-contract-wheel-checks-20261209.json": "2c21fe305931b91f990696866882b9c2a5b1aee5b10c1fd6c6505b13273eab2f",
+    "external-evidence/parameter-callback-contract-installed-inputs-20261209.json": "cbfb62042591ebd9172a7a422e6dd53aa531086aac0d1bb155940d5886a3ffd5",
+    "external-evidence/parameter-callback-contract-installed-execution-review-20261209.json": "e44c04d7105b68fe6802598cdaff1e5bced1241bf06fc7ac23e69aff46735260",
+    "external-evidence/parameter-callback-contract-install-20261209.json": "ae80d0f403ded38d513b6a848a2869f0ad2f4ac249dbab0a53144ccce4e7e335",
+    "external-evidence/parameter-callback-contract-regressions-inputs-20261209.json": "b0714ad018e730af77ffe42802a4434caf52cd81ca5a06fd8775a4b57324134c",
+    "external-evidence/parameter-callback-contract-regressions-execution-review-20261209.json": "d4d69d1c3637f02b8de57d9cce3c54f9eaad28f9d7f199379b47886aeef0abd6",
+    "external-evidence/parameter-callback-contract-regressions-outcomes-20261209.json": "3cb3d07f16c2f7f8d2a2666efdd24377e3d907619c44b4ddfd40c8ff501c91f6",
+    "external-evidence/parameter-callback-contract-outcome-review-20261209.json": "5f4e0ee6145ec0d4ab992e545b34d9f79215802785fa485569c52e128dcd9aea",
+    "external-evidence/parameter-callback-contract-outcome-r2-review-20261209.json": "87fbe9c2306f4e4d022da7de0a0e2c9d285e84131f8a0703fab89c18029a69b7",
+    "external-evidence/parameter-callback-contract-02a54f9eb2fb4515b70a77f3176a3d86/native.json": "e147b521e6eb4c09f3d5494203bfc666c8679ee2b55930ee8a6b48b70be1248d",
+    "external-evidence/parameter-callback-contract-02a54f9eb2fb4515b70a77f3176a3d86/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/parameter-callback-contract-02a54f9eb2fb4515b70a77f3176a3d86/receipt.json": "421cbdb4cebdad4f794b0642b8086de68650bac22752ee44a009e35ffe158ee1",
+    "external-evidence/parameter-callback-contract-installed-baseline-20261209/report.json": "8b9d4ddb0f75de4aa6f8ceeda481f73c8595a6422771d77530eec87c35962d33",
+    "external-evidence/parameter-callback-contract-installed-baseline-20261209/stdout": "d07be91ce7bfa79b80a752da204ea47e0631064991ac7377ab4d6336ab2df163",
+    "external-evidence/parameter-callback-contract-installed-baseline-20261209/stderr": "56bb5495a7fb05a14d64a5689d4c2a37d2cc1c20d3544eb50c858b76138178ea",
+    "external-evidence/parameter-callback-contract-installed-baseline-20261209/process.json": "1432db53f1865f68c1aafaba626ad1af49fac87cb8a5dc3e5450f2ff09871004",
+    "external-evidence/parameter-callback-contract-installed-20261209/report.json": "f537ebed219004fb1291821dfac644bee5c86cdbdcca86ab24c3d0a632449465",
+    "external-evidence/parameter-callback-contract-installed-20261209/stdout": "a2a2cfc52633094b0d465b3d049cc31cc3443a8b3f9791ca51d006b7ce037ec8",
+    "external-evidence/parameter-callback-contract-installed-20261209/stderr": "36251c568ff81121cf817270ae88e6b48883b725545f7624cd06f111f2f39f6b",
+    "external-evidence/parameter-callback-contract-installed-20261209/process.json": "036436860d606f3d8e2c502cc83a1c975cab68b268e9bcea71b062c67b0576f6",
+    "external-evidence/parameter-callback-contract-final-regression-installed-20261209/report.json": "9640d96dad2fdb20f10d53002311290252eb82b748e4e2cf86f060328245cffe",
+    "external-evidence/parameter-callback-contract-final-regression-installed-20261209/installed-callers.stdout": "01d4a7125548b7e1df744ce1cff8ceaa2b8bf2f4d3a5c1ecb7bb2537f6a34543",
+    "external-evidence/parameter-callback-contract-final-regression-installed-20261209/installed-callers.stderr": "57b452bac79fb87b82d0ce78d753f92043a3978df95323f9817cb5256f0f846f",
+    "external-evidence/parameter-callback-contract-default-regression-installed-20261209/report.json": "e8f2e6789fed32f0fcd4643951b69ca56f7cf2bd3220f802303e697551ff1faa",
+    "external-evidence/parameter-callback-contract-default-regression-installed-20261209/installed-callers.stdout": "0163f129039f37c0a1caed63953dee9db8e57c02efc9fa2a6c36134824f16093",
+    "external-evidence/parameter-callback-contract-default-regression-installed-20261209/installed-callers.stderr": "17d241a9678ae61246e0b6195db31ca4527982fb2e7a047332a460473dc73d79",
+    "external-evidence/external-evidence/post-matrix-parameter-callback-priority-20261209.json": "2794faafd7e26f34ce72ae60cc4d51a2fced20ce8bc9fdcccd090540f9b502e8",
+    "external-evidence/parameter-callback-contract-wheel-20261209/overlay-merge-report.json": "931c482604d9e4a31ae9352bb49c1fa6fd96e1d6b6f872c8546a2b6c072a328b",
+    "external-evidence/implement_parameter_callback_contract.py": "890f7fc1a6a50f959a494c6e19be4e5326e82ec2d10af5a4b9277faf282299a7",
+    "external-evidence/check_parameter_callback_overlay.py": "7e4a3e0f214160436248b845265c43c0ea183261e2e7c07cb1cacdf88026a2d3",
+    "external-evidence/install_and_check_parameter_callback_contract.py": "5136cae53a812f3eebbf3d7b66dd59157b04025c4f419dfb3c94b62dce21b5cf",
+    "external-evidence/run_parameter_callback_contract_regressions.py": "5299e2bb76c1e16889daa6d0fad65cb17520d10c071e06166a6d4f2cc80651d9",
+    "external-evidence/record_parameter_callback_contract.py": "7716e1254adffbfcd05febc1d8f87e8c4efd95e45a4f0c88323a2ab6c45c960c",
+    "external-evidence/parameter_callback_contract_native.py": "835b421bc8189f154127efce91259ca5e6d68e8408f56d6bcb87c26f4362169a",
+    "external-evidence/parameter_callback_contract_positive.py": "314811e707f6a9031c0ced36150c46c6bdac938a53ca0a347adbfeb614c949e7",
+    "external-evidence/parameter_callback_contract_negative.py": "fc72b6b1c6e7459c9acf941e2298fcfdbbb5e478d6f5bd815bc539025b3a9c2a"
+  },
+  "next_action": "Before another usage family, reassess one exact public annotation-precision or discovery frontier using primary source contracts. Preserve the conditional normal-UI options question and unavailable Tractor runtime prerequisite. The saved 9,847 callable groups are not the full public unique-owner denominator; all four completion milestones remain open. No generic census, metric-only signature edits, dependency expansion or unchanged native probes."
+}

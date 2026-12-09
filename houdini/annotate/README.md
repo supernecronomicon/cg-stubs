@@ -4875,3 +4875,24 @@ The saved callable group union is not a full public unique-owner denominator. Fu
 Completed: native owner 1/1, returns 3/3, independent components 27/27, complete preserved input states 6/6; actual installed check 1/1, return assertion 1/1, checker exclusions 2/2, providers 2/2 and byte matches 2,165/2,165. One native and one installed owner link bring historical totals to 1,245/1,299; zero new typing, signature/property or public-owner discovery.
 
 Resume: At the next selection boundary, inspect a concrete remaining annotation-precision or public-inventory prerequisite before another usage family. Retain exact comparator/fallback contracts, the conditional normal-UI color-editor question and unavailable Tractor scope; no duplicate census, metric-only edits or unchanged probes. Full public unique denominator and all four milestones remain open; continue safe direct hou/pdg work autonomously.
+
+
+## Check parameter-change callback argument types
+
+One existing public owner, hou.OpNode.addParmCallback, changes from a two-positional-argument Callable to the existing _NodeEventParmTuple protocol. Native dispatch used zero positional arguments and the three named keywords event_type, node and parm_tuple. Both authoritative annotation and shipped stub reuse the same protocol; no other signature or protocol changes.
+
+One owned scalar spare-parameter change produced one notification. Callback registration and removal returned None; a further change after removal produced no notification. The owned node was destroyed, immediate scene children and PDG context names were preserved, and licensing/process cleanup passed. Full scene content restoration and every callback event are not established.
+
+The protocol permits parm_tuple=None because primary documentation describes grouped parameter changes. This child observed one non-None ParmTuple only; the broader documented case is not labelled native proof.
+
+Actual installed before-state rejected both valid keyword-compatible callbacks and accepted the incompatible positional-only callback. After the correction, both valid forms are accepted and only the positional-only form is rejected. Two return assertions and one checker refusal are finite static proof; the refusal is not a native exception observation.
+
+One generated local wheel was built and installed offline without dependencies in the existing uv-managed consumer with system packages disabled. All 2,165 package files match source, wheel and consumer; wheel RECORD/export checks passed. Both preserved profiles were rerun on these changed bytes, each with 158 caller keys and 26 actual providers. No new third-party dependency or fresh native rerun.
+
+This is one existing-signature precision improvement and zero first-time typed owners. Cumulative newly typed owners remain 166; the prior 1,098 cvar lookup-domain projections remain separate. One first native and one first installed link are admitted for this owner after outcome review, not inferred from the original diagnostic packet.
+
+The full public unique-owner denominator remains unknown. The saved 9,847 callable-group union and selected usage counters are finite captures, not inventory completion. Exact remaining frontiers include source-only UI spellings and Qt classes, unavailable Tractor runtime functions, and compiled/lazy/dynamic export registration uncertainty; these do not establish that every unknown is blocked.
+
+Completed: corrected owner 1/1; observed notification 1/1 and keyword arguments 3/3; installed before/after checks 2/2, return assertions 2/2, checker refusal 1/1, focused providers 2/2, package bytes 2,165/2,165; preserved profiles 2/2 with 158/158 caller keys and 26/26 providers each. One native child, one build, one own-wheel installation and four checker processes. Historical links now 1,246 native / 1,300 installed.
+
+Resume: Before another usage family, reassess one exact public annotation-precision or discovery frontier using primary source contracts. Preserve the conditional normal-UI options question and unavailable Tractor runtime prerequisite. The saved 9,847 callable groups are not the full public unique-owner denominator; all four completion milestones remain open. No generic census, metric-only signature edits, dependency expansion or unchanged native probes.
