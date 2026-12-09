@@ -16430,7 +16430,7 @@ class OpNode(Node):
 
 
         '''
-    def addParmCallback(self, callback: Callable[[OpNode, ParmTuple], object], names: Sequence[str]) -> None:
+    def addParmCallback(self, callback: _NodeEventParmTuple, names: Sequence[str]) -> None:
         """
 
         addParmCallback(self, callback, parm_names)
