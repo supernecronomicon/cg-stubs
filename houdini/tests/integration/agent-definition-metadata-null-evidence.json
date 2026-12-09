@@ -1,0 +1,1011 @@
+{
+  "schema": 1,
+  "actor": "root",
+  "role": "pilot",
+  "version": "22.0.508",
+  "task": "Check whether agent metadata can be cleared",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/667",
+  "passed": true,
+  "source_revision": "2408b60e3e26f5b0dba7a7a7df1bb9e17de55f26",
+  "selected_public_owners": [
+    "hou.AgentDefinition.setMetadata"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "21f56458dbbd5a0499a8988be926288464e5811337b3c538f90c90254357caaf",
+    "plan_sha256": "73ddf2286f483ce016db6ec5452cc1c473d5909b70200fe7324c1aa3dea73da9",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "Node.children": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentRig.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentRig_swiginit": {
+        "builtin_target": true
+      },
+      "AgentRig.name": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentRig.transformCount": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentShapeLibrary.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentShapeLibrary_swiginit": {
+        "builtin_target": true
+      },
+      "AgentShapeLibrary.name": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentShapeLibrary.shapes": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentDefinition.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentDefinition_swiginit": {
+        "builtin_target": true
+      },
+      "AgentDefinition.metadata": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentDefinition.setMetadata": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentMetadata.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentMetadata_swiginit": {
+        "builtin_target": true
+      },
+      "AgentMetadata.data": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "methods": [],
+    "cleanup": {
+      "environment_unchanged": true,
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true,
+      "errors": []
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "target_calls_expected": 2,
+    "target_owners_expected": 1,
+    "observations": [
+      {
+        "owner": "hou.AgentDefinition.setMetadata",
+        "case": "metadata_object_control",
+        "observed_kind": "return",
+        "return_type": "NoneType",
+        "returned_None": true,
+        "metadata_return_is_None": false,
+        "metadata_return_type": "AgentMetadata",
+        "metadata_data": {
+          "owned_marker": 17
+        },
+        "exact_marker_type": true,
+        "support_state_after": {
+          "rig_name": "owned_metadata_rig",
+          "transform_count": 3,
+          "library_name": "",
+          "shape_count": 0,
+          "source_metadata": {
+            "owned_marker": 17
+          },
+          "names": [
+            "a",
+            "b",
+            "c"
+          ],
+          "hierarchy": [
+            [
+              1,
+              2
+            ],
+            [],
+            []
+          ],
+          "payload": {
+            "owned_marker": 17
+          }
+        },
+        "finite_support_preserved": true,
+        "hip_dirty_preserved": true
+      },
+      {
+        "owner": "hou.AgentDefinition.setMetadata",
+        "case": "explicit_None",
+        "observed_kind": "return",
+        "return_type": "NoneType",
+        "returned_None": true,
+        "metadata_return_is_None": true,
+        "metadata_return_type": "NoneType",
+        "support_state_after": {
+          "rig_name": "owned_metadata_rig",
+          "transform_count": 3,
+          "library_name": "",
+          "shape_count": 0,
+          "source_metadata": {
+            "owned_marker": 17
+          },
+          "names": [
+            "a",
+            "b",
+            "c"
+          ],
+          "hierarchy": [
+            [
+              1,
+              2
+            ],
+            [],
+            []
+          ],
+          "payload": {
+            "owned_marker": 17
+          }
+        },
+        "finite_support_preserved": true,
+        "hip_dirty_preserved": true
+      }
+    ],
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "hip_dirty_before": true,
+    "constructor_setup": {
+      "owned_rigs": 1,
+      "owned_libraries": 1,
+      "owned_definitions": 1,
+      "owned_metadata_objects": 1,
+      "finite_support_state_before": {
+        "rig_name": "owned_metadata_rig",
+        "transform_count": 3,
+        "library_name": "",
+        "shape_count": 0,
+        "source_metadata": {
+          "owned_marker": 17
+        },
+        "names": [
+          "a",
+          "b",
+          "c"
+        ],
+        "hierarchy": [
+          [
+            1,
+            2
+          ],
+          [],
+          []
+        ],
+        "payload": {
+          "owned_marker": 17
+        }
+      },
+      "setup_owner_credit": 0,
+      "readback_owner_credit": 0
+    },
+    "metadata_object_control_passed": true,
+    "explicit_None_clears_metadata": true,
+    "explicit_None_refused_with_marker_preserved": false,
+    "all_results_captured": true,
+    "diagnostic_limit": "Two setter calls on one owned modifiable in-memory definition: AgentMetadata object control then explicit None. Capture return/exception before getter/data readback. Nullable annotation justified only by successful control and normal None setter return followed by exact None getter. Refusal is diagnostic evidence, not an annotation correction. Finite rig name/count, empty library name/shape count, source metadata dictionary and input lists preserved; no full state/identity/crowd claim. Constructors/getters/data/support add zero owner credit. No files, nodes, cooks, external objects, malformed pointer objects or retry/setup alteration.",
+    "hip_dirty_after": true,
+    "hip_dirty_preserved": true,
+    "input_preservation": {
+      "external-evidence/agent_definition_metadata_null_native.py": {
+        "expected_sha256": "21f56458dbbd5a0499a8988be926288464e5811337b3c538f90c90254357caaf",
+        "passed": true,
+        "observed_sha256": "21f56458dbbd5a0499a8988be926288464e5811337b3c538f90c90254357caaf"
+      },
+      "external-evidence/run_agent_definition_metadata_null_native.py": {
+        "expected_sha256": "19e1bae14bc93643c50b990f83d07aa3cd272973378ed3019236f0652cbc5403",
+        "passed": true,
+        "observed_sha256": "19e1bae14bc93643c50b990f83d07aa3cd272973378ed3019236f0652cbc5403"
+      },
+      "external-evidence/run_ui_prerequisite.py": {
+        "expected_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124",
+        "passed": true,
+        "observed_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124"
+      },
+      "agent-tools/houdini-licensed-run.py": {
+        "expected_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c",
+        "passed": true,
+        "observed_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c"
+      },
+      "houdini/tests/integration/hou_retained_cleanup_native.py": {
+        "expected_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+        "passed": true,
+        "observed_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024"
+      },
+      "houdini/annotations/hou.pyi": {
+        "expected_sha256": "0fd6c9e89385b9e7c97a813641db32dd3476644ad5b80da684bd201db6ad331d",
+        "passed": true,
+        "observed_sha256": "0fd6c9e89385b9e7c97a813641db32dd3476644ad5b80da684bd201db6ad331d"
+      },
+      "houdini/stubs/hou-stubs/__init__.pyi": {
+        "expected_sha256": "b98fb4d66ef12d1a48f93839a3fcabde5134003c6615b8135d093632b004d76e",
+        "passed": true,
+        "observed_sha256": "b98fb4d66ef12d1a48f93839a3fcabde5134003c6615b8135d093632b004d76e"
+      },
+      "houdini/annotate/public-integration-map.json": {
+        "expected_sha256": "a9de741943ce0db6720a2743ea4deb9f2373d8278d5f76f4e48c873839fc8603",
+        "passed": true,
+        "observed_sha256": "a9de741943ce0db6720a2743ea4deb9f2373d8278d5f76f4e48c873839fc8603"
+      },
+      "HFS/houdini/help/hom.zip": {
+        "expected_sha256": "ae2f56f5d23b6569a3302aafd84854ee0c88165e825f0f6485cca9a94fefd03f",
+        "passed": true,
+        "observed_sha256": "ae2f56f5d23b6569a3302aafd84854ee0c88165e825f0f6485cca9a94fefd03f"
+      },
+      "HFS/toolkit/include/HOM/HOM_AgentDefinition.h": {
+        "expected_sha256": "fede11416b9ae25ef9adf138e7209c324c605e06348d1b1a80d4dde33fc948f6",
+        "passed": true,
+        "observed_sha256": "fede11416b9ae25ef9adf138e7209c324c605e06348d1b1a80d4dde33fc948f6"
+      },
+      "HFS/toolkit/include/HOM/HOM_AgentMetadata.h": {
+        "expected_sha256": "d489854511175469c05179e8901ec19fc6a1cca8e91074a34e4d5d273d027de3",
+        "passed": true,
+        "observed_sha256": "d489854511175469c05179e8901ec19fc6a1cca8e91074a34e4d5d273d027de3"
+      },
+      "external-evidence/agent-definition-metadata-null-priority-inputs-20261209.json": {
+        "expected_sha256": "5ee41323329e89161c0c9983c715bad6655d6ac700c49f2bd54ee518eadede36",
+        "passed": true,
+        "observed_sha256": "5ee41323329e89161c0c9983c715bad6655d6ac700c49f2bd54ee518eadede36"
+      },
+      "external-evidence/agent-definition-metadata-null-priority-review-20261209.json": {
+        "expected_sha256": "1fee178b852a2af4b73e09ddeb17ecc5c6ad3b8923802be948052a223a1acfd6",
+        "passed": true,
+        "observed_sha256": "1fee178b852a2af4b73e09ddeb17ecc5c6ad3b8923802be948052a223a1acfd6"
+      },
+      "external-evidence/agent-definition-metadata-null-publication-review-20261209.json": {
+        "expected_sha256": "60e9d8ad828a2240c61b426bf73ff05297a1116a372129ff10b6fad0e00cb1a2",
+        "passed": true,
+        "observed_sha256": "60e9d8ad828a2240c61b426bf73ff05297a1116a372129ff10b6fad0e00cb1a2"
+      },
+      "external-evidence/agent-definition-metadata-null-issue-readback-20261209.json": {
+        "expected_sha256": "91e51fdb007f74dbdef9a1f42537b02743de2913776fbaa8d926d107694f5e25",
+        "passed": true,
+        "observed_sha256": "91e51fdb007f74dbdef9a1f42537b02743de2913776fbaa8d926d107694f5e25"
+      },
+      "HFS/houdini/python3.13libs/hou.py": {
+        "expected_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+        "passed": true,
+        "observed_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "HFS/houdini/python3.13libs/_hou.so": {
+        "expected_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+        "passed": true,
+        "observed_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "HFS/houdini/python3.13libs/_pdg.so": {
+        "expected_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+        "passed": true,
+        "observed_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      },
+      "external-evidence/external-evidence/agent-definition-metadata-null-source-question-20261209.json": {
+        "expected_sha256": "7c0b510712f2a0744a5bcbad290f301dcc3a62e66608ccfe51fe12fd5958f2b0",
+        "passed": true,
+        "observed_sha256": "7c0b510712f2a0744a5bcbad290f301dcc3a62e66608ccfe51fe12fd5958f2b0"
+      },
+      "external-evidence/external-evidence/agent-definition-metadata-null-setup-source-20261209.json": {
+        "expected_sha256": "8f8e17e03c236ef627e93d72a2cc51f641f41ff7a13549cfe71e324861c2d949",
+        "passed": true,
+        "observed_sha256": "8f8e17e03c236ef627e93d72a2cc51f641f41ff7a13549cfe71e324861c2d949"
+      }
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 14.148364246007986,
+    "plan_sha256": "73ddf2286f483ce016db6ec5452cc1c473d5909b70200fe7324c1aa3dea73da9",
+    "source_revision": "2408b60e3e26f5b0dba7a7a7df1bb9e17de55f26",
+    "root": "external-evidence/agent-definition-metadata-null-cfaa372fbf5e4cf6bbcdd9e536513ea4",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "19e1bae14bc93643c50b990f83d07aa3cd272973378ed3019236f0652cbc5403",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "f0e038a8c0c3a6e01d418bc09316c1eca3982f3f6578c10e97d42e9204a679c5",
+    "source_input_custody_unchanged": true
+  },
+  "actual_installed_before_state": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/agent-definition-metadata-null-installed-baseline-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/agent_definition_metadata_null_positive.py",
+      "external-evidence/agent_definition_metadata_null_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "wheel_sha256": "564d8a5297c8c58072bce30ecdc2711772bd70a1047e34f0b2268c98cbc7040e",
+    "source_wheel_consumer_byte_matches": 2165,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "b98fb4d66ef12d1a48f93839a3fcabde5134003c6615b8135d093632b004d76e",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "provider_errors": [],
+    "diagnostics": [
+      [
+        "agent_definition_metadata_null_negative.py",
+        5,
+        28,
+        "arg-type"
+      ],
+      [
+        "agent_definition_metadata_null_negative.py",
+        6,
+        28,
+        "arg-type"
+      ],
+      [
+        "agent_definition_metadata_null_positive.py",
+        7,
+        40,
+        "arg-type"
+      ],
+      [
+        "agent_definition_metadata_null_positive.py",
+        8,
+        40,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "agent_definition_metadata_null_positive.py",
+        7,
+        40,
+        "arg-type"
+      ],
+      [
+        "agent_definition_metadata_null_positive.py",
+        8,
+        40,
+        "arg-type"
+      ],
+      [
+        "agent_definition_metadata_null_negative.py",
+        5,
+        28,
+        "arg-type"
+      ],
+      [
+        "agent_definition_metadata_null_negative.py",
+        6,
+        28,
+        "arg-type"
+      ]
+    ],
+    "notes": [],
+    "unparsed_output_lines": [],
+    "valid_metadata_control_assertions": 1,
+    "None_argument_rejections": 2,
+    "unsafe_argument_refusals": 2,
+    "checker_runs": 1,
+    "native_runs": 0,
+    "builds": 0,
+    "installations": 0,
+    "source_changes": 0,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "source_shadow": false,
+    "preserved_profiles": {
+      "final": {
+        "report_file": "external-evidence/agent-shape-library-geometry-name-final-regression-installed-20261209/report.json",
+        "sha256": "e0724d56fd0c7cd9f4f9b8d5fac8d61dae73e8cea6a3941b49ae88e2e39ce945"
+      },
+      "default": {
+        "report_file": "external-evidence/agent-shape-library-geometry-name-default-regression-installed-20261209/report.json",
+        "sha256": "1b6c28b4d26e4bc3f3e3c2458de0cd2a51aaaa9fdab154fc2f41c39753a580dc"
+      }
+    },
+    "input_custody_unchanged": true,
+    "limits": "Before-state only: valid metadata control assertion; explicit None and optional metadata rejection; two invalid argument refusals. Rejections are not called false unless separate native clearing evidence establishes that behavior. Actual installed providers/bytes checked on unchanged own wheel; no source shadow, edit, build, installation or profile rerun. Full public unique denominator unknown."
+  },
+  "actual_installed_focused_result": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/agent-definition-metadata-null-installed-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/agent_definition_metadata_null_positive.py",
+      "external-evidence/agent_definition_metadata_null_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "3b48afe96f3bb7ab6c0526528ce2aa08dbe02fb04e6607972af39bd8235ad1a6",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "df2388373b4a2a00fab39835795be724cfcfe37da338dc06e532346e268246e6",
+    "diagnostics": [
+      [
+        "agent_definition_metadata_null_negative.py",
+        5,
+        28,
+        "arg-type"
+      ],
+      [
+        "agent_definition_metadata_null_negative.py",
+        6,
+        28,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "agent_definition_metadata_null_negative.py",
+        5,
+        28,
+        "arg-type"
+      ],
+      [
+        "agent_definition_metadata_null_negative.py",
+        6,
+        28,
+        "arg-type"
+      ]
+    ],
+    "positive_control_assertions": 1,
+    "explicit_and_optional_None_calls_accepted": true,
+    "retained_invalid_argument_refusals": 2,
+    "candidate_existing_signature_improvements": 1,
+    "notes": [],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "preserved_installed_regressions": "Pending changed-wheel profiles; prior unchanged wheel proof remains history only.",
+    "limits": "Actual installed focused check only: one valid metadata return assertion, explicit and optional None accepted, invalid int/string metadata arguments refused. Native owned metadata-object marker control and exact None clearing prove this setter boundary only; not full state/identity/crowd proof. Separate installation receipt records one own-wheel offline/no-deps install. Preserved profiles and owner-link/annotation delivery accounting pending. Full public unique-owner denominator unknown.",
+    "input_custody_unchanged": true
+  },
+  "installation": {
+    "actor": "root",
+    "role": "pilot",
+    "status": "installed",
+    "authority": "Standing human authorization for generated local Houdini stubs in existing managed uv test environments; no third-party dependency selection.",
+    "wheel_sha256": "df2388373b4a2a00fab39835795be724cfcfe37da338dc06e532346e268246e6",
+    "managed_interpreter": "external-evidence/candidate/houdini/.venv/bin/python",
+    "environment_root": "external-evidence/candidate/houdini/.venv",
+    "include_system_site_packages": false,
+    "operator_text": "You should not ever have to ask me to install the packages that you produce a dynamic environment tool.",
+    "before": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "previous_wheel_sha256": "564d8a5297c8c58072bce30ecdc2711772bd70a1047e34f0b2268c98cbc7040e",
+    "previous_wheel_consumer_byte_matches": 2165,
+    "command": [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--offline",
+      "--no-deps",
+      "--no-python-downloads",
+      "--reinstall-package",
+      "types-houdini",
+      "external-evidence/agent-definition-metadata-null-wheel-20261209/types_houdini-22.0.508.2-py3-none-any.whl"
+    ],
+    "returncode": 0,
+    "after": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "destination_identity_and_other_packages_unchanged": true,
+    "wheel_hash_unchanged": true,
+    "validation_passed": true,
+    "focused_report_sha256": "09e151c9bb58d1d070133d2d9cba991b84a5aa97ce3b554cfd90bb3a6f62b49e",
+    "current_next_action": "Run two reviewed 178-key/26-provider changed-wheel profiles: preserve174 prior profile keys plus two last-delivered getter keys and two current nullable-setter keys; no further native run."
+  },
+  "wheel_checks": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "wheel": "external-evidence/agent-definition-metadata-null-wheel-20261209/types_houdini-22.0.508.2-py3-none-any.whl",
+    "wheel_sha256": "df2388373b4a2a00fab39835795be724cfcfe37da338dc06e532346e268246e6",
+    "source_revision": "2408b60e3e26f5b0dba7a7a7df1bb9e17de55f26",
+    "source_branch": "houdini/agent-definition-metadata-null",
+    "outputs": {
+      "overlay": {
+        "relative": "annotations/hou.pyi",
+        "before": "external-evidence/agent-definition-metadata-null-wheel-20261209/overlay-before.pyi",
+        "before_sha256": "0fd6c9e89385b9e7c97a813641db32dd3476644ad5b80da684bd201db6ad331d",
+        "candidate": "external-evidence/agent-definition-metadata-null-wheel-20261209/overlay-candidate.pyi",
+        "candidate_sha256": "2d8324a2776aa29da68d33b93103bc798fe56e13009cd72f7fb2449fdad26ac3",
+        "only_metadata_parameter_annotation_changed": true
+      },
+      "shipped": {
+        "relative": "stubs/hou-stubs/__init__.pyi",
+        "before": "external-evidence/agent-definition-metadata-null-wheel-20261209/shipped-before.pyi",
+        "before_sha256": "b98fb4d66ef12d1a48f93839a3fcabde5134003c6615b8135d093632b004d76e",
+        "candidate": "external-evidence/agent-definition-metadata-null-wheel-20261209/shipped-candidate.pyi",
+        "candidate_sha256": "3b48afe96f3bb7ab6c0526528ce2aa08dbe02fb04e6607972af39bd8235ad1a6",
+        "only_metadata_parameter_annotation_changed": true
+      }
+    },
+    "packaged_files": 2165,
+    "RECORD_entries_verified": 2168,
+    "changed_members": [
+      "hou-stubs/__init__.pyi",
+      "types_houdini-22.0.508.2.dist-info/RECORD"
+    ],
+    "all_package_bytes_match_source": true,
+    "selected_overlay_merge_report": "external-evidence/agent-definition-metadata-null-wheel-20261209/overlay-merge-report.json",
+    "selected_overlay_merge_sha256": "6f32314b335e98f84fb9b9b3ee644140b645389626939d5f158ed0e29232074f",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "conditional_existing_signature_improvements": 1,
+    "cumulative_newly_typed": 166,
+    "builds": 1,
+    "installations": 0,
+    "native_runs": 0,
+    "checker_runs": 0,
+    "build_identity": {
+      "executable": "managed-build-environment/bin/python",
+      "prefix": "managed-build-environment",
+      "base_prefix": "managed-cpython/cpython-3.14.8-linux-x86_64-gnu"
+    },
+    "plan_sha256": "096524d3c1bc98faee5a52d493443d44be9bf32a50b78e36cfa439e631ee948e",
+    "driver_sha256": "b10738c64878d7c0492c644fcb92588a52ca74999efbf517a698e57b8ebc7c66",
+    "limits": "Only existing required setter parameter AgentMetadata -> AgentMetadata|None. Argument rules, return, docs and all unrelated AST preserved. Native owned metadata-object control and exact None clearing prove only this finite setter boundary; support/source preservation is not full state/identity/crowd proof. Actual installed afterstate and preserved profiles pending; no first-link/new-typing credit yet."
+  },
+  "preserved_installed_profiles": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "profiles": {
+      "final": {
+        "passed": true,
+        "report_file": "external-evidence/agent-definition-metadata-null-final-regression-installed-20261209/report.json",
+        "report_sha256": "c9185f77808517743d283716f41a2c29f124b794e9f464ff416bdf823449d640",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 178,
+        "checker_runs": 1,
+        "source_shadow": false
+      },
+      "default": {
+        "passed": true,
+        "report_file": "external-evidence/agent-definition-metadata-null-default-regression-installed-20261209/report.json",
+        "report_sha256": "31fbe83d03655baa8186b00ed771a238103667a3812192acd47e63504c1626da",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 178,
+        "checker_runs": 1,
+        "source_shadow": false
+      }
+    },
+    "wheel_sha256": "df2388373b4a2a00fab39835795be724cfcfe37da338dc06e532346e268246e6",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "property_precision_improvements": 0,
+    "native_runs": 0,
+    "installations": 0,
+    "limits": "Two unchanged caller cohorts rechecked because hou package bytes changed. Focused AgentDefinition metadata-clearing proof remains separate; no new method usage or native run credited.",
+    "plan_sha256": "9458a6d7aeff7466089bd6ae4340d612fdb4fb545d98107bf1de93f95a70d073",
+    "driver_sha256": "d002c8460e8f4ce941801bc8172e111b91081a3e2c75ec57803f623ae9232bbc"
+  },
+  "prior_owner_evidence_and_boundaries": {
+    "target_native_evidence_ref": null,
+    "target_static_evidence_ref": null,
+    "remaining_boundary": {
+      "owner": "annotations/hou.pyi",
+      "needed": [
+        "validate matching installed-package callers on build 508",
+        "observe bounded build-508 runtime behavior"
+      ],
+      "other_usage_branches": "unvalidated"
+    }
+  },
+  "counts": {
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 1,
+    "property_annotation_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 1,
+    "historical_installed_link_delta": 1,
+    "historical_native_links": 1258,
+    "historical_installed_links": 1312,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_native": 0,
+    "new_target_installed": 7,
+    "prior_public_cvar_lookup_domain_precision_projections": 1098,
+    "full_public_unique_owner_denominator": null,
+    "native_runs": 1,
+    "native_successful_children": 1,
+    "native_failed_parse_children": 0,
+    "native_target_calls": 2,
+    "builds": 1,
+    "installations": 1,
+    "checker_runs": 4
+  },
+  "completed_ratios": {
+    "corrected_existing_public_owners": "1/1",
+    "native_setter_forms": "2/2",
+    "successful_native_children": "1/1",
+    "native_metadata_control_and_None_clear": "2/2",
+    "installed_before_after_checks": "2/2",
+    "valid_metadata_result_assertions": "1/1",
+    "explicit_and_optional_None_calls_accepted": "2/2",
+    "invalid_metadata_calls_refused": "2/2",
+    "actual_focused_provider_paths": "2/2",
+    "source_wheel_installed_files": "2165/2165",
+    "preserved_installed_profiles": "2/2",
+    "caller_keys_per_profile": "178/178",
+    "providers_per_profile": "26/26"
+  },
+  "limits": [
+    "The existing AgentDefinition.setMetadata setter now accepts AgentMetadata or None. The parameter remains required, with argument rules, return, docs and every unrelated source AST preserved. One existing signature improves; zero newly typed owners and 166 cumulative first-time typed owners.",
+    "Two setter calls on one owned modifiable in-memory definition: AgentMetadata object control then explicit None. Capture return/exception before getter/data readback. Nullable annotation justified only by successful control and normal None setter return followed by exact None getter. Refusal is diagnostic evidence, not an annotation correction. Finite rig name/count, empty library name/shape count, source metadata dictionary and input lists preserved; no full state/identity/crowd claim. Constructors/getters/data/support add zero owner credit. No files, nodes, cooks, external objects, malformed pointer objects or retry/setup alteration.",
+    "One licensed two-core child first set valid metadata and read the independent integer marker 17, then passed None: the setter returned normally and the getter returned exactly None. Both setter observations were captured before their getter readbacks. Actual hou/_hou/_pdg providers, exact wrapper/native bindings and scene/context/dirty/environment/source/process/license restoration passed. Support constructors and readbacks earn no owner credit; finite preservation does not prove full state, identity or crowd behavior.",
+    "The old actual installed wheel rejected explicit None and optional AgentMetadata|None. The corrected actual installed wheel accepts both, preserves one valid metadata result assertion and still refuses integer/string arguments. Both hou and hrecipes.rtypes parser providers and all 2,165 source/wheel/installed bytes match. Source shadows are not installed proof.",
+    "One generated own wheel was built and installed offline/no-deps in the existing uv consumer with system packages disabled and unrelated packages unchanged. All 2,168 RECORD entries verify; only hou-stubs and RECORD changed. Both changed-wheel profiles preserve all 174 previous keys plus two last-delivered getter keys and two current setter keys: 178 keys and 26 providers each. No fresh native rerun or whole-generation claim.",
+    "One first native and one first installed setter link bring historical totals to 1,258 native and 1,312 installed. These usage totals are separate from typing, 1098 prior public cvar projections and the unknown full public unique-owner denominator. The frozen 499 disposition cohort is not 499 missing annotations; 498 unresolved historical identities and all four milestones remain open.",
+    "Project current receipt facts and compatibility aliases once from the actual task/reports. Preserve immutable history/operator authority and classify unknown current aliases before writing. Keep installation-stage next actions historical and completed-task actions current. Recurrence prevention remains UNPROVEN without an untouched holdout; no runtime repeats for receipts."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/agent-definition-metadata-null-priority-inputs-20261209.json": "5ee41323329e89161c0c9983c715bad6655d6ac700c49f2bd54ee518eadede36",
+    "external-evidence/agent-definition-metadata-null-priority-review-20261209.json": "1fee178b852a2af4b73e09ddeb17ecc5c6ad3b8923802be948052a223a1acfd6",
+    "external-evidence/agent-definition-metadata-null-publication-inputs-20261209.json": "0dcbecf48d8ba3baf1124d02e9bcda86241687f38064482469d8ace84d8690f1",
+    "external-evidence/agent-definition-metadata-null-publication-review-20261209.json": "60e9d8ad828a2240c61b426bf73ff05297a1116a372129ff10b6fad0e00cb1a2",
+    "external-evidence/agent-definition-metadata-null-issue-readback-20261209.json": "91e51fdb007f74dbdef9a1f42537b02743de2913776fbaa8d926d107694f5e25",
+    "external-evidence/agent-definition-metadata-null-inputs-20261209.json": "73ddf2286f483ce016db6ec5452cc1c473d5909b70200fe7324c1aa3dea73da9",
+    "external-evidence/agent-definition-metadata-null-native-execution-review-20261209.json": "9468add4ab6e7a2374aa56a7ecadcf6570ee0701bdf1210b1fe583e1855bca20",
+    "external-evidence/agent-definition-metadata-null-native-run-result-20261209.json": "0c51ce11047cd0fbae791503cbfb471a725210177a2418d76f983d995cd87832",
+    "external-evidence/agent-definition-metadata-null-installed-baseline-inputs-20261209.json": "7fbf03885e18b01ba0e897bbb1351cf0f391f61066d1c594f009cc2a89effa5f",
+    "external-evidence/agent-definition-metadata-null-installed-baseline-review-20261209.json": "33005750ba6f243c3101346dff0bd8c676d96d343c5b6c6554a3b4e96b10c26c",
+    "external-evidence/agent-definition-metadata-null-implementation-inputs-20261209.json": "096524d3c1bc98faee5a52d493443d44be9bf32a50b78e36cfa439e631ee948e",
+    "external-evidence/agent-definition-metadata-null-implementation-review-20261209.json": "49916fb2b18e7a5a8905edee087ab6820e4c04c68ed8894bef98722c65e39b5d",
+    "external-evidence/agent-definition-metadata-null-wheel-checks-20261209.json": "59bc9b6d97dd04346bbd66592560b32dcc49fe938b7cff5177522605d9f00ee5",
+    "external-evidence/agent-definition-metadata-null-installed-inputs-20261209.json": "ae8ef344e0819fc46e0b4deb6f74c38c0a4b13aa584befac3458ab066f89a1b8",
+    "external-evidence/agent-definition-metadata-null-installed-execution-review-20261209.json": "1c5f90ec3a3934e4003fa22361cb43474fc0e03e2d9cee69e6fab29371175e61",
+    "external-evidence/agent-definition-metadata-null-install-20261209.json": "a0f890a77071a94ae764e8595eb4e06cc8543a0d97e75a2812062d70678df982",
+    "external-evidence/agent-definition-metadata-null-regressions-inputs-20261209.json": "9458a6d7aeff7466089bd6ae4340d612fdb4fb545d98107bf1de93f95a70d073",
+    "external-evidence/agent-definition-metadata-null-regressions-execution-review-20261209.json": "c993dc8951fe361e305ee8be25bffd8da405be6aad699fa3d4fe71d4d91beacd",
+    "external-evidence/agent-definition-metadata-null-regressions-outcomes-20261209.json": "4d52f84268bd47779c28aa577c3ee4ad81dcbbd70be6e483cd393bbfa43bdb6a",
+    "external-evidence/agent-definition-metadata-null-outcome-review-20261209.json": "4c9a3591056fb7e5cdea2bcb13a4b4e782ca4b136bc16c182aa5077e26e4557e",
+    "external-evidence/agent-definition-metadata-null-outcome-review-r2-20261209.json": "1242299427a17fd24c92d11fe074f8b9364652cc0d7ecaba3ccae67286522b7c",
+    "external-evidence/agent-definition-metadata-null-cfaa372fbf5e4cf6bbcdd9e536513ea4/native.json": "b77cd525b6f82d8834b0ec59a07e226e45cbed632dacb4692392625d6cd56a23",
+    "external-evidence/agent-definition-metadata-null-cfaa372fbf5e4cf6bbcdd9e536513ea4/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/agent-definition-metadata-null-cfaa372fbf5e4cf6bbcdd9e536513ea4/receipt.json": "f0e038a8c0c3a6e01d418bc09316c1eca3982f3f6578c10e97d42e9204a679c5",
+    "external-evidence/agent-definition-metadata-null-installed-baseline-20261209/report.json": "612b70272fd9053db9047e937862c39a04e632e3c044798abbec7a73e8acc242",
+    "external-evidence/agent-definition-metadata-null-installed-baseline-20261209/stdout": "bcdcd3bf394386c0aafee65c45dcff3bf818b994943433d165598c880ae86212",
+    "external-evidence/agent-definition-metadata-null-installed-baseline-20261209/stderr": "1c2469d966e5f852a15c2646789a4c5eb69a2280fb9729916404a0c6ba85bd7e",
+    "external-evidence/agent-definition-metadata-null-installed-baseline-20261209/process.json": "e4fe64bfdf40b99f61933a0de9c6010efd9282a52a2720a95ea1e0e9fc46eab3",
+    "external-evidence/agent-definition-metadata-null-installed-20261209/report.json": "09e151c9bb58d1d070133d2d9cba991b84a5aa97ce3b554cfd90bb3a6f62b49e",
+    "external-evidence/agent-definition-metadata-null-installed-20261209/stdout": "fb09abd9ce7f6678751726301dd2e93a48f0089d2e032b5e2236b827f829a1ea",
+    "external-evidence/agent-definition-metadata-null-installed-20261209/stderr": "837b466e927ba493e91a1ce4e685a3d8e7a9e56413a5ddc910387fde7daada84",
+    "external-evidence/agent-definition-metadata-null-installed-20261209/process.json": "48f30f8006a7eb4066aa26bee0cde5bb56490ba9ac2ba142fa667bd31016ca1a",
+    "external-evidence/agent-definition-metadata-null-final-regression-installed-20261209/report.json": "c9185f77808517743d283716f41a2c29f124b794e9f464ff416bdf823449d640",
+    "external-evidence/agent-definition-metadata-null-final-regression-installed-20261209/installed-callers.stdout": "9a31032f76eec5d3ff1c1c039ef20b493663599065e3130aaae706aa896ead2e",
+    "external-evidence/agent-definition-metadata-null-final-regression-installed-20261209/installed-callers.stderr": "d33d61bc417db79dcac6b0e1bb230cd37436ae2390947811862a8f335e5af16a",
+    "external-evidence/agent-definition-metadata-null-default-regression-installed-20261209/report.json": "31fbe83d03655baa8186b00ed771a238103667a3812192acd47e63504c1626da",
+    "external-evidence/agent-definition-metadata-null-default-regression-installed-20261209/installed-callers.stdout": "94a25bdc283e3b855fb7e0e1edc9031c7e0546cc5fecf3c36d1922c0fb31c211",
+    "external-evidence/agent-definition-metadata-null-default-regression-installed-20261209/installed-callers.stderr": "bad3b94858c7f323b4265b00ee093522961f9f9f24aa65bf89ec6a75e1b91dd9",
+    "external-evidence/agent-definition-metadata-null-wheel-20261209/overlay-merge-report.json": "6f32314b335e98f84fb9b9b3ee644140b645389626939d5f158ed0e29232074f",
+    "external-evidence/implement_agent_definition_metadata_null.py": "b10738c64878d7c0492c644fcb92588a52ca74999efbf517a698e57b8ebc7c66",
+    "external-evidence/project_agent_definition_metadata_null.py": "77c4432152f8e651aa2dee42b225cf8ca76b5ddbd86d903bba49f136c440f184",
+    "external-evidence/check_agent_definition_metadata_null_overlays.py": "400dc205fedc2cb942d28b233291ae749e006bf1bcf761c0834628754d72610e",
+    "external-evidence/install_and_check_agent_definition_metadata_null.py": "136a8082e4553a998e2182603db32c1a995570f33df30d2492e430f987358aed",
+    "external-evidence/run_agent_definition_metadata_null_regressions.py": "d002c8460e8f4ce941801bc8172e111b91081a3e2c75ec57803f623ae9232bbc",
+    "external-evidence/agent_definition_metadata_null_native.py": "21f56458dbbd5a0499a8988be926288464e5811337b3c538f90c90254357caaf",
+    "external-evidence/agent_definition_metadata_null_positive.py": "8d4767b5cd3da55c549be24a3cba584114a540928ed8a31b805fa7797dec49b2",
+    "external-evidence/agent_definition_metadata_null_negative.py": "7d57d76a7a1144e7ae91c1fd27755f0712e824e51b0912263ab7f70d0e8c43f8",
+    "external-evidence/external-evidence/agent-definition-metadata-null-source-question-20261209.json": "7c0b510712f2a0744a5bcbad290f301dcc3a62e66608ccfe51fe12fd5958f2b0",
+    "external-evidence/external-evidence/agent-definition-metadata-null-setup-source-20261209.json": "8f8e17e03c236ef627e93d72a2cc51f641f41ff7a13549cfe71e324861c2d949",
+    "external-evidence/record_agent_definition_metadata_null-before-outcome-editorial-review.py": "3053980ce06d40ced26ef529802cafacbb2088df520ba15cec8c3857773143a5",
+    "external-evidence/record_agent_definition_metadata_null-before-r2-review-routing.py": "7aeac6ce36d26956b72145ba7aa71f49d349259b7b07bf964eca0ab6322ba916",
+    "external-evidence/record_agent_definition_metadata_null.py": "37c8ba414efe182b773eced9740489a189f8e2d66c20e28e85174c88c7782e2b"
+  },
+  "next_action": "Continue exact primary-supported public annotation precision and finite discovery before another usage-only family. Preserve this completed metadata clearing proof, all unchanged native/loader evidence and the 178-key profiles. Full public unique-owner denominator remains unknown and all four completion milestones remain open. Keep UI/Tractor/compiled-lazy-dynamic limits visible; no metric-only edits, generic census or unrelated dependency expansion."
+}
