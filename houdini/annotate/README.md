@@ -5035,3 +5035,22 @@ Continue from actual task/report facts, derive compatibility aliases from the sa
 Completed: corrected owners 1/1; native geometry-name forms 3/3 and successful children 1/1; installed before/after checks 2/2, omitted/string result assertions 2/2, explicit/optional None calls 2/2, invalid name/geometry refusals 2/2; focused providers 2/2 and package bytes 2,165/2,165. Preserved profiles 2/2 with 174/174 caller keys and 26/26 providers each. One native child, one build, one own-wheel installation and four checker processes.
 
 Resume: Continue concrete primary-supported public annotation precision and discovery before another usage-only family. Reuse this completed constructor capture and all unchanged loader/export/native proof. Keep normal-UI options, Tractor runtime and compiled/lazy/dynamic registration limits visible. The saved 9,847 callable groups are not the full public unique-owner denominator; all four completion milestones remain open. No metric-only edits, generic census or dependency expansion.
+
+
+## Check values returned by agent transform groups
+
+Four AgentTransformGroup getters already have correct annotations: name is str, transformIndices and channelIndices are tuples of int, weights is a tuple of float. No annotation changes, no newly typed owners and no existing-signature improvements; cumulative first-time typed owners remain 166.
+
+Four getter calls on one owned in-memory transform group: string name, two int transform indices, two exact binary float weights and an empty channel tuple. Empty channels prove only empty container, not nonempty element behavior. Owned lists and rig name/count preservation do not prove full rig/group state, identity or crowd behavior. Constructors/support readbacks add no owner credit. No files, nodes, cooks, mutators, channel creation, malformed native inputs or runtime expansion.
+
+One licensed two-core child returned the exact owned name, two integer transform indices, two binary-exact float weights and an empty channel tuple. Actual hou/_hou/_pdg providers, wrapper/native bindings and scene/context/dirty/environment/source/process/license restoration passed. Empty channels do not establish nonempty element behavior. Setup and rig readbacks earn no owner credit.
+
+One actual installed focused check passed four exact return assertions and refused four unsafe assignments. Both hou and hrecipes.rtypes parser providers and all 2,165 source/wheel/consumer bytes match the unchanged generated wheel. No source shadow is counted as installed evidence. No build or installation occurred. The two unchanged 174-key/26-provider profile reports are preserved evidence, not rerun profiles.
+
+Four first native and four first installed owner links bring historical totals to 1,257 native and 1,311 installed. These are usage-link totals, separate from typing and from the unknown full public unique-owner denominator. The frozen 499-row disposition cohort is not 499 missing annotations; 498 unresolved historical identities remain. All four full-goal milestones remain open.
+
+Receipt current facts and compatibility aliases come from this task and actual reports; immutable history and operator authority remain separate. Unknown current aliases are classified before writing. Prevention of receipt drift remains UNPROVEN without an untouched holdout; no runtime is repeated for receipt repair.
+
+Completed: native getter values 4/4; successful native children 1/1; actual installed checks 1/1 with return assertions 4/4 and unsafe assignments refused 4/4; focused providers 2/2; package bytes 2,165/2,165. Reused profiles 2/2 retain 174/174 caller keys and 26/26 providers each; no profile rerun. One native child and one checker; zero builds/installations.
+
+Resume: Reassess a concrete primary-supported annotation precision or finite public-discovery gap before selecting another usage-only family. Preserve the completed four-getter values and unchanged wheel/profile evidence. Full public unique-owner denominator remains unknown and all four completion milestones remain open. Do not reopen disposed inherited signatures, repeat generic censuses or unchanged probes, broaden to unrelated dependencies, or make metric-only edits.

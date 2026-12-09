@@ -1,0 +1,664 @@
+{
+  "schema": 1,
+  "actor": "root",
+  "role": "pilot",
+  "version": "22.0.508",
+  "task": "Check values returned by agent transform groups",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/665",
+  "passed": true,
+  "source_revision": "a2bda96458b04c75163dd6437ce28cf7c7dfab09",
+  "selected_public_owners": [
+    "hou.AgentTransformGroup.name",
+    "hou.AgentTransformGroup.transformIndices",
+    "hou.AgentTransformGroup.weights",
+    "hou.AgentTransformGroup.channelIndices"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "f6f7cfcffa8cdae30173b7864e4dd204f2cdd2ad9c08d918b8bc75e0a4a401a3",
+    "plan_sha256": "0e3942afa15c0224f56e3e1e8e6e097bfcd7f8d7c9bd2ddd847b1466367e5fde",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "Node.children": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentRig.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentRig_swiginit": {
+        "builtin_target": true
+      },
+      "AgentRig.name": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentRig.transformCount": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentTransformGroup.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentTransformGroup_swiginit": {
+        "builtin_target": true
+      },
+      "AgentTransformGroup.name": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentTransformGroup.transformIndices": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentTransformGroup.weights": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentTransformGroup.channelIndices": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "methods": [],
+    "cleanup": {
+      "environment_unchanged": true,
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true,
+      "errors": []
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "target_calls_expected": 4,
+    "target_owners_expected": 4,
+    "observations": [
+      {
+        "owner": "hou.AgentTransformGroup.name",
+        "method": "name",
+        "expected_owned_value": "owned_transform_group",
+        "expected_container_type": "str",
+        "expected_element_type": null,
+        "observed_kind": "return",
+        "returned_value": "owned_transform_group",
+        "return_type": "str",
+        "exact_container_type": true,
+        "element_types": null,
+        "matches_owned_contract": true,
+        "rig_after": {
+          "name": "owned_group_rig",
+          "transform_count": 3
+        },
+        "rig_preserved": true,
+        "owned_input_lists_preserved": true,
+        "hip_dirty_preserved": true
+      },
+      {
+        "owner": "hou.AgentTransformGroup.transformIndices",
+        "method": "transformIndices",
+        "expected_owned_value": [
+          1,
+          2
+        ],
+        "expected_container_type": "tuple",
+        "expected_element_type": "int",
+        "observed_kind": "return",
+        "returned_value": [
+          1,
+          2
+        ],
+        "return_type": "tuple",
+        "exact_container_type": true,
+        "element_types": [
+          "int",
+          "int"
+        ],
+        "matches_owned_contract": true,
+        "rig_after": {
+          "name": "owned_group_rig",
+          "transform_count": 3
+        },
+        "rig_preserved": true,
+        "owned_input_lists_preserved": true,
+        "hip_dirty_preserved": true
+      },
+      {
+        "owner": "hou.AgentTransformGroup.weights",
+        "method": "weights",
+        "expected_owned_value": [
+          0.25,
+          0.75
+        ],
+        "expected_container_type": "tuple",
+        "expected_element_type": "float",
+        "observed_kind": "return",
+        "returned_value": [
+          0.25,
+          0.75
+        ],
+        "return_type": "tuple",
+        "exact_container_type": true,
+        "element_types": [
+          "float",
+          "float"
+        ],
+        "matches_owned_contract": true,
+        "rig_after": {
+          "name": "owned_group_rig",
+          "transform_count": 3
+        },
+        "rig_preserved": true,
+        "owned_input_lists_preserved": true,
+        "hip_dirty_preserved": true
+      },
+      {
+        "owner": "hou.AgentTransformGroup.channelIndices",
+        "method": "channelIndices",
+        "expected_owned_value": [],
+        "expected_container_type": "tuple",
+        "expected_element_type": "int",
+        "observed_kind": "return",
+        "returned_value": [],
+        "return_type": "tuple",
+        "exact_container_type": true,
+        "element_types": [],
+        "matches_owned_contract": true,
+        "rig_after": {
+          "name": "owned_group_rig",
+          "transform_count": 3
+        },
+        "rig_preserved": true,
+        "owned_input_lists_preserved": true,
+        "hip_dirty_preserved": true
+      }
+    ],
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "hip_dirty_before": true,
+    "constructor_setup": {
+      "owned_rigs": 1,
+      "owned_groups": 1,
+      "rig_name": "owned_group_rig",
+      "group_name": "owned_transform_group",
+      "transform_names": [
+        "a",
+        "b",
+        "c"
+      ],
+      "hierarchy": [
+        [
+          1,
+          2
+        ],
+        [],
+        []
+      ],
+      "transforms": [
+        1,
+        2
+      ],
+      "weights": [
+        0.25,
+        0.75
+      ],
+      "channels": [],
+      "rig_before": {
+        "name": "owned_group_rig",
+        "transform_count": 3
+      },
+      "setup_owner_credit": 0,
+      "readback_owner_credit": 0,
+      "preservation_scope": "Owned lists and finite rig name/count only, not full rig/group state or identity."
+    },
+    "all_results_captured": true,
+    "owned_input_lists_preserved": true,
+    "owned_rig_preserved": true,
+    "diagnostic_limit": "Four getter calls on one owned in-memory transform group: string name, two int transform indices, two exact binary float weights and an empty channel tuple. Empty channels prove only empty container, not nonempty element behavior. Owned lists and rig name/count preservation do not prove full rig/group state, identity or crowd behavior. Constructors/support readbacks add no owner credit. No files, nodes, cooks, mutators, channel creation, malformed native inputs or runtime expansion.",
+    "hip_dirty_after": true,
+    "hip_dirty_preserved": true,
+    "input_preservation": {
+      "external-evidence/agent_transform_group_values_native.py": {
+        "expected_sha256": "f6f7cfcffa8cdae30173b7864e4dd204f2cdd2ad9c08d918b8bc75e0a4a401a3",
+        "passed": true,
+        "observed_sha256": "f6f7cfcffa8cdae30173b7864e4dd204f2cdd2ad9c08d918b8bc75e0a4a401a3"
+      },
+      "external-evidence/run_agent_transform_group_values_native.py": {
+        "expected_sha256": "2a6ac398627795ceb5b47565b5ad650af2d3ac003f1dbd1d497392305a892757",
+        "passed": true,
+        "observed_sha256": "2a6ac398627795ceb5b47565b5ad650af2d3ac003f1dbd1d497392305a892757"
+      },
+      "external-evidence/run_ui_prerequisite.py": {
+        "expected_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124",
+        "passed": true,
+        "observed_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124"
+      },
+      "agent-tools/houdini-licensed-run.py": {
+        "expected_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c",
+        "passed": true,
+        "observed_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c"
+      },
+      "houdini/tests/integration/hou_retained_cleanup_native.py": {
+        "expected_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+        "passed": true,
+        "observed_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024"
+      },
+      "houdini/annotations/hou.pyi": {
+        "expected_sha256": "0fd6c9e89385b9e7c97a813641db32dd3476644ad5b80da684bd201db6ad331d",
+        "passed": true,
+        "observed_sha256": "0fd6c9e89385b9e7c97a813641db32dd3476644ad5b80da684bd201db6ad331d"
+      },
+      "houdini/stubs/hou-stubs/__init__.pyi": {
+        "expected_sha256": "b98fb4d66ef12d1a48f93839a3fcabde5134003c6615b8135d093632b004d76e",
+        "passed": true,
+        "observed_sha256": "b98fb4d66ef12d1a48f93839a3fcabde5134003c6615b8135d093632b004d76e"
+      },
+      "houdini/annotate/public-integration-map.json": {
+        "expected_sha256": "ab4de0343fd6bc3eb4a1a083e3e64a6e9b7fa6efcec2eed371a55296b8420443",
+        "passed": true,
+        "observed_sha256": "ab4de0343fd6bc3eb4a1a083e3e64a6e9b7fa6efcec2eed371a55296b8420443"
+      },
+      "HFS/houdini/help/hom.zip": {
+        "expected_sha256": "ae2f56f5d23b6569a3302aafd84854ee0c88165e825f0f6485cca9a94fefd03f",
+        "passed": true,
+        "observed_sha256": "ae2f56f5d23b6569a3302aafd84854ee0c88165e825f0f6485cca9a94fefd03f"
+      },
+      "HFS/toolkit/include/HOM/HOM_AgentTransformGroup.h": {
+        "expected_sha256": "576f359020f967b399997cafb846aa04da79d1c76b9e0ada7b57a91dd61b436f",
+        "passed": true,
+        "observed_sha256": "576f359020f967b399997cafb846aa04da79d1c76b9e0ada7b57a91dd61b436f"
+      },
+      "HFS/toolkit/include/HOM/HOM_AgentRig.h": {
+        "expected_sha256": "524f54d5923bbc14162772fb1af87c51ff960812b39c301436ec9e5d8044ed1f",
+        "passed": true,
+        "observed_sha256": "524f54d5923bbc14162772fb1af87c51ff960812b39c301436ec9e5d8044ed1f"
+      },
+      "external-evidence/agent-transform-group-values-priority-inputs-20261209.json": {
+        "expected_sha256": "6f8e873971c2382e6d7099d90ff6d7570824757a7c16fe9eab8b2e5bd4d8b984",
+        "passed": true,
+        "observed_sha256": "6f8e873971c2382e6d7099d90ff6d7570824757a7c16fe9eab8b2e5bd4d8b984"
+      },
+      "external-evidence/agent-transform-group-values-priority-review-20261209.json": {
+        "expected_sha256": "1671a8856512a844527b7c00f9f8496f1718a8354bfe52afb05f7fd21101e58c",
+        "passed": true,
+        "observed_sha256": "1671a8856512a844527b7c00f9f8496f1718a8354bfe52afb05f7fd21101e58c"
+      },
+      "external-evidence/agent-transform-group-values-publication-review-20261209.json": {
+        "expected_sha256": "2a03fec0e4aadb0c21bc30ab6d9dcc06dc70200f8b52d8e5413aee08d647ddc5",
+        "passed": true,
+        "observed_sha256": "2a03fec0e4aadb0c21bc30ab6d9dcc06dc70200f8b52d8e5413aee08d647ddc5"
+      },
+      "external-evidence/agent-transform-group-values-issue-readback-20261209.json": {
+        "expected_sha256": "27678197bb05fccf3b472ca5f8b270843124bb3362c3b31046e553b9d7f6e963",
+        "passed": true,
+        "observed_sha256": "27678197bb05fccf3b472ca5f8b270843124bb3362c3b31046e553b9d7f6e963"
+      },
+      "HFS/houdini/python3.13libs/hou.py": {
+        "expected_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+        "passed": true,
+        "observed_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "HFS/houdini/python3.13libs/_hou.so": {
+        "expected_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+        "passed": true,
+        "observed_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "HFS/houdini/python3.13libs/_pdg.so": {
+        "expected_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+        "passed": true,
+        "observed_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 14.08219788398128,
+    "plan_sha256": "0e3942afa15c0224f56e3e1e8e6e097bfcd7f8d7c9bd2ddd847b1466367e5fde",
+    "source_revision": "a2bda96458b04c75163dd6437ce28cf7c7dfab09",
+    "root": "external-evidence/agent-transform-group-values-1b1498bc8e5f4ed9912586799656c00d",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "2a6ac398627795ceb5b47565b5ad650af2d3ac003f1dbd1d497392305a892757",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "431830481ddf8a8b03483db7381eb2940b7dac5fb959dc85cb97e92e492e287f",
+    "source_input_custody_unchanged": true
+  },
+  "actual_installed_focused_result": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/agent-transform-group-values-installed-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/agent_transform_group_values_positive.py",
+      "external-evidence/agent_transform_group_values_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "wheel_sha256": "564d8a5297c8c58072bce30ecdc2711772bd70a1047e34f0b2268c98cbc7040e",
+    "source_wheel_consumer_byte_matches": 2165,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "b98fb4d66ef12d1a48f93839a3fcabde5134003c6615b8135d093632b004d76e",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "provider_errors": [],
+    "diagnostics": [
+      [
+        "agent_transform_group_values_negative.py",
+        5,
+        23,
+        "assignment"
+      ],
+      [
+        "agent_transform_group_values_negative.py",
+        6,
+        38,
+        "assignment"
+      ],
+      [
+        "agent_transform_group_values_negative.py",
+        7,
+        38,
+        "assignment"
+      ],
+      [
+        "agent_transform_group_values_negative.py",
+        8,
+        39,
+        "assignment"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "agent_transform_group_values_negative.py",
+        5,
+        23,
+        "assignment"
+      ],
+      [
+        "agent_transform_group_values_negative.py",
+        6,
+        38,
+        "assignment"
+      ],
+      [
+        "agent_transform_group_values_negative.py",
+        7,
+        38,
+        "assignment"
+      ],
+      [
+        "agent_transform_group_values_negative.py",
+        8,
+        39,
+        "assignment"
+      ]
+    ],
+    "notes": [],
+    "unparsed_output_lines": [],
+    "positive_assertions": 4,
+    "unsafe_return_type_refusals": 4,
+    "checker_runs": 1,
+    "native_runs": 0,
+    "builds": 0,
+    "installations": 0,
+    "source_changes": 0,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "source_shadow": false,
+    "preserved_profiles": {
+      "final": {
+        "report_file": "external-evidence/agent-shape-library-geometry-name-final-regression-installed-20261209/report.json",
+        "sha256": "e0724d56fd0c7cd9f4f9b8d5fac8d61dae73e8cea6a3941b49ae88e2e39ce945"
+      },
+      "default": {
+        "report_file": "external-evidence/agent-shape-library-geometry-name-default-regression-installed-20261209/report.json",
+        "sha256": "1b6c28b4d26e4bc3f3e3c2458de0cd2a51aaaa9fdab154fc2f41c39753a580dc"
+      }
+    },
+    "input_custody_unchanged": true,
+    "limits": "Four direct method return annotation assertions and four unsafe return assignment refusals only. Actual installed usage remains separate from native owned values; no new annotation, wheel, install or repeated profile. Existing174key26provider2165byte reports retain original scope. Full public unique denominator unknown."
+  },
+  "reused_unchanged_installed_profiles": {
+    "final": {
+      "report_file": "external-evidence/agent-shape-library-geometry-name-final-regression-installed-20261209/report.json",
+      "sha256": "e0724d56fd0c7cd9f4f9b8d5fac8d61dae73e8cea6a3941b49ae88e2e39ce945"
+    },
+    "default": {
+      "report_file": "external-evidence/agent-shape-library-geometry-name-default-regression-installed-20261209/report.json",
+      "sha256": "1b6c28b4d26e4bc3f3e3c2458de0cd2a51aaaa9fdab154fc2f41c39753a580dc"
+    }
+  },
+  "prior_owner_evidence_and_boundaries": {
+    "hou.AgentTransformGroup.name": {
+      "target_native_evidence_ref": null,
+      "target_static_evidence_ref": null,
+      "remaining_boundary": {
+        "owner": "annotations/hou.pyi",
+        "needed": [
+          "validate matching installed-package callers on build 508",
+          "observe bounded build-508 runtime behavior"
+        ],
+        "other_usage_branches": "unvalidated"
+      }
+    },
+    "hou.AgentTransformGroup.transformIndices": {
+      "target_native_evidence_ref": null,
+      "target_static_evidence_ref": null,
+      "remaining_boundary": {
+        "owner": "annotations/hou.pyi",
+        "needed": [
+          "validate matching installed-package callers on build 508",
+          "observe bounded build-508 runtime behavior"
+        ],
+        "other_usage_branches": "unvalidated"
+      }
+    },
+    "hou.AgentTransformGroup.weights": {
+      "target_native_evidence_ref": null,
+      "target_static_evidence_ref": null,
+      "remaining_boundary": {
+        "owner": "annotations/hou.pyi",
+        "needed": [
+          "validate matching installed-package callers on build 508",
+          "observe bounded build-508 runtime behavior"
+        ],
+        "other_usage_branches": "unvalidated"
+      }
+    },
+    "hou.AgentTransformGroup.channelIndices": {
+      "target_native_evidence_ref": null,
+      "target_static_evidence_ref": null,
+      "remaining_boundary": {
+        "owner": "annotations/hou.pyi",
+        "needed": [
+          "validate matching installed-package callers on build 508",
+          "observe bounded build-508 runtime behavior"
+        ],
+        "other_usage_branches": "unvalidated"
+      }
+    }
+  },
+  "counts": {
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "property_annotation_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 4,
+    "historical_installed_link_delta": 4,
+    "historical_native_links": 1257,
+    "historical_installed_links": 1311,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_native": 0,
+    "new_target_installed": 7,
+    "prior_public_cvar_lookup_domain_precision_projections": 1098,
+    "full_public_unique_owner_denominator": null,
+    "native_runs": 1,
+    "native_successful_children": 1,
+    "native_failed_parse_children": 0,
+    "native_target_calls": 4,
+    "builds": 0,
+    "installations": 0,
+    "checker_runs": 1
+  },
+  "completed_ratios": {
+    "native_getter_values": "4/4",
+    "successful_native_children": "1/1",
+    "actual_installed_focused_checks": "1/1",
+    "installed_return_assertions": "4/4",
+    "unsafe_return_assignments_refused": "4/4",
+    "focused_provider_paths": "2/2",
+    "source_wheel_installed_files": "2165/2165",
+    "reused_unchanged_profiles": "2/2",
+    "preserved_caller_keys_per_reused_profile": "174/174",
+    "providers_per_reused_profile": "26/26"
+  },
+  "limits": [
+    "Four AgentTransformGroup getters already have correct annotations: name is str, transformIndices and channelIndices are tuples of int, weights is a tuple of float. No annotation changes, no newly typed owners and no existing-signature improvements; cumulative first-time typed owners remain 166.",
+    "Four getter calls on one owned in-memory transform group: string name, two int transform indices, two exact binary float weights and an empty channel tuple. Empty channels prove only empty container, not nonempty element behavior. Owned lists and rig name/count preservation do not prove full rig/group state, identity or crowd behavior. Constructors/support readbacks add no owner credit. No files, nodes, cooks, mutators, channel creation, malformed native inputs or runtime expansion.",
+    "One licensed two-core child returned the exact owned name, two integer transform indices, two binary-exact float weights and an empty channel tuple. Actual hou/_hou/_pdg providers, wrapper/native bindings and scene/context/dirty/environment/source/process/license restoration passed. Empty channels do not establish nonempty element behavior. Setup and rig readbacks earn no owner credit.",
+    "One actual installed focused check passed four exact return assertions and refused four unsafe assignments. Both hou and hrecipes.rtypes parser providers and all 2,165 source/wheel/consumer bytes match the unchanged generated wheel. No source shadow is counted as installed evidence. No build or installation occurred. The two unchanged 174-key/26-provider profile reports are preserved evidence, not rerun profiles.",
+    "Four first native and four first installed owner links bring historical totals to 1,257 native and 1,311 installed. These are usage-link totals, separate from typing and from the unknown full public unique-owner denominator. The frozen 499-row disposition cohort is not 499 missing annotations; 498 unresolved historical identities remain. All four full-goal milestones remain open.",
+    "Receipt current facts and compatibility aliases come from this task and actual reports; immutable history and operator authority remain separate. Unknown current aliases are classified before writing. Prevention of receipt drift remains UNPROVEN without an untouched holdout; no runtime is repeated for receipt repair."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/agent-transform-group-values-priority-inputs-20261209.json": "6f8e873971c2382e6d7099d90ff6d7570824757a7c16fe9eab8b2e5bd4d8b984",
+    "external-evidence/agent-transform-group-values-priority-review-20261209.json": "1671a8856512a844527b7c00f9f8496f1718a8354bfe52afb05f7fd21101e58c",
+    "external-evidence/agent-transform-group-values-publication-inputs-20261209.json": "47c1c6221bdc0c943a53f6c72f81f90fce8ccfce9c4cf60c9953a95e8d7bcd3e",
+    "external-evidence/agent-transform-group-values-publication-review-20261209.json": "2a03fec0e4aadb0c21bc30ab6d9dcc06dc70200f8b52d8e5413aee08d647ddc5",
+    "external-evidence/agent-transform-group-values-issue-readback-20261209.json": "27678197bb05fccf3b472ca5f8b270843124bb3362c3b31046e553b9d7f6e963",
+    "external-evidence/agent-transform-group-values-inputs-20261209.json": "0e3942afa15c0224f56e3e1e8e6e097bfcd7f8d7c9bd2ddd847b1466367e5fde",
+    "external-evidence/agent-transform-group-values-native-execution-review-20261209.json": "c524b2f2cbe1013542e18f2df9e3d8f4805db4a936bafa3112cd9c85f401966b",
+    "external-evidence/agent-transform-group-values-native-run-result-20261209.json": "6d15d7ca8ff1f0e5962216258bcf3c266a98b0fc8550bcfcb3e5428861a8ad90",
+    "external-evidence/agent-transform-group-values-installed-inputs-20261209.json": "8ce5d843bf371cb1fa97b87c75dd1ba8a5db5460eaba6bebf7197d38c1955b9b",
+    "external-evidence/agent-transform-group-values-installed-execution-review-20261209.json": "5b17ce1ed67f7ef7efafbcabd1d06335a86a5d7c7d5c2ee6c239019a82a4ba57",
+    "external-evidence/agent-transform-group-values-outcome-review-20261209.json": "d0a4ba94c2d854ffe7a42956e1d720925eb5dcba606c8a9f6e36cf891476d908",
+    "external-evidence/agent-transform-group-values-1b1498bc8e5f4ed9912586799656c00d/native.json": "28795c4d41063509d6eb056b6131b4a27b283c497a71f7effb99c842e8bd2afa",
+    "external-evidence/agent-transform-group-values-1b1498bc8e5f4ed9912586799656c00d/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/agent-transform-group-values-1b1498bc8e5f4ed9912586799656c00d/receipt.json": "431830481ddf8a8b03483db7381eb2940b7dac5fb959dc85cb97e92e492e287f",
+    "external-evidence/agent-transform-group-values-installed-20261209/report.json": "1ca73ae51d27245c4a35446d5aa79d86496fa0dff2811689539f9eed0095aaac",
+    "external-evidence/agent-transform-group-values-installed-20261209/stdout": "2e0f961521590bd000e546e4406ec14a9c97bf6858ebb61e6de23163558072bd",
+    "external-evidence/agent-transform-group-values-installed-20261209/stderr": "abb5fa27349a8ac0d87bc9c6b22b93d063655a96120cfd83839bdbb77b5eae61",
+    "external-evidence/agent-transform-group-values-installed-20261209/process.json": "c793baffbdf360a846b2ab492ca0cb196d6492509e98e766670a1b2188fa002b",
+    "external-evidence/agent-shape-library-geometry-name-final-regression-installed-20261209/report.json": "e0724d56fd0c7cd9f4f9b8d5fac8d61dae73e8cea6a3941b49ae88e2e39ce945",
+    "external-evidence/agent-shape-library-geometry-name-default-regression-installed-20261209/report.json": "1b6c28b4d26e4bc3f3e3c2458de0cd2a51aaaa9fdab154fc2f41c39753a580dc",
+    "external-evidence/agent_transform_group_values_native.py": "f6f7cfcffa8cdae30173b7864e4dd204f2cdd2ad9c08d918b8bc75e0a4a401a3",
+    "external-evidence/run_agent_transform_group_values_native.py": "2a6ac398627795ceb5b47565b5ad650af2d3ac003f1dbd1d497392305a892757",
+    "external-evidence/agent_transform_group_values_positive.py": "964f653fc8bf27550b7dd9b6b897d5a4dbb2505a2eb39758ee31688c24d456ce",
+    "external-evidence/agent_transform_group_values_negative.py": "a64fe9e6c9e536d29d5a60acc66cb0dbb68e83b376835d957dda6bc7557e927d",
+    "external-evidence/check_agent_transform_group_values_installed.py": "1911291b4355d6f53561da765bc86b3501377fbc0bdc3e809b08a17ecead0a96",
+    "external-evidence/external-evidence/agent-transform-group-values-source-candidate-20261209.json": "fc39d6a43981adca9cc5de07eb49ab636668ba1430277b3a1a3b3f672f3aae98",
+    "external-evidence/external-evidence/transform-group-next-selection-decision-20261209.json": "3fe450a17e8a79c4fbfd95f30c79bb4d89666b3adcb9143a705f171b6559ef8a",
+    "external-evidence/record_agent_transform_group_values.py": "06a96317e4fea8ac9133f3a08371bb4174696e3d79d3a9a4f4d16c902ac1e25e"
+  },
+  "next_action": "Reassess a concrete primary-supported annotation precision or finite public-discovery gap before selecting another usage-only family. Preserve the completed four-getter values and unchanged wheel/profile evidence. Full public unique-owner denominator remains unknown and all four completion milestones remain open. Do not reopen disposed inherited signatures, repeat generic censuses or unchanged probes, broaden to unrelated dependencies, or make metric-only edits."
+}
