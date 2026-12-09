@@ -13847,7 +13847,7 @@ class Node(NetworkMovableItem):
 
         '''
     def numItems(self, item_type: Optional[EnumValue[networkItemType]] = None, selected_only: bool = False, include_hidden: bool = False) -> int: ...
-    def deleteItems(self, items: Iterable[NetworkMovableItem] = ..., disable_safety_checks: bool = ...) -> None:
+    def deleteItems(self, items: Sequence[NetworkMovableItem]=..., disable_safety_checks: bool=...) -> None:
         """
 
         deleteItems(self, items, disable_safety_checks=False)

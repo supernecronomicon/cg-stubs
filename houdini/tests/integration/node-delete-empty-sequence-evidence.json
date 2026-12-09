@@ -1,0 +1,1032 @@
+{
+  "schema": 1,
+  "actor": "root",
+  "role": "pilot",
+  "version": "22.0.508",
+  "task": "Check sequence inputs when deleting child items",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/689",
+  "passed": true,
+  "source_revision": "03f1948f54850a681672af27d07fbd50327a5f7b",
+  "selected_public_owners": [
+    "hou.Node.deleteItems"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "334f46a9c62cf76747024327f95a3c0d062be5c5dbe4e458588d91db15f80e15",
+    "plan_sha256": "4f879f6b1d3585e8c67261062748c1c44c95b6e704d7ec36712ad6166b931ef8",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "node": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Node.children": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "hipFile.hasUnsavedChanges": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Node.deleteItems": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "methods": [],
+    "cleanup": {
+      "environment_unchanged": true,
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true,
+      "errors": []
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "target_calls_maximum": 3,
+    "target_owners_expected": 1,
+    "observations": [
+      {
+        "owner": "hou.Node.deleteItems",
+        "case": "empty_list",
+        "input_type": "list",
+        "input_elements": 0,
+        "safety_override_supplied": false,
+        "setup_owner_credit": 0,
+        "observed_kind": "return",
+        "return_type": "NoneType",
+        "exact_None": true,
+        "empty_input_preserved": true,
+        "scene_preserved": true,
+        "hip_dirty_preserved": true
+      },
+      {
+        "owner": "hou.Node.deleteItems",
+        "case": "empty_tuple",
+        "input_type": "tuple",
+        "input_elements": 0,
+        "safety_override_supplied": false,
+        "setup_owner_credit": 0,
+        "observed_kind": "return",
+        "return_type": "NoneType",
+        "exact_None": true,
+        "empty_input_preserved": true,
+        "scene_preserved": true,
+        "hip_dirty_preserved": true
+      },
+      {
+        "owner": "hou.Node.deleteItems",
+        "case": "fresh_empty_generator",
+        "input_type": "generator",
+        "input_elements": 0,
+        "safety_override_supplied": false,
+        "setup_owner_credit": 0,
+        "generator_before": {
+          "frame_present": true,
+          "lasti": 2,
+          "running": false
+        },
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exact_TypeError": true,
+        "exception_text": "in method 'Node_deleteItems', argument 2 of type 'std::vector< HOM_NetworkMovableItem *,std::allocator< HOM_NetworkMovableItem * > > const &'",
+        "exact_selected_vector_conversion_TypeError": true,
+        "generator_after": {
+          "frame_present": true,
+          "same_frame": true,
+          "lasti": 2,
+          "running": false
+        },
+        "generator_unconsumed": true,
+        "generator_exhausted": false,
+        "scene_preserved": true,
+        "hip_dirty_preserved": true
+      }
+    ],
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "hip_dirty_before": true,
+    "receiver_binding": {
+      "controlled_lookup": "/obj",
+      "public_Node_instance": true,
+      "exact_public_bound_method": true,
+      "no_items_passed_for_deletion": true,
+      "safety_override_supplied": false
+    },
+    "target_calls": 3,
+    "setup_calls": 0,
+    "owner_results": [
+      {
+        "owner": "hou.Node.deleteItems",
+        "empty_sequence_controls_passed": true,
+        "generator_accepted": false,
+        "generator_refused_unconsumed": true,
+        "diagnostic_conclusive": true,
+        "candidate_precision_improvements": 1
+      }
+    ],
+    "all_results_captured": true,
+    "setup_records_preserved": true,
+    "diagnostic_conclusive": true,
+    "diagnostic_limit": "Three empty-container calls to exact public Node.deleteItems, no item passed for deletion, no safety override, node creation/cooking/clipboard/file/asset/UI mutation. Empty list/tuple controls and fresh empty generator isolate this owner conversion; no nonempty deletion, item validity/order/foreign-child/locked-asset/cooking/safety/customSequence claim. Other exceptions/returns or state changes remain inconclusive; no input hunt or scene repair.0new166/atmost1existinginputprecision; links only after actual gates. Fulluniqueunknown/four milestonesOPEN.",
+    "hip_dirty_after": true,
+    "hip_dirty_preserved": true,
+    "input_preservation": {
+      "houdini/annotations/hou.pyi": {
+        "expected_sha256": "753cc2d7636cb3febfe80bbe15258e73afeab01d086e9f7aeb3a35bd69618c40",
+        "passed": true,
+        "observed_sha256": "753cc2d7636cb3febfe80bbe15258e73afeab01d086e9f7aeb3a35bd69618c40"
+      },
+      "houdini/stubs/hou-stubs/__init__.pyi": {
+        "expected_sha256": "44c29c5aec118a7e98740a677ddc493f0818fc97526aec7bbbff995db700c7b3",
+        "passed": true,
+        "observed_sha256": "44c29c5aec118a7e98740a677ddc493f0818fc97526aec7bbbff995db700c7b3"
+      },
+      "repository/docs/adr/0001-houdini-integration.md": {
+        "expected_sha256": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471",
+        "passed": true,
+        "observed_sha256": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471"
+      },
+      "HFS/toolkit/include/HOM/HOM_Node.h": {
+        "expected_sha256": "02063c9964dc0a650a848a950ccc742df90202f98f637642b3f317f852a6abce",
+        "passed": true,
+        "observed_sha256": "02063c9964dc0a650a848a950ccc742df90202f98f637642b3f317f852a6abce"
+      },
+      "houdini/tests/integration/hou_retained_cleanup_native.py": {
+        "expected_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+        "passed": true,
+        "observed_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024"
+      },
+      "external-evidence/run_ui_prerequisite.py": {
+        "expected_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124",
+        "passed": true,
+        "observed_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124"
+      },
+      "agent-tools/houdini-licensed-run.py": {
+        "expected_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c",
+        "passed": true,
+        "observed_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c"
+      },
+      "external-evidence/external-evidence/post-variant-dictionary-precision-question-20261210.json": {
+        "expected_sha256": "3d91566d5cd42b95a27958958d559890d97db901da02ca2498e700311512f588",
+        "passed": true,
+        "observed_sha256": "3d91566d5cd42b95a27958958d559890d97db901da02ca2498e700311512f588"
+      },
+      "external-evidence/node-delete-empty-sequence-publication-inputs-20261210.json": {
+        "expected_sha256": "f56343d777cb8e759ce3dc8a31f44ab5e1fe0b2857ca188af1218670e35439fc",
+        "passed": true,
+        "observed_sha256": "f56343d777cb8e759ce3dc8a31f44ab5e1fe0b2857ca188af1218670e35439fc"
+      },
+      "external-evidence/node-delete-empty-sequence-publication-review-20261210.json": {
+        "expected_sha256": "659cb89a16e35f007371478f2f78f2124ada4af1dcee6a1962137bebcad6733d",
+        "passed": true,
+        "observed_sha256": "659cb89a16e35f007371478f2f78f2124ada4af1dcee6a1962137bebcad6733d"
+      },
+      "external-evidence/node-delete-empty-sequence-issue-readback-20261210.json": {
+        "expected_sha256": "911ad9d832cfbd9bd0b4adbea3067aed6efcced3b2607569efd56d1f3daf605c",
+        "passed": true,
+        "observed_sha256": "911ad9d832cfbd9bd0b4adbea3067aed6efcced3b2607569efd56d1f3daf605c"
+      },
+      "external-evidence/node-delete-empty-sequence-publication-body-20261210.md": {
+        "expected_sha256": "5019de64bd11e98c4f1ea22dc67268019248adaf0c5d810b64e07f7c4326e8b5",
+        "passed": true,
+        "observed_sha256": "5019de64bd11e98c4f1ea22dc67268019248adaf0c5d810b64e07f7c4326e8b5"
+      },
+      "HFS/houdini/python3.13libs/hou.py": {
+        "expected_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+        "passed": true,
+        "observed_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "HFS/houdini/python3.13libs/_hou.so": {
+        "expected_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+        "passed": true,
+        "observed_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "HFS/houdini/python3.13libs/_pdg.so": {
+        "expected_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+        "passed": true,
+        "observed_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 13.932764663011767,
+    "plan_sha256": "4f879f6b1d3585e8c67261062748c1c44c95b6e704d7ec36712ad6166b931ef8",
+    "source_revision": "03f1948f54850a681672af27d07fbd50327a5f7b",
+    "root": "external-evidence/node-delete-empty-sequence-61a4b5f9df4c4504b5f4e6f409509a90",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "b7e4be0ce28bc795960a907a7d814a0c7e7cbf5c0e3981027ec1132e8d6992ff",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "a44cf5a1319bd2ac8974d612b89c95ac34363902153c631260e5ad03577bdaee",
+    "source_input_custody_unchanged": true
+  },
+  "initial_failed_installed_baseline": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": false,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/node-delete-empty-sequence-installed-20261210/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/node_delete_empty_sequence_baseline_positive.py",
+      "external-evidence/node_delete_empty_sequence_baseline_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "wheel_sha256": "41d8d7ac720a310e91c9b340194fb9dfde902276f2e565f14a6afaa3c4425940",
+    "source_wheel_consumer_byte_matches": 2165,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "44c29c5aec118a7e98740a677ddc493f0818fc97526aec7bbbff995db700c7b3",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "provider_errors": [],
+    "diagnostics": [
+      [
+        "node_delete_empty_sequence_baseline_negative.py",
+        4,
+        23,
+        "list-item"
+      ],
+      [
+        "node_delete_empty_sequence_baseline_negative.py",
+        5,
+        22,
+        "arg-type"
+      ],
+      [
+        "node_delete_empty_sequence_baseline_negative.py",
+        6,
+        48,
+        "arg-type"
+      ],
+      [
+        "node_delete_empty_sequence_baseline_positive.py",
+        7,
+        34,
+        "var-annotated"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "node_delete_empty_sequence_baseline_negative.py",
+        4,
+        23,
+        "list-item"
+      ],
+      [
+        "node_delete_empty_sequence_baseline_negative.py",
+        5,
+        22,
+        "arg-type"
+      ],
+      [
+        "node_delete_empty_sequence_baseline_negative.py",
+        6,
+        48,
+        "arg-type"
+      ]
+    ],
+    "notes": [],
+    "unparsed_output_lines": [],
+    "positive_return_assertions": 3,
+    "static_argument_refusals": 4,
+    "selected_owners": [
+      "hou.Node.deleteItems"
+    ],
+    "checker_runs": 1,
+    "native_runs": 0,
+    "builds": 0,
+    "installations": 0,
+    "source_changes": 0,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "source_shadow": false,
+    "preserved_profiles": {
+      "final": {
+        "report_file": "external-evidence/variant-fallback-dictionary-values-final-regression-installed-20261209/report.json",
+        "sha256": "3dbece185fb1a2c1a61a40812914ba97d9db9acb17983e48161cf0bdebe072f7"
+      },
+      "default": {
+        "report_file": "external-evidence/variant-fallback-dictionary-values-default-regression-installed-20261209/report.json",
+        "sha256": "c7efa8e265e2d7e8f8797dc94e1006c1c1e13298f62d78a0a3e114d67b2d15e4"
+      }
+    },
+    "input_custody_unchanged": true,
+    "limits": "Actual installed before typing only:threeNone assertions on emptylist/tuple/generator,three invaliditem/scalar/safetyflag refusals. Generator declaration acceptance is not runtimeacceptance; exact nativeownerdiagnostic is independent. Actualhou+hrecipesproviders/2165sourcewheelconsumerbytes on unchanged41d8ownwheel; two194key26provider reports reused unchanged, no profile/build/install/sourcechange.0new0precision166,links pending realgates/fulluniqueunknown4OPEN."
+  },
+  "actual_installed_before_state": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/node-delete-empty-sequence-typed-list-baseline-installed-20261210/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/node_delete_empty_sequence_typed_list_baseline_positive.py",
+      "external-evidence/node_delete_empty_sequence_typed_list_baseline_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "wheel_sha256": "41d8d7ac720a310e91c9b340194fb9dfde902276f2e565f14a6afaa3c4425940",
+    "source_wheel_consumer_byte_matches": 2165,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "44c29c5aec118a7e98740a677ddc493f0818fc97526aec7bbbff995db700c7b3",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "provider_errors": [],
+    "diagnostics": [
+      [
+        "node_delete_empty_sequence_typed_list_baseline_negative.py",
+        4,
+        23,
+        "list-item"
+      ],
+      [
+        "node_delete_empty_sequence_typed_list_baseline_negative.py",
+        5,
+        22,
+        "arg-type"
+      ],
+      [
+        "node_delete_empty_sequence_typed_list_baseline_negative.py",
+        6,
+        48,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "node_delete_empty_sequence_typed_list_baseline_negative.py",
+        4,
+        23,
+        "list-item"
+      ],
+      [
+        "node_delete_empty_sequence_typed_list_baseline_negative.py",
+        5,
+        22,
+        "arg-type"
+      ],
+      [
+        "node_delete_empty_sequence_typed_list_baseline_negative.py",
+        6,
+        48,
+        "arg-type"
+      ]
+    ],
+    "notes": [],
+    "unparsed_output_lines": [],
+    "positive_return_assertions": 3,
+    "static_argument_refusals": 3,
+    "selected_owners": [
+      "hou.Node.deleteItems"
+    ],
+    "checker_runs": 1,
+    "native_runs": 0,
+    "builds": 0,
+    "installations": 0,
+    "source_changes": 0,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "source_shadow": false,
+    "preserved_profiles": {
+      "final": {
+        "report_file": "external-evidence/variant-fallback-dictionary-values-final-regression-installed-20261209/report.json",
+        "sha256": "3dbece185fb1a2c1a61a40812914ba97d9db9acb17983e48161cf0bdebe072f7"
+      },
+      "default": {
+        "report_file": "external-evidence/variant-fallback-dictionary-values-default-regression-installed-20261209/report.json",
+        "sha256": "c7efa8e265e2d7e8f8797dc94e1006c1c1e13298f62d78a0a3e114d67b2d15e4"
+      }
+    },
+    "input_custody_unchanged": true,
+    "limits": "Corrected explicit typed-empty-source installed baseline, prior inference failure preserved:threeNone assertions on emptylist/tuple/generator,three invaliditem/scalar/safetyflag refusals. Generator declaration acceptance is not runtimeacceptance; exact nativeownerdiagnostic is independent. Actualhou+hrecipesproviders/2165sourcewheelconsumerbytes on unchanged41d8ownwheel; two194key26provider reports reused unchanged, no profile/build/install/sourcechange.0new0precision166,links pending realgates/fulluniqueunknown4OPEN."
+  },
+  "actual_installed_focused_result": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/node-delete-empty-sequence-candidate-installed-20261210/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/node_delete_empty_sequence_positive.py",
+      "external-evidence/node_delete_empty_sequence_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "18fa4685d8504895c297084babba3c1a24eef4a4d27a84329d0ddf3ffea31b51",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "3991b232dcb58942635777e96ede53c8163c42ffe8039db2f274bf12696c5390",
+    "diagnostics": [
+      [
+        "node_delete_empty_sequence_negative.py",
+        4,
+        23,
+        "list-item"
+      ],
+      [
+        "node_delete_empty_sequence_negative.py",
+        5,
+        22,
+        "arg-type"
+      ],
+      [
+        "node_delete_empty_sequence_negative.py",
+        6,
+        48,
+        "arg-type"
+      ],
+      [
+        "node_delete_empty_sequence_negative.py",
+        8,
+        22,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "node_delete_empty_sequence_negative.py",
+        4,
+        23,
+        "list-item"
+      ],
+      [
+        "node_delete_empty_sequence_negative.py",
+        5,
+        22,
+        "arg-type"
+      ],
+      [
+        "node_delete_empty_sequence_negative.py",
+        6,
+        48,
+        "arg-type"
+      ],
+      [
+        "node_delete_empty_sequence_negative.py",
+        8,
+        22,
+        "arg-type"
+      ]
+    ],
+    "positive_return_assertions": 2,
+    "static_argument_refusals": 4,
+    "candidate_existing_signature_improvements": 1,
+    "notes": [],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 1,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "preserved_installed_regressions": "Changed-wheel profiles run below after focused proof; previous wheel proof remains history only.",
+    "limits": "Actual installed annotation/usage proof only:2None assertions (empty list/tuple),4invalidcontrols including explicitlytypedemptygenerator. Exact owner native3emptyobservations reused0newruns; first links pending outcome gates. Failed baseline inference evidence and correctedbaseline remain immutable.0new166/conditional1existingprecision/atmost1+1links. Two changed-wheel196key profiles follow; full unique unknown/four milestones OPEN.",
+    "input_custody_unchanged": true
+  },
+  "installation": {
+    "actor": "root",
+    "role": "pilot",
+    "status": "installed",
+    "authority": "Standing human authorization for generated local Houdini stubs in existing managed uv test environments; no third-party dependency selection.",
+    "wheel_sha256": "3991b232dcb58942635777e96ede53c8163c42ffe8039db2f274bf12696c5390",
+    "managed_interpreter": "external-evidence/candidate/houdini/.venv/bin/python",
+    "environment_root": "external-evidence/candidate/houdini/.venv",
+    "include_system_site_packages": false,
+    "operator_text": "You should not ever have to ask me to install the packages that you produce a dynamic environment tool.",
+    "before": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "previous_wheel_sha256": "41d8d7ac720a310e91c9b340194fb9dfde902276f2e565f14a6afaa3c4425940",
+    "previous_wheel_consumer_byte_matches": 2165,
+    "command": [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--offline",
+      "--no-deps",
+      "--no-python-downloads",
+      "--reinstall-package",
+      "types-houdini",
+      "external-evidence/node-delete-empty-sequence-wheel-20261210/types_houdini-22.0.508.2-py3-none-any.whl"
+    ],
+    "returncode": 0,
+    "after": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "destination_identity_and_other_packages_unchanged": true,
+    "wheel_hash_unchanged": true,
+    "validation_passed": true,
+    "focused_report_sha256": "773a9c283aceb7e9232a012f86ce69a609455aab7626a5aa1ec6f57641770d1f",
+    "profiles": {
+      "final": {
+        "passed": true,
+        "report_file": "external-evidence/node-delete-empty-sequence-final-regression-installed-20261210/report.json",
+        "report_sha256": "d2eb0e7fd68570932db44f59569d8e886a5eac6912bae188ec0e752a60d0ade5",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 196,
+        "all194prior_diagnostic_entries_preserved": true,
+        "checker_runs": 1,
+        "source_shadow": false
+      },
+      "default": {
+        "passed": true,
+        "report_file": "external-evidence/node-delete-empty-sequence-default-regression-installed-20261210/report.json",
+        "report_sha256": "b157d813a9f0f1fbed3fb4ce26661a0d412383db347f6dc9e68d75c48fbecef4",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 196,
+        "all194prior_diagnostic_entries_preserved": true,
+        "checker_runs": 1,
+        "source_shadow": false
+      }
+    },
+    "current_next_action": "Review source/evidence/map/README and derive current receipt facts once from actual results; deliver child above actual stack tip. Continue full public hou+pdg goal."
+  },
+  "wheel_checks": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "wheel": "external-evidence/node-delete-empty-sequence-wheel-20261210/types_houdini-22.0.508.2-py3-none-any.whl",
+    "wheel_sha256": "3991b232dcb58942635777e96ede53c8163c42ffe8039db2f274bf12696c5390",
+    "source_revision": "03f1948f54850a681672af27d07fbd50327a5f7b",
+    "source_branch": "houdini/node-delete-empty-sequence",
+    "outputs": {
+      "overlay": {
+        "relative": "annotations/hou.pyi",
+        "before": "external-evidence/node-delete-empty-sequence-wheel-20261210/overlay-before.pyi",
+        "before_sha256": "753cc2d7636cb3febfe80bbe15258e73afeab01d086e9f7aeb3a35bd69618c40",
+        "candidate": "external-evidence/node-delete-empty-sequence-wheel-20261210/overlay-candidate.pyi",
+        "candidate_sha256": "9b7154cac58a917e187efbc0016409038aef5cba708e115b3a8e139017330c2b"
+      },
+      "shipped": {
+        "relative": "stubs/hou-stubs/__init__.pyi",
+        "before": "external-evidence/node-delete-empty-sequence-wheel-20261210/shipped-before.pyi",
+        "before_sha256": "44c29c5aec118a7e98740a677ddc493f0818fc97526aec7bbbff995db700c7b3",
+        "candidate": "external-evidence/node-delete-empty-sequence-wheel-20261210/shipped-candidate.pyi",
+        "candidate_sha256": "18fa4685d8504895c297084babba3c1a24eef4a4d27a84329d0ddf3ffea31b51"
+      }
+    },
+    "packaged_files": 2165,
+    "RECORD_entries_verified": 2168,
+    "changed_members": [
+      "hou-stubs/__init__.pyi",
+      "types_houdini-22.0.508.2.dist-info/RECORD"
+    ],
+    "all_package_bytes_match_source": true,
+    "selected_overlay_merge_report": "external-evidence/node-delete-empty-sequence-wheel-20261210/overlay-merge-report.json",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "conditional_existing_signature_improvements": 1,
+    "cumulative_newly_typed": 166,
+    "builds": 1,
+    "installations": 0,
+    "native_runs": 0,
+    "checker_runs": 0,
+    "build_identity": {
+      "executable": "managed-build-environment/bin/python",
+      "prefix": "managed-build-environment",
+      "base_prefix": "managed-cpython/cpython-3.14.8-linux-x86_64-gnu"
+    },
+    "plan_sha256": "bb7d082d0e16b3606667f3686de8905824f5bb3faaf02558873b61b8d964865a",
+    "driver_sha256": "b8065d5967ee8416e181ebbda69b1dd0239bd5ecc080cded1762a9f51a6440d4",
+    "limits": "One existing input precision only;0new166. Exact native3emptycontrols+typed baseline reused;0native/checker/install here. Two new caller keys, candidate focused/two196profiles pending; fulluniqueunknown4OPEN."
+  },
+  "preserved_installed_profiles": {
+    "final": {
+      "passed": true,
+      "report_file": "external-evidence/node-delete-empty-sequence-final-regression-installed-20261210/report.json",
+      "report_sha256": "d2eb0e7fd68570932db44f59569d8e886a5eac6912bae188ec0e752a60d0ade5",
+      "providers": 26,
+      "source_wheel_consumer_files": 2165,
+      "total_caller_keys": 196,
+      "all194prior_diagnostic_entries_preserved": true,
+      "checker_runs": 1,
+      "source_shadow": false
+    },
+    "default": {
+      "passed": true,
+      "report_file": "external-evidence/node-delete-empty-sequence-default-regression-installed-20261210/report.json",
+      "report_sha256": "b157d813a9f0f1fbed3fb4ce26661a0d412383db347f6dc9e68d75c48fbecef4",
+      "providers": 26,
+      "source_wheel_consumer_files": 2165,
+      "total_caller_keys": 196,
+      "all194prior_diagnostic_entries_preserved": true,
+      "checker_runs": 1,
+      "source_shadow": false
+    }
+  },
+  "prior_owner_evidence_and_boundaries": {
+    "target_native_evidence_ref": null,
+    "target_static_evidence_ref": null,
+    "remaining_boundary": {
+      "owner": "annotations/hou.pyi",
+      "needed": [
+        "validate matching installed-package callers on build 508",
+        "observe bounded build-508 runtime behavior"
+      ],
+      "other_usage_branches": "unvalidated"
+    }
+  },
+  "counts": {
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 1,
+    "property_annotation_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 1,
+    "historical_installed_link_delta": 1,
+    "historical_native_links": 1270,
+    "historical_installed_links": 1324,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_native": 0,
+    "new_target_installed": 7,
+    "prior_public_cvar_lookup_domain_precision_projections": 1098,
+    "full_public_unique_owner_denominator": null,
+    "native_runs": 1,
+    "native_successful_children": 1,
+    "native_failed_parse_children": 0,
+    "native_target_calls": 3,
+    "native_setup_calls": 0,
+    "native_valid_control_calls": 2,
+    "native_expected_TypeError_calls": 1,
+    "native_target_returns": 2,
+    "builds": 1,
+    "installations": 1,
+    "checker_runs": 5,
+    "failed_baseline_checks": 1,
+    "successful_baseline_checks": 1,
+    "failed_prebuild_parser_attempts": 0
+  },
+  "completed_ratios": {
+    "corrected_existing_public_owners": "1/1",
+    "native_argument_forms_observed": "3/3",
+    "successful_native_children": "1/1",
+    "native_empty_sequence_controls": "2/2",
+    "native_unconsumed_generator_refusal": "1/1",
+    "corrected_installed_before_after_checks": "2/2",
+    "initial_baseline_oracle": "0/1 (preserved inference-error mismatch)",
+    "installed_sequence_None_assertions": "2/2",
+    "installed_generator_refusal": "1/1",
+    "retained_invalid_argument_refusals": "3/3",
+    "focused_provider_paths": "2/2",
+    "source_wheel_installed_files": "2165/2165",
+    "preserved_installed_profiles": "2/2",
+    "caller_keys_per_profile": "196/196",
+    "prior_caller_keys_preserved_per_profile": "194/194",
+    "providers_per_profile": "26/26"
+  },
+  "limits": [
+    "The existing public hou.Node.deleteItems items annotation now requires Sequence[NetworkMovableItem] instead of Iterable[NetworkMovableItem]. Its default, disable_safety_checks bool, None return and every other complete shipped AST node are preserved by the existing selected overlay merger and independent projection. One existing input precision correction, zero newly typed owners, 166 cumulative first-time typed owners.",
+    "Three empty-container calls to exact public Node.deleteItems, no item passed for deletion, no safety override, node creation/cooking/clipboard/file/asset/UI mutation. Empty list/tuple controls and fresh empty generator isolate this owner conversion; no nonempty deletion, item validity/order/foreign-child/locked-asset/cooking/safety/customSequence claim. Other exceptions/returns or state changes remain inconclusive; no input hunt or scene repair.0new166/atmost1existinginputprecision; links only after actual gates. Fulluniqueunknown/four milestonesOPEN.",
+    "One licensed two-core child bound the exact public Node.deleteItems method on the controlled /obj receiver. Empty list and tuple calls returned exact None. A fresh empty generator raised the exact argument2 NetworkMovableItem vector TypeError before its frame or instruction position advanced. No item was passed for deletion; no safety override, node creation, cooking, clipboard, file, asset or UI mutation. Scene children, dirty state, context/environment, source/provider/binding/process/license restoration passed. These finite empty controls do not establish nonempty deletion, item validity/order, foreign-child/locked-asset behavior, safety modes or arbitrary custom Sequence support.",
+    "The first installed baseline was preserved as a failed oracle match: its untyped empty generator caused an additional var-annotated inference diagnostic. A fresh caller with an explicitly typed empty list source corrected the oracle and showed actual installed generator acceptance. After the source correction, the installed wheel refuses that generator, preserves two empty list/tuple None assertions and three invalid item/scalar/safety-flag refusals. These annotations do not execute deletion. No native repeat was needed.",
+    "One generated own wheel was built and installed offline/no-deps with uv explicit --python in the existing managed consumer, with system packages disabled and unrelated package identities unchanged. All 2,165 source/wheel/consumer files and 2,168 RECORD entries verify; only hou-stubs and RECORD changed, with public exports preserved. Actual hou and hrecipes.rtypes providers were checked. Both changed-wheel installed profiles preserve all 194 prior caller keys and exact diagnostics and add two current keys: 196 keys and 26 providers each. Five total checker processes include the preserved initial baseline failure, corrected baseline, focused after check and two profiles. The unexecuted typed-tuple preparation is not an extra checker. Source shadows earn no installed proof; selected overlay reproduction is not whole SDK generation closure.",
+    "One first native link and one first installed link attach to the existing canonical owner through the historical ApexNode.deleteItems row: 1,270 native and 1,324 installed historical links. They remain separate from one precision correction, 166 first-time typed owners, 1,098 prior cvar projections and the unknown full public unique denominator. The frozen 499 disposition cohort is not 499 missing annotations; 498 unresolved historical identities and all four milestones remain open.",
+    "Current receipt facts derive once from actual task/results and enumerated aliases; unknown current fields are classified before writes. Immutable history and operator authority remain exact. The finite receipt drift prevention remains UNPROVEN without an untouched holdout; no runtime is repeated for receipt repairs."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/node-delete-empty-sequence-publication-inputs-20261210.json": "f56343d777cb8e759ce3dc8a31f44ab5e1fe0b2857ca188af1218670e35439fc",
+    "external-evidence/node-delete-empty-sequence-publication-review-20261210.json": "659cb89a16e35f007371478f2f78f2124ada4af1dcee6a1962137bebcad6733d",
+    "external-evidence/node-delete-empty-sequence-issue-readback-20261210.json": "911ad9d832cfbd9bd0b4adbea3067aed6efcced3b2607569efd56d1f3daf605c",
+    "external-evidence/node-delete-empty-sequence-inputs-20261210.json": "4f879f6b1d3585e8c67261062748c1c44c95b6e704d7ec36712ad6166b931ef8",
+    "external-evidence/node-delete-empty-sequence-execution-inputs-20261210.json": "e4f5d671651ca7053ec1c3a5ebd371bc67886f98ba97d212b514a3f1dae2febd",
+    "external-evidence/node-delete-empty-sequence-native-execution-review-20261210.json": "71c1b52a4ecd4c11eb90c201d9e02677b0d9f553f5d9ee2032d6174ef99aaeb6",
+    "external-evidence/node-delete-empty-sequence-native-run-result-20261210.json": "262f1fd307cad5a2ff32a366ca1eafe93e16ad8a44f3244064c0281239cccfba",
+    "external-evidence/node-delete-empty-sequence-installed-inputs-20261210.json": "006ec569e02f8f61dcaa63fe9cbb448ef029629b17b4ce796036a8d4e6f744df",
+    "external-evidence/node-delete-empty-sequence-typed-baseline-inputs-20261210.json": "8d2a7a6b1dd1026067dd1b3d420f94c35af25f035ad14c3e045d6166b1f18900",
+    "external-evidence/node-delete-empty-sequence-typed-list-baseline-inputs-20261210.json": "fddcf385ac2d91bad673ab602e26f092841c879934738cfafc49535773985724",
+    "external-evidence/node-delete-empty-sequence-typed-list-baseline-execution-review-20261210.json": "bfb098dc8a3f2f2931a852514e2e45a65752ce44f20586d9cbb2238afd0bd7bd",
+    "external-evidence/node-delete-empty-sequence-baseline-inference-assessment-20261210.json": "c69a64fed2c2e01066bd98f87e52945202862f3ba2f7b1c7a4a019a75bfde5c6",
+    "external-evidence/node-delete-empty-sequence-implementation-inputs-20261210.json": "bb7d082d0e16b3606667f3686de8905824f5bb3faaf02558873b61b8d964865a",
+    "external-evidence/node-delete-empty-sequence-implementation-review-20261210.json": "1945ce70292a9a862fdc307d58081b9517596a58d663e4aa436ca157cebc8dd1",
+    "external-evidence/node-delete-empty-sequence-wheel-checks-20261210.json": "e7259b53c6a0ce5e6546d13d355f7297c531774ffc85afb914fa7b2e3874aacc",
+    "external-evidence/node-delete-empty-sequence-candidate-installed-inputs-20261210.json": "c35a9b51a31c012a2ee85b40468d9ea5f0c713f73bfe0ea11ff1e7c32f8f53a0",
+    "external-evidence/node-delete-empty-sequence-candidate-installed-execution-review-20261210.json": "73e45e8b471efd9fb0b718a8086a50c1d492d21fd8b895f93d833305aaeb27d4",
+    "external-evidence/node-delete-empty-sequence-install-20261210.json": "08111825b308e8bfc462a3ac80bffd961335415d3824e65f34311a613ca113d6",
+    "external-evidence/node-delete-empty-sequence-installed-outcomes-20261210.json": "434b3a41464353be3431b452580e23039f841802001d667376bb0547577ad4ab",
+    "external-evidence/node-delete-empty-sequence-outcome-review-20261210.json": "6a29f83f34b9ad772d195efa4a028ae036fbf4273cf67db8fc1a606be72cb46e",
+    "external-evidence/node-delete-empty-sequence-preparation-source-projection-check-20261210.json": "c3166de310e8a20be526d42305cbf3d451f56f9986f5a2fcf499e7bd8dc96916",
+    "external-evidence/node-delete-empty-sequence-61a4b5f9df4c4504b5f4e6f409509a90/native.json": "c2743bfe9c4de949735e7a285db508d57d1b19fd5141f3b0ea1a0d0c5f931a3a",
+    "external-evidence/node-delete-empty-sequence-61a4b5f9df4c4504b5f4e6f409509a90/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/node-delete-empty-sequence-61a4b5f9df4c4504b5f4e6f409509a90/receipt.json": "a44cf5a1319bd2ac8974d612b89c95ac34363902153c631260e5ad03577bdaee",
+    "external-evidence/node-delete-empty-sequence-installed-20261210/report.json": "bbf0c5fe97b54f5f31a788ee6b3d69c4b4ed37e9a38f78e653b2ec6dd7b82fee",
+    "external-evidence/node-delete-empty-sequence-installed-20261210/stdout": "613e5cf3be36368e66d59de64187b1e7b0783dd5bb470bcb60d245ef5061cfc8",
+    "external-evidence/node-delete-empty-sequence-installed-20261210/stderr": "889163d324d0082be6ba7b786f30e10dcbba45726f2ed8fecb13752a79480468",
+    "external-evidence/node-delete-empty-sequence-installed-20261210/process.json": "aa6bd1653236d32a93e287da9465ab399cf3e646830d11b3b2eb0cda63bf01c8",
+    "external-evidence/node-delete-empty-sequence-typed-list-baseline-installed-20261210/report.json": "00aacc39bb768910f7a612650b2cb7d359d8ef4745317f3641e796ff606ae065",
+    "external-evidence/node-delete-empty-sequence-typed-list-baseline-installed-20261210/stdout": "ce377e63b65b7b1346b1c7f912ba10bf2f354a7bb727e1e7aee382fe37545594",
+    "external-evidence/node-delete-empty-sequence-typed-list-baseline-installed-20261210/stderr": "563e2663487fb6a35a81d14021f59ee4cae941e7e8c4ea1ac3ced75749788c79",
+    "external-evidence/node-delete-empty-sequence-typed-list-baseline-installed-20261210/process.json": "b29abac0012b7d3ddcf91f38fa9818a7c4091993351e6ed143abce4d868cae56",
+    "external-evidence/node-delete-empty-sequence-candidate-installed-20261210/report.json": "773a9c283aceb7e9232a012f86ce69a609455aab7626a5aa1ec6f57641770d1f",
+    "external-evidence/node-delete-empty-sequence-candidate-installed-20261210/stdout": "3b0cbb2e6d11e8245122f8effb591c261f2a6b84dda055e877b08bbce26d15c2",
+    "external-evidence/node-delete-empty-sequence-candidate-installed-20261210/stderr": "e609c994ec84faa1a8277bbabe748553191d91a1a1681db18b1fb3b2938dfef5",
+    "external-evidence/node-delete-empty-sequence-candidate-installed-20261210/process.json": "efeae1f68028000f56ff844851ace1d71d31a3fb3e51679cde6e40f97acd1ebc",
+    "external-evidence/node-delete-empty-sequence-final-regression-installed-20261210/report.json": "d2eb0e7fd68570932db44f59569d8e886a5eac6912bae188ec0e752a60d0ade5",
+    "external-evidence/node-delete-empty-sequence-default-regression-installed-20261210/report.json": "b157d813a9f0f1fbed3fb4ce26661a0d412383db347f6dc9e68d75c48fbecef4",
+    "external-evidence/node-delete-empty-sequence-wheel-20261210/overlay-merge-report.json": "5fdb2d97a9ca551a312d8af76d062f476a9630003eea2470bf33a7918e9ad692",
+    "external-evidence/node-delete-empty-sequence-wheel-20261210/source-projections.json": "200d261f8cc0b19bee0fa47d3200ebad6e06633f7abbfdc9edbb2b57ef9f3a40",
+    "external-evidence/node-delete-empty-sequence-wheel-20261210/overlay-before.pyi": "753cc2d7636cb3febfe80bbe15258e73afeab01d086e9f7aeb3a35bd69618c40",
+    "external-evidence/node-delete-empty-sequence-wheel-20261210/shipped-before.pyi": "44c29c5aec118a7e98740a677ddc493f0818fc97526aec7bbbff995db700c7b3",
+    "external-evidence/node_delete_empty_sequence_native.py": "334f46a9c62cf76747024327f95a3c0d062be5c5dbe4e458588d91db15f80e15",
+    "external-evidence/run_node_delete_empty_sequence_native.py": "b7e4be0ce28bc795960a907a7d814a0c7e7cbf5c0e3981027ec1132e8d6992ff",
+    "external-evidence/check_node_delete_empty_sequence_installed.py": "9342d426b064ae10ac45ad7417cc5779fe5d3349becca7cf44f96265dcf4269f",
+    "external-evidence/check_node_delete_empty_sequence_typed_list_baseline.py": "ecaf9bfcd597e96de987aea781e3da4bf19b6969b4059d14ade1036320552fca",
+    "external-evidence/node_delete_empty_sequence_baseline_positive.py": "dca3b4ddd8a28ab46d00a8a5ecc418159be674a1c5cf54e121659159e0d49b83",
+    "external-evidence/node_delete_empty_sequence_baseline_negative.py": "f878b08db477850304ac686a335b5fc0c186b9be1792eb3e1501fef3eec092a2",
+    "external-evidence/node_delete_empty_sequence_typed_list_baseline_positive.py": "c2f2d71e005deed3938377ddc7e295da1fafcd5ded297d8b70606bb0188f8195",
+    "external-evidence/node_delete_empty_sequence_typed_list_baseline_negative.py": "f878b08db477850304ac686a335b5fc0c186b9be1792eb3e1501fef3eec092a2",
+    "external-evidence/node_delete_empty_sequence_positive.py": "d78110e78575cf5c15b20c30c5847b226af9ad4a13f8b449ecfddc5363e19f1c",
+    "external-evidence/node_delete_empty_sequence_negative.py": "af730b1f4ad954f66037e26e138b516b288f0b993a7ddec785b6f4adf87abd78",
+    "external-evidence/project_node_delete_empty_sequence.py": "c4ce5353cd4f676eba719c901da91061ed22f1082185c5026a7371c0b241e00d",
+    "external-evidence/project_node_delete_empty_sequence_candidate.py": "0b7c8dfdeb8dea500c0baf0c0e91931637c8115f7911370411253b2097bb0529",
+    "external-evidence/implement_node_delete_empty_sequence.py": "b8065d5967ee8416e181ebbda69b1dd0239bd5ecc080cded1762a9f51a6440d4",
+    "external-evidence/install_and_check_node_delete_empty_sequence.py": "ae2b417280a3da7baa260387a9d2d32798a9f4ec063ad65eb4e7e05e0ee6bdea",
+    "external-evidence/external-evidence/post-variant-dictionary-precision-question-20261210.json": "3d91566d5cd42b95a27958958d559890d97db901da02ca2498e700311512f588",
+    "houdini/annotation_overlays.py": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1",
+    "external-evidence/record_node_delete_empty_sequence.py": "d68fd268619789fde882ad414f554d1789b0b2ea440260ebbe228509a11125f0"
+  },
+  "next_action": "Reassess a concrete public-discovery or annotation-precision gap before another already-correct usage family. Preserve exact child-deletion empty-input conversion proof and changed-wheel installed results without unchanged retries. Full public unique-owner denominator and all four completion milestones remain open; the 32 shared binding groups are reconciled. Retain the graphical Qt provider prerequisite and compiled/lazy/dynamic frontier limits; no generic census or inherited-signature typing credit. Continue autonomously with sole writer and medium review."
+}
