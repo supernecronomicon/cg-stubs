@@ -1,0 +1,11 @@
+import hou
+m = hou.Matrix4()
+m.extractTranslates(transform_order="bad")
+m.extractTranslates(pivot="bad")
+m.extractTranslates(pivot_rotate="bad")
+m.extractScales(transform_order="bad")
+m.extractScales(pivot="bad")
+m.extractScales(pivot_rotate="bad")
+m.extractShears(transform_order="bad")
+m.extractShears(pivot="bad")
+m.extractShears(pivot_rotate="bad")
