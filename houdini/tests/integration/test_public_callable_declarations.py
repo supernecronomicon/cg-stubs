@@ -4,7 +4,7 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from public_callable_declarations import EVIDENCE, census, reconcile_binding_groups
+from public_callable_declarations import EVIDENCE, census, reconcile_binding_groups, binding_overlap
 
 
 class CallableDeclarationCensusTest(unittest.TestCase):
@@ -137,6 +137,36 @@ class BindingInventoryTest(unittest.TestCase):
     def test_input_order_does_not_change_partition(self):
         rows = [self.row('hou.B.method', 'hou.A.method'), self.row('hou.A.method')]
         self.assertEqual(self.reconcile(rows), self.reconcile(list(reversed(rows))))
+
+    def test_pdg_root_preserves_canonical_origin_and_alias_membership(self):
+        rows = [self.row('pdg.A.method', canonical='hou.A.method'), self.row('hou.A.method')]
+        alias = {'identity': 'pdg.Alias.method', 'canonical_binding': 'hou.A.method',
+                 'observed_member_identity': 'pdg.A.method'}
+        result = self.reconcile(rows, public_root='pdg', derived=[alias])
+        self.assertEqual(result['counts']['saved_exposure_routes'], 1)
+        self.assertEqual(result['counts']['derived_alias_routes'], 1)
+        self.assertEqual(result['groups'][0]['canonical_binding'], 'hou.A.method')
+        self.assertEqual(self.reconcile(rows)['counts']['saved_exposure_routes'], 1)
+        with self.assertRaisesRegex(ValueError, 'Unsupported public root'):
+            self.reconcile(rows, public_root='_pdg')
+        with self.assertRaisesRegex(ValueError, 'Alias has no representative'):
+            self.reconcile(rows, public_root='pdg', derived=[{**alias, 'observed_member_identity': 'hou.A.method'}])
+
+    def test_overlap_requires_same_capture_and_retains_route_memberships(self):
+        left = self.reconcile([self.row('hou.A.method')])
+        right = self.reconcile([self.row('pdg.A.method', canonical='hou.A.method'),
+                                self.row('pdg.B.method')], public_root='pdg')
+        overlap = binding_overlap(left, right)
+        self.assertEqual((overlap['shared_groups'], overlap['union_groups']), (1, 2))
+        self.assertEqual(overlap['shared_memberships'][0]['left_observed_routes'], ['hou.A.method'])
+        self.assertEqual(overlap['shared_memberships'][0]['right_observed_routes'], ['pdg.A.method'])
+        self.assertFalse(overlap['is_full_public_unique_owner_denominator'])
+        with self.assertRaisesRegex(ValueError, 'different captures'):
+            binding_overlap(left, {**right, 'capture_key': {**right['capture_key'], 'native_result_sha256': 'b'*64}})
+        with self.assertRaisesRegex(ValueError, 'Invalid capture/version key'):
+            binding_overlap(left, {**right, 'capture_key': {**right['capture_key'], 'version': 'wrong'}})
+        with self.assertRaisesRegex(ValueError, 'Duplicate saved group'):
+            binding_overlap(left, {**right, 'groups': right['groups'] * 2})
 
 
 if __name__ == '__main__':
