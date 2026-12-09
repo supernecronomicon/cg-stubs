@@ -106886,7 +106886,7 @@ def readBinaryFile(file_path: str) -> bytes:
 
 
     """
-def saveCPIODataToString(data: typing.Iterable[Tuple[str, bytes]]) -> bytes:
+def saveCPIODataToString(data: Sequence[Tuple[str, bytes]]) -> bytes:
     """
 
     hou.saveCPIODataToString

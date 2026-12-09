@@ -1,0 +1,869 @@
+{
+  "schema": 1,
+  "actor": "root",
+  "role": "pilot",
+  "version": "22.0.508",
+  "task": "Check sequence inputs when creating CPIO archives",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/677",
+  "passed": true,
+  "source_revision": "6429d26837ee8e12a5c8a4b77d45179e04e62318",
+  "selected_public_owners": [
+    "hou.saveCPIODataToString"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "e78e7304da9a5b962106da65ccf9079bc4179c1c558130821f76725e6f4ca223",
+    "plan_sha256": "7028a0696886ee6fa851b7b13c9459e42bf5abf7378384000f07d40847842faa",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "node": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Node.children": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "hipFile.hasUnsavedChanges": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "saveCPIODataToString": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "methods": [],
+    "cleanup": {
+      "environment_unchanged": true,
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true,
+      "errors": []
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "target_calls_expected": 3,
+    "target_owners_expected": 1,
+    "observations": [
+      {
+        "owner": "hou.saveCPIODataToString",
+        "case": "list_control",
+        "input_type": "list",
+        "observed_kind": "return",
+        "return_type": "bytes",
+        "exact_bytes": true,
+        "result_bytes_length": 254,
+        "result_sha256": "e83b84fc3e7655a1aafa813214b401dd3c06bfc857f55ad51bfc69cd9efcf245",
+        "result_shape_passed": true,
+        "owned_records_preserved": true,
+        "hip_dirty_preserved": true
+      },
+      {
+        "owner": "hou.saveCPIODataToString",
+        "case": "tuple_control",
+        "input_type": "tuple",
+        "observed_kind": "return",
+        "return_type": "bytes",
+        "exact_bytes": true,
+        "result_bytes_length": 254,
+        "result_sha256": "e83b84fc3e7655a1aafa813214b401dd3c06bfc857f55ad51bfc69cd9efcf245",
+        "result_shape_passed": true,
+        "owned_records_preserved": true,
+        "hip_dirty_preserved": true
+      },
+      {
+        "owner": "hou.saveCPIODataToString",
+        "case": "generator",
+        "input_type": "generator",
+        "generator_before": {
+          "exact_generator": true,
+          "frame_closed": false,
+          "suspended": false,
+          "running": false,
+          "frame_offset": 2
+        },
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exact_TypeError": true,
+        "exception_text": "in method 'saveCPIODataToString', argument 1 of type 'std::vector< std::pair< std::string,HOM_BinaryString >,std::allocator< std::pair< std::string,HOM_BinaryString > > > const &'",
+        "generator_after": {
+          "exact_generator": true,
+          "frame_closed": false,
+          "suspended": false,
+          "running": false,
+          "frame_offset": 2
+        },
+        "owned_records_preserved": true,
+        "hip_dirty_preserved": true
+      }
+    ],
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "hip_dirty_before": true,
+    "constructor_setup": {
+      "owned_records": 2,
+      "setup_owner_credit": 0,
+      "readback_owner_credit": 0
+    },
+    "owner_results": [
+      {
+        "owner": "hou.saveCPIODataToString",
+        "sequence_controls_passed": true,
+        "generator_accepted": false,
+        "exact_selected_conversion_TypeError": true,
+        "generator_refused_unconsumed": true,
+        "diagnostic_conclusive": true
+      }
+    ],
+    "all_results_captured": true,
+    "diagnostic_conclusive": true,
+    "diagnostic_limit": "One public in-memory serializer, two owned name/bytes records, independent list/tuple controls and fresh generator. Target outcomes and generator positions captured before byte length/hash support checks. No decoder call, file writes, native nodes or cooks. Exact bytes/nonempty results establish finite return shape, not full CPIO semantic correctness. Zero newly typed credit; at most one existing input precision correction needs separate actual installed before/after. Full public inventory remains open.",
+    "hip_dirty_after": true,
+    "hip_dirty_preserved": true,
+    "input_preservation": {
+      "houdini/annotations/hou.pyi": {
+        "expected_sha256": "25d91bc42f168fccd1ec49b6491808a0f69e57980b97cdc678e223b7938c2141",
+        "passed": true,
+        "observed_sha256": "25d91bc42f168fccd1ec49b6491808a0f69e57980b97cdc678e223b7938c2141"
+      },
+      "houdini/stubs/hou-stubs/__init__.pyi": {
+        "expected_sha256": "337f90ef0fdc933999b41caaaddfc9c12b5a903c3595d0df971e3196a7b1a8db",
+        "passed": true,
+        "observed_sha256": "337f90ef0fdc933999b41caaaddfc9c12b5a903c3595d0df971e3196a7b1a8db"
+      },
+      "repository/docs/adr/0001-houdini-integration.md": {
+        "expected_sha256": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471",
+        "passed": true,
+        "observed_sha256": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471"
+      },
+      "HFS/toolkit/include/HOM/HOM_Module.h": {
+        "expected_sha256": "2cd63b3d38fda3b30f9ef34e2abe61071062c27c5486ee0d11896b4373f39812",
+        "passed": true,
+        "observed_sha256": "2cd63b3d38fda3b30f9ef34e2abe61071062c27c5486ee0d11896b4373f39812"
+      },
+      "external-evidence/cpio_sequence_native.py": {
+        "expected_sha256": "e78e7304da9a5b962106da65ccf9079bc4179c1c558130821f76725e6f4ca223",
+        "passed": true,
+        "observed_sha256": "e78e7304da9a5b962106da65ccf9079bc4179c1c558130821f76725e6f4ca223"
+      },
+      "external-evidence/run_cpio_sequence_native.py": {
+        "expected_sha256": "da1bba5807ad2e38b334b7ca39ae9f07261151258adc1c861b8c367def834346",
+        "passed": true,
+        "observed_sha256": "da1bba5807ad2e38b334b7ca39ae9f07261151258adc1c861b8c367def834346"
+      },
+      "houdini/tests/integration/hou_retained_cleanup_native.py": {
+        "expected_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+        "passed": true,
+        "observed_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024"
+      },
+      "external-evidence/run_ui_prerequisite.py": {
+        "expected_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124",
+        "passed": true,
+        "observed_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124"
+      },
+      "agent-tools/houdini-licensed-run.py": {
+        "expected_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c",
+        "passed": true,
+        "observed_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c"
+      },
+      "external-evidence/external-evidence/cpio-sequence-source-question-20261209.json": {
+        "expected_sha256": "3d3d6781fd727d6392e3c066ae03645e4b8199a1a71f1de1960a76fbfdaa9e10",
+        "passed": true,
+        "observed_sha256": "3d3d6781fd727d6392e3c066ae03645e4b8199a1a71f1de1960a76fbfdaa9e10"
+      },
+      "external-evidence/external-evidence/cpio-sequence-readonly-assessment-20261209.json": {
+        "expected_sha256": "f917623c67d013845ff95dc40e853ac60f1635d916e074e2eafbb26ea70347a2",
+        "passed": true,
+        "observed_sha256": "f917623c67d013845ff95dc40e853ac60f1635d916e074e2eafbb26ea70347a2"
+      },
+      "HFS/houdini/python3.13libs/hou.py": {
+        "expected_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+        "passed": true,
+        "observed_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "HFS/houdini/python3.13libs/_hou.so": {
+        "expected_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+        "passed": true,
+        "observed_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "HFS/houdini/python3.13libs/_pdg.so": {
+        "expected_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+        "passed": true,
+        "observed_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      },
+      "external-evidence/cpio-sequence-publication-inputs-20261209.json": {
+        "expected_sha256": "9aa9dbffd8672d743eac20e729afd06ef4b88999a86d522cd5145dfe0044790e",
+        "passed": true,
+        "observed_sha256": "9aa9dbffd8672d743eac20e729afd06ef4b88999a86d522cd5145dfe0044790e"
+      },
+      "external-evidence/cpio-sequence-publication-review-20261209.json": {
+        "expected_sha256": "63a3354c7311ed12fb29f25c6be6d06cce2c13879a5f5f0ec243dbad075d2bc7",
+        "passed": true,
+        "observed_sha256": "63a3354c7311ed12fb29f25c6be6d06cce2c13879a5f5f0ec243dbad075d2bc7"
+      },
+      "external-evidence/cpio-sequence-issue-readback-20261209.json": {
+        "expected_sha256": "b76ce2fe2c91e601512a97e3b9f2eb4f5233b8e5c3bbf398a69ef5ec37c0115d",
+        "passed": true,
+        "observed_sha256": "b76ce2fe2c91e601512a97e3b9f2eb4f5233b8e5c3bbf398a69ef5ec37c0115d"
+      }
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 14.190785978920758,
+    "plan_sha256": "7028a0696886ee6fa851b7b13c9459e42bf5abf7378384000f07d40847842faa",
+    "source_revision": "6429d26837ee8e12a5c8a4b77d45179e04e62318",
+    "root": "external-evidence/cpio-sequence-37443ad6ec6b45888e57b73cec5cef48",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "da1bba5807ad2e38b334b7ca39ae9f07261151258adc1c861b8c367def834346",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "4cb3b3040dadf56a4528ab2714fdd51be2423d311baf11ed5eb44623d5537fa6",
+    "source_input_custody_unchanged": true
+  },
+  "actual_installed_before_state": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/cpio-sequence-installed-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/cpio_sequence_positive.py",
+      "external-evidence/cpio_sequence_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "wheel_sha256": "4a2d31d1f95a74b8cf8c22f9c88ddef6fac08510906cd6be4aa38468e0d132ca",
+    "source_wheel_consumer_byte_matches": 2165,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "337f90ef0fdc933999b41caaaddfc9c12b5a903c3595d0df971e3196a7b1a8db",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "provider_errors": [],
+    "diagnostics": [
+      [
+        "cpio_sequence_negative.py",
+        4,
+        31,
+        "list-item"
+      ],
+      [
+        "cpio_sequence_negative.py",
+        5,
+        30,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "cpio_sequence_negative.py",
+        4,
+        31,
+        "list-item"
+      ],
+      [
+        "cpio_sequence_negative.py",
+        5,
+        30,
+        "arg-type"
+      ]
+    ],
+    "notes": [],
+    "unparsed_output_lines": [],
+    "positive_return_assertions": 3,
+    "sequence_control_calls_accepted": 2,
+    "selected_owners": 1,
+    "generator_calls_accepted": 1,
+    "generator_call_accepted": true,
+    "invalid_argument_refusals": 2,
+    "checker_runs": 1,
+    "native_runs": 0,
+    "builds": 0,
+    "installations": 0,
+    "source_changes": 0,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "source_shadow": false,
+    "preserved_profiles": {
+      "final": {
+        "report_file": "external-evidence/oriented-rectangle-sequence-final-regression-installed-20261209/report.json",
+        "sha256": "8a34481c552156f50321026e2c8f2a5f0cea698f70469cf55b3809ddac7b294b"
+      },
+      "default": {
+        "report_file": "external-evidence/oriented-rectangle-sequence-default-regression-installed-20261209/report.json",
+        "sha256": "705c0903cd668b336fcd627800b8e19539ca3faf7de2a6d1fb0a1c1a214b15b0"
+      }
+    },
+    "input_custody_unchanged": true,
+    "limits": "Actual installed typing only: Three serializer bytes assertions on list/tuple/generator records, two checker-only invalid name/scalar-input refusals. Generator acceptance is not labeled wrong without independent native evidence. Exact providers and all2165 source/wheel/consumer bytes on unchanged own wheel; no source shadow, mutation, build, install or profile replay. Full public unique denominator unknown."
+  },
+  "actual_installed_focused_result": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/cpio-sequence-candidate-installed-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/cpio_sequence_controls_positive.py",
+      "external-evidence/cpio_sequence_controls_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "4975bbb83f16d6f11d912337ba47293649414044eb9ce93b2d7293701fb1f891",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "df8d283a29fcd8fe5068641e042951dc760b376849bd1455a95a003d60ab237e",
+    "diagnostics": [
+      [
+        "cpio_sequence_controls_negative.py",
+        4,
+        31,
+        "list-item"
+      ],
+      [
+        "cpio_sequence_controls_negative.py",
+        5,
+        30,
+        "arg-type"
+      ],
+      [
+        "cpio_sequence_controls_negative.py",
+        6,
+        29,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "cpio_sequence_controls_negative.py",
+        4,
+        31,
+        "list-item"
+      ],
+      [
+        "cpio_sequence_controls_negative.py",
+        5,
+        30,
+        "arg-type"
+      ],
+      [
+        "cpio_sequence_controls_negative.py",
+        6,
+        29,
+        "arg-type"
+      ]
+    ],
+    "positive_control_assertions": 2,
+    "generator_calls_refused": 1,
+    "generator_diagnostic_lines": [
+      6
+    ],
+    "retained_invalid_argument_refusals": 2,
+    "candidate_existing_signature_improvements": 1,
+    "notes": [],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "preserved_installed_regressions": "Pending changed-wheel profiles; previous wheel proof remains history only.",
+    "limits": "Actual installed focused check only: two serializer list/tuple bytes assertions accepted, one generator refused and two invalid name/scalar inputs retained. Original native controls and exact unconsumed vector-of-pairs conversion TypeError establish a finite input boundary, not full archive correctness or custom Sequence guarantees. One own-wheel offline/no-deps uv install recorded separately; changed-wheel profiles and precision/link accounting still pending. Zero new typing; full public unique denominator unknown.",
+    "input_custody_unchanged": true
+  },
+  "installation": {
+    "actor": "root",
+    "role": "pilot",
+    "status": "installed",
+    "authority": "Standing human authorization for generated local Houdini stubs in existing managed uv test environments; no third-party dependency selection.",
+    "wheel_sha256": "df8d283a29fcd8fe5068641e042951dc760b376849bd1455a95a003d60ab237e",
+    "managed_interpreter": "external-evidence/candidate/houdini/.venv/bin/python",
+    "environment_root": "external-evidence/candidate/houdini/.venv",
+    "include_system_site_packages": false,
+    "operator_text": "You should not ever have to ask me to install the packages that you produce a dynamic environment tool.",
+    "before": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "previous_wheel_sha256": "4a2d31d1f95a74b8cf8c22f9c88ddef6fac08510906cd6be4aa38468e0d132ca",
+    "previous_wheel_consumer_byte_matches": 2165,
+    "command": [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--offline",
+      "--no-deps",
+      "--no-python-downloads",
+      "--reinstall-package",
+      "types-houdini",
+      "external-evidence/cpio-sequence-wheel-20261209/types_houdini-22.0.508.2-py3-none-any.whl"
+    ],
+    "returncode": 0,
+    "after": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "destination_identity_and_other_packages_unchanged": true,
+    "wheel_hash_unchanged": true,
+    "validation_passed": true,
+    "focused_report_sha256": "ddec8e0e2f696c840e482f5abf734e78f598dc28ecb7133f854487fd45b3d13a",
+    "current_next_action": "Run two reviewed 188-key/26-provider changed-wheel profiles: preserve all 186 prior keys and add two current caller keys; no further native run."
+  },
+  "wheel_checks": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "wheel": "external-evidence/cpio-sequence-wheel-20261209/types_houdini-22.0.508.2-py3-none-any.whl",
+    "wheel_sha256": "df8d283a29fcd8fe5068641e042951dc760b376849bd1455a95a003d60ab237e",
+    "source_revision": "6429d26837ee8e12a5c8a4b77d45179e04e62318",
+    "source_branch": "houdini/cpio-sequence",
+    "outputs": {
+      "overlay": {
+        "relative": "annotations/hou.pyi",
+        "before": "external-evidence/cpio-sequence-wheel-20261209/overlay-before.pyi",
+        "before_sha256": "25d91bc42f168fccd1ec49b6491808a0f69e57980b97cdc678e223b7938c2141",
+        "candidate": "external-evidence/cpio-sequence-wheel-20261209/overlay-candidate.pyi",
+        "candidate_sha256": "910de924cfcc8caf588da1cb2873d33553028051a3d2111023bbd36b666be03e",
+        "only_selected_data_input_contract_changed": true
+      },
+      "shipped": {
+        "relative": "stubs/hou-stubs/__init__.pyi",
+        "before": "external-evidence/cpio-sequence-wheel-20261209/shipped-before.pyi",
+        "before_sha256": "337f90ef0fdc933999b41caaaddfc9c12b5a903c3595d0df971e3196a7b1a8db",
+        "candidate": "external-evidence/cpio-sequence-wheel-20261209/shipped-candidate.pyi",
+        "candidate_sha256": "4975bbb83f16d6f11d912337ba47293649414044eb9ce93b2d7293701fb1f891",
+        "only_selected_data_input_contract_changed": true
+      }
+    },
+    "packaged_files": 2165,
+    "RECORD_entries_verified": 2168,
+    "changed_members": [
+      "hou-stubs/__init__.pyi",
+      "types_houdini-22.0.508.2.dist-info/RECORD"
+    ],
+    "all_package_bytes_match_source": true,
+    "selected_overlay_merge_report": "external-evidence/cpio-sequence-wheel-20261209/overlay-merge-report.json",
+    "selected_overlay_merge_sha256": "1ec80d56f2f9041cca41d813e372d4a709ac3756bf4b8e0f72ca7f39147a1a4a",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "conditional_existing_signature_improvements": 1,
+    "cumulative_newly_typed": 166,
+    "builds": 1,
+    "installations": 0,
+    "native_runs": 0,
+    "checker_runs": 0,
+    "build_identity": {
+      "executable": "managed-build-environment/bin/python",
+      "prefix": "managed-build-environment",
+      "base_prefix": "managed-cpython/cpython-3.14.8-linux-x86_64-gnu"
+    },
+    "plan_sha256": "0214494af842dbd6040cd9995d700c295b3ba259cfce4009d81d96363568f029",
+    "driver_sha256": "4b10d6bd8eae69db0c9e579eadec6b2afdfdad29eade7df434b11a5c13c77f8a",
+    "limits": "One existing public serializer input Iterable[Tuple[str, bytes]] to Sequence[Tuple[str, bytes]], with one matching overlay override. All other shipped AST/annotations/returns/defaults/docs preserved. Two independent list/tuple native bytes controls and one unconsumed generator conversion refusal with owned primitive records preserved. No file writes, decoder or archive semantic oracle; no universal custom Sequence proof. Actual installed after-state and preserved profiles pending. Zero new typing; first native and installed links credited separately only after actual evidence passes."
+  },
+  "preserved_installed_profiles": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "profiles": {
+      "final": {
+        "passed": true,
+        "report_file": "external-evidence/cpio-sequence-final-regression-installed-20261209/report.json",
+        "report_sha256": "2c7fdc5bd2a37734b2da05a5a11db0ad78215b0172628c3308298a96a15f6c2f",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 188,
+        "checker_runs": 1,
+        "source_shadow": false
+      },
+      "default": {
+        "passed": true,
+        "report_file": "external-evidence/cpio-sequence-default-regression-installed-20261209/report.json",
+        "report_sha256": "d58416c8c2f1550aac5f7f2fbd1053ba6dfa85bfbd9e2d1831330b3dd8ce2ba5",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 188,
+        "checker_runs": 1,
+        "source_shadow": false
+      }
+    },
+    "wheel_sha256": "df8d283a29fcd8fe5068641e042951dc760b376849bd1455a95a003d60ab237e",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "property_precision_improvements": 0,
+    "native_runs": 0,
+    "installations": 0,
+    "limits": "Two unchanged caller cohorts rechecked because hou package bytes changed. Focused one-owner archive serializer input proof remains separate; no new method usage or native run credited.",
+    "plan_sha256": "b39cb8b39b14d73af3efac9f1a711ea7ddf76c6f7e07fa78478770d2ef52be4e",
+    "driver_sha256": "12592b4d53f0e949c19799436239cc839b85d55f4b5b1df49e601dcd56f3ea98"
+  },
+  "prior_owner_evidence_and_boundaries": {
+    "hou.saveCPIODataToString": {
+      "target_native_evidence_ref": null,
+      "target_static_evidence_ref": null,
+      "remaining_boundary": {
+        "owner": "annotations/hou.pyi",
+        "needed": [
+          "validate matching installed-package callers on build 508",
+          "observe bounded build-508 runtime behavior"
+        ],
+        "other_usage_branches": "unvalidated"
+      }
+    }
+  },
+  "counts": {
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 1,
+    "property_annotation_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 1,
+    "historical_installed_link_delta": 1,
+    "historical_native_links": 1264,
+    "historical_installed_links": 1318,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_native": 0,
+    "new_target_installed": 7,
+    "prior_public_cvar_lookup_domain_precision_projections": 1098,
+    "full_public_unique_owner_denominator": null,
+    "native_runs": 1,
+    "native_successful_children": 1,
+    "native_failed_parse_children": 0,
+    "native_target_calls": 3,
+    "native_valid_control_calls": 2,
+    "native_expected_TypeError_calls": 1,
+    "builds": 1,
+    "installations": 1,
+    "checker_runs": 4
+  },
+  "completed_ratios": {
+    "corrected_existing_public_owners": "1/1",
+    "native_argument_forms_observed": "3/3",
+    "successful_native_children": "1/1",
+    "native_sequence_controls": "2/2",
+    "native_unconsumed_generator_conversion_refusal": "1/1",
+    "installed_before_after_checks": "2/2",
+    "sequence_result_assertions": "2/2",
+    "generator_calls_refused": "1/1",
+    "retained_invalid_calls_refused": "2/2",
+    "actual_focused_provider_paths": "2/2",
+    "source_wheel_installed_files": "2165/2165",
+    "preserved_installed_profiles": "2/2",
+    "caller_keys_per_profile": "188/188",
+    "providers_per_profile": "26/26"
+  },
+  "limits": [
+    "The existing public hou.saveCPIODataToString input now requires Sequence[Tuple[str, bytes]] instead of Iterable[Tuple[str, bytes]], with one matching overlay override. Its bytes return and every other shipped annotation, default, argument rule and doc remain unchanged. One existing signature improves; zero newly typed owners, 166 cumulative first-time typed owners.",
+    "One licensed two-core child made three serializer calls with two fixed owned name/bytes records. List and tuple controls returned bytes; a fresh generator raised the exact native vector-of-pairs argument conversion TypeError before its frame advanced. Input, scene/context/environment, providers, source/process and cleanup checks passed. The two primitive records are not constructor calls. Byte length and hashes support finite acceptance only; no decoder, file write, UI, node cooking, complete archive-format or universal custom Sequence claim.",
+    "The previous actual installed wheel accepted the generator. The corrected installed wheel refuses it and preserves two list/tuple bytes assertions and two invalid name/scalar-input refusals. Actual hou and hrecipes.rtypes providers and all 2,165 source/wheel/installed files match; source shadows are not installed proof.",
+    "One generated own wheel was built and installed offline/no-deps in the existing uv consumer with system packages disabled and unrelated package identities unchanged. All 2,168 RECORD entries verify; only hou-stubs and RECORD changed. Both changed-wheel profiles preserve all 186 previous caller keys and add two current keys: 188 keys and 26 providers each. The existing selected overlay merger reproduces the full shipped AST; this does not prove whole SDK generation. No native rerun.",
+    "One first native link and one first actual installed link are added for the selected existing owner. Historical totals become 1,264 native and 1,318 installed. These usage links and one precision correction are separate from 166 first-time typed owners, 1,098 prior cvar projections and the unknown full public unique denominator. The frozen 499 disposition cohort is not 499 missing annotations; 498 historical identities and all four milestones remain open.",
+    "This exact primary-supported input question was independently disproved before another usage-only family. The 32 shared hou/pdg binding groups are already reconciled and require no recapture. Full public unique inventory closure remains open across retained UI/Qt, Tractor and compiled/lazy/dynamic frontiers; those frontiers are not all declared blocked or exhausted. Continue bounded typing precision or concrete discovery work autonomously with sole writer and medium review."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/cpio-sequence-publication-inputs-20261209.json": "9aa9dbffd8672d743eac20e729afd06ef4b88999a86d522cd5145dfe0044790e",
+    "external-evidence/cpio-sequence-publication-review-20261209.json": "63a3354c7311ed12fb29f25c6be6d06cce2c13879a5f5f0ec243dbad075d2bc7",
+    "external-evidence/cpio-sequence-issue-readback-20261209.json": "b76ce2fe2c91e601512a97e3b9f2eb4f5233b8e5c3bbf398a69ef5ec37c0115d",
+    "external-evidence/cpio-sequence-inputs-20261209.json": "7028a0696886ee6fa851b7b13c9459e42bf5abf7378384000f07d40847842faa",
+    "external-evidence/cpio-sequence-native-execution-review-20261209.json": "f1ad4eab6f108c8aee295981648089e8948ae0b99bc686edb3b8f1d29194ea71",
+    "external-evidence/cpio-sequence-native-run-result-20261209.json": "7676722e8603f86680715fef6f7f548e4a975b736932c45fcd84006bae120396",
+    "external-evidence/cpio-sequence-installed-inputs-20261209.json": "aa04901653d2208a478b51898cc9d02f1afd85087d7b3ac362bd2e8c477630d4",
+    "external-evidence/cpio-sequence-installed-execution-review-20261209.json": "a252463e35f649edc4cf466c1f9beb301302c64a9f7f89596275615b7adc7a58",
+    "external-evidence/cpio-sequence-implementation-inputs-20261209.json": "0214494af842dbd6040cd9995d700c295b3ba259cfce4009d81d96363568f029",
+    "external-evidence/cpio-sequence-implementation-review-20261209.json": "57e43de4c9542f77e9441718c59085b94b17cfa67936f2ec9993f558ff5cacaf",
+    "external-evidence/cpio-sequence-wheel-checks-20261209.json": "380aa82b6dc3213454b65f8faef9fd6be78058ecf5143438e883f7835002dfad",
+    "external-evidence/cpio-sequence-candidate-installed-inputs-20261209.json": "f16ba7a2e66f42a447eaaa476a024a7a36482180bf2e8fe3723824cc7f54ab7c",
+    "external-evidence/cpio-sequence-candidate-installed-execution-review-20261209.json": "9ad380eca67c388980c6921eefda733c0a4b2d0f31260a2338612654929c6552",
+    "external-evidence/cpio-sequence-install-20261209.json": "3fa4cfb5f913b8cc7bda375b97554a4475d57ef14029b9bad494c979041fcca4",
+    "external-evidence/cpio-sequence-regressions-inputs-20261209.json": "b39cb8b39b14d73af3efac9f1a711ea7ddf76c6f7e07fa78478770d2ef52be4e",
+    "external-evidence/cpio-sequence-regressions-execution-review-20261209.json": "3573a52d149b7a76ea7a1a026e61907f420cc7e65de956c993a61d2e32aa95c5",
+    "external-evidence/cpio-sequence-regressions-outcomes-20261209.json": "391ebef010c89c3249855e8c0933733fce8d2a1d3164d8b158659ef862a5762b",
+    "external-evidence/cpio-sequence-outcome-review-20261209.json": "381dc5e39037e3a584e5219a94d37803d5e11b5e2ac8c01a6e1f2a92dc5d3a23",
+    "external-evidence/cpio-sequence-37443ad6ec6b45888e57b73cec5cef48/native.json": "32d4766dcb7b39286fef0a292cd2b701a7e4e339dad50ef92f70cf74f1b39876",
+    "external-evidence/cpio-sequence-37443ad6ec6b45888e57b73cec5cef48/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/cpio-sequence-37443ad6ec6b45888e57b73cec5cef48/receipt.json": "4cb3b3040dadf56a4528ab2714fdd51be2423d311baf11ed5eb44623d5537fa6",
+    "external-evidence/cpio-sequence-installed-20261209/report.json": "fb98e0c6e02056b6946e73c6eb5119d01105b5e4d8e3393386b4a9f8e9b09f04",
+    "external-evidence/cpio-sequence-installed-20261209/stdout": "1f33a12398dc235f5033611cf407a841c8214903a8d1f9ecbe12f0bf9958e409",
+    "external-evidence/cpio-sequence-installed-20261209/stderr": "131749202528538e675c12000460f40213839e0f442850b14ee63f974e70243c",
+    "external-evidence/cpio-sequence-installed-20261209/process.json": "77422fd7547f93b33c2fb091b9a2ca9921ad76a9989727eaf07f42473369f99d",
+    "external-evidence/cpio-sequence-candidate-installed-20261209/report.json": "ddec8e0e2f696c840e482f5abf734e78f598dc28ecb7133f854487fd45b3d13a",
+    "external-evidence/cpio-sequence-candidate-installed-20261209/stdout": "e7a1df7cd3f0f06259e32089426d29d65f1902a630498d268886315d67e1ad90",
+    "external-evidence/cpio-sequence-candidate-installed-20261209/stderr": "81b70c3095246e6abd757f16334281b82548fdaf12ff661436190653fcae6178",
+    "external-evidence/cpio-sequence-candidate-installed-20261209/process.json": "fed74df985c4ad6fee7be07d1b59ecf2842c10fc1b81d60f34e6836b08bb8d02",
+    "external-evidence/cpio-sequence-final-regression-installed-20261209/report.json": "2c7fdc5bd2a37734b2da05a5a11db0ad78215b0172628c3308298a96a15f6c2f",
+    "external-evidence/cpio-sequence-final-regression-installed-20261209/installed-callers.stdout": "b68f2a65a3a1bd3918ba9b1806aebee929ce237866a23f7015e063e9b2a09ecf",
+    "external-evidence/cpio-sequence-final-regression-installed-20261209/installed-callers.stderr": "a319403acd132dac31238d5d9a5351817e07737830e5369d38eaee6fde30a0ee",
+    "external-evidence/cpio-sequence-default-regression-installed-20261209/report.json": "d58416c8c2f1550aac5f7f2fbd1053ba6dfa85bfbd9e2d1831330b3dd8ce2ba5",
+    "external-evidence/cpio-sequence-default-regression-installed-20261209/installed-callers.stdout": "c28848e20f0a0a575338012db956e0d87f1891b9644dcfe9e8e1857b69119059",
+    "external-evidence/cpio-sequence-default-regression-installed-20261209/installed-callers.stderr": "3d1694305bfce96769318157e779688885ff64c4b8abe429855125dc34303063",
+    "external-evidence/cpio-sequence-wheel-20261209/overlay-merge-report.json": "1ec80d56f2f9041cca41d813e372d4a709ac3756bf4b8e0f72ca7f39147a1a4a",
+    "external-evidence/cpio-sequence-wheel-20261209/overlay-before.pyi": "25d91bc42f168fccd1ec49b6491808a0f69e57980b97cdc678e223b7938c2141",
+    "external-evidence/cpio-sequence-wheel-20261209/shipped-before.pyi": "337f90ef0fdc933999b41caaaddfc9c12b5a903c3595d0df971e3196a7b1a8db",
+    "houdini/annotation_overlays.py": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1",
+    "external-evidence/implement_cpio_sequence.py": "4b10d6bd8eae69db0c9e579eadec6b2afdfdad29eade7df434b11a5c13c77f8a",
+    "external-evidence/project_cpio_sequence.py": "32ec5e61c88fe18afb1637e687960854dec016a0e2cab9f79dc2f4493eaf78ac",
+    "external-evidence/check_cpio_sequence_overlays.py": "c0cc9630798d20faebfb92bf98f05b7e6e862af40975a9beb3780a35f5d5bf6f",
+    "external-evidence/install_and_check_cpio_sequence.py": "5c67d0add5c2a7bfa6e830d35920663bb7bc341eeea53b023aa851ef61d41138",
+    "external-evidence/run_cpio_sequence_regressions.py": "12592b4d53f0e949c19799436239cc839b85d55f4b5b1df49e601dcd56f3ea98",
+    "external-evidence/run_cpio_sequence_native.py": "da1bba5807ad2e38b334b7ca39ae9f07261151258adc1c861b8c367def834346",
+    "external-evidence/check_cpio_sequence_installed.py": "eb6a952554944549f8ea6929340d0fff25f2adc05d16b6b19e13cca6b4650d01",
+    "external-evidence/cpio_sequence_native.py": "e78e7304da9a5b962106da65ccf9079bc4179c1c558130821f76725e6f4ca223",
+    "external-evidence/cpio_sequence_positive.py": "109c72dc57b7283d195132acbde60f6d8662adeb0f53c9c68323dc9d662a1ef1",
+    "external-evidence/cpio_sequence_negative.py": "3600e203b324eeae828619d2bcfbe9a4c3ab2822b5b731f492301a0e50c37f4d",
+    "external-evidence/cpio_sequence_controls_positive.py": "f69ddb8f289ba93455ac1daa41b49971228c37da9039bf23c89f7ebaeb4b9aee",
+    "external-evidence/cpio_sequence_controls_negative.py": "bf9066e97f91ad4ffcdc0f4a836a43031a24bd575a596b28f601b0de6f276b86",
+    "external-evidence/external-evidence/cpio-sequence-source-question-20261209.json": "3d3d6781fd727d6392e3c066ae03645e4b8199a1a71f1de1960a76fbfdaa9e10",
+    "external-evidence/external-evidence/cpio-sequence-readonly-assessment-20261209.json": "f917623c67d013845ff95dc40e853ac60f1635d916e074e2eafbb26ea70347a2",
+    "external-evidence/external-evidence/post-bindings-inventory-overlap-selection-20261209.json": "374cbaa13443a9976ce7083aa2bdc6a88ec5a73e00f163b56929a9aa54f42be4",
+    "external-evidence/record_cpio_sequence.py": "0d87d13ebe2c6f7ab7361c9bb483995b2a70f1cbf360873936d1f85346c4d94d",
+    "external-evidence/cpio-sequence-source-wrapper-preflight-20261209.json": "72e96a511abc7eff594ac0b6fedc42ce2ac4897027fa1f3b8347bd7b1403150a"
+  },
+  "next_action": "Continue primary-supported public annotation precision and finite public inventory completion before another usage-only family. Preserve this serializer input correction, independent native/actual installed before-after and 188-key profiles without unchanged runtime repeats. Full public unique denominator remains unknown and all four milestones open; 32 saved shared hou/pdg groups are already reconciled. Inspect a concrete remaining contract or finite discovery frontier, retaining UI/Qt, Tractor and compiled/lazy/dynamic limits. Never count inherited annotations as new typing."
+}
