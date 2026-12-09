@@ -1,3 +1,4 @@
+_LockedGeometryArgT = TypeVar("_LockedGeometryArgT", bound=str)
 _LopContextValueT = TypeVar("_LopContextValueT", bound="str | float")
 _ButtonArgumentT = TypeVar("_ButtonArgumentT", bound="int | bool | float | str")
 _TransformComponentT = TypeVar("_TransformComponentT", bound="_FloatSequence")
@@ -63646,7 +63647,7 @@ class LopNode(OpNode):
 
 
         """
-    def addLockedGeometry(self, identifier: str, geo: Geometry, args: Mapping[str, str]|None = ..., /) -> str:
+    def addLockedGeometry(self, identifier: str, geo: Geometry, args: dict[str, _LockedGeometryArgT] = ..., /) -> str:
         """
 
         addLockedGeometry(self, identifier, geo, args = {}) -> str
@@ -64709,7 +64710,7 @@ class lop:
 
         """
     @staticmethod
-    def addLockedGeometry(identifier: str, geo: Geometry, args: Mapping[str, str]|None = ...) -> str:
+    def addLockedGeometry(identifier: str, geo: Geometry, args: dict[str, _LockedGeometryArgT] = ...) -> str:
         """
 
         addLockedGeometry(self, identifier, geo, args = {}) -> str
