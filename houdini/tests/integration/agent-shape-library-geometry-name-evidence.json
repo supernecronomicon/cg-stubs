@@ -1,0 +1,953 @@
+{
+  "schema": 1,
+  "actor": "root",
+  "role": "pilot",
+  "version": "22.0.508",
+  "task": "Check optional names when loading agent shape libraries",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/663",
+  "passed": true,
+  "source_revision": "0063dd2a1b9cc0299fd318666d74bacb05793b2f",
+  "selected_public_owners": [
+    "hou.AgentShapeLibrary.__init__"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "43ae68045a641caef305e0f94ef690992f20b81d55508951b28d26586d31f507",
+    "plan_sha256": "92b73e75f575a1932a5c5986f48c5293cb8ea497575e3cda91fee4c1344155e1",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "Node.children": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentShapeLibrary.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentShapeLibrary_swiginit": {
+        "builtin_target": true
+      },
+      "AgentShapeLibrary.data": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentShapeLibrary.name": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "AgentShapeLibrary.shapes": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Geometry.vexAttribDataId": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "methods": [],
+    "cleanup": {
+      "environment_unchanged": true,
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true,
+      "errors": []
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "target_calls_expected": 3,
+    "target_owners_expected": 1,
+    "observations": [
+      {
+        "owner": "hou.AgentShapeLibrary.__init__",
+        "case": "omitted",
+        "observed_kind": "return",
+        "return_type": "AgentShapeLibrary",
+        "exact_class": true,
+        "returned_name": "",
+        "returned_name_type": "str",
+        "name_is_string": true,
+        "source_after": {
+          "library_name": "",
+          "empty_shapes": true,
+          "geometry_data_ids": [
+            1307843547,
+            -387338366,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "source_preserved": true,
+        "hip_dirty_preserved": true
+      },
+      {
+        "owner": "hou.AgentShapeLibrary.__init__",
+        "case": "None",
+        "observed_kind": "return",
+        "return_type": "AgentShapeLibrary",
+        "exact_class": true,
+        "returned_name": "",
+        "returned_name_type": "str",
+        "name_is_string": true,
+        "source_after": {
+          "library_name": "",
+          "empty_shapes": true,
+          "geometry_data_ids": [
+            1307843547,
+            -387338366,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "source_preserved": true,
+        "hip_dirty_preserved": true
+      },
+      {
+        "owner": "hou.AgentShapeLibrary.__init__",
+        "case": "string",
+        "independent_expected_name_if_returned": "owned_loaded_library",
+        "observed_kind": "return",
+        "return_type": "AgentShapeLibrary",
+        "exact_class": true,
+        "returned_name": "owned_loaded_library",
+        "returned_name_type": "str",
+        "name_is_string": true,
+        "matches_independent_name": true,
+        "source_after": {
+          "library_name": "",
+          "empty_shapes": true,
+          "geometry_data_ids": [
+            1307843547,
+            -387338366,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "source_preserved": true,
+        "hip_dirty_preserved": true
+      }
+    ],
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "hip_dirty_before": true,
+    "constructor_setup": {
+      "owned_empty_libraries": 1,
+      "geometry_representation_readbacks": 1,
+      "source_before": {
+        "library_name": "",
+        "empty_shapes": true,
+        "geometry_data_ids": [
+          1307843547,
+          -387338366,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "setup_owner_credit": 0,
+      "readback_owner_credit": 0,
+      "preservation_scope": "Empty source name/shapes and conservative geometry data IDs only; not full bytes or identity."
+    },
+    "all_results_captured": true,
+    "load_controls_passed": true,
+    "explicit_None_accepted": true,
+    "owned_source_preserved": true,
+    "diagnostic_limit": "Three geometry constructor forms using the documented representation of an owned empty library. Explicit string name has an independent literal oracle; omitted/None names are observations with no inherited-name assumption. Source empty name/shapes and conservative geometry data IDs preservation is not full byte/identity or crowd proof. Target refusal may complete the diagnostic; it does not justify widening. Setup/readbacks add no owner credit. No files, mutators, nodes, cooks or runtime expansion.",
+    "hip_dirty_after": true,
+    "hip_dirty_preserved": true,
+    "input_preservation": {
+      "external-evidence/agent_shape_library_geometry_name_native.py": {
+        "expected_sha256": "43ae68045a641caef305e0f94ef690992f20b81d55508951b28d26586d31f507",
+        "passed": true,
+        "observed_sha256": "43ae68045a641caef305e0f94ef690992f20b81d55508951b28d26586d31f507"
+      },
+      "external-evidence/run_agent_shape_library_geometry_name_native.py": {
+        "expected_sha256": "11bc52eca5708873ac712986161e98bda722efea1a62445007ccf9a48b922a8e",
+        "passed": true,
+        "observed_sha256": "11bc52eca5708873ac712986161e98bda722efea1a62445007ccf9a48b922a8e"
+      },
+      "external-evidence/run_ui_prerequisite.py": {
+        "expected_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124",
+        "passed": true,
+        "observed_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124"
+      },
+      "agent-tools/houdini-licensed-run.py": {
+        "expected_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c",
+        "passed": true,
+        "observed_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c"
+      },
+      "houdini/tests/integration/hou_retained_cleanup_native.py": {
+        "expected_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+        "passed": true,
+        "observed_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024"
+      },
+      "external-evidence/agent-shape-library-geometry-name-priority-inputs-20261209.json": {
+        "expected_sha256": "3c188e0590ae699b0cacb9a24a6cb7673107c412ba5c544aed293ee557da0478",
+        "passed": true,
+        "observed_sha256": "3c188e0590ae699b0cacb9a24a6cb7673107c412ba5c544aed293ee557da0478"
+      },
+      "external-evidence/agent-shape-library-geometry-name-priority-review-20261209.json": {
+        "expected_sha256": "989ad4868e0fb1ead53b38305d54e80583a86c7f918507ad43466aaab457f47e",
+        "passed": true,
+        "observed_sha256": "989ad4868e0fb1ead53b38305d54e80583a86c7f918507ad43466aaab457f47e"
+      },
+      "external-evidence/agent-shape-library-geometry-name-publication-review-20261209.json": {
+        "expected_sha256": "85ac0b935256e84881decab0a940a718e1023a3d4d03cf4c26397e2c2ce177ff",
+        "passed": true,
+        "observed_sha256": "85ac0b935256e84881decab0a940a718e1023a3d4d03cf4c26397e2c2ce177ff"
+      },
+      "external-evidence/agent-shape-library-geometry-name-issue-readback-20261209.json": {
+        "expected_sha256": "7ef9fe7fe96c48d588bebe0015d1d13aab531a9283c233a451b57311d522f79e",
+        "passed": true,
+        "observed_sha256": "7ef9fe7fe96c48d588bebe0015d1d13aab531a9283c233a451b57311d522f79e"
+      },
+      "external-evidence/external-evidence/agent-shape-library-null-name-source-question-20261209.json": {
+        "expected_sha256": "0d71b55fc8b1c19e4b5ae2c2587e6f3714e333c715230622d9c4570d9898c09a",
+        "passed": true,
+        "observed_sha256": "0d71b55fc8b1c19e4b5ae2c2587e6f3714e333c715230622d9c4570d9898c09a"
+      },
+      "external-evidence/external-evidence/agent-shape-library-geometry-name-finite-oracles-20261209.json": {
+        "expected_sha256": "c7b1c4000985553b54756d00411532fcebfb295fc13539c3feecd95fe4acbeb7",
+        "passed": true,
+        "observed_sha256": "c7b1c4000985553b54756d00411532fcebfb295fc13539c3feecd95fe4acbeb7"
+      },
+      "houdini/annotations/hou.pyi": {
+        "expected_sha256": "c86079ef2141172d36e0aa5b22d0099c1e43708bbfc263b6b8d5dd4260a98272",
+        "passed": true,
+        "observed_sha256": "c86079ef2141172d36e0aa5b22d0099c1e43708bbfc263b6b8d5dd4260a98272"
+      },
+      "houdini/stubs/hou-stubs/__init__.pyi": {
+        "expected_sha256": "4676cca858a7d472bc40c835830b51e84b366908cedcd29f9bd9e0e8a1058fb0",
+        "passed": true,
+        "observed_sha256": "4676cca858a7d472bc40c835830b51e84b366908cedcd29f9bd9e0e8a1058fb0"
+      },
+      "houdini/annotate/public-integration-map.json": {
+        "expected_sha256": "dc68b67d52a7655a6350edb5c0e334c6249c016dfdd9434efc2e3bb585890757",
+        "passed": true,
+        "observed_sha256": "dc68b67d52a7655a6350edb5c0e334c6249c016dfdd9434efc2e3bb585890757"
+      },
+      "HFS/houdini/help/hom.zip": {
+        "expected_sha256": "ae2f56f5d23b6569a3302aafd84854ee0c88165e825f0f6485cca9a94fefd03f",
+        "passed": true,
+        "observed_sha256": "ae2f56f5d23b6569a3302aafd84854ee0c88165e825f0f6485cca9a94fefd03f"
+      },
+      "HFS/toolkit/include/HOM/HOM_AgentShapeLibrary.h": {
+        "expected_sha256": "d1dccd4c4d0f0d29d2ae6369d4ee2981b46803dedd5252e0d1b0dd09d7282cb3",
+        "passed": true,
+        "observed_sha256": "d1dccd4c4d0f0d29d2ae6369d4ee2981b46803dedd5252e0d1b0dd09d7282cb3"
+      },
+      "HFS/toolkit/include/HOM/HOM_Module.h": {
+        "expected_sha256": "2cd63b3d38fda3b30f9ef34e2abe61071062c27c5486ee0d11896b4373f39812",
+        "passed": true,
+        "observed_sha256": "2cd63b3d38fda3b30f9ef34e2abe61071062c27c5486ee0d11896b4373f39812"
+      },
+      "HFS/houdini/python3.13libs/hou.py": {
+        "expected_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+        "passed": true,
+        "observed_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "HFS/houdini/python3.13libs/_hou.so": {
+        "expected_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+        "passed": true,
+        "observed_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "HFS/houdini/python3.13libs/_pdg.so": {
+        "expected_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+        "passed": true,
+        "observed_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 14.844435453065671,
+    "plan_sha256": "92b73e75f575a1932a5c5986f48c5293cb8ea497575e3cda91fee4c1344155e1",
+    "source_revision": "0063dd2a1b9cc0299fd318666d74bacb05793b2f",
+    "root": "external-evidence/agent-shape-library-geometry-name-4f04b93b59104b38afcb0aed38aef6e3",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "11bc52eca5708873ac712986161e98bda722efea1a62445007ccf9a48b922a8e",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "5f672ce330a0467a4bbc11c69174efc27e480b78cbdf389f1aa584cf40217a69",
+    "source_input_custody_unchanged": true
+  },
+  "actual_installed_before_state": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/agent-shape-library-geometry-name-installed-baseline-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/agent_shape_library_geometry_name_positive.py",
+      "external-evidence/agent_shape_library_geometry_name_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "wheel_sha256": "b2f0276718540013ac43b52671b3970be4243ec948ee4c4eb15a872bce99dd0e",
+    "source_wheel_consumer_byte_matches": 2165,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "4676cca858a7d472bc40c835830b51e84b366908cedcd29f9bd9e0e8a1058fb0",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "provider_errors": [],
+    "diagnostics": [
+      [
+        "agent_shape_library_geometry_name_negative.py",
+        5,
+        5,
+        "call-overload"
+      ],
+      [
+        "agent_shape_library_geometry_name_negative.py",
+        6,
+        5,
+        "call-overload"
+      ],
+      [
+        "agent_shape_library_geometry_name_positive.py",
+        8,
+        5,
+        "call-overload"
+      ],
+      [
+        "agent_shape_library_geometry_name_positive.py",
+        9,
+        37,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "agent_shape_library_geometry_name_positive.py",
+        8,
+        5,
+        "call-overload"
+      ],
+      [
+        "agent_shape_library_geometry_name_positive.py",
+        9,
+        37,
+        "arg-type"
+      ],
+      [
+        "agent_shape_library_geometry_name_negative.py",
+        5,
+        5,
+        "call-overload"
+      ],
+      [
+        "agent_shape_library_geometry_name_negative.py",
+        6,
+        5,
+        "call-overload"
+      ]
+    ],
+    "notes": [
+      "agent_shape_library_geometry_name_negative.py:5:5: note: Possible overload variants:",
+      "agent_shape_library_geometry_name_negative.py:5:5: note:     def __init__(self) -> AgentShapeLibrary",
+      "agent_shape_library_geometry_name_negative.py:5:5: note:     def __init__(self, Geometry, str = ..., /) -> AgentShapeLibrary",
+      "agent_shape_library_geometry_name_negative.py:5:5: note:     def __init__(self, str, bool = ..., /) -> AgentShapeLibrary",
+      "agent_shape_library_geometry_name_negative.py:6:5: note: Possible overload variants:",
+      "agent_shape_library_geometry_name_negative.py:6:5: note:     def __init__(self) -> AgentShapeLibrary",
+      "agent_shape_library_geometry_name_negative.py:6:5: note:     def __init__(self, Geometry, str = ..., /) -> AgentShapeLibrary",
+      "agent_shape_library_geometry_name_negative.py:6:5: note:     def __init__(self, str, bool = ..., /) -> AgentShapeLibrary",
+      "agent_shape_library_geometry_name_positive.py:8:5: note: Possible overload variants:",
+      "agent_shape_library_geometry_name_positive.py:8:5: note:     def __init__(self) -> AgentShapeLibrary",
+      "agent_shape_library_geometry_name_positive.py:8:5: note:     def __init__(self, Geometry, str = ..., /) -> AgentShapeLibrary",
+      "agent_shape_library_geometry_name_positive.py:8:5: note:     def __init__(self, str, bool = ..., /) -> AgentShapeLibrary"
+    ],
+    "unparsed_output_lines": [],
+    "positive_control_assertions": 2,
+    "expected_optional_name_false_rejections": 2,
+    "retained_invalid_argument_refusals": 2,
+    "checker_runs": 1,
+    "native_runs": 0,
+    "builds": 0,
+    "installations": 0,
+    "source_changes": 0,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "source_shadow": false,
+    "input_custody_unchanged": true,
+    "preserved_installed_regressions": {
+      "final": {
+        "report_file": "external-evidence/agent-clip-copy-name-final-regression-installed-20261209/report.json",
+        "sha256": "804a8ccb72386b90fd0633789411e9cceda55bbf84e50721bc69e4571a47f020",
+        "scope": "Unchanged b2f027 actual installed172caller26provider2165byte profile retained; no before-state repeat."
+      },
+      "default": {
+        "report_file": "external-evidence/agent-clip-copy-name-default-regression-installed-20261209/report.json",
+        "sha256": "93a867379686b638421ab625b2e8c795e741bb87633c92449d1f1c80b3501639",
+        "scope": "Unchanged b2f027 actual installed172caller26provider2165byte profile retained; no before-state repeat."
+      }
+    },
+    "limits": "Actual installed before-state only; checker rejection does not prove native acceptance or a warranted annotation change. Header null/help omission discrepancy needs separately reviewed native capture. Two omitted/string controls and two non-string/invalid-geometry checker refusals only. No new annotation or owner-link credit. Full public unique-owner denominator unknown."
+  },
+  "actual_installed_focused_result": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/agent-shape-library-geometry-name-installed-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/agent_shape_library_geometry_name_positive.py",
+      "external-evidence/agent_shape_library_geometry_name_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "b98fb4d66ef12d1a48f93839a3fcabde5134003c6615b8135d093632b004d76e",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "564d8a5297c8c58072bce30ecdc2711772bd70a1047e34f0b2268c98cbc7040e",
+    "diagnostics": [
+      [
+        "agent_shape_library_geometry_name_negative.py",
+        5,
+        5,
+        "call-overload"
+      ],
+      [
+        "agent_shape_library_geometry_name_negative.py",
+        6,
+        5,
+        "call-overload"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "agent_shape_library_geometry_name_negative.py",
+        5,
+        5,
+        "call-overload"
+      ],
+      [
+        "agent_shape_library_geometry_name_negative.py",
+        6,
+        5,
+        "call-overload"
+      ]
+    ],
+    "positive_control_assertions": 2,
+    "explicit_and_optional_None_calls_accepted": true,
+    "retained_invalid_argument_refusals": 2,
+    "candidate_existing_signature_improvements": 1,
+    "notes": [
+      "agent_shape_library_geometry_name_negative.py:5:5: note: Possible overload variants:",
+      "agent_shape_library_geometry_name_negative.py:5:5: note:     def __init__(self) -> AgentShapeLibrary",
+      "agent_shape_library_geometry_name_negative.py:5:5: note:     def __init__(self, Geometry, str | None = ..., /) -> AgentShapeLibrary",
+      "agent_shape_library_geometry_name_negative.py:5:5: note:     def __init__(self, str, bool = ..., /) -> AgentShapeLibrary",
+      "agent_shape_library_geometry_name_negative.py:6:5: note: Possible overload variants:",
+      "agent_shape_library_geometry_name_negative.py:6:5: note:     def __init__(self) -> AgentShapeLibrary",
+      "agent_shape_library_geometry_name_negative.py:6:5: note:     def __init__(self, Geometry, str | None = ..., /) -> AgentShapeLibrary",
+      "agent_shape_library_geometry_name_negative.py:6:5: note:     def __init__(self, str, bool = ..., /) -> AgentShapeLibrary"
+    ],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "preserved_installed_regressions": "Pending changed-wheel profiles; prior unchanged wheel proof remains history only.",
+    "limits": "Actual installed focused check only: two constructor result assertions for omitted/string controls, explicit and optional None accepted, invalid name/geometry calls refused. Native finite three geometry-name forms with observed omitted/None names are not full geometry byte/identity or crowd proof. Separate installation receipt records one own-wheel offline/no-deps install. Preserved profiles and owner-link/annotation delivery accounting pending. Full public unique-owner denominator unknown.",
+    "input_custody_unchanged": true
+  },
+  "installation": {
+    "actor": "root",
+    "role": "pilot",
+    "status": "installed",
+    "authority": "Standing human authorization for generated local Houdini stubs in existing managed uv test environments; no third-party dependency selection.",
+    "wheel_sha256": "564d8a5297c8c58072bce30ecdc2711772bd70a1047e34f0b2268c98cbc7040e",
+    "managed_interpreter": "external-evidence/candidate/houdini/.venv/bin/python",
+    "environment_root": "external-evidence/candidate/houdini/.venv",
+    "include_system_site_packages": false,
+    "operator_text": "You should not ever have to ask me to install the packages that you produce a dynamic environment tool.",
+    "before": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "previous_wheel_sha256": "b2f0276718540013ac43b52671b3970be4243ec948ee4c4eb15a872bce99dd0e",
+    "previous_wheel_consumer_byte_matches": 2165,
+    "command": [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--offline",
+      "--no-deps",
+      "--no-python-downloads",
+      "--reinstall-package",
+      "types-houdini",
+      "external-evidence/agent-shape-library-geometry-name-wheel-20261209/types_houdini-22.0.508.2-py3-none-any.whl"
+    ],
+    "returncode": 0,
+    "after": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "destination_identity_and_other_packages_unchanged": true,
+    "wheel_hash_unchanged": true,
+    "validation_passed": true,
+    "focused_report_sha256": "7fc30050453205907762c704f1f902a7c63624442460898e8cee372ba20f7dd8",
+    "current_next_action": "Run two reviewed preserved 172-caller/26-provider profiles plus these two focused caller keys on this changed wheel; no further native run."
+  },
+  "wheel_checks": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "wheel": "external-evidence/agent-shape-library-geometry-name-wheel-20261209/types_houdini-22.0.508.2-py3-none-any.whl",
+    "wheel_sha256": "564d8a5297c8c58072bce30ecdc2711772bd70a1047e34f0b2268c98cbc7040e",
+    "source_revision": "0063dd2a1b9cc0299fd318666d74bacb05793b2f",
+    "source_branch": "houdini/agent-shape-library-geometry-name",
+    "outputs": {
+      "overlay": {
+        "relative": "annotations/hou.pyi",
+        "before": "external-evidence/agent-shape-library-geometry-name-wheel-20261209/overlay-before.pyi",
+        "before_sha256": "c86079ef2141172d36e0aa5b22d0099c1e43708bbfc263b6b8d5dd4260a98272",
+        "candidate": "external-evidence/agent-shape-library-geometry-name-wheel-20261209/overlay-candidate.pyi",
+        "candidate_sha256": "0fd6c9e89385b9e7c97a813641db32dd3476644ad5b80da684bd201db6ad331d",
+        "only_geometry_name_annotation_changed": true
+      },
+      "shipped": {
+        "relative": "stubs/hou-stubs/__init__.pyi",
+        "before": "external-evidence/agent-shape-library-geometry-name-wheel-20261209/shipped-before.pyi",
+        "before_sha256": "4676cca858a7d472bc40c835830b51e84b366908cedcd29f9bd9e0e8a1058fb0",
+        "candidate": "external-evidence/agent-shape-library-geometry-name-wheel-20261209/shipped-candidate.pyi",
+        "candidate_sha256": "b98fb4d66ef12d1a48f93839a3fcabde5134003c6615b8135d093632b004d76e",
+        "only_geometry_name_annotation_changed": true
+      }
+    },
+    "packaged_files": 2165,
+    "RECORD_entries_verified": 2168,
+    "changed_members": [
+      "hou-stubs/__init__.pyi",
+      "types_houdini-22.0.508.2.dist-info/RECORD"
+    ],
+    "all_package_bytes_match_source": true,
+    "selected_overlay_merge_report": "external-evidence/agent-shape-library-geometry-name-wheel-20261209/overlay-merge-report.json",
+    "selected_overlay_merge_sha256": "cc4b7f0044448841ba310580993f5bfd5e87a4a217b59ced36c23a2cad32839a",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "conditional_existing_signature_improvements": 1,
+    "cumulative_newly_typed": 166,
+    "builds": 1,
+    "installations": 0,
+    "native_runs": 0,
+    "checker_runs": 0,
+    "build_identity": {
+      "executable": "managed-build-environment/bin/python",
+      "prefix": "managed-build-environment",
+      "base_prefix": "managed-cpython/cpython-3.14.8-linux-x86_64-gnu"
+    },
+    "plan_sha256": "db1de199fcfe24f4388257e1d56175e9afea42fb5b4196883315700a3b45cf55",
+    "driver_sha256": "0f698e0fedb84f606e92e651d749a414590d3f541e2daf9c0b2a0d4a5d50ae0f",
+    "limits": "Only existing geometry overload name str -> str|None. Othertwo overloads/defaults/posonly/returns/docs and all other AST preserved. Native three finite loads, observed omitted/None names, independent string name and conservative source preservation do not prove full geometry bytes/identity or crowd behavior. Actual installed afterstate and preserved profiles pending; no first-link/new-typing credit yet."
+  },
+  "preserved_installed_profiles": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "profiles": {
+      "final": {
+        "passed": true,
+        "report_file": "external-evidence/agent-shape-library-geometry-name-final-regression-installed-20261209/report.json",
+        "report_sha256": "e0724d56fd0c7cd9f4f9b8d5fac8d61dae73e8cea6a3941b49ae88e2e39ce945",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 174,
+        "checker_runs": 1,
+        "source_shadow": false
+      },
+      "default": {
+        "passed": true,
+        "report_file": "external-evidence/agent-shape-library-geometry-name-default-regression-installed-20261209/report.json",
+        "report_sha256": "1b6c28b4d26e4bc3f3e3c2458de0cd2a51aaaa9fdab154fc2f41c39753a580dc",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 174,
+        "checker_runs": 1,
+        "source_shadow": false
+      }
+    },
+    "wheel_sha256": "564d8a5297c8c58072bce30ecdc2711772bd70a1047e34f0b2268c98cbc7040e",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "property_precision_improvements": 0,
+    "native_runs": 0,
+    "installations": 0,
+    "limits": "Two unchanged caller cohorts rechecked because hou package bytes changed. Focused AgentShapeLibrary geometry-name proof remains separate; no new method usage or native run credited.",
+    "plan_sha256": "ad8d1719b6808953003689f8e12cc4fa8845cbfb6b726ce66f58996cc03c52a0",
+    "driver_sha256": "5e3cf4ccadb943f2892e64ee38484137ef80e65fee102406398dcc48b0849bf0"
+  },
+  "prior_owner_evidence_and_boundaries": {
+    "target_native_evidence_ref": null,
+    "target_static_evidence_ref": null,
+    "remaining_boundary": {
+      "owner": "annotations/hou.pyi",
+      "needed": [
+        "validate matching installed-package callers on build 508",
+        "observe bounded build-508 runtime behavior"
+      ],
+      "other_usage_branches": "unvalidated"
+    }
+  },
+  "counts": {
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 1,
+    "property_annotation_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 1,
+    "historical_installed_link_delta": 1,
+    "historical_native_links": 1253,
+    "historical_installed_links": 1307,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_native": 0,
+    "new_target_installed": 7,
+    "prior_public_cvar_lookup_domain_precision_projections": 1098,
+    "full_public_unique_owner_denominator": null,
+    "native_runs": 1,
+    "native_successful_children": 1,
+    "native_failed_parse_children": 0,
+    "native_target_calls": 3,
+    "builds": 1,
+    "installations": 1,
+    "checker_runs": 4
+  },
+  "completed_ratios": {
+    "corrected_existing_public_owners": "1/1",
+    "native_geometry_name_forms": "3/3",
+    "successful_native_children": "1/1",
+    "explicit_None_native_forms": "1/1",
+    "installed_before_state_reproductions": "1/1",
+    "actual_installed_after_state_checks": "1/1",
+    "installed_omitted_string_result_assertions": "2/2",
+    "explicit_and_optional_None_calls_accepted": "2/2",
+    "invalid_name_geometry_calls_refused": "2/2",
+    "actual_focused_provider_paths": "2/2",
+    "source_wheel_installed_files": "2165/2165",
+    "preserved_installed_profiles": "2/2",
+    "caller_keys_per_profile": "174/174",
+    "providers_per_profile": "26/26"
+  },
+  "limits": [
+    "The AgentShapeLibrary geometry constructor annotation now accepts a string, explicit None or an omitted name. Only this name annotation changes in the existing overlay and shipped stub; the other two constructors, defaults, positional-only arguments, returns, documentation and all other AST remain intact.",
+    "One licensed two-core child created an owned empty library and its documented geometry representation, then loaded it with omitted, None and explicit string names. All three returned exact AgentShapeLibrary objects. Omitted/None names were observed empty; no name-inheritance rule is claimed. The string matched its independent owned literal. Actual hou/_hou/_pdg providers and exact constructor/new-object/initializer/data/name/shapes/data-ID bindings passed. Source empty-library name/shapes and conservative geometry data IDs were preserved; this does not prove full geometry bytes, identity or crowd behavior. Scene/context/dirty/environment/source/process/license cleanup passed. Setup and readbacks add no owner credit.",
+    "The old actual installed wheel rejected explicit None and an optional string/None name. The corrected actual installed wheel accepts both, preserves two omitted/string result assertions, and still rejects a non-string name and invalid geometry. Both hou and hrecipes.rtypes parser providers and all 2,165 source/wheel/installed bytes verify. Source shadows are not installed proof.",
+    "One generated own wheel was built and installed offline/no-deps in the prepared uv consumer with system packages disabled and unrelated distributions unchanged. All 2,168 RECORD entries verify; only hou-stubs plus RECORD differ. Both profiles preserve all 172 previous caller keys plus two focused keys: 174 keys and 26 providers each. Selected existing-merger full-AST proof passed before writes; no whole-generation claim.",
+    "One existing signature improves; zero first-time typed owners and 166 cumulative. One first native and one first installed owner link bring historical totals to 1253 native and 1307 installed. Setup and readbacks do not add owners. Prior 1,098 public cvar projections remain separate. Full public unique-owner denominator unknown; all four completion milestones remain open.",
+    "Continue from actual task/report facts, derive compatibility aliases from the same facts, classify unknown current fields before writing, and preserve authority and exact historical preimages. Keep immutable installation-stage actions historical and completed-task actions current. Reuse only named environment constants and explicitly preserved caller commands, never entire prior task dictionaries. Receipt drift prevention remains UNPROVEN with no untouched holdout; no runtime was repeated for receipt repairs."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/agent-shape-library-geometry-name-priority-inputs-20261209.json": "3c188e0590ae699b0cacb9a24a6cb7673107c412ba5c544aed293ee557da0478",
+    "external-evidence/agent-shape-library-geometry-name-priority-review-20261209.json": "989ad4868e0fb1ead53b38305d54e80583a86c7f918507ad43466aaab457f47e",
+    "external-evidence/agent-shape-library-geometry-name-publication-inputs-20261209.json": "dad6f63f814cbfa8a035b296a57d3b21ad7e7b3aa36d80d04056f723452a8833",
+    "external-evidence/agent-shape-library-geometry-name-publication-review-20261209.json": "85ac0b935256e84881decab0a940a718e1023a3d4d03cf4c26397e2c2ce177ff",
+    "external-evidence/agent-shape-library-geometry-name-issue-readback-20261209.json": "7ef9fe7fe96c48d588bebe0015d1d13aab531a9283c233a451b57311d522f79e",
+    "external-evidence/agent-shape-library-geometry-name-inputs-20261209.json": "92b73e75f575a1932a5c5986f48c5293cb8ea497575e3cda91fee4c1344155e1",
+    "external-evidence/agent-shape-library-geometry-name-native-execution-review-20261209.json": "86f26ee1bd1f71e5511326b7a2330ee878a0214e46176a74293618e9e5a67b0e",
+    "external-evidence/agent-shape-library-geometry-name-native-run-result-20261209.json": "3977915bc79c093091f9e8cee5caef28643f9e1bbe644df5812b1b92f8e77669",
+    "external-evidence/agent-shape-library-geometry-name-installed-baseline-inputs-20261209.json": "f6b664d747a48e210746459aa9ad6534900c2e2bb192247c30092983069b4c11",
+    "external-evidence/agent-shape-library-geometry-name-installed-baseline-review-20261209.json": "a2e1470236e5d3090a5f8e9f567a8ad6d55974039d10fae22bf285cfd4bc91e6",
+    "external-evidence/agent-shape-library-geometry-name-implementation-inputs-20261209.json": "db1de199fcfe24f4388257e1d56175e9afea42fb5b4196883315700a3b45cf55",
+    "external-evidence/agent-shape-library-geometry-name-implementation-review-20261209.json": "874d19f2a0009bdcc217b6591a1f9809ae634d01105fb04f43c1eeb694c6b287",
+    "external-evidence/agent-shape-library-geometry-name-wheel-checks-20261209.json": "7d914b36c1c747297febe25e4c69b4011321820aa3d564047d403461665e104a",
+    "external-evidence/agent-shape-library-geometry-name-installed-inputs-20261209.json": "623b44b07a7ab2e155410d8f562b3c516293db16242c6fbafcf33f4f71b22091",
+    "external-evidence/agent-shape-library-geometry-name-installed-execution-review-20261209.json": "4fd050f5b230b562f28fe23bd19a3212688ecb3a8a39548589910e157814c72c",
+    "external-evidence/agent-shape-library-geometry-name-install-20261209.json": "58a17e32e24b2dfe6768a17bdc79b4de2b7c5ef20e7d900781765fc455199791",
+    "external-evidence/agent-shape-library-geometry-name-regressions-inputs-20261209.json": "ad8d1719b6808953003689f8e12cc4fa8845cbfb6b726ce66f58996cc03c52a0",
+    "external-evidence/agent-shape-library-geometry-name-regressions-execution-review-20261209.json": "c8503150879f66ac9710c54c0598b2cdc84985757ddd06bb1cc00b6ed69f6b07",
+    "external-evidence/agent-shape-library-geometry-name-regressions-outcomes-20261209.json": "2e129b3e5154d5c76069cb81fe08c3797415d000dfae931a59698562a81bd2c3",
+    "external-evidence/agent-shape-library-geometry-name-outcome-review-20261209.json": "0a0738eaffdb6bc09f2c3381776d21495c139d19baef0f4075377d77112b74f1",
+    "external-evidence/agent-shape-library-geometry-name-4f04b93b59104b38afcb0aed38aef6e3/native.json": "ffea1114ce8cead1288ed98c7b220b373348427b7e48dfd1d7dc2dba5a6162be",
+    "external-evidence/agent-shape-library-geometry-name-4f04b93b59104b38afcb0aed38aef6e3/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/agent-shape-library-geometry-name-4f04b93b59104b38afcb0aed38aef6e3/receipt.json": "5f672ce330a0467a4bbc11c69174efc27e480b78cbdf389f1aa584cf40217a69",
+    "external-evidence/agent-shape-library-geometry-name-installed-baseline-20261209/report.json": "75520d99fcc68a455705e99d75f2b6ffe9e12d69bc728dd3baa6fe4f2903cb75",
+    "external-evidence/agent-shape-library-geometry-name-installed-baseline-20261209/stdout": "1897cd4c1415f6974b2131e9c45dd1f1e5b5ff9b10cab0c92a763f04c34b82c1",
+    "external-evidence/agent-shape-library-geometry-name-installed-baseline-20261209/stderr": "476fc3325ce2b47c0933231e72fc18164b9a370215629ef6b650fa6dea6e01b0",
+    "external-evidence/agent-shape-library-geometry-name-installed-baseline-20261209/process.json": "e69d6cfcccce1cec0ec4f628dd956edd5352b07045390ae46fa4dc7abb687722",
+    "external-evidence/agent-shape-library-geometry-name-installed-20261209/report.json": "7fc30050453205907762c704f1f902a7c63624442460898e8cee372ba20f7dd8",
+    "external-evidence/agent-shape-library-geometry-name-installed-20261209/stdout": "38fc1395a453428932ac52ba376116bf93a752880de35b31bb3c65ddac0e6002",
+    "external-evidence/agent-shape-library-geometry-name-installed-20261209/stderr": "1c0166a5692bebb9cb3911336eb8fff0cd82ccc2a96026e2090263824baac570",
+    "external-evidence/agent-shape-library-geometry-name-installed-20261209/process.json": "05a34166641ce8539e5eb101a28e1b0435cfd44b8a2b4dfb7b2d723c1700d5b4",
+    "external-evidence/agent-shape-library-geometry-name-final-regression-installed-20261209/report.json": "e0724d56fd0c7cd9f4f9b8d5fac8d61dae73e8cea6a3941b49ae88e2e39ce945",
+    "external-evidence/agent-shape-library-geometry-name-final-regression-installed-20261209/installed-callers.stdout": "ee140a60f11c3ff1588ffe76189dc6a7268c8ad4205b1643b24fc0da82f7c33e",
+    "external-evidence/agent-shape-library-geometry-name-final-regression-installed-20261209/installed-callers.stderr": "7122fd298e9fe77465f17dcc2284b6b69d18e57586a3160c9efde98605cce195",
+    "external-evidence/agent-shape-library-geometry-name-default-regression-installed-20261209/report.json": "1b6c28b4d26e4bc3f3e3c2458de0cd2a51aaaa9fdab154fc2f41c39753a580dc",
+    "external-evidence/agent-shape-library-geometry-name-default-regression-installed-20261209/installed-callers.stdout": "088d13fc6c73b6dea0598b675888a8e3878c080f54078e5ee628553c351d86a9",
+    "external-evidence/agent-shape-library-geometry-name-default-regression-installed-20261209/installed-callers.stderr": "29d61693c941e674342a8d2585e3f5ee255f0103638c6620f1c2ec4fa09b24c4",
+    "external-evidence/agent-shape-library-geometry-name-wheel-20261209/overlay-merge-report.json": "cc4b7f0044448841ba310580993f5bfd5e87a4a217b59ced36c23a2cad32839a",
+    "external-evidence/implement_agent_shape_library_geometry_name.py": "0f698e0fedb84f606e92e651d749a414590d3f541e2daf9c0b2a0d4a5d50ae0f",
+    "external-evidence/project_agent_shape_library_geometry_name.py": "734dcdaf67bdff5328e9e9e6172608564c03f083b07f78e19162135014ecaa78",
+    "external-evidence/check_agent_shape_library_geometry_name_overlays.py": "2d6ce65cb48a5236dd20002be8624d1503d41b0b44fc82adb331196f5cf1c36f",
+    "external-evidence/install_and_check_agent_shape_library_geometry_name.py": "640ad07c93a5e6002a5109a475ce5a66022ae37b0a195893cc470e79e7ad3532",
+    "external-evidence/run_agent_shape_library_geometry_name_regressions.py": "5e3cf4ccadb943f2892e64ee38484137ef80e65fee102406398dcc48b0849bf0",
+    "external-evidence/record_agent_shape_library_geometry_name.py": "9d964d563e81bccfd6cf841dda4bacc65d1a02a0422efe8c5c2262c13d4315f0",
+    "external-evidence/agent_shape_library_geometry_name_native.py": "43ae68045a641caef305e0f94ef690992f20b81d55508951b28d26586d31f507",
+    "external-evidence/agent_shape_library_geometry_name_positive.py": "03c9d83657e51434a3191b43fbd5a87b44be0583a10701cc568f36e6106852d2",
+    "external-evidence/agent_shape_library_geometry_name_negative.py": "052f60a561bd5fc083251bae65427d7a72a7c2765936a181cf0b7bac4899913c",
+    "external-evidence/external-evidence/agent-shape-library-null-name-source-question-20261209.json": "0d71b55fc8b1c19e4b5ae2c2587e6f3714e333c715230622d9c4570d9898c09a",
+    "external-evidence/external-evidence/agent-shape-library-geometry-name-finite-oracles-20261209.json": "c7b1c4000985553b54756d00411532fcebfb295fc13539c3feecd95fe4acbeb7"
+  },
+  "next_action": "Continue concrete primary-supported public annotation precision and discovery before another usage-only family. Reuse this completed constructor capture and all unchanged loader/export/native proof. Keep normal-UI options, Tractor runtime and compiled/lazy/dynamic registration limits visible. The saved 9,847 callable groups are not the full public unique-owner denominator; all four completion milestones remain open. No metric-only edits, generic census or dependency expansion."
+}
