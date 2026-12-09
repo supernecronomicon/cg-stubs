@@ -1,0 +1,1073 @@
+{
+  "schema": 1,
+  "actor": "root",
+  "role": "pilot",
+  "version": "22.0.508",
+  "task": "Check sequence points for oriented rectangles",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/675",
+  "passed": true,
+  "source_revision": "df8c14fecfc0a97b7b10c48437f87d400e8cce44",
+  "selected_public_owners": [
+    "hou.OrientedBoundingRect.__init__"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "d803be226cbc021e797b4910e5f15079aaecfe6795715f7e3e578c7d8addfb4f",
+    "plan_sha256": "556866d22447c7c8c9c05337734ce6c17f3e593cbc69aad8e574dd90bc93d16b",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "node": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Node.children": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "hipFile.hasUnsavedChanges": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "OrientedBoundingRect.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "OrientedBoundingRect_swiginit": {
+        "builtin_target": true
+      },
+      "OrientedBoundingRect.center": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "OrientedBoundingRect.sizevec": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "OrientedBoundingRect.orientation": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Vector2.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Vector2_swiginit": {
+        "builtin_target": true
+      },
+      "Vector2.__getitem__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Matrix2.asTuple": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "methods": [],
+    "cleanup": {
+      "environment_unchanged": true,
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true,
+      "errors": []
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "target_calls_expected": 3,
+    "target_owners_expected": 1,
+    "observations": [
+      {
+        "owner": "hou.OrientedBoundingRect.__init__",
+        "case": "list_control",
+        "input_type": "list",
+        "observed_kind": "return",
+        "return_type": "OrientedBoundingRect",
+        "exact_OrientedBoundingRect": true,
+        "finite_support_result": {
+          "center": [
+            1.0,
+            1.0
+          ],
+          "radii": [
+            2.0,
+            3.0
+          ],
+          "orientation": [
+            1.0,
+            -0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "result_shape_passed": true,
+        "support_state_after": [
+          [
+            -1.0,
+            -2.0
+          ],
+          [
+            3.0,
+            -2.0
+          ],
+          [
+            3.0,
+            4.0
+          ],
+          [
+            -1.0,
+            4.0
+          ]
+        ],
+        "finite_support_preserved": true,
+        "hip_dirty_preserved": true
+      },
+      {
+        "owner": "hou.OrientedBoundingRect.__init__",
+        "case": "tuple_control",
+        "input_type": "tuple",
+        "observed_kind": "return",
+        "return_type": "OrientedBoundingRect",
+        "exact_OrientedBoundingRect": true,
+        "finite_support_result": {
+          "center": [
+            1.0,
+            1.0
+          ],
+          "radii": [
+            2.0,
+            3.0
+          ],
+          "orientation": [
+            1.0,
+            -0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "result_shape_passed": true,
+        "support_state_after": [
+          [
+            -1.0,
+            -2.0
+          ],
+          [
+            3.0,
+            -2.0
+          ],
+          [
+            3.0,
+            4.0
+          ],
+          [
+            -1.0,
+            4.0
+          ]
+        ],
+        "finite_support_preserved": true,
+        "hip_dirty_preserved": true
+      },
+      {
+        "owner": "hou.OrientedBoundingRect.__init__",
+        "case": "generator",
+        "input_type": "generator",
+        "generator_before": {
+          "exact_generator": true,
+          "frame_closed": false,
+          "suspended": false,
+          "running": false,
+          "frame_offset": 2
+        },
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exact_TypeError": true,
+        "exception_text": "in method 'new_OrientedBoundingRect', argument 1 of type 'std::vector< HOM_Vector2,std::allocator< HOM_Vector2 > > const &'",
+        "generator_after": {
+          "exact_generator": true,
+          "frame_closed": false,
+          "suspended": false,
+          "running": false,
+          "frame_offset": 2
+        },
+        "support_state_after": [
+          [
+            -1.0,
+            -2.0
+          ],
+          [
+            3.0,
+            -2.0
+          ],
+          [
+            3.0,
+            4.0
+          ],
+          [
+            -1.0,
+            4.0
+          ]
+        ],
+        "finite_support_preserved": true,
+        "hip_dirty_preserved": true
+      }
+    ],
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "hip_dirty_before": true,
+    "constructor_setup": {
+      "owned_vectors": 4,
+      "finite_points_before": [
+        [
+          -1.0,
+          -2.0
+        ],
+        [
+          3.0,
+          -2.0
+        ],
+        [
+          3.0,
+          4.0
+        ],
+        [
+          -1.0,
+          4.0
+        ]
+      ],
+      "setup_owner_credit": 0,
+      "readback_owner_credit": 0
+    },
+    "owner_results": [
+      {
+        "owner": "hou.OrientedBoundingRect.__init__",
+        "sequence_controls_passed": true,
+        "generator_accepted": false,
+        "exact_selected_conversion_TypeError": true,
+        "generator_refused_unconsumed": true,
+        "diagnostic_conclusive": true
+      }
+    ],
+    "all_results_captured": true,
+    "diagnostic_conclusive": true,
+    "diagnostic_limit": "One constructor, four finite owned Vector2 points, independent list/tuple controls and fresh generator. All outcomes and generator positions captured before supporting result readbacks. Center/radii/orientation are finite shape checks only, not a repeat or completion of previous geometric oracles. Four setup vectors and all readbacks earn no owner credit. Both first native/installed links already exist; zero first links/new typing,166cumulative. At most one existing points-parameter precision correction requires a separate actual installed counterexample. No general custom Sequence, UI, nodes/cooks, whole-scene or full inventory claim.",
+    "hip_dirty_after": true,
+    "hip_dirty_preserved": true,
+    "input_preservation": {
+      "houdini/annotations/hou.pyi": {
+        "expected_sha256": "5572b03556ad50a74a932fd01cf69271e2c49cd22505ce81b75ef1fff6272923",
+        "passed": true,
+        "observed_sha256": "5572b03556ad50a74a932fd01cf69271e2c49cd22505ce81b75ef1fff6272923"
+      },
+      "houdini/stubs/hou-stubs/__init__.pyi": {
+        "expected_sha256": "ee8ac783b91d0ea91447384c98220f9f92d6a21069c6830fc9d1471e87119b2f",
+        "passed": true,
+        "observed_sha256": "ee8ac783b91d0ea91447384c98220f9f92d6a21069c6830fc9d1471e87119b2f"
+      },
+      "HFS/houdini/help/hom.zip": {
+        "expected_sha256": "ae2f56f5d23b6569a3302aafd84854ee0c88165e825f0f6485cca9a94fefd03f",
+        "passed": true,
+        "observed_sha256": "ae2f56f5d23b6569a3302aafd84854ee0c88165e825f0f6485cca9a94fefd03f"
+      },
+      "repository/docs/adr/0001-houdini-integration.md": {
+        "expected_sha256": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471",
+        "passed": true,
+        "observed_sha256": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471"
+      },
+      "HFS/toolkit/include/HOM/HOM_OrientedBoundingRect.h": {
+        "expected_sha256": "740192fd80e2f7b4e107e6a9a7f65620b4f474f860f1b543f4a2434c5cf6f805",
+        "passed": true,
+        "observed_sha256": "740192fd80e2f7b4e107e6a9a7f65620b4f474f860f1b543f4a2434c5cf6f805"
+      },
+      "HFS/toolkit/include/HOM/HOM_Vector2.h": {
+        "expected_sha256": "f88d1c997468dc0100c005b74a58e77372dea0ff39bdea8c70bff02077abb988",
+        "passed": true,
+        "observed_sha256": "f88d1c997468dc0100c005b74a58e77372dea0ff39bdea8c70bff02077abb988"
+      },
+      "HFS/toolkit/include/HOM/HOM_Matrix2.h": {
+        "expected_sha256": "d6e7c20379d7809e1503d2f807d65270d4b2359fd3ebf20404489f7d41b25c44",
+        "passed": true,
+        "observed_sha256": "d6e7c20379d7809e1503d2f807d65270d4b2359fd3ebf20404489f7d41b25c44"
+      },
+      "external-evidence/oriented_rectangle_sequence_native.py": {
+        "expected_sha256": "d803be226cbc021e797b4910e5f15079aaecfe6795715f7e3e578c7d8addfb4f",
+        "passed": true,
+        "observed_sha256": "d803be226cbc021e797b4910e5f15079aaecfe6795715f7e3e578c7d8addfb4f"
+      },
+      "external-evidence/run_oriented_rectangle_sequence_native.py": {
+        "expected_sha256": "8bf7702bf5f7ecdef976040d75ba17b1c7fbef28a11f44b78838e017d97d4504",
+        "passed": true,
+        "observed_sha256": "8bf7702bf5f7ecdef976040d75ba17b1c7fbef28a11f44b78838e017d97d4504"
+      },
+      "houdini/tests/integration/hou_retained_cleanup_native.py": {
+        "expected_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+        "passed": true,
+        "observed_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024"
+      },
+      "external-evidence/run_ui_prerequisite.py": {
+        "expected_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124",
+        "passed": true,
+        "observed_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124"
+      },
+      "agent-tools/houdini-licensed-run.py": {
+        "expected_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c",
+        "passed": true,
+        "observed_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c"
+      },
+      "external-evidence/external-evidence/oriented-rectangle-sequence-source-question-20261209.json": {
+        "expected_sha256": "7bac70400dbbcef562c85e714a087fc43e86ca7dd57eb11248b15f43b0c3ae06",
+        "passed": true,
+        "observed_sha256": "7bac70400dbbcef562c85e714a087fc43e86ca7dd57eb11248b15f43b0c3ae06"
+      },
+      "external-evidence/external-evidence/oriented-rectangle-sequence-readonly-assessment-20261209.json": {
+        "expected_sha256": "ba44f8588f878f1bd7363ab79d31cdea3d52755204fad1372367f0361e7694a4",
+        "passed": true,
+        "observed_sha256": "ba44f8588f878f1bd7363ab79d31cdea3d52755204fad1372367f0361e7694a4"
+      },
+      "external-evidence/oriented-rectangle-sequence-publication-inputs-20261209.json": {
+        "expected_sha256": "5209c3cf02656cc730008574123991d901d6094e570cb7dcffa1281cef544255",
+        "passed": true,
+        "observed_sha256": "5209c3cf02656cc730008574123991d901d6094e570cb7dcffa1281cef544255"
+      },
+      "external-evidence/oriented-rectangle-sequence-publication-review-20261209.json": {
+        "expected_sha256": "58ee0dbff386347a9af493ed19b93fe9e1c12b05b4132a790898fb1924239fac",
+        "passed": true,
+        "observed_sha256": "58ee0dbff386347a9af493ed19b93fe9e1c12b05b4132a790898fb1924239fac"
+      },
+      "external-evidence/oriented-rectangle-sequence-issue-readback-20261209.json": {
+        "expected_sha256": "ea94c6c433d074ce405cb64543632e31a88114b3d0d438e7dabec27c51856cb8",
+        "passed": true,
+        "observed_sha256": "ea94c6c433d074ce405cb64543632e31a88114b3d0d438e7dabec27c51856cb8"
+      },
+      "houdini/tests/integration/oriented-bounds-evidence.json": {
+        "expected_sha256": "809f858264da6fe604dcc3b58b68031d0cb4094b71d29f5aadfcc6aff75d76b0",
+        "passed": true,
+        "observed_sha256": "809f858264da6fe604dcc3b58b68031d0cb4094b71d29f5aadfcc6aff75d76b0"
+      },
+      "houdini/tests/integration/oriented-rect-radii-evidence.json": {
+        "expected_sha256": "3247dec73c5192a7f33ebcb1603a7f32548050bc28b7d336292a19dd27da3d88",
+        "passed": true,
+        "observed_sha256": "3247dec73c5192a7f33ebcb1603a7f32548050bc28b7d336292a19dd27da3d88"
+      },
+      "HFS/houdini/python3.13libs/hou.py": {
+        "expected_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+        "passed": true,
+        "observed_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "HFS/houdini/python3.13libs/_hou.so": {
+        "expected_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+        "passed": true,
+        "observed_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "HFS/houdini/python3.13libs/_pdg.so": {
+        "expected_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+        "passed": true,
+        "observed_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 13.87297128199134,
+    "plan_sha256": "556866d22447c7c8c9c05337734ce6c17f3e593cbc69aad8e574dd90bc93d16b",
+    "source_revision": "df8c14fecfc0a97b7b10c48437f87d400e8cce44",
+    "root": "external-evidence/oriented-rectangle-sequence-99161dbd565c4edb94584ab7d6e5e5d0",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "8bf7702bf5f7ecdef976040d75ba17b1c7fbef28a11f44b78838e017d97d4504",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "ad1c4e67c197041ac61ccd08dba09d3faa293e7612ccea920f1d0ec980ad3631",
+    "source_input_custody_unchanged": true
+  },
+  "actual_installed_before_state": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/oriented-rectangle-sequence-installed-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/oriented_rectangle_sequence_positive.py",
+      "external-evidence/oriented_rectangle_sequence_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "wheel_sha256": "627045350fecbdfa75d5a02d2be2e35493904b214735450f9667b0b9f1067d7e",
+    "source_wheel_consumer_byte_matches": 2165,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "ee8ac783b91d0ea91447384c98220f9f92d6a21069c6830fc9d1471e87119b2f",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "provider_errors": [],
+    "diagnostics": [
+      [
+        "oriented_rectangle_sequence_negative.py",
+        4,
+        31,
+        "list-item"
+      ],
+      [
+        "oriented_rectangle_sequence_negative.py",
+        5,
+        30,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "oriented_rectangle_sequence_negative.py",
+        4,
+        31,
+        "list-item"
+      ],
+      [
+        "oriented_rectangle_sequence_negative.py",
+        5,
+        30,
+        "arg-type"
+      ]
+    ],
+    "notes": [],
+    "unparsed_output_lines": [],
+    "positive_return_assertions": 3,
+    "sequence_control_calls_accepted": 2,
+    "selected_owners": 1,
+    "generator_calls_accepted": 1,
+    "generator_call_accepted": true,
+    "invalid_argument_refusals": 2,
+    "checker_runs": 1,
+    "native_runs": 0,
+    "builds": 0,
+    "installations": 0,
+    "source_changes": 0,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "source_shadow": false,
+    "preserved_profiles": {
+      "final": {
+        "report_file": "external-evidence/agent-transform-sequence-final-regression-installed-20261209/report.json",
+        "sha256": "cc0d7578a4e2c9d735872618675c700c9bb196f963bdefafdbe67224289f4106"
+      },
+      "default": {
+        "report_file": "external-evidence/agent-transform-sequence-default-regression-installed-20261209/report.json",
+        "sha256": "cd485460e96b6b4c4b2d5355fb4bf5f52df7e19aa70da1596ce58c0efb2313b0"
+      }
+    },
+    "input_custody_unchanged": true,
+    "limits": "Actual installed typing only: Three constructor assertions on list/tuple/generator points, two checker-only invalid point-element/scalar-input refusals. Generator acceptance is not labeled wrong without independent native evidence. Exact providers and all2165 source/wheel/consumer bytes on unchanged own wheel; no source shadow, mutation, build, install or profile replay. Full public unique denominator unknown."
+  },
+  "actual_installed_focused_result": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/oriented-rectangle-sequence-candidate-installed-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/oriented_rectangle_sequence_controls_positive.py",
+      "external-evidence/oriented_rectangle_sequence_controls_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "337f90ef0fdc933999b41caaaddfc9c12b5a903c3595d0df971e3196a7b1a8db",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "4a2d31d1f95a74b8cf8c22f9c88ddef6fac08510906cd6be4aa38468e0d132ca",
+    "diagnostics": [
+      [
+        "oriented_rectangle_sequence_controls_negative.py",
+        4,
+        31,
+        "list-item"
+      ],
+      [
+        "oriented_rectangle_sequence_controls_negative.py",
+        5,
+        30,
+        "arg-type"
+      ],
+      [
+        "oriented_rectangle_sequence_controls_negative.py",
+        6,
+        29,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "oriented_rectangle_sequence_controls_negative.py",
+        4,
+        31,
+        "list-item"
+      ],
+      [
+        "oriented_rectangle_sequence_controls_negative.py",
+        5,
+        30,
+        "arg-type"
+      ],
+      [
+        "oriented_rectangle_sequence_controls_negative.py",
+        6,
+        29,
+        "arg-type"
+      ]
+    ],
+    "positive_control_assertions": 2,
+    "generator_calls_refused": 1,
+    "generator_diagnostic_lines": [
+      6
+    ],
+    "retained_invalid_argument_refusals": 2,
+    "candidate_existing_signature_improvements": 1,
+    "notes": [],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "preserved_installed_regressions": "Pending changed-wheel profiles; previous wheel proof remains history only.",
+    "limits": "Actual installed focused check only: two list/tuple constructor assertions accepted, one generator refused and two invalid point-element/scalar-input refusals retained. Separate original native controls and unconsumed vector conversion TypeError establish the finite points boundary, not geometry algorithm or custom Sequence guarantees. Prior geometric proof and original failed gate remain separate. Installation receipt records one own-wheel offline/no-deps uv install. Profiles and one precision improvement accounting pending; both owner links already exist, zero first links/new typing. Full public unique denominator unknown.",
+    "input_custody_unchanged": true
+  },
+  "installation": {
+    "actor": "root",
+    "role": "pilot",
+    "status": "installed",
+    "authority": "Standing human authorization for generated local Houdini stubs in existing managed uv test environments; no third-party dependency selection.",
+    "wheel_sha256": "4a2d31d1f95a74b8cf8c22f9c88ddef6fac08510906cd6be4aa38468e0d132ca",
+    "managed_interpreter": "external-evidence/candidate/houdini/.venv/bin/python",
+    "environment_root": "external-evidence/candidate/houdini/.venv",
+    "include_system_site_packages": false,
+    "operator_text": "You should not ever have to ask me to install the packages that you produce a dynamic environment tool.",
+    "before": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "previous_wheel_sha256": "627045350fecbdfa75d5a02d2be2e35493904b214735450f9667b0b9f1067d7e",
+    "previous_wheel_consumer_byte_matches": 2165,
+    "command": [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--offline",
+      "--no-deps",
+      "--no-python-downloads",
+      "--reinstall-package",
+      "types-houdini",
+      "external-evidence/oriented-rectangle-sequence-wheel-20261209/types_houdini-22.0.508.2-py3-none-any.whl"
+    ],
+    "returncode": 0,
+    "after": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "destination_identity_and_other_packages_unchanged": true,
+    "wheel_hash_unchanged": true,
+    "validation_passed": true,
+    "focused_report_sha256": "4719fc807407e38428064b83a85b8663d465d05f777633e770eaaba965088289",
+    "current_next_action": "Run two reviewed 186-key/26-provider changed-wheel profiles: preserve all 184 prior keys and add two current caller keys; no further native run."
+  },
+  "wheel_checks": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "wheel": "external-evidence/oriented-rectangle-sequence-wheel-20261209/types_houdini-22.0.508.2-py3-none-any.whl",
+    "wheel_sha256": "4a2d31d1f95a74b8cf8c22f9c88ddef6fac08510906cd6be4aa38468e0d132ca",
+    "source_revision": "df8c14fecfc0a97b7b10c48437f87d400e8cce44",
+    "source_branch": "houdini/oriented-rectangle-sequence",
+    "outputs": {
+      "overlay": {
+        "relative": "annotations/hou.pyi",
+        "before": "external-evidence/oriented-rectangle-sequence-wheel-20261209/overlay-before.pyi",
+        "before_sha256": "5572b03556ad50a74a932fd01cf69271e2c49cd22505ce81b75ef1fff6272923",
+        "candidate": "external-evidence/oriented-rectangle-sequence-wheel-20261209/overlay-candidate.pyi",
+        "candidate_sha256": "25d91bc42f168fccd1ec49b6491808a0f69e57980b97cdc678e223b7938c2141",
+        "only_selected_points_input_contract_changed": true
+      },
+      "shipped": {
+        "relative": "stubs/hou-stubs/__init__.pyi",
+        "before": "external-evidence/oriented-rectangle-sequence-wheel-20261209/shipped-before.pyi",
+        "before_sha256": "ee8ac783b91d0ea91447384c98220f9f92d6a21069c6830fc9d1471e87119b2f",
+        "candidate": "external-evidence/oriented-rectangle-sequence-wheel-20261209/shipped-candidate.pyi",
+        "candidate_sha256": "337f90ef0fdc933999b41caaaddfc9c12b5a903c3595d0df971e3196a7b1a8db",
+        "only_selected_points_input_contract_changed": true
+      }
+    },
+    "packaged_files": 2165,
+    "RECORD_entries_verified": 2168,
+    "changed_members": [
+      "hou-stubs/__init__.pyi",
+      "types_houdini-22.0.508.2.dist-info/RECORD"
+    ],
+    "all_package_bytes_match_source": true,
+    "selected_overlay_merge_report": "external-evidence/oriented-rectangle-sequence-wheel-20261209/overlay-merge-report.json",
+    "selected_overlay_merge_sha256": "fdff7dd9b291e851b589078cebc4fa43737bf9788352ac794e63e6f68f278590",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "conditional_existing_signature_improvements": 1,
+    "cumulative_newly_typed": 166,
+    "builds": 1,
+    "installations": 0,
+    "native_runs": 0,
+    "checker_runs": 0,
+    "build_identity": {
+      "executable": "managed-build-environment/bin/python",
+      "prefix": "managed-build-environment",
+      "base_prefix": "managed-cpython/cpython-3.14.8-linux-x86_64-gnu"
+    },
+    "plan_sha256": "8d822128b27dcedf347aec2d4571d065d72c8aee23bed3b190554ff00171efa4",
+    "driver_sha256": "76337102b13bb26f19085e86c4081ee6dba9bb42b5c54365968c0025bf825100",
+    "limits": "One existing constructor points input Iterable[Vector2] to Sequence[Vector2], with one matching overlay override. All other annotations/returns/defaults/docs/full shipped AST preserved. Two exact native list/tuple controls and one unconsumed generator conversion refusal with finite inputs preserved. Finite result shapes only, not the original geometric oracle or general custom Sequence proof. Both prior usage links already exist and their original limits remain. Actual installed after-state and preserved profiles pending; zero first links/new typing."
+  },
+  "preserved_installed_profiles": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "profiles": {
+      "final": {
+        "passed": true,
+        "report_file": "external-evidence/oriented-rectangle-sequence-final-regression-installed-20261209/report.json",
+        "report_sha256": "8a34481c552156f50321026e2c8f2a5f0cea698f70469cf55b3809ddac7b294b",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 186,
+        "checker_runs": 1,
+        "source_shadow": false
+      },
+      "default": {
+        "passed": true,
+        "report_file": "external-evidence/oriented-rectangle-sequence-default-regression-installed-20261209/report.json",
+        "report_sha256": "705c0903cd668b336fcd627800b8e19539ca3faf7de2a6d1fb0a1c1a214b15b0",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 186,
+        "checker_runs": 1,
+        "source_shadow": false
+      }
+    },
+    "wheel_sha256": "4a2d31d1f95a74b8cf8c22f9c88ddef6fac08510906cd6be4aa38468e0d132ca",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "property_precision_improvements": 0,
+    "native_runs": 0,
+    "installations": 0,
+    "limits": "Two unchanged caller cohorts rechecked because hou package bytes changed. Focused one-owner rectangle point-sequence proof remains separate; no new method usage or native run credited.",
+    "plan_sha256": "314c184cb9376864e86bb30ed9c71d0af7a2fa8ebf2c67b6613c6d85fb2d7d0c",
+    "driver_sha256": "0ca0f4689409cdac8107b98aead91ef0308e8cb142bfb4c3d0809e7fb82128fb"
+  },
+  "prior_owner_evidence_and_boundaries": {
+    "hou.OrientedBoundingRect.__init__": {
+      "target_native_evidence_ref": {
+        "file": "tests/integration/oriented-rect-radii-evidence.json",
+        "sha256": "3247dec73c5192a7f33ebcb1603a7f32548050bc28b7d336292a19dd27da3d88",
+        "identity": "hou.OrientedBoundingRect.__init__",
+        "cases": "One previously unexecuted rotated rectangle family, typed results and SDK-grounded radii/projection/corner checks; four selected calls total."
+      },
+      "target_static_evidence_ref": {
+        "file": "tests/integration/oriented-bounds-evidence.json",
+        "sha256": "809f858264da6fe604dcc3b58b68031d0cb4094b71d29f5aadfcc6aff75d76b0",
+        "identity": "hou.OrientedBoundingRect.__init__",
+        "cases": "11exacttypeassertions and10wrongshaperejections on unchanged actual installed wheel"
+      },
+      "remaining_boundary": {
+        "owner": "annotations/hou.pyi",
+        "needed": [],
+        "other_usage_branches": "Only family1 rectangle proof accepted. Original two-family oriented-bounds gate remains failed; family0 reanalysis is diagnostic. All other inputs and 3D owners retain their evidence limits."
+      }
+    }
+  },
+  "counts": {
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 1,
+    "property_annotation_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "historical_native_links": 1263,
+    "historical_installed_links": 1317,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_native": 0,
+    "new_target_installed": 7,
+    "prior_public_cvar_lookup_domain_precision_projections": 1098,
+    "full_public_unique_owner_denominator": null,
+    "native_runs": 1,
+    "native_successful_children": 1,
+    "native_failed_parse_children": 0,
+    "native_target_calls": 3,
+    "native_valid_control_calls": 2,
+    "native_expected_TypeError_calls": 1,
+    "builds": 1,
+    "installations": 1,
+    "checker_runs": 4
+  },
+  "completed_ratios": {
+    "corrected_existing_public_owners": "1/1",
+    "native_argument_forms_observed": "3/3",
+    "successful_native_children": "1/1",
+    "native_sequence_controls": "2/2",
+    "native_unconsumed_generator_conversion_refusal": "1/1",
+    "installed_before_after_checks": "2/2",
+    "sequence_result_assertions": "2/2",
+    "generator_calls_refused": "1/1",
+    "retained_invalid_calls_refused": "2/2",
+    "actual_focused_provider_paths": "2/2",
+    "source_wheel_installed_files": "2165/2165",
+    "preserved_installed_profiles": "2/2",
+    "caller_keys_per_profile": "186/186",
+    "providers_per_profile": "26/26"
+  },
+  "limits": [
+    "The existing hou.OrientedBoundingRect constructor now requires Sequence[Vector2] points instead of Iterable[Vector2], with one matching overlay override. Every other shipped annotation, return, default, argument rule and doc remains unchanged. One existing signature improves; zero newly typed owners, 166 cumulative first-time typed owners.",
+    "One licensed two-core child made three selected constructor calls. List and tuple controls returned exact rectangles; a fresh generator raised the selected native point-vector conversion TypeError before its frame advanced. Four owned Vector2 inputs remained unchanged. Finite center/radii/orientation shapes are supporting checks, not a replay or completion of earlier geometric oracles. Target outcomes and generator state were captured before readback. Exact providers, twelve source/native bindings and preservation/cleanup passed. Four setup vectors and all supporting readbacks earn zero owner credit; no universal custom Sequence or geometry algorithm guarantee.",
+    "The old actual installed wheel accepted a generator. The corrected installed wheel refuses it, preserves two list/tuple constructor assertions and retains two invalid point-element/scalar-input refusals. Actual hou and hrecipes.rtypes parser providers and all 2,165 source/wheel/installed files match; source shadows are not installed proof.",
+    "One generated own wheel was built and installed offline/no-deps in the existing uv consumer with system packages disabled and unrelated package identities unchanged. All 2,168 RECORD entries verify; only hou-stubs and RECORD changed. Both changed-wheel profiles retain all 184 previous caller keys and add two current keys: 186 keys and 26 providers each. The existing selected overlay merger reproduces the full shipped AST. This is selected merger/package evidence, not whole SDK generation. No native rerun.",
+    "Both native and installed constructor links already existed. Their exact prior references and remaining boundaries are retained; no first usage link is credited. Historical totals remain 1,263 native and 1,317 installed. The earlier failed oriented-bounds gate and later finite rectangle-radii proof retain their original scope; this input-domain correction does not complete the failed geometric gate. One precision improvement is separate from 166 first-time typed owners, 1,098 prior cvar projections and the unknown full public unique denominator. The frozen 499 disposition cohort is not 499 missing annotations; 498 historical identities and all four milestones remain open.",
+    "This exact broad points contract was selected and independently disproved before another usage-only family. The 32 shared hou/pdg binding groups already have same-capture merged memberships and union 9,847; no recapture or generic census is repeated. This task does not exhaust precision or public discovery.",
+    "Current receipt facts and aliases are derived once from actual task/reports, with classified history and operator authority preserved. Unknown current aliases must fail before writes; immutable installation-stage actions remain historical. Receipt recurrence prevention remains UNPROVEN without an untouched holdout. No runtime repeats for receipt repairs."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/oriented-rectangle-sequence-publication-inputs-20261209.json": "5209c3cf02656cc730008574123991d901d6094e570cb7dcffa1281cef544255",
+    "external-evidence/oriented-rectangle-sequence-publication-review-20261209.json": "58ee0dbff386347a9af493ed19b93fe9e1c12b05b4132a790898fb1924239fac",
+    "external-evidence/oriented-rectangle-sequence-issue-readback-20261209.json": "ea94c6c433d074ce405cb64543632e31a88114b3d0d438e7dabec27c51856cb8",
+    "external-evidence/oriented-rectangle-sequence-inputs-20261209.json": "556866d22447c7c8c9c05337734ce6c17f3e593cbc69aad8e574dd90bc93d16b",
+    "external-evidence/oriented-rectangle-sequence-native-execution-review-r2-20261209.json": "f63d6d81415c7e5cdedc2beb1c6dfb1f52ce2a4ddf98a0cd447979e04ba14ed6",
+    "external-evidence/oriented-rectangle-sequence-native-run-result-20261209.json": "a707662bbe62a4d4f121a2604bdfb3351ee3b6bcdaa4e43be6885c07630af031",
+    "external-evidence/oriented-rectangle-sequence-installed-inputs-20261209.json": "95a941b3128dcd884f8f4a9d20fdc8efd64d5912a7fdc070b4c0ff6b42faa3dc",
+    "external-evidence/oriented-rectangle-sequence-installed-execution-review-20261209.json": "b095a54db9155f1806cbaab891175764a4dea8b44c10bdf8562baf846b790046",
+    "external-evidence/oriented-rectangle-sequence-implementation-inputs-20261209.json": "8d822128b27dcedf347aec2d4571d065d72c8aee23bed3b190554ff00171efa4",
+    "external-evidence/oriented-rectangle-sequence-implementation-review-20261209.json": "f080cf136b9d5e3e6d81cf6a120b3fa02f61de19b46cd411a2d08cf9b38b8dcb",
+    "external-evidence/oriented-rectangle-sequence-wheel-checks-20261209.json": "6b7db50510e5839a01f029f57d2a8f40eaf3d7d2ccd916497b0da2e75b2b2795",
+    "external-evidence/oriented-rectangle-sequence-candidate-installed-inputs-20261209.json": "414c15a28322111d53ba605022b788fc02c94effc996e81676f22f8b85dfbc73",
+    "external-evidence/oriented-rectangle-sequence-candidate-installed-execution-review-20261209.json": "296fc6fa52ce1dc17c7b0408867e84a3e2c4082bb1699fdaf1f7ff02d87279ff",
+    "external-evidence/oriented-rectangle-sequence-install-20261209.json": "df1b18d7936d5d60acbb85ce22d39cb8f02ca56efaec047f34852e38ca2f754b",
+    "external-evidence/oriented-rectangle-sequence-regressions-inputs-20261209.json": "314c184cb9376864e86bb30ed9c71d0af7a2fa8ebf2c67b6613c6d85fb2d7d0c",
+    "external-evidence/oriented-rectangle-sequence-regressions-execution-review-20261209.json": "f28f5da7ee0d90ccefbed5b1af106a538de99b9b8f029726eede81af29689b14",
+    "external-evidence/oriented-rectangle-sequence-regressions-outcomes-20261209.json": "a6c955c2ad4d00dd5d82459d9bb1cf6e3371d98b6d8cc0a14ca3f4cd0b5f3b0b",
+    "external-evidence/oriented-rectangle-sequence-outcome-review-r2-20261209.json": "9d7072f8c59768d5069679aba41e3fc63d0dba426306a7fd183c58e515027e8e",
+    "external-evidence/oriented-rectangle-sequence-99161dbd565c4edb94584ab7d6e5e5d0/native.json": "0104db06aaa0343dccab2f263ab5b619dd63654974e3bbefe550f78e843995a3",
+    "external-evidence/oriented-rectangle-sequence-99161dbd565c4edb94584ab7d6e5e5d0/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/oriented-rectangle-sequence-99161dbd565c4edb94584ab7d6e5e5d0/receipt.json": "ad1c4e67c197041ac61ccd08dba09d3faa293e7612ccea920f1d0ec980ad3631",
+    "external-evidence/oriented-rectangle-sequence-installed-20261209/report.json": "cc8e5db150d033cbe60b02ab7c52ae81d53fd5951a5640e059e54977f516016f",
+    "external-evidence/oriented-rectangle-sequence-installed-20261209/stdout": "04e463b961dde30d572265d979dd42d7b061a27491f1e4db2dc648368e48a012",
+    "external-evidence/oriented-rectangle-sequence-installed-20261209/stderr": "d88fdbc62a830813cb2f086482b01b6b5e83d1a1a7b1703b6cb662048304fd12",
+    "external-evidence/oriented-rectangle-sequence-installed-20261209/process.json": "214fb8778bdbbf49609007af37195e1a3daacc95da488a6ac48a529a683d2a9b",
+    "external-evidence/oriented-rectangle-sequence-candidate-installed-20261209/report.json": "4719fc807407e38428064b83a85b8663d465d05f777633e770eaaba965088289",
+    "external-evidence/oriented-rectangle-sequence-candidate-installed-20261209/stdout": "4585671c7dad735deedb9cb5a36c1fc1075d9e2ed79e256de6394de6b133069a",
+    "external-evidence/oriented-rectangle-sequence-candidate-installed-20261209/stderr": "ed6a74bf576c91bcc0e3b55a77ee4c659d56a112b14fb07ae6a026fe33456c36",
+    "external-evidence/oriented-rectangle-sequence-candidate-installed-20261209/process.json": "3ebb0fa269ce46021a42a51d453115b7315534f8c68aa776b5f2e74cbea7f997",
+    "external-evidence/oriented-rectangle-sequence-final-regression-installed-20261209/report.json": "8a34481c552156f50321026e2c8f2a5f0cea698f70469cf55b3809ddac7b294b",
+    "external-evidence/oriented-rectangle-sequence-final-regression-installed-20261209/installed-callers.stdout": "0a3f02a2824bed1cdf1f8209d93603a692ecb72b03571c2d8002f4e52b0688ff",
+    "external-evidence/oriented-rectangle-sequence-final-regression-installed-20261209/installed-callers.stderr": "cb7ad6b7360e53952e30ed03ad067fecfafeb7974c51d4b3164ae8b5968e4ac4",
+    "external-evidence/oriented-rectangle-sequence-default-regression-installed-20261209/report.json": "705c0903cd668b336fcd627800b8e19539ca3faf7de2a6d1fb0a1c1a214b15b0",
+    "external-evidence/oriented-rectangle-sequence-default-regression-installed-20261209/installed-callers.stdout": "84e433118f604803fbd7b0373cbd8f9dc22af81f16c0340bccf4fecf07060146",
+    "external-evidence/oriented-rectangle-sequence-default-regression-installed-20261209/installed-callers.stderr": "d90fe6b8ff07863ee32bcb2bb9199a7a6b1e15ca975a6aac683e2b2526d9383a",
+    "external-evidence/oriented-rectangle-sequence-wheel-20261209/overlay-merge-report.json": "fdff7dd9b291e851b589078cebc4fa43737bf9788352ac794e63e6f68f278590",
+    "external-evidence/oriented-rectangle-sequence-wheel-20261209/overlay-before.pyi": "5572b03556ad50a74a932fd01cf69271e2c49cd22505ce81b75ef1fff6272923",
+    "external-evidence/oriented-rectangle-sequence-wheel-20261209/shipped-before.pyi": "ee8ac783b91d0ea91447384c98220f9f92d6a21069c6830fc9d1471e87119b2f",
+    "houdini/annotation_overlays.py": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1",
+    "external-evidence/implement_oriented_rectangle_sequence.py": "76337102b13bb26f19085e86c4081ee6dba9bb42b5c54365968c0025bf825100",
+    "external-evidence/project_oriented_rectangle_sequence.py": "cc38e3052e6dc01689f6b686ceda5ba7ad514d1ab67a086228207700d674a637",
+    "external-evidence/check_oriented_rectangle_sequence_overlays.py": "dfcf1e8bb4fecd605008eef6aae964b30e91e93105a74afcb34851b79af56f18",
+    "external-evidence/install_and_check_oriented_rectangle_sequence.py": "8b7bed3941b58d310a6e1d17c2ebe4f737ec033b536cb8bc3fa1d4a3ed497062",
+    "external-evidence/run_oriented_rectangle_sequence_regressions.py": "0ca0f4689409cdac8107b98aead91ef0308e8cb142bfb4c3d0809e7fb82128fb",
+    "external-evidence/run_oriented_rectangle_sequence_native.py": "8bf7702bf5f7ecdef976040d75ba17b1c7fbef28a11f44b78838e017d97d4504",
+    "external-evidence/check_oriented_rectangle_sequence_installed.py": "a30e607210ad7d9315980ba4b35752772d596f76ad1103dea4c071e1a8da1afb",
+    "external-evidence/oriented_rectangle_sequence_native.py": "d803be226cbc021e797b4910e5f15079aaecfe6795715f7e3e578c7d8addfb4f",
+    "external-evidence/oriented_rectangle_sequence_positive.py": "4d661530d35b8c716bc3262421057a89cf66a030e00ac6f3293f24209a743c76",
+    "external-evidence/oriented_rectangle_sequence_negative.py": "268e9be30610d95bbe4bf3f31614f5fd58117b28179bb3665e2e85803ba2b5a7",
+    "external-evidence/oriented_rectangle_sequence_controls_positive.py": "cf6abe5e5077953425fde4c1c4ffcad0ecc90a718144467c6a68aa1fb2963869",
+    "external-evidence/oriented_rectangle_sequence_controls_negative.py": "bf8aa2e730d1cb8947d05ca5221b4f0104be8b7d5a3c9d87c51050a01a9fe8d2",
+    "external-evidence/external-evidence/oriented-rectangle-sequence-source-question-20261209.json": "7bac70400dbbcef562c85e714a087fc43e86ca7dd57eb11248b15f43b0c3ae06",
+    "external-evidence/external-evidence/oriented-rectangle-sequence-readonly-assessment-20261209.json": "ba44f8588f878f1bd7363ab79d31cdea3d52755204fad1372367f0361e7694a4",
+    "external-evidence/external-evidence/post-bindings-inventory-overlap-selection-20261209.json": "374cbaa13443a9976ce7083aa2bdc6a88ec5a73e00f163b56929a9aa54f42be4",
+    "external-evidence/record_oriented_rectangle_sequence.py": "0ef0810e6f3b095cdad3fd7227bb26a0d9c5decb3e48c6c953f8eae050d29737",
+    "external-evidence/oriented-rectangle-sequence-native-execution-review-20261209.json": "217ebd6ebb3a047044c7aa92d9a52f4e3f5a1f071ab6c1fcdd75051d5cfd3d33",
+    "external-evidence/oriented_rectangle_sequence_native-before-vector-component-repair.py": "99fefca8d92360cab0f49634d5e6deb636c12e050191979f82e912cee935bcf7",
+    "external-evidence/run_oriented_rectangle_sequence_native-before-vector-component-repair.py": "cc1efc2cb086516612abeccb0d9cd6ff3585614155632394d365e9b69a3e78ae",
+    "external-evidence/oriented-rectangle-sequence-inputs-20261209-before-vector-component-repair.json": "5bee716a71fd21ae559adcaf42f4535e3b83cb290abcf3f57da1f8c900c377ad",
+    "external-evidence/oriented-rectangle-sequence-native-preparation-20261209-before-vector-component-repair.json": "525aeecd96dcaa2f675ff763624e7788ed280677ee5507ccb3ea02c46cfbf403",
+    "external-evidence/oriented-rectangle-sequence-installed-inputs-20261209-before-vector-component-repair.json": "1ff80d843eac1ab4d62731ada7e60d2c800fd24695fdda8ee6d6c9852bdab371",
+    "external-evidence/oriented-rectangle-sequence-source-wrapper-preflight-20261209.json": "dfcf0180a0487eaf36baa5cecb9edc536645cd771f447c05e3a7d690eff9681c",
+    "houdini/tests/integration/oriented-bounds-evidence.json": "809f858264da6fe604dcc3b58b68031d0cb4094b71d29f5aadfcc6aff75d76b0",
+    "houdini/tests/integration/oriented-rect-radii-evidence.json": "3247dec73c5192a7f33ebcb1603a7f32548050bc28b7d336292a19dd27da3d88",
+    "external-evidence/oriented-rectangle-sequence-outcome-review-20261209.json": "1a09f963391713710c41c21d0ebcd131b1548d3bff0a807cb62123f214c15031",
+    "external-evidence/oriented-rectangle-sequence-outcome-inputs-20261209.json": "0aaff9daf3c6026a2022d8ea76892aeeb0a16c29c725fd7251c0678a51ae7378",
+    "external-evidence/record_oriented_rectangle_sequence-before-audit-prose.py": "cc0f4a8a622ccd46e9a9fdc9c3440c6fbb5442eb1187136eb2d485fafad99cd8"
+  },
+  "next_action": "Continue primary-supported public annotation precision and finite public inventory completion before another usage-only family. Preserve this constructor input-domain correction, independent native/actual installed before-after and 186-key profiles without unchanged runtime repeats. Both prior usage links and geometric limits remain separate. Full public unique denominator remains unknown and all four milestones open; 32 saved shared hou/pdg groups are already reconciled. Inspect a concrete remaining contract or finite discovery frontier, keeping held UI/Tractor/compiled-lazy-dynamic limits visible; never count inherited annotations as new typing."
+}
