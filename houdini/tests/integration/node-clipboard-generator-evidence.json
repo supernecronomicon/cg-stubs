@@ -1,0 +1,960 @@
+{
+  "schema": 1,
+  "actor": "root",
+  "role": "pilot",
+  "version": "22.0.508",
+  "task": "Check generator rejection before copying child items",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/691",
+  "passed": true,
+  "source_revision": "1a689dc96a12f928062254dc2f61ff6abc6f92ed",
+  "selected_public_owners": [
+    "hou.Node.copyItemsToClipboard"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "4e99b45b13872dcbe677ffa5cd601e0b967b1b08a244e721dcebc0f7fc669a66",
+    "plan_sha256": "a5ad9da5b30dbe059620d7f37fc3edfff3bd0874759028c09f008c04e41a7197",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "node": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Node.children": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "hipFile.hasUnsavedChanges": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Node.copyItemsToClipboard": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Node.allItems": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Node.selectedItems": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "OpNode.nodeGroups": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Node.errors": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Node.warnings": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "getenv": {
+        "exact_final_builtin_identity": true,
+        "builtin_type": true,
+        "extension_module": true,
+        "registered_name": true,
+        "primary_startup_registration": true
+      }
+    },
+    "methods": [],
+    "cleanup": {
+      "environment_unchanged": true,
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true,
+      "errors": []
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "target_calls_maximum": 1,
+    "target_owners_expected": 1,
+    "observations": [
+      {
+        "owner": "hou.Node.copyItemsToClipboard",
+        "case": "fresh_deliberately_raising_builtin_generator",
+        "input_type": "generator",
+        "possible_yielded_items": 0,
+        "generator_before": {
+          "frame_present": true,
+          "lasti": 4,
+          "running": false
+        },
+        "HOM_body_entered_claim": false,
+        "successful_clipboard_operation_claim": false,
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exact_TypeError": true,
+        "exception_text": "in method 'Node_copyItemsToClipboard', argument 2 of type 'std::vector< HOM_NetworkMovableItem *,std::allocator< HOM_NetworkMovableItem * > > const &'\nAdditional information:\nWrong number or type of arguments for overloaded function 'Node_copyItemsToClipboard'.\n  Possible C/C++ prototypes are:\n    HOM_Node::copyItemsToClipboard(std::vector< HOM_NetworkMovableItem *,std::allocator< HOM_NetworkMovableItem * > > const &)\n    HOM_Node::copyItemsToClipboard()\n",
+        "exact_selected_vector_conversion_TypeError": true,
+        "sentinel_consumed": false,
+        "generator_after": {
+          "frame_present": true,
+          "same_frame": true,
+          "lasti": 4,
+          "running": false
+        },
+        "generator_unconsumed": true,
+        "generator_exhausted": false,
+        "scene_preserved": true,
+        "hip_dirty_preserved": true,
+        "receiver_items_selections_public_groups_errors_warnings_preserved": true,
+        "owned_files_preserved": true
+      }
+    ],
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "hip_dirty_before": true,
+    "receiver_binding": {
+      "controlled_lookup": "/obj",
+      "public_Node_instance": true,
+      "exact_public_bound_method": true,
+      "no_valid_clipboard_calls": true
+    },
+    "live_conversion_guards": {
+      "exact_builtin_GeneratorType": true,
+      "type_name": "generator",
+      "live_sequence_slot": 0,
+      "live_dictionary_subclass_flag": false,
+      "PySequence_Check": 0,
+      "has_this": false,
+      "libpython_path": "HFS/python/lib/libpython3.13.so.1.0",
+      "libpython_sha256": "dfa4678488a8d08ea26653cc2a124670a9817c2eb7e0756830dbd4589da47e6f",
+      "predicate_exact_pinned_symbol": true,
+      "sequence_slot_offset": "0x68",
+      "flags_offset": "0xa8"
+    },
+    "pretarget_state_counts": {
+      "items": 0,
+      "selected": 0,
+      "public_groups": 0,
+      "errors": 0,
+      "warnings": 0
+    },
+    "owned_files_before": {
+      "com.agilebits.op.1000/.2S7JAmdN-o0J9saDpv7wnNXnjRQ": {
+        "size": 576,
+        "sha256": "cf2bc38b3e02da44c9ee5523e739eafea8b933d03f184845bae9949ae5786e69"
+      }
+    },
+    "target_calls": 1,
+    "scene_mutating_setup_calls": 0,
+    "owner_results": [
+      {
+        "owner": "hou.Node.copyItemsToClipboard",
+        "generator_refused_unconsumed": true,
+        "diagnostic_conclusive": true,
+        "candidate_precision_improvements": 1,
+        "successful_HOM_body_calls": 0,
+        "successful_clipboard_operations": 0,
+        "refusal_only": true
+      }
+    ],
+    "owned_files_after": {
+      "com.agilebits.op.1000/.2S7JAmdN-o0J9saDpv7wnNXnjRQ": {
+        "size": 576,
+        "sha256": "cf2bc38b3e02da44c9ee5523e739eafea8b933d03f184845bae9949ae5786e69"
+      }
+    },
+    "all_results_captured": true,
+    "setup_records_preserved": true,
+    "diagnostic_conclusive": true,
+    "diagnostic_limit": "One explicit builtin generator conversion call, guarded by exact live CPython sequence predicate/slot/no-this and wrapper conversion-before-HOM source. No list/tuple/default/None/nonempty clipboard calls, no successful HOM body or clipboard operation. Unexpected outcomes inconclusive, no retry or repair.0new166cumulative/atmost1existing input precision after installed proof; full unique unknown/four OPEN.",
+    "hip_dirty_after": true,
+    "hip_dirty_preserved": true,
+    "input_preservation": {
+      "houdini/annotations/hou.pyi": {
+        "expected_sha256": "9b7154cac58a917e187efbc0016409038aef5cba708e115b3a8e139017330c2b",
+        "passed": true,
+        "observed_sha256": "9b7154cac58a917e187efbc0016409038aef5cba708e115b3a8e139017330c2b"
+      },
+      "houdini/stubs/hou-stubs/__init__.pyi": {
+        "expected_sha256": "18fa4685d8504895c297084babba3c1a24eef4a4d27a84329d0ddf3ffea31b51",
+        "passed": true,
+        "observed_sha256": "18fa4685d8504895c297084babba3c1a24eef4a4d27a84329d0ddf3ffea31b51"
+      },
+      "repository/docs/adr/0001-houdini-integration.md": {
+        "expected_sha256": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471",
+        "passed": true,
+        "observed_sha256": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471"
+      },
+      "HFS/toolkit/include/HOM/HOM_Node.h": {
+        "expected_sha256": "02063c9964dc0a650a848a950ccc742df90202f98f637642b3f317f852a6abce",
+        "passed": true,
+        "observed_sha256": "02063c9964dc0a650a848a950ccc742df90202f98f637642b3f317f852a6abce"
+      },
+      "houdini/tests/integration/hou_retained_cleanup_native.py": {
+        "expected_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+        "passed": true,
+        "observed_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024"
+      },
+      "external-evidence/run_ui_prerequisite.py": {
+        "expected_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124",
+        "passed": true,
+        "observed_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124"
+      },
+      "agent-tools/houdini-licensed-run.py": {
+        "expected_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c",
+        "passed": true,
+        "observed_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c"
+      },
+      "HFS/houdini/python3.13libs/hou.py": {
+        "expected_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+        "passed": true,
+        "observed_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "HFS/houdini/python3.13libs/_hou.so": {
+        "expected_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+        "passed": true,
+        "observed_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "HFS/houdini/python3.13libs/_pdg.so": {
+        "expected_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+        "passed": true,
+        "observed_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      },
+      "external-evidence/node_clipboard_generator_native.py": {
+        "expected_sha256": "4e99b45b13872dcbe677ffa5cd601e0b967b1b08a244e721dcebc0f7fc669a66",
+        "passed": true,
+        "observed_sha256": "4e99b45b13872dcbe677ffa5cd601e0b967b1b08a244e721dcebc0f7fc669a66"
+      },
+      "HFS/python/lib/libpython3.13.so.1.0": {
+        "expected_sha256": "dfa4678488a8d08ea26653cc2a124670a9817c2eb7e0756830dbd4589da47e6f",
+        "passed": true,
+        "observed_sha256": "dfa4678488a8d08ea26653cc2a124670a9817c2eb7e0756830dbd4589da47e6f"
+      },
+      "external-evidence/external-evidence/post-node-delete-clipboard-precision-question-20261210.json": {
+        "expected_sha256": "77ed356b3b7674cb871079619ba0b6e7a4d974f53b3bee0b0630e99b3aede334",
+        "passed": true,
+        "observed_sha256": "77ed356b3b7674cb871079619ba0b6e7a4d974f53b3bee0b0630e99b3aede334"
+      },
+      "external-evidence/external-evidence/node-clipboard-destination-prerequisite-review-20261210.json": {
+        "expected_sha256": "a5768822639e41c0273d5061117458235e832a98bea92408e46b237670b7bab7",
+        "passed": true,
+        "observed_sha256": "a5768822639e41c0273d5061117458235e832a98bea92408e46b237670b7bab7"
+      },
+      "external-evidence/external-evidence/node-clipboard-conversion-before-effect-review-20261210.json": {
+        "expected_sha256": "1d73af38dc58763f8db0d124e3c30e6beccd20bc1b107016b24bd07b961d14be",
+        "passed": true,
+        "observed_sha256": "1d73af38dc58763f8db0d124e3c30e6beccd20bc1b107016b24bd07b961d14be"
+      },
+      "external-evidence/external-evidence/node-clipboard-python-generator-type-initializer-20261210.json": {
+        "expected_sha256": "fa32e13c2a45a1a4f0565dcc832a52d1f1697a3b87141c940fb11d83821f8ba9",
+        "passed": true,
+        "observed_sha256": "fa32e13c2a45a1a4f0565dcc832a52d1f1697a3b87141c940fb11d83821f8ba9"
+      },
+      "external-evidence/node-clipboard-generator-publication-inputs-20261210.json": {
+        "expected_sha256": "2ebda515035ee37861f9422551be3c9f4ffe26b617069540c59ced9c96ea51d2",
+        "passed": true,
+        "observed_sha256": "2ebda515035ee37861f9422551be3c9f4ffe26b617069540c59ced9c96ea51d2"
+      },
+      "external-evidence/node-clipboard-generator-publication-review-20261210.json": {
+        "expected_sha256": "b21a258382020c1a86ad6901b7e02a33d2c00b4257345d11277fd692626b77b0",
+        "passed": true,
+        "observed_sha256": "b21a258382020c1a86ad6901b7e02a33d2c00b4257345d11277fd692626b77b0"
+      },
+      "external-evidence/node-clipboard-generator-issue-readback-20261210.json": {
+        "expected_sha256": "2395e99ec23d866e7d7a96e434c384c139d73b56bb89b9a3ae696fb73ab702b0",
+        "passed": true,
+        "observed_sha256": "2395e99ec23d866e7d7a96e434c384c139d73b56bb89b9a3ae696fb73ab702b0"
+      },
+      "external-evidence/node-clipboard-generator-publication-body-20261210.md": {
+        "expected_sha256": "bd9063238ab92f21c59c6fbba33ab54757b05b90155181969089c50f8ae44fe9",
+        "passed": true,
+        "observed_sha256": "bd9063238ab92f21c59c6fbba33ab54757b05b90155181969089c50f8ae44fe9"
+      }
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 14.79301485104952,
+    "plan_sha256": "a5ad9da5b30dbe059620d7f37fc3edfff3bd0874759028c09f008c04e41a7197",
+    "source_revision": "1a689dc96a12f928062254dc2f61ff6abc6f92ed",
+    "root": "external-evidence/node-clipboard-generator-eec3d85f15c04267be3655f885f9b849",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "849d13d9e23228f6e8935712ca26148933909190cffe68433f80e58b63812fbd",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "b57ac03a5db03ab15494ca60bcd5438e5c256348cc734a2f797f392de1f9994e",
+    "source_input_custody_unchanged": true
+  },
+  "actual_installed_before_state": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/node-clipboard-generator-baseline-installed-20261210/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/node_clipboard_generator_baseline_positive.py",
+      "external-evidence/node_clipboard_generator_baseline_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "wheel_sha256": "3991b232dcb58942635777e96ede53c8163c42ffe8039db2f274bf12696c5390",
+    "source_wheel_consumer_byte_matches": 2165,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "18fa4685d8504895c297084babba3c1a24eef4a4d27a84329d0ddf3ffea31b51",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "provider_errors": [],
+    "diagnostics": [
+      [
+        "node_clipboard_generator_baseline_negative.py",
+        4,
+        32,
+        "list-item"
+      ],
+      [
+        "node_clipboard_generator_baseline_negative.py",
+        5,
+        31,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "node_clipboard_generator_baseline_negative.py",
+        4,
+        32,
+        "list-item"
+      ],
+      [
+        "node_clipboard_generator_baseline_negative.py",
+        5,
+        31,
+        "arg-type"
+      ]
+    ],
+    "notes": [],
+    "unparsed_output_lines": [],
+    "positive_return_assertions": 3,
+    "static_argument_refusals": 2,
+    "selected_owners": [
+      "hou.Node.copyItemsToClipboard"
+    ],
+    "checker_runs": 1,
+    "native_runs": 0,
+    "builds": 0,
+    "installations": 0,
+    "source_changes": 0,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "source_shadow": false,
+    "preserved_profiles": {
+      "final": {
+        "report_file": "external-evidence/node-delete-empty-sequence-final-regression-installed-20261210/report.json",
+        "sha256": "d2eb0e7fd68570932db44f59569d8e886a5eac6912bae188ec0e752a60d0ade5"
+      },
+      "default": {
+        "report_file": "external-evidence/node-delete-empty-sequence-default-regression-installed-20261210/report.json",
+        "sha256": "b157d813a9f0f1fbed3fb4ce26661a0d412383db347f6dc9e68d75c48fbecef4"
+      }
+    },
+    "input_custody_unchanged": true,
+    "limits": "Actual installed-before static compatibility only on current3991ownwheel: list/tuple/explicit typed-list generator None assertions, two invalid input refusals. No successful native clipboard control or generator acceptance claim. Actualhou+hrecipesproviders and2165sourcewheelconsumerbytes. Two196-key26-provider reports reused unchanged, no profile/build/install/sourcechange.0new166/precision pending exact refusal and separate implementation proof; fulluniqueunknown4OPEN."
+  },
+  "actual_installed_focused_result": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/node-clipboard-generator-candidate-installed-20261210/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/node_clipboard_generator_positive.py",
+      "external-evidence/node_clipboard_generator_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "83677a0f13af2a505e769db04817e3232904e1a55a2118686bcea09ee18ee4eb",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "99de9764724c5f7f55d5dce6f4c84bb8d8ea81c61ba86b2f2e0c8f43574b22b3",
+    "diagnostics": [
+      [
+        "node_clipboard_generator_negative.py",
+        4,
+        32,
+        "list-item"
+      ],
+      [
+        "node_clipboard_generator_negative.py",
+        5,
+        31,
+        "arg-type"
+      ],
+      [
+        "node_clipboard_generator_negative.py",
+        7,
+        31,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "node_clipboard_generator_negative.py",
+        4,
+        32,
+        "list-item"
+      ],
+      [
+        "node_clipboard_generator_negative.py",
+        5,
+        31,
+        "arg-type"
+      ],
+      [
+        "node_clipboard_generator_negative.py",
+        7,
+        31,
+        "arg-type"
+      ]
+    ],
+    "positive_return_assertions": 2,
+    "static_argument_refusals": 3,
+    "candidate_existing_signature_improvements": 1,
+    "notes": [],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 1,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "preserved_installed_regressions": "Changed-wheel profiles run below after focused proof; previous wheel proof remains history only.",
+    "limits": "Actual installed static annotation/usage only:2None assertions on list/tuple,3invalidcontrols including explicitlytypedgenerator. No successful native clipboard use. Exact one-generator refusal proof reused0newnative.0new166/conditional1precision/links onlyaftergates. Both changed-wheel198-key profiles follow, fulluniqueunknown4OPEN.",
+    "input_custody_unchanged": true
+  },
+  "installation": {
+    "actor": "root",
+    "role": "pilot",
+    "status": "installed",
+    "authority": "Standing human authorization for generated local Houdini stubs in existing managed uv test environments; no third-party dependency selection.",
+    "wheel_sha256": "99de9764724c5f7f55d5dce6f4c84bb8d8ea81c61ba86b2f2e0c8f43574b22b3",
+    "managed_interpreter": "external-evidence/candidate/houdini/.venv/bin/python",
+    "environment_root": "external-evidence/candidate/houdini/.venv",
+    "include_system_site_packages": false,
+    "operator_text": "You should not ever have to ask me to install the packages that you produce a dynamic environment tool.",
+    "before": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "previous_wheel_sha256": "3991b232dcb58942635777e96ede53c8163c42ffe8039db2f274bf12696c5390",
+    "previous_wheel_consumer_byte_matches": 2165,
+    "command": [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--offline",
+      "--no-deps",
+      "--no-python-downloads",
+      "--reinstall-package",
+      "types-houdini",
+      "external-evidence/node-clipboard-generator-wheel-20261210/types_houdini-22.0.508.2-py3-none-any.whl"
+    ],
+    "returncode": 0,
+    "after": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "destination_identity_and_other_packages_unchanged": true,
+    "wheel_hash_unchanged": true,
+    "validation_passed": true,
+    "focused_report_sha256": "fdf697764084fd8daa8d2191373a83c5a39767accb36a08ec4d332b190b06707",
+    "profiles": {
+      "final": {
+        "passed": true,
+        "report_file": "external-evidence/node-clipboard-generator-final-regression-installed-20261210/report.json",
+        "report_sha256": "904f987a55c44f0ecd9c564641d4b5af18568818cc795ae4e79615ad1de534d9",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 198,
+        "all196prior_diagnostic_entries_preserved": true,
+        "checker_runs": 1,
+        "source_shadow": false
+      },
+      "default": {
+        "passed": true,
+        "report_file": "external-evidence/node-clipboard-generator-default-regression-installed-20261210/report.json",
+        "report_sha256": "c799e3026af86fbc23bdc0258b5b78509da9f11f68faeeaa3054b0c141e9fcc1",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 198,
+        "all196prior_diagnostic_entries_preserved": true,
+        "checker_runs": 1,
+        "source_shadow": false
+      }
+    },
+    "current_next_action": "Review source/evidence/map/README and derive current receipt facts once from actual results; deliver child above actual stack tip. Continue full public hou+pdg goal."
+  },
+  "wheel_checks": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "wheel": "external-evidence/node-clipboard-generator-wheel-20261210/types_houdini-22.0.508.2-py3-none-any.whl",
+    "wheel_sha256": "99de9764724c5f7f55d5dce6f4c84bb8d8ea81c61ba86b2f2e0c8f43574b22b3",
+    "source_revision": "1a689dc96a12f928062254dc2f61ff6abc6f92ed",
+    "source_branch": "houdini/node-clipboard-generator",
+    "outputs": {
+      "overlay": {
+        "relative": "annotations/hou.pyi",
+        "before": "external-evidence/node-clipboard-generator-wheel-20261210/overlay-before.pyi",
+        "before_sha256": "9b7154cac58a917e187efbc0016409038aef5cba708e115b3a8e139017330c2b",
+        "candidate": "external-evidence/node-clipboard-generator-wheel-20261210/overlay-candidate.pyi",
+        "candidate_sha256": "d62a14d13e0538e722a0022e6efc5f922838e82e1d01cb5155a073551d068e82"
+      },
+      "shipped": {
+        "relative": "stubs/hou-stubs/__init__.pyi",
+        "before": "external-evidence/node-clipboard-generator-wheel-20261210/shipped-before.pyi",
+        "before_sha256": "18fa4685d8504895c297084babba3c1a24eef4a4d27a84329d0ddf3ffea31b51",
+        "candidate": "external-evidence/node-clipboard-generator-wheel-20261210/shipped-candidate.pyi",
+        "candidate_sha256": "83677a0f13af2a505e769db04817e3232904e1a55a2118686bcea09ee18ee4eb"
+      }
+    },
+    "packaged_files": 2165,
+    "RECORD_entries_verified": 2168,
+    "changed_members": [
+      "hou-stubs/__init__.pyi",
+      "types_houdini-22.0.508.2.dist-info/RECORD"
+    ],
+    "all_package_bytes_match_source": true,
+    "selected_overlay_merge_report": "external-evidence/node-clipboard-generator-wheel-20261210/overlay-merge-report.json",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "conditional_existing_signature_improvements": 1,
+    "cumulative_newly_typed": 166,
+    "builds": 1,
+    "installations": 0,
+    "native_runs": 0,
+    "checker_runs": 0,
+    "build_identity": {
+      "executable": "managed-build-environment/bin/python",
+      "prefix": "managed-build-environment",
+      "base_prefix": "managed-cpython/cpython-3.14.8-linux-x86_64-gnu"
+    },
+    "plan_sha256": "6763062799fcf6a40cd6ffa8ecc18e3b85f268258a3065d12bcc193373c44df6",
+    "driver_sha256": "afac2314546df7c8c677c9a6779eb674c68c59b0405670aa7cb472c3e84685ea",
+    "limits": "One existing input precision only;0new166. Exact refusal-only generator and typed-list static baseline reused;0native/checker/install here. Two new caller keys, candidate focused/two198profiles pending; fulluniqueunknown4OPEN."
+  },
+  "preserved_installed_profiles": {
+    "final": {
+      "passed": true,
+      "report_file": "external-evidence/node-clipboard-generator-final-regression-installed-20261210/report.json",
+      "report_sha256": "904f987a55c44f0ecd9c564641d4b5af18568818cc795ae4e79615ad1de534d9",
+      "providers": 26,
+      "source_wheel_consumer_files": 2165,
+      "total_caller_keys": 198,
+      "all196prior_diagnostic_entries_preserved": true,
+      "checker_runs": 1,
+      "source_shadow": false
+    },
+    "default": {
+      "passed": true,
+      "report_file": "external-evidence/node-clipboard-generator-default-regression-installed-20261210/report.json",
+      "report_sha256": "c799e3026af86fbc23bdc0258b5b78509da9f11f68faeeaa3054b0c141e9fcc1",
+      "providers": 26,
+      "source_wheel_consumer_files": 2165,
+      "total_caller_keys": 198,
+      "all196prior_diagnostic_entries_preserved": true,
+      "checker_runs": 1,
+      "source_shadow": false
+    }
+  },
+  "prior_owner_evidence_and_boundaries": {
+    "target_native_evidence_ref": null,
+    "target_static_evidence_ref": null,
+    "remaining_boundary": {
+      "owner": "annotations/hou.pyi",
+      "needed": [
+        "validate matching installed-package callers on build 508",
+        "observe bounded build-508 runtime behavior"
+      ],
+      "other_usage_branches": "unvalidated"
+    }
+  },
+  "counts": {
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 1,
+    "property_annotation_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 1,
+    "historical_installed_link_delta": 1,
+    "historical_native_links": 1271,
+    "historical_installed_links": 1325,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_native": 0,
+    "new_target_installed": 7,
+    "prior_public_cvar_lookup_domain_precision_projections": 1098,
+    "full_public_unique_owner_denominator": null,
+    "native_runs": 1,
+    "native_successful_children": 1,
+    "native_failed_parse_children": 0,
+    "native_target_calls": 1,
+    "native_setup_calls": 0,
+    "native_valid_control_calls": 0,
+    "native_expected_TypeError_calls": 1,
+    "native_target_returns": 0,
+    "native_successful_HOM_body_calls": 0,
+    "native_successful_clipboard_operations": 0,
+    "builds": 1,
+    "installations": 1,
+    "checker_runs": 4,
+    "failed_baseline_checks": 0,
+    "successful_baseline_checks": 1,
+    "failed_prebuild_parser_attempts": 0
+  },
+  "completed_ratios": {
+    "corrected_existing_public_owners": "1/1",
+    "native_generator_refusal_observed": "1/1",
+    "completed_native_children": "1/1",
+    "successful_native_clipboard_operations": "0 (not admitted or tested)",
+    "native_unconsumed_generator_refusal": "1/1",
+    "installed_before_after_checks": "2/2",
+    "installed_sequence_None_assertions": "2/2 (static only)",
+    "installed_generator_refusal": "1/1",
+    "retained_invalid_argument_refusals": "2/2",
+    "focused_provider_paths": "2/2",
+    "source_wheel_installed_files": "2165/2165",
+    "preserved_installed_profiles": "2/2",
+    "caller_keys_per_profile": "198/198",
+    "prior_caller_keys_preserved_per_profile": "196/196",
+    "providers_per_profile": "26/26"
+  },
+  "limits": [
+    "One existing input annotation now requires Sequence[NetworkMovableItem] for hou.Node.copyItemsToClipboard. The required positional-only argument, element type, None return and every unrelated shipped AST node are preserved by the existing selected merger and independent full AST comparison. This is one existing-signature correction, zero newly typed owners and 166 cumulative first-time typed owners.",
+    "One licensed two-core child verified the exact public wrapper and receiver, extension and loaded CPython provider, live generator sequence slot, exact C predicate and absence of a SWIG pointer attribute. Its only target call raised the exact argument-2 vector TypeError without advancing the deliberately raising generator. Scene, items, selections, public groups, node errors/warnings, contexts, dirty state, environment, owned files, source identities, process cleanup and license restoration passed. This is refusal before the HOM operation, with zero successful HOM-body or clipboard operations. No list, tuple, default, None or nonempty clipboard control ran. Public group queries omit internal groups; successful clipboard calls remain held. There is no universal custom-Sequence, nonempty-copy or clipboard-isolation claim.",
+    "The actual installed-before wheel accepted the typed generator in a static None assertion and rejected two invalid item/scalar inputs. The candidate installed wheel keeps two list/tuple None assertions and rejects those two inputs plus the generator. These are static caller checks, not clipboard execution. Four checker processes comprise before, focused after and two preserved profiles; no failed baseline or repeated native run occurred.",
+    "One generated own wheel was built and installed offline without dependencies through uv with its explicit prepared consumer interpreter. System packages are disabled and unrelated package identities remain unchanged. All 2,165 source/wheel/consumer files and 2,168 RECORD entries verify; only hou-stubs and RECORD changed and public exports are preserved. Actual hou and hrecipes.rtypes providers were checked. Both installed profiles retain every one of 196 previous caller keys and exact diagnostics and add two current keys, for 198 keys and 26 providers each. Source-shadow checks earn no installed credit; selected overlay reproduction is not full SDK generation closure.",
+    "One explicitly labeled native refusal link and one installed static link attach through the existing ApexNode.copyItemsToClipboard historical row to the canonical Node owner: 1,271 native and 1,325 installed historical links. These are separate from the one precision correction, 166 first-time typed owners, 1,098 prior cvar projections and the unknown full public unique denominator. The frozen 499 disposition cohort is not 499 missing annotations; 498 unresolved historical identities and all four milestones remain open.",
+    "Current receipt facts derive once from actual reports and explicit compatibility aliases. Unspecified current fields must be classified before writing; immutable history and operator authority remain exact. The finite receipt drift prevention is UNPROVEN without an untouched holdout. No native or checker run is repeated for receipt changes."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/node-clipboard-generator-publication-inputs-20261210.json": "2ebda515035ee37861f9422551be3c9f4ffe26b617069540c59ced9c96ea51d2",
+    "external-evidence/node-clipboard-generator-publication-review-20261210.json": "b21a258382020c1a86ad6901b7e02a33d2c00b4257345d11277fd692626b77b0",
+    "external-evidence/node-clipboard-generator-issue-readback-20261210.json": "2395e99ec23d866e7d7a96e434c384c139d73b56bb89b9a3ae696fb73ab702b0",
+    "external-evidence/node-clipboard-generator-inputs-20261210.json": "a5ad9da5b30dbe059620d7f37fc3edfff3bd0874759028c09f008c04e41a7197",
+    "external-evidence/node-clipboard-generator-execution-inputs-20261210.json": "a2515b85e480061523882e3503d269893087777ad5072dfad6dedd199b692861",
+    "external-evidence/node-clipboard-generator-native-execution-review-20261210.json": "930de35f24ee99cc0f6f84b863f14674c5891ec6f562f2151a53f514d03ffa32",
+    "external-evidence/node-clipboard-generator-native-run-result-20261210.json": "76e12e31d05022cfef14542047e84fbb6d3144b8ebc0f19281f3f6f15d62cc5c",
+    "external-evidence/node-clipboard-generator-baseline-inputs-20261210.json": "b618af9bbd1f0ecc2cdd5cc7fea07558fe37b696619284d71c97798727459ef3",
+    "external-evidence/node-clipboard-generator-baseline-execution-review-20261210.json": "1c05f28ea49f5bf5612af701e060dbe9cc28c8f8458999c4aeea313dc0f3104d",
+    "external-evidence/node-clipboard-generator-implementation-inputs-20261210.json": "6763062799fcf6a40cd6ffa8ecc18e3b85f268258a3065d12bcc193373c44df6",
+    "external-evidence/node-clipboard-generator-implementation-review-20261210.json": "980476e4c1c3e04fc33b049d02d8729ca43d59e4003dd16aa8b2e60bdbc37d16",
+    "external-evidence/node-clipboard-generator-wheel-checks-20261210.json": "324bc41b1a5a47738f2d15ff31dad6dc9f3c169084fca467ab1961973ece7d95",
+    "external-evidence/node-clipboard-generator-candidate-installed-inputs-20261210.json": "005fc0664a46a334fc8276a51b9cfd48e7381c6cfa05dd8cf3e008a76b0d1cb8",
+    "external-evidence/node-clipboard-generator-candidate-installed-execution-review-20261210.json": "937eb8b25ebe4e71d213fa0160f89dd736d3ad01b3f2daed8a82f2c291662c12",
+    "external-evidence/node-clipboard-generator-install-20261210.json": "1d9362b9f63a4e433c3e3cca0109d1d1b1a8838cf6162db26cc914ad71b13514",
+    "external-evidence/node-clipboard-generator-installed-outcomes-20261210.json": "886b73ea1b4dd4955bc3f7105c8eab63711cb6613216b838bb409aeb158729ed",
+    "external-evidence/node-clipboard-generator-outcome-review-20261210.json": "0f95a9f42f32408451ecf8cfa54f60742ef149c36723c2c343709283a9340ea1",
+    "external-evidence/node-clipboard-generator-eec3d85f15c04267be3655f885f9b849/native.json": "db8d75ab0b3fe77f410d91e6cd4efd49a3639f49ce5adffc09785faa43cea8f5",
+    "external-evidence/node-clipboard-generator-eec3d85f15c04267be3655f885f9b849/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/node-clipboard-generator-eec3d85f15c04267be3655f885f9b849/receipt.json": "b57ac03a5db03ab15494ca60bcd5438e5c256348cc734a2f797f392de1f9994e",
+    "external-evidence/node-clipboard-generator-baseline-installed-20261210/report.json": "a82887091e7cd17825922a35ac0dd0c66bd0baa39bf9d2f7c077a60074aa3325",
+    "external-evidence/node-clipboard-generator-baseline-installed-20261210/stdout": "e6d6c450ef47127932e9d305358482f2cb01f88591dde55d259a639f311cb450",
+    "external-evidence/node-clipboard-generator-baseline-installed-20261210/stderr": "9af1861a358346815b45061692bc341302f435478339bc620eca42a366560b90",
+    "external-evidence/node-clipboard-generator-baseline-installed-20261210/process.json": "c2ecc3702c41cd3c3778b66db3c120dcfa20e481d4bf0f8d3c389a29833c86b9",
+    "external-evidence/node-clipboard-generator-candidate-installed-20261210/report.json": "fdf697764084fd8daa8d2191373a83c5a39767accb36a08ec4d332b190b06707",
+    "external-evidence/node-clipboard-generator-candidate-installed-20261210/stdout": "df2d5874e5cb64a95e9d7ca48acb2a44b37fc8bc626e9aba85deb9a6a3ee56ee",
+    "external-evidence/node-clipboard-generator-candidate-installed-20261210/stderr": "0ae779b5b5d9ac1f97edd09e326fb4d1ef3967d72f2f924b171836a3cf42533c",
+    "external-evidence/node-clipboard-generator-candidate-installed-20261210/process.json": "332909001d3cee8ec1d82594fb3b15408472b47c7705e329dfe70bf129c79263",
+    "external-evidence/node-clipboard-generator-final-regression-installed-20261210/report.json": "904f987a55c44f0ecd9c564641d4b5af18568818cc795ae4e79615ad1de534d9",
+    "external-evidence/node-clipboard-generator-default-regression-installed-20261210/report.json": "c799e3026af86fbc23bdc0258b5b78509da9f11f68faeeaa3054b0c141e9fcc1",
+    "external-evidence/node-clipboard-generator-wheel-20261210/overlay-merge-report.json": "965ec29f23b2dfb7dd46b1c82f38bd40b7de375f1050de2b41081c033f8d0372",
+    "external-evidence/node-clipboard-generator-wheel-20261210/source-projections.json": "8ee1e77b2345877db7a3c13720637a64e19a7930bfc0b674819adf12b4f9e99f",
+    "external-evidence/node-clipboard-generator-wheel-20261210/overlay-before.pyi": "9b7154cac58a917e187efbc0016409038aef5cba708e115b3a8e139017330c2b",
+    "external-evidence/node-clipboard-generator-wheel-20261210/shipped-before.pyi": "18fa4685d8504895c297084babba3c1a24eef4a4d27a84329d0ddf3ffea31b51",
+    "external-evidence/node_clipboard_generator_native.py": "4e99b45b13872dcbe677ffa5cd601e0b967b1b08a244e721dcebc0f7fc669a66",
+    "external-evidence/run_node_clipboard_generator_native.py": "849d13d9e23228f6e8935712ca26148933909190cffe68433f80e58b63812fbd",
+    "external-evidence/check_node_clipboard_generator_baseline.py": "06786d38688df7ba2afde227c70b5d11be235f7d78db8f3d1fa4f9154d41b3da",
+    "external-evidence/node_clipboard_generator_baseline_positive.py": "bca1a1a8ca1da627dc448f7e0fd1b11bd1150c9024838b1eae0a6a35955d3514",
+    "external-evidence/node_clipboard_generator_baseline_negative.py": "e81b8aa57b733a745b110920c627f77957d2ea5f11f2235a626eb38ebdca41bb",
+    "external-evidence/node_clipboard_generator_positive.py": "8ef9fd8380fcaa548b275f0f8b2c023e9252d4ab6d07556851c344919473d8b8",
+    "external-evidence/node_clipboard_generator_negative.py": "b019dcf468cfb92a8a1cfa244dcae494edff36b1a82a1d2a939ab3989c12ead7",
+    "external-evidence/project_node_clipboard_generator.py": "f5065a02934e086b5d05d1620128e3aad4647fdc09550466e0377dcc03473203",
+    "external-evidence/project_node_clipboard_generator_candidate.py": "85fa06f77bbfdbdb0ed1841a52a605c4a34951d969023885abb05903caf84c2f",
+    "external-evidence/implement_node_clipboard_generator.py": "afac2314546df7c8c677c9a6779eb674c68c59b0405670aa7cb472c3e84685ea",
+    "external-evidence/install_and_check_node_clipboard_generator.py": "db17e390f2f0c65e096574dc0b4dd45fd9c0c85090ed743a2d2cf83645bcab54",
+    "external-evidence/external-evidence/post-node-delete-clipboard-precision-question-20261210.json": "77ed356b3b7674cb871079619ba0b6e7a4d974f53b3bee0b0630e99b3aede334",
+    "external-evidence/external-evidence/node-clipboard-destination-prerequisite-review-20261210.json": "a5768822639e41c0273d5061117458235e832a98bea92408e46b237670b7bab7",
+    "external-evidence/external-evidence/node-clipboard-conversion-before-effect-assessment-20261210.json": "a5f3a0f61c39dad8027d8db5c691ba56ec3558515c2f47af0fa131f51a3146b5",
+    "external-evidence/external-evidence/node-clipboard-conversion-before-effect-review-20261210.json": "1d73af38dc58763f8db0d124e3c30e6beccd20bc1b107016b24bd07b961d14be",
+    "houdini/annotation_overlays.py": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1",
+    "external-evidence/record_node_clipboard_generator.py": "6c1bd411a83e44f34119561621fc414000099a30937d0a629256b5f1cbb8ac1d"
+  },
+  "next_action": "Reassess a concrete annotation-precision or public-discovery gap before another already-correct usage family. Keep the clipboard conversion refusal and installed results without replay; successful clipboard controls remain held by the internal-group/destination boundary. Full public unique inventory and all four completion milestones remain open. The 32 shared loaded binding groups are already reconciled; retain the graphical Qt provider prerequisite and compiled/lazy/dynamic discovery limits, without generic recensus or inherited-signature typing credit. Continue autonomously with sole source custody and existing medium review."
+}

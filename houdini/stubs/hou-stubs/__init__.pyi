@@ -13868,7 +13868,7 @@ class Node(NetworkMovableItem):
 
 
         """
-    def copyItemsToClipboard(self, items: Iterable[NetworkMovableItem], /) -> None:
+    def copyItemsToClipboard(self, items: Sequence[NetworkMovableItem], /) -> None:
         """
 
         copyItemsToClipboard(self, items)
