@@ -23847,7 +23847,7 @@ class AgentRig:
 
 
         """
-    def setRestLocalTransforms(self, xforms: typing.Iterable[Matrix4]) -> None:
+    def setRestLocalTransforms(self, xforms: Sequence[Matrix4]) -> None:
         """
 
         setRestLocalTransforms(self, xforms)
@@ -34433,7 +34433,7 @@ class crowds:
 
         '''
     @staticmethod
-    def computeLocalTransforms(rig: AgentRig, world_xforms: typing.Iterable[Matrix4]) -> Tuple[Matrix4, ...]:
+    def computeLocalTransforms(rig: AgentRig, world_xforms: Sequence[Matrix4]) -> Tuple[Matrix4, ...]:
         """
 
         computeLocalTransforms(self, rig, xforms) -> tuple of hou.Matrix4
@@ -34453,7 +34453,7 @@ class crowds:
 
         """
     @staticmethod
-    def computeWorldTransforms(rig: AgentRig, local_xforms: typing.Iterable[Matrix4]) -> Tuple[Matrix4, ...]:
+    def computeWorldTransforms(rig: AgentRig, local_xforms: Sequence[Matrix4]) -> Tuple[Matrix4, ...]:
         """
 
         computeWorldTransforms(self, rig, xforms) -> tuple of hou.Matrix4
@@ -57323,7 +57323,7 @@ class hmath:
 
         """
     @staticmethod
-    def slerpTransforms(xforms: typing.Iterable[Matrix4], input_weights: _FloatSequence, normalize_weigths: bool = True, slerp_method: Literal[0, 1] | bool = 1, slerp_flip_mehtod: Literal[0, 1] | bool = 1) -> Matrix4:
+    def slerpTransforms(xforms: Sequence[Matrix4], input_weights: _FloatSequence, normalize_weigths: bool = True, slerp_method: Literal[0, 1] | bool = 1, slerp_flip_mehtod: Literal[0, 1] | bool = 1) -> Matrix4:
         """
 
         slerpTransforms( xforms, input_weights, normalize_weights, slerp_method,
