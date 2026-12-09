@@ -23048,7 +23048,7 @@ class AgentClip:
 
 
         """
-    def setLocalTransforms(self, sample: int, xforms: typing.Iterable[Matrix4]) -> None:
+    def setLocalTransforms(self, sample: int, xforms: Sequence[Matrix4]) -> None:
         """
 
         setLocalTransforms(self, sample, xforms)
