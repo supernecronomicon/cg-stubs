@@ -1,0 +1,1352 @@
+{
+  "schema": 1,
+  "actor": "root",
+  "role": "pilot",
+  "version": "22.0.508",
+  "task": "Check dictionaries for folder tabs and dialog-script tags",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/705",
+  "passed": true,
+  "source_revision": "c6a6388346ff3db9517a3bce0858bebadff29920",
+  "selected_public_owners": [
+    "hou.FolderParmTemplate.__init__",
+    "hou.ParmTemplateGroup.asDialogScript"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "2d8f54dcd3292c94edc6b90ce072dd4d2dfe54508776246b39ce2b3545802b90",
+    "plan_sha256": "02c5149357114413cc72f52aa385bdc60d03460c9955a7a147bb182da5f815e8",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "FolderParmTemplate.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "FolderParmTemplate_swiginit": {
+        "builtin_target": true
+      },
+      "ParmTemplateGroup.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "ParmTemplateGroup_swiginit": {
+        "builtin_target": true
+      },
+      "FolderParmTemplate.tabConditionals": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "ParmTemplateGroup.asDialogScript": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "ParmTemplateGroup.entries": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "EnumValue.__eq__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "EnumValue.__hash__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "EnumValue.name": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "observations": [
+      {
+        "owner": "hou.FolderParmTemplate.__init__",
+        "parameter": "tab_conditionals",
+        "label": "dictionary",
+        "argument_kind": "builtins.dict",
+        "expectation": "required_return",
+        "same_entry_control": {
+          "hou.parmCondType.DisableWhen": "{ enablefeature == 1 count > 10 }"
+        },
+        "observed_kind": "return",
+        "return_kind": "hou.FolderParmTemplate",
+        "raw_return_capture": {
+          "type": "hou.FolderParmTemplate",
+          "complete": false,
+          "limit": "Opaque object: no repr, arbitrary iterator, attribute walk or undocumented SDK call."
+        },
+        "readback_binding": {
+          "exact_bound_method": true,
+          "same_receiver": true,
+          "declared_function": true
+        },
+        "raw_tab_conditions_capture": {
+          "type": "builtins.dict",
+          "length": 1,
+          "items": [
+            {
+              "key": {
+                "type": "hou.EnumValue",
+                "public_enum_name": "DisableWhen",
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "{ enablefeature == 1 count > 10 }"
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "stored_tab_conditions": {
+          "hou.parmCondType.DisableWhen": "{ enablefeature == 1 count > 10 }"
+        },
+        "exact_readback": true,
+        "return_capture": {
+          "type": "hou.FolderParmTemplate",
+          "tab_conditionals": {
+            "hou.parmCondType.DisableWhen": "{ enablefeature == 1 count > 10 }"
+          },
+          "complete": true
+        },
+        "input_preserved": true
+      },
+      {
+        "owner": "hou.FolderParmTemplate.__init__",
+        "parameter": "tab_conditionals",
+        "label": "dictionary_subclass",
+        "argument_kind": "__main__.main.<locals>.MapDictionary",
+        "expectation": "required_return",
+        "same_entry_control": {
+          "hou.parmCondType.DisableWhen": "{ enablefeature == 1 count > 10 }"
+        },
+        "observed_kind": "return",
+        "return_kind": "hou.FolderParmTemplate",
+        "raw_return_capture": {
+          "type": "hou.FolderParmTemplate",
+          "complete": false,
+          "limit": "Opaque object: no repr, arbitrary iterator, attribute walk or undocumented SDK call."
+        },
+        "readback_binding": {
+          "exact_bound_method": true,
+          "same_receiver": true,
+          "declared_function": true
+        },
+        "raw_tab_conditions_capture": {
+          "type": "builtins.dict",
+          "length": 1,
+          "items": [
+            {
+              "key": {
+                "type": "hou.EnumValue",
+                "public_enum_name": "DisableWhen",
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "{ enablefeature == 1 count > 10 }"
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "stored_tab_conditions": {
+          "hou.parmCondType.DisableWhen": "{ enablefeature == 1 count > 10 }"
+        },
+        "exact_readback": true,
+        "return_capture": {
+          "type": "hou.FolderParmTemplate",
+          "tab_conditionals": {
+            "hou.parmCondType.DisableWhen": "{ enablefeature == 1 count > 10 }"
+          },
+          "complete": true
+        },
+        "input_preserved": true
+      },
+      {
+        "owner": "hou.FolderParmTemplate.__init__",
+        "parameter": "tab_conditionals",
+        "label": "read_only_proxy",
+        "argument_kind": "builtins.mappingproxy",
+        "expectation": "observe",
+        "same_entry_control": {
+          "hou.parmCondType.DisableWhen": "{ enablefeature == 1 count > 10 }"
+        },
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exception_module": "builtins",
+        "exception_message": "in method 'new_FolderParmTemplate', argument 12 of type 'std::map< HOM_EnumValue *,std::string,std::less< HOM_EnumValue * >,std::allocator< std::pair< HOM_EnumValue *const,std::string > > > const &'",
+        "input_preserved": true
+      },
+      {
+        "owner": "hou.FolderParmTemplate.__init__",
+        "parameter": "tab_conditionals",
+        "label": "user_dictionary",
+        "argument_kind": "collections.UserDict",
+        "expectation": "observe",
+        "same_entry_control": {
+          "hou.parmCondType.DisableWhen": "{ enablefeature == 1 count > 10 }"
+        },
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exception_module": "builtins",
+        "exception_message": "in method 'new_FolderParmTemplate', argument 12 of type 'std::map< HOM_EnumValue *,std::string,std::less< HOM_EnumValue * >,std::allocator< std::pair< HOM_EnumValue *const,std::string > > > const &'",
+        "input_preserved": true
+      },
+      {
+        "owner": "hou.FolderParmTemplate.__init__",
+        "parameter": "tab_conditionals",
+        "label": "omitted_default",
+        "argument_kind": "omitted",
+        "expectation": "required_return",
+        "same_entry_control": null,
+        "observed_kind": "return",
+        "return_kind": "hou.FolderParmTemplate",
+        "raw_return_capture": {
+          "type": "hou.FolderParmTemplate",
+          "complete": false,
+          "limit": "Opaque object: no repr, arbitrary iterator, attribute walk or undocumented SDK call."
+        },
+        "readback_binding": {
+          "exact_bound_method": true,
+          "same_receiver": true,
+          "declared_function": true
+        },
+        "raw_tab_conditions_capture": {
+          "type": "builtins.dict",
+          "length": 0,
+          "items": [],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "stored_tab_conditions": {},
+        "exact_readback": true,
+        "return_capture": {
+          "type": "hou.FolderParmTemplate",
+          "tab_conditionals": {},
+          "complete": true
+        }
+      },
+      {
+        "owner": "hou.ParmTemplateGroup.asDialogScript",
+        "parameter": "script_tags",
+        "label": "dictionary",
+        "argument_kind": "builtins.dict",
+        "expectation": "required_return",
+        "same_entry_control": {
+          "typing_header_marker": "map-contract"
+        },
+        "target_binding": {
+          "exact_bound_method": true,
+          "same_receiver": true,
+          "declared_function": true
+        },
+        "observed_kind": "return",
+        "return_kind": "builtins.str",
+        "raw_return_capture": {
+          "type": "builtins.str",
+          "payload": {
+            "type": "str",
+            "value": "{\n    name\tparameters\n    parmtag\t{ \"typing_header_marker\" \"map-contract\" }\n}\n"
+          },
+          "complete": true
+        },
+        "return_capture": {
+          "type": "builtins.str",
+          "value": "{\n    name\tparameters\n    parmtag\t{ \"typing_header_marker\" \"map-contract\" }\n}\n",
+          "complete": true
+        },
+        "header_marker_count": 1,
+        "header_value_count": 1,
+        "parmtag_count": 1,
+        "input_preserved": true
+      },
+      {
+        "owner": "hou.ParmTemplateGroup.asDialogScript",
+        "parameter": "script_tags",
+        "label": "dictionary_subclass",
+        "argument_kind": "__main__.main.<locals>.MapDictionary",
+        "expectation": "required_return",
+        "same_entry_control": {
+          "typing_header_marker": "map-contract"
+        },
+        "target_binding": {
+          "exact_bound_method": true,
+          "same_receiver": true,
+          "declared_function": true
+        },
+        "observed_kind": "return",
+        "return_kind": "builtins.str",
+        "raw_return_capture": {
+          "type": "builtins.str",
+          "payload": {
+            "type": "str",
+            "value": "{\n    name\tparameters\n    parmtag\t{ \"typing_header_marker\" \"map-contract\" }\n}\n"
+          },
+          "complete": true
+        },
+        "return_capture": {
+          "type": "builtins.str",
+          "value": "{\n    name\tparameters\n    parmtag\t{ \"typing_header_marker\" \"map-contract\" }\n}\n",
+          "complete": true
+        },
+        "header_marker_count": 1,
+        "header_value_count": 1,
+        "parmtag_count": 1,
+        "input_preserved": true
+      },
+      {
+        "owner": "hou.ParmTemplateGroup.asDialogScript",
+        "parameter": "script_tags",
+        "label": "read_only_proxy",
+        "argument_kind": "builtins.mappingproxy",
+        "expectation": "observe",
+        "same_entry_control": {
+          "typing_header_marker": "map-contract"
+        },
+        "target_binding": {
+          "exact_bound_method": true,
+          "same_receiver": true,
+          "declared_function": true
+        },
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exception_module": "builtins",
+        "exception_message": "in method 'ParmTemplateGroup_asDialogScript', argument 6 of type 'std::map< std::string,std::string,std::less< std::string >,std::allocator< std::pair< std::string const,std::string > > > const &'",
+        "input_preserved": true
+      },
+      {
+        "owner": "hou.ParmTemplateGroup.asDialogScript",
+        "parameter": "script_tags",
+        "label": "user_dictionary",
+        "argument_kind": "collections.UserDict",
+        "expectation": "observe",
+        "same_entry_control": {
+          "typing_header_marker": "map-contract"
+        },
+        "target_binding": {
+          "exact_bound_method": true,
+          "same_receiver": true,
+          "declared_function": true
+        },
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exception_module": "builtins",
+        "exception_message": "in method 'ParmTemplateGroup_asDialogScript', argument 6 of type 'std::map< std::string,std::string,std::less< std::string >,std::allocator< std::pair< std::string const,std::string > > > const &'",
+        "input_preserved": true
+      },
+      {
+        "owner": "hou.ParmTemplateGroup.asDialogScript",
+        "parameter": "script_tags",
+        "label": "omitted_default",
+        "argument_kind": "omitted",
+        "expectation": "required_return",
+        "same_entry_control": null,
+        "target_binding": {
+          "exact_bound_method": true,
+          "same_receiver": true,
+          "declared_function": true
+        },
+        "observed_kind": "return",
+        "return_kind": "builtins.str",
+        "raw_return_capture": {
+          "type": "builtins.str",
+          "payload": {
+            "type": "str",
+            "value": "{\n    name\tparameters\n}\n"
+          },
+          "complete": true
+        },
+        "return_capture": {
+          "type": "builtins.str",
+          "value": "{\n    name\tparameters\n}\n",
+          "complete": true
+        },
+        "header_marker_count": 0,
+        "header_value_count": 0,
+        "parmtag_count": 0
+      }
+    ],
+    "cleanup": {
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "hip_dirty_preserved": true,
+      "environment_unchanged": true,
+      "owned_reference_list_cleared": true,
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true,
+      "errors": []
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "target_calls": 10,
+    "scene_mutating_setup_calls": 0,
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "condition_enum_binding": {
+      "public_EnumValue": true,
+      "same_native_cvar_value": true,
+      "public_name": true
+    },
+    "setup_calls": 1,
+    "setup_observations": [
+      {
+        "owner": "hou.ParmTemplateGroup.__init__",
+        "observed_kind": "return",
+        "return_kind": "hou.ParmTemplateGroup",
+        "raw_return_capture": {
+          "type": "hou.ParmTemplateGroup",
+          "complete": false,
+          "limit": "Opaque object: no repr, arbitrary iterator, attribute walk or undocumented SDK call."
+        },
+        "complete": true
+      }
+    ],
+    "group_entries_before_raw": {
+      "type": "builtins.tuple",
+      "length": 0,
+      "items": [],
+      "complete": true,
+      "capture_limit": "First64entries/depth8; exact built-in containers only."
+    },
+    "support_group_entry_reads": 2,
+    "constructor_bindings": {
+      "FolderParmTemplate": {
+        "public_class": true,
+        "public_module": true,
+        "public_name": true,
+        "exact_declared_init": true
+      },
+      "ParmTemplateGroup": {
+        "public_class": true,
+        "public_module": true,
+        "public_name": true,
+        "exact_declared_init": true
+      }
+    },
+    "all_supplied_inputs_preserved": true,
+    "script_dictionary_subclass_output_exact": true,
+    "group_entries_after_raw": {
+      "type": "builtins.tuple",
+      "length": 0,
+      "items": [],
+      "complete": true,
+      "capture_limit": "First64entries/depth8; exact built-in containers only."
+    },
+    "group_entries_preserved": true,
+    "successful_returns": 6,
+    "TypeError_refusals": 4,
+    "per_owner": {
+      "hou.FolderParmTemplate.__init__": {
+        "target_calls": 5,
+        "successful_returns": 3,
+        "TypeError_refusals": 2,
+        "mapping_observations": {
+          "read_only_proxy": "exception",
+          "user_dictionary": "exception"
+        },
+        "broad_mapping_acceptance_observed": false,
+        "annotation_mismatch_confirmed": true
+      },
+      "hou.ParmTemplateGroup.asDialogScript": {
+        "target_calls": 5,
+        "successful_returns": 3,
+        "TypeError_refusals": 2,
+        "mapping_observations": {
+          "read_only_proxy": "exception",
+          "user_dictionary": "exception"
+        },
+        "broad_mapping_acceptance_observed": false,
+        "annotation_mismatch_confirmed": true
+      }
+    },
+    "broad_mapping_acceptance_observed": false,
+    "annotation_mismatch_confirmed": true,
+    "diagnostic_conclusive": true,
+    "diagnostic_limit": "Two independently bound public map arguments, five cases each,10targets1empty-group setup/zero scene mutation. Required dict/subclass/default controls; either proxy/UserDict acceptance defeats narrowing per owner. Actual enum-key tab readbacks and complete dialog-script strings/marker counts/equal dict-subclass strings recorded; no guessed menu tokens or script parser. Supplied inputs and empty group entries preserved. Raw target returns, tab maps and setup/support reads captured before assertions; exact primitives/bytes/container entries and enum names retained, opaque or depth/size-limited captures explicitly incomplete without unsafe traversal. No condition evaluation, scene/UI/cook/assets/other Mapping/keys/rules/direct __init__None/full-generation/discovery proof. Prior conditionals/tags behavior supplies no result.",
+    "input_preservation": {
+      "houdini/annotations/hou.pyi": {
+        "expected_sha256": "dce8f5c38f1601f2c500ee0489d370c45d08d4ed6755c133ef39c7e2b582f6a1",
+        "observed_sha256": "dce8f5c38f1601f2c500ee0489d370c45d08d4ed6755c133ef39c7e2b582f6a1",
+        "passed": true
+      },
+      "houdini/stubs/hou-stubs/__init__.pyi": {
+        "expected_sha256": "3a94f7d0ee896b6e983aa6d08853d4b2486e5559334d67721e57da6042fc5970",
+        "observed_sha256": "3a94f7d0ee896b6e983aa6d08853d4b2486e5559334d67721e57da6042fc5970",
+        "passed": true
+      },
+      "repository/docs/adr/0001-houdini-integration.md": {
+        "expected_sha256": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471",
+        "observed_sha256": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471",
+        "passed": true
+      },
+      "external-evidence/external-evidence/remaining-template-map-arguments-selection-20261210.json": {
+        "expected_sha256": "61f64a314bb2c380270e6d6c1cbe1d6e8720dd8cca990bfc913ae73e39f09387",
+        "observed_sha256": "61f64a314bb2c380270e6d6c1cbe1d6e8720dd8cca990bfc913ae73e39f09387",
+        "passed": true
+      },
+      "external-evidence/external-evidence/remaining-template-map-arguments-source-leads-20261210.json": {
+        "expected_sha256": "324506eb214574e38ef32e0e3a4bb766e1e255ad9f979999c44cf8770e636f86",
+        "observed_sha256": "324506eb214574e38ef32e0e3a4bb766e1e255ad9f979999c44cf8770e636f86",
+        "passed": true
+      },
+      "external-evidence/remaining-template-map-arguments-publication-inputs-20261210.json": {
+        "expected_sha256": "e895be744ece186d68d55dea677709ceab710500fdd1cfa4d7f28d524fc2bcd5",
+        "observed_sha256": "e895be744ece186d68d55dea677709ceab710500fdd1cfa4d7f28d524fc2bcd5",
+        "passed": true
+      },
+      "external-evidence/remaining-template-map-arguments-publication-review-20261210.json": {
+        "expected_sha256": "87b24bc66613687fb17875bb6a37c3864964f14c36e60d5e6f1c0142d4f7c01e",
+        "observed_sha256": "87b24bc66613687fb17875bb6a37c3864964f14c36e60d5e6f1c0142d4f7c01e",
+        "passed": true
+      },
+      "external-evidence/remaining-template-map-arguments-issue-readback-20261210.json": {
+        "expected_sha256": "d7e7274a7bf9b3dd3681199ca2eee9b77e411d468bf2e01fb63f21d90e9fb249",
+        "observed_sha256": "d7e7274a7bf9b3dd3681199ca2eee9b77e411d468bf2e01fb63f21d90e9fb249",
+        "passed": true
+      },
+      "external-evidence/remaining-template-map-arguments-publication-body-20261210.md": {
+        "expected_sha256": "15bd3a81e8972fd2c724d91baf17d62f7a94eee924d86106448a527908281703",
+        "observed_sha256": "15bd3a81e8972fd2c724d91baf17d62f7a94eee924d86106448a527908281703",
+        "passed": true
+      },
+      "external-evidence/prepare_remaining_template_map_packets.py": {
+        "expected_sha256": "9004dfa056c619e795fdde23f29da65243096ca890c45dac4a04401b344b6042",
+        "observed_sha256": "9004dfa056c619e795fdde23f29da65243096ca890c45dac4a04401b344b6042",
+        "passed": true
+      },
+      "houdini/tests/integration/hou_retained_cleanup_native.py": {
+        "expected_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+        "observed_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+        "passed": true
+      },
+      "external-evidence/remaining_template_map_arguments_native.py": {
+        "expected_sha256": "2d8f54dcd3292c94edc6b90ce072dd4d2dfe54508776246b39ce2b3545802b90",
+        "observed_sha256": "2d8f54dcd3292c94edc6b90ce072dd4d2dfe54508776246b39ce2b3545802b90",
+        "passed": true
+      },
+      "external-evidence/run_remaining_template_map_arguments_native.py": {
+        "expected_sha256": "4424e2ae3833ac2f0f4e3d4ccb12cbf06a2c5f14e7d667e4fb589f745a49946d",
+        "observed_sha256": "4424e2ae3833ac2f0f4e3d4ccb12cbf06a2c5f14e7d667e4fb589f745a49946d",
+        "passed": true
+      },
+      "external-evidence/run_ui_prerequisite.py": {
+        "expected_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124",
+        "observed_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124",
+        "passed": true
+      },
+      "agent-tools/houdini-licensed-run.py": {
+        "expected_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c",
+        "observed_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c",
+        "passed": true
+      },
+      "HFS/toolkit/include/HOM/HOM_FolderParmTemplate.h": {
+        "expected_sha256": "39f6eaa060d8d01736b7264986ccc75f5fdcf3e44c2ad97ddd7a47cb4fd95425",
+        "observed_sha256": "39f6eaa060d8d01736b7264986ccc75f5fdcf3e44c2ad97ddd7a47cb4fd95425",
+        "passed": true
+      },
+      "HFS/toolkit/include/HOM/HOM_ParmTemplateGroup.h": {
+        "expected_sha256": "cfa143de881ca2acbcd67f90cff88ef69abae1cb66f5086a37f6c37fb260e2bc",
+        "observed_sha256": "cfa143de881ca2acbcd67f90cff88ef69abae1cb66f5086a37f6c37fb260e2bc",
+        "passed": true
+      },
+      "HFS/houdini/python3.13libs/hou.py": {
+        "expected_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+        "observed_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+        "passed": true
+      },
+      "HFS/houdini/python3.13libs/_hou.so": {
+        "expected_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+        "observed_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+        "passed": true
+      },
+      "HFS/houdini/python3.13libs/_pdg.so": {
+        "expected_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+        "observed_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+        "passed": true
+      },
+      "HFS/houdini/help/hom.zip": {
+        "expected_sha256": "ae2f56f5d23b6569a3302aafd84854ee0c88165e825f0f6485cca9a94fefd03f",
+        "observed_sha256": "ae2f56f5d23b6569a3302aafd84854ee0c88165e825f0f6485cca9a94fefd03f",
+        "passed": true
+      },
+      "HFS/houdini/help/ref.zip": {
+        "expected_sha256": "d7ba0de7fbeba553ff523f0a6671883006d32f02cb6d6e1adf1eddaf8bf156de",
+        "observed_sha256": "d7ba0de7fbeba553ff523f0a6671883006d32f02cb6d6e1adf1eddaf8bf156de",
+        "passed": true
+      }
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 14.183545222040266,
+    "plan_sha256": "02c5149357114413cc72f52aa385bdc60d03460c9955a7a147bb182da5f815e8",
+    "source_revision": "c6a6388346ff3db9517a3bce0858bebadff29920",
+    "root": "external-evidence/remaining-template-map-arguments-185d547406724b36865bf768fa2ec22a",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "4424e2ae3833ac2f0f4e3d4ccb12cbf06a2c5f14e7d667e4fb589f745a49946d",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "637bfc9af18ef4d6889784aac792bdab5e957db4681c6a1d655905a5d6be336d",
+    "source_input_custody_unchanged": true
+  },
+  "actual_installed_before_state": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/remaining-template-map-arguments-baseline-installed-20261210/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/remaining_template_map_arguments_baseline_positive.py",
+      "external-evidence/remaining_template_map_arguments_baseline_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "wheel_sha256": "043339b6ac691bd460a7e855894ae0466ae28fca84111926e1cef8caf058fb60",
+    "source_wheel_consumer_byte_matches": 2165,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "3a94f7d0ee896b6e983aa6d08853d4b2486e5559334d67721e57da6042fc5970",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "provider_errors": [],
+    "diagnostics": [
+      [
+        "remaining_template_map_arguments_baseline_negative.py",
+        11,
+        68,
+        "arg-type"
+      ],
+      [
+        "remaining_template_map_arguments_baseline_negative.py",
+        12,
+        34,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "remaining_template_map_arguments_baseline_negative.py",
+        11,
+        68,
+        "arg-type"
+      ],
+      [
+        "remaining_template_map_arguments_baseline_negative.py",
+        12,
+        34,
+        "arg-type"
+      ]
+    ],
+    "notes": [],
+    "unparsed_output_lines": [],
+    "positive_return_assertions": 10,
+    "static_argument_refusals": 2,
+    "known_false_rejections": 0,
+    "known_false_acceptances": 0,
+    "non_dict_mapping_static_acceptances": 4,
+    "candidate_false_acceptances": 4,
+    "selected_owners": [
+      "hou.FolderParmTemplate.__init__",
+      "hou.ParmTemplateGroup.asDialogScript"
+    ],
+    "checker_runs": 1,
+    "native_runs": 0,
+    "builds": 0,
+    "installations": 0,
+    "source_changes": 0,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "source_shadow": false,
+    "preserved_profiles": {
+      "final": {
+        "report_file": "external-evidence/constructor-condition-mappings-final-regression-installed-20261210/report.json",
+        "sha256": "5322558d33001e93432bea08bdcf5c37bc9053aab5aade9a304e46a32efd9cf3"
+      },
+      "default": {
+        "report_file": "external-evidence/constructor-condition-mappings-default-regression-installed-20261210/report.json",
+        "sha256": "06ab08321428ca03db46463a3857190079085ebee0e54f5387731c78590d39ac"
+      }
+    },
+    "input_custody_unchanged": true,
+    "limits": "Actual installed-before compatibility only on current043339 ownwheel. Two separately supported map arguments,10returnassertions2scalarcontrols/4non-dict candidate mismatches conditional on independent native outcomes. Actualhou+hrecipesproviders2165sourcewheelconsumerbytes; accepted210key26providerprofiles reused. No prior tags/conditionals proof transfer/direct __init__None;0new166/0currentcredit/fullunknown4OPEN."
+  },
+  "actual_installed_focused_result": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/remaining-template-map-arguments-candidate-installed-20261210/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/remaining_template_map_arguments_positive.py",
+      "external-evidence/remaining_template_map_arguments_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "6c18d738918b423152162e985b0eb0c46c1a953f99c8a0c8a9dabf8ee8a8be18",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "92da10bb077a0b6daefa8c1aa174a41f38c8b6ab8addab840c545f1738080495",
+    "diagnostics": [
+      [
+        "remaining_template_map_arguments_negative.py",
+        11,
+        68,
+        "arg-type"
+      ],
+      [
+        "remaining_template_map_arguments_negative.py",
+        12,
+        68,
+        "arg-type"
+      ],
+      [
+        "remaining_template_map_arguments_negative.py",
+        13,
+        68,
+        "arg-type"
+      ],
+      [
+        "remaining_template_map_arguments_negative.py",
+        14,
+        34,
+        "arg-type"
+      ],
+      [
+        "remaining_template_map_arguments_negative.py",
+        15,
+        34,
+        "arg-type"
+      ],
+      [
+        "remaining_template_map_arguments_negative.py",
+        16,
+        34,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "remaining_template_map_arguments_negative.py",
+        11,
+        68,
+        "arg-type"
+      ],
+      [
+        "remaining_template_map_arguments_negative.py",
+        12,
+        68,
+        "arg-type"
+      ],
+      [
+        "remaining_template_map_arguments_negative.py",
+        13,
+        68,
+        "arg-type"
+      ],
+      [
+        "remaining_template_map_arguments_negative.py",
+        14,
+        34,
+        "arg-type"
+      ],
+      [
+        "remaining_template_map_arguments_negative.py",
+        15,
+        34,
+        "arg-type"
+      ],
+      [
+        "remaining_template_map_arguments_negative.py",
+        16,
+        34,
+        "arg-type"
+      ]
+    ],
+    "positive_return_assertions": 6,
+    "static_argument_refusals": 6,
+    "candidate_existing_signature_improvements": 2,
+    "notes": [],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 1,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "preserved_installed_regressions": "Changed-wheel profiles run below after focused proof; previous wheel proof remains history only.",
+    "limits": "Actual installed map-input proof only:6returnassertions (Folderobjects and scriptstr)/6proxy/UserDict/scalarrefusals. Independent10native targets/one emptygroup setup reused. No prior tags/conditionals transfer/direct __init__None/ruleevaluation.0new166/conditional2precision/max1firstlinkeach. Both212keyprofiles preserve210prior;fulluniqueunknown4OPEN.",
+    "input_custody_unchanged": true
+  },
+  "installation": {
+    "actor": "root",
+    "role": "pilot",
+    "status": "installed",
+    "authority": "Standing human authorization for generated local Houdini stubs in existing managed uv test environments; no third-party dependency selection.",
+    "wheel_sha256": "92da10bb077a0b6daefa8c1aa174a41f38c8b6ab8addab840c545f1738080495",
+    "managed_interpreter": "external-evidence/candidate/houdini/.venv/bin/python",
+    "environment_root": "external-evidence/candidate/houdini/.venv",
+    "include_system_site_packages": false,
+    "operator_text": "You should not ever have to ask me to install the packages that you produce a dynamic environment tool.",
+    "before": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "previous_wheel_sha256": "043339b6ac691bd460a7e855894ae0466ae28fca84111926e1cef8caf058fb60",
+    "previous_wheel_consumer_byte_matches": 2165,
+    "command": [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--offline",
+      "--no-deps",
+      "--no-python-downloads",
+      "--reinstall-package",
+      "types-houdini",
+      "external-evidence/remaining-template-map-arguments-wheel-20261210/types_houdini-22.0.508.2-py3-none-any.whl"
+    ],
+    "returncode": 0,
+    "after": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "destination_identity_and_other_packages_unchanged": true,
+    "wheel_hash_unchanged": true,
+    "validation_passed": true,
+    "focused_report_sha256": "ea0b754919968589839453ec3d16a24ad3947325817fc5eacf1e09b6f132e560",
+    "profiles": {
+      "final": {
+        "passed": true,
+        "report_file": "external-evidence/remaining-template-map-arguments-final-regression-installed-20261210/report.json",
+        "report_sha256": "992d0f9a63f79c8342b89243fb17477f7ee2def242cb9f52401953a894e5a3ba",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 212,
+        "all_prior_diagnostic_entries_preserved": true,
+        "preserved_prior_keys": 210,
+        "checker_runs": 1,
+        "source_shadow": false
+      },
+      "default": {
+        "passed": true,
+        "report_file": "external-evidence/remaining-template-map-arguments-default-regression-installed-20261210/report.json",
+        "report_sha256": "97667aa30c00e0f3f7a1e005df3c8e5a635afecb8bdc68ebc5793b3ba7baba4a",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 212,
+        "all_prior_diagnostic_entries_preserved": true,
+        "preserved_prior_keys": 210,
+        "checker_runs": 1,
+        "source_shadow": false
+      }
+    },
+    "current_next_action": "Review source/evidence/map/README and derive current receipt facts once from actual results; deliver child above actual stack tip. Continue full public hou+pdg goal."
+  },
+  "wheel_checks": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "wheel": "external-evidence/remaining-template-map-arguments-wheel-20261210/types_houdini-22.0.508.2-py3-none-any.whl",
+    "wheel_sha256": "92da10bb077a0b6daefa8c1aa174a41f38c8b6ab8addab840c545f1738080495",
+    "source_revision": "c6a6388346ff3db9517a3bce0858bebadff29920",
+    "source_branch": "houdini/remaining-template-map-arguments",
+    "outputs": {
+      "overlay": {
+        "relative": "annotations/hou.pyi",
+        "before": "external-evidence/remaining-template-map-arguments-wheel-20261210/overlay-before.pyi",
+        "before_sha256": "dce8f5c38f1601f2c500ee0489d370c45d08d4ed6755c133ef39c7e2b582f6a1",
+        "candidate": "external-evidence/remaining-template-map-arguments-wheel-20261210/overlay-candidate.pyi",
+        "candidate_sha256": "251d423ac829f373d0636918ab514ab9e847d1cd3048c0c27bc5d9cd64a3b23c"
+      },
+      "shipped": {
+        "relative": "stubs/hou-stubs/__init__.pyi",
+        "before": "external-evidence/remaining-template-map-arguments-wheel-20261210/shipped-before.pyi",
+        "before_sha256": "3a94f7d0ee896b6e983aa6d08853d4b2486e5559334d67721e57da6042fc5970",
+        "candidate": "external-evidence/remaining-template-map-arguments-wheel-20261210/shipped-candidate.pyi",
+        "candidate_sha256": "6c18d738918b423152162e985b0eb0c46c1a953f99c8a0c8a9dabf8ee8a8be18"
+      }
+    },
+    "packaged_files": 2165,
+    "RECORD_entries_verified": 2168,
+    "changed_members": [
+      "hou-stubs/__init__.pyi",
+      "types_houdini-22.0.508.2.dist-info/RECORD"
+    ],
+    "all_package_bytes_match_source": true,
+    "selected_overlay_merge_report": "external-evidence/remaining-template-map-arguments-wheel-20261210/overlay-merge-report.json",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "conditional_existing_signature_improvements": 2,
+    "cumulative_newly_typed": 166,
+    "builds": 1,
+    "installations": 0,
+    "native_runs": 0,
+    "checker_runs": 0,
+    "build_identity": {
+      "executable": "managed-build-environment/bin/python",
+      "prefix": "managed-build-environment",
+      "base_prefix": "managed-cpython/cpython-3.14.8-linux-x86_64-gnu"
+    },
+    "plan_sha256": "39675654f520d9f960b15f78ed758dd1bedfcacc60d80c9801b6e5a68d8340dd",
+    "driver_sha256": "930991c25dae2fe90595578140bbc79d126534c5f7ab703856e8c965cc9c396d",
+    "limits": "2existing optional public map-input precision candidates only. Native10targets/one detached group setup/6returns/4refusals and actual installed-before reused. Folder actual tab maps and complete group script strings independently checked. Existing selected merger/postpass/fullAST preserves every other declaration. One combined ownwheel, installed gates pending. No prior tags/conditionals transfer/direct __init__None/other keys/rules/evaluation/fullgeneration/discovery proof.0new166/max1firstlinkeach/fulluniqueunknown4OPEN."
+  },
+  "preserved_installed_profiles": {
+    "final": {
+      "passed": true,
+      "report_file": "external-evidence/remaining-template-map-arguments-final-regression-installed-20261210/report.json",
+      "report_sha256": "992d0f9a63f79c8342b89243fb17477f7ee2def242cb9f52401953a894e5a3ba",
+      "providers": 26,
+      "source_wheel_consumer_files": 2165,
+      "total_caller_keys": 212,
+      "all_prior_diagnostic_entries_preserved": true,
+      "preserved_prior_keys": 210,
+      "checker_runs": 1,
+      "source_shadow": false
+    },
+    "default": {
+      "passed": true,
+      "report_file": "external-evidence/remaining-template-map-arguments-default-regression-installed-20261210/report.json",
+      "report_sha256": "97667aa30c00e0f3f7a1e005df3c8e5a635afecb8bdc68ebc5793b3ba7baba4a",
+      "providers": 26,
+      "source_wheel_consumer_files": 2165,
+      "total_caller_keys": 212,
+      "all_prior_diagnostic_entries_preserved": true,
+      "preserved_prior_keys": 210,
+      "checker_runs": 1,
+      "source_shadow": false
+    }
+  },
+  "prior_owner_evidence_and_boundaries": {
+    "hou.FolderParmTemplate.__init__": {
+      "target_native_evidence_ref": {
+        "file": "tests/integration/constructor-condition-mappings-evidence.json",
+        "sha256": "70f80817e2ba056dc750181ac297706809f30b70f89fc0a50337525a434aee52",
+        "version": "22.0.508",
+        "identity": "hou.FolderParmTemplate.__init__",
+        "section": "native",
+        "cases": "Three exact constructor objects and enum-key conditionals/default readbacks; two independently observed non-dict TypeError refusals; supplied inputs preserved. Prior tags references retained in prior_owner_evidence_and_boundaries."
+      },
+      "target_static_evidence_ref": {
+        "file": "tests/integration/constructor-condition-mappings-evidence.json",
+        "sha256": "70f80817e2ba056dc750181ac297706809f30b70f89fc0a50337525a434aee52",
+        "version": "22.0.508",
+        "identity": "hou.FolderParmTemplate.__init__",
+        "section": "actual_installed_focused_result",
+        "cases": "Two installed-before conditionals false acceptances corrected; three public object assertions and three proxy/UserDict/scalar refusals. Prior tags references retained in prior_owner_evidence_and_boundaries."
+      },
+      "remaining_boundary": {
+        "owner": "annotations/hou.pyi",
+        "needed": [],
+        "other_usage_branches": "Finite detached enum-key conditionals cases plus prior pinned tags evidence. Other keys/rules/parameters and all Mapping implementations are not proved."
+      }
+    },
+    "hou.ParmTemplateGroup.asDialogScript": {
+      "target_native_evidence_ref": null,
+      "target_static_evidence_ref": null,
+      "remaining_boundary": {
+        "owner": "annotations/hou.pyi",
+        "needed": [
+          "validate matching installed-package callers on build 508",
+          "observe bounded build-508 runtime behavior"
+        ],
+        "other_usage_branches": "unvalidated"
+      }
+    }
+  },
+  "counts": {
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 2,
+    "property_annotation_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 1,
+    "historical_installed_link_delta": 1,
+    "historical_native_links": 1286,
+    "historical_installed_links": 1340,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_native": 0,
+    "new_target_installed": 7,
+    "prior_public_cvar_lookup_domain_precision_projections": 1098,
+    "full_public_unique_owner_denominator": null,
+    "native_runs": 1,
+    "native_successful_children": 1,
+    "native_failed_parse_children": 0,
+    "native_target_calls": 10,
+    "native_setup_calls": 1,
+    "native_scene_mutating_setup_calls": 0,
+    "native_target_returns": 6,
+    "native_expected_TypeError_calls": 4,
+    "native_detached_template_constructions": 4,
+    "builds": 1,
+    "installations": 1,
+    "checker_runs": 4,
+    "failed_baseline_checks": 0,
+    "successful_baseline_checks": 1,
+    "failed_profile_aggregations": 0,
+    "profile_aggregations_recovered_without_checker_replay": 0,
+    "failed_prebuild_parser_attempts": 0,
+    "failed_prebuild_projection_attempts": 0
+  },
+  "completed_ratios": {
+    "corrected_existing_public_owners": "2/2",
+    "completed_native_children": "1/1",
+    "native_complete_target_return_captures": "6/6",
+    "native_folder_objects_and_exact_tab_conditions": "3/3",
+    "native_script_strings_and_expected_tags": "3/3",
+    "native_empty_group_setup": "1/1",
+    "native_non_dict_argument_refusals": "4/4",
+    "native_supplied_inputs_preserved": "8/8",
+    "native_omitted_defaults_preserved": "2/2",
+    "installed_before_after_checks": "2/2",
+    "corrected_non_dict_mapping_false_acceptances": "4/4",
+    "installed_return_assertions": "6/6 (static only)",
+    "installed_invalid_argument_refusals": "6/6",
+    "focused_provider_paths": "2/2",
+    "source_wheel_installed_files": "2165/2165",
+    "preserved_installed_profiles": "2/2",
+    "caller_keys_per_profile": "212/212",
+    "prior_caller_keys_preserved_per_profile": "210/210",
+    "providers_per_profile": "26/26"
+  },
+  "limits": [
+    "Two existing public map inputs now require dictionaries: FolderParmTemplate.__init__.tab_conditionals uses dict[EnumValue[parmCondType], str], and ParmTemplateGroup.asDialogScript.script_tags uses dict[str, str]. Only those optional input annotations change. All other arguments, defaults, kinds, returns, constructor conditionals and tags are preserved. Two existing signatures improve; zero newly typed owners are added and cumulative first-time typing remains 166. The existing selected merger and float-sequence pass reproduce shipped declarations; complete AST comparison preserves every other declaration.",
+    "One licensed two-core child made ten target calls and one detached empty-group setup call, with zero scene mutation. For each input, dictionaries, dictionary subclasses and omitted defaults succeeded; MappingProxyType and UserDict independently raised TypeError. Three Folder objects returned exact enum-key tab-condition maps. Three complete dialog-script strings preserved expected header tags or the omitted default; dictionary and subclass outputs matched exactly. All eight supplied input uses, two defaults and empty group entries were preserved. Source/provider/enum/getter bindings, scene, contexts, dirty state, environment, cleanup and license restoration passed. Constructor objects do not directly measure __init__ None. No rule evaluation, scene insertion, UI, cooking or asset saving occurred. Other keys, rules, mapping implementations and earlier argument behavior supply no proof.",
+    "The actual installed-before wheel accepted four mapping calls refused by their native owners, accepted ten return assertions and retained two scalar-invalid diagnostics. The corrected installed wheel accepts six return assertions, comprising three Folder objects and three script strings, and refuses six proxy, UserDict and scalar calls. Scalar refusals are static evidence only. Four checker processes comprise before, focused after and two regression profiles. One original native child, one source render, one build and one installation completed without failed runtime gates or replay. Native review R1 rejected missing early unexpected-value capture before any child was run; the original bytes remain archived. R2 captures returned values and readbacks before assertions. SDK-free synthetic capture checks establish only diagnostic preservation, not SDK behavior; opaque or bounded captures remain explicitly incomplete.",
+    "One combined generated wheel was installed offline without dependencies into the existing uv consumer using its explicit interpreter. System packages are disabled and unrelated distributions unchanged. All 2,165 source/wheel/consumer files and 2,168 RECORD entries verify; only hou-stubs and RECORD changed, preserving exports. Actual hou and hrecipes.rtypes providers checked. Both 212-key, 26-provider profiles preserve all 210 prior entries plus two new caller keys. Selected merger reproduction does not establish full SDK generation closure; source-shadow checks earn no installed credit.",
+    "The Folder constructor already had conditionals and tags evidence; its exact prior references and boundaries remain pinned here. The dialog-script method receives its first finite native and installed links. Current row references record independently proved cases for each input, adding one native and one installed historical link: totals become 1,286 native and 1,340 installed. These measures are separate from two precision improvements, 166 first-time typed owners and 1,098 prior cvar projections. The full public unique denominator remains unknown; 499 frozen dispositions are not 499 missing annotations, 498 historical identities and all four completion milestones remain open.",
+    "Current receipt facts derive from actual reports and explicit compatibility aliases. Unknown current fields fail classification; immutable history and operator authority remain exact. General prevention of receipt drift remains UNPROVEN without an untouched holdout. Receipt repairs do not repeat native or checker runs."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/remaining-template-map-arguments-publication-inputs-20261210.json": "e895be744ece186d68d55dea677709ceab710500fdd1cfa4d7f28d524fc2bcd5",
+    "external-evidence/remaining-template-map-arguments-publication-review-20261210.json": "87b24bc66613687fb17875bb6a37c3864964f14c36e60d5e6f1c0142d4f7c01e",
+    "external-evidence/remaining-template-map-arguments-issue-readback-20261210.json": "d7e7274a7bf9b3dd3681199ca2eee9b77e411d468bf2e01fb63f21d90e9fb249",
+    "external-evidence/remaining-template-map-arguments-inputs-20261210.json": "02c5149357114413cc72f52aa385bdc60d03460c9955a7a147bb182da5f815e8",
+    "external-evidence/remaining-template-map-arguments-native-execution-review-20261210.json": "27d0b93f812d8c3703f377aa00d9b29a392114cdcf58f650d22fe1b955455e1e",
+    "external-evidence/remaining-template-map-arguments-native-run-result-20261210.json": "57293556da90b915e699fbdad294f0304102fbc5bf88e98f2e852a181bcb7542",
+    "external-evidence/remaining-template-map-arguments-baseline-inputs-20261210.json": "ee77fe20ee315d2f4adbc48478fb10b40cfcaf056d9143e58e400c2cb84dc00a",
+    "external-evidence/remaining-template-map-arguments-baseline-execution-review-20261210.json": "50184c26d979d50061e970baafaf42cdae0474bc5f06902a839856ab493ee2b2",
+    "external-evidence/remaining-template-map-arguments-implementation-inputs-20261210.json": "39675654f520d9f960b15f78ed758dd1bedfcacc60d80c9801b6e5a68d8340dd",
+    "external-evidence/remaining-template-map-arguments-implementation-review-20261210.json": "90158da2d7d19154d0c0fb0cbf6d00e3f2cc525914766a594abaa811f6538260",
+    "external-evidence/remaining-template-map-arguments-wheel-checks-20261210.json": "95df50b243abe76ec286f3e32244e38d09b0a4537d2eb7608a6024cad228c15f",
+    "external-evidence/remaining-template-map-arguments-candidate-installed-inputs-20261210.json": "47024e83e8c2e85b1cc24a296e7a0001167f65e1ce59a621d35f5e78d76016c9",
+    "external-evidence/remaining-template-map-arguments-candidate-installed-execution-review-20261210.json": "7f76746370971d9baed337bbec68fba50c157ac8878cd6f23f9e5322b13dfe15",
+    "external-evidence/remaining-template-map-arguments-install-20261210.json": "e11a48b060d388f8864066b9d76796b75e14faf0b266b9bd6c6449a5a39a468b",
+    "external-evidence/remaining-template-map-arguments-installed-outcomes-20261210.json": "4dc1232100099052b9ad37f57904f3e2dcf3ad2101dcd39df56231993a4f1214",
+    "external-evidence/remaining-template-map-arguments-outcome-review-20261210.json": "9463338ad7cdb92f77946f845def68db2a38bdae778a1e609d3110549d3a457c",
+    "external-evidence/remaining-template-map-arguments-185d547406724b36865bf768fa2ec22a/native.json": "8f3df04541402448709158da5dd7c07d8838a4ee3ee8af3106bd5d3b6b014c35",
+    "external-evidence/remaining-template-map-arguments-185d547406724b36865bf768fa2ec22a/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/remaining-template-map-arguments-185d547406724b36865bf768fa2ec22a/receipt.json": "637bfc9af18ef4d6889784aac792bdab5e957db4681c6a1d655905a5d6be336d",
+    "external-evidence/remaining-template-map-arguments-baseline-installed-20261210/report.json": "a6ca4e4ce9ecf75349e7f3dbd6a7e0e0ed386481b5bf3ea50e0c63097b2917e7",
+    "external-evidence/remaining-template-map-arguments-baseline-installed-20261210/stdout": "eb6064e062c1fc545819f6f5d327b9fea1f7a4728913a5dd2c97f1a9421a6d5b",
+    "external-evidence/remaining-template-map-arguments-baseline-installed-20261210/stderr": "63c1b5cdd20a87e557554cabdc55ac0af7fc4d1db83cf1b422b717e3483990fe",
+    "external-evidence/remaining-template-map-arguments-baseline-installed-20261210/process.json": "6aa2bff5495db49c28600ceba2dc487d1c8ad17967611b9a297e5c8dd582d3db",
+    "external-evidence/remaining-template-map-arguments-candidate-installed-20261210/report.json": "ea0b754919968589839453ec3d16a24ad3947325817fc5eacf1e09b6f132e560",
+    "external-evidence/remaining-template-map-arguments-candidate-installed-20261210/stdout": "5d74a7c070359892428aec4b821985b84534cc837dee6b617fbdc783d5b3112d",
+    "external-evidence/remaining-template-map-arguments-candidate-installed-20261210/stderr": "9a8c6b94a5b83878105f3896abc213464b5d8768e06112b21ed5fc385af9caac",
+    "external-evidence/remaining-template-map-arguments-candidate-installed-20261210/process.json": "6bcb01dfb7faac31c68853e00bdc2060e3c8f3b6a20f3f5f09857a36397406bc",
+    "external-evidence/remaining-template-map-arguments-final-regression-installed-20261210/report.json": "992d0f9a63f79c8342b89243fb17477f7ee2def242cb9f52401953a894e5a3ba",
+    "external-evidence/remaining-template-map-arguments-default-regression-installed-20261210/report.json": "97667aa30c00e0f3f7a1e005df3c8e5a635afecb8bdc68ebc5793b3ba7baba4a",
+    "external-evidence/remaining-template-map-arguments-final-regression-installed-20261210/installed-callers.stdout": "7f6af4f910b8a86cc710943a688dea32d6b6e1b047f4db95afbeabdbc600bfc2",
+    "external-evidence/remaining-template-map-arguments-final-regression-installed-20261210/installed-callers.stderr": "7c42e9e65493405c267d3e6ee37eeec4f76f1fb8e00dc1ec95830d14340d1cf9",
+    "external-evidence/remaining-template-map-arguments-default-regression-installed-20261210/installed-callers.stdout": "213b1f72acbdfdc9465d236c14e13824bf8d4175dac0a54c350fe71dec4658fb",
+    "external-evidence/remaining-template-map-arguments-default-regression-installed-20261210/installed-callers.stderr": "4e6e621217851c56d5180c92c950bf298d1259e1240ada8d7260ee486a6e87cc",
+    "external-evidence/remaining-template-map-arguments-wheel-20261210/overlay-merge-report.json": "8b739cc1978d4bd15778860a8ff0ca8c3eadb6a9125224f01d9f0dd73b3712c9",
+    "external-evidence/remaining-template-map-arguments-wheel-20261210/source-projections.json": "7c3f7bef55600e29c0c00cc827e1639c438ee1a970f50caba61227410dae2522",
+    "external-evidence/remaining-template-map-arguments-wheel-20261210/overlay-before.pyi": "dce8f5c38f1601f2c500ee0489d370c45d08d4ed6755c133ef39c7e2b582f6a1",
+    "external-evidence/remaining-template-map-arguments-wheel-20261210/shipped-before.pyi": "3a94f7d0ee896b6e983aa6d08853d4b2486e5559334d67721e57da6042fc5970",
+    "external-evidence/remaining_template_map_arguments_native.py": "2d8f54dcd3292c94edc6b90ce072dd4d2dfe54508776246b39ce2b3545802b90",
+    "external-evidence/run_remaining_template_map_arguments_native.py": "4424e2ae3833ac2f0f4e3d4ccb12cbf06a2c5f14e7d667e4fb589f745a49946d",
+    "external-evidence/check_remaining_template_map_arguments_baseline.py": "fb7de187b9fc71edb5b089074ec2ac1ff88e25e91648af9d8f3bcf4060e1f877",
+    "external-evidence/remaining_template_map_arguments_baseline_positive.py": "9d291b0b429a8a8715e436ec09d05baacbe6f5c229a5a3aea668be0fb6c40398",
+    "external-evidence/remaining_template_map_arguments_baseline_negative.py": "a1b05f7f0a742ae035d1bfdbcbd2a6bebad5641ea47a7c6e1f37ef3468c16e28",
+    "external-evidence/remaining_template_map_arguments_positive.py": "9a5ebcb6e8703d65065f223032422002045b8430e6600d1947c5477186abb3f0",
+    "external-evidence/remaining_template_map_arguments_negative.py": "888ba982358c1954f357de065f41373c3320c0eec74fcc3bf40b7061335731f9",
+    "external-evidence/project_remaining_template_map_arguments.py": "301badba3b15e255fb1dab16313aad26f4d023c394d4a7a3de1c899f0b5d78a0",
+    "external-evidence/project_remaining_template_map_arguments_candidate.py": "397a46a4b03ac960db6621545a5d8a34ec05bda327ac36c5b7476c9dcee9f8c4",
+    "external-evidence/implement_remaining_template_map_arguments.py": "930991c25dae2fe90595578140bbc79d126534c5f7ab703856e8c965cc9c396d",
+    "external-evidence/install_and_check_remaining_template_map_arguments.py": "92df185b7b72361abcff9270abceb61160354ef73dd33403d58e1d5d2b68bd54",
+    "external-evidence/external-evidence/remaining-template-map-arguments-source-leads-20261210.json": "324506eb214574e38ef32e0e3a4bb766e1e255ad9f979999c44cf8770e636f86",
+    "external-evidence/external-evidence/remaining-template-map-arguments-selection-20261210.json": "61f64a314bb2c380270e6d6c1cbe1d6e8720dd8cca990bfc913ae73e39f09387",
+    "houdini/annotation_overlays.py": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1",
+    "houdini/stubgen_houdini.py": "ae586a8bdb8194eb696177aadfefde29c264f932d497f4b7b9b1993b0930f4e8",
+    "external-evidence/remaining-template-map-arguments-preimplementation-projection-20261210.json": "684bdd7801f2ecbfeb930ada3d1040b405cec5d4c7ab62600fb5907760a14aba",
+    "external-evidence/record_remaining_template_map_arguments.py": "8b51457106c0c811369704eb30eab8b12a0c535458e351df977b8b1c8acecf68",
+    "external-evidence/remaining-template-map-arguments-early-capture-checks-20261210.json": "2c117ddedf4e79df4f226022f2c8c73c73d2ba20e8f8dc5bb6e4134848931750",
+    "external-evidence/remaining_template_map_arguments_native-r1.py": "a0722f0d70f688438f7527595db02e00da9fe7f78ba5a64b5be3f70c60663275",
+    "external-evidence/remaining-template-map-arguments-inputs-20261210-r1.json": "1ce968541d3339323d5290b6b68c64ed655e03d86fca24c2cb80eebca16e1540",
+    "external-evidence/remaining-template-map-arguments-native-execution-review-20261210-r1.json": "0cad14e6d0dee9bf3bdd0afaa47d0660d6c691c76a482587be485e385f800152"
+  },
+  "next_action": "Assess concrete remaining public annotation precision and owner-producing discovery leads before another usage-only family. Full public unique inventory remains unknown and all four completion milestones remain open. Continue bounded tasks autonomously with sole source custody, medium review, managed own-wheel validation and existing resource caps; do not repeat accepted native/checker gates."
+}
