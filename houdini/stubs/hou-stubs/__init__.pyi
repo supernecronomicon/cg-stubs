@@ -22781,7 +22781,7 @@ class AgentClip:
 
         """
     @typing.overload
-    def __init__(self, clip: AgentClip, rig: AgentRig, name: str = ..., /) -> None:
+    def __init__(self, clip: AgentClip, rig: AgentRig, name: str | None = ..., /) -> None:
         """
 
         __init__(name, stage, prim_path, rig)
