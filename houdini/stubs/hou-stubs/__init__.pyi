@@ -21014,7 +21014,7 @@ class ParmTemplateGroup:
 
 
         """
-    def asDialogScript(self, rename_conflicting_parms: bool = ..., full_info: bool = ..., script_name: str|None = ..., script_label: str|None = ..., script_tags: Mapping[str, str] = ...) -> str:
+    def asDialogScript(self, rename_conflicting_parms: bool=..., full_info: bool=..., script_name: str | None=..., script_label: str | None=..., script_tags: dict[str, str]=...) -> str:
         """
 
         asDialogScript(rename_conflicting_parms=False, full_info=False,
@@ -39938,7 +39938,7 @@ class FolderParmTemplate(ParmTemplate):
 
     """
     thisown: bool
-    def __init__(self, name: str, label: str, parm_templates: Sequence[ParmTemplate]=..., folder_type: EnumValue[hou.folderType]=..., default_value: int=..., is_hidden: bool=..., ends_tab_group: bool=..., script_callback: str | None=..., script_callback_language: EnumValue[scriptLanguage]=..., tags: dict[str, str]=..., conditionals: dict[EnumValue[parmCondType], str]=..., tab_conditionals: Mapping[EnumValue[parmCondType], str]=...) -> None:
+    def __init__(self, name: str, label: str, parm_templates: Sequence[ParmTemplate]=..., folder_type: EnumValue[hou.folderType]=..., default_value: int=..., is_hidden: bool=..., ends_tab_group: bool=..., script_callback: str | None=..., script_callback_language: EnumValue[scriptLanguage]=..., tags: dict[str, str]=..., conditionals: dict[EnumValue[parmCondType], str]=..., tab_conditionals: dict[EnumValue[parmCondType], str]=...) -> None:
         """
 
         __init__(name, label, parm_templates=(),
