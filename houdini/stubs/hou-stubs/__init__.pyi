@@ -1,3 +1,4 @@
+_TransformComponentT = TypeVar("_TransformComponentT", bound="_FloatSequence")
 _VerbParmArgT = TypeVar("_VerbParmArgT", bound="OptionMultiArgType | Ramp | Sequence[Mapping[str, OptionMultiArgType | Ramp]]")
 from collections.abc import Sequence
 from typing import TypeVar
@@ -56963,7 +56964,7 @@ class hmath:
 
         """
     @staticmethod
-    def buildTransform(values_dict: Mapping[str, _FloatSequence], transform_order: Literal['srt','str','rst','rts','tsr','trs'] = ..., rotate_order: Literal['xyz','xzy','yxz','yzx','zxy','zyx'] = ...) -> Matrix4:
+    def buildTransform(values_dict: dict[str, _TransformComponentT], transform_order: Literal['srt','str','rst','rts','tsr','trs'] = ..., rotate_order: Literal['xyz','xzy','yxz','yzx','zxy','zyx'] = ...) -> Matrix4:
         '''
 
         buildTransform(values_dict, transform_order=\\"srt\\", rotate_order=\\"xyz\\")

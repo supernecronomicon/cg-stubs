@@ -1,3 +1,4 @@
+_TransformComponentT = TypeVar("_TransformComponentT", bound="_FloatSequence")
 from _houqt import QT_AbstractAttributeModel as _QtAbstractAttributeModel, QT_MixerFilterProxyModel as _QtMixerFilterProxyModel
 # Fixes to the hou stub that stubgen_houdini.py generates from SideFX's docs, merged in last
 # (see "The hou overlay" in annotate/README.md).  A plain entry gives the stub's parameters and
@@ -5112,7 +5113,7 @@ class hmath:
     @overload
     def buildShear(shearx: Vector3 | Sequence[float], /) -> Matrix4: ...
     @replace
-    def buildTransform(values_dict: Mapping[str, Vector3|Sequence[float]], transform_order: Literal['srt','str','rst','rts','tsr','trs'] = ..., rotate_order: Literal['xyz','xzy','yxz','yzx','zxy','zyx'] = ...) -> Matrix4: ...
+    def buildTransform(values_dict: dict[str, _TransformComponentT], transform_order: Literal['srt','str','rst','rts','tsr','trs'] = ..., rotate_order: Literal['xyz','xzy','yxz','yzx','zxy','zyx'] = ...) -> Matrix4: ...
     @replace
     def combineLocalTransform(local: Matrix4, parent_world: Matrix4, parent_local: Matrix4, mode: EnumValue[scaleInheritanceMode] = ...) -> Matrix4: ...
     @replace
