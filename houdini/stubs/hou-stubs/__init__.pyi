@@ -103002,7 +103002,8 @@ def hscriptMatrixExpression(expression: str) -> Tuple[Tuple[float, ...], ...]:
 
 
     '''
-def getEnvConfigValue(name: str, default_value: Optional[str] = None) -> Optional[str]:
+@typing.overload
+def getEnvConfigValue(name: str, default_value: str) -> str:
     """
 
     hou.getEnvConfigValue
@@ -103035,7 +103036,69 @@ def getEnvConfigValue(name: str, default_value: Optional[str] = None) -> Optiona
 
 
     """
-def getenv(name: str, default_value: Optional[str] = None, /) -> Optional[str]:
+@typing.overload
+def getEnvConfigValue(name: str, default_value: None=None) -> str | None:
+    """
+
+    hou.getEnvConfigValue
+
+    Return the value of the specified Houdini environment variable as
+    Houdini will treat it.
+
+    USAGE
+      getEnvConfigValue(name, default_value=None) -> str
+
+    Return the value of the specified Houdini environment variable as
+    Houdini will treat it. This is essentially a wrapper around hou.getenv
+    that treats managed Houdini environment variables as a special case to
+    return the default value that will be used by Houdini if the environment
+    variable does not exist or a clamped value if it does exist but exceeds
+    the allowed bounds. It will return default_value if the environment
+    variable does not exist and is not a managed Houdini environment
+    variable for which we have a known default.
+
+    Note that for unset path variables this will not typically reflect the
+    paths that Houdini will end up using in their place.
+
+    RELATED
+
+      * hou.getenv
+
+      * hou.putenv
+
+      * hou.unsetenv
+
+
+    """
+@typing.overload
+def getenv(name: str, default_value: str, /) -> str:
+    """
+
+    hou.getenv
+
+    Return the value of the specified Houdini environment variable.
+
+    USAGE
+      getenv(name, default_value=None) -> str
+
+    Return the value of the specified Houdini environment variable. Return
+    default_value if the environment variable does not exist.
+
+    Consider using hou.getEnvConfigValue instead for environment variables
+    that Houdini recognizes and manages.
+
+    RELATED
+
+      * hou.getEnvConfigValue
+
+      * hou.putenv
+
+      * hou.unsetenv
+
+
+    """
+@typing.overload
+def getenv(name: str, default_value: None=None, /) -> str | None:
     """
 
     hou.getenv
