@@ -4814,3 +4814,28 @@ The 41 unavailable Tractor source records, normal public UI/Qt prerequisites, pr
 Completed: saved route membership 9,965/9,965; binding groups 2,538/2,538; exact overlap 32/32; controlled tests 10/10; pinned inputs 127/127.
 
 Resume: Inspect the exact unresolved saved callable groups against current declarations and existing source dispositions for a demonstrated annotation or precision edit; record exact owners/contracts or the precise missing evidence. Select the smallest remaining public inventory frontier from existing records if no correction is supported. Do not repeat a census, reopen disposed conflicts or return automatically to usage-only work; full public unique denominator remains unknown.
+
+
+### Preserve enum domains for public cvar reads
+
+Known public `hou.cvar` lookups now retain their specific enum domains, so the checker rejects cross-domain enum arguments that the generic fallback previously accepted. The authoritative overlay and shipped stub declare 1,098 known-name read projections; existing write rejection and the generic/private lookup fallback remain.
+
+The one observed initialized Houdini 22.0.508 proxy lists exactly the 1,101 source names. This does not establish all future extension states or the full public SDK owner denominator.
+
+All 1,101 stored class aliases are EnumValue objects. No proxy getter or setter was invoked; source assignment correspondence and category metadata are distinct from runtime getter usage.
+
+The 1,098 public known lookup names now preserve source-established enum domains through readonly static property syntax. Three private _ik names and generic unknown lookup fallback retain prior behavior. This is 1,098 lookup-precision projections, not 1,098 new unique owners or native property descriptors.
+
+The actual installed before-state lost all three selected enum domains and accepted two wrong-domain calls; after-state exact types and all 1,098 public lookup assertions pass and those two calls are rejected. All three existing rejected write sites and two private/unknown fallback controls remain; physical immutability is not claimed.
+
+Only the hou stub and RECORD wheel members changed. All 2,165 source/wheel/consumer files and 2,168 RECORD entries verified. Both preserved profiles pass, each with 156 callers and 26 providers, including actual hrecipes.rtypes; SDK Qt static profile is not graphical runtime proof.
+
+One licensed two-core native metadata child, one source fixture exercise, one baseline checker, one wheel build, one offline no-deps own-wheel install and three candidate checker runs. No unchanged native retry. First-time typed owners remains 166; function/method signature, native usage and installed usage deltas are all zero.
+
+Historical namespace-object-dispositions evidence is preserved under its original scope; this current cvar disposition supersedes only its formerly unestablished proxy-contents result. Other dispositions retain their original limits.
+
+Full public unique owner denominator is unknown. Canonical inventory, per-owner precision, independent usage and fresh whole generation remain four open milestones; selected lookup and usage counters are not completion denominators.
+
+Completed: source alias declarations 1101/1101; observed compiled names matched 1101/1101; stored alias enum categories 1101/1101; public lookup exact types 1098/1098; class field exact type controls 1098/1098; controlled source tests 5/5; installed profiles 2/2; preserved callers per profile 156/156; providers per profile 26/26; source wheel installed files 2165/2165; wheel RECORD entries 2168/2168.
+
+Resume: Before another usage family, use the sole medium reviewer to select a finite remaining public-inventory closure step or demonstrated annotation-precision correction from the named existing frontiers. Preserve the exact pdg residual source dispositions, conditional UI/Qt and source-only prerequisites, and separate callable/property/alias measures. Do not repeat a census, reopen disposed conflicts or count inherited/synthetic signatures as first-time typing. Full public unique denominator and all four completion milestones remain open.

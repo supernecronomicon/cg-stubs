@@ -19,16 +19,9 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def census(houdini):
-    tests = houdini / 'tests/integration'
-    basis = tests / 'loaded-provenance-metadata-evidence.json'
-    docs_path = tests / 'pdg-unsupported-value-headings-evidence.json'
-    saved = json.loads(basis.read_text())['properties']
-    docs = json.loads(docs_path.read_text())['dispositions']
-    _, aliases, stars, fingerprints = declaration_index(houdini / 'stubs')
+def value_declarations(sources):
+    """Index explicit class fields/accessors from named source texts only."""
     values = {}
-    # Same direct class-body walk as exercise_pdg_unsupported_values.py.
-    # The module prefix varies across the already indexed package files.
     def walk(body, module, relative, scope=''):
         for node in body:
             if isinstance(node, ast.ClassDef):
@@ -47,11 +40,67 @@ def census(houdini):
                         'return_annotation': ast.unparse(node.returns) if node.returns else None,
                         'argument_annotations': {a.arg: ast.unparse(a.annotation) if a.annotation else None
                             for a in node.args.posonlyargs + node.args.args + node.args.kwonlyargs}})
+    for module, relative, text in sources:
+        walk(ast.parse(text).body, module, relative)
+    return values
+
+
+def cvar_source_aliases(source, declarations):
+    """Reconcile exact generated-source aliases, without evaluating C++ globals."""
+    rows = []
+    for node in ast.walk(ast.parse(source)):
+        if not isinstance(node, ast.Assign) or not isinstance(node.value, ast.Attribute):
+            continue
+        parent = node.value.value
+        if not (isinstance(parent, ast.Attribute) and parent.attr == 'cvar'
+                and isinstance(parent.value, ast.Name) and parent.value.id == '_hou'):
+            continue
+        targets = []
+        for target in node.targets:
+            spelling = ast.unparse(target)
+            literal = isinstance(target, ast.Attribute) and isinstance(target.value, ast.Name)
+            identity = 'hou.' + spelling if literal else None
+            matched = declarations.get(identity, [])
+            # Retain distinct role/type contracts; file/line differences alone
+            # do not make equivalent explicit declarations conflict.
+            contracts = {json.dumps({k: d.get(k) for k in (
+                'role', 'annotation', 'accessor_role', 'return_annotation',
+                'argument_annotations')}, sort_keys=True) for d in matched}
+            status = ('unresolved_source_alias' if not matched else
+                      'conflicting_declarations' if len(contracts) > 1 else
+                      'explicit_declaration')
+            targets.append({'source_target': spelling, 'identity': identity,
+                            'declarations': matched,
+                            'status': status})
+        rows.append({'literal_name': node.value.attr, 'source_line': node.lineno,
+                     'alias_targets': targets})
+    names = [r['literal_name'] for r in rows]
+    if len(set(names)) != len(names):
+        raise ValueError('Duplicate literal cvar source name')
+    return {'rows': sorted(rows, key=lambda r: r['literal_name']),
+            'counts': {'literal_names': len(rows),
+                       'alias_targets': sum(len(r['alias_targets']) for r in rows),
+                       'conflicting_alias_targets': sum(t['status'] == 'conflicting_declarations'
+                           for r in rows for t in r['alias_targets']),
+                       'unresolved_alias_targets': sum(t['status'] != 'explicit_declaration'
+                           for r in rows for t in r['alias_targets'])},
+            'compiled_proxy_contents_enumerated': False,
+            'newly_typed_delta': 0, 'existing_signature_improvements': 0}
+
+
+def census(houdini):
+    tests = houdini / 'tests/integration'
+    basis = tests / 'loaded-provenance-metadata-evidence.json'
+    docs_path = tests / 'pdg-unsupported-value-headings-evidence.json'
+    saved = json.loads(basis.read_text())['properties']
+    docs = json.loads(docs_path.read_text())['dispositions']
+    _, aliases, stars, fingerprints = declaration_index(houdini / 'stubs')
+    sources = []
     for relative in fingerprints:
-        path = houdini / 'stubs' / relative
         rel = Path(relative)
         module = '.'.join((rel.parts[0].removesuffix('-stubs'), *rel.parts[1:])).removesuffix('.pyi').removesuffix('.__init__')
-        walk(ast.parse(path.read_text()).body, module, relative)
+        sources.append((module, relative, (houdini / 'stubs' / relative).read_text()))
+    values = value_declarations(sources)
     doc_rows = {}
     for row in docs:
         doc_rows.setdefault(row['identity'], []).append({
