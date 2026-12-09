@@ -4797,3 +4797,20 @@ Normal public UI/Qt, unavailable Tractor, properties and unobserved compiled/laz
 Completed: saved route membership 24,482/24,482; capture-qualified groups 7,341/7,341; current referenced declarations 7,016/7,016 under the coarse annotation check; revised controlled tests 8/8 and input pins 126/126. Two pure-data exercise attempts, one successful; zero SDK/native/checker/build/install runs. Historical native/installed links remain 1,244/1,298; new-target installed/native remains 7/0.
 
 Resume: Review the saved public pdg callable-binding complement and same-capture overlap with this hou cohort as the next finite inventory step, using existing JSON/AST owners and exact source/disposition records. Do not sum overlapping groups, repeat runtime collection or old disposed scouts, or infer annotation defects from unresolved correspondence. Before more usage, select a demonstrated correction or justify its prerequisite from exact current contracts. Full public unique denominator remains unknown and all four milestones open.
+
+
+### Match saved pdg callable groups to current types
+
+The saved pdg capture has 9,965 callable/function routes in 2,538 groups: 2446 SDK-provenance groups and 92 foreign-only exclusions. These are binding groups, not a full public owner denominator.
+
+All 2,329/2,329 current referenced declaration targets pass the existing coarse annotation check. Existing signatures are not new typing. The exact unresolved queue has 256 groups; correspondence gaps are not annotation defects.
+
+The 5,228 derived pdg alias routes retain their exact observed representatives. The delivered hou cohort and this pdg cohort share 32 capture-qualified keys; their union is 9,847 groups. Both observed route memberships remain explicit. No cross-capture, name, source or declaration-target identity merging occurs.
+
+Ten controlled pure-data tests and all 127 pinned inputs pass. One saved-data exercise; no SDK import, native child, installed checker, generation, build or installation. Shipped stubs, annotation overlays, integration map and wheel remain unchanged.
+
+The 41 unavailable Tractor source records, normal public UI/Qt prerequisites, properties and unobserved compiled/lazy/dynamic/source-only frontiers retain their original scope. Full public unique denominator is unknown and all four completion milestones remain open. First-time typed owners remains 166; historical native/installed links remain 1,244/1,298; new-target installed/native stays 7/0.
+
+Completed: saved route membership 9,965/9,965; binding groups 2,538/2,538; exact overlap 32/32; controlled tests 10/10; pinned inputs 127/127.
+
+Resume: Inspect the exact unresolved saved callable groups against current declarations and existing source dispositions for a demonstrated annotation or precision edit; record exact owners/contracts or the precise missing evidence. Select the smallest remaining public inventory frontier from existing records if no correction is supported. Do not repeat a census, reopen disposed conflicts or return automatically to usage-only work; full public unique denominator remains unknown.

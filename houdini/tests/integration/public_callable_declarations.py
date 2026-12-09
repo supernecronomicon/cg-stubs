@@ -131,14 +131,17 @@ def census(houdini):
 
 
 # Insert into the existing public_callable_declarations report owner.
-def reconcile_binding_groups(rows, declarations, aliases, stars, *, version, native_result_sha256, relations=(), derived=()):
+def reconcile_binding_groups(rows, declarations, aliases, stars, *, version, native_result_sha256, relations=(), derived=(), public_root='hou'):
     """Crosswalk one saved capture; spelling/code matches never merge groups."""
     if version != "22.0.508" or not isinstance(native_result_sha256, str) or len(native_result_sha256) != 64 or set(native_result_sha256) - set("0123456789abcdef"):
         raise ValueError("Invalid capture/version key")
+    if public_root not in ('hou', 'pdg'):
+        raise ValueError('Unsupported public root')
+    prefix = public_root + '.'
     grouped, seen = defaultdict(list), set()
     for row in rows:
         route = row['identity']
-        if not route.startswith('hou.') or row['kind'] not in ('callable', 'function'):
+        if not route.startswith(prefix) or row['kind'] not in ('callable', 'function'):
             continue
         if row['provenance'] not in ('sdk_defined', 'sdk_inherited', 'foreign_defined_or_imported', 'foreign_inherited'):
             raise ValueError('Unclassified saved provenance: ' + route)
@@ -154,7 +157,7 @@ def reconcile_binding_groups(rows, declarations, aliases, stars, *, version, nat
         relation_index[relation['route']].append(relation)
     aliases_by_group = defaultdict(list)
     for row in derived:
-        if not row['identity'].startswith('hou.') or not public(row['identity']):
+        if not row['identity'].startswith(prefix) or not public(row['identity']):
             continue
         key = row['canonical_binding']
         if key not in grouped:
@@ -236,21 +239,26 @@ BINDING_BASIS = {
 }
 
 
-def binding_inventory(houdini):
+def binding_inventory(houdini, public_root='hou'):
     """Reuse saved route membership and current AST declarations, without SDK imports."""
+    if public_root not in ('hou', 'pdg'):
+        raise ValueError('Unsupported public root')
     tests = houdini / 'tests/integration'
     basis = tests / 'loaded-provenance-metadata-evidence.json'
     capture = json.loads(basis.read_text())
     declarations, aliases, stars, fingerprints = declaration_index(houdini / 'stubs')
     refs = {'loaded-provenance-metadata-evidence.json': digest(basis)}
     relations = []
-    for name, (section, keys) in BINDING_BASIS.items():
+    binding_basis = dict(BINDING_BASIS)
+    if public_root == 'pdg':
+        binding_basis['pdg-source-reverse-crosswalk-evidence.json'] = ('rows', ('identity',))
+    for name, (section, keys) in binding_basis.items():
         path = tests / name
         refs[name] = digest(path)
         for index, row in enumerate(json.loads(path.read_text())[section]):
             for key in keys:
                 route = row.get(key)
-                if not route or not route.startswith('hou.'):
+                if not route or not route.startswith(public_root + '.'):
                     continue
                 relations.append({'route': route,
                                   'evidence': name, 'section': section, 'record_index': index,
@@ -263,7 +271,7 @@ def binding_inventory(houdini):
     derived = [{k: row[k] for k in ('identity', 'canonical_binding', 'observed_member_identity', 'derivation', 'observed_identity_collision')}
                | {'evidence': alias_name, 'section': 'callables', 'record_index': index}
                for index, row in enumerate(alias_data['callables'])]
-    result = reconcile_binding_groups(capture['callables'], declarations, aliases, stars, version=capture['version'], native_result_sha256=capture['native_result_sha256'], relations=relations, derived=derived)
+    result = reconcile_binding_groups(capture['callables'], declarations, aliases, stars, version=capture['version'], native_result_sha256=capture['native_result_sha256'], relations=relations, derived=derived, public_root=public_root)
     for name in ('namespace-object-dispositions-evidence.json', 'class-type-alias-evidence.json',
                  'module-alias-exports-evidence.json', 'callable-field-index-evidence.json',
                  'pdg-source-reverse-crosswalk-evidence.json'):
@@ -271,7 +279,7 @@ def binding_inventory(houdini):
     return {'schema': 1, 'version': capture['version'],
             'native_result_sha256': capture['native_result_sha256'],
             'canonical_key': ['version', 'native_result_sha256', 'canonical_binding'],
-            'scope': 'Saved hou callable/function routes in one pinned capture; properties and unobserved routes excluded',
+            'scope': f'Saved {public_root} callable/function routes in one pinned capture; properties and unobserved routes excluded',
             'basis_refs': refs, 'current_stub_fingerprints': fingerprints,
             'resolver_sha256': digest(houdini / 'annotate/compare_public_versions.py'),
             **result, 'frontiers': [
@@ -287,6 +295,33 @@ def binding_inventory(houdini):
                        'Unresolved correspondence does not establish a missing or incorrect annotation.',
                        'Known specialization relations remain attached without reopening them as defects.',
                        'Full public unique denominator remains unknown; all four milestones remain open.']}
+
+
+def binding_overlap(left, right):
+    """Compare exact keys in one capture without merging declaration owners."""
+    for inventory in (left, right):
+        capture = inventory['capture_key']
+        version, native = capture['version'], capture['native_result_sha256']
+        if version != '22.0.508' or not isinstance(native, str) or len(native) != 64 or set(native) - set('0123456789abcdef'):
+            raise ValueError('Invalid capture/version key')
+    if left['capture_key'] != right['capture_key']:
+        raise ValueError('Cannot compare different captures')
+    def indexed(inventory):
+        groups = {g['canonical_binding']: g for g in inventory['groups']}
+        if len(groups) != len(inventory['groups']):
+            raise ValueError('Duplicate saved group')
+        return groups
+    a, b = indexed(left), indexed(right)
+    shared = sorted(a.keys() & b.keys())
+    return {'capture_key': left['capture_key'],
+            'left_groups': len(a), 'right_groups': len(b),
+            'shared_groups': len(shared), 'union_groups': len(a.keys() | b.keys()),
+            'shared_memberships': [
+                {'canonical_binding': key,
+                 'left_observed_routes': sorted(r['identity'] for r in a[key]['observed_routes']),
+                 'right_observed_routes': sorted(r['identity'] for r in b[key]['observed_routes'])}
+                for key in shared],
+            'is_full_public_unique_owner_denominator': False}
 
 
 if __name__ == '__main__':
