@@ -1,0 +1,1061 @@
+{
+  "schema": 1,
+  "actor": "root",
+  "role": "pilot",
+  "version": "22.0.508",
+  "task": "Check extracted rotation matrices and singular fallback",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/647",
+  "passed": true,
+  "source_revision": "0d89bd443bf7d483c45149b77063abac969bf285",
+  "selected_public_owners": [
+    "hou.Matrix4.extractRotationMatrix3"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "7516f4c0b4c0d767655952167999cf31f7ca93d6c06dcac0a8c750f5c0dbfb7d",
+    "plan_sha256": "30a3f329d5b590c5c916c38d9d07424bf848aca9f9f63d37cc442dbdd097bec0",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "Matrix4.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Matrix4_swiginit": {
+        "builtin_target": true
+      },
+      "Matrix4.asTuple": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Matrix4.extractRotationMatrix3": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Matrix3.asTuple": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "methods": [
+      {
+        "historical_identity": "hou.Matrix4.extractRotationMatrix3",
+        "calls": [
+          0,
+          1,
+          2
+        ],
+        "gate_passed": true
+      }
+    ],
+    "cleanup": {
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "owned_geometries": 0,
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true,
+      "errors": []
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "target_calls_expected": 3,
+    "target_owners_expected": 1,
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "absolute_tolerance": 1e-12,
+    "relative_tolerance": 0,
+    "target_invocations": [
+      {
+        "case": "positive_diagonal_with_translation",
+        "owner": "hou.Matrix4.extractRotationMatrix3",
+        "expected_matrix": [
+          2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          3.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          4.0,
+          0.0,
+          5.0,
+          6.0,
+          7.0,
+          1.0
+        ],
+        "expected_rotation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "stage": "observed",
+        "before": {
+          "type": "tuple",
+          "length": 16,
+          "components": [
+            {
+              "type": "float",
+              "value": 2.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 3.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 4.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 5.0
+            },
+            {
+              "type": "float",
+              "value": 6.0
+            },
+            {
+              "type": "float",
+              "value": 7.0
+            },
+            {
+              "type": "float",
+              "value": 1.0
+            }
+          ]
+        },
+        "return": {
+          "type": "Matrix3",
+          "components_observation": {
+            "type": "tuple",
+            "length": 9,
+            "components": [
+              {
+                "type": "float",
+                "value": 1.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 1.0000000000000127
+              }
+            ]
+          }
+        },
+        "after": {
+          "type": "tuple",
+          "length": 16,
+          "components": [
+            {
+              "type": "float",
+              "value": 2.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 3.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 4.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 5.0
+            },
+            {
+              "type": "float",
+              "value": 6.0
+            },
+            {
+              "type": "float",
+              "value": 7.0
+            },
+            {
+              "type": "float",
+              "value": 1.0
+            }
+          ]
+        },
+        "checks": {
+          "before_preserved": true,
+          "after_preserved": true,
+          "return_Matrix3": true,
+          "independent_nine_components": true
+        },
+        "gate_passed": true
+      },
+      {
+        "case": "nontrivial_quarter_turn_with_translation",
+        "owner": "hou.Matrix4.extractRotationMatrix3",
+        "expected_matrix": [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          5.0,
+          6.0,
+          7.0,
+          1.0
+        ],
+        "expected_rotation": [
+          0.0,
+          1.0,
+          0.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "stage": "observed",
+        "before": {
+          "type": "tuple",
+          "length": 16,
+          "components": [
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 1.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": -1.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 1.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 5.0
+            },
+            {
+              "type": "float",
+              "value": 6.0
+            },
+            {
+              "type": "float",
+              "value": 7.0
+            },
+            {
+              "type": "float",
+              "value": 1.0
+            }
+          ]
+        },
+        "return": {
+          "type": "Matrix3",
+          "components_observation": {
+            "type": "tuple",
+            "length": 9,
+            "components": [
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": -1.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              }
+            ]
+          }
+        },
+        "after": {
+          "type": "tuple",
+          "length": 16,
+          "components": [
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 1.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": -1.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 1.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 5.0
+            },
+            {
+              "type": "float",
+              "value": 6.0
+            },
+            {
+              "type": "float",
+              "value": 7.0
+            },
+            {
+              "type": "float",
+              "value": 1.0
+            }
+          ]
+        },
+        "checks": {
+          "before_preserved": true,
+          "after_preserved": true,
+          "return_Matrix3": true,
+          "independent_nine_components": true
+        },
+        "gate_passed": true
+      },
+      {
+        "case": "singular_zero_scale_with_translation",
+        "owner": "hou.Matrix4.extractRotationMatrix3",
+        "expected_matrix": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          5.0,
+          6.0,
+          7.0,
+          1.0
+        ],
+        "expected_rotation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "stage": "observed",
+        "before": {
+          "type": "tuple",
+          "length": 16,
+          "components": [
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 5.0
+            },
+            {
+              "type": "float",
+              "value": 6.0
+            },
+            {
+              "type": "float",
+              "value": 7.0
+            },
+            {
+              "type": "float",
+              "value": 1.0
+            }
+          ]
+        },
+        "return": {
+          "type": "Matrix3",
+          "components_observation": {
+            "type": "tuple",
+            "length": 9,
+            "components": [
+              {
+                "type": "float",
+                "value": 1.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              }
+            ]
+          }
+        },
+        "after": {
+          "type": "tuple",
+          "length": 16,
+          "components": [
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "type": "float",
+              "value": 5.0
+            },
+            {
+              "type": "float",
+              "value": 6.0
+            },
+            {
+              "type": "float",
+              "value": 7.0
+            },
+            {
+              "type": "float",
+              "value": 1.0
+            }
+          ]
+        },
+        "checks": {
+          "before_preserved": true,
+          "after_preserved": true,
+          "return_Matrix3": true,
+          "independent_nine_components": true
+        },
+        "gate_passed": true
+      }
+    ],
+    "input_preservation": {
+      "external-evidence/matrix_rotation_extraction_native.py": {
+        "expected_sha256": "7516f4c0b4c0d767655952167999cf31f7ca93d6c06dcac0a8c750f5c0dbfb7d",
+        "passed": true,
+        "observed_sha256": "7516f4c0b4c0d767655952167999cf31f7ca93d6c06dcac0a8c750f5c0dbfb7d"
+      },
+      "HFS/houdini/python3.13libs/hou.py": {
+        "expected_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+        "passed": true,
+        "observed_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "HFS/houdini/python3.13libs/_hou.so": {
+        "expected_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+        "passed": true,
+        "observed_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "HFS/houdini/python3.13libs/_pdg.so": {
+        "expected_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+        "passed": true,
+        "observed_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      },
+      "HFS/toolkit/include/HOM/HOM_Matrix4.h": {
+        "expected_sha256": "bc353d9ac0964e020adde479c57f9d5dd975d92385e91fd7ad28ab81c1fb0aad",
+        "passed": true,
+        "observed_sha256": "bc353d9ac0964e020adde479c57f9d5dd975d92385e91fd7ad28ab81c1fb0aad"
+      },
+      "houdini/annotations/hou.pyi": {
+        "expected_sha256": "0c7b2c82b04845caa7911e76767ac518bee3e686fb2bb6e8ea942e8b1871fc97",
+        "passed": true,
+        "observed_sha256": "0c7b2c82b04845caa7911e76767ac518bee3e686fb2bb6e8ea942e8b1871fc97"
+      },
+      "houdini/stubs/hou-stubs/__init__.pyi": {
+        "expected_sha256": "41a9afef01cba75b611e7595e918f74b1d01fe9c2486eee2413995cb23039366",
+        "passed": true,
+        "observed_sha256": "41a9afef01cba75b611e7595e918f74b1d01fe9c2486eee2413995cb23039366"
+      },
+      "houdini/annotate/public-integration-map.json": {
+        "expected_sha256": "9cb46efa316dbfb7ad4cff3047e35f3b8db82e802b55ab8464056fdd751de5af",
+        "passed": true,
+        "observed_sha256": "9cb46efa316dbfb7ad4cff3047e35f3b8db82e802b55ab8464056fdd751de5af"
+      },
+      "houdini/tests/integration/hou_retained_cleanup_native.py": {
+        "expected_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+        "passed": true,
+        "observed_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024"
+      },
+      "houdini/tests/integration/matrix-pivot-input-evidence.json": {
+        "expected_sha256": "eeab5c0a0338d9a7a02e32af8ed58b2aa6d7b91515660d021f31d53378d0220c",
+        "passed": true,
+        "observed_sha256": "eeab5c0a0338d9a7a02e32af8ed58b2aa6d7b91515660d021f31d53378d0220c"
+      },
+      "houdini/tests/integration/matrix-decomposition-evidence.json": {
+        "expected_sha256": "d5ac7c5227150453af581e59fcc7c680d395391d0f181a6f7bdb591db5bf2743",
+        "passed": true,
+        "observed_sha256": "d5ac7c5227150453af581e59fcc7c680d395391d0f181a6f7bdb591db5bf2743"
+      },
+      "external-evidence/external-evidence/matrix-pivot-input-outcome-review-20261209.json": {
+        "expected_sha256": "48688ce77014d69b882e3b2629b349b7dff386b134871e53c7bad93395766580",
+        "passed": true,
+        "observed_sha256": "48688ce77014d69b882e3b2629b349b7dff386b134871e53c7bad93395766580"
+      },
+      "external-evidence/external-evidence/current-ui-annotation-contract-prerequisites-20261209.json": {
+        "expected_sha256": "bebf258344dd4335cc8244c4e5d727092af02942cddaa7c37f0c3a9ea1d97b9a",
+        "passed": true,
+        "observed_sha256": "bebf258344dd4335cc8244c4e5d727092af02942cddaa7c37f0c3a9ea1d97b9a"
+      },
+      "external-evidence/matrix-rotation-extraction-issue-draft-20261209.md": {
+        "expected_sha256": "2f2b4b740542d6507d15c00f86ff563d724ac0e2d0d54e5df1460d891d92d7e0",
+        "passed": true,
+        "observed_sha256": "2f2b4b740542d6507d15c00f86ff563d724ac0e2d0d54e5df1460d891d92d7e0"
+      },
+      "external-evidence/external-evidence/post-cvar-generation-matrix-priority-20261209.json": {
+        "expected_sha256": "c58329063371ef53d4050fd410a6dab4d68f3ecf38ca7f28165653dc52cf531e",
+        "passed": true,
+        "observed_sha256": "c58329063371ef53d4050fd410a6dab4d68f3ecf38ca7f28165653dc52cf531e"
+      },
+      "external-evidence/post-cvar-exact-priority-review-20261209.json": {
+        "expected_sha256": "09e2ce2b523a582738f2aafd8e5fa8cae6fb2e528fff878692bd97a49eb9dbeb",
+        "passed": true,
+        "observed_sha256": "09e2ce2b523a582738f2aafd8e5fa8cae6fb2e528fff878692bd97a49eb9dbeb"
+      },
+      "houdini/tests/integration/public-cvar-generation-evidence.json": {
+        "expected_sha256": "4426d790640bdc742dcf542508d42b72025e64e155e2cd0eebbcdb4b0bda1074",
+        "passed": true,
+        "observed_sha256": "4426d790640bdc742dcf542508d42b72025e64e155e2cd0eebbcdb4b0bda1074"
+      },
+      "external-evidence/public-cvar-generation-delivery-readback-20261209.json": {
+        "expected_sha256": "c57ae6a4ee346be41c8b442a522f6a53712f32455e9d613e8f4bcd0e21f27666",
+        "passed": true,
+        "observed_sha256": "c57ae6a4ee346be41c8b442a522f6a53712f32455e9d613e8f4bcd0e21f27666"
+      }
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 15.314759619999677,
+    "plan_sha256": "30a3f329d5b590c5c916c38d9d07424bf848aca9f9f63d37cc442dbdd097bec0",
+    "source_revision": "0d89bd443bf7d483c45149b77063abac969bf285",
+    "root": "external-evidence/matrix-rotation-extraction-4c91331c87524a639fc13508c77cff01",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "fa17f926954af925c44d5c78554e4c70ca6fea1d7ab4cf0cc09d81329622baf7",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "bf4c4a5fd4bdf494b73b3824b45fde8b45db81789bd215e46e975d97dbcfa9a0",
+    "source_input_custody_unchanged": true
+  },
+  "actual_installed_focused_result": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/matrix-rotation-extraction-installed-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/matrix_rotation_extraction_positive.py",
+      "external-evidence/matrix_rotation_extraction_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "41a9afef01cba75b611e7595e918f74b1d01fe9c2486eee2413995cb23039366",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "28678b07cdb4c639e91d315e146493bf99113332eed07603f807e436a0338db7",
+    "diagnostics": [
+      [
+        "matrix_rotation_extraction_negative.py",
+        4,
+        5,
+        "call-arg"
+      ],
+      [
+        "matrix_rotation_extraction_negative.py",
+        5,
+        18,
+        "assignment"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "matrix_rotation_extraction_negative.py",
+        4,
+        5,
+        "call-arg"
+      ],
+      [
+        "matrix_rotation_extraction_negative.py",
+        5,
+        18,
+        "assignment"
+      ]
+    ],
+    "positive_assertions": 1,
+    "annotation_exclusions": 2,
+    "notes": [],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "preserved_installed_regressions": {
+      "external-evidence/public-cvar-precision-final-regression-installed-20261209/report.json": "8e68f19480c9732fb01ec5d422c54a25f654dfe8c1104c9e56d880a6679398f6",
+      "external-evidence/public-cvar-precision-default-regression-installed-20261209/report.json": "85a1248cf411489d9450baebbcfb878a01ab3167cefe210e4e1252dcb3e7e129"
+    },
+    "limits": "Actual installed default consumer, one return assertion and two static exclusions for one public rotation extraction owner. Prior two-profile full regressions/provider/export results retained under unchanged wheel/source bytes; not rerun. Static exclusions are not native refusals.",
+    "input_custody_unchanged": true
+  },
+  "counts": {
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "property_annotation_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 1,
+    "historical_installed_link_delta": 1,
+    "historical_native_links": 1245,
+    "historical_installed_links": 1299,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_native": 0,
+    "new_target_installed": 7,
+    "prior_public_cvar_lookup_domain_precision_projections": 1098,
+    "full_public_unique_owner_denominator": null
+  },
+  "completed_ratios": {
+    "native_public_owners": "1/1",
+    "native_returns": "3/3",
+    "independent_return_components": "27/27",
+    "complete_source_states": "6/6",
+    "actual_installed_focused_checks": "1/1",
+    "installed_return_assertions": "1/1",
+    "checker_only_exclusions": "2/2",
+    "actual_provider_paths": "2/2",
+    "source_wheel_installed_files": "2165/2165",
+    "reused_actual_installed_profiles": "2/2"
+  },
+  "limits": [
+    "Finite literal positive nonuniform scale+translation, nontrivial quarter-turn+translation and singular zero-scale+translation only. Complete 27returned components pass independent predeclared values under absolute tolerance 1e-12 and relative tolerance 0; six source states equal the predeclared sixteen-component inputs exactly.",
+    "The nontrivial quarter-turn rejects an always-identity implementation. The singular identity result is supported by the primary method documentation; arbitrary singularities, ill-conditioning, decomposition conventions and general numerical accuracy are not proved.",
+    "One exact public defining owner receives one first native and one first installed link. Constructors and helper readbacks earn no additional usage credit; checker exclusions are static refusals, not native error behavior.",
+    "The method was already typed Matrix3 and remains unchanged. All first-time typing, existing-signature/property and owner-discovery deltas are zero; cumulative first-time 166 and prior 1,098 lookup-domain precision improvements remain separate.",
+    "One actual focused installed caller proves the Matrix3 return, two exclusions, actual hou/hrecipes.rtypes providers and 2,165 source/wheel/consumer bytes. Both prior 156-caller/26-provider profiles and RECORD/export proof remain hash-bound reuse of the unchanged wheel, not new profile runs. No build, install or new dependency.",
+    "Current supported enum ordering accepts cross-domain operands; unknown cvar lookup stays generic. The fifth openColorEditor options=None precision question retains its normal graphical prerequisite. No supported current annotation correction was displaced by this selection.",
+    "The saved callable group union is not a full public unique-owner denominator. Full inventory, annotation precision, finite per-owner usage and generation/package milestones remain open; this does not classify all unknown surfaces as blocked."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/matrix-rotation-extraction-inputs-20261209.json": "30a3f329d5b590c5c916c38d9d07424bf848aca9f9f63d37cc442dbdd097bec0",
+    "external-evidence/matrix-rotation-extraction-installed-inputs-20261209.json": "14d7dae14edd655f444f4df664c62267f31a3270fb644fa7809d0f5542129427",
+    "external-evidence/matrix-rotation-extraction-current-ticket-review-20261209.json": "0ba427f4f89b559d27aba4eed99d7bf4c87d9380c1669249a26f9f741da5e596",
+    "external-evidence/matrix-rotation-extraction-current-native-execution-review-20261209.json": "d390ae40b0fd1c01b7f816bed8f09cdf02f61035ab608028ffeb555d1b904878",
+    "external-evidence/matrix-rotation-extraction-current-installed-execution-review-20261209.json": "db6ddaf9ccba4b69ff2cf3719bc2287a79e4857d4ca862f575666821d1dcdcc4",
+    "external-evidence/matrix-rotation-extraction-native-run-result-20261209.json": "3d3f8152f5709375e9bbf55d0dfda2cd4bdc65719279563db5051e91deb1305a",
+    "external-evidence/matrix-rotation-extraction-task-outcome-snapshot-20261209.json": "faab61406d681aed8733d1387162f9056d887976f6dab8d712a7f815b74aa3b8",
+    "external-evidence/matrix-rotation-extraction-outcome-review-20261209.json": "c9f5064eab593ed74a10e167d8f9dc313940d83ac2491a9f6905034a92357811",
+    "external-evidence/matrix-rotation-extraction-installed-20261209/report.json": "b3e31e235ba5a2e2c315107cfc5186a318042cb010443af6921751c5f2cd2072",
+    "external-evidence/matrix-rotation-extraction-installed-20261209/stdout": "ae5fc629022d5f80cda10a1837e352c45952bacfe2118414c63d97e4706135c8",
+    "external-evidence/matrix-rotation-extraction-installed-20261209/stderr": "9dcede17e0aa3dc60d3fb5ac70063b60e3e0a3ea7fc7c828fcf778c09cdf85e4",
+    "external-evidence/matrix-rotation-extraction-installed-20261209/process.json": "86a640787fd670ff69943bc682d6895a0e8507e1bc672fb93e84ca5fc537d109",
+    "external-evidence/matrix-rotation-extraction-4c91331c87524a639fc13508c77cff01/native.json": "0cc690a530ac5415ee91734a2a5e6395cb3210ffa880185824dec462bf38fab9",
+    "external-evidence/matrix-rotation-extraction-4c91331c87524a639fc13508c77cff01/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/matrix-rotation-extraction-4c91331c87524a639fc13508c77cff01/receipt.json": "bf4c4a5fd4bdf494b73b3824b45fde8b45db81789bd215e46e975d97dbcfa9a0",
+    "external-evidence/run_matrix_rotation_extraction_native.py": "fa17f926954af925c44d5c78554e4c70ca6fea1d7ab4cf0cc09d81329622baf7",
+    "external-evidence/run_matrix_rotation_extraction_installed.py": "1b7290f5be2b1b71f4fa8fd39bb4b368c748996b9b1b9078ea38aee2175d7289",
+    "external-evidence/external-evidence/post-cvar-generation-matrix-priority-20261209.json": "c58329063371ef53d4050fd410a6dab4d68f3ecf38ca7f28165653dc52cf531e",
+    "external-evidence/post-cvar-exact-priority-review-20261209.json": "09e2ce2b523a582738f2aafd8e5fa8cae6fb2e528fff878692bd97a49eb9dbeb",
+    "external-evidence/public-cvar-generation-delivery-readback-20261209.json": "c57ae6a4ee346be41c8b442a522f6a53712f32455e9d613e8f4bcd0e21f27666",
+    "external-evidence/public-cvar-precision-wheel-checks-20261209.json": "4f66d4284d92b4d3ce65792fde1dced8b956b10c61b28fa760c53b530312486e",
+    "external-evidence/record_matrix_rotation_extraction.py": "04c2b4a70233ff6ec9fde38b083c14b03f4892e4b400cfebb5b33dcee26c2d76",
+    "external-evidence/public-cvar-precision-final-regression-installed-20261209/report.json": "8e68f19480c9732fb01ec5d422c54a25f654dfe8c1104c9e56d880a6679398f6",
+    "external-evidence/public-cvar-precision-default-regression-installed-20261209/report.json": "85a1248cf411489d9450baebbcfb878a01ab3167cefe210e4e1252dcb3e7e129",
+    "external-evidence/matrix_rotation_extraction_native.py": "7516f4c0b4c0d767655952167999cf31f7ca93d6c06dcac0a8c750f5c0dbfb7d",
+    "external-evidence/matrix_rotation_extraction_positive.py": "730695726a60830b1b4a05a789f3763f333df83d8551db14aaa56364e05a0d90",
+    "external-evidence/matrix_rotation_extraction_negative.py": "3d8e8a63487c9a01886305edf7dda3c154210eb986bb5f6b0d9008a03759f8d0"
+  },
+  "next_action": "At the next selection boundary, inspect a concrete remaining annotation-precision or public-inventory prerequisite before another usage family. Retain exact comparator/fallback contracts, the conditional normal-UI color-editor question and unavailable Tractor scope; no duplicate census, metric-only edits or unchanged probes. Full public unique denominator and all four milestones remain open; continue safe direct hou/pdg work autonomously."
+}

@@ -4854,3 +4854,24 @@ New public function/method typing delta: zero. Existing-signature and property i
 The exact two bare enum identities are deliberate: SDK ordering permits cross-domain EnumValue operands, and unknown cvar names need a generic fallback. No annotation narrowing is justified. The fifth options argument of hou.ui.openColorEditor still has a conditional explicit-None question requiring functioning normal graphical initialization. The full public unique-owner denominator remains unknown; canonical inventory, annotation precision, independent usage and full generation/package completion remain open.
 
 Resume: Reassess the precise remaining full-public inventory frontier or a demonstrated annotation correction before another usage family. Retain normal UI/Qt and unavailable Tractor prerequisites, deliberate enum comparator/fallback contracts, source-only and dynamic bounds; do not repeat disposed cohorts or unchanged generator/native checks. Full public unique denominator and all four milestones remain open.
+
+
+## Check extracted rotation matrices and singular fallback
+
+Finite literal positive nonuniform scale+translation, nontrivial quarter-turn+translation and singular zero-scale+translation only. Complete 27returned components pass independent predeclared values under absolute tolerance 1e-12 and relative tolerance 0; six source states equal the predeclared sixteen-component inputs exactly.
+
+The nontrivial quarter-turn rejects an always-identity implementation. The singular identity result is supported by the primary method documentation; arbitrary singularities, ill-conditioning, decomposition conventions and general numerical accuracy are not proved.
+
+One exact public defining owner receives one first native and one first installed link. Constructors and helper readbacks earn no additional usage credit; checker exclusions are static refusals, not native error behavior.
+
+The method was already typed Matrix3 and remains unchanged. All first-time typing, existing-signature/property and owner-discovery deltas are zero; cumulative first-time 166 and prior 1,098 lookup-domain precision improvements remain separate.
+
+One actual focused installed caller proves the Matrix3 return, two exclusions, actual hou/hrecipes.rtypes providers and 2,165 source/wheel/consumer bytes. Both prior 156-caller/26-provider profiles and RECORD/export proof remain hash-bound reuse of the unchanged wheel, not new profile runs. No build, install or new dependency.
+
+Current supported enum ordering accepts cross-domain operands; unknown cvar lookup stays generic. The fifth openColorEditor options=None precision question retains its normal graphical prerequisite. No supported current annotation correction was displaced by this selection.
+
+The saved callable group union is not a full public unique-owner denominator. Full inventory, annotation precision, finite per-owner usage and generation/package milestones remain open; this does not classify all unknown surfaces as blocked.
+
+Completed: native owner 1/1, returns 3/3, independent components 27/27, complete preserved input states 6/6; actual installed check 1/1, return assertion 1/1, checker exclusions 2/2, providers 2/2 and byte matches 2,165/2,165. One native and one installed owner link bring historical totals to 1,245/1,299; zero new typing, signature/property or public-owner discovery.
+
+Resume: At the next selection boundary, inspect a concrete remaining annotation-precision or public-inventory prerequisite before another usage family. Retain exact comparator/fallback contracts, the conditional normal-UI color-editor question and unavailable Tractor scope; no duplicate census, metric-only edits or unchanged probes. Full public unique denominator and all four milestones remain open; continue safe direct hou/pdg work autonomously.
