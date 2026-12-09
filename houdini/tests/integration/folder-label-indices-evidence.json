@@ -1,0 +1,1068 @@
+{
+  "schema": 1,
+  "actor": "root",
+  "role": "pilot",
+  "version": "22.0.508",
+  "task": "Accept folder label paths when finding parameter indices",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/693",
+  "passed": true,
+  "source_revision": "218c97232233e218930a1436676249408e2b0b96",
+  "selected_public_owners": [
+    "hou.ParmTemplateGroup.findIndicesForFolder"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "a70469bb19262724136694f6d30139c51dfa4ffdbdaedd55bbdd3126a4fed38d",
+    "plan_sha256": "f8c6b6e83e78a98108d4100e9205dafbfbde3ab9b64121ae4345b97b57b9e528",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "ParmTemplateGroup.findIndicesForFolder": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "ParmTemplateGroup.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "ParmTemplateGroup_swiginit": {
+        "builtin_target": true
+      },
+      "FolderParmTemplate.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "FolderParmTemplate_swiginit": {
+        "builtin_target": true
+      },
+      "ParmTemplateGroup.entries": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "ParmTemplateGroup.asDialogScript": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "FolderParmTemplate.parmTemplates": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "ParmTemplate.name": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "ParmTemplate.label": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "observations": [
+      {
+        "label": "single_label",
+        "argument_kind": "str",
+        "expected_return": [
+          0
+        ],
+        "expected_exception": null,
+        "observed_kind": "return",
+        "return_kind": "tuple",
+        "return_capture": {
+          "type": "builtins.tuple",
+          "complete": true,
+          "length": 1,
+          "items": [
+            {
+              "type": "builtins.int",
+              "value": 0
+            }
+          ]
+        },
+        "return_value": [
+          0
+        ],
+        "element_kinds": [
+          "int"
+        ],
+        "group_preserved": true
+      },
+      {
+        "label": "tuple_label_path",
+        "argument_kind": "tuple",
+        "expected_return": [
+          0,
+          0
+        ],
+        "expected_exception": null,
+        "observed_kind": "return",
+        "return_kind": "tuple",
+        "return_capture": {
+          "type": "builtins.tuple",
+          "complete": true,
+          "length": 2,
+          "items": [
+            {
+              "type": "builtins.int",
+              "value": 0
+            },
+            {
+              "type": "builtins.int",
+              "value": 0
+            }
+          ]
+        },
+        "return_value": [
+          0,
+          0
+        ],
+        "element_kinds": [
+          "int",
+          "int"
+        ],
+        "group_preserved": true
+      },
+      {
+        "label": "list_label_path",
+        "argument_kind": "list",
+        "expected_return": [
+          0,
+          0
+        ],
+        "expected_exception": null,
+        "observed_kind": "return",
+        "return_kind": "tuple",
+        "return_capture": {
+          "type": "builtins.tuple",
+          "complete": true,
+          "length": 2,
+          "items": [
+            {
+              "type": "builtins.int",
+              "value": 0
+            },
+            {
+              "type": "builtins.int",
+              "value": 0
+            }
+          ]
+        },
+        "return_value": [
+          0,
+          0
+        ],
+        "element_kinds": [
+          "int",
+          "int"
+        ],
+        "group_preserved": true
+      },
+      {
+        "label": "missing_label",
+        "argument_kind": "str",
+        "expected_return": [],
+        "expected_exception": null,
+        "observed_kind": "return",
+        "return_kind": "tuple",
+        "return_capture": {
+          "type": "builtins.tuple",
+          "complete": true,
+          "length": 0,
+          "items": []
+        },
+        "return_value": [],
+        "element_kinds": [],
+        "group_preserved": true
+      },
+      {
+        "label": "template_refusal",
+        "argument_kind": "FolderParmTemplate",
+        "expected_return": null,
+        "expected_exception": "TypeError",
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exception_module": "builtins",
+        "exception_message": "in method 'ParmTemplateGroup_findIndicesForFolder', argument 2 of type 'std::vector< std::string,std::allocator< std::string > > const &'\nAdditional information:\nWrong number or type of arguments for overloaded function 'ParmTemplateGroup_findIndicesForFolder'.\n  Possible C/C++ prototypes are:\n    HOM_ParmTemplateGroup::findIndicesForFolder(char const *)\n    HOM_ParmTemplateGroup::findIndicesForFolder(std::vector< std::string,std::allocator< std::string > > const &)\n",
+        "group_preserved": true
+      },
+      {
+        "label": "mixed_path_refusal",
+        "argument_kind": "tuple",
+        "expected_return": null,
+        "expected_exception": "TypeError",
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exception_module": "builtins",
+        "exception_message": "in method 'ParmTemplateGroup_findIndicesForFolder', argument 2 of type 'std::vector< std::string,std::allocator< std::string > > const &'\nAdditional information:\nWrong number or type of arguments for overloaded function 'ParmTemplateGroup_findIndicesForFolder'.\n  Possible C/C++ prototypes are:\n    HOM_ParmTemplateGroup::findIndicesForFolder(char const *)\n    HOM_ParmTemplateGroup::findIndicesForFolder(std::vector< std::string,std::allocator< std::string > > const &)\n",
+        "group_preserved": true
+      },
+      {
+        "label": "scalar_refusal",
+        "argument_kind": "int",
+        "expected_return": null,
+        "expected_exception": "TypeError",
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exception_module": "builtins",
+        "exception_message": "in method 'ParmTemplateGroup_findIndicesForFolder', argument 2 of type 'std::vector< std::string,std::allocator< std::string > > const &'\nAdditional information:\nWrong number or type of arguments for overloaded function 'ParmTemplateGroup_findIndicesForFolder'.\n  Possible C/C++ prototypes are:\n    HOM_ParmTemplateGroup::findIndicesForFolder(char const *)\n    HOM_ParmTemplateGroup::findIndicesForFolder(std::vector< std::string,std::allocator< std::string > > const &)\n",
+        "group_preserved": true
+      }
+    ],
+    "cleanup": {
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "hip_dirty_preserved": true,
+      "environment_unchanged": true,
+      "owned_reference_list_cleared": true,
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true,
+      "errors": []
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "target_calls": 7,
+    "scene_mutating_setup_calls": 0,
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "group_before": {
+      "script_sha256": "1e5563f05faf2a66e64d14003dbf4af8a58f5a2dc283469bbed19eb71b23734d",
+      "script_length": 190,
+      "shape": [
+        [
+          "typing_outer",
+          "Outer"
+        ],
+        [
+          "typing_inner",
+          "Inner"
+        ]
+      ],
+      "inner_empty": true
+    },
+    "receiver_binding": {
+      "exact_bound_method": true,
+      "same_receiver": true,
+      "declared_function": true
+    },
+    "group_after": {
+      "script_sha256": "1e5563f05faf2a66e64d14003dbf4af8a58f5a2dc283469bbed19eb71b23734d",
+      "script_length": 190,
+      "shape": [
+        [
+          "typing_outer",
+          "Outer"
+        ],
+        [
+          "typing_inner",
+          "Inner"
+        ]
+      ],
+      "inner_empty": true
+    },
+    "successful_returns": 4,
+    "expected_refusals": 3,
+    "diagnostic_conclusive": true,
+    "diagnostic_limit": "One exact public method, seven fixed calls on detached owned folder templates only: four literal index returns and three argument refusals. No scene node/interface mutation, GUI, cooking, callback or archive operation. No universal custom Sequence claim or new owner discovery.",
+    "input_preservation": {
+      "houdini/annotations/hou.pyi": {
+        "expected_sha256": "d62a14d13e0538e722a0022e6efc5f922838e82e1d01cb5155a073551d068e82",
+        "observed_sha256": "d62a14d13e0538e722a0022e6efc5f922838e82e1d01cb5155a073551d068e82",
+        "passed": true
+      },
+      "houdini/stubs/hou-stubs/__init__.pyi": {
+        "expected_sha256": "83677a0f13af2a505e769db04817e3232904e1a55a2118686bcea09ee18ee4eb",
+        "observed_sha256": "83677a0f13af2a505e769db04817e3232904e1a55a2118686bcea09ee18ee4eb",
+        "passed": true
+      },
+      "repository/docs/adr/0001-houdini-integration.md": {
+        "expected_sha256": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471",
+        "observed_sha256": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471",
+        "passed": true
+      },
+      "HFS/toolkit/include/HOM/HOM_ParmTemplateGroup.h": {
+        "expected_sha256": "cfa143de881ca2acbcd67f90cff88ef69abae1cb66f5086a37f6c37fb260e2bc",
+        "observed_sha256": "cfa143de881ca2acbcd67f90cff88ef69abae1cb66f5086a37f6c37fb260e2bc",
+        "passed": true
+      },
+      "houdini/tests/integration/hou_retained_cleanup_native.py": {
+        "expected_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+        "observed_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+        "passed": true
+      },
+      "external-evidence/run_ui_prerequisite.py": {
+        "expected_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124",
+        "observed_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124",
+        "passed": true
+      },
+      "agent-tools/houdini-licensed-run.py": {
+        "expected_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c",
+        "observed_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c",
+        "passed": true
+      },
+      "HFS/houdini/python3.13libs/hou.py": {
+        "expected_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+        "observed_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+        "passed": true
+      },
+      "HFS/houdini/python3.13libs/_hou.so": {
+        "expected_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+        "observed_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+        "passed": true
+      },
+      "HFS/houdini/python3.13libs/_pdg.so": {
+        "expected_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+        "observed_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+        "passed": true
+      },
+      "external-evidence/folder_label_indices_native.py": {
+        "expected_sha256": "a70469bb19262724136694f6d30139c51dfa4ffdbdaedd55bbdd3126a4fed38d",
+        "observed_sha256": "a70469bb19262724136694f6d30139c51dfa4ffdbdaedd55bbdd3126a4fed38d",
+        "passed": true
+      },
+      "external-evidence/folder-label-indices-publication-review-20261210.json": {
+        "expected_sha256": "7d68dfdf2308e2a33bb669aad66302eae50326d131003a5edfc90f3d3ef8d0f2",
+        "observed_sha256": "7d68dfdf2308e2a33bb669aad66302eae50326d131003a5edfc90f3d3ef8d0f2",
+        "passed": true
+      },
+      "external-evidence/folder-label-indices-issue-readback-20261210.json": {
+        "expected_sha256": "5680f67e69a234ba2e1f58917c2fb5e8e59ea0a1f030f6f60f874ece2c4212e9",
+        "observed_sha256": "5680f67e69a234ba2e1f58917c2fb5e8e59ea0a1f030f6f60f874ece2c4212e9",
+        "passed": true
+      },
+      "external-evidence/folder-label-indices-publication-body-20261210.md": {
+        "expected_sha256": "2ef63ef90d78123505aeb2d9432d4984972af438b40da0e473eb227d634ce5d0",
+        "observed_sha256": "2ef63ef90d78123505aeb2d9432d4984972af438b40da0e473eb227d634ce5d0",
+        "passed": true
+      },
+      "external-evidence/external-evidence/post-clipboard-folder-indices-precision-question-20261210.json": {
+        "expected_sha256": "697f5edee9a8cc17b60c69c901dd443a03412b4fc15ee3b351798a036820689b",
+        "observed_sha256": "697f5edee9a8cc17b60c69c901dd443a03412b4fc15ee3b351798a036820689b",
+        "passed": true
+      },
+      "external-evidence/external-evidence/post-clipboard-folder-indices-precision-selection-review-20261210.json": {
+        "expected_sha256": "3dd6d4514d76e15195286b236459d43b852474469762be7a317b5e99c2abe9be",
+        "observed_sha256": "3dd6d4514d76e15195286b236459d43b852474469762be7a317b5e99c2abe9be",
+        "passed": true
+      }
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 14.226220341981389,
+    "plan_sha256": "f8c6b6e83e78a98108d4100e9205dafbfbde3ab9b64121ae4345b97b57b9e528",
+    "source_revision": "218c97232233e218930a1436676249408e2b0b96",
+    "root": "external-evidence/folder-label-indices-242f1a84b3fd4fc8a159ad7148cd6704",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "3ba8755cb05aa02bee66506a44ec4d153b46a171268f3a1fe5da135b7422f13f",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "7a2ff834bccdf6a7d4b807140923a100cfe1c22443d40c212cb68652095d8bdb",
+    "source_input_custody_unchanged": true
+  },
+  "actual_installed_before_state": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/folder-label-indices-baseline-installed-20261210/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/folder_label_indices_baseline_positive.py",
+      "external-evidence/folder_label_indices_baseline_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "wheel_sha256": "99de9764724c5f7f55d5dce6f4c84bb8d8ea81c61ba86b2f2e0c8f43574b22b3",
+    "source_wheel_consumer_byte_matches": 2165,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "83677a0f13af2a505e769db04817e3232904e1a55a2118686bcea09ee18ee4eb",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "provider_errors": [],
+    "diagnostics": [
+      [
+        "folder_label_indices_baseline_negative.py",
+        4,
+        32,
+        "arg-type"
+      ],
+      [
+        "folder_label_indices_baseline_negative.py",
+        5,
+        32,
+        "arg-type"
+      ],
+      [
+        "folder_label_indices_baseline_negative.py",
+        6,
+        32,
+        "arg-type"
+      ],
+      [
+        "folder_label_indices_baseline_negative.py",
+        7,
+        32,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "folder_label_indices_baseline_negative.py",
+        4,
+        32,
+        "arg-type"
+      ],
+      [
+        "folder_label_indices_baseline_negative.py",
+        5,
+        32,
+        "arg-type"
+      ],
+      [
+        "folder_label_indices_baseline_negative.py",
+        6,
+        32,
+        "arg-type"
+      ],
+      [
+        "folder_label_indices_baseline_negative.py",
+        7,
+        32,
+        "arg-type"
+      ]
+    ],
+    "notes": [],
+    "unparsed_output_lines": [],
+    "positive_return_assertions": 3,
+    "static_argument_refusals": 4,
+    "known_false_rejections": 2,
+    "known_false_acceptances": 1,
+    "selected_owners": [
+      "hou.ParmTemplateGroup.findIndicesForFolder"
+    ],
+    "checker_runs": 1,
+    "native_runs": 0,
+    "builds": 0,
+    "installations": 0,
+    "source_changes": 0,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "source_shadow": false,
+    "preserved_profiles": {
+      "final": {
+        "report_file": "external-evidence/node-clipboard-generator-final-regression-installed-20261210/report.json",
+        "sha256": "904f987a55c44f0ecd9c564641d4b5af18568818cc795ae4e79615ad1de534d9"
+      },
+      "default": {
+        "report_file": "external-evidence/node-clipboard-generator-default-regression-installed-20261210/report.json",
+        "sha256": "c799e3026af86fbc23bdc0258b5b78509da9f11f68faeeaa3054b0c141e9fcc1"
+      }
+    },
+    "input_custody_unchanged": true,
+    "limits": "Actual installed-before static compatibility only on the exact current99de own wheel. Three tuple-int assertions accept str labels and the forbidden FolderParmTemplate; four diagnostics comprise two false refusals for tuple/list label paths plus two retained mixed/scalar invalid inputs. No native path behavior or correction credit inferred. Actual hou+hrecipes providers and2165source/wheel/consumerbytes; two198-key26-provider reports reused without repeats.0new166; fulluniqueunknown4OPEN."
+  },
+  "actual_installed_focused_result": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/folder-label-indices-candidate-installed-20261210/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/folder_label_indices_positive.py",
+      "external-evidence/folder_label_indices_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "da8f67758d80fdc4feebe200b613d2e4804bab6fc7dafb04b23ffd9a7c8fd8eb",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "6b638dc21ac36c6c8a3d5fc452143c4a504c26582231aad61bf3bf4287d54403",
+    "diagnostics": [
+      [
+        "folder_label_indices_negative.py",
+        4,
+        32,
+        "arg-type"
+      ],
+      [
+        "folder_label_indices_negative.py",
+        5,
+        32,
+        "arg-type"
+      ],
+      [
+        "folder_label_indices_negative.py",
+        6,
+        32,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "folder_label_indices_negative.py",
+        4,
+        32,
+        "arg-type"
+      ],
+      [
+        "folder_label_indices_negative.py",
+        5,
+        32,
+        "arg-type"
+      ],
+      [
+        "folder_label_indices_negative.py",
+        6,
+        32,
+        "arg-type"
+      ]
+    ],
+    "positive_return_assertions": 4,
+    "static_argument_refusals": 3,
+    "candidate_existing_signature_improvements": 1,
+    "notes": [],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 1,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "preserved_installed_regressions": "Changed-wheel profiles run below after focused proof; previous wheel proof remains history only.",
+    "limits": "Actual installed static annotation/usage only:4tuple-int assertions for str,tuple,list,missing labels;3invalidcontrols forFolderParmTemplate,mixedtuple,scalar. Seven detached-group native observations reused0newnative.0new166/conditional1precision/links onlyaftergates. Both changed-wheel200-key profiles follow preserving198prior, fulluniqueunknown4OPEN.",
+    "input_custody_unchanged": true
+  },
+  "installation": {
+    "actor": "root",
+    "role": "pilot",
+    "status": "installed",
+    "authority": "Standing human authorization for generated local Houdini stubs in existing managed uv test environments; no third-party dependency selection.",
+    "wheel_sha256": "6b638dc21ac36c6c8a3d5fc452143c4a504c26582231aad61bf3bf4287d54403",
+    "managed_interpreter": "external-evidence/candidate/houdini/.venv/bin/python",
+    "environment_root": "external-evidence/candidate/houdini/.venv",
+    "include_system_site_packages": false,
+    "operator_text": "You should not ever have to ask me to install the packages that you produce a dynamic environment tool.",
+    "before": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "previous_wheel_sha256": "99de9764724c5f7f55d5dce6f4c84bb8d8ea81c61ba86b2f2e0c8f43574b22b3",
+    "previous_wheel_consumer_byte_matches": 2165,
+    "command": [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--offline",
+      "--no-deps",
+      "--no-python-downloads",
+      "--reinstall-package",
+      "types-houdini",
+      "external-evidence/folder-label-indices-wheel-20261210/types_houdini-22.0.508.2-py3-none-any.whl"
+    ],
+    "returncode": 0,
+    "after": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "destination_identity_and_other_packages_unchanged": true,
+    "wheel_hash_unchanged": true,
+    "validation_passed": true,
+    "focused_report_sha256": "027417c9e6b947964669820d0bbc0040749f1736e5403d5e2e7261843bbbeba7",
+    "profiles": {
+      "final": {
+        "passed": true,
+        "report_file": "external-evidence/folder-label-indices-final-regression-installed-20261210/report-recovered.json",
+        "report_sha256": "aba2052c65820d94b6290e7e385d98d97ce59f2c655cc6f1bae71ef6255c95d8",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 200,
+        "all198prior_diagnostic_entries_preserved": true,
+        "checker_runs": 1,
+        "source_shadow": false,
+        "aggregation_recovered_without_checker_replay": true
+      },
+      "default": {
+        "passed": true,
+        "report_file": "external-evidence/folder-label-indices-default-regression-installed-20261210/report.json",
+        "report_sha256": "98d97e22e3bf0bedc513c3eeeff8378190be9748492fb6356ae0d8550de77d5a",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 200,
+        "all198prior_diagnostic_entries_preserved": true,
+        "checker_runs": 1,
+        "source_shadow": false,
+        "aggregation_recovered_without_checker_replay": false
+      }
+    },
+    "failed_profile_aggregations": 1,
+    "profile_aggregations_recovered_without_checker_replay": 1,
+    "current_next_action": "Review exact source/evidence/current receipt projection and deliver child above actual stack tip; continue full public goal."
+  },
+  "wheel_checks": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "wheel": "external-evidence/folder-label-indices-wheel-20261210/types_houdini-22.0.508.2-py3-none-any.whl",
+    "wheel_sha256": "6b638dc21ac36c6c8a3d5fc452143c4a504c26582231aad61bf3bf4287d54403",
+    "source_revision": "218c97232233e218930a1436676249408e2b0b96",
+    "source_branch": "houdini/folder-label-indices",
+    "outputs": {
+      "overlay": {
+        "relative": "annotations/hou.pyi",
+        "before": "external-evidence/folder-label-indices-wheel-20261210/overlay-before.pyi",
+        "before_sha256": "d62a14d13e0538e722a0022e6efc5f922838e82e1d01cb5155a073551d068e82",
+        "candidate": "external-evidence/folder-label-indices-wheel-20261210/overlay-candidate.pyi",
+        "candidate_sha256": "9acab4146db1e07afed002b17be7cef9c4b6ae09f4aa9e454498a011738f4ec7"
+      },
+      "shipped": {
+        "relative": "stubs/hou-stubs/__init__.pyi",
+        "before": "external-evidence/folder-label-indices-wheel-20261210/shipped-before.pyi",
+        "before_sha256": "83677a0f13af2a505e769db04817e3232904e1a55a2118686bcea09ee18ee4eb",
+        "candidate": "external-evidence/folder-label-indices-wheel-20261210/shipped-candidate.pyi",
+        "candidate_sha256": "da8f67758d80fdc4feebe200b613d2e4804bab6fc7dafb04b23ffd9a7c8fd8eb"
+      }
+    },
+    "packaged_files": 2165,
+    "RECORD_entries_verified": 2168,
+    "changed_members": [
+      "hou-stubs/__init__.pyi",
+      "types_houdini-22.0.508.2.dist-info/RECORD"
+    ],
+    "all_package_bytes_match_source": true,
+    "selected_overlay_merge_report": "external-evidence/folder-label-indices-wheel-20261210/overlay-merge-report.json",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "conditional_existing_signature_improvements": 1,
+    "cumulative_newly_typed": 166,
+    "builds": 1,
+    "installations": 0,
+    "native_runs": 0,
+    "checker_runs": 0,
+    "build_identity": {
+      "executable": "managed-build-environment/bin/python",
+      "prefix": "managed-build-environment",
+      "base_prefix": "managed-cpython/cpython-3.14.8-linux-x86_64-gnu"
+    },
+    "plan_sha256": "449c39ff439f8537abf1b1349264c998e818b6211bd565d5c985e9f1360d787a",
+    "driver_sha256": "555097ef601a7465f007f9a624d1e26e6eefd2c874313dbffe57ea58695a03b0",
+    "limits": "One existing input precision only;0new166. Seven detached-group literal return/refusal observations and actual installed-before compatibility reused;0native/checker/install here. Two new caller keys, candidate focused/two200-keyprofiles preserving198prior entries pending; fulluniqueunknown4OPEN."
+  },
+  "preserved_installed_profiles": {
+    "final": {
+      "passed": true,
+      "report_file": "external-evidence/folder-label-indices-final-regression-installed-20261210/report-recovered.json",
+      "report_sha256": "aba2052c65820d94b6290e7e385d98d97ce59f2c655cc6f1bae71ef6255c95d8",
+      "providers": 26,
+      "source_wheel_consumer_files": 2165,
+      "total_caller_keys": 200,
+      "all198prior_diagnostic_entries_preserved": true,
+      "checker_runs": 1,
+      "source_shadow": false,
+      "aggregation_recovered_without_checker_replay": true
+    },
+    "default": {
+      "passed": true,
+      "report_file": "external-evidence/folder-label-indices-default-regression-installed-20261210/report.json",
+      "report_sha256": "98d97e22e3bf0bedc513c3eeeff8378190be9748492fb6356ae0d8550de77d5a",
+      "providers": 26,
+      "source_wheel_consumer_files": 2165,
+      "total_caller_keys": 200,
+      "all198prior_diagnostic_entries_preserved": true,
+      "checker_runs": 1,
+      "source_shadow": false,
+      "aggregation_recovered_without_checker_replay": false
+    }
+  },
+  "prior_owner_evidence_and_boundaries": {
+    "target_native_evidence_ref": null,
+    "target_static_evidence_ref": null,
+    "remaining_boundary": {
+      "owner": "annotations/hou.pyi",
+      "needed": [
+        "validate matching installed-package callers on build 508",
+        "observe bounded build-508 runtime behavior"
+      ],
+      "other_usage_branches": "unvalidated"
+    }
+  },
+  "counts": {
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 1,
+    "property_annotation_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 1,
+    "historical_installed_link_delta": 1,
+    "historical_native_links": 1272,
+    "historical_installed_links": 1326,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_native": 0,
+    "new_target_installed": 7,
+    "prior_public_cvar_lookup_domain_precision_projections": 1098,
+    "full_public_unique_owner_denominator": null,
+    "native_runs": 1,
+    "native_successful_children": 1,
+    "native_failed_parse_children": 0,
+    "native_target_calls": 7,
+    "native_setup_calls": 3,
+    "native_scene_mutating_setup_calls": 0,
+    "native_target_returns": 4,
+    "native_expected_TypeError_calls": 3,
+    "native_detached_template_constructions": 3,
+    "builds": 1,
+    "installations": 1,
+    "checker_runs": 4,
+    "failed_baseline_checks": 0,
+    "successful_baseline_checks": 1,
+    "failed_profile_aggregations": 1,
+    "profile_aggregations_recovered_without_checker_replay": 1,
+    "failed_prebuild_parser_attempts": 0
+  },
+  "completed_ratios": {
+    "corrected_existing_public_owners": "1/1",
+    "completed_native_children": "1/1",
+    "native_literal_index_returns": "4/4",
+    "native_invalid_argument_refusals": "3/3",
+    "native_group_preservation_readbacks": "7/7",
+    "installed_before_after_checks": "2/2",
+    "corrected_false_label_path_rejections": "2/2",
+    "corrected_false_template_acceptance": "1/1",
+    "installed_tuple_int_assertions": "4/4 (static only)",
+    "installed_invalid_argument_refusals": "3/3",
+    "focused_provider_paths": "2/2",
+    "source_wheel_installed_files": "2165/2165",
+    "preserved_installed_profiles": "2/2",
+    "caller_keys_per_profile": "200/200",
+    "prior_caller_keys_preserved_per_profile": "198/198",
+    "providers_per_profile": "26/26"
+  },
+  "limits": [
+    "The existing public hou.ParmTemplateGroup.findIndicesForFolder input now uses label_or_labels: str | Sequence[str]. It previously accepted ParmTemplate | str, contradicting SDK help that explicitly excludes parameter templates and documents folder-label paths. The required positional-only argument and tuple of int return remain unchanged; the existing selected merger and independent complete AST comparison preserve every other declaration. This is one existing-signature correction, zero newly typed owners and 166 cumulative first-time typed owners.",
+    "One licensed two-core child called the exact public bound method seven times on detached owned nested folder templates. A single label returned (0,), tuple and list label paths each returned (0, 0), and an absent label returned (). FolderParmTemplate, a mixed string/integer tuple and an integer scalar each raised TypeError. Return containers and integer element types were observed directly. Every call preserved the group dialog-script hash and named/labelled structure; scene, contexts, dirty state, environment, source identities, process cleanup and license restoration passed. Three detached constructors are setup only and earn no extra owner credit. No scene-node/interface change, GUI, cooking, callback or archive operation ran. This does not prove every custom Sequence or scene-attached interface branch.",
+    "The actual installed-before wheel accepted the forbidden FolderParmTemplate and rejected the valid tuple/list label paths. The corrected installed wheel accepts four tuple-of-int assertions for string, tuple, list and absent-label callers and refuses the template plus both retained invalid controls. Static assertions do not execute the method. Four checker processes comprise before, focused after and two preserved profiles; no failed baseline or repeated native run occurred.",
+    "One generated own wheel was built and installed offline without dependencies using uv with the explicit prepared consumer interpreter. System packages are disabled and unrelated package identities are unchanged. All 2,165 source/wheel/consumer files and 2,168 RECORD entries verify; only hou-stubs and RECORD changed, with public exports preserved. Actual hou and hrecipes.rtypes providers were checked. Both actual installed profiles retain all 198 previous caller keys and exact diagnostics and add two current keys, for 200 keys and 26 providers each. The first profile result check failed because its new expectations included the filename inside each diagnostic as well as the key. A separate deterministic recovery verifies the saved checker output and provider logs against the corrected three-column format; the original failure remains immutable and the checker was not repeated. That profile reuses unchanged pinned generator/export checks from the prior profile; the default profile completed all stages with corrected expectations. Source-shadow checks earn no installed credit; selected overlay reproduction is not full SDK generation closure.",
+    "One first native link and one first installed static link attach to the existing canonical folder-index owner: 1,272 native and 1,326 installed historical links. These usage measures remain separate from one precision correction, 166 first-time typed owners, 1,098 prior cvar projections and the unknown full public unique denominator. The frozen 499 disposition cohort is not 499 missing annotations; 498 historical identities and all four milestones remain open.",
+    "Current receipt facts derive once from actual reports and explicit compatibility aliases; every embedded task counter must equal the actual current count. Unknown current fields fail classification before writing, while immutable history and operator authority remain exact. Receipt drift prevention remains UNPROVEN without an untouched holdout. No native or checker run is repeated for receipt changes."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/folder-label-indices-publication-inputs-20261210.json": "1170e6b8b6fc8bacfb1482422d58fb2f9eed89e951f46f6e80a1ced9e79d7464",
+    "external-evidence/folder-label-indices-publication-review-20261210.json": "7d68dfdf2308e2a33bb669aad66302eae50326d131003a5edfc90f3d3ef8d0f2",
+    "external-evidence/folder-label-indices-issue-readback-20261210.json": "5680f67e69a234ba2e1f58917c2fb5e8e59ea0a1f030f6f60f874ece2c4212e9",
+    "external-evidence/folder-label-indices-r2-inputs-20261210.json": "f8c6b6e83e78a98108d4100e9205dafbfbde3ab9b64121ae4345b97b57b9e528",
+    "external-evidence/folder-label-indices-execution-r2-inputs-20261210.json": "947eb4f2f87e5777bea626016205f8151477916fe513d04ac10bd4ac2e0d974f",
+    "external-evidence/folder-label-indices-native-r2-execution-review-20261210.json": "837208d271f5d657eeffa1ef86703222360faea767f12d9ff679246cd3f4a01a",
+    "external-evidence/folder-label-indices-native-run-result-20261210.json": "15085438fb18d31953ce2bba526f22519c72d7c6d7a9a9b33ffbda3103fa5f33",
+    "external-evidence/folder-label-indices-baseline-r2-inputs-20261210.json": "a0d73f698b78a1167465705c5405b93b439bd64f1f8ebf4f268f8804fa6a5b85",
+    "external-evidence/folder-label-indices-baseline-r2-execution-review-20261210.json": "415d2ab2caaee838ef68174496dcf2819a0e37a932fa05f4729958fa011df608",
+    "external-evidence/folder-label-indices-implementation-inputs-20261210.json": "449c39ff439f8537abf1b1349264c998e818b6211bd565d5c985e9f1360d787a",
+    "external-evidence/folder-label-indices-implementation-review-20261210.json": "f9f4c1410f9f7524da60b69a32a34549f90788221d733b29ccf20aa077403264",
+    "external-evidence/folder-label-indices-wheel-checks-20261210.json": "f9e817c38ac45b7fbc88ef3f23443940569e01b4b813547797a4816bcfba8d43",
+    "external-evidence/folder-label-indices-candidate-installed-inputs-20261210.json": "5a9a57115b96f3793bc869be2f5685e9b6559d4346627493b1dd5b899fac7154",
+    "external-evidence/folder-label-indices-candidate-installed-execution-review-20261210.json": "58e51ad67935f9cd6a0ef231e74d1271d9b2443dd1a87d39475e3a8db735e809",
+    "external-evidence/folder-label-indices-install-20261210.json": "8f1f2820f69f420343ebb459a84c58ae4c3e25c663dee62d2cad3b52e2643e65",
+    "external-evidence/folder-label-indices-installed-outcomes-20261210.json": "5bb668d54b274850d3592e51275fbcaae2eab4ed085b0b59302f93db9930cfa0",
+    "external-evidence/folder-label-indices-outcome-review-20261210.json": "b72f40a34fd26d4b4a9524513ae60b5621dc1b999845148f2501dfeb7a8cac0e",
+    "external-evidence/folder-label-indices-outcome-r2-review-20261210.json": "2096ce4d037b60ab23d4b6ddc0e8bd3c8d202f6bb685e17f0e9fee38dc8060b7",
+    "external-evidence/folder-label-indices-242f1a84b3fd4fc8a159ad7148cd6704/native.json": "643c1e533dd0c278d43c28515fe0b852e488c63f52792cfb1276a86f2c3245e8",
+    "external-evidence/folder-label-indices-242f1a84b3fd4fc8a159ad7148cd6704/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/folder-label-indices-242f1a84b3fd4fc8a159ad7148cd6704/receipt.json": "7a2ff834bccdf6a7d4b807140923a100cfe1c22443d40c212cb68652095d8bdb",
+    "external-evidence/folder-label-indices-baseline-installed-20261210/report.json": "041c18188ffdc6cdee191e27882954357fdb68f6d18a13d648c3d86e6c637d4e",
+    "external-evidence/folder-label-indices-baseline-installed-20261210/stdout": "6b428ee653488baeb1672facf63dbe9572bf46018baf4379a40f29fd07fa77b9",
+    "external-evidence/folder-label-indices-baseline-installed-20261210/stderr": "f2f9023e546a0d7d965443ffa58879d16a9a6cd74eeb9bdaa1b6848c90b09eec",
+    "external-evidence/folder-label-indices-baseline-installed-20261210/process.json": "962c77d691cb06a9a6baae6ca9d1c0cb82f1ea9f855f1b5ea1b5a0a4e61008a9",
+    "external-evidence/folder-label-indices-candidate-installed-20261210/report.json": "027417c9e6b947964669820d0bbc0040749f1736e5403d5e2e7261843bbbeba7",
+    "external-evidence/folder-label-indices-candidate-installed-20261210/stdout": "5f752573b88b78dbc7af433cd2f731a8bb2bd546973f822ee62b2535809f143f",
+    "external-evidence/folder-label-indices-candidate-installed-20261210/stderr": "d4b103174bd7f23ebbfcdef6e10d6b4c05ed22829027c3d8c180cc4e924c445c",
+    "external-evidence/folder-label-indices-candidate-installed-20261210/process.json": "edeb455bf6deda68f648c2848b67780ac9d6d955248607e9c6300588eb6ab74c",
+    "external-evidence/folder-label-indices-final-regression-installed-20261210/report-recovered.json": "aba2052c65820d94b6290e7e385d98d97ce59f2c655cc6f1bae71ef6255c95d8",
+    "external-evidence/folder-label-indices-default-regression-installed-20261210/report.json": "98d97e22e3bf0bedc513c3eeeff8378190be9748492fb6356ae0d8550de77d5a",
+    "external-evidence/folder-label-indices-wheel-20261210/overlay-merge-report.json": "c6fe5c81601efe500b2fc11bf221fa632117cf10a1be74c20370dd5376c5b0e7",
+    "external-evidence/folder-label-indices-wheel-20261210/source-projections.json": "3a202e08ce80ee4d3133c73dcdfb40aae6744217b4545e8f5b25397793f64c46",
+    "external-evidence/folder-label-indices-wheel-20261210/overlay-before.pyi": "d62a14d13e0538e722a0022e6efc5f922838e82e1d01cb5155a073551d068e82",
+    "external-evidence/folder-label-indices-wheel-20261210/shipped-before.pyi": "83677a0f13af2a505e769db04817e3232904e1a55a2118686bcea09ee18ee4eb",
+    "external-evidence/folder_label_indices_native.py": "a70469bb19262724136694f6d30139c51dfa4ffdbdaedd55bbdd3126a4fed38d",
+    "external-evidence/run_folder_label_indices_native.py": "3ba8755cb05aa02bee66506a44ec4d153b46a171268f3a1fe5da135b7422f13f",
+    "external-evidence/check_folder_label_indices_baseline.py": "cd83b71a280ba8454ded32511d11c2c6616a778d7d3e9a32b26c9d14f918ee19",
+    "external-evidence/folder_label_indices_baseline_positive.py": "baa2a368dfc39a700d66b6b369c64ef7fe31c4d2172ac9baaea62685f613c55e",
+    "external-evidence/folder_label_indices_baseline_negative.py": "4cf71797b6c999b4176cd6836abf5592af8ddd99055943c0ba0b695600011d46",
+    "external-evidence/folder_label_indices_positive.py": "f240e5bf5d03801d22ddd4e0d84491160da028e507702c9447d6a9d4e63ace34",
+    "external-evidence/folder_label_indices_negative.py": "fd7fba4c7e2eef3ce0a925075a7dc3a88656c56f80b43c9dc3dd963bb715068b",
+    "external-evidence/project_folder_label_indices.py": "c2560e4f9a2e036d8f6eeeed64d375a634821b86fa6d38c5ace5d0069389fffd",
+    "external-evidence/project_folder_label_indices_candidate.py": "2508773394a43849c9fe17a6a5d5c39b341eccad25f9f55b03d3608b01b06736",
+    "external-evidence/implement_folder_label_indices.py": "555097ef601a7465f007f9a624d1e26e6eefd2c874313dbffe57ea58695a03b0",
+    "external-evidence/install_and_check_folder_label_indices.py": "398afd624a89d240b02ebf8fed696ad8234573138822f337b0ca194e81b9401a",
+    "external-evidence/external-evidence/post-clipboard-folder-indices-precision-question-20261210.json": "697f5edee9a8cc17b60c69c901dd443a03412b4fc15ee3b351798a036820689b",
+    "external-evidence/external-evidence/post-clipboard-folder-indices-precision-selection-review-20261210.json": "3dd6d4514d76e15195286b236459d43b852474469762be7a317b5e99c2abe9be",
+    "external-evidence/folder-label-indices-profile-recovery-inputs-20261210.json": "ceee33d0f13310a8bf7c0b0644fc12e7b757ed435b7b4e5db6e793bb54d75339",
+    "external-evidence/folder-label-indices-profile-recovery-review-20261210.json": "343fb17c248a716dcafbc087527fef5f9a34b3f3206acdbb3f0a88d99ebcb720",
+    "external-evidence/folder-label-indices-regression-diagnostics-r2-20261210.json": "1e0d657999a9121505ddba82cc5025158cfd0481d46f1139fcb4a1ef91e5cfa0",
+    "external-evidence/folder-label-indices-install-before-profile-recovery-20261210.json": "19f4b6379b19e8a3b117b7922dabb1be7356fdf4bdc4c5269e34671b512123c8",
+    "external-evidence/resume_folder_label_indices_profiles.py": "a408e6cf00c07312b36aebfbb927a0be49a8ba56fdce2366ce76551f9bdbb413",
+    "external-evidence/folder-label-indices-final-regression-installed-20261210/report.json": "1141a3e2ed77f2fdb6def7fcefa0c56972b353705a24b3af0b93abad1eb4d224",
+    "external-evidence/folder-label-indices-final-regression-installed-20261210/installed-callers.stdout": "7a722abf9237814e2db1a3f739343e4bea7b3c792c92079d748ebbfb4590bffe",
+    "external-evidence/folder-label-indices-final-regression-installed-20261210/installed-callers.stderr": "c5ce9b66aab29d149e8d4150bd1030c579fb068796d7439a0a24d54aa3f0488b",
+    "houdini/annotation_overlays.py": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1",
+    "external-evidence/record_folder_label_indices.py": "c0be70cebb604fad2067983d0d673d4a45a49dbc66ed2d053dde1031405e9092"
+  },
+  "next_action": "Reassess a concrete annotation-precision or public-discovery gap before another already-correct usage family. Reuse the completed detached folder-path native and actual installed proof without replay. Full public unique inventory and all four milestones remain open; retain graphical Qt default-provider/registration and compiled/lazy/dynamic discovery limits without generic recensus or inherited-signature typing credit. Continue autonomously with sole source custody and existing medium review."
+}

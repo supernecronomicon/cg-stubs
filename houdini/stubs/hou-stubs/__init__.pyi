@@ -20624,7 +20624,7 @@ class ParmTemplateGroup:
 
 
         """
-    def findIndicesForFolder(self, name_or_parm_template: ParmTemplate|str, /) -> Tuple[int,...]:
+    def findIndicesForFolder(self, label_or_labels: str | Sequence[str], /) -> Tuple[int, ...]:
         """
 
         findIndicesForFolder(self, label_or_labels) -> tuple of int
