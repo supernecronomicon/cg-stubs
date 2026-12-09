@@ -8357,63 +8357,79 @@
   ],
   "historical_priority_fields_meaning": "Frozen original audit priorities; current execution updates and current_selection_checkpoint govern selection.",
   "current_selection_checkpoint": {
-    "scope": "Public cvar names and enum-domain precision",
-    "status": "native_metadata_and_installed_lookup_precision_complete",
-    "source_revision": "073a5bad4758ce8478517f527da19884f4e8f8d4",
-    "evidence_ref": {
-      "file": "tests/integration/public-cvar-proxy-evidence.json",
-      "sha256": "4a85bffac8b84a1ff1a569d9043fee5d6c6a76fb9a09a92fe1d3fb35f9c15208",
-      "version": "22.0.508"
-    },
-    "counts": {
-      "historical_native_links": 1244,
-      "historical_installed_links": 1298,
-      "cumulative_newly_typed_unique_owners": 166,
-      "unresolved_historical_identities": 498,
-      "saved_disposition_cohort": 499,
-      "new_target_installed": 7,
-      "new_target_native": 0,
+    "status": "current_cvar_full_overlay_suffix_verified",
+    "task": "Preserve cvar enum domains through complete hou cleanup",
+    "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/645",
+    "source_tip": "978759862b48e72106d5c83c953e1f5bcffb40d0",
+    "current_counts": {
       "newly_typed_delta": 0,
       "existing_signature_improvements": 0,
-      "property_annotation_improvements": 1098,
-      "property_annotation_improvements_unit": "Existing public cvar lookup-name domain projections; not unique runtime owners or new native property/method declarations",
+      "property_annotation_improvements": 0,
       "public_owner_discoveries": 0,
       "native_usage_delta": 0,
-      "installed_usage_delta": 0
+      "installed_usage_delta": 0,
+      "cumulative_newly_typed_unique_owners": 166,
+      "historical_native_links": 1244,
+      "historical_installed_links": 1298,
+      "new_target_native": 0,
+      "new_target_installed": 7,
+      "unresolved_historical_identities": 498,
+      "saved_disposition_cohort": 499,
+      "prior_public_cvar_lookup_domain_precision_projections": 1098,
+      "full_public_unique_owner_denominator": null
     },
     "completed_ratios": {
-      "source_alias_declarations": "1101/1101",
-      "observed_compiled_names_matched": "1101/1101",
-      "stored_alias_enum_categories": "1101/1101",
-      "public_lookup_exact_types": "1098/1098",
-      "class_field_exact_type_controls": "1098/1098",
-      "controlled_source_tests": "5/5",
-      "installed_profiles": "2/2",
-      "preserved_callers_per_profile": "156/156",
-      "providers_per_profile": "26/26",
-      "source_wheel_installed_files": "2165/2165",
-      "wheel_RECORD_entries": "2168/2168"
+      "current_overlay_suffix_phases": "5/5",
+      "unchanged_tool_provider_pins": "111/111",
+      "public_cvar_exact_domain_properties": "1098/1098",
+      "previous_selected_contracts": "13/13",
+      "selected_contract_groups": "1111/1111",
+      "all_declaration_groups": "11294/11294",
+      "generic_constructor_residuals": "0",
+      "deliberate_bare_enum_identities": "2/2",
+      "reused_actual_installed_profiles": "2/2",
+      "fresh_whole_hou_pdg_generation": "0/1"
     },
-    "current_cvar_disposition": "Observed initialized compiled names match exact source aliases; known public reads preserve enum domains",
-    "prior_scoped_disposition_ref": {
-      "file": "tests/integration/namespace-object-dispositions-evidence.json",
-      "sha256": "0cebac1448ba0914fbeebdfe788bd53908985c5fb2c49af1a9af447907954cde",
-      "identity": "hou.cvar",
-      "prior_disposition": "compiled_proxy_contents_unestablished",
-      "other_rows_unchanged": true
+    "full_public_denominator_known": false,
+    "all_four_milestones_open": true,
+    "task_complete": true,
+    "inventory_complete": false,
+    "exact_annotation_decisions": {
+      "owner": "hou.EnumValue.__lt__",
+      "current_contract": "other: EnumValue[Any] -> bool; __eq__ accepts object",
+      "edit": null,
+      "reason": "Primary implementation orders names then numeric IDs without checking enum domain. Same-domain restriction would narrow supported operands. Equality explicitly checks domain; that rule must not be transferred to ordering.",
+      "primary_header": {
+        "path": "HFS/toolkit/include/HOM/HOM_EnumValue.h",
+        "sha256": "94397aa2a760f7d9b2ed418b5ca1a4ee06a76ed44a814ca8cbcffbd253bb385b",
+        "ordering_lines": [
+          85,
+          89
+        ],
+        "equality_lines": [
+          69,
+          75
+        ]
+      },
+      "sdk_wrapper": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+        "lines": [
+          5374,
+          5375
+        ],
+        "delegation": "_hou.EnumValue___lt__(self, value)"
+      },
+      "hom_member": {
+        "archive": "HFS/houdini/help/hom.zip",
+        "member": "hou/EnumValue.txt",
+        "sha256": "826921d832147f86302f1593f8cc91d3b4d1dc9df2651dd02c70e6c09280e06b",
+        "restriction_documented": false
+      },
+      "native_discriminator_required": false,
+      "unknown_cvar_fallback": "Keep generic fallback for private/unknown names; known public names already receive 1,098 domain projections."
     },
-    "ready_annotation_edits_demonstrated": [],
-    "delivered_annotation_precision": "1098 existing public cvar lookup-name domains;0 newly typed functions/methods",
-    "conditional_annotation_edit": "hou.ui.openColorEditor options union None only after genuine normal graphical explicit-None evidence; no unchanged retry.",
-    "full_public_unique_denominator_known": false,
-    "completion_milestones": [
-      "Canonical public owner/alias/exclusion inventory and unique denominator: open",
-      "Per-owner annotations and signature precision, separately counted: open",
-      "Independent finite native and installed usage evidence: open",
-      "Fresh whole hou+pdg generation and reproducible package: open"
-    ],
-    "priority_assessment": "Selected the named excluded public cvar proxy before another usage family; exact compiled/source names exposed a demonstrated lost enum-domain read contract and installed proof now validates its correction. No generic census or artificial first-time typing.",
-    "next_action": "Before another usage family, use the sole medium reviewer to select a finite remaining public-inventory closure step or demonstrated annotation-precision correction from the named existing frontiers. Preserve the exact pdg residual source dispositions, conditional UI/Qt and source-only prerequisites, and separate callable/property/alias measures. Do not repeat a census, reopen disposed conflicts or count inherited/synthetic signatures as first-time typing. Full public unique denominator and all four completion milestones remain open."
+    "next_action": "Reassess the precise remaining full-public inventory frontier or a demonstrated annotation correction before another usage family. Retain normal UI/Qt and unavailable Tractor prerequisites, deliberate enum comparator/fallback contracts, source-only and dynamic bounds; do not repeat disposed cohorts or unchanged generator/native checks. Full public unique denominator and all four milestones remain open."
   },
   "selection_checkpoint_history": [
     {
@@ -11647,6 +11663,65 @@
       "four_milestones": "all open",
       "priority_assessment": "Saved pdg complement and exact same-capture overlap selected before further usage. No new census or fabricated typing credit.",
       "next_action": "Inspect the exact unresolved saved callable groups against current declarations and existing source dispositions for a demonstrated annotation or precision edit; record exact owners/contracts or the precise missing evidence. Select the smallest remaining public inventory frontier from existing records if no correction is supported. Do not repeat a census, reopen disposed conflicts or return automatically to usage-only work; full public unique denominator remains unknown."
+    },
+    {
+      "scope": "Public cvar names and enum-domain precision",
+      "status": "native_metadata_and_installed_lookup_precision_complete",
+      "source_revision": "073a5bad4758ce8478517f527da19884f4e8f8d4",
+      "evidence_ref": {
+        "file": "tests/integration/public-cvar-proxy-evidence.json",
+        "sha256": "4a85bffac8b84a1ff1a569d9043fee5d6c6a76fb9a09a92fe1d3fb35f9c15208",
+        "version": "22.0.508"
+      },
+      "counts": {
+        "historical_native_links": 1244,
+        "historical_installed_links": 1298,
+        "cumulative_newly_typed_unique_owners": 166,
+        "unresolved_historical_identities": 498,
+        "saved_disposition_cohort": 499,
+        "new_target_installed": 7,
+        "new_target_native": 0,
+        "newly_typed_delta": 0,
+        "existing_signature_improvements": 0,
+        "property_annotation_improvements": 1098,
+        "property_annotation_improvements_unit": "Existing public cvar lookup-name domain projections; not unique runtime owners or new native property/method declarations",
+        "public_owner_discoveries": 0,
+        "native_usage_delta": 0,
+        "installed_usage_delta": 0
+      },
+      "completed_ratios": {
+        "source_alias_declarations": "1101/1101",
+        "observed_compiled_names_matched": "1101/1101",
+        "stored_alias_enum_categories": "1101/1101",
+        "public_lookup_exact_types": "1098/1098",
+        "class_field_exact_type_controls": "1098/1098",
+        "controlled_source_tests": "5/5",
+        "installed_profiles": "2/2",
+        "preserved_callers_per_profile": "156/156",
+        "providers_per_profile": "26/26",
+        "source_wheel_installed_files": "2165/2165",
+        "wheel_RECORD_entries": "2168/2168"
+      },
+      "current_cvar_disposition": "Observed initialized compiled names match exact source aliases; known public reads preserve enum domains",
+      "prior_scoped_disposition_ref": {
+        "file": "tests/integration/namespace-object-dispositions-evidence.json",
+        "sha256": "0cebac1448ba0914fbeebdfe788bd53908985c5fb2c49af1a9af447907954cde",
+        "identity": "hou.cvar",
+        "prior_disposition": "compiled_proxy_contents_unestablished",
+        "other_rows_unchanged": true
+      },
+      "ready_annotation_edits_demonstrated": [],
+      "delivered_annotation_precision": "1098 existing public cvar lookup-name domains;0 newly typed functions/methods",
+      "conditional_annotation_edit": "hou.ui.openColorEditor options union None only after genuine normal graphical explicit-None evidence; no unchanged retry.",
+      "full_public_unique_denominator_known": false,
+      "completion_milestones": [
+        "Canonical public owner/alias/exclusion inventory and unique denominator: open",
+        "Per-owner annotations and signature precision, separately counted: open",
+        "Independent finite native and installed usage evidence: open",
+        "Fresh whole hou+pdg generation and reproducible package: open"
+      ],
+      "priority_assessment": "Selected the named excluded public cvar proxy before another usage family; exact compiled/source names exposed a demonstrated lost enum-domain read contract and installed proof now validates its correction. No generic census or artificial first-time typing.",
+      "next_action": "Before another usage family, use the sole medium reviewer to select a finite remaining public-inventory closure step or demonstrated annotation-precision correction from the named existing frontiers. Preserve the exact pdg residual source dispositions, conditional UI/Qt and source-only prerequisites, and separate callable/property/alias measures. Do not repeat a census, reopen disposed conflicts or count inherited/synthetic signatures as first-time typing. Full public unique denominator and all four completion milestones remain open."
     }
   ]
 }
