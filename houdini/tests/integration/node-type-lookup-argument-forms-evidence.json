@@ -1,0 +1,814 @@
+{
+  "schema": 1,
+  "actor": "root",
+  "role": "pilot",
+  "version": "22.0.508",
+  "task": "Check the two node-type lookup argument forms",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/655",
+  "passed": true,
+  "source_revision": "c80f1d38892475ef049815f2485a8cf2e9f26601",
+  "selected_public_owners": [
+    "hou.nodeType"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "d148b58b7c6294569452f3f9bd57d261ed9eb614ee41e7bf0d7daa5c43390996",
+    "plan_sha256": "62723999f57a2e7da2a7a54205a26aea938d9078136ba135dc6cbf8bde336a33",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "Node.children": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "sopNodeTypeCategory": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "nodeType": {
+        "exact_final_builtin_identity": true,
+        "builtin_type": true,
+        "extension_module": true,
+        "registered_name": true,
+        "primary_startup_registration": true
+      }
+    },
+    "methods": [],
+    "cleanup": {
+      "environment_unchanged": true,
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true,
+      "errors": []
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "target_calls_expected": 8,
+    "target_owners_expected": 1,
+    "observations": [
+      {
+        "owner": "hou.nodeType",
+        "case": "known_full_name",
+        "expected_hypothesis": "node_type",
+        "observed_kind": "return",
+        "return_type": "SopNodeType",
+        "is_node_type": true,
+        "is_none": false,
+        "hypothesis_matched": true
+      },
+      {
+        "owner": "hou.nodeType",
+        "case": "known_category_name",
+        "expected_hypothesis": "node_type",
+        "observed_kind": "return",
+        "return_type": "SopNodeType",
+        "is_node_type": true,
+        "is_none": false,
+        "hypothesis_matched": true
+      },
+      {
+        "owner": "hou.nodeType",
+        "case": "missing_full_name",
+        "expected_hypothesis": "none",
+        "observed_kind": "return",
+        "return_type": "NoneType",
+        "is_node_type": false,
+        "is_none": true,
+        "hypothesis_matched": true
+      },
+      {
+        "owner": "hou.nodeType",
+        "case": "missing_category_name",
+        "expected_hypothesis": "none",
+        "observed_kind": "return",
+        "return_type": "NoneType",
+        "is_node_type": false,
+        "is_none": true,
+        "hypothesis_matched": true
+      },
+      {
+        "owner": "hou.nodeType",
+        "case": "category_without_name",
+        "expected_hypothesis": "type_error",
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exception_message": "in method 'nodeType', argument 1 of type 'char const *'\nAdditional information:\nWrong number or type of arguments for overloaded function 'nodeType'.\n  Possible C/C++ prototypes are:\n    hom::nodeType(HOM_NodeTypeCategory &,char const *)\n    hom::nodeType(char const *)\n",
+        "hypothesis_matched": true
+      },
+      {
+        "owner": "hou.nodeType",
+        "case": "two_strings",
+        "expected_hypothesis": "type_error",
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exception_message": "in method 'nodeType', argument 1 of type 'HOM_NodeTypeCategory &'\nAdditional information:\nWrong number or type of arguments for overloaded function 'nodeType'.\n  Possible C/C++ prototypes are:\n    hom::nodeType(HOM_NodeTypeCategory &,char const *)\n    hom::nodeType(char const *)\n",
+        "hypothesis_matched": true
+      },
+      {
+        "owner": "hou.nodeType",
+        "case": "category_explicit_none",
+        "expected_hypothesis": "type_error",
+        "observed_kind": "return",
+        "return_type": "NoneType",
+        "is_node_type": false,
+        "is_none": true,
+        "hypothesis_matched": false
+      },
+      {
+        "owner": "hou.nodeType",
+        "case": "full_name_explicit_none",
+        "expected_hypothesis": "type_error",
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exception_message": "in method 'nodeType', argument 1 of type 'HOM_NodeTypeCategory &'\nAdditional information:\nWrong number or type of arguments for overloaded function 'nodeType'.\n  Possible C/C++ prototypes are:\n    hom::nodeType(HOM_NodeTypeCategory &,char const *)\n    hom::nodeType(char const *)\n",
+        "hypothesis_matched": true
+      }
+    ],
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "hip_dirty_before": true,
+    "missing_lookup_name": "__houdini_typing_missing_37f2934d32ca40bebbb6e9e141d047a4",
+    "argument_forms_observed": true,
+    "hypotheses_matched": false,
+    "diagnostic_limit": "Two known and two missing lookup forms plus four argument hypotheses observed once. Unexpected accepted forms are preserved as data and must inform any later overloads. No nodes, cooks, loads, hook calls or type registration. No automatic retry; source changes require a separate outcome decision.",
+    "hip_dirty_after": true,
+    "hip_dirty_preserved": true,
+    "input_preservation": {
+      "external-evidence/node_type_lookup_argument_forms_native.py": {
+        "expected_sha256": "d148b58b7c6294569452f3f9bd57d261ed9eb614ee41e7bf0d7daa5c43390996",
+        "passed": true,
+        "observed_sha256": "d148b58b7c6294569452f3f9bd57d261ed9eb614ee41e7bf0d7daa5c43390996"
+      },
+      "external-evidence/node-type-lookup-argument-forms-priority-review-20261209.json": {
+        "expected_sha256": "7265b055db5006bcbf69461318b763d9b6beccd112107e44de464af5a8fc744e",
+        "passed": true,
+        "observed_sha256": "7265b055db5006bcbf69461318b763d9b6beccd112107e44de464af5a8fc744e"
+      },
+      "external-evidence/node-type-lookup-argument-forms-publication-review-20261209.json": {
+        "expected_sha256": "6f3341c04df8d55b1e72ade12102a568088d850dae2d2bd0a99497eba0df604a",
+        "passed": true,
+        "observed_sha256": "6f3341c04df8d55b1e72ade12102a568088d850dae2d2bd0a99497eba0df604a"
+      },
+      "external-evidence/node-type-lookup-argument-forms-issue-draft-20261209.md": {
+        "expected_sha256": "b09b044447199ca065ae8723922f8720ee4dd174d1dcb4112241a054a04ce7b9",
+        "passed": true,
+        "observed_sha256": "b09b044447199ca065ae8723922f8720ee4dd174d1dcb4112241a054a04ce7b9"
+      },
+      "external-evidence/node-type-lookup-argument-forms-issue-readback-20261209.json": {
+        "expected_sha256": "cf9d4e628cbc6dfc69a62e563e8c905eb46fbf01435afbf5e99dfd0b4d8e7a53",
+        "passed": true,
+        "observed_sha256": "cf9d4e628cbc6dfc69a62e563e8c905eb46fbf01435afbf5e99dfd0b4d8e7a53"
+      },
+      "external-evidence/external-evidence/node-type-lookup-correlation-source-lead-20261209.json": {
+        "expected_sha256": "ebf50b0655b63a21222c0cf7a0a9a1b2ee6e3a8013e574a07a78efdd6345ab81",
+        "passed": true,
+        "observed_sha256": "ebf50b0655b63a21222c0cf7a0a9a1b2ee6e3a8013e574a07a78efdd6345ab81"
+      },
+      "houdini/annotations/hou.pyi": {
+        "expected_sha256": "914333c2ee132887806c770ad5a2bff9057c858d962c0b978c0505e4266093c7",
+        "passed": true,
+        "observed_sha256": "914333c2ee132887806c770ad5a2bff9057c858d962c0b978c0505e4266093c7"
+      },
+      "houdini/stubs/hou-stubs/__init__.pyi": {
+        "expected_sha256": "1778a71af1cd754214b24bee780cf925075357346c911411c842689f7954cb8a",
+        "passed": true,
+        "observed_sha256": "1778a71af1cd754214b24bee780cf925075357346c911411c842689f7954cb8a"
+      },
+      "houdini/annotate/public-integration-map.json": {
+        "expected_sha256": "3b9e608bbd780c97f55175a51b41129f8017550b9a014ebcf9fc8e3d6e9446a9",
+        "passed": true,
+        "observed_sha256": "3b9e608bbd780c97f55175a51b41129f8017550b9a014ebcf9fc8e3d6e9446a9"
+      },
+      "HFS/toolkit/include/HOM/HOM_Module.h": {
+        "expected_sha256": "2cd63b3d38fda3b30f9ef34e2abe61071062c27c5486ee0d11896b4373f39812",
+        "passed": true,
+        "observed_sha256": "2cd63b3d38fda3b30f9ef34e2abe61071062c27c5486ee0d11896b4373f39812"
+      },
+      "houdini/tests/integration/hou_retained_cleanup_native.py": {
+        "expected_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+        "passed": true,
+        "observed_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024"
+      },
+      "HFS/houdini/python3.13libs/hou.py": {
+        "expected_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+        "passed": true,
+        "observed_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "HFS/houdini/python3.13libs/_hou.so": {
+        "expected_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+        "passed": true,
+        "observed_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "HFS/houdini/python3.13libs/_pdg.so": {
+        "expected_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+        "passed": true,
+        "observed_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      },
+      "agent-tools/houdini-licensed-run.py": {
+        "expected_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c",
+        "passed": true,
+        "observed_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c"
+      },
+      "external-evidence/run_ui_prerequisite.py": {
+        "expected_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124",
+        "passed": true,
+        "observed_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124"
+      }
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 15.93816047499422,
+    "plan_sha256": "62723999f57a2e7da2a7a54205a26aea938d9078136ba135dc6cbf8bde336a33",
+    "source_revision": "c80f1d38892475ef049815f2485a8cf2e9f26601",
+    "root": "external-evidence/node-type-lookup-argument-forms-a996c7973b124948ad04e7aa3cc2d0f0",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "e4010ddaf052abc624c6c9d3950f7684bcb69f8f6dc798af90e6b8c378813731",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "42e883f4b2f766ee60cbef06fd9cf362dd8326d17b5a0b290ed9059742288dcc",
+    "source_input_custody_unchanged": true
+  },
+  "actual_installed_before_state": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 0,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/node-type-lookup-argument-forms-installed-baseline-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/node_type_lookup_argument_forms_positive.py",
+      "external-evidence/node_type_lookup_argument_forms_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "1778a71af1cd754214b24bee780cf925075357346c911411c842689f7954cb8a",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "f459e95dd671cb8df9586fd0f3bbe974036d9620588c2363841b2242b7604391",
+    "diagnostics": [],
+    "expected_diagnostics": [],
+    "positive_assertions_attempted": 2,
+    "positive_assertions_passed": 2,
+    "expected_positive_assert_type_mismatches": 0,
+    "annotation_exclusions": 0,
+    "candidate_argument_forms_accepted": 4,
+    "baseline_red_kind": "Checker acceptance pending exact native argument classification",
+    "notes": [],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "preserved_installed_regressions": {
+      "final": {
+        "report_file": "external-evidence/environment-read-default-types-final-regression-installed-20261209/report.json",
+        "sha256": "0f9a9d599f6abf0c1e5c698409f1888e8a824c251ba6be4076c9bb20e288b277",
+        "scope": "Unchanged f459e95d installed wheel; retained162caller26provider2165byte actual profile, no repeat."
+      },
+      "default": {
+        "report_file": "external-evidence/environment-read-default-types-default-regression-installed-20261209/report.json",
+        "sha256": "3e5172d0a65ac1cef4c38be8780e0fd2dffc2a925a33759c7cad9844fba27c4f",
+        "scope": "Unchanged f459e95d installed wheel; retained162caller26provider2165byte actual profile, no repeat."
+      }
+    },
+    "limits": "Actual installed before-state preserves both documented NodeType|None results and accepts all four candidate argument forms without diagnostics. Their runtime validity is a separate native question; these are not four native-invalid forms or successful checker exclusions until classified from actual observations. No source change, installation or native run, and no owner-link credit.",
+    "input_custody_unchanged": true
+  },
+  "actual_installed_focused_result": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/node-type-lookup-argument-forms-installed-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/node_type_lookup_argument_forms_positive.py",
+      "external-evidence/node_type_lookup_argument_forms_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "8f32ca2ea87b9d85a2867ffb6edf3c96ac2a1e951a8e7d12e1da94100cd9ac81",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "a7b0186cad03bf220372154a3d9741326b899474f69f4158d9844f49d16a1268",
+    "diagnostics": [
+      [
+        "node_type_lookup_argument_forms_negative.py",
+        4,
+        5,
+        "call-overload"
+      ],
+      [
+        "node_type_lookup_argument_forms_negative.py",
+        5,
+        5,
+        "call-overload"
+      ],
+      [
+        "node_type_lookup_argument_forms_negative.py",
+        7,
+        5,
+        "call-overload"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "node_type_lookup_argument_forms_negative.py",
+        4,
+        5,
+        "call-overload"
+      ],
+      [
+        "node_type_lookup_argument_forms_negative.py",
+        5,
+        5,
+        "call-overload"
+      ],
+      [
+        "node_type_lookup_argument_forms_negative.py",
+        7,
+        5,
+        "call-overload"
+      ]
+    ],
+    "positive_assertions": 2,
+    "annotation_exclusions": 3,
+    "candidate_argument_forms_checked": 4,
+    "preserved_nullable_name_calls": 1,
+    "candidate_existing_signature_improvements": 1,
+    "notes": [
+      "node_type_lookup_argument_forms_negative.py:4:5: note: Possible overload variants:",
+      "node_type_lookup_argument_forms_negative.py:4:5: note:     def nodeType(str, /) -> NodeType | None",
+      "node_type_lookup_argument_forms_negative.py:4:5: note:     def nodeType(NodeTypeCategory, str | None, /) -> NodeType | None",
+      "node_type_lookup_argument_forms_negative.py:5:5: note: Possible overload variants:",
+      "node_type_lookup_argument_forms_negative.py:5:5: note:     def nodeType(str, /) -> NodeType | None",
+      "node_type_lookup_argument_forms_negative.py:5:5: note:     def nodeType(NodeTypeCategory, str | None, /) -> NodeType | None",
+      "node_type_lookup_argument_forms_negative.py:7:5: note: Possible overload variants:",
+      "node_type_lookup_argument_forms_negative.py:7:5: note:     def nodeType(str, /) -> NodeType | None",
+      "node_type_lookup_argument_forms_negative.py:7:5: note:     def nodeType(NodeTypeCategory, str | None, /) -> NodeType | None"
+    ],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "preserved_installed_regressions": "Pending recheck on changed wheel; old wheel profiles retained only as history",
+    "limits": "Actual changed own-wheel after-state preserves two NodeType|None result assertions and the observed accepted category/None call, while refusing three other argument forms. Two actual providers and 2,165 byte matches. Native evidence is five returns and three TypeErrors on one stock SOP category/type and unique missing name, not a universal category census. Preserved profiles remain pending. package_installations=0 is checker-stage only; the separate receipt records one exact own-wheel installation.",
+    "input_custody_unchanged": true
+  },
+  "installation": {
+    "actor": "root",
+    "role": "pilot",
+    "status": "installed",
+    "authority": "Standing human authorization for generated local Houdini stubs in existing managed uv test environments; no third-party dependency selection.",
+    "wheel_sha256": "a7b0186cad03bf220372154a3d9741326b899474f69f4158d9844f49d16a1268",
+    "managed_interpreter": "external-evidence/candidate/houdini/.venv/bin/python",
+    "environment_root": "external-evidence/candidate/houdini/.venv",
+    "include_system_site_packages": false,
+    "operator_text": "You should not ever have to ask me to install the packages that you produce a dynamic environment tool.",
+    "before": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "previous_wheel_sha256": "f459e95dd671cb8df9586fd0f3bbe974036d9620588c2363841b2242b7604391",
+    "previous_wheel_consumer_byte_matches": 2165,
+    "command": [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--offline",
+      "--no-deps",
+      "--no-python-downloads",
+      "--reinstall-package",
+      "types-houdini",
+      "external-evidence/node-type-lookup-argument-forms-wheel-20261209/types_houdini-22.0.508.2-py3-none-any.whl"
+    ],
+    "returncode": 0,
+    "after": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "destination_identity_and_other_packages_unchanged": true,
+    "wheel_hash_unchanged": true,
+    "validation_passed": true,
+    "focused_report_sha256": "fe9481172025ffef5e07f2568b60e8ca78c18c875858aab67444e995a3e1969e",
+    "current_next_action": "Run the two reviewed preserved installed profiles on this changed wheel; no further native run."
+  },
+  "wheel_checks": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "wheel": "external-evidence/node-type-lookup-argument-forms-wheel-20261209/types_houdini-22.0.508.2-py3-none-any.whl",
+    "wheel_sha256": "a7b0186cad03bf220372154a3d9741326b899474f69f4158d9844f49d16a1268",
+    "source_revision": "c80f1d38892475ef049815f2485a8cf2e9f26601",
+    "source_branch": "houdini/node-type-lookup-argument-forms",
+    "outputs": {
+      "overlay": {
+        "relative": "annotations/hou.pyi",
+        "before": "external-evidence/node-type-lookup-argument-forms-wheel-20261209/overlay-before.pyi",
+        "before_sha256": "914333c2ee132887806c770ad5a2bff9057c858d962c0b978c0505e4266093c7",
+        "candidate": "external-evidence/node-type-lookup-argument-forms-wheel-20261209/overlay-candidate.pyi",
+        "candidate_sha256": "f6c6b8ed0b1b1ce5bbe162b31bc218fe983f0c34501f7da772fa513eaf8d6518",
+        "only_one_existing_owner_overloads_changed": true
+      },
+      "shipped": {
+        "relative": "stubs/hou-stubs/__init__.pyi",
+        "before": "external-evidence/node-type-lookup-argument-forms-wheel-20261209/shipped-before.pyi",
+        "before_sha256": "1778a71af1cd754214b24bee780cf925075357346c911411c842689f7954cb8a",
+        "candidate": "external-evidence/node-type-lookup-argument-forms-wheel-20261209/shipped-candidate.pyi",
+        "candidate_sha256": "8f32ca2ea87b9d85a2867ffb6edf3c96ac2a1e951a8e7d12e1da94100cd9ac81",
+        "only_one_existing_owner_overloads_changed": true
+      }
+    },
+    "packaged_files": 2165,
+    "RECORD_entries_verified": 2168,
+    "changed_members": [
+      "hou-stubs/__init__.pyi",
+      "types_houdini-22.0.508.2.dist-info/RECORD"
+    ],
+    "all_package_bytes_match_source": true,
+    "selected_overlay_merge_report": "external-evidence/node-type-lookup-argument-forms-wheel-20261209/overlay-merge-report.json",
+    "selected_overlay_merge_sha256": "fbeb0a03e4e0cd3802cd96f49cc6574f56bd97a268f0617aeb19da863de8b104",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "conditional_existing_signature_improvements": 1,
+    "cumulative_newly_typed": 166,
+    "builds": 1,
+    "installations": 0,
+    "native_runs": 0,
+    "checker_runs": 0,
+    "build_identity": {
+      "executable": "managed-build-environment/bin/python",
+      "prefix": "managed-build-environment",
+      "base_prefix": "managed-cpython/cpython-3.14.8-linux-x86_64-gnu"
+    },
+    "plan_sha256": "be09797c365cfec2b03ba4db6a4596fdcdb070347a1b574b0671f465ca278845",
+    "driver_sha256": "66ae97c0911cc5361fd1b84e166a0fc5c65987885c1a3b3b11a01a4b073bd6ba",
+    "limits": "One existing node-type lookup gains correlated arguments: full-name string alone, or category and required str|None name. Observed category/None acceptance, positional-only arguments and optional results remain. Full other AST/docs and selected overlay merge preserved. No whole-frontend, installed-afterstate or first-time typing claim."
+  },
+  "preserved_installed_profiles": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "profiles": {
+      "final": {
+        "passed": true,
+        "report_file": "external-evidence/node-type-lookup-argument-forms-final-regression-installed-20261209/report.json",
+        "report_sha256": "198ba4369d6a44804dfdbac10513e4a13b401ca00e7206eb2dd3252320779e63",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 164,
+        "checker_runs": 1,
+        "source_shadow": false
+      },
+      "default": {
+        "passed": true,
+        "report_file": "external-evidence/node-type-lookup-argument-forms-default-regression-installed-20261209/report.json",
+        "report_sha256": "a736579ce9771fdd3eaefc8e74b649fcc1ffa9546d177dfa8ade07653194b51e",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 164,
+        "checker_runs": 1,
+        "source_shadow": false
+      }
+    },
+    "wheel_sha256": "a7b0186cad03bf220372154a3d9741326b899474f69f4158d9844f49d16a1268",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "property_precision_improvements": 0,
+    "native_runs": 0,
+    "installations": 0,
+    "limits": "Two unchanged caller cohorts rechecked because hou package bytes changed. Focused node-type argument proof remains separate; no new method usage or native run credited.",
+    "plan_sha256": "f4793a01e2c231966e5949cb191a6e295605b3e61a56fc295c99d14269fa10e5",
+    "driver_sha256": "5220dd34ef378fbd8e62c3d313173ce9ebfeb5714046a886b4c1ad14a19f4ff8"
+  },
+  "counts": {
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 1,
+    "property_annotation_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 1,
+    "historical_installed_link_delta": 1,
+    "historical_native_links": 1250,
+    "historical_installed_links": 1304,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_native": 0,
+    "new_target_installed": 7,
+    "prior_public_cvar_lookup_domain_precision_projections": 1098,
+    "full_public_unique_owner_denominator": null,
+    "native_runs": 1,
+    "builds": 1,
+    "installations": 1,
+    "checker_runs": 4
+  },
+  "completed_ratios": {
+    "corrected_existing_public_owners": "1/1",
+    "native_argument_observations": "8/8",
+    "initial_native_hypotheses_matched": "7/8",
+    "native_successful_returns": "5/5",
+    "native_TypeErrors": "3/3",
+    "installed_before_state_reproductions": "1/1",
+    "actual_installed_after_state_checks": "1/1",
+    "installed_return_assertions": "2/2",
+    "checker_only_exclusions": "3/3",
+    "preserved_nullable_name_control": "1/1",
+    "actual_focused_provider_paths": "2/2",
+    "source_wheel_installed_files": "2165/2165",
+    "preserved_installed_profiles": "2/2",
+    "caller_keys_per_profile": "164/164",
+    "providers_per_profile": "26/26"
+  },
+  "limits": [
+    "One existing public owner, hou.nodeType, now has two correlated positional-only overloads: a full-name string alone, or a NodeTypeCategory with a required str|None name. Both retain NodeType|None results. Other AST, parameter names and original documentation/body remain unchanged.",
+    "One licensed native child captured eight argument observations: two known lookups returned SopNodeType; two missing lookups and category/None returned None; category alone, two strings and full-name/None raised TypeError. Seven initial hypotheses matched, while category/None disproved the eighth and is preserved as an accepted form. This mismatch is evidence, not a failed child or a reason to retry. One stock SOP category/type and a unique missing name do not prove every category.",
+    "The old installed wheel passed two return assertions and accepted all four candidate calls. Three were false acceptances against observed TypeErrors; category/None was valid. The changed installed wheel passes the two result assertions, refuses exactly those three forms and retains nullable-name acceptance. Static refusals are not additional native exceptions.",
+    "One generated local wheel was built and installed offline/no-deps in the prepared uv consumer, with disabled system packages and unrelated distribution identities unchanged. All 2,165 package files agree across source/wheel/consumer and all 2,168 RECORD entries verify. Both preserved profiles pass 164 caller keys and 26 providers each. Selected existing-merger full-AST equivalence passed; no new whole-frontend generation claim.",
+    "This improves one existing signature with zero first-time typed owners and cumulative first-time owners 166. One first native and one first installed historical owner link bring totals to 1,250/1,304. Prior 1,098 cvar lookup-domain projections remain separate. Full public unique-owner denominator remains unknown and all four completion milestones stay open.",
+    "On resume, derive current receipt facts and compatibility aliases from the actual current task and reports. Classify inherited current fields before writing; unknown current aliases stop reconciliation. Preserve exact operator authority, historical fields and archived preimages. This continues the bounded reviewed writer change; synthetic checks do not establish general recurrence prevention."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/node-type-lookup-argument-forms-inputs-20261209.json": "62723999f57a2e7da2a7a54205a26aea938d9078136ba135dc6cbf8bde336a33",
+    "external-evidence/node-type-lookup-argument-forms-priority-review-20261209.json": "7265b055db5006bcbf69461318b763d9b6beccd112107e44de464af5a8fc744e",
+    "external-evidence/node-type-lookup-argument-forms-publication-review-20261209.json": "6f3341c04df8d55b1e72ade12102a568088d850dae2d2bd0a99497eba0df604a",
+    "external-evidence/node-type-lookup-argument-forms-native-execution-review-20261209.json": "5d6e2c1e4b69d4620491b863e4073256705ae97000b768cf24f103c69996a1ed",
+    "external-evidence/node-type-lookup-argument-forms-native-run-result-20261209.json": "646fa70870d277eea71242754777a9168d947987bd3508f0d1fbe5a12811db58",
+    "external-evidence/node-type-lookup-argument-forms-observed-classification-20261209.json": "2a7d7e409314dd6ea8be4e3ca54a2c564e73304dfb660527b1a50efd2c2c3797",
+    "external-evidence/node-type-lookup-argument-forms-installed-baseline-inputs-20261209.json": "995165353186f29a8980c9b3557794b9dc9bf41da8221b4e01c16c5376847263",
+    "external-evidence/node-type-lookup-argument-forms-installed-baseline-review-20261209.json": "b9d48feb9b56bb0e7a19069046eade1d797a64bb618e93a0110d99522751fcad",
+    "external-evidence/node-type-lookup-argument-forms-implementation-inputs-20261209.json": "be09797c365cfec2b03ba4db6a4596fdcdb070347a1b574b0671f465ca278845",
+    "external-evidence/node-type-lookup-argument-forms-implementation-review-20261209.json": "173fb7986180189b7af7d4eddb68a8546d31f9c51dd5e2500108593cbe07735e",
+    "external-evidence/node-type-lookup-argument-forms-wheel-checks-20261209.json": "8cb4bb4dbee6cfc17d0d138a1c19957fc6ec9e2d41c5d6499fb356ab9277cc30",
+    "external-evidence/node-type-lookup-argument-forms-installed-inputs-20261209.json": "42e5f2f558c7d70340a2fa8388d277ba152aeb5752a3aea6c6f652b49dd649bd",
+    "external-evidence/node-type-lookup-argument-forms-installed-execution-review-20261209.json": "7b8b6caccfcab13b31811b8ef97ae8e907abd94a34a499e03b0b195991d399ad",
+    "external-evidence/node-type-lookup-argument-forms-install-20261209.json": "ad25e96c7a069adb745d714c5c7822a79801e79d20546fc6ab16e995c413b28a",
+    "external-evidence/node-type-lookup-argument-forms-regressions-inputs-20261209.json": "f4793a01e2c231966e5949cb191a6e295605b3e61a56fc295c99d14269fa10e5",
+    "external-evidence/node-type-lookup-argument-forms-regressions-execution-review-20261209.json": "c5b00424723299e18a65fde230b15403ce68b59d0001817449ef73ff24a9ca70",
+    "external-evidence/node-type-lookup-argument-forms-regressions-outcomes-20261209.json": "7bbfa49ade19eb9d3201af4d0ca2024fba10f1c8472d9dd4f5c6dda401260eb8",
+    "external-evidence/node-type-lookup-argument-forms-outcome-review-20261209.json": "c05d3ff4341088e920f21dc227ba9560efb16a44d17b7395821ab88af6235209",
+    "external-evidence/node-type-lookup-argument-forms-a996c7973b124948ad04e7aa3cc2d0f0/native.json": "76fb46c1494f7b83a801024bcc026bf1e8b95f8dc69d1064c88780a2c2a12a3b",
+    "external-evidence/node-type-lookup-argument-forms-a996c7973b124948ad04e7aa3cc2d0f0/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/node-type-lookup-argument-forms-a996c7973b124948ad04e7aa3cc2d0f0/receipt.json": "42e883f4b2f766ee60cbef06fd9cf362dd8326d17b5a0b290ed9059742288dcc",
+    "external-evidence/node-type-lookup-argument-forms-installed-baseline-20261209/report.json": "1a2d5ad32827ad9139b08158cc8eafc73651cfa66db201f1458dfc5c09ff422f",
+    "external-evidence/node-type-lookup-argument-forms-installed-baseline-20261209/stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/node-type-lookup-argument-forms-installed-baseline-20261209/stderr": "76c775ea7884171462878a0b420423571c43344145cb50cf08129f4555d1b40f",
+    "external-evidence/node-type-lookup-argument-forms-installed-baseline-20261209/process.json": "e9da356c07e7aa837317f02b97d60384c3898afbffd4cdac9ff0f891ab969d77",
+    "external-evidence/node-type-lookup-argument-forms-installed-20261209/report.json": "fe9481172025ffef5e07f2568b60e8ca78c18c875858aab67444e995a3e1969e",
+    "external-evidence/node-type-lookup-argument-forms-installed-20261209/stdout": "153f695cf3a52d7e06d2983c13960596eb8728cbdf1384cdace410a4cf3d6112",
+    "external-evidence/node-type-lookup-argument-forms-installed-20261209/stderr": "e81fa6c2f8bbcf394f365748b41cae58930531e6b93c3f141e660e0361b810b9",
+    "external-evidence/node-type-lookup-argument-forms-installed-20261209/process.json": "fa43211d4b3fb29441bdeeebceb516d8393786c5c3ec7be905ea3c86d88e1aab",
+    "external-evidence/node-type-lookup-argument-forms-final-regression-installed-20261209/report.json": "198ba4369d6a44804dfdbac10513e4a13b401ca00e7206eb2dd3252320779e63",
+    "external-evidence/node-type-lookup-argument-forms-final-regression-installed-20261209/installed-callers.stdout": "a41d7464d7ad0468b287e1436b10865b12a32c7eda1fc3c484e36d982fa777a9",
+    "external-evidence/node-type-lookup-argument-forms-final-regression-installed-20261209/installed-callers.stderr": "a73eebe79e1dceb43196a233c2079fcdecc9636daa5387c5313e4f0c7e5f9d29",
+    "external-evidence/node-type-lookup-argument-forms-default-regression-installed-20261209/report.json": "a736579ce9771fdd3eaefc8e74b649fcc1ffa9546d177dfa8ade07653194b51e",
+    "external-evidence/node-type-lookup-argument-forms-default-regression-installed-20261209/installed-callers.stdout": "7a135f4ddc56fad34f3d5583d253d6603a9d2bbd16a017fb8b673ea01ac21ef8",
+    "external-evidence/node-type-lookup-argument-forms-default-regression-installed-20261209/installed-callers.stderr": "d05e94c37938d3ac98204595df78d58aada2ed102551ffe850237155f4cf7939",
+    "external-evidence/external-evidence/node-type-lookup-correlation-source-lead-20261209.json": "ebf50b0655b63a21222c0cf7a0a9a1b2ee6e3a8013e574a07a78efdd6345ab81",
+    "external-evidence/node-type-lookup-argument-forms-wheel-20261209/overlay-merge-report.json": "fbeb0a03e4e0cd3802cd96f49cc6574f56bd97a268f0617aeb19da863de8b104",
+    "external-evidence/implement_node_type_lookup_argument_forms.py": "66ae97c0911cc5361fd1b84e166a0fc5c65987885c1a3b3b11a01a4b073bd6ba",
+    "external-evidence/check_node_type_lookup_overlays.py": "b78e3e3ed896c83274484fbddf955beaeb04793b47792d33148b282ed5fc16bd",
+    "external-evidence/project_node_type_lookup_overloads.py": "a40f3b1974f009680481d6c93e591ae92da8d6891b86f20c7895ef270b6cf816",
+    "external-evidence/install_and_check_node_type_lookup_argument_forms.py": "a0d9b21e15893a151c2e0fc5e4bff1092c7483ad4e2e0e86779f4c71e0e07d10",
+    "external-evidence/run_node_type_lookup_argument_forms_regressions.py": "5220dd34ef378fbd8e62c3d313173ce9ebfeb5714046a886b4c1ad14a19f4ff8",
+    "external-evidence/record_node_type_lookup_argument_forms.py": "dc61667745c996f3fbdf5c900a32ee51ec38c21cfeb98dbf7ab8f8913e59cb8a",
+    "external-evidence/node_type_lookup_argument_forms_native.py": "d148b58b7c6294569452f3f9bd57d261ed9eb614ee41e7bf0d7daa5c43390996",
+    "external-evidence/node_type_lookup_argument_forms_positive.py": "6aed33337cc34829dae4b4a6bd2778a8a8f71dd463efec016d7963fe648b23e0",
+    "external-evidence/node_type_lookup_argument_forms_negative.py": "19f720dff4c9a89fae7b32781dccc6f99dc840a639d60947a6a64548b5af0211"
+  },
+  "next_action": "Continue bounded primary-supported public annotation precision and discovery work before another usage-only family. Reuse completed startup library/export/loaded-handle evidence; no repeat loader or unchanged native query. Retain normal-UI options prerequisite, Tractor runtime and compiled/lazy/dynamic registration limits. The saved 9,847 callable groups are not the full public unique-owner denominator; all four completion milestones remain open. No generic census, metric-only signature edits or dependency expansion."
+}
