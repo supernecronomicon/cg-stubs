@@ -1,0 +1,797 @@
+{
+  "schema": 1,
+  "actor": "root",
+  "role": "pilot",
+  "version": "22.0.508",
+  "task": "Check text values when writing binary archives",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/685",
+  "passed": true,
+  "source_revision": "7aa72fbb16850e5af0a9db4f631552dbb481948f",
+  "selected_public_owners": [
+    "hou.saveCPIODataToString",
+    "hou.saveIndexDataToString"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "cbcd7b3aba7215617649cca5886391ea092fef8f3bae67737a6f05fbb48475b8",
+    "plan_sha256": "6b581f2a3bee2d62c51962f47f5038ffd900be2df1c7e50e92fdf626d113d28a",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "node": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Node.children": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "hipFile.hasUnsavedChanges": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "saveCPIODataToString": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "saveIndexDataToString": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "loadCPIODataFromString": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "loadIndexDataFromString": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "methods": [],
+    "cleanup": {
+      "environment_unchanged": true,
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true,
+      "errors": []
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "target_calls_maximum": 4,
+    "target_owners_expected": 2,
+    "observations": [
+      {
+        "owner": "hou.saveCPIODataToString",
+        "case": "str_only",
+        "input_snapshot": {
+          "type": "list",
+          "length": 2,
+          "truncated": false,
+          "entries": [
+            {
+              "type": "tuple",
+              "length": 2,
+              "truncated": false,
+              "entries": [
+                {
+                  "type": "str",
+                  "length": 5,
+                  "value": "entry",
+                  "truncated": false
+                },
+                {
+                  "type": "str",
+                  "length": 4,
+                  "value": "A\u00e9\u0000B",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 2,
+              "truncated": false,
+              "entries": [
+                {
+                  "type": "str",
+                  "length": 5,
+                  "value": "entry",
+                  "truncated": false
+                },
+                {
+                  "type": "str",
+                  "length": 3,
+                  "value": "Z\u0000Y",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        "setup_owner_credit": 0,
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exact_TypeError": true,
+        "exception_text": "in method 'saveCPIODataToString', argument 1 of type 'std::vector< std::pair< std::string,HOM_BinaryString >,std::allocator< std::pair< std::string,HOM_BinaryString > > > const &'",
+        "input_preserved": true,
+        "hip_dirty_preserved": true,
+        "supported_fixed_UTF8_case": false,
+        "diagnostic_conclusive": true
+      },
+      {
+        "owner": "hou.saveCPIODataToString",
+        "case": "mixed",
+        "input_snapshot": {
+          "type": "list",
+          "length": 2,
+          "truncated": false,
+          "entries": [
+            {
+              "type": "tuple",
+              "length": 2,
+              "truncated": false,
+              "entries": [
+                {
+                  "type": "str",
+                  "length": 5,
+                  "value": "entry",
+                  "truncated": false
+                },
+                {
+                  "type": "str",
+                  "length": 4,
+                  "value": "A\u00e9\u0000B",
+                  "truncated": false
+                }
+              ]
+            },
+            {
+              "type": "tuple",
+              "length": 2,
+              "truncated": false,
+              "entries": [
+                {
+                  "type": "str",
+                  "length": 5,
+                  "value": "entry",
+                  "truncated": false
+                },
+                {
+                  "type": "bytes",
+                  "length": 3,
+                  "hex": "5a0059",
+                  "truncated": false
+                }
+              ]
+            }
+          ]
+        },
+        "setup_owner_credit": 0,
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exact_TypeError": true,
+        "exception_text": "in method 'saveCPIODataToString', argument 1 of type 'std::vector< std::pair< std::string,HOM_BinaryString >,std::allocator< std::pair< std::string,HOM_BinaryString > > > const &'",
+        "input_preserved": true,
+        "hip_dirty_preserved": true,
+        "supported_fixed_UTF8_case": false,
+        "diagnostic_conclusive": true
+      },
+      {
+        "owner": "hou.saveIndexDataToString",
+        "case": "str_only",
+        "input_snapshot": {
+          "type": "dict",
+          "length": 2,
+          "truncated": false,
+          "entries": [
+            {
+              "key": {
+                "type": "str",
+                "length": 5,
+                "value": "alpha",
+                "truncated": false
+              },
+              "value": {
+                "type": "str",
+                "length": 4,
+                "value": "C\u00e9\u0000D",
+                "truncated": false
+              }
+            },
+            {
+              "key": {
+                "type": "str",
+                "length": 4,
+                "value": "beta",
+                "truncated": false
+              },
+              "value": {
+                "type": "str",
+                "length": 5,
+                "value": "plain",
+                "truncated": false
+              }
+            }
+          ]
+        },
+        "setup_owner_credit": 0,
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exact_TypeError": true,
+        "exception_text": "in method 'saveIndexDataToString', argument 1 of type 'std::map< std::string,HOM_BinaryString,std::less< std::string >,std::allocator< std::pair< std::string const,HOM_BinaryString > > > const &'",
+        "input_preserved": true,
+        "hip_dirty_preserved": true,
+        "supported_fixed_UTF8_case": false,
+        "diagnostic_conclusive": true
+      },
+      {
+        "owner": "hou.saveIndexDataToString",
+        "case": "mixed",
+        "input_snapshot": {
+          "type": "dict",
+          "length": 2,
+          "truncated": false,
+          "entries": [
+            {
+              "key": {
+                "type": "str",
+                "length": 5,
+                "value": "alpha",
+                "truncated": false
+              },
+              "value": {
+                "type": "str",
+                "length": 4,
+                "value": "C\u00e9\u0000D",
+                "truncated": false
+              }
+            },
+            {
+              "key": {
+                "type": "str",
+                "length": 4,
+                "value": "beta",
+                "truncated": false
+              },
+              "value": {
+                "type": "bytes",
+                "length": 5,
+                "hex": "706c61696e",
+                "truncated": false
+              }
+            }
+          ]
+        },
+        "setup_owner_credit": 0,
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exact_TypeError": true,
+        "exception_text": "in method 'saveIndexDataToString', argument 1 of type 'std::map< std::string,HOM_BinaryString,std::less< std::string >,std::allocator< std::pair< std::string const,HOM_BinaryString > > > const &'",
+        "input_preserved": true,
+        "hip_dirty_preserved": true,
+        "supported_fixed_UTF8_case": false,
+        "diagnostic_conclusive": true
+      }
+    ],
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "hip_dirty_before": true,
+    "target_calls": 4,
+    "setup_reader_calls": 0,
+    "owner_results": [
+      {
+        "owner": "hou.saveCPIODataToString",
+        "target_calls": 2,
+        "text_supported": false,
+        "mixed_supported": false,
+        "diagnostic_conclusive": true,
+        "candidate_precision_improvements": 0
+      },
+      {
+        "owner": "hou.saveIndexDataToString",
+        "target_calls": 2,
+        "text_supported": false,
+        "mixed_supported": false,
+        "diagnostic_conclusive": true,
+        "candidate_precision_improvements": 0
+      }
+    ],
+    "independent_expected_records": {
+      "CPIO": [
+        {
+          "name": "entry",
+          "value_hex": "41c3a90042"
+        },
+        {
+          "name": "entry",
+          "value_hex": "5a0059"
+        }
+      ],
+      "index": {
+        "alpha": "43c3a90044",
+        "beta": "706c61696e"
+      }
+    },
+    "setup_records_preserved": true,
+    "all_results_captured": true,
+    "diagnostic_conclusive": true,
+    "diagnostic_limit": "Four fixed writer text-only/mixed cases; at most four uncredited reader calls on bounded exact bytes. Original outcomes captured before fixed UTF8 expectation. Different encoding, other exceptions or returns remain explicit inconclusive; no fixture/encoding hunt or fit. Prior bytes controls reused unchanged. Finite writer/reader compatibility only, not independent archive format or universal Unicode. Zero newly typed/cumulative166; at most two conditional existing-input improvements and Index-only maxone first native/installed link after review. Fulluniqueunknown/four milestonesOPEN.",
+    "hip_dirty_after": true,
+    "hip_dirty_preserved": true,
+    "input_preservation": {
+      "houdini/annotations/hou.pyi": {
+        "expected_sha256": "3a063e17987a0ba5fd66d597bea645215522c7a82e39cef51bf807368bd5d4a8",
+        "passed": true,
+        "observed_sha256": "3a063e17987a0ba5fd66d597bea645215522c7a82e39cef51bf807368bd5d4a8"
+      },
+      "houdini/stubs/hou-stubs/__init__.pyi": {
+        "expected_sha256": "0eb067231dea0357ab2c76eaae07dc1a21091ad258a0683277b74acd6770450f",
+        "passed": true,
+        "observed_sha256": "0eb067231dea0357ab2c76eaae07dc1a21091ad258a0683277b74acd6770450f"
+      },
+      "repository/docs/adr/0001-houdini-integration.md": {
+        "expected_sha256": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471",
+        "passed": true,
+        "observed_sha256": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471"
+      },
+      "HFS/toolkit/include/HOM/HOM_Module.h": {
+        "expected_sha256": "2cd63b3d38fda3b30f9ef34e2abe61071062c27c5486ee0d11896b4373f39812",
+        "passed": true,
+        "observed_sha256": "2cd63b3d38fda3b30f9ef34e2abe61071062c27c5486ee0d11896b4373f39812"
+      },
+      "houdini/tests/integration/hou_retained_cleanup_native.py": {
+        "expected_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+        "passed": true,
+        "observed_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024"
+      },
+      "external-evidence/run_ui_prerequisite.py": {
+        "expected_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124",
+        "passed": true,
+        "observed_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124"
+      },
+      "agent-tools/houdini-licensed-run.py": {
+        "expected_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c",
+        "passed": true,
+        "observed_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c"
+      },
+      "external-evidence/external-evidence/post-archive-reader-priority-question-20261209.json": {
+        "expected_sha256": "ffa8404c334361f1623b339fabc5ba073f59850b44efa8dfaa1c5fb88876b35a",
+        "passed": true,
+        "observed_sha256": "ffa8404c334361f1623b339fabc5ba073f59850b44efa8dfaa1c5fb88876b35a"
+      },
+      "external-evidence/external-evidence/post-archive-reader-priority-review-20261209.json": {
+        "expected_sha256": "4dd8a13694094c4f8c7188b9b1eaf2cb35a30e5bb5a43d7e8ec572d12163f2ff",
+        "passed": true,
+        "observed_sha256": "4dd8a13694094c4f8c7188b9b1eaf2cb35a30e5bb5a43d7e8ec572d12163f2ff"
+      },
+      "external-evidence/external-evidence/archive-serializer-text-value-primary-20261209.json": {
+        "expected_sha256": "29b99a11a1614e3872323aef2b02835792196a4935dea5495ba664e3634909c0",
+        "passed": true,
+        "observed_sha256": "29b99a11a1614e3872323aef2b02835792196a4935dea5495ba664e3634909c0"
+      },
+      "external-evidence/archive-writer-text-values-publication-r2-inputs-20261209.json": {
+        "expected_sha256": "ba3a3c241e95ecc7c5895b39ae201ad4141da0eb4e4d6f01b3cca3681b17ea48",
+        "passed": true,
+        "observed_sha256": "ba3a3c241e95ecc7c5895b39ae201ad4141da0eb4e4d6f01b3cca3681b17ea48"
+      },
+      "external-evidence/archive-writer-text-values-publication-r2-review-20261209.json": {
+        "expected_sha256": "3e1fcf90d6c3d44be4c9126daec7ba6fd9890dc608c5885cca0e58ac64f99c6f",
+        "passed": true,
+        "observed_sha256": "3e1fcf90d6c3d44be4c9126daec7ba6fd9890dc608c5885cca0e58ac64f99c6f"
+      },
+      "external-evidence/archive-writer-text-values-issue-readback-20261209.json": {
+        "expected_sha256": "60285b6e04a05d84751395677ea52dbe4bb1dd767f90ee8e9d7c20bb70819c86",
+        "passed": true,
+        "observed_sha256": "60285b6e04a05d84751395677ea52dbe4bb1dd767f90ee8e9d7c20bb70819c86"
+      },
+      "external-evidence/archive-writer-text-values-publication-body-20261209.md": {
+        "expected_sha256": "b968dbd8c2235ad9e2bd1bacb036a0833a6d166eec18c8f11c1f4bf70dcbb7e2",
+        "passed": true,
+        "observed_sha256": "b968dbd8c2235ad9e2bd1bacb036a0833a6d166eec18c8f11c1f4bf70dcbb7e2"
+      },
+      "external-evidence/cpio-sequence-native-run-result-20261209.json": {
+        "expected_sha256": "7676722e8603f86680715fef6f7f548e4a975b736932c45fcd84006bae120396",
+        "passed": true,
+        "observed_sha256": "7676722e8603f86680715fef6f7f548e4a975b736932c45fcd84006bae120396"
+      },
+      "external-evidence/binary-archive-readers-native-run-result-20261209.json": {
+        "expected_sha256": "ca178af2febb39b6af8f6c3cd69a7a63d4c170aec5bee25427ea7833b84f2df8",
+        "passed": true,
+        "observed_sha256": "ca178af2febb39b6af8f6c3cd69a7a63d4c170aec5bee25427ea7833b84f2df8"
+      },
+      "HFS/houdini/help/hom.zip": {
+        "expected_sha256": "ae2f56f5d23b6569a3302aafd84854ee0c88165e825f0f6485cca9a94fefd03f",
+        "passed": true,
+        "observed_sha256": "ae2f56f5d23b6569a3302aafd84854ee0c88165e825f0f6485cca9a94fefd03f"
+      },
+      "HFS/houdini/python3.13libs/hou.py": {
+        "expected_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+        "passed": true,
+        "observed_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "HFS/houdini/python3.13libs/_hou.so": {
+        "expected_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+        "passed": true,
+        "observed_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "HFS/houdini/python3.13libs/_pdg.so": {
+        "expected_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+        "passed": true,
+        "observed_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 14.789067772915587,
+    "plan_sha256": "6b581f2a3bee2d62c51962f47f5038ffd900be2df1c7e50e92fdf626d113d28a",
+    "source_revision": "7aa72fbb16850e5af0a9db4f631552dbb481948f",
+    "root": "external-evidence/archive-writer-text-values-429e3ea8db1143b8a28664226dc141c8",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "bf5d4abfcd0b62bc50d198437f6cb35c3d0ae8198b60c4959c9ee6daf3e5a550",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "27abf87675dddf610e8d85825b6a9bed53e0758e1b754637f15993b5a6219de3",
+    "source_input_custody_unchanged": true
+  },
+  "actual_installed_focused_result": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/archive-writer-text-values-installed-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/archive_writer_text_values_positive.py",
+      "external-evidence/archive_writer_text_values_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "wheel_sha256": "892648b55cefbb9683a200c1aa80ec4a9205334c6c64507882289c051857f05a",
+    "source_wheel_consumer_byte_matches": 2165,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "0eb067231dea0357ab2c76eaae07dc1a21091ad258a0683277b74acd6770450f",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "provider_errors": [],
+    "diagnostics": [
+      [
+        "archive_writer_text_values_negative.py",
+        4,
+        30,
+        "arg-type"
+      ],
+      [
+        "archive_writer_text_values_negative.py",
+        5,
+        30,
+        "arg-type"
+      ],
+      [
+        "archive_writer_text_values_negative.py",
+        6,
+        31,
+        "arg-type"
+      ],
+      [
+        "archive_writer_text_values_negative.py",
+        7,
+        31,
+        "arg-type"
+      ],
+      [
+        "archive_writer_text_values_negative.py",
+        8,
+        30,
+        "arg-type"
+      ],
+      [
+        "archive_writer_text_values_negative.py",
+        9,
+        31,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "archive_writer_text_values_negative.py",
+        4,
+        30,
+        "arg-type"
+      ],
+      [
+        "archive_writer_text_values_negative.py",
+        5,
+        30,
+        "arg-type"
+      ],
+      [
+        "archive_writer_text_values_negative.py",
+        6,
+        31,
+        "arg-type"
+      ],
+      [
+        "archive_writer_text_values_negative.py",
+        7,
+        31,
+        "arg-type"
+      ],
+      [
+        "archive_writer_text_values_negative.py",
+        8,
+        30,
+        "arg-type"
+      ],
+      [
+        "archive_writer_text_values_negative.py",
+        9,
+        31,
+        "arg-type"
+      ]
+    ],
+    "notes": [],
+    "unparsed_output_lines": [],
+    "positive_return_assertions": 2,
+    "static_argument_refusals": 6,
+    "selected_owners": [
+      "hou.saveCPIODataToString",
+      "hou.saveIndexDataToString"
+    ],
+    "checker_runs": 1,
+    "native_runs": 0,
+    "builds": 0,
+    "installations": 0,
+    "source_changes": 0,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "source_shadow": false,
+    "preserved_profiles": {
+      "final": {
+        "report_file": "external-evidence/binary-archive-readers-final-regression-installed-r2-20261209/report.json",
+        "sha256": "e4f5d1efa944dcc71308790509c5ddd6ff1bcc71e176f3cd68fdc199b948f3f7"
+      },
+      "default": {
+        "report_file": "external-evidence/binary-archive-readers-default-regression-installed-r2-20261209/report.json",
+        "sha256": "dc674f4a54267ca9fa21c1f9bda525f2c935a8805f27d01b4ca0570e822a35f2"
+      }
+    },
+    "input_custody_unchanged": true,
+    "limits": "Actual installed baseline only: explicit byte-container variables keep two exact bytes assertions; four text/mixed container and two integer payload checker refusals. Native support is separately observed, not inferred. Existing892648ownwheel/2165bytes/hou+hrecipesproviders/systemfalse; both194-key26provider profiles reused unchanged. No runtime/build/install/source change, zero new/precision166/fulluniqueunknown4OPEN."
+  },
+  "reused_unchanged_installed_profiles": {
+    "final": {
+      "report_file": "external-evidence/binary-archive-readers-final-regression-installed-r2-20261209/report.json",
+      "sha256": "e4f5d1efa944dcc71308790509c5ddd6ff1bcc71e176f3cd68fdc199b948f3f7"
+    },
+    "default": {
+      "report_file": "external-evidence/binary-archive-readers-default-regression-installed-r2-20261209/report.json",
+      "sha256": "dc674f4a54267ca9fa21c1f9bda525f2c935a8805f27d01b4ca0570e822a35f2"
+    }
+  },
+  "prior_owner_evidence_and_boundaries": {
+    "hou.saveCPIODataToString": {
+      "target_native_evidence_ref": {
+        "file": "tests/integration/cpio-sequence-evidence.json",
+        "sha256": "11ed1262ff7f88fab537dd584e292a32ae0b9e63c2142aeaba5957469e1aa555",
+        "version": "22.0.508",
+        "identity": "hou.saveCPIODataToString",
+        "section": "native",
+        "cases": "Serializer list/tuple bytes controls and fresh unconsumed vector-of-pairs conversion TypeError; finite owned-record preservation only, support readbacks zero extra credit."
+      },
+      "target_static_evidence_ref": {
+        "file": "tests/integration/cpio-sequence-evidence.json",
+        "sha256": "11ed1262ff7f88fab537dd584e292a32ae0b9e63c2142aeaba5957469e1aa555",
+        "version": "22.0.508",
+        "identity": "hou.saveCPIODataToString",
+        "section": "actual_installed_focused_result",
+        "cases": "Actual installed before/after generator false acceptance corrected to refusal, list/tuple bytes assertions and retained invalid name/scalar argument controls."
+      },
+      "remaining_boundary": {
+        "owner": "annotations/hou.pyi",
+        "needed": [],
+        "other_usage_branches": "Finite serializer argument acceptance/refusal and bytes shape only; no universal custom Sequence, decoder, archive semantic or full state claim."
+      }
+    },
+    "hou.saveIndexDataToString": {
+      "target_native_evidence_ref": null,
+      "target_static_evidence_ref": null,
+      "remaining_boundary": {
+        "owner": "annotations/hou.pyi",
+        "needed": [
+          "validate matching installed-package callers on build 508",
+          "observe bounded build-508 runtime behavior"
+        ],
+        "other_usage_branches": "unvalidated"
+      }
+    }
+  },
+  "counts": {
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "property_annotation_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 1,
+    "historical_installed_link_delta": 1,
+    "historical_native_links": 1269,
+    "historical_installed_links": 1323,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_native": 0,
+    "new_target_installed": 7,
+    "prior_public_cvar_lookup_domain_precision_projections": 1098,
+    "full_public_unique_owner_denominator": null,
+    "native_runs": 1,
+    "native_successful_children": 1,
+    "native_failed_parse_children": 0,
+    "native_target_calls": 4,
+    "native_expected_TypeError_calls": 4,
+    "native_setup_reader_calls": 0,
+    "native_target_returns": 0,
+    "builds": 0,
+    "installations": 0,
+    "checker_runs": 1
+  },
+  "completed_ratios": {
+    "native_expected_payload_refusals": "4/4",
+    "native_observations_captured": "4/4",
+    "successful_native_children": "1/1",
+    "support_reader_calls": "0/4 maximum (none eligible)",
+    "actual_installed_focused_checks": "1/1",
+    "installed_bytes_container_return_assertions": "2/2",
+    "text_mixed_payload_refusals": "4/4",
+    "integer_payload_refusals": "2/2",
+    "focused_provider_paths": "2/2",
+    "source_wheel_installed_files": "2165/2165",
+    "reused_unchanged_profiles": "2/2",
+    "preserved_caller_keys_per_reused_profile": "194/194",
+    "providers_per_reused_profile": "26/26"
+  },
+  "limits": [
+    "Both public archive writers retain their current bytes payload annotations: saveCPIODataToString takes Sequence[Tuple[str, bytes]], and saveIndexDataToString takes dict[str, bytes]. Python 2-era help string wording did not establish Python 3 text support. Four actual calls with fixed text-only/mixed payload containers raised exact TypeError; no input widening is justified. Zero newly typed owners and zero existing-signature improvements; cumulative first-time typing remains 166.",
+    "Four fixed writer text-only/mixed cases; at most four uncredited reader calls on bounded exact bytes. Original outcomes captured before fixed UTF8 expectation. Different encoding, other exceptions or returns remain explicit inconclusive; no fixture/encoding hunt or fit. Prior bytes controls reused unchanged. Finite writer/reader compatibility only, not independent archive format or universal Unicode. Zero newly typed/cumulative166; at most two conditional existing-input improvements and Index-only maxone first native/installed link after review. Fulluniqueunknown/four milestonesOPEN.",
+    "One licensed two-core child captured four expected TypeErrors, two per writer, before any interpretation. All fixed input containers remained unchanged; none returned bounded bytes, so no companion reader ran. The prior unchanged bytes-input proof is cited as history and not repeated, promoted from setup to a new target, or counted as a new native success. No bytes serialization, file, node, asset, UI, registry or loader mutation occurred. Seven wrapper/native guards, actual providers and scene/context/dirty/environment/source/plan/exercise/process/license restoration passed. The selected str payloads include NUL and non-ASCII; these finite refusals do not prove that every possible str, other conversion or archive case fails.",
+    "One actual installed focused check accepts two explicit bytes-container variables with exact bytes return assertions and rejects four text-only/mixed variables plus two integer-payload variables. These static exclusions prove checker behavior only; native evidence independently records four actual payload refusals. Actual hou and hrecipes.rtypes providers and all 2,165 source/wheel/consumer files match unchanged wheel 892648b55cefbb9683a200c1aa80ec4a9205334c6c64507882289c051857f05a. Both existing 194-key/26-provider profile reports, wheel/RECORD and installation evidence are reused unchanged, not rerun or relabeled as 196-key profiles. No build or installation; source shadow earns no installed credit.",
+    "Only saveIndexDataToString gains a first native refusal link and first installed typing link: historical totals 1,269 native / 1,323 installed. CPIO already has links and its row is preserved exactly, with additional findings recorded here. Native Index evidence covers finite text/mixed TypeErrors, not a new successful bytes serialization. These usage measures remain separate from 166 first-time typed owners, 1,098 prior cvar projections and the unknown full public unique denominator. The frozen 499-row disposition cohort is not 499 missing annotations; 498 historical identities and all four completion milestones remain open.",
+    "Current receipt facts derive once from actual task/results and explicit aliases; unspecified current fields are classified before writing. Immutable history and operator authority remain exact. Receipt drift prevention stays UNPROVEN without an untouched holdout; no runtime is repeated for receipts."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/archive-writer-text-values-publication-inputs-20261209.json": "86dc9733e47174ed053793765ccd5892b1dcf2813abc27d548d068be754886ee",
+    "external-evidence/archive-writer-text-values-publication-review-20261209.json": "f2ff87518e2e9e19c352645e1d7b55325070656aa56d61b87de5b491bdba08b3",
+    "external-evidence/archive-writer-text-values-publication-r2-inputs-20261209.json": "ba3a3c241e95ecc7c5895b39ae201ad4141da0eb4e4d6f01b3cca3681b17ea48",
+    "external-evidence/archive-writer-text-values-publication-r2-review-20261209.json": "3e1fcf90d6c3d44be4c9126daec7ba6fd9890dc608c5885cca0e58ac64f99c6f",
+    "external-evidence/archive-writer-text-values-issue-readback-20261209.json": "60285b6e04a05d84751395677ea52dbe4bb1dd767f90ee8e9d7c20bb70819c86",
+    "external-evidence/archive-writer-text-values-inputs-20261209.json": "6b581f2a3bee2d62c51962f47f5038ffd900be2df1c7e50e92fdf626d113d28a",
+    "external-evidence/archive-writer-text-values-native-execution-review-20261209.json": "e6d60826e37b3efa231148462e72ba7bb047360e81dffd539147fbcd0288d37a",
+    "external-evidence/archive-writer-text-values-native-run-result-20261209.json": "0c6081422d013d5496ab5c1ad0e6fe715421aced026f405fe709b0ff28bd1cbe",
+    "external-evidence/archive-writer-text-values-installed-inputs-20261209.json": "f2be7bac20b9ac7e2fc7d04f8344310f189202b3d0bf5e0a4b11b19e7f203c19",
+    "external-evidence/archive-writer-text-values-installed-execution-review-20261209.json": "98cbef04767d3190b4ad56dd0b9b79c84b24e8554fe6d651af61d88ea44cfd10",
+    "external-evidence/archive-writer-text-values-outcome-review-20261209.json": "4d2782c0c9e6932202ecd09a593782d13fe559e677d35f1212c05cf9b020e71a",
+    "external-evidence/archive-writer-text-values-429e3ea8db1143b8a28664226dc141c8/native.json": "825bde1566cb85ba920b577b8954a3d2cc715015ae2a81135b90290eefd87520",
+    "external-evidence/archive-writer-text-values-429e3ea8db1143b8a28664226dc141c8/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/archive-writer-text-values-429e3ea8db1143b8a28664226dc141c8/receipt.json": "27abf87675dddf610e8d85825b6a9bed53e0758e1b754637f15993b5a6219de3",
+    "external-evidence/archive-writer-text-values-installed-20261209/report.json": "a612048b253ea0e43c28cc9a45be33b862b9408d38ec4944bb9f7446ec30f0fa",
+    "external-evidence/archive-writer-text-values-installed-20261209/stdout": "f400ffc664ae0a4d1a6acf4b532cd29e726e07ad907c736916aebc4906ed5419",
+    "external-evidence/archive-writer-text-values-installed-20261209/stderr": "222f9e52816c9b61d87f33bc25c8c217c1f796adfdf76d701f1e631511e3ea97",
+    "external-evidence/archive-writer-text-values-installed-20261209/process.json": "8773cdd9fb64780b599b9bdada2b71828bfe8bbd4989e33d32e69a1adfd23924",
+    "external-evidence/binary-archive-readers-final-regression-installed-r2-20261209/report.json": "e4f5d1efa944dcc71308790509c5ddd6ff1bcc71e176f3cd68fdc199b948f3f7",
+    "external-evidence/binary-archive-readers-default-regression-installed-r2-20261209/report.json": "dc674f4a54267ca9fa21c1f9bda525f2c935a8805f27d01b4ca0570e822a35f2",
+    "external-evidence/archive_writer_text_values_native.py": "cbcd7b3aba7215617649cca5886391ea092fef8f3bae67737a6f05fbb48475b8",
+    "external-evidence/run_archive_writer_text_values_native.py": "bf5d4abfcd0b62bc50d198437f6cb35c3d0ae8198b60c4959c9ee6daf3e5a550",
+    "external-evidence/archive_writer_text_values_positive.py": "46c79afb4b0f2146c869e7a937e3f4eaa91082bb0d12bd865365adf7bc15e4a4",
+    "external-evidence/archive_writer_text_values_negative.py": "289a847fec47d3a0c98e3d2a5feba037f39944dcc587d25005f61c859468daa7",
+    "external-evidence/check_archive_writer_text_values_installed.py": "9b3df55b9942739bebaeced3949ce04e3a0d1a2d5dc0d67a0e7402495f777a95",
+    "external-evidence/external-evidence/post-archive-reader-priority-question-20261209.json": "ffa8404c334361f1623b339fabc5ba073f59850b44efa8dfaa1c5fb88876b35a",
+    "external-evidence/external-evidence/post-archive-reader-priority-review-20261209.json": "4dd8a13694094c4f8c7188b9b1eaf2cb35a30e5bb5a43d7e8ec572d12163f2ff",
+    "external-evidence/external-evidence/archive-serializer-text-value-primary-20261209.json": "29b99a11a1614e3872323aef2b02835792196a4935dea5495ba664e3634909c0",
+    "external-evidence/cpio-sequence-native-run-result-20261209.json": "7676722e8603f86680715fef6f7f548e4a975b736932c45fcd84006bae120396",
+    "external-evidence/binary-archive-readers-native-run-result-20261209.json": "ca178af2febb39b6af8f6c3cd69a7a63d4c170aec5bee25427ea7833b84f2df8",
+    "external-evidence/binary-archive-readers-wheel-checks-20261209.json": "9995fe011afd8fa00b15c3d68a45773044fb39d8d4d9168c1e09627d94ee7a3d",
+    "external-evidence/binary-archive-readers-install-20261209.json": "8272e8413b33278c9600a4343589431905a9568e145a022543086f7842aa87df",
+    "external-evidence/record_archive_writer_text_values.py": "51fe1b924e1c2d61b5a54828136e2c3105b18bfa504247fc62012d6e0d155461",
+    "external-evidence/cpio-sequence-37443ad6ec6b45888e57b73cec5cef48/native.json": "32d4766dcb7b39286fef0a292cd2b701a7e4e339dad50ef92f70cf74f1b39876",
+    "external-evidence/cpio-sequence-37443ad6ec6b45888e57b73cec5cef48/receipt.json": "4cb3b3040dadf56a4528ab2714fdd51be2423d311baf11ed5eb44623d5537fa6",
+    "external-evidence/cpio-sequence-37443ad6ec6b45888e57b73cec5cef48/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/binary-archive-readers-b296884c79d5429eb5edabcdd2601726/native.json": "7f732f641764ae05e8a91c77f07ba16ccebadea8eccfdec4711501b70de8156a",
+    "external-evidence/binary-archive-readers-b296884c79d5429eb5edabcdd2601726/receipt.json": "95fc715f2bd290d862caf05abea341cc460e0d2ef65cf2927e3070350f2d9701",
+    "external-evidence/binary-archive-readers-b296884c79d5429eb5edabcdd2601726/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "next_action": "Reassess an exact public-discovery or annotation-precision gap before another already-correct usage family. Preserve the four writer payload TypeErrors and unchanged bytes contracts; ambiguous help wording does not justify widening. Full public unique-owner denominator remains unknown and all four milestones open. Existing graphical owner-producing frontier retains its unchanged prerequisite; do not repeat generic census, 32-group overlap, inherited-signature or unchanged runtime checks. Continue autonomous selection with sole writer and medium review."
+}
