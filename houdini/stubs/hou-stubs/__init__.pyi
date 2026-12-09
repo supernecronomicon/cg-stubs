@@ -24324,7 +24324,7 @@ class AgentShapeLibrary:
 
         """
     @typing.overload
-    def __init__(self, geometry: Geometry, name: str = ..., /) -> None:
+    def __init__(self, geometry: Geometry, name: str | None = ..., /) -> None:
         """
 
         __init__(filename, keep_external_ref = True)
