@@ -24,6 +24,8 @@ _T = TypeVar("_T")
 _NodeT = TypeVar("_NodeT", bound=Node)
 _NetworkMovableItemT = TypeVar("_NetworkMovableItemT", bound=NetworkMovableItem)
 _MenuT = TypeVar("_MenuT", bound=QtWidgets.QMenu)
+# Preserve typed dictionary values while requiring string sequences.
+_VariantFallbackValueT = TypeVar("_VariantFallbackValueT", bound=Sequence[str])
 
 # Parm data (hrecipes): brief data is a bare value, a list of per-component values, or, for a
 # ramp or a multiparm, a bare list of its points or of its instances' parm data; full data is a
@@ -7972,4 +7974,4 @@ class OrientedBoundingRect:
 def saveCPIODataToString(data: Sequence[Tuple[str, bytes]]) -> bytes: ...
 
 class LopViewportLoadMasks:
-    def setVariantSelectionFallbacks(self, fallbacks: dict[str, Sequence[str]]) -> None: ...
+    def setVariantSelectionFallbacks(self, fallbacks: dict[str, _VariantFallbackValueT]) -> None: ...
