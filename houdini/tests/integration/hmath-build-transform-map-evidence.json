@@ -1,0 +1,3879 @@
+{
+  "schema": 1,
+  "actor": "root",
+  "role": "pilot",
+  "version": "22.0.508",
+  "task": "Check mapping inputs for transformation matrices",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/709",
+  "passed": true,
+  "source_revision": "2e05972fed4993e3e4a14c8fae29a0b7dc84d245",
+  "selected_public_owners": [
+    "hou.hmath.buildTransform"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "8357d1109f52fec5f5e987bbea2832fc7c47d617860bf302829367460b545305",
+    "plan_sha256": "6b3dbdff5cb1ae89538a36e04406483fe25e764a80af2980000d633fd424adca",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "hmath.buildTransform": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Matrix4.asTuple": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "observations": [
+      {
+        "owner": "hou.hmath.buildTransform",
+        "label": "dictionary",
+        "argument_kind": "builtins.dict",
+        "expectation": "required_return",
+        "input_before_raw": {
+          "type": "builtins.dict",
+          "length": 6,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "translate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4008000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4010000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "rotate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "scale"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "3ff0000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "3ff0000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "3ff0000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "shear"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "pivot"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "pivot_rotate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "transform_order": "srt",
+        "rotate_order": "xyz",
+        "expected_components": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          2.0,
+          3.0,
+          4.0,
+          1.0
+        ],
+        "absolute_tolerance": 1e-10,
+        "relative_tolerance": 0.0,
+        "pre_call_capture_validated": true,
+        "observed_kind": "return",
+        "return_kind": "hou.Matrix4",
+        "raw_return_capture": {
+          "type": "hou.Matrix4",
+          "complete": false,
+          "limit": "Opaque object: no repr, arbitrary iterator, attribute walk or undocumented SDK call."
+        },
+        "getter_binding": {
+          "exact_bound_method": true,
+          "same_receiver": true,
+          "declared_function": true
+        },
+        "matrix_components_raw": {
+          "type": "builtins.tuple",
+          "length": 16,
+          "items": [
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "3ff0000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "3ff0000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "3ff0000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "4000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "4008000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "4010000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "3ff0000000000000"
+              },
+              "complete": true
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "fixed_matrix_passed": true,
+        "input_after_raw": {
+          "type": "builtins.dict",
+          "length": 6,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "translate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4008000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4010000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "rotate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "scale"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "3ff0000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "3ff0000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "3ff0000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "shear"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "pivot"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "pivot_rotate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "input_preserved": true
+      },
+      {
+        "owner": "hou.hmath.buildTransform",
+        "label": "dictionary_subclass",
+        "argument_kind": "__main__.main.<locals>.MapDictionary",
+        "expectation": "required_return",
+        "input_before_raw": {
+          "type": "builtins.dict",
+          "length": 6,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "translate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4008000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4010000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "rotate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "scale"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "3ff0000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "3ff0000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "3ff0000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "shear"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "pivot"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "pivot_rotate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "transform_order": "srt",
+        "rotate_order": "xyz",
+        "expected_components": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          2.0,
+          3.0,
+          4.0,
+          1.0
+        ],
+        "absolute_tolerance": 1e-10,
+        "relative_tolerance": 0.0,
+        "pre_call_capture_validated": true,
+        "observed_kind": "return",
+        "return_kind": "hou.Matrix4",
+        "raw_return_capture": {
+          "type": "hou.Matrix4",
+          "complete": false,
+          "limit": "Opaque object: no repr, arbitrary iterator, attribute walk or undocumented SDK call."
+        },
+        "getter_binding": {
+          "exact_bound_method": true,
+          "same_receiver": true,
+          "declared_function": true
+        },
+        "matrix_components_raw": {
+          "type": "builtins.tuple",
+          "length": 16,
+          "items": [
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "3ff0000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "3ff0000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "3ff0000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "4000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "4008000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "4010000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "3ff0000000000000"
+              },
+              "complete": true
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "fixed_matrix_passed": true,
+        "input_after_raw": {
+          "type": "builtins.dict",
+          "length": 6,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "translate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4008000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4010000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "rotate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "scale"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "3ff0000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "3ff0000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "3ff0000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "shear"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "pivot"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "pivot_rotate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "input_preserved": true
+      },
+      {
+        "owner": "hou.hmath.buildTransform",
+        "label": "read_only_proxy",
+        "argument_kind": "builtins.mappingproxy",
+        "expectation": "observe",
+        "input_before_raw": {
+          "type": "builtins.dict",
+          "length": 6,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "translate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4008000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4010000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "rotate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "scale"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "3ff0000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "3ff0000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "3ff0000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "shear"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "pivot"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "pivot_rotate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "transform_order": "srt",
+        "rotate_order": "xyz",
+        "expected_components": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          2.0,
+          3.0,
+          4.0,
+          1.0
+        ],
+        "absolute_tolerance": 1e-10,
+        "relative_tolerance": 0.0,
+        "pre_call_capture_validated": true,
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exception_module": "builtins",
+        "exception_message": "in method 'hmath_buildTransform', argument 2 of type 'std::map< std::string,std::vector< double,std::allocator< double > >,std::less< std::string >,std::allocator< std::pair< std::string const,std::vector< double,std::allocator< double > > > > > const &'",
+        "input_after_raw": {
+          "type": "builtins.dict",
+          "length": 6,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "translate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4008000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4010000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "rotate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "scale"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "3ff0000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "3ff0000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "3ff0000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "shear"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "pivot"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "pivot_rotate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "input_preserved": true
+      },
+      {
+        "owner": "hou.hmath.buildTransform",
+        "label": "user_dictionary",
+        "argument_kind": "collections.UserDict",
+        "expectation": "observe",
+        "input_before_raw": {
+          "type": "builtins.dict",
+          "length": 6,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "translate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4008000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4010000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "rotate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "scale"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "3ff0000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "3ff0000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "3ff0000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "shear"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "pivot"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "pivot_rotate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "transform_order": "srt",
+        "rotate_order": "xyz",
+        "expected_components": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          2.0,
+          3.0,
+          4.0,
+          1.0
+        ],
+        "absolute_tolerance": 1e-10,
+        "relative_tolerance": 0.0,
+        "pre_call_capture_validated": true,
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exception_module": "builtins",
+        "exception_message": "in method 'hmath_buildTransform', argument 2 of type 'std::map< std::string,std::vector< double,std::allocator< double > >,std::less< std::string >,std::allocator< std::pair< std::string const,std::vector< double,std::allocator< double > > > > > const &'",
+        "input_after_raw": {
+          "type": "builtins.dict",
+          "length": 6,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "translate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4008000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4010000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "rotate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "scale"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "3ff0000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "3ff0000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "3ff0000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "shear"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "pivot"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "pivot_rotate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "input_preserved": true
+      },
+      {
+        "owner": "hou.hmath.buildTransform",
+        "label": "scale_dictionary",
+        "argument_kind": "builtins.dict",
+        "expectation": "required_return",
+        "input_before_raw": {
+          "type": "builtins.dict",
+          "length": 6,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "translate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "rotate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "scale"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4008000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4010000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "shear"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "pivot"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "pivot_rotate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "transform_order": "trs",
+        "rotate_order": "zyx",
+        "expected_components": [
+          2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          3.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          4.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "absolute_tolerance": 1e-10,
+        "relative_tolerance": 0.0,
+        "pre_call_capture_validated": true,
+        "observed_kind": "return",
+        "return_kind": "hou.Matrix4",
+        "raw_return_capture": {
+          "type": "hou.Matrix4",
+          "complete": false,
+          "limit": "Opaque object: no repr, arbitrary iterator, attribute walk or undocumented SDK call."
+        },
+        "getter_binding": {
+          "exact_bound_method": true,
+          "same_receiver": true,
+          "declared_function": true
+        },
+        "matrix_components_raw": {
+          "type": "builtins.tuple",
+          "length": 16,
+          "items": [
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "4000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "4008000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "4010000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "0000000000000000"
+              },
+              "complete": true
+            },
+            {
+              "type": "builtins.float",
+              "payload": {
+                "type": "float",
+                "bits": "3ff0000000000000"
+              },
+              "complete": true
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "fixed_matrix_passed": true,
+        "input_after_raw": {
+          "type": "builtins.dict",
+          "length": 6,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "translate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "rotate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "scale"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4008000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "4010000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "shear"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "pivot"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "pivot_rotate"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.tuple",
+                "length": 3,
+                "items": [
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  },
+                  {
+                    "type": "builtins.float",
+                    "payload": {
+                      "type": "float",
+                      "bits": "0000000000000000"
+                    },
+                    "complete": true
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "input_preserved": true
+      }
+    ],
+    "cleanup": {
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "hip_dirty_preserved": true,
+      "environment_unchanged": true,
+      "owned_reference_list_cleared": true,
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true,
+      "errors": []
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "target_calls": 5,
+    "scene_mutating_setup_calls": 0,
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "target_binding": {
+      "exact_bound_method": true,
+      "same_receiver": true,
+      "declared_function": true
+    },
+    "setup_calls": 0,
+    "matrix_readbacks": 3,
+    "successful_returns": 3,
+    "TypeError_refusals": 2,
+    "mapping_observations": {
+      "read_only_proxy": "exception",
+      "user_dictionary": "exception"
+    },
+    "broad_mapping_acceptance_observed": false,
+    "annotation_mismatch_confirmed": true,
+    "diagnostic_conclusive": true,
+    "diagnostic_limit": "Five controlled outer-map calls with complete six-key inputs and independent prior translation/scale Matrix4 expectations. Source-bound singleton/getter and full finite sixteen-component snapshots; no partial/empty map, new transform semantics, scene nodes, cooking, UI, all mappings or full public coverage. Original earlier evidence preserved. Broad mapping acceptance falsifies narrowing.",
+    "input_preservation": {
+      "external-evidence/hmath_build_transform_map_native.py": {
+        "expected_sha256": "8357d1109f52fec5f5e987bbea2832fc7c47d617860bf302829367460b545305",
+        "observed_sha256": "8357d1109f52fec5f5e987bbea2832fc7c47d617860bf302829367460b545305",
+        "passed": true
+      },
+      "external-evidence/run_hmath_build_transform_map_native.py": {
+        "expected_sha256": "3c86ef71f47984c7122e4828486467815f5f32ed34d66275eedfa38b7e32ebd3",
+        "observed_sha256": "3c86ef71f47984c7122e4828486467815f5f32ed34d66275eedfa38b7e32ebd3",
+        "passed": true
+      },
+      "external-evidence/hmath-build-transform-map-publication-body-20261210.md": {
+        "expected_sha256": "1b9772dbde719c79e59428bb2e94005b5018883789da222d1e8d73468351b898",
+        "observed_sha256": "1b9772dbde719c79e59428bb2e94005b5018883789da222d1e8d73468351b898",
+        "passed": true
+      },
+      "external-evidence/external-evidence/hmath-build-transform-map-selection-20261210.json": {
+        "expected_sha256": "08bd54ebced64b6da838763c778f32edd642eaab8e076c284b81a7e022aafefb",
+        "observed_sha256": "08bd54ebced64b6da838763c778f32edd642eaab8e076c284b81a7e022aafefb",
+        "passed": true
+      },
+      "external-evidence/external-evidence/hmath-build-transform-map-selection-review-20261210.json": {
+        "expected_sha256": "348f6fc467bfa401404a9052f3ff37813d71bb2fdffa37eeb6a6433e8884ab0a",
+        "observed_sha256": "348f6fc467bfa401404a9052f3ff37813d71bb2fdffa37eeb6a6433e8884ab0a",
+        "passed": true
+      },
+      "external-evidence/plane-transform-cases-20261207.json": {
+        "expected_sha256": "50b3866b3375a1931749bd40f053ebef6f825820bec905f42114b2cb41ac7f91",
+        "observed_sha256": "50b3866b3375a1931749bd40f053ebef6f825820bec905f42114b2cb41ac7f91",
+        "passed": true
+      },
+      "houdini/annotations/hou.pyi": {
+        "expected_sha256": "9f9aa105eb175c37e75b54e062149a02fbcbf46d8a59edb9ccecd5fa5f098249",
+        "observed_sha256": "9f9aa105eb175c37e75b54e062149a02fbcbf46d8a59edb9ccecd5fa5f098249",
+        "passed": true
+      },
+      "houdini/stubs/hou-stubs/__init__.pyi": {
+        "expected_sha256": "2b6bbf56fd42d5969458c83540e4bc0bf4666cc74afc1017e0e8709fd8727b7f",
+        "observed_sha256": "2b6bbf56fd42d5969458c83540e4bc0bf4666cc74afc1017e0e8709fd8727b7f",
+        "passed": true
+      },
+      "houdini/tests/integration/plane-transform-evidence.json": {
+        "expected_sha256": "299061e8d254b6bc794d89cd260b3269b5533e48bf6a6f7de078744f42c33398",
+        "observed_sha256": "299061e8d254b6bc794d89cd260b3269b5533e48bf6a6f7de078744f42c33398",
+        "passed": true
+      },
+      "houdini/tests/integration/hou_retained_cleanup_native.py": {
+        "expected_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+        "observed_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+        "passed": true
+      },
+      "HFS/toolkit/include/HOM/HOM_hmath.h": {
+        "expected_sha256": "e056e0ca6eb14ac01116684e761b3d7e0b44c91ef5254d3ab6f7cdec47410ab4",
+        "observed_sha256": "e056e0ca6eb14ac01116684e761b3d7e0b44c91ef5254d3ab6f7cdec47410ab4",
+        "passed": true
+      },
+      "HFS/houdini/help/hom.zip": {
+        "expected_sha256": "ae2f56f5d23b6569a3302aafd84854ee0c88165e825f0f6485cca9a94fefd03f",
+        "observed_sha256": "ae2f56f5d23b6569a3302aafd84854ee0c88165e825f0f6485cca9a94fefd03f",
+        "passed": true
+      },
+      "HFS/houdini/python3.13libs/hou.py": {
+        "expected_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+        "observed_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+        "passed": true
+      },
+      "HFS/houdini/python3.13libs/_hou.so": {
+        "expected_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+        "observed_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+        "passed": true
+      },
+      "HFS/houdini/python3.13libs/_pdg.so": {
+        "expected_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+        "observed_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+        "passed": true
+      },
+      "external-evidence/hmath-build-transform-map-issue-readback-20261210.json": {
+        "expected_sha256": "0c0c41f6461c9138c259e7e6be55272f56581955bb834753c5d389b209e21600",
+        "observed_sha256": "0c0c41f6461c9138c259e7e6be55272f56581955bb834753c5d389b209e21600",
+        "passed": true
+      }
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 14.0099587199511,
+    "plan_sha256": "6b3dbdff5cb1ae89538a36e04406483fe25e764a80af2980000d633fd424adca",
+    "source_revision": "2e05972fed4993e3e4a14c8fae29a0b7dc84d245",
+    "root": "external-evidence/hmath-build-transform-map-da3b5de95f074156950339d7ffa876a0",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "3c86ef71f47984c7122e4828486467815f5f32ed34d66275eedfa38b7e32ebd3",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "8bc001a4dc86a3cc9adf60be1c2676077876e72afadf4b55dd03b10a419147b7",
+    "source_input_custody_unchanged": true
+  },
+  "prior_owner_evidence_references": {
+    "target_native_evidence_ref": {
+      "file": "tests/integration/plane-transform-evidence.json",
+      "sha256": "299061e8d254b6bc794d89cd260b3269b5533e48bf6a6f7de078744f42c33398",
+      "identity": "hou.hmath.buildTransform",
+      "section": "native_observations",
+      "cases": "Two fixed axis-plane intersections or pure translation/diagonal-scale matrices; supported finite inputs only."
+    },
+    "target_static_evidence_ref": {
+      "file": "tests/integration/plane-transform-evidence.json",
+      "sha256": "299061e8d254b6bc794d89cd260b3269b5533e48bf6a6f7de078744f42c33398",
+      "identity": "hou.hmath.buildTransform",
+      "section": "actual_installed_profiles",
+      "cases": "Two actual installed profiles, four assertions/four checker-only invalid forms across two owners; named prior cohort retained."
+    }
+  },
+  "prior_owner_evidence_boundaries": {
+    "owner": "stubs/hou-stubs/__init__.pyi",
+    "needed": [],
+    "other_usage_branches": "Finite axis planes and pure translation/scale only. Degenerate geometry, general transform composition/order interactions and native keyword behavior unmeasured. Full unique denominator unknown."
+  },
+  "actual_installed_before_state": {
+    "passed": true,
+    "consumer": {
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "purelib": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages"
+    },
+    "command": [
+      "houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/hmath-build-transform-map-installed-baseline-fixtures-20261210/mypy.ini",
+      "--python-executable",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--strict",
+      "--follow-imports=silent",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/hmath-build-transform-map-baseline-installed-20261210/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/hmath-build-transform-map-installed-baseline-fixtures-20261210/hmath_build_transform_map_baseline_positive.py",
+      "external-evidence/hmath-build-transform-map-installed-baseline-fixtures-20261210/hmath_build_transform_map_baseline_negative.py"
+    ],
+    "returncode": 1,
+    "diagnostics": {
+      "hmath_build_transform_map_baseline_positive.py": [],
+      "hmath_build_transform_map_baseline_negative.py": [
+        [
+          4,
+          30,
+          "arg-type"
+        ],
+        [
+          5,
+          30,
+          "arg-type"
+        ]
+      ]
+    },
+    "expected": {
+      "hmath_build_transform_map_baseline_positive.py": [],
+      "hmath_build_transform_map_baseline_negative.py": [
+        [
+          4,
+          30,
+          "arg-type"
+        ],
+        [
+          5,
+          30,
+          "arg-type"
+        ]
+      ]
+    },
+    "unexpected": [],
+    "installed_provider_checks": {
+      "hou": true,
+      "hrecipes.rtypes": true
+    },
+    "limits": "Combined isolated family callers only; reused native evidence, no full-generation proof."
+  },
+  "actual_installed_focused_result": {
+    "passed": true,
+    "consumer": {
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "purelib": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages"
+    },
+    "command": [
+      "houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/hmath-build-transform-map-installed-final-fixtures-20261210/mypy.ini",
+      "--python-executable",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--strict",
+      "--follow-imports=silent",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/hmath-build-transform-map-candidate-installed-20261210/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/hmath-build-transform-map-installed-final-fixtures-20261210/hmath_build_transform_map_positive.py",
+      "external-evidence/hmath-build-transform-map-installed-final-fixtures-20261210/hmath_build_transform_map_negative.py"
+    ],
+    "returncode": 1,
+    "diagnostics": {
+      "hmath_build_transform_map_positive.py": [],
+      "hmath_build_transform_map_negative.py": [
+        [
+          7,
+          30,
+          "arg-type"
+        ],
+        [
+          8,
+          5,
+          "type-var"
+        ],
+        [
+          9,
+          30,
+          "arg-type"
+        ],
+        [
+          10,
+          30,
+          "arg-type"
+        ]
+      ]
+    },
+    "expected": {
+      "hmath_build_transform_map_positive.py": [],
+      "hmath_build_transform_map_negative.py": [
+        [
+          7,
+          30,
+          "arg-type"
+        ],
+        [
+          8,
+          5,
+          "type-var"
+        ],
+        [
+          9,
+          30,
+          "arg-type"
+        ],
+        [
+          10,
+          30,
+          "arg-type"
+        ]
+      ]
+    },
+    "unexpected": [],
+    "installed_provider_checks": {
+      "hou": true,
+      "hrecipes.rtypes": true
+    },
+    "limits": "Combined isolated family callers only; reused native evidence, no full-generation proof."
+  },
+  "installation": {
+    "actor": "root",
+    "role": "pilot",
+    "status": "installed",
+    "operator_text": "You should not ever have to ask me to install the packages that you produce a dynamic environment tool",
+    "relayed_scope": "Standing approval for generated local Houdini stubs in managed uv test environments only. No third-party dependency selection.",
+    "wheel_sha256": "d894d39f4dc8dc14b6bc4e0144ddd7a1ac05e1997ff8daf117ea039c845b5c50",
+    "managed_interpreter": "external-evidence/candidate/houdini/.venv/bin/python",
+    "environment_root": "external-evidence/candidate/houdini/.venv",
+    "include_system_site_packages": false,
+    "before": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "previous_wheel_sha256": "8a0e87b3cf642da727cbb115551c3a4ebf8d1d4657e163bbc8b30c603360050f",
+    "previous_consumer_byte_matches": 2165,
+    "command": [
+      "uv",
+      "--no-config",
+      "pip",
+      "install",
+      "--python",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--offline",
+      "--no-deps",
+      "--no-build",
+      "--no-python-downloads",
+      "--reinstall-package",
+      "types-houdini",
+      "external-evidence/hmath-build-transform-map-wheel-20261210/types_houdini-22.0.508.2-py3-none-any.whl"
+    ],
+    "returncode": 0,
+    "after": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "destination_identity_other_distributions_unchanged": true,
+    "wheel_hash_preserved": true,
+    "validation_passed": true,
+    "source_wheel_consumer_files": 2165,
+    "focused_report_sha256": "856f7ce1df75813b14176b1aa4b3c31b10b021a02f81616afb911cf500a2bb91",
+    "profiles": {
+      "final": {
+        "passed": true,
+        "report_file": "external-evidence/hmath-build-transform-map-final-regression-installed-20261210/report.json",
+        "report_sha256": "c96f7b8ea536906b751954ce10d7310b200300d1800677da34d860cdbe818419",
+        "total_caller_keys": 216,
+        "preserved_prior_keys": 214,
+        "providers": 26,
+        "wheel_installed_source_byte_matches": 2165
+      },
+      "default": {
+        "passed": true,
+        "report_file": "external-evidence/hmath-build-transform-map-default-regression-installed-20261210/report.json",
+        "report_sha256": "ba187b0d760bebcf4e3e816203243e4fe9eaadb08dd76c19d4ee85455c34fb9d",
+        "total_caller_keys": 216,
+        "preserved_prior_keys": 214,
+        "providers": 26,
+        "wheel_installed_source_byte_matches": 2165
+      }
+    },
+    "current_next_action": "Review evidence/map and deliver child above PR708; continue full public goal."
+  },
+  "wheel_checks": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "wheel": "external-evidence/hmath-build-transform-map-wheel-20261210/types_houdini-22.0.508.2-py3-none-any.whl",
+    "wheel_sha256": "d894d39f4dc8dc14b6bc4e0144ddd7a1ac05e1997ff8daf117ea039c845b5c50",
+    "source_branch": "houdini/hmath-build-transform-map",
+    "source_revision": "2e05972fed4993e3e4a14c8fae29a0b7dc84d245",
+    "selected_generation_report": "external-evidence/hmath-build-transform-map-wheel-20261210/overlay-merge-report.json",
+    "packaged_files": 2165,
+    "RECORD_entries_verified": 2168,
+    "changed_members": [
+      "hou-stubs/__init__.pyi",
+      "types_houdini-22.0.508.2.dist-info/RECORD"
+    ],
+    "builds": 1,
+    "installations": 0,
+    "newly_typed_delta": 0,
+    "candidate_existing_signature_improvements": 1,
+    "cumulative_newly_typed": 166,
+    "full_public_unique_denominator": null,
+    "limits": "One outer input-container correction only. One native child5targets3Matrix4returns2TypeErrors and3complete16component readbacks; prior owner evidence preserved. New actual installed gates pending; no source-shadow/native rerun/full generation claim."
+  },
+  "preserved_installed_profiles": {
+    "final": {
+      "passed": true,
+      "report_file": "external-evidence/hmath-build-transform-map-final-regression-installed-20261210/report.json",
+      "report_sha256": "c96f7b8ea536906b751954ce10d7310b200300d1800677da34d860cdbe818419",
+      "total_caller_keys": 216,
+      "preserved_prior_keys": 214,
+      "providers": 26,
+      "wheel_installed_source_byte_matches": 2165
+    },
+    "default": {
+      "passed": true,
+      "report_file": "external-evidence/hmath-build-transform-map-default-regression-installed-20261210/report.json",
+      "report_sha256": "ba187b0d760bebcf4e3e816203243e4fe9eaadb08dd76c19d4ee85455c34fb9d",
+      "total_caller_keys": 216,
+      "preserved_prior_keys": 214,
+      "providers": 26,
+      "wheel_installed_source_byte_matches": 2165
+    }
+  },
+  "counts": {
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 1,
+    "property_annotation_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "historical_native_links": 1287,
+    "historical_installed_links": 1341,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_native": 0,
+    "new_target_installed": 7,
+    "prior_public_cvar_lookup_domain_precision_projections": 1098,
+    "full_public_unique_owner_denominator": null,
+    "native_runs": 1,
+    "native_successful_children": 1,
+    "native_failed_setup_children": 0,
+    "native_target_calls": 5,
+    "native_setup_calls": 0,
+    "accepted_child_setup_calls": 0,
+    "native_scene_mutating_setup_calls": 0,
+    "native_target_returns": 3,
+    "native_expected_TypeError_calls": 2,
+    "builds": 1,
+    "installations": 1,
+    "checker_runs": 4,
+    "successful_baseline_checks": 1,
+    "failed_baseline_checks": 0,
+    "failed_profile_aggregations": 0,
+    "failed_prebuild_parser_attempts": 0,
+    "failed_prebuild_projection_attempts": 0
+  },
+  "completed_ratios": {
+    "corrected_existing_public_owners": "1/1",
+    "completed_native_children": "1/1",
+    "native_target_cases": "5/5",
+    "native_Matrix4_returns": "3/3",
+    "native_non_dict_refusals": "2/2",
+    "source_bound_matrix_readbacks": "3/3",
+    "finite_matrix_components": "48/48",
+    "installed_before_after_checks": "2/2",
+    "corrected_mapping_false_acceptances": "2/2",
+    "installed_Matrix4_assertions": "9/9 (3 native-container controls;6 static value-domain preservation)",
+    "installed_invalid_argument_refusals": "4/4",
+    "focused_provider_paths": "2/2",
+    "source_wheel_installed_files": "2165/2165",
+    "preserved_installed_profiles": "2/2",
+    "caller_keys_per_profile": "216/216",
+    "prior_caller_keys_preserved_per_profile": "214/214",
+    "providers_per_profile": "26/26"
+  },
+  "limits": [
+    "hou.hmath.buildTransform now requires an outer dictionary. A private TypeVar bound to the existing generated _FloatSequence domain preserves narrower dictionaries and subclasses, argument kinds, order defaults and Matrix4 return. One existing-signature precision improvement;zero newly typed owners and166 cumulative first-time owners.",
+    "One licensed disposable child completed five pure transformation calls in14.0099587199511seconds: dictionary and subclass translation plus dictionary scale returned Matrix4; MappingProxyType and UserDict raised TypeError. Three source-bound asTuple reads checked48 finite float components against independent prior literal expectations. All inputs were complete six-key dictionaries and orders were explicit. Immediate object children, named PDG contexts, hip dirty state and environment were preserved; this is not a complete scene snapshot. No scene creation, cooking or UI. License and process restoration passed.",
+    "Actual installed-before proof accepted five Matrix4 assertions including both native-refused mappings and retained two invalid-value diagnostics. The candidate passes nine Matrix4 assertions:three matching native container controls and six static checks preserving Vector2/3/4,Quaternion,Sequence[float] and structural float-sequence inputs. Those six are annotation preservation, not native value-domain acceptance. Four exact diagnostics reject scalar,object-valued dictionary,proxy and UserDict. The object-valued refusal changes from arg-type to type-var. Original prebuild wrong-column review is archived; no unchanged native/baseline replay.",
+    "One generated local wheel installed offline/no-deps/no-build/no-downloads through explicit uv --python in the prepared managed consumer with system packages disabled. Interpreter identity and unrelated packages remain unchanged. All2165 source/wheel/consumer files and2168 RECORD entries match; only hou-stubs and RECORD changed, preserving package exports. Actual hou and hrecipes.rtypes providers passed. Both216-key/26-provider installed profiles preserve all214 earlier entries. Selected shared merger plus existing float pass reproduces the candidate; no full SDK generation closure is claimed.",
+    "The existing owner already had finite native and installed plane-transform links. Both prior references and boundaries are preserved in this evidence; replacing the current references adds zero new native/installed row links. Totals remain1287native/1341installed, separate from one precision improvement and166 first-time owners. The full unique public denominator remains unknown;498 unresolved historical identities and all four completion milestones remain open. Other mappings, partial dictionaries, transform compositions, native omitted-order behavior and all generated value forms remain unproved."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/hmath-build-transform-map-issue-readback-20261210.json": "0c0c41f6461c9138c259e7e6be55272f56581955bb834753c5d389b209e21600",
+    "external-evidence/hmath-build-transform-map-inputs-20261210.json": "6b3dbdff5cb1ae89538a36e04406483fe25e764a80af2980000d633fd424adca",
+    "external-evidence/hmath-build-transform-map-native-execution-review-20261210.json": "7d24a95b6e2b06e8c92f33799f24c8847590b84d97e7464dde8008350d38e419",
+    "external-evidence/hmath-build-transform-map-native-run-result-20261210.json": "5f41614f8bed9c47468c0cb2ca3cc12d4213889064d557038be8c0f52b736267",
+    "external-evidence/hmath-build-transform-map-baseline-execution-review-20261210.json": "f94cc4fca8a92cc071634d1f9b9a8f311de98668c2191f1f29bd18f899e8f9c0",
+    "external-evidence/hmath-build-transform-map-implementation-inputs-20261210.json": "b5619663b8e56f598b2e529f3832377cb48492e16757a94292357e0215ed847c",
+    "external-evidence/hmath-build-transform-map-implementation-review-20261210.json": "77d764ac40a8ad5a45cf3be8bfdc6059580145195b809a530856510781e95f7e",
+    "external-evidence/hmath-build-transform-map-wheel-checks-20261210.json": "40a977904ad98fe212dee91249be99cfbdfe44eb8e4b4197f8032e389af8640f",
+    "external-evidence/hmath-build-transform-map-candidate-installed-inputs-20261210.json": "0b3ee006467b4e2d3deba4d1f902951b22f17d8be7b9398c72cfe2bfc9d5afc1",
+    "external-evidence/hmath-build-transform-map-candidate-installed-execution-review-20261210.json": "63c856ef6f65e4187a3b8ada0495956ce085a708a25c31f2a8c5631e35144685",
+    "external-evidence/hmath-build-transform-map-install-20261210.json": "16b360cfaf4f0864e31396507f1a4d22226748b593148ed91fc68b6c3d047eec",
+    "external-evidence/hmath-build-transform-map-installed-outcomes-20261210.json": "a5fc92663565a2941e3d4a69a561aca7a20b198c60f4cdfc541dc719d35510ff",
+    "external-evidence/hmath-build-transform-map-outcome-review-20261210.json": "d15a51d61f67b6b701c35f61c148d45c515577937bf59fef0b356690de3c3a9b",
+    "external-evidence/hmath-build-transform-map-da3b5de95f074156950339d7ffa876a0/native.json": "a60432df2bb92831aa108e0e14619fc1e823560987138729c3ae994689120976",
+    "external-evidence/hmath-build-transform-map-da3b5de95f074156950339d7ffa876a0/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/hmath-build-transform-map-da3b5de95f074156950339d7ffa876a0/receipt.json": "8bc001a4dc86a3cc9adf60be1c2676077876e72afadf4b55dd03b10a419147b7",
+    "external-evidence/hmath-build-transform-map-baseline-installed-20261210/report.json": "98e98faabbe901163123a04c33ad9801acb695f1741c64e926f0eb11ab1b8512",
+    "external-evidence/hmath-build-transform-map-baseline-installed-20261210/stdout.txt": "5e76a425e95952010970dcfef82f70cd472ad85011064c530652ee5f89c4c1e6",
+    "external-evidence/hmath-build-transform-map-baseline-installed-20261210/stderr.txt": "8e5657b81a7087a0d32682619c517a7cf21c258f4c9813c8a5363b60906b58dd",
+    "external-evidence/hmath-build-transform-map-candidate-installed-20261210/report.json": "856f7ce1df75813b14176b1aa4b3c31b10b021a02f81616afb911cf500a2bb91",
+    "external-evidence/hmath-build-transform-map-candidate-installed-20261210/stdout.txt": "3c1aa5a047058987152f57fa84c98ee3de0c06eb6e1d0c8c20d62ae17497c5f4",
+    "external-evidence/hmath-build-transform-map-candidate-installed-20261210/stderr.txt": "78d1b295642c507f975676aa1a9d1a1ee6b36460b1bba7bdaef2efa17b545c3e",
+    "external-evidence/hmath-build-transform-map-final-regression-installed-20261210/report.json": "c96f7b8ea536906b751954ce10d7310b200300d1800677da34d860cdbe818419",
+    "external-evidence/hmath-build-transform-map-default-regression-installed-20261210/report.json": "ba187b0d760bebcf4e3e816203243e4fe9eaadb08dd76c19d4ee85455c34fb9d",
+    "external-evidence/hmath-build-transform-map-final-regression-installed-20261210/installed-callers.stdout": "6d15027576079f2c3c286c261f839dcb26ceb772e78d22b079d86fe41a651a12",
+    "external-evidence/hmath-build-transform-map-final-regression-installed-20261210/installed-callers.stderr": "62738fe1411916cccd457a8ceef1361ba87b33e9be2744db9264d276fa7b06f7",
+    "external-evidence/hmath-build-transform-map-default-regression-installed-20261210/installed-callers.stdout": "7c0abfbea17e3d0af6ab1360ab060f07595b14153c7e6061883870e1ca9c5285",
+    "external-evidence/hmath-build-transform-map-default-regression-installed-20261210/installed-callers.stderr": "6d1bed004f62ec1e44529e93b029c5122e2d5b4c6222f7912d652578b39c6e94",
+    "external-evidence/hmath-build-transform-map-wheel-20261210/overlay-merge-report.json": "74180d9e0619de6038368ee453d871e2a642f59c287495dd64749076537e740d",
+    "external-evidence/hmath-build-transform-map-wheel-20261210/selected-overlay.pyi": "8032d83de0612fa7b70c6c8637b1305cd816b95311c962073eb2863affb32716",
+    "external-evidence/hmath_build_transform_map_native.py": "8357d1109f52fec5f5e987bbea2832fc7c47d617860bf302829367460b545305",
+    "external-evidence/run_hmath_build_transform_map_native.py": "3c86ef71f47984c7122e4828486467815f5f32ed34d66275eedfa38b7e32ebd3",
+    "external-evidence/implement_hmath_build_transform_map.py": "b730a61475d32e3385db795e70b4b1f1fdd9e979062f4494005e11a19e4415cf",
+    "external-evidence/project_hmath_build_transform_map_candidate.py": "e73c8ed6a8a78332f93436a87dc9b8271140dc9933cb4d5360ff6dbb7be6e865",
+    "external-evidence/install_and_check_hmath_build_transform_map.py": "85224056317636f39f77f217925a37be265313159100f5722026295877227121",
+    "external-evidence/hmath_build_transform_map_positive.py": "83eddcae0734bcdb76cdb72c8d15bf8058c3be50a2db8626205c495366fb3deb",
+    "external-evidence/hmath_build_transform_map_negative.py": "09a34a0281951929cbe6e521590f2ecc8c9dcb56a775ef7447ebe318238cb637",
+    "external-evidence/external-evidence/hmath-build-transform-map-selection-20261210.json": "08bd54ebced64b6da838763c778f32edd642eaab8e076c284b81a7e022aafefb",
+    "external-evidence/external-evidence/hmath-build-transform-map-source-only-lead-20261210.json": "210ee3e66bebfa9633e68d0127e1c0601c9bb5a54135fe4b617e486ce9176321",
+    "houdini/annotation_overlays.py": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1",
+    "houdini/stubgen_houdini.py": "ae586a8bdb8194eb696177aadfefde29c264f932d497f4b7b9b1993b0930f4e8",
+    "external-evidence/record_hmath_build_transform_map.py": "3cb575ded743cdb539b91a3965fc0ba1b63675d699fd51dbb238cefa8aca8490",
+    "external-evidence/hmath-build-transform-map-implementation-inputs-20261210.json.before-typevar-call-context-oracle": "74fe58dfb4eadeba14adecb1616cbfb5d8871c501f226c286e73c1f615b4db4c",
+    "external-evidence/hmath-build-transform-map-implementation-review-20261210.json.before-typevar-call-context-oracle": "7c837a753fe79dd1a6ea87e8cbfe9cef918f0bee4cd2a21b87184b05646e2e5f",
+    "houdini/tests/integration/plane-transform-evidence.json": "299061e8d254b6bc794d89cd260b3269b5533e48bf6a6f7de078744f42c33398",
+    "external-evidence/plane-transform-cases-20261207.json": "50b3866b3375a1931749bd40f053ebef6f825820bec905f42114b2cb41ac7f91"
+  },
+  "next_action": "Select the next concrete public annotation precision or owner-producing discovery gap under normal medium review; retain full public inventory and all four completion milestones as open. Continue autonomously with sole source custody and managed own-wheel validation; no unchanged native/checker replay."
+}
