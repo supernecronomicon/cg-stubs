@@ -5054,3 +5054,24 @@ Receipt current facts and compatibility aliases come from this task and actual r
 Completed: native getter values 4/4; successful native children 1/1; actual installed checks 1/1 with return assertions 4/4 and unsafe assignments refused 4/4; focused providers 2/2; package bytes 2,165/2,165. Reused profiles 2/2 retain 174/174 caller keys and 26/26 providers each; no profile rerun. One native child and one checker; zero builds/installations.
 
 Resume: Reassess a concrete primary-supported annotation precision or finite public-discovery gap before selecting another usage-only family. Preserve the completed four-getter values and unchanged wheel/profile evidence. Full public unique-owner denominator remains unknown and all four completion milestones remain open. Do not reopen disposed inherited signatures, repeat generic censuses or unchanged probes, broaden to unrelated dependencies, or make metric-only edits.
+
+
+## Check whether agent metadata can be cleared
+
+The existing AgentDefinition.setMetadata setter now accepts AgentMetadata or None. The parameter remains required, with argument rules, return, docs and every unrelated source AST preserved. One existing signature improves; zero newly typed owners and 166 cumulative first-time typed owners.
+
+Two setter calls on one owned modifiable in-memory definition: AgentMetadata object control then explicit None. Capture return/exception before getter/data readback. Nullable annotation justified only by successful control and normal None setter return followed by exact None getter. Refusal is diagnostic evidence, not an annotation correction. Finite rig name/count, empty library name/shape count, source metadata dictionary and input lists preserved; no full state/identity/crowd claim. Constructors/getters/data/support add zero owner credit. No files, nodes, cooks, external objects, malformed pointer objects or retry/setup alteration.
+
+One licensed two-core child first set valid metadata and read the independent integer marker 17, then passed None: the setter returned normally and the getter returned exactly None. Both setter observations were captured before their getter readbacks. Actual hou/_hou/_pdg providers, exact wrapper/native bindings and scene/context/dirty/environment/source/process/license restoration passed. Support constructors and readbacks earn no owner credit; finite preservation does not prove full state, identity or crowd behavior.
+
+The old actual installed wheel rejected explicit None and optional AgentMetadata|None. The corrected actual installed wheel accepts both, preserves one valid metadata result assertion and still refuses integer/string arguments. Both hou and hrecipes.rtypes parser providers and all 2,165 source/wheel/installed bytes match. Source shadows are not installed proof.
+
+One generated own wheel was built and installed offline/no-deps in the existing uv consumer with system packages disabled and unrelated packages unchanged. All 2,168 RECORD entries verify; only hou-stubs and RECORD changed. Both changed-wheel profiles preserve all 174 previous keys plus two last-delivered getter keys and two current setter keys: 178 keys and 26 providers each. No fresh native rerun or whole-generation claim.
+
+One first native and one first installed setter link bring historical totals to 1,258 native and 1,312 installed. These usage totals are separate from typing, 1098 prior public cvar projections and the unknown full public unique-owner denominator. The frozen 499 disposition cohort is not 499 missing annotations; 498 unresolved historical identities and all four milestones remain open.
+
+Project current receipt facts and compatibility aliases once from the actual task/reports. Preserve immutable history/operator authority and classify unknown current aliases before writing. Keep installation-stage next actions historical and completed-task actions current. Recurrence prevention remains UNPROVEN without an untouched holdout; no runtime repeats for receipts.
+
+Completed: corrected existing owners 1/1; native setter forms 2/2 and successful children 1/1; installed before/after 2/2, valid metadata assertions 1/1, explicit/optional None accepted 2/2, invalid metadata refused 2/2; focused providers 2/2; package bytes 2,165/2,165. Both preserved profiles 178/178 caller keys and 26/26 providers. One native child, one build, one own-wheel install and four checker processes.
+
+Resume: Continue exact primary-supported public annotation precision and finite discovery before another usage-only family. Preserve this completed metadata clearing proof, all unchanged native/loader evidence and the 178-key profiles. Full public unique-owner denominator remains unknown and all four completion milestones remain open. Keep UI/Tractor/compiled-lazy-dynamic limits visible; no metric-only edits, generic census or unrelated dependency expansion.

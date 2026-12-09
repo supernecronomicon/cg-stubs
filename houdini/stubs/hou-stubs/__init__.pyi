@@ -23411,7 +23411,7 @@ class AgentDefinition:
 
 
         """
-    def setMetadata(self, metadata: AgentMetadata) -> None: ...
+    def setMetadata(self, metadata: AgentMetadata | None) -> None: ...
 
 class AgentLayer:
     """
