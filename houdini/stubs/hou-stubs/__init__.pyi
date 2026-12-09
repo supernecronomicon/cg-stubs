@@ -62029,7 +62029,7 @@ class logging:
 
         """
     @staticmethod
-    def saveLogsToFile(logs: typing.Iterable[_logging_LogEntry], filepath: str) -> None:
+    def saveLogsToFile(logs: Sequence[_logging_LogEntry], filepath: str) -> None:
         """
 
         hou.logging.saveLogsToFile
