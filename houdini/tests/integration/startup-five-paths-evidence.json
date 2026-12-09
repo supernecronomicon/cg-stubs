@@ -1,0 +1,178 @@
+{
+  "actor": "root",
+  "role": "pilot",
+  "source_revision": "05bb2e14a9172041d5162990615bfb6f44593c7a",
+  "status": "reviewed_configuration_result",
+  "rows": [
+    {
+      "category": "HOUDINI_DSO_PATH",
+      "raw_default_rule": "@/dso_^;@/dso",
+      "path_order": [
+        "HFS/packages/shotbuilder/dso",
+        "HFS/packages/kinefx/dso",
+        "HFS/packages/apex/dso",
+        "HFS/houdini/dso"
+      ],
+      "previous_cohort_relationship": [
+        {
+          "path": "HFS/packages/shotbuilder/dso",
+          "within_previous_recursive_root": false,
+          "previous_candidate_count": 0,
+          "coverage": "outside_previous_candidate_root"
+        },
+        {
+          "path": "HFS/packages/kinefx/dso",
+          "within_previous_recursive_root": false,
+          "previous_candidate_count": 0,
+          "coverage": "outside_previous_candidate_root"
+        },
+        {
+          "path": "HFS/packages/apex/dso",
+          "within_previous_recursive_root": false,
+          "previous_candidate_count": 0,
+          "coverage": "outside_previous_candidate_root"
+        },
+        {
+          "path": "HFS/houdini/dso",
+          "within_previous_recursive_root": true,
+          "previous_candidate_count": 91,
+          "coverage": "previous_root_contains_this_path"
+        }
+      ],
+      "raw_block": "HOUDINI_DSO_PATH := \"@/dso_^;@/dso\"\nThe search path for loading custom plug-ins (Dynamic Shared Objects or\nDynamic Link Libraries).\n\n    Default path: '@/dso_^;@/dso'\n\tWhere @ is replaced with HOUDINI_PATH\n\tand ^ is replaced with linux_x86_64\n    Directories searched (in order) are:\n\t1) \"$HFS/packages/shotbuilder/dso\"\n\t2) \"$HFS/packages/kinefx/dso\"\n\t3) \"$HFS/packages/apex/dso\"\n\t4) \"$HFS/houdini/dso\"\n\n"
+    },
+    {
+      "category": "HOUDINI_IMAGE_DSO_PATH",
+      "raw_default_rule": "@/fb",
+      "path_order": [
+        "HFS/houdini/dso/fb"
+      ],
+      "previous_cohort_relationship": [
+        {
+          "path": "HFS/houdini/dso/fb",
+          "within_previous_recursive_root": true,
+          "previous_candidate_count": 19,
+          "coverage": "previous_root_contains_this_path"
+        }
+      ],
+      "raw_block": "HOUDINI_IMAGE_DSO_PATH := \"@/fb\"\nThe search path for loading custom image format plugins for reading and\nwriting images of that format (.so, .dll).\n\n    Default path: '@/fb'\n\tWhere @ is replaced with HOUDINI_DSO_PATH\n    Directories searched (in order) are:\n\t1) \"$HFS/houdini/dso/fb\"\n\n"
+    },
+    {
+      "category": "HOUDINI_AUDIO_DSO_PATH",
+      "raw_default_rule": "@/audio",
+      "path_order": [
+        "HFS/houdini/dso/audio"
+      ],
+      "previous_cohort_relationship": [
+        {
+          "path": "HFS/houdini/dso/audio",
+          "within_previous_recursive_root": true,
+          "previous_candidate_count": 1,
+          "coverage": "previous_root_contains_this_path"
+        }
+      ],
+      "raw_block": "HOUDINI_AUDIO_DSO_PATH := \"@/audio\"\nThe search path for loading custom audio format plugins for reading and\nwriting audio or channel files (.so, .dll).\n\n    Default path: '@/audio'\n\tWhere @ is replaced with HOUDINI_DSO_PATH\n    Directories searched (in order) are:\n\t1) \"$HFS/houdini/dso/audio\"\n\n"
+    },
+    {
+      "category": "HOUDINI_PDG_DSO_PATH",
+      "raw_default_rule": "@/pdg",
+      "path_order": [
+        "HFS/houdini/dso/pdg"
+      ],
+      "previous_cohort_relationship": [
+        {
+          "path": "HFS/houdini/dso/pdg",
+          "within_previous_recursive_root": true,
+          "previous_candidate_count": 1,
+          "coverage": "previous_root_contains_this_path"
+        }
+      ],
+      "raw_block": "HOUDINI_PDG_DSO_PATH := \"@/pdg\"\nThe search path for loading custom PDG node, work item, and scheduler\ndefinitions (.so, .dll).\n\n    Default path: '@/pdg'\n\tWhere @ is replaced with HOUDINI_DSO_PATH\n    Directories searched (in order) are:\n\t1) \"$HFS/houdini/dso/pdg\"\n\n"
+    },
+    {
+      "category": "HOUDINI_PDGD_DSO_PATH",
+      "raw_default_rule": "@/pdgd",
+      "path_order": [
+        "HFS/houdini/dso/pdgd"
+      ],
+      "previous_cohort_relationship": [
+        {
+          "path": "HFS/houdini/dso/pdgd",
+          "within_previous_recursive_root": true,
+          "previous_candidate_count": 1,
+          "coverage": "previous_root_contains_this_path"
+        }
+      ],
+      "raw_block": "HOUDINI_PDGD_DSO_PATH := \"@/pdgd\"\nThe search path for loading custom PDG data interface and server\ndefinitions (.so, .dll).\n\n    Default path: '@/pdgd'\n\tWhere @ is replaced with HOUDINI_DSO_PATH\n    Directories searched (in order) are:\n\t1) \"$HFS/houdini/dso/pdgd\"\n\n"
+    }
+  ],
+  "outside_previous_roots": [
+    "HFS/packages/shotbuilder/dso",
+    "HFS/packages/kinefx/dso",
+    "HFS/packages/apex/dso"
+  ],
+  "counts": {
+    "historical_native_links": 1244,
+    "historical_installed_links": 1298,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_installed": 7,
+    "new_target_native": 0,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "property_annotation_improvements": 0,
+    "public_owner_discoveries": 0,
+    "native_usage_delta": 0,
+    "installed_usage_delta": 0
+  },
+  "limits": [
+    "The five rules and expansions describe this fresh controlled hconfig process only; they do not reconstruct the prior hou process cached path list, callback history, all user configurations or full public unique owners.",
+    "The three shipped package roots are coverage leads, not discovered public APIs or permission to validate support modules. No additional plugin-file enumeration or loading of those roots was requested. The configuration tool naturally initializes its own SDK dependencies; no process-mapping absence claim is made.",
+    "HOUDINI_DISABLE_SIDEFX_PACKAGES=1 was supplied but the actual output still includes three shipped package paths. Presence of that variable is not proof packages were suppressed.",
+    "The four category subpaths are lexically within the prior recursively selected root; this is a relation to its candidate boundary, not proof of every path-selection/version/symlink/cache rule.",
+    "All typing, signature, discovery and API-usage credits remain zero. All four full-goal milestones remain open; full public unique denominator unknown."
+  ],
+  "next_action": "Assess only the three newly identified shipped package plugin directories as potential registration sources for public hou. Review a bounded direct-file/export inspection before any enumeration; do not validate support-module APIs, import modules, load absent plugins, invoke callbacks or repeat the earlier 91-file and 64-handle queries. A concrete supported annotation correction takes priority. Keep all four full-public milestones open and the unique-owner denominator unknown.",
+  "schema": 1,
+  "version": "22.0.508",
+  "passed": true,
+  "task": "Resolve plugin paths used by public hou startup",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/633",
+  "evidence_kind": "configuration_metadata_not_public_usage",
+  "completed_ratios": {
+    "startup_categories_resolved": "5/5",
+    "expanded_path_entries": "8/8",
+    "outside_previous_candidate_root": "3/8",
+    "configuration_commands": "3/3",
+    "new_hython_children": "0/0"
+  },
+  "raw_evidence_fingerprints": {
+    "external-evidence/external-evidence/startup-five-path-outcome-20261209.json": "598e6a5ac1d9f91dfda6dacb078ff36f26d381a693ac82337b24a867d98d3701",
+    "external-evidence/external-evidence/startup-five-path-outcome-review-20261209.json": "1f095098a45022be8b5d19b231bcdd963d55d6e670f031cef1c6cbaf28762be1",
+    "external-evidence/external-evidence/startup-five-path-cli-363abda6d39d48acbebe48930958876a/help.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/external-evidence/startup-five-path-cli-363abda6d39d48acbebe48930958876a/named-help.stdout": "06d7368b21efa6c7afac7d7c6be9d98d740eec85117f3ed59bd1973836d3d0e2",
+    "external-evidence/external-evidence/startup-five-path-cli-363abda6d39d48acbebe48930958876a/paths.stdout": "a4f5025cca01a073a91561c872be8e78407cdf10ee4e72b3f6d4e9206a0b72fa",
+    "external-evidence/external-evidence/startup-five-path-cli-363abda6d39d48acbebe48930958876a/help.stderr": "761840454b826e3c7a150397219602cdbdfb68341223b34667ad37b126d462e4",
+    "external-evidence/external-evidence/startup-five-path-cli-363abda6d39d48acbebe48930958876a/named-help.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/external-evidence/startup-five-path-cli-363abda6d39d48acbebe48930958876a/paths.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/external-evidence/startup-five-path-cli-363abda6d39d48acbebe48930958876a/help-receipt.json": "cd3a6472a36831ade3a6bc307f6289a1b0a59bf07c201c507e1f67605b07630f",
+    "external-evidence/external-evidence/startup-five-path-cli-363abda6d39d48acbebe48930958876a/named-help-receipt.json": "010ba90e57748f0d2385df9c04156fd98c89f5c90b3097034ef61632e6014771",
+    "external-evidence/external-evidence/startup-five-path-cli-363abda6d39d48acbebe48930958876a/paths-receipt.json": "2c345d141e85001b228c5ad82a0d1956a0ee60d195a009b98533cdc48f875070",
+    "external-evidence/external-evidence/startup-hom-extension-exports-symbol-report-20261209.json": "966fb718ccbce7668e81186d8cc36e5b09b05d79f6f5c3db905ffd5521ad0fce",
+    "external-evidence/external-evidence/startup-five-path-priority-review-20261209.json": "6be0b001441eef20ad21eb0921fe7c83507cf70678420191d15e836f1fb9985e",
+    "external-evidence/external-evidence/startup-five-path-priority-assessment-20261209.json": "73c523829ead68582c3f44168281a8f12e2fc25e64554979ea80a077b2b8d47e",
+    "external-evidence/external-evidence/startup-five-path-find-files-primary-20261209.txt": "857027b31e21e693b16fe7052c07742554ee999468e2f95d5c8fbb9826dd3bd4",
+    "external-evidence/external-evidence/startup-hom-extension-lookup-primary-output-20261209.zip": "ef07c8167556725db8ad16e64a4f568eff0a143029d803d432ad7d09310623b8",
+    "HFS/toolkit/include/UT/UT_KnownPath.h": "94d57d1102bde35900e2950f4ac04fabda4007e46fec44053fe7b737b18666f8",
+    "HFS/toolkit/include/UT/UT_PathSearch.h": "1781fee2d058344ef7c0f9975fb1509a008b234bde800646c7b475dcda5c16e1",
+    "HFS/bin/hconfig-bin": "744def431ac47c2af8a81b38172abd7b5a661df731b488fd7b7b5bba1f16929d",
+    "HFS/houdini_setup_bash": "84b53f0722b399d19a7c12b317965ceb5a8d6da6003b53e392897abc39fbe83b"
+  },
+  "historical_failure_provenance": {
+    "unscoped_cli_failures": 2,
+    "unscoped_cli_limit": "Pilot priority assessment labels these reconstructed session observations, not archived raw logs. Preserve that qualification.",
+    "pre_dispatch_assertion_failures": 2,
+    "pre_dispatch_limit": "Reported by pilot as assertion failures before CLI dispatch; no original raw artifact was supplied for independent verification. Keep them separate from three successful configuration commands and do not count them as additional CLI/native attempts."
+  }
+}
