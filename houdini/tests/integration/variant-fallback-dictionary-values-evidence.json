@@ -1,0 +1,609 @@
+{
+  "schema": 1,
+  "actor": "root",
+  "role": "pilot",
+  "version": "22.0.508",
+  "task": "Accept typed variant fallback dictionaries",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/687",
+  "passed": true,
+  "source_revision": "4a8ef7b569e5e77e728d8dc6853bb5fb53b1c202",
+  "selected_public_owners": [
+    "hou.LopViewportLoadMasks.setVariantSelectionFallbacks"
+  ],
+  "retained_native_evidence_ref": {
+    "file": "tests/integration/variant-fallback-sequence-evidence.json",
+    "sha256": "46b544005b30a9c9c6f1eaf0b59d41b9a1d09f37c6c28bb212c76b0c30448d78",
+    "version": "22.0.508",
+    "identity": "hou.LopViewportLoadMasks.setVariantSelectionFallbacks",
+    "section": "native",
+    "cases": "Nested list/tuple controls and fresh unconsumed argument2 map/vector conversion TypeError; exact owned fallback restoration, setup/getter/restoration support zero extra credit."
+  },
+  "native_reuse": {
+    "original_run": {
+      "timed_out": false,
+      "parent_interrupted": false,
+      "returncode": 0,
+      "owned_group_remaining": [],
+      "endpoint_restoration": {
+        "lock_acquired": true,
+        "restore_command_ok": true,
+        "cloud_endpoint_selected": true,
+        "verified_restoration": true
+      },
+      "cleanup_errors": [],
+      "seconds": 15.77540931594558,
+      "plan_sha256": "b643e1edd8bff5a62afd40f81dedd4524922158d1fb507f27d981facedea4deb",
+      "source_revision": "23166627bf30ffe408df21112a4cb8caeef07464",
+      "root": "external-evidence/variant-fallback-sequence-9f5327f9779c4cc4802c20b37f945ac0",
+      "complete": true,
+      "native_children_after": [],
+      "source_unchanged": true,
+      "launcher_sha256": "8ef5f0913a474363500d0ede42e61ee86fc134ed95141e5aa49646f7883b06d3",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "receipt_sha256": "ff25f60c5a1760b1d1d82ddbd201670bab6acbd12d9a0956a627cb32c57a68e7",
+      "source_input_custody_unchanged": true
+    },
+    "new_native_runs": 0,
+    "new_native_calls": 0,
+    "new_native_links": 0,
+    "reason": "Identical list/tuple dictionary runtime shapes; only variable static typing changes."
+  },
+  "actual_installed_before_profiles": {
+    "external-evidence/binary-archive-readers-final-regression-installed-r2-20261209/report.json": "e4f5d1efa944dcc71308790509c5ddd6ff1bcc71e176f3cd68fdc199b948f3f7",
+    "external-evidence/binary-archive-readers-default-regression-installed-r2-20261209/report.json": "dc674f4a54267ca9fa21c1f9bda525f2c935a8805f27d01b4ca0570e822a35f2"
+  },
+  "actual_installed_focused_result": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/variant-fallback-dictionary-values-candidate-installed-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/variant_fallback_sequence_controls_positive.py",
+      "external-evidence/variant_fallback_sequence_controls_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "44c29c5aec118a7e98740a677ddc493f0818fc97526aec7bbbff995db700c7b3",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "41d8d7ac720a310e91c9b340194fb9dfde902276f2e565f14a6afaa3c4425940",
+    "diagnostics": [
+      [
+        "variant_fallback_sequence_controls_negative.py",
+        5,
+        5,
+        "type-var"
+      ],
+      [
+        "variant_fallback_sequence_controls_negative.py",
+        6,
+        39,
+        "arg-type"
+      ],
+      [
+        "variant_fallback_sequence_controls_negative.py",
+        7,
+        5,
+        "type-var"
+      ],
+      [
+        "variant_fallback_sequence_controls_negative.py",
+        8,
+        5,
+        "type-var"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "variant_fallback_sequence_controls_negative.py",
+        5,
+        5,
+        "type-var"
+      ],
+      [
+        "variant_fallback_sequence_controls_negative.py",
+        6,
+        39,
+        "arg-type"
+      ],
+      [
+        "variant_fallback_sequence_controls_negative.py",
+        7,
+        5,
+        "type-var"
+      ],
+      [
+        "variant_fallback_sequence_controls_negative.py",
+        8,
+        5,
+        "type-var"
+      ]
+    ],
+    "positive_return_assertions": 5,
+    "static_argument_refusals": 4,
+    "candidate_existing_signature_improvements": 1,
+    "notes": [],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 1,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "preserved_installed_regressions": "Changed-wheel profiles run below after focused proof; previous wheel proof remains history only.",
+    "limits": "Actual installed annotation/usage proof only:5None assertions (inline list/tuple and typed Sequence/list/tuple dicts),4invalidcontrols. Retained native shape evidence reused0runs, not newly linked. Original194profilebefore false refusal immutable.0new166/conditional1existingprecision/0newownerlinks. Two changed-wheel194key profiles follow; full unique unknown/four milestones OPEN.",
+    "input_custody_unchanged": true
+  },
+  "actual_installed_preserved_profiles": {
+    "final": {
+      "passed": true,
+      "report_file": "external-evidence/variant-fallback-dictionary-values-final-regression-installed-20261209/report.json",
+      "report_sha256": "3dbece185fb1a2c1a61a40812914ba97d9db9acb17983e48161cf0bdebe072f7",
+      "providers": 26,
+      "source_wheel_consumer_files": 2165,
+      "total_caller_keys": 194,
+      "other192diagnostic_entries_preserved": true,
+      "checker_runs": 1,
+      "source_shadow": false
+    },
+    "default": {
+      "passed": true,
+      "report_file": "external-evidence/variant-fallback-dictionary-values-default-regression-installed-20261209/report.json",
+      "report_sha256": "c7efa8e265e2d7e8f8797dc94e1006c1c1e13298f62d78a0a3e114d67b2d15e4",
+      "providers": 26,
+      "source_wheel_consumer_files": 2165,
+      "total_caller_keys": 194,
+      "other192diagnostic_entries_preserved": true,
+      "checker_runs": 1,
+      "source_shadow": false
+    }
+  },
+  "build_result": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "wheel": "external-evidence/variant-fallback-dictionary-values-wheel-20261209/types_houdini-22.0.508.2-py3-none-any.whl",
+    "wheel_sha256": "41d8d7ac720a310e91c9b340194fb9dfde902276f2e565f14a6afaa3c4425940",
+    "source_revision": "4a8ef7b569e5e77e728d8dc6853bb5fb53b1c202",
+    "source_branch": "houdini/variant-fallback-dictionary-values",
+    "outputs": {
+      "overlay": {
+        "relative": "annotations/hou.pyi",
+        "before": "external-evidence/variant-fallback-dictionary-values-wheel-20261209/overlay-before.pyi",
+        "before_sha256": "3a063e17987a0ba5fd66d597bea645215522c7a82e39cef51bf807368bd5d4a8",
+        "candidate": "external-evidence/variant-fallback-dictionary-values-wheel-20261209/overlay-candidate.pyi",
+        "candidate_sha256": "753cc2d7636cb3febfe80bbe15258e73afeab01d086e9f7aeb3a35bd69618c40"
+      },
+      "shipped": {
+        "relative": "stubs/hou-stubs/__init__.pyi",
+        "before": "external-evidence/variant-fallback-dictionary-values-wheel-20261209/shipped-before.pyi",
+        "before_sha256": "0eb067231dea0357ab2c76eaae07dc1a21091ad258a0683277b74acd6770450f",
+        "candidate": "external-evidence/variant-fallback-dictionary-values-wheel-20261209/shipped-candidate.pyi",
+        "candidate_sha256": "44c29c5aec118a7e98740a677ddc493f0818fc97526aec7bbbff995db700c7b3"
+      }
+    },
+    "packaged_files": 2165,
+    "RECORD_entries_verified": 2168,
+    "changed_members": [
+      "hou-stubs/__init__.pyi",
+      "types_houdini-22.0.508.2.dist-info/RECORD"
+    ],
+    "all_package_bytes_match_source": true,
+    "selected_overlay_merge_report": "external-evidence/variant-fallback-dictionary-values-wheel-20261209/overlay-merge-report.json",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "conditional_existing_signature_improvements": 1,
+    "cumulative_newly_typed": 166,
+    "builds": 1,
+    "installations": 0,
+    "native_runs": 0,
+    "checker_runs": 0,
+    "build_identity": {
+      "executable": "managed-build-environment/bin/python",
+      "prefix": "managed-build-environment",
+      "base_prefix": "managed-cpython/cpython-3.14.8-linux-x86_64-gnu"
+    },
+    "plan_sha256": "ee1f295a1b775702cbdf65aa361aeb52a7bc016318baeca9e2e0b7dc7fa90bed",
+    "driver_sha256": "27c6bf095c31a0cfcb3606ec92a3b360c9b413cfac396143d9c66160a96775ff",
+    "limits": "Existing one-owner dictionary-value precision only, no new typing or usage links. Native list/tuple container proof and actual installed before refusal reused; no native/baseline replay. Existing selected callers updated, no new profile keys. Candidate actual installed focused/two194profiles pending; full unique denominator unknown/four milestones OPEN."
+  },
+  "installation": {
+    "actor": "root",
+    "role": "pilot",
+    "status": "installed",
+    "authority": "Standing human authorization for generated local Houdini stubs in existing managed uv test environments; no third-party dependency selection.",
+    "wheel_sha256": "41d8d7ac720a310e91c9b340194fb9dfde902276f2e565f14a6afaa3c4425940",
+    "managed_interpreter": "external-evidence/candidate/houdini/.venv/bin/python",
+    "environment_root": "external-evidence/candidate/houdini/.venv",
+    "include_system_site_packages": false,
+    "operator_text": "You should not ever have to ask me to install the packages that you produce a dynamic environment tool.",
+    "before": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "previous_wheel_sha256": "892648b55cefbb9683a200c1aa80ec4a9205334c6c64507882289c051857f05a",
+    "previous_wheel_consumer_byte_matches": 2165,
+    "command": [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--offline",
+      "--no-deps",
+      "--no-python-downloads",
+      "--reinstall-package",
+      "types-houdini",
+      "external-evidence/variant-fallback-dictionary-values-wheel-20261209/types_houdini-22.0.508.2-py3-none-any.whl"
+    ],
+    "returncode": 0,
+    "after": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "destination_identity_and_other_packages_unchanged": true,
+    "wheel_hash_unchanged": true,
+    "validation_passed": true,
+    "focused_report_sha256": "86adf1528295d39b671ee511d41820c322206b3437d28e6c2b652f0566ee4f0e",
+    "profiles": {
+      "final": {
+        "passed": true,
+        "report_file": "external-evidence/variant-fallback-dictionary-values-final-regression-installed-20261209/report.json",
+        "report_sha256": "3dbece185fb1a2c1a61a40812914ba97d9db9acb17983e48161cf0bdebe072f7",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 194,
+        "other192diagnostic_entries_preserved": true,
+        "checker_runs": 1,
+        "source_shadow": false
+      },
+      "default": {
+        "passed": true,
+        "report_file": "external-evidence/variant-fallback-dictionary-values-default-regression-installed-20261209/report.json",
+        "report_sha256": "c7efa8e265e2d7e8f8797dc94e1006c1c1e13298f62d78a0a3e114d67b2d15e4",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 194,
+        "other192diagnostic_entries_preserved": true,
+        "checker_runs": 1,
+        "source_shadow": false
+      }
+    },
+    "current_next_action": "Review source/evidence/map/README and derive current receipt facts once from actual results; deliver child above actual stack tip. Continue full public hou+pdg goal."
+  },
+  "prior_owner_evidence_and_boundary": {
+    "historical_identity": "hou.LopViewportLoadMasks.setVariantSelectionFallbacks",
+    "target_identity": "hou.LopViewportLoadMasks.setVariantSelectionFallbacks",
+    "mapping_status": "exact",
+    "public_exposures": {
+      "hou.LopViewportLoadMasks.setVariantSelectionFallbacks": "hou.LopViewportLoadMasks.setVariantSelectionFallbacks"
+    },
+    "annotation_status": "annotated_by_existing_check",
+    "declaration_owner": {
+      "file": "stubs/hou-stubs/__init__.pyi",
+      "line": 63357,
+      "correction_owner": "annotations/hou.pyi",
+      "annotation_status": "annotated_by_existing_check"
+    },
+    "historical_annotation_status": true,
+    "historical_validation_status": "finite_evidence_recorded",
+    "native_evidence_ref": {
+      "version": "22.0.429",
+      "input": "historical_progress",
+      "identity": "hou.LopViewportLoadMasks.setVariantSelectionFallbacks",
+      "receipts": [
+        "7dab212dcfca4d26da5cd7ec695d7c89aabeed01890b006562e327b71167bc65"
+      ]
+    },
+    "static_evidence_ref": {
+      "version": "22.0.429",
+      "input": "historical_progress",
+      "identity": "hou.LopViewportLoadMasks.setVariantSelectionFallbacks",
+      "receipts": []
+    },
+    "target_native_evidence_ref": {
+      "file": "tests/integration/variant-fallback-sequence-evidence.json",
+      "sha256": "46b544005b30a9c9c6f1eaf0b59d41b9a1d09f37c6c28bb212c76b0c30448d78",
+      "version": "22.0.508",
+      "identity": "hou.LopViewportLoadMasks.setVariantSelectionFallbacks",
+      "section": "native",
+      "cases": "Nested list/tuple controls and fresh unconsumed argument2 map/vector conversion TypeError; exact owned fallback restoration, setup/getter/restoration support zero extra credit."
+    },
+    "target_static_evidence_ref": {
+      "file": "tests/integration/variant-fallback-sequence-evidence.json",
+      "sha256": "46b544005b30a9c9c6f1eaf0b59d41b9a1d09f37c6c28bb212c76b0c30448d78",
+      "version": "22.0.508",
+      "identity": "hou.LopViewportLoadMasks.setVariantSelectionFallbacks",
+      "section": "actual_installed_focused_result",
+      "cases": "Actual installed before/after nested generator false acceptance corrected to refusal; list/tuple literals and explicit Sequence dictionary accepted; invalid nested-int/scalar controls retained; inferred list dictionary invariance and intended old Iterable dictionary loss separate."
+    },
+    "remaining_boundary": {
+      "owner": "annotations/hou.pyi",
+      "needed": [],
+      "other_usage_branches": "Finite nested fallback input acceptance/refusal and exact owned dictionary restoration only; outer dictionary invariance remains, no universal custom Sequence, live viewport or full state claim."
+    }
+  },
+  "counts": {
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 1,
+    "property_annotation_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "historical_native_links": 1269,
+    "historical_installed_links": 1323,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_native": 0,
+    "new_target_installed": 7,
+    "prior_public_cvar_lookup_domain_precision_projections": 1098,
+    "full_public_unique_owner_denominator": null,
+    "native_runs": 0,
+    "native_successful_children": 0,
+    "native_failed_parse_children": 0,
+    "native_target_calls": 0,
+    "native_target_returns": 0,
+    "builds": 1,
+    "installations": 1,
+    "checker_runs": 3,
+    "reused_native_runs": 1,
+    "reused_before_installed_profiles": 2,
+    "failed_prebuild_parser_attempts": 1
+  },
+  "completed_ratios": {
+    "corrected_existing_public_owners": "1/1",
+    "candidate_return_assertions": "5/5",
+    "candidate_invalid_calls_refused": "4/4",
+    "actual_focused_provider_paths": "2/2",
+    "source_wheel_installed_files": "2165/2165",
+    "RECORD_entries": "2168/2168",
+    "preserved_installed_profiles": "2/2",
+    "caller_keys_per_profile": "194/194",
+    "other_diagnostic_entries_preserved": "192/192",
+    "providers_per_profile": "26/26",
+    "reused_native_shape_controls": "2/2",
+    "reused_native_generator_refusal": "1/1",
+    "new_native_runs": "0/0 (not needed; retained shape evidence)",
+    "successful_packaging_builds": "1/1 (after one preserved parser-stage failure before mutation/build)"
+  },
+  "limits": [
+    "The existing public hou.LopViewportLoadMasks.setVariantSelectionFallbacks input now uses dict[str, _VariantFallbackValueT], with a private TypeVar bounded by Sequence[str]. This accepts typed list-, tuple- and sequence-valued dictionaries while preserving a real dict outer input, string keys, sequence-of-string values and the None return. One existing input improves; zero newly typed owners, 166 cumulative first-time typed owners.",
+    "The original sequence correction had separately recorded an outer dictionary invariance refusal. Both exact current before profiles rejected a dict[str, list[str]] variable at line 7, column 39 while equivalent inline values passed. Those immutable installed reports and raw output are reused, not rerun. The original native list/tuple dictionary controls, exact fallback readbacks, generator refusal and restoration are retained unchanged: variable annotations do not change runtime container shapes. No fresh Hython, native calls, setup promotion or new native link.",
+    "Five actual installed None assertions cover inline list/tuple values and typed Sequence/list/tuple dictionaries. Four exclusions retain invalid integer elements, a scalar outer input, generators and dict values known only as Iterable[str]. Bound violations now report type-var at the call; the scalar remains arg-type. These are static acceptance/refusal checks, not runtime execution. Actual hou and hrecipes.rtypes providers and all 2,165 source/wheel/consumer files match; source shadows earn no installed credit.",
+    "One generated own wheel was built and installed offline/no-deps through explicit uv --python in the existing managed consumer, system packages disabled and unrelated distributions unchanged. All 2,168 RECORD entries verify; only hou stubs and RECORD changed. Existing overlay merger reproduces the full shipped AST, with only the selected argument, private bound helper and its two explicit imports added. This is selected generation proof, not whole SDK generation. Both changed-wheel profiles retain all 194 caller keys and paths; only the existing two selected callers and their diagnostic entries change, all other 192 entries remain exact. The old off-tree caller mirrors are archived before updating. An initial driver stopped before source mutation or packaging because the packaging interpreter lacked the parser; the failed stage and partial output remain preserved. The selected merger then used the existing project interpreter, with no added package or unchanged runtime replay.",
+    "Native and installed historical link totals remain 1,269 and 1,323: this already-linked owner receives no new owner-link credit. One precision improvement stays separate from 166 first-time typed owners, 1,098 prior cvar projections and the unknown full public unique denominator. The frozen 499-row cohort is a mapping/disposition cohort, not 499 missing annotations; 498 historical identities and all four completion milestones remain open. Custom Sequence implementations, arbitrary dictionary contents, live viewport behavior and complete owner discovery are not established.",
+    "Current receipt facts are built once from this task and actual reports, with explicit compatibility aliases. Unknown current fields are classified before writes; immutable history and operator authority remain exact. Receipt drift prevention remains UNPROVEN without an untouched holdout; no runtime is repeated for receipt repairs."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/variant-fallback-dictionary-values-implementation-r3-inputs-20261209.json": "ee1f295a1b775702cbdf65aa361aeb52a7bc016318baeca9e2e0b7dc7fa90bed",
+    "external-evidence/variant-fallback-dictionary-values-implementation-r3-review-20261209.json": "d04255a62606b9b5cdf98e42897db5ccb0dc999154d9737541fcccd8663d6a25",
+    "external-evidence/variant-fallback-dictionary-values-wheel-checks-20261209.json": "40e6e0179da3cd67323306d87226ebe4331cacd49b776bc3a3a1983201a2f7f1",
+    "external-evidence/variant-fallback-dictionary-values-failed-parser-stage-20261209.json": "919210a99f6c005b018a8a553019ebedf884e11cd16968cca756582183cf5963",
+    "external-evidence/variant-fallback-dictionary-values-candidate-installed-inputs-20261209.json": "1b85beb40014c1ec52ce34b9db8423deff59499a276492c34d59ad255234a79f",
+    "external-evidence/variant-fallback-dictionary-values-candidate-installed-execution-review-20261209.json": "7e52df3d87127839b53ecd10453b11235a2683fb0abf3b61c9864f413f07e563",
+    "external-evidence/variant-fallback-dictionary-values-install-20261209.json": "520cc0f0b799cbb9410fc5fef7eed8796d13448db517e7668c2106d792efc620",
+    "external-evidence/variant-fallback-dictionary-values-installed-outcomes-20261209.json": "1fa0726f4f4260802bc35d7d72db427d5076e3591653c29cdf7ef0b4ac0bc9a8",
+    "external-evidence/record_variant_fallback_dictionary_values.py": "636b357f6ae60e8c26564aa17960e73b4c0b9ac06c2f26c0742ea58ef04d73b3",
+    "external-evidence/project_variant_fallback_dictionary_values.py": "c97f606ebc713c1ca49f0b5438457135ff7fb2bc812f3b2d396c257db9010cbd",
+    "external-evidence/implement_variant_fallback_dictionary_values.py": "27c6bf095c31a0cfcb3606ec92a3b360c9b413cfac396143d9c66160a96775ff",
+    "external-evidence/install_and_check_variant_fallback_dictionary_values.py": "5d71a27fc60a99c22bad38d08e7a5d367c7ee81abeb149cf5e30a15a728e637e",
+    "external-evidence/variant-fallback-dictionary-values-wheel-20261209/types_houdini-22.0.508.2-py3-none-any.whl": "41d8d7ac720a310e91c9b340194fb9dfde902276f2e565f14a6afaa3c4425940",
+    "external-evidence/variant-fallback-dictionary-values-wheel-20261209/overlay-merge-report.json": "a5d1419d96b448196fc1af6fdacff6525a61a797346f745be2f04e9b6f2bfcc2",
+    "external-evidence/variant-fallback-dictionary-values-candidate-installed-20261209/report.json": "86adf1528295d39b671ee511d41820c322206b3437d28e6c2b652f0566ee4f0e",
+    "external-evidence/binary-archive-readers-final-regression-installed-r2-20261209/report.json": "e4f5d1efa944dcc71308790509c5ddd6ff1bcc71e176f3cd68fdc199b948f3f7",
+    "external-evidence/binary-archive-readers-default-regression-installed-r2-20261209/report.json": "dc674f4a54267ca9fa21c1f9bda525f2c935a8805f27d01b4ca0570e822a35f2",
+    "houdini/tests/integration/variant-fallback-sequence-evidence.json": "46b544005b30a9c9c6f1eaf0b59d41b9a1d09f37c6c28bb212c76b0c30448d78",
+    "houdini/tests/integration/variant_fallback_sequence_native.py": "b6cf745f8ae9e63262bfd9f1b380c455e2419171bc9e55fd4112b758c25eaded",
+    "external-evidence/variant-fallback-sequence-native-run-result-20261209.json": "ea5ebd6682e6e456aaefeee837e2f8a32572d591e7ed32d15d0c9fdbd1d38e38",
+    "external-evidence/variant-fallback-sequence-9f5327f9779c4cc4802c20b37f945ac0/native.json": "6639ff518aa17076c3285190db25fb8e2c597960fd16533c67f7dbd071377610",
+    "external-evidence/variant-fallback-sequence-9f5327f9779c4cc4802c20b37f945ac0/receipt.json": "ff25f60c5a1760b1d1d82ddbd201670bab6acbd12d9a0956a627cb32c57a68e7",
+    "external-evidence/variant-fallback-sequence-9f5327f9779c4cc4802c20b37f945ac0/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/variant-fallback-dictionary-values-candidate-installed-20261209/process.json": "eaa1fa2dfddcd1b65c40c7f20123036c96ff5498e7e1ef578253ff0b08a4f263",
+    "external-evidence/variant-fallback-dictionary-values-candidate-installed-20261209/stdout": "f067510c532b7f700f3272cc412e4a9a8bb321dcb928bb84af9e1910ec0cc39f",
+    "external-evidence/variant-fallback-dictionary-values-candidate-installed-20261209/stderr": "ed5033b5460f3d07f626eb1ef6c32172b638a6e2221eec470fa647956a94427c",
+    "external-evidence/variant-fallback-dictionary-values-final-regression-installed-20261209/distribution.stdout": "278a20f327e52378dbd22d68c0128e3ad7f84f127d1b37ea7b68135d09011dfd",
+    "external-evidence/variant-fallback-dictionary-values-final-regression-installed-20261209/distribution.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/variant-fallback-dictionary-values-final-regression-installed-20261209/installed-callers.stdout": "eab159b763f26b1bf2cba79bcd3032b15bebae68f5d27dbeefb38589fdf4f763",
+    "external-evidence/variant-fallback-dictionary-values-final-regression-installed-20261209/installed-callers.stderr": "abc1a8643744dd98913fcc6e9af3df9b0721ebd04e7ca366892cd080d9ad6f9f",
+    "external-evidence/variant-fallback-dictionary-values-final-regression-installed-20261209/generator-versions.stdout": "019556ad77aaeb25c28c9aba3d72f042387aa18e3efa2f718a2df48b8cb3fbd6",
+    "external-evidence/variant-fallback-dictionary-values-final-regression-installed-20261209/generator-versions.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/variant-fallback-dictionary-values-final-regression-installed-20261209/module-export-candidate.stdout": "a5df9a60c813b0f423bf0ff05085f74eddc1fc64c6a7184c2025dcd64e0f1b61",
+    "external-evidence/variant-fallback-dictionary-values-final-regression-installed-20261209/module-export-candidate.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/variant-fallback-dictionary-values-final-regression-installed-20261209/report.json": "3dbece185fb1a2c1a61a40812914ba97d9db9acb17983e48161cf0bdebe072f7",
+    "external-evidence/variant-fallback-dictionary-values-default-regression-installed-20261209/distribution.stdout": "278a20f327e52378dbd22d68c0128e3ad7f84f127d1b37ea7b68135d09011dfd",
+    "external-evidence/variant-fallback-dictionary-values-default-regression-installed-20261209/distribution.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/variant-fallback-dictionary-values-default-regression-installed-20261209/installed-callers.stdout": "7572df1c8e090973209db4fd18bbd5f80422a440b0f09d42642a1928d6a20017",
+    "external-evidence/variant-fallback-dictionary-values-default-regression-installed-20261209/installed-callers.stderr": "85f98d4da3ded58d29094e540d22b60f62d5430c283468e91832a7d604445b6c",
+    "external-evidence/variant-fallback-dictionary-values-default-regression-installed-20261209/generator-versions.stdout": "019556ad77aaeb25c28c9aba3d72f042387aa18e3efa2f718a2df48b8cb3fbd6",
+    "external-evidence/variant-fallback-dictionary-values-default-regression-installed-20261209/generator-versions.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/variant-fallback-dictionary-values-default-regression-installed-20261209/module-export-candidate.stdout": "6afcd7d2c2845f623a1339fbac5943e77f010ea45cd26e026de31ec04748e349",
+    "external-evidence/variant-fallback-dictionary-values-default-regression-installed-20261209/module-export-candidate.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/variant-fallback-dictionary-values-default-regression-installed-20261209/report.json": "c7efa8e265e2d7e8f8797dc94e1006c1c1e13298f62d78a0a3e114d67b2d15e4",
+    "external-evidence/binary-archive-readers-final-regression-installed-r2-20261209/distribution.stdout": "278a20f327e52378dbd22d68c0128e3ad7f84f127d1b37ea7b68135d09011dfd",
+    "external-evidence/binary-archive-readers-final-regression-installed-r2-20261209/distribution.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/binary-archive-readers-final-regression-installed-r2-20261209/installed-callers.stdout": "f40b82f2a7fd6386144bca08ed993fa25f7dc74c4f3889a562e184e402dc03cd",
+    "external-evidence/binary-archive-readers-final-regression-installed-r2-20261209/installed-callers.stderr": "154311a0ef4951c81300621806481df7a10af3da6bdfa779ed33ef9148bb1350",
+    "external-evidence/binary-archive-readers-final-regression-installed-r2-20261209/generator-versions.stdout": "019556ad77aaeb25c28c9aba3d72f042387aa18e3efa2f718a2df48b8cb3fbd6",
+    "external-evidence/binary-archive-readers-final-regression-installed-r2-20261209/generator-versions.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/binary-archive-readers-final-regression-installed-r2-20261209/module-export-candidate.stdout": "ce0ef15b3f080f08f911e8d33443e3d36da894e5ef4bf4f7198d30a660c03aec",
+    "external-evidence/binary-archive-readers-final-regression-installed-r2-20261209/module-export-candidate.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/binary-archive-readers-default-regression-installed-r2-20261209/distribution.stdout": "278a20f327e52378dbd22d68c0128e3ad7f84f127d1b37ea7b68135d09011dfd",
+    "external-evidence/binary-archive-readers-default-regression-installed-r2-20261209/distribution.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/binary-archive-readers-default-regression-installed-r2-20261209/installed-callers.stdout": "a2b502d275a1528c1c13eb16d0bf9e14f2d4476a72ac7990710196039df7c36a",
+    "external-evidence/binary-archive-readers-default-regression-installed-r2-20261209/installed-callers.stderr": "dcabde0808def339724d207f622bcaf6c7c15752395f22b0222fb8512d016dba",
+    "external-evidence/binary-archive-readers-default-regression-installed-r2-20261209/generator-versions.stdout": "019556ad77aaeb25c28c9aba3d72f042387aa18e3efa2f718a2df48b8cb3fbd6",
+    "external-evidence/binary-archive-readers-default-regression-installed-r2-20261209/generator-versions.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/binary-archive-readers-default-regression-installed-r2-20261209/module-export-candidate.stdout": "b7cbb64c31c9cb242ec0914302d06a2cd3ceb7cdefe87556b798f6741c6f9ba8",
+    "external-evidence/binary-archive-readers-default-regression-installed-r2-20261209/module-export-candidate.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/variant-fallback-dictionary-values-wheel-20261209/overlay-before.pyi": "3a063e17987a0ba5fd66d597bea645215522c7a82e39cef51bf807368bd5d4a8",
+    "external-evidence/variant-fallback-dictionary-values-wheel-20261209/overlay-candidate.pyi": "753cc2d7636cb3febfe80bbe15258e73afeab01d086e9f7aeb3a35bd69618c40",
+    "external-evidence/variant-fallback-dictionary-values-wheel-20261209/shipped-before.pyi": "0eb067231dea0357ab2c76eaae07dc1a21091ad258a0683277b74acd6770450f",
+    "external-evidence/variant-fallback-dictionary-values-wheel-20261209/shipped-candidate.pyi": "44c29c5aec118a7e98740a677ddc493f0818fc97526aec7bbbff995db700c7b3",
+    "external-evidence/variant-fallback-dictionary-values-wheel-20261209/profile-positive-before.py": "33a2c3ee0e56e8680cd605ba11b42ed6e93684a3bfd567ea0f12729684f45776",
+    "external-evidence/variant-fallback-dictionary-values-wheel-20261209/profile-negative-before.py": "569cfa1a1860c3d0bd266f622a1f3b72603a627b6fa5f9f66107a63ab61c58b3"
+  },
+  "next_action": "Reassess one exact public annotation-precision or finite owner-producing discovery gap before another already-correct usage family. Preserve this typed-dictionary correction and actual installed before/after proof without unchanged native/checker/build/install repeats. Full public unique-owner denominator remains unknown and all four milestones open; the retained graphical frontier prerequisite and compiled/lazy/dynamic limits stay explicit. Continue autonomous selection with sole writer and medium review; inherited annotations earn no first-time typing credit."
+}
