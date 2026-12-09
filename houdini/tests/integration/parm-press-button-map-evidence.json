@@ -1,0 +1,2444 @@
+{
+  "schema": 1,
+  "actor": "root",
+  "role": "pilot",
+  "version": "22.0.508",
+  "task": "Check mapping inputs for parameter button callbacks",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/711",
+  "passed": true,
+  "source_revision": "b1df3575a481da823642ff5a9bf924352ff3ec91",
+  "selected_public_owners": [
+    "hou.Parm.pressButton"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "d1d9182573109ae8afdf4a18c1ebe1d31a4070f406c5f8f5f476cca1e1824e8a",
+    "plan_sha256": "bc0701e1536ffa47e65df4e99ed0820b636a58d8468f84b48db4397dc7f5b785",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "Node.createNode": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Node.destroy": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "OpNode.parm": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "OpNode.parmTemplateGroup": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "OpNode.setParmTemplateGroup": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "OpNode.cachedUserData": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "OpNode.setCachedUserData": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "NetworkMovableItem.path": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Parm.pressButton": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "ButtonParmTemplate.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "ButtonParmTemplate_swiginit": {
+        "builtin_target": true
+      },
+      "ParmTemplateGroup.append": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "observations": [
+      {
+        "owner": "hou.Parm.pressButton",
+        "label": "dictionary",
+        "argument_kind": "builtins.dict",
+        "expectation": "required_return",
+        "input_before_raw": {
+          "type": "builtins.dict",
+          "length": 4,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "int_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.int",
+                "payload": {
+                  "type": "int",
+                  "value": 17
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "bool_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.bool",
+                "payload": {
+                  "type": "bool",
+                  "value": true
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "float_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.float",
+                "payload": {
+                  "type": "float",
+                  "bits": "3ff4000000000000"
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "text_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "owned"
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "callback_before_raw": {
+          "type": "builtins.dict",
+          "length": 4,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "token"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "dictionary_0127a51fe50946e8852a3e39d50e2ebd"
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "count"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.int",
+                "payload": {
+                  "type": "int",
+                  "value": 0
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "node_path"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.NoneType",
+                "payload": {
+                  "type": "NoneType",
+                  "value": null
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "entries"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.NoneType",
+                "payload": {
+                  "type": "NoneType",
+                  "value": null
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "callback_nonce": "dictionary_0127a51fe50946e8852a3e39d50e2ebd",
+        "observed_kind": "return",
+        "return_kind": "builtins.NoneType",
+        "raw_return_capture": {
+          "type": "builtins.NoneType",
+          "payload": {
+            "type": "NoneType",
+            "value": null
+          },
+          "complete": true
+        },
+        "callback_after_raw": {
+          "type": "builtins.dict",
+          "length": 4,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "token"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "dictionary_0127a51fe50946e8852a3e39d50e2ebd"
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "count"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.int",
+                "payload": {
+                  "type": "int",
+                  "value": 1
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "node_path"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "/obj/typing_button_map_639198bbe66f4eb4b78572b47874e50a"
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "entries"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.dict",
+                "length": 4,
+                "items": [
+                  {
+                    "key": {
+                      "type": "builtins.str",
+                      "payload": {
+                        "type": "str",
+                        "value": "int_value"
+                      },
+                      "complete": true
+                    },
+                    "value": {
+                      "type": "builtins.int",
+                      "payload": {
+                        "type": "int",
+                        "value": 17
+                      },
+                      "complete": true
+                    }
+                  },
+                  {
+                    "key": {
+                      "type": "builtins.str",
+                      "payload": {
+                        "type": "str",
+                        "value": "bool_value"
+                      },
+                      "complete": true
+                    },
+                    "value": {
+                      "type": "builtins.bool",
+                      "payload": {
+                        "type": "bool",
+                        "value": true
+                      },
+                      "complete": true
+                    }
+                  },
+                  {
+                    "key": {
+                      "type": "builtins.str",
+                      "payload": {
+                        "type": "str",
+                        "value": "float_value"
+                      },
+                      "complete": true
+                    },
+                    "value": {
+                      "type": "builtins.float",
+                      "payload": {
+                        "type": "float",
+                        "bits": "3ff4000000000000"
+                      },
+                      "complete": true
+                    }
+                  },
+                  {
+                    "key": {
+                      "type": "builtins.str",
+                      "payload": {
+                        "type": "str",
+                        "value": "text_value"
+                      },
+                      "complete": true
+                    },
+                    "value": {
+                      "type": "builtins.str",
+                      "payload": {
+                        "type": "str",
+                        "value": "owned"
+                      },
+                      "complete": true
+                    }
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "callback_count": 1,
+        "exact_callback_delivery_passed": true,
+        "input_after_raw": {
+          "type": "builtins.dict",
+          "length": 4,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "int_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.int",
+                "payload": {
+                  "type": "int",
+                  "value": 17
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "bool_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.bool",
+                "payload": {
+                  "type": "bool",
+                  "value": true
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "float_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.float",
+                "payload": {
+                  "type": "float",
+                  "bits": "3ff4000000000000"
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "text_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "owned"
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "input_preserved": true
+      },
+      {
+        "owner": "hou.Parm.pressButton",
+        "label": "dictionary_subclass",
+        "argument_kind": "__main__.main.<locals>.MapDictionary",
+        "expectation": "required_return",
+        "input_before_raw": {
+          "type": "builtins.dict",
+          "length": 4,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "int_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.int",
+                "payload": {
+                  "type": "int",
+                  "value": 17
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "bool_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.bool",
+                "payload": {
+                  "type": "bool",
+                  "value": true
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "float_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.float",
+                "payload": {
+                  "type": "float",
+                  "bits": "3ff4000000000000"
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "text_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "owned"
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "callback_before_raw": {
+          "type": "builtins.dict",
+          "length": 4,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "token"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "dictionary_subclass_f8fcf3cafa7f4ae796c88a7feea052f9"
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "count"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.int",
+                "payload": {
+                  "type": "int",
+                  "value": 0
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "node_path"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.NoneType",
+                "payload": {
+                  "type": "NoneType",
+                  "value": null
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "entries"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.NoneType",
+                "payload": {
+                  "type": "NoneType",
+                  "value": null
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "callback_nonce": "dictionary_subclass_f8fcf3cafa7f4ae796c88a7feea052f9",
+        "observed_kind": "return",
+        "return_kind": "builtins.NoneType",
+        "raw_return_capture": {
+          "type": "builtins.NoneType",
+          "payload": {
+            "type": "NoneType",
+            "value": null
+          },
+          "complete": true
+        },
+        "callback_after_raw": {
+          "type": "builtins.dict",
+          "length": 4,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "token"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "dictionary_subclass_f8fcf3cafa7f4ae796c88a7feea052f9"
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "count"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.int",
+                "payload": {
+                  "type": "int",
+                  "value": 1
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "node_path"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "/obj/typing_button_map_639198bbe66f4eb4b78572b47874e50a"
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "entries"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.dict",
+                "length": 4,
+                "items": [
+                  {
+                    "key": {
+                      "type": "builtins.str",
+                      "payload": {
+                        "type": "str",
+                        "value": "int_value"
+                      },
+                      "complete": true
+                    },
+                    "value": {
+                      "type": "builtins.int",
+                      "payload": {
+                        "type": "int",
+                        "value": 17
+                      },
+                      "complete": true
+                    }
+                  },
+                  {
+                    "key": {
+                      "type": "builtins.str",
+                      "payload": {
+                        "type": "str",
+                        "value": "bool_value"
+                      },
+                      "complete": true
+                    },
+                    "value": {
+                      "type": "builtins.bool",
+                      "payload": {
+                        "type": "bool",
+                        "value": true
+                      },
+                      "complete": true
+                    }
+                  },
+                  {
+                    "key": {
+                      "type": "builtins.str",
+                      "payload": {
+                        "type": "str",
+                        "value": "float_value"
+                      },
+                      "complete": true
+                    },
+                    "value": {
+                      "type": "builtins.float",
+                      "payload": {
+                        "type": "float",
+                        "bits": "3ff4000000000000"
+                      },
+                      "complete": true
+                    }
+                  },
+                  {
+                    "key": {
+                      "type": "builtins.str",
+                      "payload": {
+                        "type": "str",
+                        "value": "text_value"
+                      },
+                      "complete": true
+                    },
+                    "value": {
+                      "type": "builtins.str",
+                      "payload": {
+                        "type": "str",
+                        "value": "owned"
+                      },
+                      "complete": true
+                    }
+                  }
+                ],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "callback_count": 1,
+        "exact_callback_delivery_passed": true,
+        "input_after_raw": {
+          "type": "builtins.dict",
+          "length": 4,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "int_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.int",
+                "payload": {
+                  "type": "int",
+                  "value": 17
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "bool_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.bool",
+                "payload": {
+                  "type": "bool",
+                  "value": true
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "float_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.float",
+                "payload": {
+                  "type": "float",
+                  "bits": "3ff4000000000000"
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "text_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "owned"
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "input_preserved": true
+      },
+      {
+        "owner": "hou.Parm.pressButton",
+        "label": "read_only_proxy",
+        "argument_kind": "builtins.mappingproxy",
+        "expectation": "observe",
+        "input_before_raw": {
+          "type": "builtins.dict",
+          "length": 4,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "int_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.int",
+                "payload": {
+                  "type": "int",
+                  "value": 17
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "bool_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.bool",
+                "payload": {
+                  "type": "bool",
+                  "value": true
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "float_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.float",
+                "payload": {
+                  "type": "float",
+                  "bits": "3ff4000000000000"
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "text_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "owned"
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "callback_before_raw": {
+          "type": "builtins.dict",
+          "length": 4,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "token"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "read_only_proxy_cb81ead4719640ff9496fd0ecb2bfd78"
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "count"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.int",
+                "payload": {
+                  "type": "int",
+                  "value": 0
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "node_path"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.NoneType",
+                "payload": {
+                  "type": "NoneType",
+                  "value": null
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "entries"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.NoneType",
+                "payload": {
+                  "type": "NoneType",
+                  "value": null
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "callback_nonce": "read_only_proxy_cb81ead4719640ff9496fd0ecb2bfd78",
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exception_module": "builtins",
+        "exception_message": "in method 'Parm_pressButton', argument 2 of type 'std::map< std::string,hboost::any,std::less< std::string >,std::allocator< std::pair< std::string const,hboost::any > > > const &'",
+        "callback_after_raw": {
+          "type": "builtins.dict",
+          "length": 4,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "token"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "read_only_proxy_cb81ead4719640ff9496fd0ecb2bfd78"
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "count"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.int",
+                "payload": {
+                  "type": "int",
+                  "value": 0
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "node_path"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.NoneType",
+                "payload": {
+                  "type": "NoneType",
+                  "value": null
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "entries"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.NoneType",
+                "payload": {
+                  "type": "NoneType",
+                  "value": null
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "callback_count": 0,
+        "no_callback_on_refusal": true,
+        "input_after_raw": {
+          "type": "builtins.dict",
+          "length": 4,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "int_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.int",
+                "payload": {
+                  "type": "int",
+                  "value": 17
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "bool_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.bool",
+                "payload": {
+                  "type": "bool",
+                  "value": true
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "float_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.float",
+                "payload": {
+                  "type": "float",
+                  "bits": "3ff4000000000000"
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "text_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "owned"
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "input_preserved": true
+      },
+      {
+        "owner": "hou.Parm.pressButton",
+        "label": "user_dictionary",
+        "argument_kind": "collections.UserDict",
+        "expectation": "observe",
+        "input_before_raw": {
+          "type": "builtins.dict",
+          "length": 4,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "int_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.int",
+                "payload": {
+                  "type": "int",
+                  "value": 17
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "bool_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.bool",
+                "payload": {
+                  "type": "bool",
+                  "value": true
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "float_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.float",
+                "payload": {
+                  "type": "float",
+                  "bits": "3ff4000000000000"
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "text_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "owned"
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "callback_before_raw": {
+          "type": "builtins.dict",
+          "length": 4,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "token"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "user_dictionary_09562181bf6847989eecf8d1905759b3"
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "count"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.int",
+                "payload": {
+                  "type": "int",
+                  "value": 0
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "node_path"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.NoneType",
+                "payload": {
+                  "type": "NoneType",
+                  "value": null
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "entries"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.NoneType",
+                "payload": {
+                  "type": "NoneType",
+                  "value": null
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "callback_nonce": "user_dictionary_09562181bf6847989eecf8d1905759b3",
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exception_module": "builtins",
+        "exception_message": "in method 'Parm_pressButton', argument 2 of type 'std::map< std::string,hboost::any,std::less< std::string >,std::allocator< std::pair< std::string const,hboost::any > > > const &'",
+        "callback_after_raw": {
+          "type": "builtins.dict",
+          "length": 4,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "token"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "user_dictionary_09562181bf6847989eecf8d1905759b3"
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "count"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.int",
+                "payload": {
+                  "type": "int",
+                  "value": 0
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "node_path"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.NoneType",
+                "payload": {
+                  "type": "NoneType",
+                  "value": null
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "entries"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.NoneType",
+                "payload": {
+                  "type": "NoneType",
+                  "value": null
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "callback_count": 0,
+        "no_callback_on_refusal": true,
+        "input_after_raw": {
+          "type": "builtins.dict",
+          "length": 4,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "int_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.int",
+                "payload": {
+                  "type": "int",
+                  "value": 17
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "bool_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.bool",
+                "payload": {
+                  "type": "bool",
+                  "value": true
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "float_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.float",
+                "payload": {
+                  "type": "float",
+                  "bits": "3ff4000000000000"
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "text_value"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "owned"
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "input_preserved": true
+      },
+      {
+        "owner": "hou.Parm.pressButton",
+        "label": "omitted_arguments",
+        "argument_kind": "omitted",
+        "expectation": "required_return",
+        "input_before_raw": {
+          "type": "builtins.NoneType",
+          "payload": {
+            "type": "NoneType",
+            "value": null
+          },
+          "complete": true
+        },
+        "callback_before_raw": {
+          "type": "builtins.dict",
+          "length": 4,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "token"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "omitted_arguments_ccd6cf64dea740e69fc05c4c3ec36ad5"
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "count"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.int",
+                "payload": {
+                  "type": "int",
+                  "value": 0
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "node_path"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.NoneType",
+                "payload": {
+                  "type": "NoneType",
+                  "value": null
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "entries"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.NoneType",
+                "payload": {
+                  "type": "NoneType",
+                  "value": null
+                },
+                "complete": true
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "callback_nonce": "omitted_arguments_ccd6cf64dea740e69fc05c4c3ec36ad5",
+        "observed_kind": "return",
+        "return_kind": "builtins.NoneType",
+        "raw_return_capture": {
+          "type": "builtins.NoneType",
+          "payload": {
+            "type": "NoneType",
+            "value": null
+          },
+          "complete": true
+        },
+        "callback_after_raw": {
+          "type": "builtins.dict",
+          "length": 4,
+          "items": [
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "token"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "omitted_arguments_ccd6cf64dea740e69fc05c4c3ec36ad5"
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "count"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.int",
+                "payload": {
+                  "type": "int",
+                  "value": 1
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "node_path"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "/obj/typing_button_map_639198bbe66f4eb4b78572b47874e50a"
+                },
+                "complete": true
+              }
+            },
+            {
+              "key": {
+                "type": "builtins.str",
+                "payload": {
+                  "type": "str",
+                  "value": "entries"
+                },
+                "complete": true
+              },
+              "value": {
+                "type": "builtins.dict",
+                "length": 0,
+                "items": [],
+                "complete": true,
+                "capture_limit": "First64entries/depth8; exact built-in containers only."
+              }
+            }
+          ],
+          "complete": true,
+          "capture_limit": "First64entries/depth8; exact built-in containers only."
+        },
+        "callback_count": 1,
+        "exact_callback_delivery_passed": true,
+        "input_after_raw": {
+          "type": "builtins.NoneType",
+          "payload": {
+            "type": "NoneType",
+            "value": null
+          },
+          "complete": true
+        },
+        "input_preserved": true
+      }
+    ],
+    "cleanup": {
+      "owned_node_destroyed": true,
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "hip_dirty_before": true,
+      "hip_dirty_after": true,
+      "hip_dirty_unchanged": true,
+      "environment_unchanged": true,
+      "owned_reference_list_cleared": true,
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true,
+      "errors": []
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "target_calls": 5,
+    "scene_mutating_setup_calls": 2,
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "owned_node_name": "typing_button_map_639198bbe66f4eb4b78572b47874e50a",
+    "owned_node_path": "/obj/typing_button_map_639198bbe66f4eb4b78572b47874e50a",
+    "target_binding": {
+      "exact_bound_method": true,
+      "same_receiver": true,
+      "declared_function": true
+    },
+    "setup_calls": 3,
+    "callback_sentinel_writes": 5,
+    "callback_readbacks": 5,
+    "successful_returns": 3,
+    "TypeError_refusals": 2,
+    "mapping_observations": {
+      "read_only_proxy": "exception",
+      "user_dictionary": "exception"
+    },
+    "broad_mapping_acceptance_observed": false,
+    "annotation_mismatch_confirmed": true,
+    "diagnostic_conclusive": true,
+    "diagnostic_limit": "Five selected callback calls on one disposable owned button, four identical documented scalar entries and omitted arguments. Fresh per-call nonce/count/sentinel, exact source-bound callback delivery and refusals. No other callbacks, unsupported native values, UI, cooking, full scene or all mappings claim. Owned node destroyed; dirty state reported rather than restoration claimed. Broad mapping acceptance falsifies narrowing.",
+    "input_preservation": {
+      "external-evidence/parm_press_button_map_native.py": {
+        "expected_sha256": "d1d9182573109ae8afdf4a18c1ebe1d31a4070f406c5f8f5f476cca1e1824e8a",
+        "observed_sha256": "d1d9182573109ae8afdf4a18c1ebe1d31a4070f406c5f8f5f476cca1e1824e8a",
+        "passed": true
+      },
+      "external-evidence/run_parm_press_button_map_native.py": {
+        "expected_sha256": "019db0324b065b74ac49078f116fba96c1d9792cb225b67b55a9c40c204ae866",
+        "observed_sha256": "019db0324b065b74ac49078f116fba96c1d9792cb225b67b55a9c40c204ae866",
+        "passed": true
+      },
+      "external-evidence/parm-press-button-map-publication-body-20261210.md": {
+        "expected_sha256": "a634c3db2d6207bc2244894d5af3f1f9d0e29a4a4289d8089ed11d605219df62",
+        "observed_sha256": "a634c3db2d6207bc2244894d5af3f1f9d0e29a4a4289d8089ed11d605219df62",
+        "passed": true
+      },
+      "external-evidence/parm-press-button-map-issue-readback-20261210.json": {
+        "expected_sha256": "079f2da05fc774ade108b9a9bdcec643e2e70878bacb08266eb8b013b244bbfd",
+        "observed_sha256": "079f2da05fc774ade108b9a9bdcec643e2e70878bacb08266eb8b013b244bbfd",
+        "passed": true
+      },
+      "external-evidence/external-evidence/parm-press-button-map-selection-20261210.json": {
+        "expected_sha256": "b9391778d22737767ecda5426f111d820fc999225c509a664727fb2a76faf3b2",
+        "observed_sha256": "b9391778d22737767ecda5426f111d820fc999225c509a664727fb2a76faf3b2",
+        "passed": true
+      },
+      "external-evidence/external-evidence/parm-press-button-map-selection-review-20261210.json": {
+        "expected_sha256": "24274309d4eb9376e5a8e93f114d31cfbc8ae3b18ef3916bce2ad38a21d52d1e",
+        "observed_sha256": "24274309d4eb9376e5a8e93f114d31cfbc8ae3b18ef3916bce2ad38a21d52d1e",
+        "passed": true
+      },
+      "external-evidence/external-evidence/parm-press-button-map-selection-preparation-20261210.json": {
+        "expected_sha256": "ceafc0d73fa08ef5d89b133ba7a8dd0243c9e4bee1cc7b9f0a22bcc83ec7875c",
+        "observed_sha256": "ceafc0d73fa08ef5d89b133ba7a8dd0243c9e4bee1cc7b9f0a22bcc83ec7875c",
+        "passed": true
+      },
+      "external-evidence/external-evidence/parm-press-button-map-source-only-lead-20261210.json": {
+        "expected_sha256": "98bc1fa046bd2ffb2812423da3db84a589fcd86ddc89c9860a341c36b2bcb534",
+        "observed_sha256": "98bc1fa046bd2ffb2812423da3db84a589fcd86ddc89c9860a341c36b2bcb534",
+        "passed": true
+      },
+      "houdini/annotations/hou.pyi": {
+        "expected_sha256": "10617d46b05dcc58f0296c64cab1c3f16872f58e3a72138c6cdf0f5a20824f37",
+        "observed_sha256": "10617d46b05dcc58f0296c64cab1c3f16872f58e3a72138c6cdf0f5a20824f37",
+        "passed": true
+      },
+      "houdini/stubs/hou-stubs/__init__.pyi": {
+        "expected_sha256": "537936409d72ea8f9382a5200bad85cd39766e36c3634b9fb5ba213adacd7113",
+        "observed_sha256": "537936409d72ea8f9382a5200bad85cd39766e36c3634b9fb5ba213adacd7113",
+        "passed": true
+      },
+      "houdini/tests/integration/parameter_callback_contract_native.py": {
+        "expected_sha256": "835b421bc8189f154127efce91259ca5e6d68e8408f56d6bcb87c26f4362169a",
+        "observed_sha256": "835b421bc8189f154127efce91259ca5e6d68e8408f56d6bcb87c26f4362169a",
+        "passed": true
+      },
+      "houdini/tests/integration/hou_retained_cleanup_native.py": {
+        "expected_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+        "observed_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+        "passed": true
+      },
+      "HFS/toolkit/include/HOM/HOM_Parm.h": {
+        "expected_sha256": "9efdca464fbde9da789fb3d084e1fabd44a6510089395ae8bd5b946b8d829595",
+        "observed_sha256": "9efdca464fbde9da789fb3d084e1fabd44a6510089395ae8bd5b946b8d829595",
+        "passed": true
+      },
+      "HFS/houdini/python3.13libs/hou.py": {
+        "expected_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+        "observed_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+        "passed": true
+      },
+      "HFS/houdini/python3.13libs/_hou.so": {
+        "expected_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+        "observed_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+        "passed": true
+      },
+      "HFS/houdini/python3.13libs/_pdg.so": {
+        "expected_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+        "observed_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+        "passed": true
+      }
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 14.223117267945781,
+    "plan_sha256": "bc0701e1536ffa47e65df4e99ed0820b636a58d8468f84b48db4397dc7f5b785",
+    "source_revision": "b1df3575a481da823642ff5a9bf924352ff3ec91",
+    "root": "external-evidence/parm-press-button-map-c61e17d691784a75a052b29938bc0d77",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "019db0324b065b74ac49078f116fba96c1d9792cb225b67b55a9c40c204ae866",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "11c43cd65e7dbc55351dcafe8dedcb2ad9213c35cfab2783cfcccd8dff0d2553",
+    "source_input_custody_unchanged": true
+  },
+  "prior_owner_evidence_references": {
+    "target_native_evidence_ref": null,
+    "target_static_evidence_ref": null
+  },
+  "prior_owner_evidence_boundaries": {
+    "owner": "annotations/hou.pyi",
+    "needed": [
+      "validate matching installed-package callers on build 508",
+      "observe bounded build-508 runtime behavior"
+    ],
+    "other_usage_branches": "unvalidated"
+  },
+  "actual_installed_before_state": {
+    "passed": true,
+    "consumer": {
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "purelib": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages"
+    },
+    "command": [
+      "houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/parm-press-button-map-installed-baseline-fixtures-20261210/mypy.ini",
+      "--python-executable",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--strict",
+      "--follow-imports=silent",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/parm-press-button-map-baseline-installed-20261210/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/parm-press-button-map-installed-baseline-fixtures-20261210/parm_press_button_map_baseline_positive.py",
+      "external-evidence/parm-press-button-map-installed-baseline-fixtures-20261210/parm_press_button_map_baseline_negative.py"
+    ],
+    "returncode": 1,
+    "diagnostics": {
+      "parm_press_button_map_baseline_positive.py": [],
+      "parm_press_button_map_baseline_negative.py": [
+        [
+          3,
+          27,
+          "arg-type"
+        ],
+        [
+          4,
+          27,
+          "arg-type"
+        ]
+      ]
+    },
+    "expected": {
+      "parm_press_button_map_baseline_positive.py": [],
+      "parm_press_button_map_baseline_negative.py": [
+        [
+          3,
+          27,
+          "arg-type"
+        ],
+        [
+          4,
+          27,
+          "arg-type"
+        ]
+      ]
+    },
+    "unexpected": [],
+    "installed_provider_checks": {
+      "hou": true,
+      "hrecipes.rtypes": true
+    },
+    "limits": "Combined isolated family callers only; reused native evidence, no full-generation proof."
+  },
+  "actual_installed_focused_result": {
+    "passed": true,
+    "consumer": {
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "purelib": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages"
+    },
+    "command": [
+      "houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/parm-press-button-map-installed-final-fixtures-20261210/mypy.ini",
+      "--python-executable",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--strict",
+      "--follow-imports=silent",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/parm-press-button-map-candidate-installed-20261210/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/parm-press-button-map-installed-final-fixtures-20261210/parm_press_button_map_positive.py",
+      "external-evidence/parm-press-button-map-installed-final-fixtures-20261210/parm_press_button_map_negative.py"
+    ],
+    "returncode": 1,
+    "diagnostics": {
+      "parm_press_button_map_positive.py": [],
+      "parm_press_button_map_negative.py": [
+        [
+          6,
+          27,
+          "arg-type"
+        ],
+        [
+          7,
+          5,
+          "type-var"
+        ],
+        [
+          8,
+          27,
+          "arg-type"
+        ],
+        [
+          9,
+          27,
+          "arg-type"
+        ]
+      ]
+    },
+    "expected": {
+      "parm_press_button_map_positive.py": [],
+      "parm_press_button_map_negative.py": [
+        [
+          6,
+          27,
+          "arg-type"
+        ],
+        [
+          7,
+          5,
+          "type-var"
+        ],
+        [
+          8,
+          27,
+          "arg-type"
+        ],
+        [
+          9,
+          27,
+          "arg-type"
+        ]
+      ]
+    },
+    "unexpected": [],
+    "installed_provider_checks": {
+      "hou": true,
+      "hrecipes.rtypes": true
+    },
+    "limits": "Combined isolated family callers only; reused native evidence, no full-generation proof."
+  },
+  "installation": {
+    "actor": "root",
+    "role": "pilot",
+    "status": "installed",
+    "operator_text": "You should not ever have to ask me to install the packages that you produce a dynamic environment tool",
+    "relayed_scope": "Standing approval for generated local Houdini stubs in managed uv test environments only. No third-party dependency selection.",
+    "wheel_sha256": "c6e323589234ea732572400671d32e3e8d141ad767df33ab72ea49226b996bf8",
+    "managed_interpreter": "external-evidence/candidate/houdini/.venv/bin/python",
+    "environment_root": "external-evidence/candidate/houdini/.venv",
+    "include_system_site_packages": false,
+    "before": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "previous_wheel_sha256": "d894d39f4dc8dc14b6bc4e0144ddd7a1ac05e1997ff8daf117ea039c845b5c50",
+    "previous_consumer_byte_matches": 2165,
+    "command": [
+      "uv",
+      "--no-config",
+      "pip",
+      "install",
+      "--python",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--offline",
+      "--no-deps",
+      "--no-build",
+      "--no-python-downloads",
+      "--reinstall-package",
+      "types-houdini",
+      "external-evidence/parm-press-button-map-wheel-20261210/types_houdini-22.0.508.2-py3-none-any.whl"
+    ],
+    "returncode": 0,
+    "after": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "destination_identity_other_distributions_unchanged": true,
+    "wheel_hash_preserved": true,
+    "validation_passed": true,
+    "source_wheel_consumer_files": 2165,
+    "focused_report_sha256": "20cc9f93980c33d482150e624a224cf34b08ae6b2057cef7f7cfe07c80cbb77e",
+    "profiles": {
+      "final": {
+        "passed": true,
+        "report_file": "external-evidence/parm-press-button-map-final-regression-installed-20261210/report.json",
+        "report_sha256": "b98e50e28bd3c492293968c5c21db035a7c723f6de517f84fa7bb428b23ed2fa",
+        "total_caller_keys": 218,
+        "preserved_prior_keys": 216,
+        "providers": 26,
+        "wheel_installed_source_byte_matches": 2165
+      },
+      "default": {
+        "passed": true,
+        "report_file": "external-evidence/parm-press-button-map-default-regression-installed-20261210/report.json",
+        "report_sha256": "8309cc9fb02f04ae5548fc2eafb1a045f1a200aae4d17743a756547d9631f5cc",
+        "total_caller_keys": 218,
+        "preserved_prior_keys": 216,
+        "providers": 26,
+        "wheel_installed_source_byte_matches": 2165
+      }
+    },
+    "current_next_action": "Review evidence/map and deliver child above PR710; continue full public goal."
+  },
+  "wheel_checks": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "wheel": "external-evidence/parm-press-button-map-wheel-20261210/types_houdini-22.0.508.2-py3-none-any.whl",
+    "wheel_sha256": "c6e323589234ea732572400671d32e3e8d141ad767df33ab72ea49226b996bf8",
+    "source_branch": "houdini/parm-press-button-map",
+    "source_revision": "b1df3575a481da823642ff5a9bf924352ff3ec91",
+    "selected_generation_report": "external-evidence/parm-press-button-map-wheel-20261210/overlay-merge-report.json",
+    "packaged_files": 2165,
+    "RECORD_entries_verified": 2168,
+    "changed_members": [
+      "hou-stubs/__init__.pyi",
+      "types_houdini-22.0.508.2.dist-info/RECORD"
+    ],
+    "builds": 1,
+    "installations": 0,
+    "newly_typed_delta": 0,
+    "candidate_existing_signature_improvements": 1,
+    "cumulative_newly_typed": 166,
+    "full_public_unique_denominator": null,
+    "limits": "One outer input-container correction only. One native child5targets3None returns with exact fresh callback delivery,2TypeErrors withoutdispatch,3setup contracts/2scene mutations; ownednode destroyed. New actual installed gates pending; no source-shadow/native rerun/full generation claim."
+  },
+  "preserved_installed_profiles": {
+    "final": {
+      "passed": true,
+      "report_file": "external-evidence/parm-press-button-map-final-regression-installed-20261210/report.json",
+      "report_sha256": "b98e50e28bd3c492293968c5c21db035a7c723f6de517f84fa7bb428b23ed2fa",
+      "total_caller_keys": 218,
+      "preserved_prior_keys": 216,
+      "providers": 26,
+      "wheel_installed_source_byte_matches": 2165
+    },
+    "default": {
+      "passed": true,
+      "report_file": "external-evidence/parm-press-button-map-default-regression-installed-20261210/report.json",
+      "report_sha256": "8309cc9fb02f04ae5548fc2eafb1a045f1a200aae4d17743a756547d9631f5cc",
+      "total_caller_keys": 218,
+      "preserved_prior_keys": 216,
+      "providers": 26,
+      "wheel_installed_source_byte_matches": 2165
+    }
+  },
+  "counts": {
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 1,
+    "property_annotation_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 1,
+    "historical_installed_link_delta": 1,
+    "historical_native_links": 1288,
+    "historical_installed_links": 1342,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_native": 0,
+    "new_target_installed": 7,
+    "prior_public_cvar_lookup_domain_precision_projections": 1098,
+    "full_public_unique_owner_denominator": null,
+    "native_runs": 1,
+    "native_successful_children": 1,
+    "native_failed_setup_children": 0,
+    "native_target_calls": 5,
+    "native_setup_calls": 3,
+    "accepted_child_setup_calls": 3,
+    "native_scene_mutating_setup_calls": 2,
+    "native_target_returns": 3,
+    "native_expected_TypeError_calls": 2,
+    "builds": 1,
+    "installations": 1,
+    "checker_runs": 4,
+    "successful_baseline_checks": 1,
+    "failed_baseline_checks": 0,
+    "failed_profile_aggregations": 0,
+    "failed_prebuild_parser_attempts": 0,
+    "failed_prebuild_projection_attempts": 0
+  },
+  "completed_ratios": {
+    "corrected_existing_public_owners": "1/1",
+    "completed_native_children": "1/1",
+    "native_target_cases": "5/5",
+    "native_None_returns": "3/3",
+    "native_non_dict_refusals": "2/2",
+    "fresh_exact_callback_deliveries": "3/3",
+    "refused_inputs_without_callback": "2/2",
+    "callback_scalar_entries": "8/8",
+    "omitted_argument_callback": "1/1",
+    "installed_before_after_checks": "2/2",
+    "corrected_mapping_false_acceptances": "2/2",
+    "installed_None_assertions": "7/7 (3 native controls;4 static narrow-dictionary preservation)",
+    "installed_invalid_argument_refusals": "4/4",
+    "focused_provider_paths": "2/2",
+    "source_wheel_installed_files": "2165/2165",
+    "preserved_installed_profiles": "2/2",
+    "caller_keys_per_profile": "218/218",
+    "prior_caller_keys_preserved_per_profile": "216/216",
+    "providers_per_profile": "26/26"
+  },
+  "limits": [
+    "hou.Parm.pressButton now requires an outer dictionary. A private TypeVar bound to the entire previous int|bool|float|str domain preserves narrower dictionary variables and subclasses, the argument name and kind, omitted default and None return. One existing-signature precision correction, zero newly typed owners; cumulative first-time typing remains 166.",
+    "One licensed disposable child completed five calls in 14.223117267945781 seconds. Dictionary, dictionary subclass and omitted arguments returned None and each dispatched exactly one fresh callback. The first two delivered eight exact scalar entries in total; omission delivered none. MappingProxyType and UserDict raised TypeError without callback dispatch. A new nonce and zero-count sentinel preceded every call, preventing stale data from satisfying observations. Three setup contracts included two scene-mutating operations. The exclusively owned node was destroyed; original immediate object children, named PDG contexts and environment matched, hip dirty remained true. This is not a complete scene snapshot or proof of general dirty-state restoration. License and child-process restoration passed. No cooking, UI, farm or external file output/deletion.",
+    "Actual installed-before proof accepted five None assertions including both native-refused mapping forms, and retained two invalid-value diagnostics. The installed candidate passes seven None assertions: three matching native controls and four static checks preserving narrower int/bool/float/str dictionary variables. Those four checks are annotation preservation, not additional native value proof. Four exact diagnostics reject scalar, object-valued dictionary, proxy and UserDict; the object-valued diagnostic changes from arg-type to type-var. The pre-execution setup-count NoGo was repaired before launch and is preserved; no failed native attempt or unchanged native/baseline replay.",
+    "One generated local wheel installed offline/no-deps/no-build/no-downloads through explicit uv --python in the prepared managed consumer with system packages disabled. Interpreter identity and unrelated packages remain unchanged. All 2165 source/wheel/consumer files and 2168 RECORD entries match; only hou-stubs and RECORD changed, preserving package exports. Actual hou and hrecipes.rtypes providers passed. Both 218-key/26-provider installed profiles preserve all 216 earlier entries. The selected shared merger and existing float pass reproduce the candidate; no full SDK generation closure is claimed.",
+    "The selected historical owner gains its first finite native and installed row links, bringing totals to 1288 native and 1342 installed. Those links are separate from one precision improvement and 166 cumulative first-time owners. The full unique public denominator remains unknown; 498 unresolved historical identities and all four completion milestones remain open. Other callbacks, scalar conversion branches, mapping implementations and full API coverage remain unproved."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/parm-press-button-map-issue-readback-20261210.json": "079f2da05fc774ade108b9a9bdcec643e2e70878bacb08266eb8b013b244bbfd",
+    "external-evidence/parm-press-button-map-inputs-20261210.json": "bc0701e1536ffa47e65df4e99ed0820b636a58d8468f84b48db4397dc7f5b785",
+    "external-evidence/parm-press-button-map-native-execution-review-20261210.json": "3eb49f204b5cdb1051e35063e41146355eb031fe91b4ea6c4462338949cf7bfb",
+    "external-evidence/parm-press-button-map-native-run-result-20261210.json": "357a24b2ccbc91855f893733b0d4618086bdf04dc8a0c3f5ce8670e14d8001c0",
+    "external-evidence/parm-press-button-map-baseline-execution-review-20261210.json": "25c884e3ea72fbbd236e3a686f56643fb1bb036a547cce5e2db2859e2492899a",
+    "external-evidence/parm-press-button-map-implementation-inputs-20261210.json": "d1bee2d66080c0a6b6ace062b0c0929cf7c9a9498688d34d30d1f60f6e3af186",
+    "external-evidence/parm-press-button-map-implementation-review-20261210.json": "2352b3404a3feba1d6afeeaab71c73feeb651374846690d15d075af01c433799",
+    "external-evidence/parm-press-button-map-wheel-checks-20261210.json": "bc34d04a10b0d03f5a535bdfa78b3067f7a5b6f7e03cf952314f47ed5626f49a",
+    "external-evidence/parm-press-button-map-candidate-installed-inputs-20261210.json": "e1b9aefda1dbc2064529efcd05e773c2ac9db6b5eb823851606e0dbf89fb4415",
+    "external-evidence/parm-press-button-map-candidate-installed-execution-review-20261210.json": "03dff9c47bae40161134b294c7799b2ec4d83246d28bbaa7f70bb30d9256e4c6",
+    "external-evidence/parm-press-button-map-install-20261210.json": "52210c31ae6d7bb7ca9a008de4973e748056550a7e05bd0895645fbb1e1b9b1d",
+    "external-evidence/parm-press-button-map-installed-outcomes-20261210.json": "bbce9320e02c487facfa4955759cf1693e59b941e434d9f574792e738a7840af",
+    "external-evidence/parm-press-button-map-outcome-review-20261210.json": "02320b420327c7c742e0f3bcdd759d85153d7369026fec1d63c0d84985f1803b",
+    "external-evidence/parm-press-button-map-c61e17d691784a75a052b29938bc0d77/native.json": "0788ff9b4e17c0868e12b7fc4ec60e7feaac367032b851b352f865d3070f9a7f",
+    "external-evidence/parm-press-button-map-c61e17d691784a75a052b29938bc0d77/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/parm-press-button-map-c61e17d691784a75a052b29938bc0d77/receipt.json": "11c43cd65e7dbc55351dcafe8dedcb2ad9213c35cfab2783cfcccd8dff0d2553",
+    "external-evidence/parm-press-button-map-baseline-installed-20261210/report.json": "7a9798849b6016e7b32678bf320c247eb70747580e7ebbf371c143884e7ab465",
+    "external-evidence/parm-press-button-map-baseline-installed-20261210/stdout.txt": "cfe3685f5e5217de45d17e97ce2e0f095b5bbcbcb6d7e6f67d581246f7cc71d6",
+    "external-evidence/parm-press-button-map-baseline-installed-20261210/stderr.txt": "532d2f6a1d1a2487d7645d945334482caafb1c72f95534317e493692efee2244",
+    "external-evidence/parm-press-button-map-candidate-installed-20261210/report.json": "20cc9f93980c33d482150e624a224cf34b08ae6b2057cef7f7cfe07c80cbb77e",
+    "external-evidence/parm-press-button-map-candidate-installed-20261210/stdout.txt": "b732fc059f7912e9deb0d93c92f80caa3275ea02562142c5d81894f2022feb0c",
+    "external-evidence/parm-press-button-map-candidate-installed-20261210/stderr.txt": "4323d32819ced46aa345337a2b9253ccebd9d8b143ddc472de845a93f83395e4",
+    "external-evidence/parm-press-button-map-final-regression-installed-20261210/report.json": "b98e50e28bd3c492293968c5c21db035a7c723f6de517f84fa7bb428b23ed2fa",
+    "external-evidence/parm-press-button-map-default-regression-installed-20261210/report.json": "8309cc9fb02f04ae5548fc2eafb1a045f1a200aae4d17743a756547d9631f5cc",
+    "external-evidence/parm-press-button-map-final-regression-installed-20261210/installed-callers.stdout": "7f6bc09ffb22b1584681817d46ed368cf0d17086f615f18383dab71c1ac4a17e",
+    "external-evidence/parm-press-button-map-final-regression-installed-20261210/installed-callers.stderr": "c06b57c49b61d14f2e7548b059677b16a7e1b610c2e1a7ee5cc85925256afbfe",
+    "external-evidence/parm-press-button-map-default-regression-installed-20261210/installed-callers.stdout": "83d4176b5201bd52b228ebd599fdcfb831044eaef92e8feecd7670fe87eb4e54",
+    "external-evidence/parm-press-button-map-default-regression-installed-20261210/installed-callers.stderr": "8314206887c06dd2fb8cffd7abec44a5663ec119fdbc5b190702a38dbdf151d2",
+    "external-evidence/parm-press-button-map-wheel-20261210/overlay-merge-report.json": "415d0a49eefadced55844974e07c75b961709692de1b1b83365fc400f6e27722",
+    "external-evidence/parm-press-button-map-wheel-20261210/selected-overlay.pyi": "390093d76c2fe8bfe9bad6d9ff8b92be9b85aaf2ef153c626ece057d00a71327",
+    "external-evidence/parm_press_button_map_native.py": "d1d9182573109ae8afdf4a18c1ebe1d31a4070f406c5f8f5f476cca1e1824e8a",
+    "external-evidence/run_parm_press_button_map_native.py": "019db0324b065b74ac49078f116fba96c1d9792cb225b67b55a9c40c204ae866",
+    "external-evidence/implement_parm_press_button_map.py": "965a56c691d7aea13e225d2fdf70df6cfb4aa1a3ac3282f89cd852636f201fa2",
+    "external-evidence/project_parm_press_button_map_candidate.py": "3a72ae3c1ff53e5d90bfd01b204eaf0324c1f56a584e1a87b3a855e89dadc892",
+    "external-evidence/install_and_check_parm_press_button_map.py": "3add99923c5b7f6d734c7120c2673a82ecbafdd715eca96a8f1b9104c40ef04e",
+    "external-evidence/parm_press_button_map_positive.py": "bffe896df1045692fcd36a0ff9f7500213b1d855192a1d6975cfaf4624f19a49",
+    "external-evidence/parm_press_button_map_negative.py": "c4fc118a7d2be03229616ef80c096a76ccd95fe22cc23d40f5271e1ef81d9ef5",
+    "external-evidence/external-evidence/parm-press-button-map-selection-20261210.json": "b9391778d22737767ecda5426f111d820fc999225c509a664727fb2a76faf3b2",
+    "external-evidence/external-evidence/parm-press-button-map-source-only-lead-20261210.json": "98bc1fa046bd2ffb2812423da3db84a589fcd86ddc89c9860a341c36b2bcb534",
+    "houdini/annotation_overlays.py": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1",
+    "houdini/stubgen_houdini.py": "ae586a8bdb8194eb696177aadfefde29c264f932d497f4b7b9b1993b0930f4e8",
+    "external-evidence/record_parm_press_button_map.py": "bd61dbcff15c4754dfb1f1358a01060a0ebc42b8bbdaa5bcba665dfc9be8fbca",
+    "external-evidence/parm_press_button_map_native.py.before-setup-constructor-count": "7a2df238f0542d3b8cf544f9b96e7b1e948179cea537ac4d418404e464ddb8f2",
+    "external-evidence/parm-press-button-map-inputs-20261210.json.before-setup-constructor-count": "e9f01497a83053dae1ec917db01a124bdd37c205ef2c9c8c3de6b3b120cdbc14",
+    "external-evidence/parm-press-button-map-native-execution-review-20261210.json.before-setup-constructor-count": "cf16e8f80679ffa409f90d7e07b4607ed0a686ce7b5ea8fda6390d58e872dae7",
+    "houdini/tests/integration/parameter_callback_contract_native.py": "835b421bc8189f154127efce91259ca5e6d68e8408f56d6bcb87c26f4362169a"
+  },
+  "next_action": "Select the next concrete public annotation precision or owner-producing discovery gap under normal medium review; retain full public inventory and all four completion milestones as open. Continue autonomously with sole source custody and managed own-wheel validation; no unchanged native/checker replay."
+}

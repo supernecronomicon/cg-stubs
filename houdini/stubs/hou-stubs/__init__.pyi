@@ -1,3 +1,4 @@
+_ButtonArgumentT = TypeVar("_ButtonArgumentT", bound="int | bool | float | str")
 _TransformComponentT = TypeVar("_TransformComponentT", bound="_FloatSequence")
 _VerbParmArgT = TypeVar("_VerbParmArgT", bound="OptionMultiArgType | Ramp | Sequence[Mapping[str, OptionMultiArgType | Ramp]]")
 from collections.abc import Sequence
@@ -71341,7 +71342,7 @@ class Parm:
 
 
         """
-    def pressButton(self, arguments: Mapping[str, int|bool|float|str] = ...) -> None:
+    def pressButton(self, arguments: dict[str, _ButtonArgumentT] = ...) -> None:
         """
 
         pressButton(self, arguments={})
