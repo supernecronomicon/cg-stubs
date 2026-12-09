@@ -4896,3 +4896,24 @@ The full public unique-owner denominator remains unknown. The saved 9,847 callab
 Completed: corrected owner 1/1; observed notification 1/1 and keyword arguments 3/3; installed before/after checks 2/2, return assertions 2/2, checker refusal 1/1, focused providers 2/2, package bytes 2,165/2,165; preserved profiles 2/2 with 158/158 caller keys and 26/26 providers each. One native child, one build, one own-wheel installation and four checker processes. Historical links now 1,246 native / 1,300 installed.
 
 Resume: Before another usage family, reassess one exact public annotation-precision or discovery frontier using primary source contracts. Preserve the conditional normal-UI options question and unavailable Tractor runtime prerequisite. The saved 9,847 callable groups are not the full public unique-owner denominator; all four completion milestones remain open. No generic census, metric-only signature edits, dependency expansion or unchanged native probes.
+
+
+## Preserve numeric and string stamp fallback types
+
+One existing public owner, hou.OpNode.stampValue, now correlates float defaults with float results and string defaults with string results through two positional-only overloads. Integer defaults are accepted by Python numeric typing and the observed runtime returned float. Other AST, parameter order, positional-only status and original method documentation/body remain unchanged.
+
+One native child made three fallback reads on an owned unconnected Copy SOP: 1.25 returned float 1.25, integer 7 returned float 7.0, and the string default returned the same string. No cook or active stamping network was exercised. The owned subtree was destroyed, immediate scene children and PDG context names were preserved, and process/licensing cleanup passed. Full scene-content preservation is not established.
+
+The installed old wheel reproduced the defect: both numeric assert_type calls reported str; the string assertion passed, the wrong numeric-to-string assignment was accepted, and the wrong string-to-float assignment was refused. The changed installed wheel accepts all three result assertions and refuses both wrong assignments. Static refusals are not native exceptions.
+
+One generated local wheel was built and installed offline without dependencies in the prepared uv-managed consumer with system packages disabled. All 2,165 package files agree among source, wheel and consumer, with 2,168 RECORD entries verified. Both changed-wheel preserved profiles pass with 160 caller keys and 26 providers each. Selected SDK-free full-AST overlay merging is verified; no fresh whole-frontend generation is claimed.
+
+This corrects one existing signature, with zero first-time typed owners and cumulative first-time owners remaining 166. One first native and one first installed owner link are admitted only after outcome review; the original diagnostic packet carried zero automatic credit. The prior 1,098 cvar lookup-domain projections remain separate.
+
+The full public unique-owner denominator remains unknown. The saved 9,847 callable groups and selected usage counters are finite captures. Source-only UI/Qt owners, unavailable Tractor runtime and compiled/lazy/dynamic registration frontiers retain their precise limits; all four completion milestones remain open.
+
+The parent-requested receipt assessment recommends one current task fact projection and explicit compatibility-field dispositions in this task reconciler. Exact authority and immutable preimages are preserved. All known recurrence instances were already examined; no holdout or general prevention claim is made.
+
+Completed: corrected owner 1/1; native fallback cases 3/3; installed before/after checks 2/2, return assertions 3/3, checker refusals 2/2, focused providers 2/2, package bytes 2,165/2,165; preserved profiles 2/2 with 160/160 caller keys and 26/26 providers each. One native child, one build, one own-wheel installation and four checker processes. Historical links now 1,247 native / 1,301 installed.
+
+Resume: Before another usage family, reassess one exact public annotation-precision or discovery frontier using primary source contracts. Preserve the conditional normal-UI options question and unavailable Tractor runtime prerequisite. The saved 9,847 callable groups are not the full public unique-owner denominator; all four completion milestones remain open. No generic census, metric-only signature edits, dependency expansion or unchanged native probes.

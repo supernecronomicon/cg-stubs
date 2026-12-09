@@ -15968,7 +15968,32 @@ class OpNode(Node):
 
 
         """
-    def stampValue(self, parm_name: str, default_value: float|str, /) -> str:
+    @typing.overload
+    def stampValue(self, parm_name: str, default_value: float, /) -> float:
+        '''
+
+        stampValue(self, parm_name, default_value)
+
+            Return a copy stamping floating point or string value. This node
+            must be a downstream stamping operator, such as a Copy SOP, Cache
+            SOP, LSystem SOP, or Copy CHOP.
+
+
+            parm_name
+                The name of the stamping variable.
+
+            default_value
+                The value that this function returns if Houdini is not currently
+                performing stamping, or if parm_name is not a valid variable
+                name. This value may be a float or a string.
+
+            You might put the following expression in a Python parameter:
+
+          > node(\\"../copy1\\").stampValue(\\"sides\\", 5)
+
+        '''
+    @typing.overload
+    def stampValue(self, parm_name: str, default_value: str, /) -> str:
         '''
 
         stampValue(self, parm_name, default_value)

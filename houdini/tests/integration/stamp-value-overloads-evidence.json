@@ -1,0 +1,808 @@
+{
+  "schema": 1,
+  "actor": "root",
+  "role": "pilot",
+  "version": "22.0.508",
+  "task": "Preserve numeric and string stamp fallback types",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/651",
+  "passed": true,
+  "source_revision": "ce394a77b678f25b9963257b8fc93f67a98ec886",
+  "selected_public_owners": [
+    "hou.OpNode.stampValue"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "bfd9420472456bbbd95ce92e3d880efd47e762c13cd80992ff3a3e390425072f",
+    "plan_sha256": "0b877c46fda77b694969754bad2de787cd959e0c657b94e9a3dee07509175d52",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "Node.createNode": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Node.children": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Node.destroy": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Node.type": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "NetworkMovableItem.path": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "NetworkMovableItem.name": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "NodeType.name": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "OpNode.stampValue": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "methods": [],
+    "cleanup": {
+      "owned_node_destroyed": true,
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "owned_geometries": 0,
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true,
+      "errors": []
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "target_calls_expected": 3,
+    "target_owners_expected": 1,
+    "observations": [
+      {
+        "case": "float_default",
+        "default_type": "float",
+        "default": 1.25,
+        "return_type": "float",
+        "value": 1.25,
+        "expected_type": "float",
+        "expected_value": 1.25,
+        "passed": true
+      },
+      {
+        "case": "integer_numeric_default",
+        "default_type": "int",
+        "default": 7,
+        "return_type": "float",
+        "value": 7.0,
+        "expected_type": "float",
+        "expected_value": 7.0,
+        "passed": true
+      },
+      {
+        "case": "string_default",
+        "default_type": "str",
+        "default": "owned-stamp-fallback",
+        "return_type": "str",
+        "value": "owned-stamp-fallback",
+        "expected_type": "str",
+        "expected_value": "owned-stamp-fallback",
+        "passed": true
+      }
+    ],
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "hip_dirty_before": true,
+    "owned_node_name": "typing_stamp_fallback_26c9ac34b7b9464ab2ed09c698a2aef0",
+    "owned_node_path": "/obj/typing_stamp_fallback_26c9ac34b7b9464ab2ed09c698a2aef0",
+    "owned_target_path": "/obj/typing_stamp_fallback_26c9ac34b7b9464ab2ed09c698a2aef0/stamp_fallback",
+    "owned_target_type": "copy",
+    "variable_name": "typing_absent_stamp_418ca18493fd414c907d87c3037f1f04",
+    "fallbacks_passed": true,
+    "diagnostic_limit": "Three distinct defaults outside stamping on one owned unconnected Copy SOP, no cook. Numeric and string fallback paths only; no active stamping behavior or full scene-content preservation claim. Unexpected return or error is captured without fitting the plan or replay.",
+    "hip_dirty_after": true,
+    "hip_dirty_preserved": true,
+    "input_preservation": {
+      "external-evidence/stamp_value_overloads_native.py": {
+        "expected_sha256": "bfd9420472456bbbd95ce92e3d880efd47e762c13cd80992ff3a3e390425072f",
+        "passed": true,
+        "observed_sha256": "bfd9420472456bbbd95ce92e3d880efd47e762c13cd80992ff3a3e390425072f"
+      },
+      "external-evidence/stamp-value-overloads-issue-draft-20261209.md": {
+        "expected_sha256": "fb37ad10a282b54857f78b9af888915e997ebd57d97f73b37b47fbb3d89b302c",
+        "passed": true,
+        "observed_sha256": "fb37ad10a282b54857f78b9af888915e997ebd57d97f73b37b47fbb3d89b302c"
+      },
+      "external-evidence/stamp-value-overloads-priority-review-20261209.json": {
+        "expected_sha256": "a7e6090c624ae2aa12f785f9c9b50d845e5382614b7b4a3c0b2b39b609aa30f2",
+        "passed": true,
+        "observed_sha256": "a7e6090c624ae2aa12f785f9c9b50d845e5382614b7b4a3c0b2b39b609aa30f2"
+      },
+      "external-evidence/stamp-value-overloads-issue-readback-20261209.json": {
+        "expected_sha256": "7fcd642191cf936c6d080517ca092853b9e0e58a1b7867eaea359eb4b989d8c8",
+        "passed": true,
+        "observed_sha256": "7fcd642191cf936c6d080517ca092853b9e0e58a1b7867eaea359eb4b989d8c8"
+      },
+      "external-evidence/external-evidence/post-parameter-callback-stamp-value-priority-20261209.json": {
+        "expected_sha256": "c5c08e1caf99692bb5db53302d07b1d0cf89e79d89fdd1fefb906aa77e6f5764",
+        "passed": true,
+        "observed_sha256": "c5c08e1caf99692bb5db53302d07b1d0cf89e79d89fdd1fefb906aa77e6f5764"
+      },
+      "houdini/annotations/hou.pyi": {
+        "expected_sha256": "d6c5617773df555e40669f9a1814fee4b028d2c32aa14f3b85d57bf01f6244b4",
+        "passed": true,
+        "observed_sha256": "d6c5617773df555e40669f9a1814fee4b028d2c32aa14f3b85d57bf01f6244b4"
+      },
+      "houdini/stubs/hou-stubs/__init__.pyi": {
+        "expected_sha256": "c0dbcc5484c3fa4849aa46fcf6d5aaeb0754bb9234f4632328ec7467953acc18",
+        "passed": true,
+        "observed_sha256": "c0dbcc5484c3fa4849aa46fcf6d5aaeb0754bb9234f4632328ec7467953acc18"
+      },
+      "houdini/annotate/public-integration-map.json": {
+        "expected_sha256": "a603d441b946a89d48d0c965124e118d86e4c9711d6ad76ef33eaf19cdaf70bf",
+        "passed": true,
+        "observed_sha256": "a603d441b946a89d48d0c965124e118d86e4c9711d6ad76ef33eaf19cdaf70bf"
+      },
+      "HFS/toolkit/include/HOM/HOM_OpNode.h": {
+        "expected_sha256": "b5839a04718c16dcdda0a930beb5095d300bda879d545388400bb5464f0aad21",
+        "passed": true,
+        "observed_sha256": "b5839a04718c16dcdda0a930beb5095d300bda879d545388400bb5464f0aad21"
+      },
+      "HFS/houdini/help/nodes.zip": {
+        "expected_sha256": "6ab3fcf498bcceeafb9cc5d1388daa72843a2be8687909e0c2b2b5e04353d99f",
+        "passed": true,
+        "observed_sha256": "6ab3fcf498bcceeafb9cc5d1388daa72843a2be8687909e0c2b2b5e04353d99f"
+      },
+      "houdini/tests/integration/hou_retained_cleanup_native.py": {
+        "expected_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+        "passed": true,
+        "observed_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024"
+      },
+      "HFS/houdini/python3.13libs/hou.py": {
+        "expected_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+        "passed": true,
+        "observed_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "HFS/houdini/python3.13libs/_hou.so": {
+        "expected_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+        "passed": true,
+        "observed_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "HFS/houdini/python3.13libs/_pdg.so": {
+        "expected_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+        "passed": true,
+        "observed_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 14.2833690950647,
+    "plan_sha256": "0b877c46fda77b694969754bad2de787cd959e0c657b94e9a3dee07509175d52",
+    "source_revision": "ce394a77b678f25b9963257b8fc93f67a98ec886",
+    "root": "external-evidence/stamp-value-overloads-de80973b8638470a9504fd7ad9a7b92c",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "28b338e8216a59ec6ab9f1c645510929c95430fa4a8ee52f4f0e6966756c0d34",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "e32ea65d8b7ab709306f9b0f63695920205e1e1486aac924370554829bf722e2",
+    "source_input_custody_unchanged": true
+  },
+  "actual_installed_before_state": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/stamp-value-overloads-installed-baseline-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/stamp_value_overloads_positive.py",
+      "external-evidence/stamp_value_overloads_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "c0dbcc5484c3fa4849aa46fcf6d5aaeb0754bb9234f4632328ec7467953acc18",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "3fd2d1845098629e055ae7176c0b0ad89aa31e3f8a2c5d0e44395e4a220be502",
+    "diagnostics": [
+      [
+        "stamp_value_overloads_negative.py",
+        5,
+        25,
+        "assignment"
+      ],
+      [
+        "stamp_value_overloads_positive.py",
+        5,
+        5,
+        "assert-type"
+      ],
+      [
+        "stamp_value_overloads_positive.py",
+        6,
+        5,
+        "assert-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "stamp_value_overloads_positive.py",
+        5,
+        5,
+        "assert-type"
+      ],
+      [
+        "stamp_value_overloads_positive.py",
+        6,
+        5,
+        "assert-type"
+      ],
+      [
+        "stamp_value_overloads_negative.py",
+        5,
+        25,
+        "assignment"
+      ]
+    ],
+    "positive_assertions": 3,
+    "annotation_exclusions": 1,
+    "numeric_assert_type_mismatches": 2,
+    "incompatible_numeric_to_string_assignment_accepted": true,
+    "baseline_expected_failure": true,
+    "notes": [],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "preserved_installed_regressions": {
+      "external-evidence/parameter-callback-contract-final-regression-installed-20261209/report.json": "9640d96dad2fdb20f10d53002311290252eb82b748e4e2cf86f060328245cffe",
+      "external-evidence/parameter-callback-contract-default-regression-installed-20261209/report.json": "e8f2e6789fed32f0fcd4643951b69ca56f7cf2bd3220f802303e697551ff1faa"
+    },
+    "limits": "Actual installed before-state: float and int numeric-default calls are reported as str instead of float; a numeric result can be assigned to str, while the string-default-to-float assignment is correctly refused. This is RED reproduction, not successful numeric usage. No source change or install; no active stamping behavior proved.",
+    "input_custody_unchanged": true
+  },
+  "actual_installed_focused_result": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/stamp-value-overloads-installed-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/stamp_value_overloads_positive.py",
+      "external-evidence/stamp_value_overloads_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "84b079e311f1ef0cb1c55cdcf91ba53beca4764e2b582c7c82dfbe519319cd17",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "672c9e7c383257693e9a14e10045c45562cd312c39ebdfe650c405b9a5c4fe70",
+    "diagnostics": [
+      [
+        "stamp_value_overloads_negative.py",
+        4,
+        26,
+        "assignment"
+      ],
+      [
+        "stamp_value_overloads_negative.py",
+        5,
+        25,
+        "assignment"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "stamp_value_overloads_negative.py",
+        4,
+        26,
+        "assignment"
+      ],
+      [
+        "stamp_value_overloads_negative.py",
+        5,
+        25,
+        "assignment"
+      ]
+    ],
+    "positive_assertions": 3,
+    "annotation_exclusions": 2,
+    "candidate_existing_signature_improvements": 1,
+    "notes": [],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "preserved_installed_regressions": "Pending recheck on changed wheel; old wheel profiles retained only as history",
+    "limits": "Actual changed own-wheel installed after-state: float/int numeric defaults infer float, string default infers str; both wrong cross-domain assignments refused. Three return assertions, two actual providers and 2165 byte matches. Native proof covers fallback outside stamping only. Preserved profiles still require recheck; static refusals are not native exceptions. package_installations=0 is checker-stage only; separate install receipt records the one installation.",
+    "input_custody_unchanged": true
+  },
+  "installation": {
+    "actor": "root",
+    "role": "pilot",
+    "status": "installed",
+    "authority": "Standing human authorization for generated local Houdini stubs in existing managed uv test environments; no third-party dependency selection.",
+    "wheel_sha256": "672c9e7c383257693e9a14e10045c45562cd312c39ebdfe650c405b9a5c4fe70",
+    "managed_interpreter": "external-evidence/candidate/houdini/.venv/bin/python",
+    "environment_root": "external-evidence/candidate/houdini/.venv",
+    "include_system_site_packages": false,
+    "operator_text": "You should not ever have to ask me to install the packages that you produce a dynamic environment tool.",
+    "before": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "previous_wheel_sha256": "3fd2d1845098629e055ae7176c0b0ad89aa31e3f8a2c5d0e44395e4a220be502",
+    "previous_wheel_consumer_byte_matches": 2165,
+    "command": [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--offline",
+      "--no-deps",
+      "--no-python-downloads",
+      "--reinstall-package",
+      "types-houdini",
+      "external-evidence/stamp-value-overloads-wheel-20261209/types_houdini-22.0.508.2-py3-none-any.whl"
+    ],
+    "returncode": 0,
+    "after": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "destination_identity_and_other_packages_unchanged": true,
+    "wheel_hash_unchanged": true,
+    "validation_passed": true,
+    "focused_report_sha256": "7155b623bc10a00bedd264984ba94ac0de8693f2878dcaf01950ae55502bc70a",
+    "current_next_action": "Run the two reviewed preserved installed profiles on this changed wheel; no further native run."
+  },
+  "wheel_checks": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "wheel": "external-evidence/stamp-value-overloads-wheel-20261209/types_houdini-22.0.508.2-py3-none-any.whl",
+    "wheel_sha256": "672c9e7c383257693e9a14e10045c45562cd312c39ebdfe650c405b9a5c4fe70",
+    "source_revision": "ce394a77b678f25b9963257b8fc93f67a98ec886",
+    "source_branch": "houdini/stamp-value-overloads",
+    "outputs": {
+      "overlay": {
+        "relative": "annotations/hou.pyi",
+        "before": "external-evidence/stamp-value-overloads-wheel-20261209/overlay-before.pyi",
+        "before_sha256": "d6c5617773df555e40669f9a1814fee4b028d2c32aa14f3b85d57bf01f6244b4",
+        "candidate": "external-evidence/stamp-value-overloads-wheel-20261209/overlay-candidate.pyi",
+        "candidate_sha256": "d32981617820d51a61dea7b9a0df3fa011313c6b2a9468278b722899e2710c31",
+        "only_one_owner_return_overloads_changed": true
+      },
+      "shipped": {
+        "relative": "stubs/hou-stubs/__init__.pyi",
+        "before": "external-evidence/stamp-value-overloads-wheel-20261209/shipped-before.pyi",
+        "before_sha256": "c0dbcc5484c3fa4849aa46fcf6d5aaeb0754bb9234f4632328ec7467953acc18",
+        "candidate": "external-evidence/stamp-value-overloads-wheel-20261209/shipped-candidate.pyi",
+        "candidate_sha256": "84b079e311f1ef0cb1c55cdcf91ba53beca4764e2b582c7c82dfbe519319cd17",
+        "only_one_owner_return_overloads_changed": true
+      }
+    },
+    "packaged_files": 2165,
+    "RECORD_entries_verified": 2168,
+    "changed_members": [
+      "hou-stubs/__init__.pyi",
+      "types_houdini-22.0.508.2.dist-info/RECORD"
+    ],
+    "all_package_bytes_match_source": true,
+    "selected_overlay_merge_report": "external-evidence/stamp-value-overloads-wheel-20261209/overlay-merge-report.json",
+    "selected_overlay_merge_sha256": "b545511ae47af026ee3e740ff409605031d823826f3bb1a11b3762f7f138518f",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "conditional_existing_signature_improvements": 1,
+    "cumulative_newly_typed": 166,
+    "builds": 1,
+    "installations": 0,
+    "native_runs": 0,
+    "checker_runs": 0,
+    "build_identity": {
+      "executable": "managed-build-environment/bin/python",
+      "prefix": "managed-build-environment",
+      "base_prefix": "managed-cpython/cpython-3.14.8-linux-x86_64-gnu"
+    },
+    "plan_sha256": "ef0dad91565889d92f42ab1bdb2444981a884588e0f6b30a62c3c4c7e80d199b",
+    "driver_sha256": "a6cb8e3041fa38cb1d41a8d94057e66d5910e4b90dfa66d0da0c13f2b3cb4a51",
+    "limits": "One existing owner gains numeric/string correlated overloads in canonical annotation and shipped stub. Other AST and source method documentation preserved. Selected overlay/full-AST proof only, not fresh whole generation. Actual installed after-state and affected profiles remain pending. No first-time typing or active-stamping proof."
+  },
+  "preserved_installed_profiles": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "profiles": {
+      "final": {
+        "passed": true,
+        "report_file": "external-evidence/stamp-value-overloads-final-regression-installed-20261209/report.json",
+        "report_sha256": "94aa84aab5b7b8353afd5cdeaf9ce4963d8aa1a247dc052f4864f3cc020c98d9",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 160,
+        "checker_runs": 1,
+        "source_shadow": false
+      },
+      "default": {
+        "passed": true,
+        "report_file": "external-evidence/stamp-value-overloads-default-regression-installed-20261209/report.json",
+        "report_sha256": "7d8a0e4a201e294ad908e3c2f2d0085180ae855dc5b9054c82029de7477f94ab",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 160,
+        "checker_runs": 1,
+        "source_shadow": false
+      }
+    },
+    "wheel_sha256": "672c9e7c383257693e9a14e10045c45562cd312c39ebdfe650c405b9a5c4fe70",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "property_precision_improvements": 0,
+    "native_runs": 0,
+    "installations": 0,
+    "limits": "Two unchanged caller cohorts rechecked because hou package bytes changed. Focused numeric/string stamp proof remains separate; no new method usage or native run credited.",
+    "plan_sha256": "7d713b3420479c6b2d0d1e9baefd6649260d3f1f79a1341a7770839c29c8a82d",
+    "driver_sha256": "0dcf60d658837b9e81001e6afcc2c27b4f99f5ce571c4c68d376d39d44df4e59"
+  },
+  "counts": {
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 1,
+    "property_annotation_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 1,
+    "historical_installed_link_delta": 1,
+    "historical_native_links": 1247,
+    "historical_installed_links": 1301,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_native": 0,
+    "new_target_installed": 7,
+    "prior_public_cvar_lookup_domain_precision_projections": 1098,
+    "full_public_unique_owner_denominator": null,
+    "native_runs": 1,
+    "builds": 1,
+    "installations": 1,
+    "checker_runs": 4
+  },
+  "completed_ratios": {
+    "corrected_existing_public_owners": "1/1",
+    "native_fallback_cases": "3/3",
+    "installed_before_state_reproductions": "1/1",
+    "actual_installed_after_state_checks": "1/1",
+    "installed_return_assertions": "3/3",
+    "checker_only_exclusions": "2/2",
+    "actual_focused_provider_paths": "2/2",
+    "source_wheel_installed_files": "2165/2165",
+    "preserved_installed_profiles": "2/2",
+    "caller_keys_per_profile": "160/160",
+    "providers_per_profile": "26/26"
+  },
+  "limits": [
+    "One existing public owner, hou.OpNode.stampValue, now correlates float defaults with float results and string defaults with string results through two positional-only overloads. Integer defaults are accepted by Python numeric typing and the observed runtime returned float. Other AST, parameter order, positional-only status and original method documentation/body remain unchanged.",
+    "One native child made three fallback reads on an owned unconnected Copy SOP: 1.25 returned float 1.25, integer 7 returned float 7.0, and the string default returned the same string. No cook or active stamping network was exercised. The owned subtree was destroyed, immediate scene children and PDG context names were preserved, and process/licensing cleanup passed. Full scene-content preservation is not established.",
+    "The installed old wheel reproduced the defect: both numeric assert_type calls reported str; the string assertion passed, the wrong numeric-to-string assignment was accepted, and the wrong string-to-float assignment was refused. The changed installed wheel accepts all three result assertions and refuses both wrong assignments. Static refusals are not native exceptions.",
+    "One generated local wheel was built and installed offline without dependencies in the prepared uv-managed consumer with system packages disabled. All 2,165 package files agree among source, wheel and consumer, with 2,168 RECORD entries verified. Both changed-wheel preserved profiles pass with 160 caller keys and 26 providers each. Selected SDK-free full-AST overlay merging is verified; no fresh whole-frontend generation is claimed.",
+    "This corrects one existing signature, with zero first-time typed owners and cumulative first-time owners remaining 166. One first native and one first installed owner link are admitted only after outcome review; the original diagnostic packet carried zero automatic credit. The prior 1,098 cvar lookup-domain projections remain separate.",
+    "The full public unique-owner denominator remains unknown. The saved 9,847 callable groups and selected usage counters are finite captures. Source-only UI/Qt owners, unavailable Tractor runtime and compiled/lazy/dynamic registration frontiers retain their precise limits; all four completion milestones remain open.",
+    "The parent-requested receipt assessment recommends one current task fact projection and explicit compatibility-field dispositions in this task reconciler. Exact authority and immutable preimages are preserved. All known recurrence instances were already examined; no holdout or general prevention claim is made."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/stamp-value-overloads-inputs-20261209.json": "0b877c46fda77b694969754bad2de787cd959e0c657b94e9a3dee07509175d52",
+    "external-evidence/stamp-value-overloads-priority-review-20261209.json": "a7e6090c624ae2aa12f785f9c9b50d845e5382614b7b4a3c0b2b39b609aa30f2",
+    "external-evidence/stamp-value-overloads-native-execution-review-20261209.json": "04f2d2dd7ea9144967b398e665dc807b1a1f5e38787189751bfbaa0bf529cd57",
+    "external-evidence/stamp-value-overloads-native-run-result-20261209.json": "a4cb31bfca6f4515707319b769bddfd27203ea3358256aa40553a835548c74f3",
+    "external-evidence/stamp-value-overloads-installed-baseline-inputs-20261209.json": "e6fa33655b744ea02fd267d58b0c766dd58c2eb80fbaf6687601be901a39e2ea",
+    "external-evidence/stamp-value-overloads-installed-baseline-review-20261209.json": "ba2b4cdac4b149a983134a15f619a41ff9f2e2c368c2c38b172224caa41e2b34",
+    "external-evidence/stamp-value-overloads-implementation-inputs-20261209.json": "ef0dad91565889d92f42ab1bdb2444981a884588e0f6b30a62c3c4c7e80d199b",
+    "external-evidence/stamp-value-overloads-implementation-review-20261209.json": "444fa912b0c88421aee99b34b06dd068bf5099949cb87fa00967598c09b2d6f2",
+    "external-evidence/stamp-value-overloads-implementation-r2-review-20261209.json": "5f08c9cb4c9763d1d95f601e1a04d9ccf5fb52fccb257552f7a85879a1f7cc24",
+    "external-evidence/stamp-value-overloads-wheel-checks-20261209.json": "6299065f96c9bd3927bd0d945c80bf6eb626ca1f0ca7fef15b1b9e2f00209302",
+    "external-evidence/stamp-value-overloads-installed-inputs-20261209.json": "656eae128a491d6b78d9274dedcb58bb0bc2944006fd8a65e4170425f1380d81",
+    "external-evidence/stamp-value-overloads-installed-execution-review-20261209.json": "dfb1ed9ef84dd5593ee55d59d98c0dd783065a69f4ac3897c7c6e250d25618a6",
+    "external-evidence/stamp-value-overloads-install-20261209.json": "e02074933809550496b8a28e06c2fd465909b73e81bcf3751e774bd997bdd3dc",
+    "external-evidence/stamp-value-overloads-regressions-inputs-20261209.json": "7d713b3420479c6b2d0d1e9baefd6649260d3f1f79a1341a7770839c29c8a82d",
+    "external-evidence/stamp-value-overloads-regressions-execution-review-20261209.json": "e6a8f97c91f5019d0536ae3b9ef9c4ca80cd6d1c9396888fd28beef95de3ffa2",
+    "external-evidence/stamp-value-overloads-regressions-outcomes-20261209.json": "cae450fcdf9be33c88073abc2fd5d721162f3cf43473b91ae58f25dd55cedd58",
+    "external-evidence/stamp-value-overloads-outcome-review-20261209.json": "275465c6a574469ba9c6de0edfde4bf5b35854120d6e18bca2d2ed3887e1051e",
+    "external-evidence/stamp-value-overloads-de80973b8638470a9504fd7ad9a7b92c/native.json": "1d2fc3028777752feb4d831d417b18521b318662c054869ff0aea886d3b1f0d6",
+    "external-evidence/stamp-value-overloads-de80973b8638470a9504fd7ad9a7b92c/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/stamp-value-overloads-de80973b8638470a9504fd7ad9a7b92c/receipt.json": "e32ea65d8b7ab709306f9b0f63695920205e1e1486aac924370554829bf722e2",
+    "external-evidence/stamp-value-overloads-installed-baseline-20261209/report.json": "aef8ff791631349dc15baefedeae000da17d93882864be0c222d6b480ede8dbf",
+    "external-evidence/stamp-value-overloads-installed-baseline-20261209/stdout": "ddc921528ed25ed46627bc7d804e772e7c2c230ac8700937ca964b15e2561a19",
+    "external-evidence/stamp-value-overloads-installed-baseline-20261209/stderr": "d100dfd49eebb951e33b27855d84ac007e43fc2e6fa5323583d38b34869ab9a0",
+    "external-evidence/stamp-value-overloads-installed-baseline-20261209/process.json": "7a07544c32fea49d3e0b5e51fc1b89800df9884198b4d3cfc66d1d1e75769e31",
+    "external-evidence/stamp-value-overloads-installed-20261209/report.json": "7155b623bc10a00bedd264984ba94ac0de8693f2878dcaf01950ae55502bc70a",
+    "external-evidence/stamp-value-overloads-installed-20261209/stdout": "c7e98aa1151d22cca23ac150868171080f036451b2c28fc87653d127a8b4ba4a",
+    "external-evidence/stamp-value-overloads-installed-20261209/stderr": "c98779987ca45745400491572aa4f252422ce1331d4c982edbc43add5a648caf",
+    "external-evidence/stamp-value-overloads-installed-20261209/process.json": "61f0440c710d5cb30bfd4f285f3242895e495bf829f4fa1cedd94c867a8dcb8a",
+    "external-evidence/stamp-value-overloads-final-regression-installed-20261209/report.json": "94aa84aab5b7b8353afd5cdeaf9ce4963d8aa1a247dc052f4864f3cc020c98d9",
+    "external-evidence/stamp-value-overloads-final-regression-installed-20261209/installed-callers.stdout": "dc90e25335c595f59e8d3e0f49ef47a151793bb73a923823876573c679765ee6",
+    "external-evidence/stamp-value-overloads-final-regression-installed-20261209/installed-callers.stderr": "a643437210860d4146d69f982eff313f95c735136b86da76e1366444c57e3455",
+    "external-evidence/stamp-value-overloads-default-regression-installed-20261209/report.json": "7d8a0e4a201e294ad908e3c2f2d0085180ae855dc5b9054c82029de7477f94ab",
+    "external-evidence/stamp-value-overloads-default-regression-installed-20261209/installed-callers.stdout": "ca221900c2f96f9a520755d81c68b1925a62118837fa7b262f9bd4489ed31066",
+    "external-evidence/stamp-value-overloads-default-regression-installed-20261209/installed-callers.stderr": "39a4fc269fbd25c42db05c98d104f953e0a261e88a563dd78653e46dea1a6b93",
+    "external-evidence/external-evidence/post-parameter-callback-stamp-value-priority-20261209.json": "c5c08e1caf99692bb5db53302d07b1d0cf89e79d89fdd1fefb906aa77e6f5764",
+    "external-evidence/stamp-value-overloads-wheel-20261209/overlay-merge-report.json": "b545511ae47af026ee3e740ff409605031d823826f3bb1a11b3762f7f138518f",
+    "external-evidence/implement_stamp_value_overloads.py": "a6cb8e3041fa38cb1d41a8d94057e66d5910e4b90dfa66d0da0c13f2b3cb4a51",
+    "external-evidence/check_stamp_value_overlays.py": "274e13b2420b970a9bb2056a14e7cbe47bbf08bdc125a38891b03df4eaf622d3",
+    "external-evidence/install_and_check_stamp_value_overloads.py": "2882196463e9491175145518235cb4d04e722739da4e6e21d8a6e6172c5c5a9b",
+    "external-evidence/run_stamp_value_overloads_regressions.py": "0dcf60d658837b9e81001e6afcc2c27b4f99f5ce571c4c68d376d39d44df4e59",
+    "external-evidence/record_stamp_value_overloads.py": "63036f18cd291b28b1b0e5c9f5db0388ea24baec25ab19b08407fcb38c119060",
+    "external-evidence/stamp_value_overloads_native.py": "bfd9420472456bbbd95ce92e3d880efd47e762c13cd80992ff3a3e390425072f",
+    "external-evidence/stamp_value_overloads_positive.py": "145583089de704555ea342043250ea8d654e3601a049b4be9883184fddb668d7",
+    "external-evidence/stamp_value_overloads_negative.py": "e047663446ce6edf2772f0b5b47a0e5442e4af5a62650c6c27d22ddf475f1913"
+  },
+  "next_action": "Before another usage family, reassess one exact public annotation-precision or discovery frontier using primary source contracts. Preserve the conditional normal-UI options question and unavailable Tractor runtime prerequisite. The saved 9,847 callable groups are not the full public unique-owner denominator; all four completion milestones remain open. No generic census, metric-only signature edits, dependency expansion or unchanged native probes."
+}
