@@ -1,0 +1,2095 @@
+{
+  "schema": 1,
+  "version": "22.0.508",
+  "task": "Check matrix translation, scale and shear results",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/629",
+  "passed": true,
+  "source_revision": "58af1c03ca7f4b832d6ef49022622d3d5b45a664",
+  "selected_public_owners": [
+    "hou.Matrix4.extractTranslates",
+    "hou.Matrix4.extractScales",
+    "hou.Matrix4.extractShears"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "189e8c2d62f3cef7ecf817f5cc928880f144da0fecedb76d8773a6772da641ae",
+    "plan_sha256": "96d9e12e42fb07fc7b6f6f620997bd15996376a6763be283e4deaeedbd4a029f",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "Matrix4.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Matrix4_swiginit": {
+        "builtin_target": true
+      },
+      "Matrix4.asTuple": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Matrix4.extractTranslates": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Matrix4.extractScales": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Matrix4.extractShears": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Vector3.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Vector3_swiginit": {
+        "builtin_target": true
+      },
+      "Vector3.__getitem__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "Vector3.__len__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "methods": [
+      {
+        "historical_identity": "hou.Matrix4.extractTranslates",
+        "gate_passed": true,
+        "calls": [
+          0,
+          1
+        ]
+      },
+      {
+        "historical_identity": "hou.Matrix4.extractScales",
+        "gate_passed": true,
+        "calls": [
+          2,
+          3
+        ]
+      },
+      {
+        "historical_identity": "hou.Matrix4.extractShears",
+        "gate_passed": true,
+        "calls": [
+          4,
+          5
+        ]
+      }
+    ],
+    "cleanup": {
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "owned_geometries": 0,
+      "owned_geometry_clear_errors": [],
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "target_calls_expected": 6,
+    "target_owners_expected": 3,
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "absolute_tolerance": 1e-12,
+    "relative_tolerance": 0,
+    "target_invocations": [
+      {
+        "owner": "hou.Matrix4.extractTranslates",
+        "explicit": false,
+        "stage": "observed",
+        "before": {
+          "matrix": {
+            "stage": "captured",
+            "type": "tuple",
+            "length": 16,
+            "components": [
+              {
+                "type": "float",
+                "value": 2.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 3.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 4.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 5.0
+              },
+              {
+                "type": "float",
+                "value": 6.0
+              },
+              {
+                "type": "float",
+                "value": 7.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              }
+            ]
+          },
+          "pivot": {
+            "type": "Vector3",
+            "components": [
+              {
+                "index": 0,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 1,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 2,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              }
+            ],
+            "length": 3
+          },
+          "pivot_rotate": {
+            "type": "Vector3",
+            "components": [
+              {
+                "index": 0,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 1,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 2,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              }
+            ],
+            "length": 3
+          }
+        },
+        "return": {
+          "stage": "read_attempt",
+          "type": "Vector3",
+          "components": [
+            {
+              "index": 0,
+              "stage": "captured",
+              "type": "float",
+              "value": 5.0
+            },
+            {
+              "index": 1,
+              "stage": "captured",
+              "type": "float",
+              "value": 6.0
+            },
+            {
+              "index": 2,
+              "stage": "captured",
+              "type": "float",
+              "value": 7.0
+            }
+          ],
+          "length": 3
+        },
+        "after": {
+          "matrix": {
+            "stage": "captured",
+            "type": "tuple",
+            "length": 16,
+            "components": [
+              {
+                "type": "float",
+                "value": 2.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 3.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 4.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 5.0
+              },
+              {
+                "type": "float",
+                "value": 6.0
+              },
+              {
+                "type": "float",
+                "value": 7.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              }
+            ]
+          },
+          "pivot": {
+            "type": "Vector3",
+            "components": [
+              {
+                "index": 0,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 1,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 2,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              }
+            ],
+            "length": 3
+          },
+          "pivot_rotate": {
+            "type": "Vector3",
+            "components": [
+              {
+                "index": 0,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 1,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 2,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              }
+            ],
+            "length": 3
+          }
+        },
+        "checks": {
+          "before_preserved": true,
+          "after_preserved": true,
+          "independent_result": true
+        },
+        "gate_passed": true
+      },
+      {
+        "owner": "hou.Matrix4.extractTranslates",
+        "explicit": true,
+        "stage": "observed",
+        "before": {
+          "matrix": {
+            "stage": "captured",
+            "type": "tuple",
+            "length": 16,
+            "components": [
+              {
+                "type": "float",
+                "value": 2.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 3.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 4.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 5.0
+              },
+              {
+                "type": "float",
+                "value": 6.0
+              },
+              {
+                "type": "float",
+                "value": 7.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              }
+            ]
+          },
+          "pivot": {
+            "type": "Vector3",
+            "components": [
+              {
+                "index": 0,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 1,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 2,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              }
+            ],
+            "length": 3
+          },
+          "pivot_rotate": {
+            "type": "Vector3",
+            "components": [
+              {
+                "index": 0,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 1,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 2,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              }
+            ],
+            "length": 3
+          }
+        },
+        "return": {
+          "stage": "read_attempt",
+          "type": "Vector3",
+          "components": [
+            {
+              "index": 0,
+              "stage": "captured",
+              "type": "float",
+              "value": 5.0
+            },
+            {
+              "index": 1,
+              "stage": "captured",
+              "type": "float",
+              "value": 6.0
+            },
+            {
+              "index": 2,
+              "stage": "captured",
+              "type": "float",
+              "value": 7.0
+            }
+          ],
+          "length": 3
+        },
+        "after": {
+          "matrix": {
+            "stage": "captured",
+            "type": "tuple",
+            "length": 16,
+            "components": [
+              {
+                "type": "float",
+                "value": 2.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 3.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 4.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 5.0
+              },
+              {
+                "type": "float",
+                "value": 6.0
+              },
+              {
+                "type": "float",
+                "value": 7.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              }
+            ]
+          },
+          "pivot": {
+            "type": "Vector3",
+            "components": [
+              {
+                "index": 0,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 1,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 2,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              }
+            ],
+            "length": 3
+          },
+          "pivot_rotate": {
+            "type": "Vector3",
+            "components": [
+              {
+                "index": 0,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 1,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 2,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              }
+            ],
+            "length": 3
+          }
+        },
+        "checks": {
+          "before_preserved": true,
+          "after_preserved": true,
+          "independent_result": true
+        },
+        "gate_passed": true
+      },
+      {
+        "owner": "hou.Matrix4.extractScales",
+        "explicit": false,
+        "stage": "observed",
+        "before": {
+          "matrix": {
+            "stage": "captured",
+            "type": "tuple",
+            "length": 16,
+            "components": [
+              {
+                "type": "float",
+                "value": 2.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 3.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 4.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 5.0
+              },
+              {
+                "type": "float",
+                "value": 6.0
+              },
+              {
+                "type": "float",
+                "value": 7.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              }
+            ]
+          },
+          "pivot": {
+            "type": "Vector3",
+            "components": [
+              {
+                "index": 0,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 1,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 2,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              }
+            ],
+            "length": 3
+          },
+          "pivot_rotate": {
+            "type": "Vector3",
+            "components": [
+              {
+                "index": 0,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 1,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 2,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              }
+            ],
+            "length": 3
+          }
+        },
+        "return": {
+          "stage": "read_attempt",
+          "type": "Vector3",
+          "components": [
+            {
+              "index": 0,
+              "stage": "captured",
+              "type": "float",
+              "value": 2.0
+            },
+            {
+              "index": 1,
+              "stage": "captured",
+              "type": "float",
+              "value": 3.0
+            },
+            {
+              "index": 2,
+              "stage": "captured",
+              "type": "float",
+              "value": 4.0
+            }
+          ],
+          "length": 3
+        },
+        "after": {
+          "matrix": {
+            "stage": "captured",
+            "type": "tuple",
+            "length": 16,
+            "components": [
+              {
+                "type": "float",
+                "value": 2.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 3.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 4.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 5.0
+              },
+              {
+                "type": "float",
+                "value": 6.0
+              },
+              {
+                "type": "float",
+                "value": 7.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              }
+            ]
+          },
+          "pivot": {
+            "type": "Vector3",
+            "components": [
+              {
+                "index": 0,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 1,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 2,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              }
+            ],
+            "length": 3
+          },
+          "pivot_rotate": {
+            "type": "Vector3",
+            "components": [
+              {
+                "index": 0,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 1,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 2,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              }
+            ],
+            "length": 3
+          }
+        },
+        "checks": {
+          "before_preserved": true,
+          "after_preserved": true,
+          "independent_result": true
+        },
+        "gate_passed": true
+      },
+      {
+        "owner": "hou.Matrix4.extractScales",
+        "explicit": true,
+        "stage": "observed",
+        "before": {
+          "matrix": {
+            "stage": "captured",
+            "type": "tuple",
+            "length": 16,
+            "components": [
+              {
+                "type": "float",
+                "value": 2.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 3.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 4.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 5.0
+              },
+              {
+                "type": "float",
+                "value": 6.0
+              },
+              {
+                "type": "float",
+                "value": 7.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              }
+            ]
+          },
+          "pivot": {
+            "type": "Vector3",
+            "components": [
+              {
+                "index": 0,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 1,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 2,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              }
+            ],
+            "length": 3
+          },
+          "pivot_rotate": {
+            "type": "Vector3",
+            "components": [
+              {
+                "index": 0,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 1,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 2,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              }
+            ],
+            "length": 3
+          }
+        },
+        "return": {
+          "stage": "read_attempt",
+          "type": "Vector3",
+          "components": [
+            {
+              "index": 0,
+              "stage": "captured",
+              "type": "float",
+              "value": 2.0
+            },
+            {
+              "index": 1,
+              "stage": "captured",
+              "type": "float",
+              "value": 3.0
+            },
+            {
+              "index": 2,
+              "stage": "captured",
+              "type": "float",
+              "value": 4.0
+            }
+          ],
+          "length": 3
+        },
+        "after": {
+          "matrix": {
+            "stage": "captured",
+            "type": "tuple",
+            "length": 16,
+            "components": [
+              {
+                "type": "float",
+                "value": 2.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 3.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 4.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 5.0
+              },
+              {
+                "type": "float",
+                "value": 6.0
+              },
+              {
+                "type": "float",
+                "value": 7.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              }
+            ]
+          },
+          "pivot": {
+            "type": "Vector3",
+            "components": [
+              {
+                "index": 0,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 1,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 2,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              }
+            ],
+            "length": 3
+          },
+          "pivot_rotate": {
+            "type": "Vector3",
+            "components": [
+              {
+                "index": 0,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 1,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 2,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              }
+            ],
+            "length": 3
+          }
+        },
+        "checks": {
+          "before_preserved": true,
+          "after_preserved": true,
+          "independent_result": true
+        },
+        "gate_passed": true
+      },
+      {
+        "owner": "hou.Matrix4.extractShears",
+        "explicit": false,
+        "stage": "observed",
+        "before": {
+          "matrix": {
+            "stage": "captured",
+            "type": "tuple",
+            "length": 16,
+            "components": [
+              {
+                "type": "float",
+                "value": 2.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 3.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 4.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 5.0
+              },
+              {
+                "type": "float",
+                "value": 6.0
+              },
+              {
+                "type": "float",
+                "value": 7.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              }
+            ]
+          },
+          "pivot": {
+            "type": "Vector3",
+            "components": [
+              {
+                "index": 0,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 1,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 2,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              }
+            ],
+            "length": 3
+          },
+          "pivot_rotate": {
+            "type": "Vector3",
+            "components": [
+              {
+                "index": 0,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 1,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 2,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              }
+            ],
+            "length": 3
+          }
+        },
+        "return": {
+          "stage": "read_attempt",
+          "type": "Vector3",
+          "components": [
+            {
+              "index": 0,
+              "stage": "captured",
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "index": 1,
+              "stage": "captured",
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "index": 2,
+              "stage": "captured",
+              "type": "float",
+              "value": 0.0
+            }
+          ],
+          "length": 3
+        },
+        "after": {
+          "matrix": {
+            "stage": "captured",
+            "type": "tuple",
+            "length": 16,
+            "components": [
+              {
+                "type": "float",
+                "value": 2.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 3.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 4.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 5.0
+              },
+              {
+                "type": "float",
+                "value": 6.0
+              },
+              {
+                "type": "float",
+                "value": 7.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              }
+            ]
+          },
+          "pivot": {
+            "type": "Vector3",
+            "components": [
+              {
+                "index": 0,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 1,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 2,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              }
+            ],
+            "length": 3
+          },
+          "pivot_rotate": {
+            "type": "Vector3",
+            "components": [
+              {
+                "index": 0,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 1,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 2,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              }
+            ],
+            "length": 3
+          }
+        },
+        "checks": {
+          "before_preserved": true,
+          "after_preserved": true,
+          "independent_result": true
+        },
+        "gate_passed": true
+      },
+      {
+        "owner": "hou.Matrix4.extractShears",
+        "explicit": true,
+        "stage": "observed",
+        "before": {
+          "matrix": {
+            "stage": "captured",
+            "type": "tuple",
+            "length": 16,
+            "components": [
+              {
+                "type": "float",
+                "value": 2.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 3.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 4.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 5.0
+              },
+              {
+                "type": "float",
+                "value": 6.0
+              },
+              {
+                "type": "float",
+                "value": 7.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              }
+            ]
+          },
+          "pivot": {
+            "type": "Vector3",
+            "components": [
+              {
+                "index": 0,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 1,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 2,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              }
+            ],
+            "length": 3
+          },
+          "pivot_rotate": {
+            "type": "Vector3",
+            "components": [
+              {
+                "index": 0,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 1,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 2,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              }
+            ],
+            "length": 3
+          }
+        },
+        "return": {
+          "stage": "read_attempt",
+          "type": "Vector3",
+          "components": [
+            {
+              "index": 0,
+              "stage": "captured",
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "index": 1,
+              "stage": "captured",
+              "type": "float",
+              "value": 0.0
+            },
+            {
+              "index": 2,
+              "stage": "captured",
+              "type": "float",
+              "value": 0.0
+            }
+          ],
+          "length": 3
+        },
+        "after": {
+          "matrix": {
+            "stage": "captured",
+            "type": "tuple",
+            "length": 16,
+            "components": [
+              {
+                "type": "float",
+                "value": 2.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 3.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 4.0
+              },
+              {
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "type": "float",
+                "value": 5.0
+              },
+              {
+                "type": "float",
+                "value": 6.0
+              },
+              {
+                "type": "float",
+                "value": 7.0
+              },
+              {
+                "type": "float",
+                "value": 1.0
+              }
+            ]
+          },
+          "pivot": {
+            "type": "Vector3",
+            "components": [
+              {
+                "index": 0,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 1,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 2,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              }
+            ],
+            "length": 3
+          },
+          "pivot_rotate": {
+            "type": "Vector3",
+            "components": [
+              {
+                "index": 0,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 1,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              },
+              {
+                "index": 2,
+                "stage": "captured",
+                "type": "float",
+                "value": 0.0
+              }
+            ],
+            "length": 3
+          }
+        },
+        "checks": {
+          "before_preserved": true,
+          "after_preserved": true,
+          "independent_result": true
+        },
+        "gate_passed": true
+      }
+    ],
+    "input_preservation": {
+      "HFS/houdini/python3.13libs/hou.py": true,
+      "HFS/toolkit/include/HOM/HOM_Matrix4.h": true,
+      "houdini/stubs/hou-stubs/__init__.pyi": true,
+      "houdini/annotations/hou.pyi": true,
+      "houdini/annotate/public-integration-map.json": true,
+      "houdini/tests/integration/matrix-orders-evidence.json": true,
+      "houdini/tests/integration/matrix4_orders_continuation_native.py": true,
+      "houdini/tests/integration/startup-hom-extension-exports-evidence.json": true,
+      "external-evidence/external-evidence/current-ui-annotation-contract-prerequisites-20261209.json": true,
+      "external-evidence/annotation-precision-exact-owner-outcome-20261209.json": true,
+      "houdini/tests/integration/hou_retained_cleanup_native.py": true,
+      "external-evidence/matrix_decomposition_native.py": true,
+      "external-evidence/external-evidence/matrix-decomposition-contract-selection-review-20261209.json": true,
+      "HFS/houdini/python3.13libs/_hou.so": true,
+      "HFS/houdini/python3.13libs/_pdg.so": true
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 17.133699639933184,
+    "plan_sha256": "96d9e12e42fb07fc7b6f6f620997bd15996376a6763be283e4deaeedbd4a029f",
+    "source_revision": "58af1c03ca7f4b832d6ef49022622d3d5b45a664",
+    "root": "external-evidence/matrix-decomposition-15f658919c0847538b7ea367f142e9c1",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "fcb2357aae3da8a527d5b7fbc7b3aa3221fde88ed094efade28677f27408f224",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "5686fdad1d19ded2b2f5587c1e2ca9697deb4d737c8e076de30a9992e1d105be",
+    "source_input_custody_unchanged": true
+  },
+  "actual_installed_focused_result": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/matrix-decomposition-installed-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/matrix_decomposition_positive.py",
+      "external-evidence/matrix_decomposition_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "0559afa89ab2e9bcf28932492477c65b399ac1c58b361a5a7f9363dbf4cdbcef",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "07cb150b8f19fe074cf3056659b81fd021e1e7aef4cfe6290a18a77e38059c15",
+    "diagnostics": [
+      [
+        "matrix_decomposition_negative.py",
+        3,
+        37,
+        "arg-type"
+      ],
+      [
+        "matrix_decomposition_negative.py",
+        4,
+        27,
+        "arg-type"
+      ],
+      [
+        "matrix_decomposition_negative.py",
+        5,
+        34,
+        "arg-type"
+      ],
+      [
+        "matrix_decomposition_negative.py",
+        6,
+        33,
+        "arg-type"
+      ],
+      [
+        "matrix_decomposition_negative.py",
+        7,
+        23,
+        "arg-type"
+      ],
+      [
+        "matrix_decomposition_negative.py",
+        8,
+        30,
+        "arg-type"
+      ],
+      [
+        "matrix_decomposition_negative.py",
+        9,
+        33,
+        "arg-type"
+      ],
+      [
+        "matrix_decomposition_negative.py",
+        10,
+        23,
+        "arg-type"
+      ],
+      [
+        "matrix_decomposition_negative.py",
+        11,
+        30,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "matrix_decomposition_negative.py",
+        3,
+        37,
+        "arg-type"
+      ],
+      [
+        "matrix_decomposition_negative.py",
+        4,
+        27,
+        "arg-type"
+      ],
+      [
+        "matrix_decomposition_negative.py",
+        5,
+        34,
+        "arg-type"
+      ],
+      [
+        "matrix_decomposition_negative.py",
+        6,
+        33,
+        "arg-type"
+      ],
+      [
+        "matrix_decomposition_negative.py",
+        7,
+        23,
+        "arg-type"
+      ],
+      [
+        "matrix_decomposition_negative.py",
+        8,
+        30,
+        "arg-type"
+      ],
+      [
+        "matrix_decomposition_negative.py",
+        9,
+        33,
+        "arg-type"
+      ],
+      [
+        "matrix_decomposition_negative.py",
+        10,
+        23,
+        "arg-type"
+      ],
+      [
+        "matrix_decomposition_negative.py",
+        11,
+        30,
+        "arg-type"
+      ]
+    ],
+    "positive_assertions": 6,
+    "annotation_exclusions": 9,
+    "notes": [],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "preserved_installed_regressions": {
+      "external-evidence/volume-integer-extrema-final-installed-20261209/report.json": "ec4ba094e3d7aab6984d57d7cae690a13ae5cc50e54ff2828cfd056ddc2022de",
+      "external-evidence/volume-integer-extrema-default-installed-20261209/report.json": "9c30767cddc2fad363e55e226678a2b5d09d15741e9226f7b9b1fd942036ba3d"
+    },
+    "limits": "Actual installed default consumer, six return assertions and nine static exclusions across three public matrix decomposition owners. Prior two-profile full regressions/provider/export results retained under unchanged wheel/source bytes; not rerun. Static exclusions are not native refusals.",
+    "input_custody_unchanged": true
+  },
+  "counts": {
+    "historical_native_links": 1244,
+    "historical_installed_links": 1298,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_installed": 7,
+    "new_target_native": 0,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "native_usage_delta": 3,
+    "installed_usage_delta": 3
+  },
+  "completed_ratios": {
+    "native_owners": "3/3",
+    "native_returns": "6/6",
+    "matrix_and_pivot_states": "12/12",
+    "actual_installed_focused_checks": "1/1",
+    "return_assertions": "6/6",
+    "static_exclusions": "9/9",
+    "source_wheel_consumer_files": "2165/2165"
+  },
+  "limits": [
+    "Three already typed public Matrix4 getters gain three native and three actual installed links. New typing, existing-signature improvement and discovery deltas are zero; cumulative first-time typed owners remains 166.",
+    "One literal nonuniform affine Matrix4 has diagonal scale 2,3,4 and translation 5,6,7. Six default/explicit-srt zero-pivot calls return Vector3 translation (5,6,7), scale (2,3,4) and shear (0,0,0), under declared absolute tolerance 1e-12 and relative tolerance zero. All sixteen matrix components and both zero pivots remain unchanged in twelve bounded state snapshots. Result components are retained before independent numerical judgments. Constructors/readbacks receive no additional owner credit.",
+    "Source wrapper/code/default/provider bindings, immediate /obj children, named PDG contexts, alarm handler, input/source/process custody and licensed endpoint restoration pass. Numeric objects create no scene nodes and require no public close. This is partial preservation, not whole-scene state proof.",
+    "One actual installed focused check passes six return assertions and nine checker-only order/pivot exclusions, actual hou provider and 2,165 source/wheel/consumer byte matches. Unchanged reviewed wheel07cb and two retained156-caller installed profiles with26providers including hrecipes.rtypes and RECORD/export evidence are reused; no build/install/generation or full-profile replay. Source-shadow checks are not installed proof.",
+    "No general rotation/shear decomposition, negative scale, nonzero pivots, singular matrices, all-order or invalid-native behavior is established. Current source signatures already match the primary SDK, so no annotation edit is justified. The preceding91-file startup export result and immediate dependency-search semantics do not establish actual callbacks or full public inventory. Known UI explicit-None prerequisite remains held; no global absence or all-work-blocked claim.",
+    "Historical native/installed links become1,244/1,298; cumulative first-time typed166, new-target installed/native7/0 and498live/499frozen dispositions remain separate. Full public unique-owner denominator remains unknown and all four milestones remain open."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/matrix-decomposition-inputs-20261209.json": "96d9e12e42fb07fc7b6f6f620997bd15996376a6763be283e4deaeedbd4a029f",
+    "external-evidence/external-evidence/matrix-decomposition-contract-selection-20261209.json": "bb8e181e8fc24db9619097e4941b061f7d412b916c4dcd92c545480f8e844048",
+    "external-evidence/external-evidence/matrix-decomposition-contract-selection-review-20261209.json": "eed519289cdd8cbba0b01c5d5b89de67b4ce5678a1c727f42691edea27135bc2",
+    "external-evidence/matrix-decomposition-native-execution-review-20261209.json": "411cbd18aad58db0e72b73da2659592248a536600a7405e73b994da517dcd1b8",
+    "external-evidence/matrix-decomposition-native-run-result-20261209.json": "8a64acf2051ae8858b628df4ef61c5a77c25d78c41023c9adcb86b9b2be09734",
+    "external-evidence/matrix-decomposition-installed-execution-review-20261209.json": "2ce42195a0e0f0d7edcdd8f29e02a601b675a3e2a782dfcf3bbf7f1b2cfddb7c",
+    "external-evidence/matrix-decomposition-installed-inputs-20261209.json": "35854e8ce0179201b9693283d7cd12e094b649fc139d8323c4f508d3a55ddf6b",
+    "external-evidence/matrix-decomposition-installed-20261209/report.json": "038f65daa039ee228b2f21e1179e9b0c22ab70677e03bc10f170a2233779947a",
+    "external-evidence/matrix-decomposition-installed-20261209/stdout": "29c81dd8a6ac8764df365633213190f0d2734c1cc5a32fdaaae0113971811dd3",
+    "external-evidence/matrix-decomposition-installed-20261209/stderr": "c40fe4b3ff9062b0f05aa91a21f5e24f13d264346c62c6a0bb5cac92e5a05ef1",
+    "external-evidence/matrix-decomposition-installed-20261209/process.json": "fe753b92784d83a150f680a12f465fddb7b0ecea055a365f492897d56f11e3ad",
+    "external-evidence/run_matrix_decomposition_native.py": "fcb2357aae3da8a527d5b7fbc7b3aa3221fde88ed094efade28677f27408f224",
+    "external-evidence/run_matrix_decomposition_installed.py": "8e6f01a1678cf032b3bfa6a0c5050e785478192ab93cd6893cda91977d783e52",
+    "external-evidence/external-evidence/current-ui-annotation-contract-prerequisites-20261209.json": "bebf258344dd4335cc8244c4e5d727092af02942cddaa7c37f0c3a9ea1d97b9a",
+    "external-evidence/annotation-precision-exact-owner-outcome-20261209.json": "dac9b8f384c91996aea2f3d49e4145e79719951c5cde779337fbcca621c263f4",
+    "external-evidence/volume-integer-extrema-generation-comparison-20261209.json": "dff99f4d62b66180e2c77189f11cd9e54587cbb21c31e0c6c64faf3b29649153",
+    "external-evidence/volume-integer-extrema-final-installed-20261209/report.json": "ec4ba094e3d7aab6984d57d7cae690a13ae5cc50e54ff2828cfd056ddc2022de",
+    "external-evidence/volume-integer-extrema-default-installed-20261209/report.json": "9c30767cddc2fad363e55e226678a2b5d09d15741e9226f7b9b1fd942036ba3d",
+    "external-evidence/matrix-decomposition-task-outcome-snapshot-20261209.json": "762f3db7b7611fac05dceda5fe9a56ca78b9b89ec8d0ba92b6d892e57085a926",
+    "external-evidence/matrix-decomposition-15f658919c0847538b7ea367f142e9c1/native.json": "9769c6ef295ecfb87ca94abb0be74573667d61f1115a0b1c9cad26d79af0d9b3",
+    "external-evidence/matrix-decomposition-15f658919c0847538b7ea367f142e9c1/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/matrix-decomposition-15f658919c0847538b7ea367f142e9c1/receipt.json": "5686fdad1d19ded2b2f5587c1e2ca9697deb4d737c8e076de30a9992e1d105be"
+  },
+  "next_action": "Reassess a concrete primary-supported public annotation/precision defect or owner-producing inventory boundary before another usage family. Keep exact current/source contracts and expected edits or missing evidence explicit; no generic census or inherited typing credit. Full unique public denominator remains unknown and four milestones open. Continue direct public hou/pdg work autonomously, sole writer, medium review, one two-core Hython child/8 GiB gate, managed own-wheel validation and linear draft chain; no merge or new third-party dependency."
+}

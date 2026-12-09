@@ -4703,3 +4703,22 @@ This closes only that directory's own-export question. It does not show the comp
 Bounded follow-up source inspection traces the null-library callback lookup through the immediate loader helper to dlsym. The installed manual permits dependency-tree resolution; this is a concrete reason own-export absence cannot establish callback absence. No additional library, dependency tree or cache was inspected.
 
 Resume: The exact shipped-root own-export and immediate dependency-lookup questions are now recorded. Before another usage family, select only a concrete primary-supported public annotation/discovery contract and compare its current declaration. Retained exact10owner extrema family has no supported remaining edit. The known openColorEditor options=None question still needs normal graphical acceptance; its fifth options parameter is already annotated and earns no new typing. Full unique public inventory remains OPEN/unknown; do not treat UI/Tractor as proof all unknown work is blocked, and do not repeat the root symbol pass, loaded census or hook.
+
+
+### Check matrix translation, scale and shear results
+
+Three already typed public Matrix4 getters gain three native and three actual installed links. New typing, existing-signature improvement and discovery deltas are zero; cumulative first-time typed owners remains 166.
+
+One literal nonuniform affine Matrix4 has diagonal scale 2,3,4 and translation 5,6,7. Six default/explicit-srt zero-pivot calls return Vector3 translation (5,6,7), scale (2,3,4) and shear (0,0,0), under declared absolute tolerance 1e-12 and relative tolerance zero. All sixteen matrix components and both zero pivots remain unchanged in twelve bounded state snapshots. Result components are retained before independent numerical judgments. Constructors/readbacks receive no additional owner credit.
+
+Source wrapper/code/default/provider bindings, immediate /obj children, named PDG contexts, alarm handler, input/source/process custody and licensed endpoint restoration pass. Numeric objects create no scene nodes and require no public close. This is partial preservation, not whole-scene state proof.
+
+One actual installed focused check passes six return assertions and nine checker-only order/pivot exclusions, actual hou provider and 2,165 source/wheel/consumer byte matches. Unchanged reviewed wheel07cb and two retained156-caller installed profiles with26providers including hrecipes.rtypes and RECORD/export evidence are reused; no build/install/generation or full-profile replay. Source-shadow checks are not installed proof.
+
+No general rotation/shear decomposition, negative scale, nonzero pivots, singular matrices, all-order or invalid-native behavior is established. Current source signatures already match the primary SDK, so no annotation edit is justified. The preceding91-file startup export result and immediate dependency-search semantics do not establish actual callbacks or full public inventory. Known UI explicit-None prerequisite remains held; no global absence or all-work-blocked claim.
+
+Historical native/installed links become1,244/1,298; cumulative first-time typed166, new-target installed/native7/0 and498live/499frozen dispositions remain separate. Full public unique-owner denominator remains unknown and all four milestones remain open.
+
+Completed: native owners3/3, returns6/6, input states12/12; actual installed focused check1/1, assertions6/6, checker exclusions9/9, file matches2165/2165. Typing/signature/discovery0; native/installed links+3/+3.
+
+Resume: Reassess a concrete primary-supported public annotation/precision defect or owner-producing inventory boundary before another usage family. Keep exact current/source contracts and expected edits or missing evidence explicit; no generic census or inherited typing credit. Full unique public denominator remains unknown and four milestones open. Continue direct public hou/pdg work autonomously, sole writer, medium review, one two-core Hython child/8 GiB gate, managed own-wheel validation and linear draft chain; no merge or new third-party dependency.
