@@ -23517,7 +23517,7 @@ class AgentLayer:
 
 
         """
-    def bindings(self, transform: int|None = ..., /) -> Tuple[AgentShapeBinding,...]:
+    def bindings(self, transform: int = ..., /) -> Tuple[AgentShapeBinding,...]:
         """
 
         bindings(self, transform = None) -> tuple of hou.AgentShapeBinding
