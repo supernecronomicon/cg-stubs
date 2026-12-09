@@ -26,6 +26,7 @@ _NetworkMovableItemT = TypeVar("_NetworkMovableItemT", bound=NetworkMovableItem)
 _MenuT = TypeVar("_MenuT", bound=QtWidgets.QMenu)
 # Preserve typed dictionary values while requiring string sequences.
 _VariantFallbackValueT = TypeVar("_VariantFallbackValueT", bound=Sequence[str])
+_VerbParmArgT = TypeVar("_VerbParmArgT", bound="OptionMultiArgType | Ramp | Sequence[Mapping[str, OptionMultiArgType | Ramp]]")
 
 # Parm data (hrecipes): brief data is a bare value, a list of per-component values, or, for a
 # ramp or a multiparm, a bare list of its points or of its instances' parm data; full data is a
@@ -6448,7 +6449,7 @@ class Geometry:
     def nearestPrim(self, position: Sequence[float] | Vector3) -> tuple[Prim | None, float, float, float]: ...
 
 class OpVerb:
-    def setParms(self, p: Mapping[str, OptionMultiArgType | Ramp | Sequence[Mapping[str, OptionMultiArgType | Ramp]]]) -> None: ...
+    def setParms(self, p: dict[str, _VerbParmArgT]) -> None: ...
     def parms(self) -> dict[str, _VerbParmValue]: ...
 
 # Only the Sop and Cop categories have verbs; both are plain hou.OpNodeTypeCategory objects.
