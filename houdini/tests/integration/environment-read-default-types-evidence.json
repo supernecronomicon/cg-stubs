@@ -1,0 +1,980 @@
+{
+  "schema": 1,
+  "actor": "root",
+  "role": "pilot",
+  "version": "22.0.508",
+  "task": "Preserve string fallback types for environment reads",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/653",
+  "passed": true,
+  "source_revision": "17f663d0914d39b9d7b55d7fe0f87e5fb41a0942",
+  "selected_public_owners": [
+    "hou.getenv",
+    "hou.getEnvConfigValue"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "9e9b26a47dd7301e573b8df8fb6e2febccf59195fcc35424a4c551b7ad96c160",
+    "plan_sha256": "083b4ebd2943f080495411d06dddd83d2b813cbfff071b60b204fd8a466b5720",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "Node.children": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "getenv": {
+        "exact_final_builtin_identity": true,
+        "builtin_type": true,
+        "extension_module": true,
+        "registered_name": true,
+        "primary_startup_registration": true
+      },
+      "getEnvConfigValue": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "methods": [],
+    "cleanup": {
+      "environment_unchanged": true,
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "owned_geometries": 0,
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true,
+      "errors": []
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "target_calls_expected": 8,
+    "target_owners_expected": 2,
+    "observations": [
+      {
+        "owner": "hou.getenv",
+        "case": "omitted",
+        "default": null,
+        "default_omitted": true,
+        "return_type": "NoneType",
+        "value": null,
+        "expected_type": "NoneType",
+        "expected_value": null,
+        "passed": true
+      },
+      {
+        "owner": "hou.getenv",
+        "case": "explicit_none",
+        "default": null,
+        "default_omitted": false,
+        "return_type": "NoneType",
+        "value": null,
+        "expected_type": "NoneType",
+        "expected_value": null,
+        "passed": true
+      },
+      {
+        "owner": "hou.getenv",
+        "case": "string_default",
+        "default": "owned-environment-fallback",
+        "default_omitted": false,
+        "return_type": "str",
+        "value": "owned-environment-fallback",
+        "expected_type": "str",
+        "expected_value": "owned-environment-fallback",
+        "passed": true
+      },
+      {
+        "owner": "hou.getenv",
+        "case": "empty_string_default",
+        "default": "",
+        "default_omitted": false,
+        "return_type": "str",
+        "value": "",
+        "expected_type": "str",
+        "expected_value": "",
+        "passed": true
+      },
+      {
+        "owner": "hou.getEnvConfigValue",
+        "case": "omitted",
+        "default": null,
+        "default_omitted": true,
+        "return_type": "NoneType",
+        "value": null,
+        "expected_type": "NoneType",
+        "expected_value": null,
+        "passed": true
+      },
+      {
+        "owner": "hou.getEnvConfigValue",
+        "case": "explicit_none",
+        "default": null,
+        "default_omitted": false,
+        "return_type": "NoneType",
+        "value": null,
+        "expected_type": "NoneType",
+        "expected_value": null,
+        "passed": true
+      },
+      {
+        "owner": "hou.getEnvConfigValue",
+        "case": "string_default",
+        "default": "owned-environment-fallback",
+        "default_omitted": false,
+        "return_type": "str",
+        "value": "owned-environment-fallback",
+        "expected_type": "str",
+        "expected_value": "owned-environment-fallback",
+        "passed": true
+      },
+      {
+        "owner": "hou.getEnvConfigValue",
+        "case": "empty_string_default",
+        "default": "",
+        "default_omitted": false,
+        "return_type": "str",
+        "value": "",
+        "expected_type": "str",
+        "expected_value": "",
+        "passed": true
+      }
+    ],
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "hip_dirty_before": true,
+    "variable_name": "HOUDINI_TYPING_ABSENT_D7F2A88357D540C5A867B6B5D98F3DE8",
+    "fallbacks_passed": true,
+    "diagnostic_limit": "One unique absent unmanaged name, two functions, omitted/None/nonempty/empty defaults. No environment or configuration writes. Existing and managed-variable values are primary-documented only, not sampled. No unrelated environment values are recorded.",
+    "hip_dirty_after": true,
+    "hip_dirty_preserved": true,
+    "input_preservation": {
+      "external-evidence/external-evidence/environment-read-parameter-kind-assessment-20261209.json": {
+        "expected_sha256": "e1452515545d962de9085b8c5fd175a632b29359b66ba6dbe5894925b90bd815",
+        "passed": true,
+        "observed_sha256": "e1452515545d962de9085b8c5fd175a632b29359b66ba6dbe5894925b90bd815"
+      },
+      "external-evidence/environment_read_default_types_native.py": {
+        "expected_sha256": "9e9b26a47dd7301e573b8df8fb6e2febccf59195fcc35424a4c551b7ad96c160",
+        "passed": true,
+        "observed_sha256": "9e9b26a47dd7301e573b8df8fb6e2febccf59195fcc35424a4c551b7ad96c160"
+      },
+      "external-evidence/environment-read-default-types-issue-draft-20261209.md": {
+        "expected_sha256": "b0ecb7533d604a7b989bc732cda860ba4223db250ba90d0c21e4c1a1db78fd8d",
+        "passed": true,
+        "observed_sha256": "b0ecb7533d604a7b989bc732cda860ba4223db250ba90d0c21e4c1a1db78fd8d"
+      },
+      "external-evidence/environment-read-default-types-priority-review-20261209.json": {
+        "expected_sha256": "381df6945e7e9fe19b7354940f77e721441e44c52092a02bca072c3c86987928",
+        "passed": true,
+        "observed_sha256": "381df6945e7e9fe19b7354940f77e721441e44c52092a02bca072c3c86987928"
+      },
+      "external-evidence/environment-read-default-types-issue-readback-20261209.json": {
+        "expected_sha256": "f2079872c8ae7e6974ebfcd944a3a041b06fc72f1f310ba5a346a88ab61f7224",
+        "passed": true,
+        "observed_sha256": "f2079872c8ae7e6974ebfcd944a3a041b06fc72f1f310ba5a346a88ab61f7224"
+      },
+      "external-evidence/external-evidence/post-stamp-environment-default-priority-20261209.json": {
+        "expected_sha256": "af32183ddce8ce24dc584d941f289fac52f4a5f8211eda9634365eab4f2febf0",
+        "passed": true,
+        "observed_sha256": "af32183ddce8ce24dc584d941f289fac52f4a5f8211eda9634365eab4f2febf0"
+      },
+      "houdini/annotations/hou.pyi": {
+        "expected_sha256": "d32981617820d51a61dea7b9a0df3fa011313c6b2a9468278b722899e2710c31",
+        "passed": true,
+        "observed_sha256": "d32981617820d51a61dea7b9a0df3fa011313c6b2a9468278b722899e2710c31"
+      },
+      "houdini/stubs/hou-stubs/__init__.pyi": {
+        "expected_sha256": "84b079e311f1ef0cb1c55cdcf91ba53beca4764e2b582c7c82dfbe519319cd17",
+        "passed": true,
+        "observed_sha256": "84b079e311f1ef0cb1c55cdcf91ba53beca4764e2b582c7c82dfbe519319cd17"
+      },
+      "houdini/annotate/public-integration-map.json": {
+        "expected_sha256": "3fe68d61b70e611911a3d7163bfb8ea70388d76ff419e03ce0b738c50e644538",
+        "passed": true,
+        "observed_sha256": "3fe68d61b70e611911a3d7163bfb8ea70388d76ff419e03ce0b738c50e644538"
+      },
+      "HFS/toolkit/include/HOM/HOM_Module.h": {
+        "expected_sha256": "2cd63b3d38fda3b30f9ef34e2abe61071062c27c5486ee0d11896b4373f39812",
+        "passed": true,
+        "observed_sha256": "2cd63b3d38fda3b30f9ef34e2abe61071062c27c5486ee0d11896b4373f39812"
+      },
+      "houdini/tests/integration/hou_retained_cleanup_native.py": {
+        "expected_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+        "passed": true,
+        "observed_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024"
+      },
+      "HFS/houdini/python3.13libs/hou.py": {
+        "expected_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+        "passed": true,
+        "observed_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "HFS/houdini/python3.13libs/_hou.so": {
+        "expected_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+        "passed": true,
+        "observed_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "HFS/houdini/python3.13libs/_pdg.so": {
+        "expected_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+        "passed": true,
+        "observed_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      },
+      "agent-tools/houdini-licensed-run.py": {
+        "expected_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c",
+        "passed": true,
+        "observed_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c"
+      },
+      "external-evidence/run_ui_prerequisite.py": {
+        "expected_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124",
+        "passed": true,
+        "observed_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124"
+      }
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 14.382952651008964,
+    "plan_sha256": "083b4ebd2943f080495411d06dddd83d2b813cbfff071b60b204fd8a466b5720",
+    "source_revision": "17f663d0914d39b9d7b55d7fe0f87e5fb41a0942",
+    "root": "external-evidence/environment-read-default-types-0cde4b4bfe28497c94eae9937e13a2b8",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "178966edffed61fd358b464ebea3012b91276050cfff01b096b368ea7d2b2b5e",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "122d514e79e16ae635cedae6cc8a8a8a32c044980a07366a618d5dd8bef0f575",
+    "source_input_custody_unchanged": true
+  },
+  "actual_installed_before_state": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/environment-read-default-types-installed-baseline-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/environment_read_default_types_positive.py",
+      "external-evidence/environment_read_default_types_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "84b079e311f1ef0cb1c55cdcf91ba53beca4764e2b582c7c82dfbe519319cd17",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "672c9e7c383257693e9a14e10045c45562cd312c39ebdfe650c405b9a5c4fe70",
+    "diagnostics": [
+      [
+        "environment_read_default_types_negative.py",
+        4,
+        26,
+        "assignment"
+      ],
+      [
+        "environment_read_default_types_negative.py",
+        5,
+        24,
+        "assignment"
+      ],
+      [
+        "environment_read_default_types_negative.py",
+        6,
+        22,
+        "arg-type"
+      ],
+      [
+        "environment_read_default_types_negative.py",
+        7,
+        33,
+        "assignment"
+      ],
+      [
+        "environment_read_default_types_negative.py",
+        8,
+        31,
+        "assignment"
+      ],
+      [
+        "environment_read_default_types_negative.py",
+        9,
+        33,
+        "arg-type"
+      ],
+      [
+        "environment_read_default_types_positive.py",
+        5,
+        5,
+        "assert-type"
+      ],
+      [
+        "environment_read_default_types_positive.py",
+        6,
+        5,
+        "assert-type"
+      ],
+      [
+        "environment_read_default_types_positive.py",
+        9,
+        5,
+        "assert-type"
+      ],
+      [
+        "environment_read_default_types_positive.py",
+        10,
+        5,
+        "assert-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "environment_read_default_types_negative.py",
+        4,
+        26,
+        "assignment"
+      ],
+      [
+        "environment_read_default_types_negative.py",
+        5,
+        24,
+        "assignment"
+      ],
+      [
+        "environment_read_default_types_negative.py",
+        6,
+        22,
+        "arg-type"
+      ],
+      [
+        "environment_read_default_types_negative.py",
+        7,
+        33,
+        "assignment"
+      ],
+      [
+        "environment_read_default_types_negative.py",
+        8,
+        31,
+        "assignment"
+      ],
+      [
+        "environment_read_default_types_negative.py",
+        9,
+        33,
+        "arg-type"
+      ],
+      [
+        "environment_read_default_types_positive.py",
+        5,
+        5,
+        "assert-type"
+      ],
+      [
+        "environment_read_default_types_positive.py",
+        6,
+        5,
+        "assert-type"
+      ],
+      [
+        "environment_read_default_types_positive.py",
+        9,
+        5,
+        "assert-type"
+      ],
+      [
+        "environment_read_default_types_positive.py",
+        10,
+        5,
+        "assert-type"
+      ]
+    ],
+    "positive_assertions_attempted": 8,
+    "positive_assertions_passed": 4,
+    "expected_positive_assert_type_mismatches": 4,
+    "annotation_exclusions": 6,
+    "baseline_expected_failure": true,
+    "notes": [],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "preserved_installed_regressions": {
+      "final": {
+        "report_file": "external-evidence/stamp-value-overloads-final-regression-installed-20261209/report.json",
+        "sha256": "94aa84aab5b7b8353afd5cdeaf9ce4963d8aa1a247dc052f4864f3cc020c98d9",
+        "scope": "Unchanged installed672c wheel, historical160caller26provider2165byte profile; no new execution."
+      },
+      "default": {
+        "report_file": "external-evidence/stamp-value-overloads-default-regression-installed-20261209/report.json",
+        "sha256": "7d8a0e4a201e294ad908e3c2f2d0085180ae855dc5b9054c82029de7477f94ab",
+        "scope": "Unchanged installed672c wheel, historical160caller26provider2165byte profile; no new execution."
+      }
+    },
+    "limits": "Actual installed before-state attempts eight result assertions: four explicit string-default calls are conservatively Optional[str] and fail assert_type(str), while four omitted/None assertions remain correct. Six negative forms remain rejected. This is RED reproduction, not successful string-default installed usage; no source change, installation or native run.",
+    "input_custody_unchanged": true
+  },
+  "actual_installed_focused_result": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/environment-read-default-types-installed-20261209/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/environment_read_default_types_positive.py",
+      "external-evidence/environment_read_default_types_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "1778a71af1cd754214b24bee780cf925075357346c911411c842689f7954cb8a",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "f459e95dd671cb8df9586fd0f3bbe974036d9620588c2363841b2242b7604391",
+    "diagnostics": [
+      [
+        "environment_read_default_types_negative.py",
+        4,
+        26,
+        "assignment"
+      ],
+      [
+        "environment_read_default_types_negative.py",
+        5,
+        24,
+        "assignment"
+      ],
+      [
+        "environment_read_default_types_negative.py",
+        6,
+        5,
+        "call-overload"
+      ],
+      [
+        "environment_read_default_types_negative.py",
+        7,
+        33,
+        "assignment"
+      ],
+      [
+        "environment_read_default_types_negative.py",
+        8,
+        31,
+        "assignment"
+      ],
+      [
+        "environment_read_default_types_negative.py",
+        9,
+        5,
+        "call-overload"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "environment_read_default_types_negative.py",
+        4,
+        26,
+        "assignment"
+      ],
+      [
+        "environment_read_default_types_negative.py",
+        5,
+        24,
+        "assignment"
+      ],
+      [
+        "environment_read_default_types_negative.py",
+        6,
+        5,
+        "call-overload"
+      ],
+      [
+        "environment_read_default_types_negative.py",
+        7,
+        33,
+        "assignment"
+      ],
+      [
+        "environment_read_default_types_negative.py",
+        8,
+        31,
+        "assignment"
+      ],
+      [
+        "environment_read_default_types_negative.py",
+        9,
+        5,
+        "call-overload"
+      ]
+    ],
+    "positive_assertions": 8,
+    "annotation_exclusions": 6,
+    "candidate_existing_signature_improvements": 2,
+    "notes": [
+      "environment_read_default_types_negative.py:6:5: note: Possible overload variants:",
+      "environment_read_default_types_negative.py:6:5: note:     def getenv(str, str, /) -> str",
+      "environment_read_default_types_negative.py:6:5: note:     def getenv(str, None = ..., /) -> str | None",
+      "environment_read_default_types_negative.py:9:5: note: Possible overload variants:",
+      "environment_read_default_types_negative.py:9:5: note:     def getEnvConfigValue(name: str, default_value: str) -> str",
+      "environment_read_default_types_negative.py:9:5: note:     def getEnvConfigValue(name: str, default_value: None = ...) -> str | None"
+    ],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 0,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "preserved_installed_regressions": "Pending recheck on changed wheel; old wheel profiles retained only as history",
+    "limits": "Actual changed own-wheel installed after-state: four explicit string-default assertions infer str and four omitted/None assertions retain str|None; six wrong assignment/default forms refused. Eight result assertions, two actual providers and 2,165 byte matches. Native proof covers one absent unmanaged variable only; present/managed values are primary-documented. Preserved profiles remain pending; static refusals are not native exceptions. package_installations=0 is checker-stage only; the install receipt records one exact own-wheel installation.",
+    "input_custody_unchanged": true
+  },
+  "installation": {
+    "actor": "root",
+    "role": "pilot",
+    "status": "installed",
+    "authority": "Standing human authorization for generated local Houdini stubs in existing managed uv test environments; no third-party dependency selection.",
+    "wheel_sha256": "f459e95dd671cb8df9586fd0f3bbe974036d9620588c2363841b2242b7604391",
+    "managed_interpreter": "external-evidence/candidate/houdini/.venv/bin/python",
+    "environment_root": "external-evidence/candidate/houdini/.venv",
+    "include_system_site_packages": false,
+    "operator_text": "You should not ever have to ask me to install the packages that you produce a dynamic environment tool.",
+    "before": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "previous_wheel_sha256": "672c9e7c383257693e9a14e10045c45562cd312c39ebdfe650c405b9a5c4fe70",
+    "previous_wheel_consumer_byte_matches": 2165,
+    "command": [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--offline",
+      "--no-deps",
+      "--no-python-downloads",
+      "--reinstall-package",
+      "types-houdini",
+      "external-evidence/environment-read-default-types-wheel-20261209/types_houdini-22.0.508.2-py3-none-any.whl"
+    ],
+    "returncode": 0,
+    "after": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "destination_identity_and_other_packages_unchanged": true,
+    "wheel_hash_unchanged": true,
+    "validation_passed": true,
+    "focused_report_sha256": "c7de1697c75d4e9562d7e9b759ef7e13d91bca7f56d0aac2f00a577ff70a87e5",
+    "current_next_action": "Run the two reviewed preserved installed profiles on this changed wheel; no further native run."
+  },
+  "wheel_checks": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "wheel": "external-evidence/environment-read-default-types-wheel-20261209/types_houdini-22.0.508.2-py3-none-any.whl",
+    "wheel_sha256": "f459e95dd671cb8df9586fd0f3bbe974036d9620588c2363841b2242b7604391",
+    "source_revision": "17f663d0914d39b9d7b55d7fe0f87e5fb41a0942",
+    "source_branch": "houdini/environment-read-default-types",
+    "outputs": {
+      "overlay": {
+        "relative": "annotations/hou.pyi",
+        "before": "external-evidence/environment-read-default-types-wheel-20261209/overlay-before.pyi",
+        "before_sha256": "d32981617820d51a61dea7b9a0df3fa011313c6b2a9468278b722899e2710c31",
+        "candidate": "external-evidence/environment-read-default-types-wheel-20261209/overlay-candidate.pyi",
+        "candidate_sha256": "914333c2ee132887806c770ad5a2bff9057c858d962c0b978c0505e4266093c7",
+        "only_two_existing_owners_overloads_changed": true
+      },
+      "shipped": {
+        "relative": "stubs/hou-stubs/__init__.pyi",
+        "before": "external-evidence/environment-read-default-types-wheel-20261209/shipped-before.pyi",
+        "before_sha256": "84b079e311f1ef0cb1c55cdcf91ba53beca4764e2b582c7c82dfbe519319cd17",
+        "candidate": "external-evidence/environment-read-default-types-wheel-20261209/shipped-candidate.pyi",
+        "candidate_sha256": "1778a71af1cd754214b24bee780cf925075357346c911411c842689f7954cb8a",
+        "only_two_existing_owners_overloads_changed": true
+      }
+    },
+    "packaged_files": 2165,
+    "RECORD_entries_verified": 2168,
+    "changed_members": [
+      "hou-stubs/__init__.pyi",
+      "types_houdini-22.0.508.2.dist-info/RECORD"
+    ],
+    "all_package_bytes_match_source": true,
+    "selected_overlay_merge_report": "external-evidence/environment-read-default-types-wheel-20261209/overlay-merge-report.json",
+    "selected_overlay_merge_sha256": "8e0fe1890594dc801ab3c9781e7ef6a7abf3526581b691a76514d1d98cbf11d1",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "conditional_existing_signature_improvements": 2,
+    "cumulative_newly_typed": 166,
+    "builds": 1,
+    "installations": 0,
+    "native_runs": 0,
+    "checker_runs": 0,
+    "build_identity": {
+      "executable": "managed-build-environment/bin/python",
+      "prefix": "managed-build-environment",
+      "base_prefix": "managed-cpython/cpython-3.14.8-linux-x86_64-gnu"
+    },
+    "plan_sha256": "d84b1b8b4916e88cdab4facea3e8b89de0704d9e9fcb62c2b21659b243d46b4b",
+    "driver_sha256": "1e27c123a0f3694ae7ce84a0d3dffd39d76b6f10e029aeb06fc4d65825e2b216",
+    "limits": "Two existing public environment getter owners gain correlated string/None-default overloads. Existing parameter kinds, other AST and method documentation preserved. Selected overlay/full-AST proof only; no whole frontend or installed afterstate claim. No first-time typing or managed-variable sampling."
+  },
+  "preserved_installed_profiles": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "profiles": {
+      "final": {
+        "passed": true,
+        "report_file": "external-evidence/environment-read-default-types-final-regression-installed-20261209/report.json",
+        "report_sha256": "0f9a9d599f6abf0c1e5c698409f1888e8a824c251ba6be4076c9bb20e288b277",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 162,
+        "checker_runs": 1,
+        "source_shadow": false
+      },
+      "default": {
+        "passed": true,
+        "report_file": "external-evidence/environment-read-default-types-default-regression-installed-20261209/report.json",
+        "report_sha256": "3e5172d0a65ac1cef4c38be8780e0fd2dffc2a925a33759c7cad9844fba27c4f",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 162,
+        "checker_runs": 1,
+        "source_shadow": false
+      }
+    },
+    "wheel_sha256": "f459e95dd671cb8df9586fd0f3bbe974036d9620588c2363841b2242b7604391",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "property_precision_improvements": 0,
+    "native_runs": 0,
+    "installations": 0,
+    "limits": "Two unchanged caller cohorts rechecked because hou package bytes changed. Focused environment-default proof remains separate; no new method usage or native run credited.",
+    "plan_sha256": "b5711212c7ced72c4c1fd0852521f447b1fadb4566ab8f3ecb2ff6c0b7b68171",
+    "driver_sha256": "71b461a0e93c4496a7065fa7777b0ffa1616b36000e446a111c5b1d2be7dd60c"
+  },
+  "counts": {
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 2,
+    "property_annotation_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 2,
+    "historical_installed_link_delta": 2,
+    "historical_native_links": 1249,
+    "historical_installed_links": 1303,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_native": 0,
+    "new_target_installed": 7,
+    "prior_public_cvar_lookup_domain_precision_projections": 1098,
+    "full_public_unique_owner_denominator": null,
+    "native_runs": 1,
+    "builds": 1,
+    "installations": 1,
+    "checker_runs": 4
+  },
+  "completed_ratios": {
+    "corrected_existing_public_owners": "2/2",
+    "native_fallback_cases": "8/8",
+    "installed_before_state_reproductions": "1/1",
+    "actual_installed_after_state_checks": "1/1",
+    "installed_return_assertions": "8/8",
+    "checker_only_exclusions": "6/6",
+    "actual_focused_provider_paths": "2/2",
+    "source_wheel_installed_files": "2165/2165",
+    "preserved_installed_profiles": "2/2",
+    "caller_keys_per_profile": "162/162",
+    "providers_per_profile": "26/26"
+  },
+  "limits": [
+    "Two existing public owners, hou.getenv and hou.getEnvConfigValue, now correlate a required string fallback with a string result. An omitted or None fallback retains str|None. The final getenv callable is _hou.getenv and remains positional-only; getEnvConfigValue retains its keyword-capable Python wrapper. Other AST, names, parameter order and original documentation/body remain unchanged.",
+    "One native child observed eight cases on one unique absent unmanaged variable: omitted and explicit None defaults returned None; nonempty and empty string defaults returned those strings for each function. No environment or configuration writes, node creation or cooking. In-memory environment equality, immediate scene children, PDG contexts, source/provider identity, process and licensing restoration passed. Present values, managed defaults/clamping and unset-path behavior remain primary documentation rather than sampled native proof.",
+    "The installed old wheel reproduced four false-positive assert_type errors on explicit string fallbacks; four omitted/None assertions were already correct and six unsafe forms were refused. The changed installed wheel accepts all eight assertions and retains six refusals. Integer-default refusals now use call-overload at the call, as independently predicted from the installed checker source before installation; original baseline and rejected prospective oracle are preserved. Static refusals are not native exception observations.",
+    "One meaningful generated local wheel combines both owner corrections. It was built and installed offline without dependencies in the prepared uv-managed consumer with system packages disabled and other distribution versions unchanged. All 2,165 package files agree across source/wheel/consumer and all 2,168 RECORD entries verify. Both preserved profiles pass 162 caller keys and 26 providers each. Selected existing-merger full-AST equivalence passed; no fresh whole-frontend generation claim.",
+    "This improves two existing signatures, with zero first-time typed owners and cumulative first-time owners 166. Two native and two installed historical owner links are admitted only after outcome review. Prior 1,098 cvar lookup-domain projections remain separate; full public unique-owner denominator remains unknown and all four completion milestones stay open.",
+    "The full public inventory retains precise source-only UI/Qt and compiled/lazy/dynamic registration bounds; 9,847 saved callable groups are a finite capture. Retained final builtin metadata disproved unnecessary getenv keyword widening without another probe. The rediscovered HOM extension-registration route already has completed evidence: 91 shipped libraries had no own callback export, 64 loaded handles had negative callback lookups, and 27 absent handles remain unobserved. Reuse those original outcomes; no repeat symbol/loader pass, new owner discovery or complete registration claim follows.",
+    "On resume, derive current receipt facts and compatibility aliases from the actual current task and reports. Classify inherited current fields before writing; unknown current aliases stop reconciliation. Preserve exact operator authority, historical fields and archived preimages. This continues the bounded reviewed writer change; synthetic checks do not establish general recurrence prevention."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/environment-read-default-types-inputs-20261209.json": "083b4ebd2943f080495411d06dddd83d2b813cbfff071b60b204fd8a466b5720",
+    "external-evidence/environment-read-default-types-priority-review-20261209.json": "381df6945e7e9fe19b7354940f77e721441e44c52092a02bca072c3c86987928",
+    "external-evidence/environment-read-default-types-native-execution-review-20261209.json": "8e4002f5aa4c16e008737713f4656919c024b034043cac57a574f939a51fda69",
+    "external-evidence/environment-read-default-types-native-run-result-20261209.json": "cadea05131fec558d4403d1a871566a15fb950a8c378a22ee784809f0316898a",
+    "external-evidence/environment-read-default-types-installed-baseline-inputs-20261209.json": "bf9a44f6934e45860824fb58e654cbbb9a4768d48cae8c1be59c408482d3cfc8",
+    "external-evidence/environment-read-default-types-installed-baseline-review-20261209.json": "187ddba86a035ad6e46e0f6ce5a5fdfc2ae6d55ebf0756201c966428f7c5ad6c",
+    "external-evidence/environment-read-default-types-implementation-inputs-20261209.json": "d84b1b8b4916e88cdab4facea3e8b89de0704d9e9fcb62c2b21659b243d46b4b",
+    "external-evidence/environment-read-default-types-implementation-review-20261209.json": "6005b6e2ca6834409c3a270d319c3f7e32abe91eac2a625404ffb9961ec01bfb",
+    "external-evidence/environment-read-default-types-wheel-checks-20261209.json": "2e3dcb773dd9420f2bf9352aca8ae1f7176c3c8d537a6d7f4aea77b0d1d858da",
+    "external-evidence/environment-read-default-types-installed-inputs-20261209.json": "88942d47e83c75d5bebff77f5a5ab21a9f96f048ef0a6241f0e5314a4a17a8b6",
+    "external-evidence/environment-read-default-types-installed-execution-review-20261209.json": "9ac4dc16746b034072774b3bf1591d9063efb5b158e48dffe1fa1ee9048d17f2",
+    "external-evidence/environment-read-default-types-installed-execution-r2-review-20261209.json": "8b6972ba3e5f0ef416a97af4d22f3274bf46737a2ee451131cf7d65eb67c11e0",
+    "external-evidence/environment-read-default-types-install-20261209.json": "104b7bc5ab115246dc3fc2c42ad66b1db762e81ba1aa9c963ef2523f45304e59",
+    "external-evidence/environment-read-default-types-regressions-inputs-20261209.json": "b5711212c7ced72c4c1fd0852521f447b1fadb4566ab8f3ecb2ff6c0b7b68171",
+    "external-evidence/environment-read-default-types-regressions-execution-review-20261209.json": "d1f547b97c5b094c7b352b9af24d2e7449e96fa7bff8540b26b2ac233157b438",
+    "external-evidence/environment-read-default-types-regressions-outcomes-20261209.json": "e9b33aa02b4ce779176af731c722063c7269923e07c0e130c72af8587d6cb08e",
+    "external-evidence/environment-read-default-types-outcome-review-20261209.json": "8c9b0d1d739af55c8d850ba94ae4973352e4d70246f9027fa88382e477142fd5",
+    "external-evidence/environment-read-default-types-outcome-r2-review-20261209.json": "7d99a37c067d1a774f9e9846d8671853169eb969cadb451eb75dfeccd7fc484f",
+    "external-evidence/environment-read-default-types-0cde4b4bfe28497c94eae9937e13a2b8/native.json": "d2848eb6c45a657eea7dc72942c9e6a89c8e441bb40d73fd7c0a6b8a8cb9c2b8",
+    "external-evidence/environment-read-default-types-0cde4b4bfe28497c94eae9937e13a2b8/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/environment-read-default-types-0cde4b4bfe28497c94eae9937e13a2b8/receipt.json": "122d514e79e16ae635cedae6cc8a8a8a32c044980a07366a618d5dd8bef0f575",
+    "external-evidence/environment-read-default-types-installed-baseline-20261209/report.json": "325c9133bf134e28ad306bdb23078047444aa281a6805df156db419cf2a51b59",
+    "external-evidence/environment-read-default-types-installed-baseline-20261209/stdout": "bfe441ba5236aceee5b39095eaec7ddf3941450717c7a385bd854d970a5b386e",
+    "external-evidence/environment-read-default-types-installed-baseline-20261209/stderr": "f19fa9e319cbb857b3fb04f955854e0af8afa17f3b90c29a774243f12ffe9889",
+    "external-evidence/environment-read-default-types-installed-baseline-20261209/process.json": "17ec5914bb9ed8ea20d6d8d18f1be6beabb314a641ea48a49a87c4c4c80f3983",
+    "external-evidence/environment-read-default-types-installed-20261209/report.json": "c7de1697c75d4e9562d7e9b759ef7e13d91bca7f56d0aac2f00a577ff70a87e5",
+    "external-evidence/environment-read-default-types-installed-20261209/stdout": "61d24694f29bf08362cc0eefe2f669edb9ef5c2deb89c28bd93adf09edd8a470",
+    "external-evidence/environment-read-default-types-installed-20261209/stderr": "09872d28990fdbb51df8e96f58b26167f7e5706b1de2dfd330a5b4a93d1d8e87",
+    "external-evidence/environment-read-default-types-installed-20261209/process.json": "07b441e7fdf67b9d24f976ead2f61ea4914de5bfa3ea4ffc34f27682a345b7f3",
+    "external-evidence/environment-read-default-types-final-regression-installed-20261209/report.json": "0f9a9d599f6abf0c1e5c698409f1888e8a824c251ba6be4076c9bb20e288b277",
+    "external-evidence/environment-read-default-types-final-regression-installed-20261209/installed-callers.stdout": "08ec0a77f60054f63c3f6890bf4f1219b8d9c2673e173ee199582ccc77ffe7e6",
+    "external-evidence/environment-read-default-types-final-regression-installed-20261209/installed-callers.stderr": "19f61aae3e605403327759336693e21916634d1d30f18c49f312901970dc7b89",
+    "external-evidence/environment-read-default-types-default-regression-installed-20261209/report.json": "3e5172d0a65ac1cef4c38be8780e0fd2dffc2a925a33759c7cad9844fba27c4f",
+    "external-evidence/environment-read-default-types-default-regression-installed-20261209/installed-callers.stdout": "11e9d31ccd5a776b191fa846a406f7359d15aa68aa7788719a5260a7172bd3f6",
+    "external-evidence/environment-read-default-types-default-regression-installed-20261209/installed-callers.stderr": "7a4090ac871ec475245f71f8db04fbe2c10fac9c47ce0ded44c4d76a147d7c58",
+    "external-evidence/external-evidence/post-stamp-environment-default-priority-20261209.json": "af32183ddce8ce24dc584d941f289fac52f4a5f8211eda9634365eab4f2febf0",
+    "external-evidence/environment-read-default-types-wheel-20261209/overlay-merge-report.json": "8e0fe1890594dc801ab3c9781e7ef6a7abf3526581b691a76514d1d98cbf11d1",
+    "external-evidence/implement_environment_read_default_types.py": "1e27c123a0f3694ae7ce84a0d3dffd39d76b6f10e029aeb06fc4d65825e2b216",
+    "external-evidence/check_environment_read_overlays.py": "4469d988d5a2f39d2a1bff846fd280ad8695712c499ef081e27aa429bfc9305d",
+    "external-evidence/project_environment_read_overloads.py": "24194221f0bd2b5c04674c03fad3617f7b34215eba7e404dc2ad436f606e7418",
+    "external-evidence/external-evidence/environment-read-parameter-kind-assessment-20261209.json": "e1452515545d962de9085b8c5fd175a632b29359b66ba6dbe5894925b90bd815",
+    "external-evidence/external-evidence/hou-finish-import-registration-source-lead-20261209.json": "a04ba39a7f5cbb453dd379e25e548ad1d18e2c51536d47bb17d355e48b873beb",
+    "external-evidence/external-evidence/node-type-lookup-correlation-source-lead-20261209.json": "ebf50b0655b63a21222c0cf7a0a9a1b2ee6e3a8013e574a07a78efdd6345ab81",
+    "external-evidence/startup-hom-extension-exports-task-20261209.json": "7ec97f58bd59e4c4ef97d613597354bcacbee1f829cb7dec7cf2adecae5555a5",
+    "external-evidence/startup-loaded-callback-task-20261209.json": "1098513d4b9c645afd5b5899e30031758d12954f565886dc0470f053d1066f33",
+    "external-evidence/install_and_check_environment_read_default_types.py": "274df45a8e287f50b416b0868cb6a7b6eeea91d0972d9783b40b3a9253775146",
+    "external-evidence/run_environment_read_default_types_regressions.py": "71b461a0e93c4496a7065fa7777b0ffa1616b36000e446a111c5b1d2be7dd60c",
+    "external-evidence/record_environment_read_default_types.py": "62ac8b4953d5b56adf4827d171acd19a42736632e91bd77676e8277b5c8d0a2d",
+    "external-evidence/environment_read_default_types_native.py": "9e9b26a47dd7301e573b8df8fb6e2febccf59195fcc35424a4c551b7ad96c160",
+    "external-evidence/environment_read_default_types_positive.py": "9f62b55a86119ceadac10d2aefcb489f3ec72cbb2fdfcdfcbbb45703af60386b",
+    "external-evidence/environment_read_default_types_negative.py": "dcf6f5b9b193f986c7724abb5325ed8f2480e1d8c7892708c5e0c6c3ca072402"
+  },
+  "next_action": "Before another usage family, the sole medium reviewer assesses the exact hou.nodeType category/name argument correlation against two primary overloads, current source and retained final builtin metadata. No narrowing or new native run is admitted by this delivery; preserve actual accepted forms. Reuse completed startup symbol and loaded-handle evidence without rerunning. Preserve the conditional normal-UI options question and unavailable Tractor runtime prerequisite. The saved 9,847 callable groups are not the full public unique-owner denominator; all four completion milestones remain open. No generic census, metric-only signature edits, dependency expansion or unchanged native probes."
+}

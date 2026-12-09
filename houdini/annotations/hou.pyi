@@ -7930,3 +7930,17 @@ class Vector4:
 
 class Quaternion:
     def __len__(self) -> Literal[4]: ...
+
+
+@replace
+@typing.overload
+def getenv(name: str, default_value: str, /) -> str: ...
+@replace
+@typing.overload
+def getenv(name: str, default_value: None = None, /) -> str | None: ...
+@replace
+@typing.overload
+def getEnvConfigValue(name: str, default_value: str) -> str: ...
+@replace
+@typing.overload
+def getEnvConfigValue(name: str, default_value: None = None) -> str | None: ...
