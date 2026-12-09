@@ -27352,7 +27352,7 @@ class ButtonParmTemplate(ParmTemplate):
 
     """
     thisown: bool
-    def __init__(self, name: str, label: str, menu_items: Sequence[str] = ..., menu_labels: Sequence[str] = ..., icon_names: Sequence[str] = ..., item_generator_script: str|None = ..., item_generator_script_language: EnumValue[scriptLanguage]|None = ..., menu_type: EnumValue[hou.menuType] = ..., menu_use_token: bool = ..., disable_when: str|None = ..., is_hidden: bool = ..., is_label_hidden: bool = ..., join_with_next: bool = ..., help: str = ..., script_callback: str|None = ..., script_callback_language: EnumValue[scriptLanguage] = ..., tags: Mapping[str, str] = ..., conditionals: Mapping[EnumValue[parmCondType], str] = ...) -> None:
+    def __init__(self, name: str, label: str, menu_items: Sequence[str]=..., menu_labels: Sequence[str]=..., icon_names: Sequence[str]=..., item_generator_script: str | None=..., item_generator_script_language: EnumValue[scriptLanguage] | None=..., menu_type: EnumValue[hou.menuType]=..., menu_use_token: bool=..., disable_when: str | None=..., is_hidden: bool=..., is_label_hidden: bool=..., join_with_next: bool=..., help: str=..., script_callback: str | None=..., script_callback_language: EnumValue[scriptLanguage]=..., tags: dict[str, str]=..., conditionals: Mapping[EnumValue[parmCondType], str]=...) -> None:
         """
 
         __init__(self, name, label, menu_items=(), menu_labels=(),
@@ -39938,7 +39938,7 @@ class FolderParmTemplate(ParmTemplate):
 
     """
     thisown: bool
-    def __init__(self, name: str, label: str, parm_templates: Sequence[ParmTemplate] = ..., folder_type: EnumValue[hou.folderType] = ..., default_value: int = ..., is_hidden: bool = ..., ends_tab_group: bool = ..., script_callback: str|None = ..., script_callback_language: EnumValue[scriptLanguage] = ..., tags: Mapping[str, str] = ..., conditionals: Mapping[EnumValue[parmCondType], str] = ..., tab_conditionals: Mapping[EnumValue[parmCondType], str] = ...) -> None:
+    def __init__(self, name: str, label: str, parm_templates: Sequence[ParmTemplate]=..., folder_type: EnumValue[hou.folderType]=..., default_value: int=..., is_hidden: bool=..., ends_tab_group: bool=..., script_callback: str | None=..., script_callback_language: EnumValue[scriptLanguage]=..., tags: dict[str, str]=..., conditionals: Mapping[EnumValue[parmCondType], str]=..., tab_conditionals: Mapping[EnumValue[parmCondType], str]=...) -> None:
         """
 
         __init__(name, label, parm_templates=(),
@@ -60356,7 +60356,7 @@ class IntParmTemplate(ParmTemplate):
 
     """
     thisown: bool
-    def __init__(self, name: str, label: str, num_components: int, default_value: Sequence[int] = ..., min: int = ..., max: int = ..., min_is_strict: bool = ..., max_is_strict: bool = ..., look: EnumValue[parmLook] = ..., naming_scheme: EnumValue[parmNamingScheme] = ..., menu_items: Sequence[str] = ..., menu_labels: Sequence[str] = ..., icon_names: Sequence[str] = ..., item_generator_script: str|None = ..., item_generator_script_language: EnumValue[scriptLanguage]|None = ..., menu_type: EnumValue[hou.menuType] = ..., disable_when: str|None = ..., is_hidden: bool = ..., is_label_hidden: bool = ..., join_with_next: bool = ..., help: str|None = ..., script_callback: str|None = ..., script_callback_language: EnumValue[scriptLanguage] = ..., tags: Mapping[str, str] = ..., conditionals: Mapping[EnumValue[parmCondType], str] = ..., default_expression: Sequence[str] = ..., default_expression_language: Sequence[EnumValue[scriptLanguage]] = ..., menu_use_token: bool = ...) -> None:
+    def __init__(self, name: str, label: str, num_components: int, default_value: Sequence[int]=..., min: int=..., max: int=..., min_is_strict: bool=..., max_is_strict: bool=..., look: EnumValue[parmLook]=..., naming_scheme: EnumValue[parmNamingScheme]=..., menu_items: Sequence[str]=..., menu_labels: Sequence[str]=..., icon_names: Sequence[str]=..., item_generator_script: str | None=..., item_generator_script_language: EnumValue[scriptLanguage] | None=..., menu_type: EnumValue[hou.menuType]=..., disable_when: str | None=..., is_hidden: bool=..., is_label_hidden: bool=..., join_with_next: bool=..., help: str | None=..., script_callback: str | None=..., script_callback_language: EnumValue[scriptLanguage]=..., tags: dict[str, str]=..., conditionals: Mapping[EnumValue[parmCondType], str]=..., default_expression: Sequence[str]=..., default_expression_language: Sequence[EnumValue[scriptLanguage]]=..., menu_use_token: bool=...) -> None:
         """
 
         __init__(self, name, label, num_components, default_value=(), min=0,
@@ -61834,7 +61834,7 @@ class LabelParmTemplate(ParmTemplate):
 
     """
     thisown: bool
-    def __init__(self, name: str, label: str, column_labels: Sequence[str] = ..., label_parm_type: EnumValue[hou.labelParmType] = ..., is_hidden: bool = ..., is_label_hidden: bool = ..., join_with_next: bool = ..., help: str|None = ..., tags: Mapping[str, str] = ..., conditionals: Mapping[EnumValue[parmCondType], str] = ...) -> None:
+    def __init__(self, name: str, label: str, column_labels: Sequence[str]=..., label_parm_type: EnumValue[hou.labelParmType]=..., is_hidden: bool=..., is_label_hidden: bool=..., join_with_next: bool=..., help: str | None=..., tags: dict[str, str]=..., conditionals: Mapping[EnumValue[parmCondType], str]=...) -> None:
         """
 
         __init__(self, name, label, column_labels=(), is_hidden=False,
@@ -67166,7 +67166,7 @@ class MenuParmTemplate(ParmTemplate):
 
     """
     thisown: bool
-    def __init__(self, name: str, label: str, menu_items: Sequence[str], menu_labels: Sequence[str] = ..., default_value: int = ..., icon_names: Sequence[str] = ..., item_generator_script: str = ..., item_generator_script_language: EnumValue[scriptLanguage]|None = ..., menu_type: EnumValue[hou.menuType] = ..., disable_when: str|None = ..., is_hidden: bool = ..., is_label_hidden: bool = ..., join_with_next: bool = ..., help: str|None = ..., script_callback: str|None = ..., script_callback_language: EnumValue[scriptLanguage] = ..., tags: Mapping[str, str] = ..., conditionals: Mapping[EnumValue[parmCondType], str] = ..., default_expression: str = ..., default_expression_language: EnumValue[scriptLanguage] = ..., store_default_value_as_string: bool = ..., menu_use_token: bool = ..., is_button_strip: bool = ..., strip_uses_icons: bool = ..., is_button: bool = ...) -> None:
+    def __init__(self, name: str, label: str, menu_items: Sequence[str], menu_labels: Sequence[str]=..., default_value: int=..., icon_names: Sequence[str]=..., item_generator_script: str=..., item_generator_script_language: EnumValue[scriptLanguage] | None=..., menu_type: EnumValue[hou.menuType]=..., disable_when: str | None=..., is_hidden: bool=..., is_label_hidden: bool=..., join_with_next: bool=..., help: str | None=..., script_callback: str | None=..., script_callback_language: EnumValue[scriptLanguage]=..., tags: dict[str, str]=..., conditionals: Mapping[EnumValue[parmCondType], str]=..., default_expression: str=..., default_expression_language: EnumValue[scriptLanguage]=..., store_default_value_as_string: bool=..., menu_use_token: bool=..., is_button_strip: bool=..., strip_uses_icons: bool=..., is_button: bool=...) -> None:
         '''
 
         __init__(self, name, label, menu_items, menu_labels=(), default_value=0,
@@ -85479,7 +85479,7 @@ class StringParmTemplate(ParmTemplate):
 
     """
     thisown: bool
-    def __init__(self, name: str, label: str, num_components: int, default_value: Sequence[str] = ..., naming_scheme: EnumValue[parmNamingScheme] = ..., string_type: EnumValue[stringParmType] = ..., file_type: EnumValue[hou.fileType] = ..., menu_items: Sequence[str] = ..., menu_labels: Sequence[str] = ..., icon_names: Sequence[str] = ..., item_generator_script: str|None = ..., item_generator_script_language: EnumValue[scriptLanguage]|None = ..., menu_type: EnumValue[hou.menuType] = ..., disable_when: str|None = ..., is_hidden: bool = ..., is_label_hidden: bool = ..., join_with_next: bool = ..., help: str|None = ..., script_callback: str|None = ..., script_callback_language: EnumValue[scriptLanguage] = ..., tags: Mapping[str, str] = ..., conditionals: Mapping[EnumValue[parmCondType], str] = ..., default_expression: Sequence[str] = ..., default_expression_language: Sequence[EnumValue[scriptLanguage]] = ...) -> None:
+    def __init__(self, name: str, label: str, num_components: int, default_value: Sequence[str]=..., naming_scheme: EnumValue[parmNamingScheme]=..., string_type: EnumValue[stringParmType]=..., file_type: EnumValue[hou.fileType]=..., menu_items: Sequence[str]=..., menu_labels: Sequence[str]=..., icon_names: Sequence[str]=..., item_generator_script: str | None=..., item_generator_script_language: EnumValue[scriptLanguage] | None=..., menu_type: EnumValue[hou.menuType]=..., disable_when: str | None=..., is_hidden: bool=..., is_label_hidden: bool=..., join_with_next: bool=..., help: str | None=..., script_callback: str | None=..., script_callback_language: EnumValue[scriptLanguage]=..., tags: dict[str, str]=..., conditionals: Mapping[EnumValue[parmCondType], str]=..., default_expression: Sequence[str]=..., default_expression_language: Sequence[EnumValue[scriptLanguage]]=...) -> None:
         """
 
         __init__(self, name, label, num_components, default_value=(),
@@ -87566,7 +87566,7 @@ class ToggleParmTemplate(ParmTemplate):
 
     """
     thisown: bool
-    def __init__(self, name: str, label: str, default_value: bool = ..., disable_when: str|None = ..., is_hidden: bool = ..., is_label_hidden: bool = ..., join_with_next: bool = ..., help: str|None = ..., script_callback: str|None = ..., script_callback_language: EnumValue[scriptLanguage] = ..., tags: Mapping[str, str] = ..., conditionals: Mapping[EnumValue[parmCondType], str] = ..., default_expression: str = ..., default_expression_language: EnumValue[scriptLanguage] = ...) -> None:
+    def __init__(self, name: str, label: str, default_value: bool=..., disable_when: str | None=..., is_hidden: bool=..., is_label_hidden: bool=..., join_with_next: bool=..., help: str | None=..., script_callback: str | None=..., script_callback_language: EnumValue[scriptLanguage]=..., tags: dict[str, str]=..., conditionals: Mapping[EnumValue[parmCondType], str]=..., default_expression: str=..., default_expression_language: EnumValue[scriptLanguage]=...) -> None:
         '''
 
         __init__(self, name, label, default_value=False, disable_when=None,
