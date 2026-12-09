@@ -1,0 +1,913 @@
+{
+  "schema": 1,
+  "actor": "root",
+  "role": "pilot",
+  "version": "22.0.508",
+  "task": "Check dictionary inputs when creating float parameters",
+  "issue_url": "https://github.com/supernecronomicon/cg-stubs/issues/697",
+  "passed": true,
+  "source_revision": "7e92855b0de3a0c5bef6983fd200fea3ad5c1d1b",
+  "selected_public_owners": [
+    "hou.FloatParmTemplate.__init__"
+  ],
+  "native": {
+    "actor": "root",
+    "role": "pilot",
+    "complete": true,
+    "exercise_sha256": "6594d15821557c3df3a1f067492ca60597d7acc0ef343fca02225166bffef23b",
+    "plan_sha256": "ccfc06f9e69cec8a39861f26875acf9bf8f9424e0d8044f83e878d5d85ee1c6d",
+    "actual_providers": {
+      "hou": {
+        "path": "HFS/houdini/python3.13libs/hou.py",
+        "sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67"
+      },
+      "_hou": {
+        "path": "HFS/houdini/python3.13libs/_hou.so",
+        "sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8"
+      },
+      "_pdg": {
+        "path": "HFS/houdini/python3.13libs/_pdg.so",
+        "sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5"
+      }
+    },
+    "source_bindings": {
+      "FloatParmTemplate.__init__": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      },
+      "FloatParmTemplate_swiginit": {
+        "builtin_target": true
+      },
+      "ParmTemplate.tags": {
+        "exact_function": true,
+        "globals_are_hou": true,
+        "extension_binding": true,
+        "defaults": true,
+        "no_closure": true,
+        "source_code": true,
+        "builtin_target": true
+      }
+    },
+    "observations": [
+      {
+        "label": "dictionary",
+        "argument_kind": "builtins.dict",
+        "expectation": "required_return",
+        "same_entry_control": {
+          "typing_tag_marker": "constructor-contract"
+        },
+        "observed_kind": "return",
+        "return_kind": "hou.FloatParmTemplate",
+        "tag_readback_binding": {
+          "exact_bound_method": true,
+          "same_receiver": true,
+          "declared_function": true
+        },
+        "tags": {
+          "typing_tag_marker": "constructor-contract"
+        },
+        "exact_tag_readback": true,
+        "return_capture": {
+          "type": "hou.FloatParmTemplate",
+          "tags": {
+            "typing_tag_marker": "constructor-contract"
+          },
+          "complete": true
+        },
+        "input_preserved": true
+      },
+      {
+        "label": "dictionary_subclass",
+        "argument_kind": "__main__.main.<locals>.TagDictionary",
+        "expectation": "required_return",
+        "same_entry_control": {
+          "typing_tag_marker": "constructor-contract"
+        },
+        "observed_kind": "return",
+        "return_kind": "hou.FloatParmTemplate",
+        "tag_readback_binding": {
+          "exact_bound_method": true,
+          "same_receiver": true,
+          "declared_function": true
+        },
+        "tags": {
+          "typing_tag_marker": "constructor-contract"
+        },
+        "exact_tag_readback": true,
+        "return_capture": {
+          "type": "hou.FloatParmTemplate",
+          "tags": {
+            "typing_tag_marker": "constructor-contract"
+          },
+          "complete": true
+        },
+        "input_preserved": true
+      },
+      {
+        "label": "read_only_proxy",
+        "argument_kind": "builtins.mappingproxy",
+        "expectation": "observe",
+        "same_entry_control": {
+          "typing_tag_marker": "constructor-contract"
+        },
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exception_module": "builtins",
+        "exception_message": "in method 'new_FloatParmTemplate', argument 18 of type 'std::map< std::string,std::string,std::less< std::string >,std::allocator< std::pair< std::string const,std::string > > > const &'",
+        "input_preserved": true
+      },
+      {
+        "label": "user_dictionary",
+        "argument_kind": "collections.UserDict",
+        "expectation": "observe",
+        "same_entry_control": {
+          "typing_tag_marker": "constructor-contract"
+        },
+        "observed_kind": "exception",
+        "exception_type": "TypeError",
+        "exception_module": "builtins",
+        "exception_message": "in method 'new_FloatParmTemplate', argument 18 of type 'std::map< std::string,std::string,std::less< std::string >,std::allocator< std::pair< std::string const,std::string > > > const &'",
+        "input_preserved": true
+      },
+      {
+        "label": "omitted_default",
+        "argument_kind": "omitted",
+        "expectation": "required_return",
+        "same_entry_control": null,
+        "observed_kind": "return",
+        "return_kind": "hou.FloatParmTemplate",
+        "tag_readback_binding": {
+          "exact_bound_method": true,
+          "same_receiver": true,
+          "declared_function": true
+        },
+        "tags": {},
+        "exact_tag_readback": true,
+        "return_capture": {
+          "type": "hou.FloatParmTemplate",
+          "tags": {},
+          "complete": true
+        }
+      }
+    ],
+    "cleanup": {
+      "scene_preserved": true,
+      "contexts_preserved": true,
+      "hip_dirty_preserved": true,
+      "environment_unchanged": true,
+      "owned_reference_list_cleared": true,
+      "alarm_cancelled": true,
+      "alarm_handler_restored": true,
+      "errors": []
+    },
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "public_owner_discoveries": 0,
+    "target_calls": 5,
+    "scene_mutating_setup_calls": 0,
+    "forbidden_process_attempts": [],
+    "runtime_version": "22.0.508",
+    "constructor_binding": {
+      "public_class": true,
+      "public_module": true,
+      "public_name": true,
+      "exact_declared_init": true
+    },
+    "setup_calls": 0,
+    "all_supplied_inputs_preserved": true,
+    "successful_returns": 3,
+    "TypeError_refusals": 2,
+    "mapping_observations": {
+      "read_only_proxy": "exception",
+      "user_dictionary": "exception"
+    },
+    "broad_mapping_acceptance_observed": false,
+    "annotation_mismatch_confirmed": true,
+    "diagnostic_conclusive": true,
+    "diagnostic_limit": "Five exact public FloatParmTemplate constructions: identical string entries supplied as dictionary, dictionary subclass, MappingProxyType and UserDict plus separate omitted-tags default. Dict/subclass/default are required successful controls with exact public object type and tags readback; both non-dict mapping outcomes observed independently. Acceptance falsifies proposed dictionary-only narrowing. Constructor objects are target returns, not direct observations of __init__ None return. Zero setup constructors, no other constructor parameter contract, all Mapping implementations, scene, GUI, cook or new discovery claim.",
+    "input_preservation": {
+      "houdini/annotations/hou.pyi": {
+        "expected_sha256": "a6d5bc5caa34939384a5c2f35b8bae71e1364a648713e649157b23feb79499f9",
+        "observed_sha256": "a6d5bc5caa34939384a5c2f35b8bae71e1364a648713e649157b23feb79499f9",
+        "passed": true
+      },
+      "houdini/stubs/hou-stubs/__init__.pyi": {
+        "expected_sha256": "cb073c0b7ff433e2585042a5470bbbbf9afc8378df7f71bf4ae67141fed35aa0",
+        "observed_sha256": "cb073c0b7ff433e2585042a5470bbbbf9afc8378df7f71bf4ae67141fed35aa0",
+        "passed": true
+      },
+      "repository/docs/adr/0001-houdini-integration.md": {
+        "expected_sha256": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471",
+        "observed_sha256": "2cd14784eba40ffd61e341b38b9b9f8f0ef92ef6b67cd439b0d4597850d71471",
+        "passed": true
+      },
+      "houdini/tests/integration/hou_retained_cleanup_native.py": {
+        "expected_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+        "observed_sha256": "13821f871d2d3550d3bcf09b82605c45323e0e7d5c43d3268061a49d013df024",
+        "passed": true
+      },
+      "external-evidence/float_constructor_tag_mappings_native.py": {
+        "expected_sha256": "6594d15821557c3df3a1f067492ca60597d7acc0ef343fca02225166bffef23b",
+        "observed_sha256": "6594d15821557c3df3a1f067492ca60597d7acc0ef343fca02225166bffef23b",
+        "passed": true
+      },
+      "external-evidence/run_float_constructor_tag_mappings_native.py": {
+        "expected_sha256": "e7568cf7cb494067e728bb77c2bd85e382e12c4c3cf6e811a23ce7e9742419af",
+        "observed_sha256": "e7568cf7cb494067e728bb77c2bd85e382e12c4c3cf6e811a23ce7e9742419af",
+        "passed": true
+      },
+      "external-evidence/run_ui_prerequisite.py": {
+        "expected_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124",
+        "observed_sha256": "4bea7ecb3ccfaba813bffe0a28912fff03e9d295e591d3c0fe3290a9721a1124",
+        "passed": true
+      },
+      "agent-tools/houdini-licensed-run.py": {
+        "expected_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c",
+        "observed_sha256": "de55494d7be0966024d9a37652b980fd5069671415cbcf226c412618b88ff10c",
+        "passed": true
+      },
+      "HFS/toolkit/include/HOM/HOM_FloatParmTemplate.h": {
+        "expected_sha256": "48b3ff368ea3f65ab7216fc08593932ef04df91260f2ed6b4572429310a9797e",
+        "observed_sha256": "48b3ff368ea3f65ab7216fc08593932ef04df91260f2ed6b4572429310a9797e",
+        "passed": true
+      },
+      "HFS/toolkit/include/HOM/HOM_ParmTemplate.h": {
+        "expected_sha256": "98b23a2d38fa185e01dd88c3d1f37c7581fbf904d2fb7d0a0e321c4d21921835",
+        "observed_sha256": "98b23a2d38fa185e01dd88c3d1f37c7581fbf904d2fb7d0a0e321c4d21921835",
+        "passed": true
+      },
+      "external-evidence/external-evidence/float-parm-template-tag-constructor-static-route-assessment-20261210.json": {
+        "expected_sha256": "2301973c22388c39e168d9442cf5b3ce14b5d18ed00a4f26b7e523bf0c894e0a",
+        "observed_sha256": "2301973c22388c39e168d9442cf5b3ce14b5d18ed00a4f26b7e523bf0c894e0a",
+        "passed": true
+      },
+      "external-evidence/external-evidence/float-constructor-tag-mappings-selection-question-20261210.json": {
+        "expected_sha256": "0aa6dbcc527bdbfd83d3aa305bdf7f1f95709356c107b438ba328ef12b76cc89",
+        "observed_sha256": "0aa6dbcc527bdbfd83d3aa305bdf7f1f95709356c107b438ba328ef12b76cc89",
+        "passed": true
+      },
+      "external-evidence/float-constructor-tag-mappings-publication-inputs-20261210.json": {
+        "expected_sha256": "3526e12a37789bd1d60b081b2b4f91bfad86af515da09f1652ca6491b94d109a",
+        "observed_sha256": "3526e12a37789bd1d60b081b2b4f91bfad86af515da09f1652ca6491b94d109a",
+        "passed": true
+      },
+      "external-evidence/float-constructor-tag-mappings-publication-review-20261210.json": {
+        "expected_sha256": "2dd37c55c6bb61dbee648343123547e37ff234eb95b4ce2ebbec2fd51f9dc96e",
+        "observed_sha256": "2dd37c55c6bb61dbee648343123547e37ff234eb95b4ce2ebbec2fd51f9dc96e",
+        "passed": true
+      },
+      "external-evidence/float-constructor-tag-mappings-issue-readback-20261210.json": {
+        "expected_sha256": "f486ece8fdb5db2db7667ec4291447dea42f768ef8992672b25a4533f83cb8ca",
+        "observed_sha256": "f486ece8fdb5db2db7667ec4291447dea42f768ef8992672b25a4533f83cb8ca",
+        "passed": true
+      },
+      "external-evidence/float-constructor-tag-mappings-publication-body-20261210.md": {
+        "expected_sha256": "c44b6270b27d5fbb5b04f79a286b230169cedd710d077d25b367f051fe4fa8be",
+        "observed_sha256": "c44b6270b27d5fbb5b04f79a286b230169cedd710d077d25b367f051fe4fa8be",
+        "passed": true
+      },
+      "HFS/houdini/python3.13libs/hou.py": {
+        "expected_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+        "observed_sha256": "7cab19b2ee847dedb02a3741460017fde89d5949d253ab084160eb38b975ee67",
+        "passed": true
+      },
+      "HFS/houdini/python3.13libs/_hou.so": {
+        "expected_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+        "observed_sha256": "08103235261f0abc108a70503d275c5237505fe2e52376e8c196ed469b45aff8",
+        "passed": true
+      },
+      "HFS/houdini/python3.13libs/_pdg.so": {
+        "expected_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+        "observed_sha256": "3fbe4c02dca63716ce1ff0da5037db3be597b33716504f90d211478b8e0289f5",
+        "passed": true
+      }
+    },
+    "exercise_unchanged": true,
+    "plan_unchanged": true
+  },
+  "owned_process_result": {
+    "timed_out": false,
+    "parent_interrupted": false,
+    "returncode": 0,
+    "owned_group_remaining": [],
+    "endpoint_restoration": {
+      "lock_acquired": true,
+      "restore_command_ok": true,
+      "cloud_endpoint_selected": true,
+      "verified_restoration": true
+    },
+    "cleanup_errors": [],
+    "seconds": 14.840755681041628,
+    "plan_sha256": "ccfc06f9e69cec8a39861f26875acf9bf8f9424e0d8044f83e878d5d85ee1c6d",
+    "source_revision": "7e92855b0de3a0c5bef6983fd200fea3ad5c1d1b",
+    "root": "external-evidence/float-constructor-tag-mappings-d0d8508c051247c38e10dec2d097f689",
+    "complete": true,
+    "native_children_after": [],
+    "source_unchanged": true,
+    "launcher_sha256": "e7568cf7cb494067e728bb77c2bd85e382e12c4c3cf6e811a23ce7e9742419af",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "receipt_sha256": "b2f63c1a4246da746b5fd715fc548accfef8f5033115658b8fbf46740efbf934",
+    "source_input_custody_unchanged": true
+  },
+  "actual_installed_before_state": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/float-constructor-tag-mappings-baseline-installed-20261210/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/float_constructor_tag_mappings_baseline_positive.py",
+      "external-evidence/float_constructor_tag_mappings_baseline_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu"
+    },
+    "include_system_site_packages": false,
+    "wheel_sha256": "850f1b7e012a633895a17b2e569314d379f2fd0b23b3d873ae40003493c9de8b",
+    "source_wheel_consumer_byte_matches": 2165,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "cb073c0b7ff433e2585042a5470bbbbf9afc8378df7f71bf4ae67141fed35aa0",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "provider_errors": [],
+    "diagnostics": [
+      [
+        "float_constructor_tag_mappings_baseline_negative.py",
+        4,
+        49,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "float_constructor_tag_mappings_baseline_negative.py",
+        4,
+        49,
+        "arg-type"
+      ]
+    ],
+    "notes": [],
+    "unparsed_output_lines": [],
+    "positive_return_assertions": 5,
+    "static_argument_refusals": 1,
+    "known_false_rejections": 0,
+    "known_false_acceptances": 0,
+    "non_dict_mapping_static_acceptances": 2,
+    "candidate_false_acceptances": 2,
+    "selected_owners": [
+      "hou.FloatParmTemplate.__init__"
+    ],
+    "checker_runs": 1,
+    "native_runs": 0,
+    "builds": 0,
+    "installations": 0,
+    "source_changes": 0,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "source_shadow": false,
+    "preserved_profiles": {
+      "final": {
+        "report_file": "external-evidence/parm-template-tag-mappings-final-regression-installed-20261210/report.json",
+        "sha256": "4a99eb1790ea0dbf7578506cf04e335ef89c1e51ddc695fe0065ec8a37c1cd2c"
+      },
+      "default": {
+        "report_file": "external-evidence/parm-template-tag-mappings-default-regression-installed-20261210/report.json",
+        "sha256": "52a7a302e480f4b1ccbcbe445e5b978dec21843822fd444301b24cd8c34b7af9"
+      }
+    },
+    "input_custody_unchanged": true,
+    "limits": "Actual installed-before static constructor compatibility only on exact current850f1b7e own wheel. Five FloatParmTemplate assertions cover dictionary, dictionary subclass, MappingProxyType, UserDict and omitted tags; one retained scalar arg-type diagnostic. Two non-dict mapping acceptances are candidate mismatches only, conditional on independent constructor native observations. Native constructor objects do not directly measure __init__ None return; setter results are not transferred. Actual hou+hrecipes providers and2165source/wheel/consumerbytes; two accepted202-key26-provider reports reused. No runtime/package/build/source changes;0new166/fulluniqueunknown4OPEN."
+  },
+  "actual_installed_focused_result": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "returncode": 1,
+    "command": [
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "-I",
+      "-m",
+      "mypy",
+      "--config-file",
+      "external-evidence/pdg-dictionary-setter-mappings-baseline.ini",
+      "--no-incremental",
+      "--cache-dir",
+      "external-evidence/float-constructor-tag-mappings-candidate-installed-20261210/cache",
+      "--show-column-numbers",
+      "--show-error-codes",
+      "--no-pretty",
+      "--no-error-summary",
+      "--verbose",
+      "external-evidence/float_constructor_tag_mappings_positive.py",
+      "external-evidence/float_constructor_tag_mappings_negative.py"
+    ],
+    "consumer_identity": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "include_system_site_packages": false,
+    "providers": {
+      "hou": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi",
+        "sha256": "c0383be51529975ded47bb37ca22dc137ea947b3f27cc703c0f69cd3251ad5bc",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hou-stubs/__init__.pyi (hou)"
+        ]
+      },
+      "hrecipes.rtypes": {
+        "path": "external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi",
+        "sha256": "2b34ff0ed66a753b1a6cbcc95e44776e8fc5ebc2bb4a262b497718f66137e811",
+        "provider_log_lines": [
+          "LOG:  Parsing external-evidence/candidate/houdini/.venv/lib/python3.13/site-packages/hrecipes-stubs/rtypes.pyi (hrecipes.rtypes)"
+        ]
+      }
+    },
+    "source_wheel_consumer_byte_matches": 2165,
+    "wheel_sha256": "b9f937e90ff7aff793c9ab45a15c30417046eaabfa64586313c58aea1fca601f",
+    "diagnostics": [
+      [
+        "float_constructor_tag_mappings_negative.py",
+        6,
+        53,
+        "arg-type"
+      ],
+      [
+        "float_constructor_tag_mappings_negative.py",
+        7,
+        59,
+        "arg-type"
+      ],
+      [
+        "float_constructor_tag_mappings_negative.py",
+        8,
+        49,
+        "arg-type"
+      ]
+    ],
+    "expected_diagnostics": [
+      [
+        "float_constructor_tag_mappings_negative.py",
+        6,
+        53,
+        "arg-type"
+      ],
+      [
+        "float_constructor_tag_mappings_negative.py",
+        7,
+        59,
+        "arg-type"
+      ],
+      [
+        "float_constructor_tag_mappings_negative.py",
+        8,
+        49,
+        "arg-type"
+      ]
+    ],
+    "positive_return_assertions": 3,
+    "static_argument_refusals": 3,
+    "candidate_existing_signature_improvements": 1,
+    "notes": [],
+    "unparsed_output_lines": [],
+    "provider_errors": [],
+    "checker_runs": 1,
+    "package_installations": 1,
+    "source_shadow": false,
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "historical_native_link_delta": 0,
+    "historical_installed_link_delta": 0,
+    "preserved_installed_regressions": "Changed-wheel profiles run below after focused proof; previous wheel proof remains history only.",
+    "limits": "Actual installed static constructor annotation/usage only:3FloatParmTemplate assertions for dictionary/subclass/omitteddefault;3argumentrefusals for MappingProxyType/UserDict/scalar. Five independently observed constructor targets/zero setup reused0native; __init__ None return not directly measured.0new166/conditional1precision/links aftergates. Both changed-wheel204-keyprofiles follow preserving202prior;fulluniqueunknown4OPEN.",
+    "input_custody_unchanged": true
+  },
+  "installation": {
+    "actor": "root",
+    "role": "pilot",
+    "status": "installed",
+    "authority": "Standing human authorization for generated local Houdini stubs in existing managed uv test environments; no third-party dependency selection.",
+    "wheel_sha256": "b9f937e90ff7aff793c9ab45a15c30417046eaabfa64586313c58aea1fca601f",
+    "managed_interpreter": "external-evidence/candidate/houdini/.venv/bin/python",
+    "environment_root": "external-evidence/candidate/houdini/.venv",
+    "include_system_site_packages": false,
+    "operator_text": "You should not ever have to ask me to install the packages that you produce a dynamic environment tool.",
+    "before": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "previous_wheel_sha256": "850f1b7e012a633895a17b2e569314d379f2fd0b23b3d873ae40003493c9de8b",
+    "previous_wheel_consumer_byte_matches": 2165,
+    "command": [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "external-evidence/candidate/houdini/.venv/bin/python",
+      "--offline",
+      "--no-deps",
+      "--no-python-downloads",
+      "--reinstall-package",
+      "types-houdini",
+      "external-evidence/float-constructor-tag-mappings-wheel-20261210/types_houdini-22.0.508.2-py3-none-any.whl"
+    ],
+    "returncode": 0,
+    "after": {
+      "executable": "external-evidence/candidate/houdini/.venv/bin/python",
+      "prefix": "external-evidence/candidate/houdini/.venv",
+      "base_prefix": "managed-cpython/cpython-3.13.15-linux-x86_64-gnu",
+      "other_packages": [
+        [
+          "PyYAML-ft",
+          "8.0.0"
+        ],
+        [
+          "basedpyright",
+          "1.40.2"
+        ],
+        [
+          "libcst",
+          "1.9.0"
+        ],
+        [
+          "mypy",
+          "1.16.1"
+        ],
+        [
+          "mypy_extensions",
+          "1.1.0"
+        ],
+        [
+          "nodejs-wheel-binaries",
+          "24.19.0"
+        ],
+        [
+          "pathspec",
+          "0.12.1"
+        ],
+        [
+          "stubgenlib",
+          "0.3.0"
+        ],
+        [
+          "typeguard",
+          "4.4.4"
+        ],
+        [
+          "typing_extensions",
+          "4.15.0"
+        ]
+      ]
+    },
+    "destination_identity_and_other_packages_unchanged": true,
+    "wheel_hash_unchanged": true,
+    "validation_passed": true,
+    "focused_report_sha256": "36c426e46da8f8ff3c29ecee2d1730d6c30a0e9da1e9a76b042c6ecdff8e213e",
+    "profiles": {
+      "final": {
+        "passed": true,
+        "report_file": "external-evidence/float-constructor-tag-mappings-final-regression-installed-20261210/report.json",
+        "report_sha256": "811b210fd50fd7d9dbc277d117c418f44254d76cbaf2e29837c92ed32f1b9516",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 204,
+        "all202prior_diagnostic_entries_preserved": true,
+        "checker_runs": 1,
+        "source_shadow": false
+      },
+      "default": {
+        "passed": true,
+        "report_file": "external-evidence/float-constructor-tag-mappings-default-regression-installed-20261210/report.json",
+        "report_sha256": "bf12401d406e0217b88f72107b3f525d6e47c7f9fa5070c0f8d51463dd0b6167",
+        "providers": 26,
+        "source_wheel_consumer_files": 2165,
+        "total_caller_keys": 204,
+        "all202prior_diagnostic_entries_preserved": true,
+        "checker_runs": 1,
+        "source_shadow": false
+      }
+    },
+    "current_next_action": "Review source/evidence/map/README and derive current receipt facts once from actual results; deliver child above actual stack tip. Continue full public hou+pdg goal."
+  },
+  "wheel_checks": {
+    "actor": "root",
+    "role": "pilot",
+    "passed": true,
+    "wheel": "external-evidence/float-constructor-tag-mappings-wheel-20261210/types_houdini-22.0.508.2-py3-none-any.whl",
+    "wheel_sha256": "b9f937e90ff7aff793c9ab45a15c30417046eaabfa64586313c58aea1fca601f",
+    "source_revision": "7e92855b0de3a0c5bef6983fd200fea3ad5c1d1b",
+    "source_branch": "houdini/float-constructor-tag-mappings",
+    "outputs": {
+      "overlay": {
+        "relative": "annotations/hou.pyi",
+        "before": "external-evidence/float-constructor-tag-mappings-wheel-20261210/overlay-before.pyi",
+        "before_sha256": "a6d5bc5caa34939384a5c2f35b8bae71e1364a648713e649157b23feb79499f9",
+        "candidate": "external-evidence/float-constructor-tag-mappings-wheel-20261210/overlay-candidate.pyi",
+        "candidate_sha256": "69d969da4f23424875582b3d1f0004fb53d33ee0c62a1876f9cc5aa17ee0a876"
+      },
+      "shipped": {
+        "relative": "stubs/hou-stubs/__init__.pyi",
+        "before": "external-evidence/float-constructor-tag-mappings-wheel-20261210/shipped-before.pyi",
+        "before_sha256": "cb073c0b7ff433e2585042a5470bbbbf9afc8378df7f71bf4ae67141fed35aa0",
+        "candidate": "external-evidence/float-constructor-tag-mappings-wheel-20261210/shipped-candidate.pyi",
+        "candidate_sha256": "c0383be51529975ded47bb37ca22dc137ea947b3f27cc703c0f69cd3251ad5bc"
+      }
+    },
+    "packaged_files": 2165,
+    "RECORD_entries_verified": 2168,
+    "changed_members": [
+      "hou-stubs/__init__.pyi",
+      "types_houdini-22.0.508.2.dist-info/RECORD"
+    ],
+    "all_package_bytes_match_source": true,
+    "selected_overlay_merge_report": "external-evidence/float-constructor-tag-mappings-wheel-20261210/overlay-merge-report.json",
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 0,
+    "conditional_existing_signature_improvements": 1,
+    "cumulative_newly_typed": 166,
+    "builds": 1,
+    "installations": 0,
+    "native_runs": 0,
+    "checker_runs": 0,
+    "build_identity": {
+      "executable": "managed-build-environment/bin/python",
+      "prefix": "managed-build-environment",
+      "base_prefix": "managed-cpython/cpython-3.14.8-linux-x86_64-gnu"
+    },
+    "plan_sha256": "28840e80de04d469512a396e622a427d4a9ae3741aea73447d2d9d6c54d9a0c8",
+    "driver_sha256": "d0f2ec29b2256dfe7706881e38a6deb7874e6c4e13fa4a3a403c9e0baaada262",
+    "limits": "One existing public FloatParmTemplate optional tags Mapping-to-dict precision correction only;0new166. Five constructor targets/zero setup, three exact public object returns and tags readbacks plus two non-dict mapping refusals independently observed. __init__ None return not directly measured. Actual installed-before five constructor assertions and two candidate mapping acceptances reused;0native/checker/install here. Existing merger plus its existing float-sequence postpass preserve every other AST declaration. Two new caller keys, focusedafter/two204-keyprofiles preserving202prior pending; full unique unknown/four milestones open. Other constructors/conditionals excluded."
+  },
+  "preserved_installed_profiles": {
+    "final": {
+      "passed": true,
+      "report_file": "external-evidence/float-constructor-tag-mappings-final-regression-installed-20261210/report.json",
+      "report_sha256": "811b210fd50fd7d9dbc277d117c418f44254d76cbaf2e29837c92ed32f1b9516",
+      "providers": 26,
+      "source_wheel_consumer_files": 2165,
+      "total_caller_keys": 204,
+      "all202prior_diagnostic_entries_preserved": true,
+      "checker_runs": 1,
+      "source_shadow": false
+    },
+    "default": {
+      "passed": true,
+      "report_file": "external-evidence/float-constructor-tag-mappings-default-regression-installed-20261210/report.json",
+      "report_sha256": "bf12401d406e0217b88f72107b3f525d6e47c7f9fa5070c0f8d51463dd0b6167",
+      "providers": 26,
+      "source_wheel_consumer_files": 2165,
+      "total_caller_keys": 204,
+      "all202prior_diagnostic_entries_preserved": true,
+      "checker_runs": 1,
+      "source_shadow": false
+    }
+  },
+  "prior_owner_evidence_and_boundaries": {
+    "target_native_evidence_ref": null,
+    "target_static_evidence_ref": null,
+    "remaining_boundary": {
+      "owner": "annotations/hou.pyi",
+      "needed": [
+        "validate matching installed-package callers on build 508",
+        "observe bounded build-508 runtime behavior"
+      ],
+      "other_usage_branches": "unvalidated"
+    }
+  },
+  "counts": {
+    "newly_typed_delta": 0,
+    "existing_signature_improvements": 1,
+    "property_annotation_improvements": 0,
+    "public_owner_discoveries": 0,
+    "historical_native_link_delta": 1,
+    "historical_installed_link_delta": 1,
+    "historical_native_links": 1274,
+    "historical_installed_links": 1328,
+    "cumulative_newly_typed_unique_owners": 166,
+    "unresolved_historical_identities": 498,
+    "saved_disposition_cohort": 499,
+    "new_target_native": 0,
+    "new_target_installed": 7,
+    "prior_public_cvar_lookup_domain_precision_projections": 1098,
+    "full_public_unique_owner_denominator": null,
+    "native_runs": 1,
+    "native_successful_children": 1,
+    "native_failed_parse_children": 0,
+    "native_target_calls": 5,
+    "native_setup_calls": 0,
+    "native_scene_mutating_setup_calls": 0,
+    "native_target_returns": 3,
+    "native_expected_TypeError_calls": 2,
+    "native_detached_template_constructions": 3,
+    "builds": 1,
+    "installations": 1,
+    "checker_runs": 4,
+    "failed_baseline_checks": 0,
+    "successful_baseline_checks": 1,
+    "failed_profile_aggregations": 0,
+    "profile_aggregations_recovered_without_checker_replay": 0,
+    "failed_prebuild_parser_attempts": 0
+  },
+  "completed_ratios": {
+    "corrected_existing_public_owners": "1/1",
+    "completed_native_children": "1/1",
+    "native_constructor_object_returns_and_exact_tags": "3/3",
+    "native_non_dict_argument_refusals": "2/2",
+    "native_supplied_inputs_preserved": "4/4",
+    "native_omitted_default_preserved": "1/1",
+    "installed_before_after_checks": "2/2",
+    "corrected_non_dict_mapping_false_acceptances": "2/2",
+    "installed_constructor_object_assertions": "3/3 (static only)",
+    "installed_invalid_argument_refusals": "3/3",
+    "focused_provider_paths": "2/2",
+    "source_wheel_installed_files": "2165/2165",
+    "preserved_installed_profiles": "2/2",
+    "caller_keys_per_profile": "204/204",
+    "prior_caller_keys_preserved_per_profile": "202/202",
+    "providers_per_profile": "26/26"
+  },
+  "limits": [
+    "The existing public hou.FloatParmTemplate.__init__ optional tags input changes from Mapping[str, str] to dict[str, str]. Its name, argument kind, optional default, every other constructor input and None return stay unchanged. The existing selected overlay merger and existing float-sequence postpass reproduce the shipped signature; complete AST comparisons preserve all other declarations. This is one existing-signature precision correction, zero newly typed owners and 166 cumulative first-time typed owners.",
+    "One licensed two-core child made five exact public FloatParmTemplate constructions, with zero setup constructors. Dictionary and dictionary-subclass tags with identical string entries returned exact public FloatParmTemplate objects and round-tripped exact tags. MappingProxyType and UserDict each raised TypeError. Omitted tags returned a FloatParmTemplate with empty tags. All four supplied inputs were preserved. Constructor object results do not directly observe the __init__ None return. Source bindings, scene, contexts, dirty state, environment, cleanup and license restoration passed. This does not establish every Mapping implementation, other constructor parameters or other constructors; no scene insertion, GUI or cooking ran. Setter observations were not substituted for constructor evidence.",
+    "The actual installed-before wheel accepted both non-dict mapping callers that this constructor independently refused. It also accepted dictionary/subclass/omitted-default assertions and retained a scalar-invalid diagnostic. The corrected installed wheel accepts three constructor-object assertions and refuses MappingProxyType, UserDict and the retained scalar. The scalar control is static only; it is not claimed as an additional native observation. Four checker processes comprise before, focused after and two preserved profiles. Static assertions do not execute the constructor; no failed baseline or repeated native run occurred.",
+    "One generated own wheel was built and installed offline without dependencies using uv with the explicit prepared consumer interpreter. System packages are disabled and unrelated package identities are unchanged. All 2,165 source/wheel/consumer files and 2,168 RECORD entries verify; only hou-stubs and RECORD changed, with public exports preserved. Actual hou and hrecipes.rtypes providers were checked. Both installed profiles retain all 202 previous caller keys and exact diagnostics and add two current keys, for 204 keys and 26 providers each. No checker replay or failed profile aggregation occurred. Source-shadow checks earn no installed credit; selected merger/postpass reproduction is not full SDK generation closure.",
+    "One first finite native link and one first installed static link attach to the existing canonical FloatParmTemplate constructor row: 1,274 native and 1,328 installed historical links. These usage measures remain separate from one precision correction, 166 first-time typed owners, 1,098 prior cvar projections and the unknown full public unique denominator. The frozen 499 disposition cohort is not 499 missing annotations; 498 historical identities and all four milestones remain open.",
+    "Current receipt facts derive once from actual reports and explicit compatibility aliases; every embedded task counter must equal actual counts. Unknown current fields fail classification before writing, while immutable history and operator authority remain exact. Receipt drift prevention remains UNPROVEN without an untouched holdout. No native or checker run is repeated for receipt changes."
+  ],
+  "raw_evidence_fingerprints": {
+    "external-evidence/float-constructor-tag-mappings-publication-inputs-20261210.json": "3526e12a37789bd1d60b081b2b4f91bfad86af515da09f1652ca6491b94d109a",
+    "external-evidence/float-constructor-tag-mappings-publication-review-20261210.json": "2dd37c55c6bb61dbee648343123547e37ff234eb95b4ce2ebbec2fd51f9dc96e",
+    "external-evidence/float-constructor-tag-mappings-issue-readback-20261210.json": "f486ece8fdb5db2db7667ec4291447dea42f768ef8992672b25a4533f83cb8ca",
+    "external-evidence/float-constructor-tag-mappings-inputs-20261210.json": "ccfc06f9e69cec8a39861f26875acf9bf8f9424e0d8044f83e878d5d85ee1c6d",
+    "external-evidence/float-constructor-tag-mappings-native-execution-review-20261210.json": "fbc03d5e684963cde8189fbcdd86496752c7455f6022c9e576b2412c172535b4",
+    "external-evidence/float-constructor-tag-mappings-native-run-result-20261210.json": "c269fbace4073e47cbc5034994ee1d099163ea8ca41499a720353aecba3cc3a5",
+    "external-evidence/float-constructor-tag-mappings-baseline-inputs-20261210.json": "22c5940af93b9543652410646a4ed5f864251ee96bd1b4ab4e62105011c0d7c2",
+    "external-evidence/float-constructor-tag-mappings-baseline-execution-review-20261210.json": "08d98f1fdc14c2945c28c0d6dd9a18cd69093f3ba567ea300142327e9e189c35",
+    "external-evidence/float-constructor-tag-mappings-implementation-inputs-20261210.json": "28840e80de04d469512a396e622a427d4a9ae3741aea73447d2d9d6c54d9a0c8",
+    "external-evidence/float-constructor-tag-mappings-implementation-review-20261210.json": "be32b65cf0606fc916a208a81c06870f4d017123c6163d10254c11b5cf362d7f",
+    "external-evidence/float-constructor-tag-mappings-wheel-checks-20261210.json": "56f037ec8f45ef6eea475e74c93d5da4e9585814e46f498f2012602990bb31c4",
+    "external-evidence/float-constructor-tag-mappings-candidate-installed-inputs-20261210.json": "080a669e2b83c5dafb05e5112758f9a588f9000970589cb191bb57d1c976d44a",
+    "external-evidence/float-constructor-tag-mappings-candidate-installed-execution-review-20261210.json": "c8b99b3ae5cfffaf3def6ce6ce0af93dd27014f9cee640265579115baf1da756",
+    "external-evidence/float-constructor-tag-mappings-install-20261210.json": "2e01d450be106ef75130159f0ebe52298a5e2b59dde23a044f4f17e7e6480566",
+    "external-evidence/float-constructor-tag-mappings-installed-outcomes-20261210.json": "6d3a7bc1a49cbce3466d3deeb6e8b1820699e30933f1a2d01eb14dbb61101b0f",
+    "external-evidence/float-constructor-tag-mappings-outcome-review-20261210.json": "48716fff06986ae35a0b6b414bc2d15e61f93f006255374d7b988d8f1c0e5b2c",
+    "external-evidence/float-constructor-tag-mappings-d0d8508c051247c38e10dec2d097f689/native.json": "125d7a1f38e06c4b672e1ac7982de2cb2b9e47f2778d82f628f2489049fa7e82",
+    "external-evidence/float-constructor-tag-mappings-d0d8508c051247c38e10dec2d097f689/native.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "external-evidence/float-constructor-tag-mappings-d0d8508c051247c38e10dec2d097f689/receipt.json": "b2f63c1a4246da746b5fd715fc548accfef8f5033115658b8fbf46740efbf934",
+    "external-evidence/float-constructor-tag-mappings-baseline-installed-20261210/report.json": "026abf9b8792bf096b5abee136ebd65d81925025ef351e7c9732008c51e18535",
+    "external-evidence/float-constructor-tag-mappings-baseline-installed-20261210/stdout": "6e8e87ac3e8ffd080d13f96ddbb35a715e10f3c02caeb1080bdc915cb95238f9",
+    "external-evidence/float-constructor-tag-mappings-baseline-installed-20261210/stderr": "305a18260760290d50dbacb5d31f7191247cc2aa0ba59cd3b455ab910f3740de",
+    "external-evidence/float-constructor-tag-mappings-baseline-installed-20261210/process.json": "5255889e073950db14363c64e5d74ec0fc0091618a3623bb1e108a16de56cf87",
+    "external-evidence/float-constructor-tag-mappings-candidate-installed-20261210/report.json": "36c426e46da8f8ff3c29ecee2d1730d6c30a0e9da1e9a76b042c6ecdff8e213e",
+    "external-evidence/float-constructor-tag-mappings-candidate-installed-20261210/stdout": "06d7142ce043979153704cc2c052196ccc8428c5f250668bb8d3d654ab750671",
+    "external-evidence/float-constructor-tag-mappings-candidate-installed-20261210/stderr": "2ce6e4c1122717387cabe5a783d39ccc3842e0d3f599a7ab08c6cf8528720b88",
+    "external-evidence/float-constructor-tag-mappings-candidate-installed-20261210/process.json": "52411954eb637abc31214ffd5b4f2f1089368721ec4178b10321049dfa426f83",
+    "external-evidence/float-constructor-tag-mappings-final-regression-installed-20261210/report.json": "811b210fd50fd7d9dbc277d117c418f44254d76cbaf2e29837c92ed32f1b9516",
+    "external-evidence/float-constructor-tag-mappings-default-regression-installed-20261210/report.json": "bf12401d406e0217b88f72107b3f525d6e47c7f9fa5070c0f8d51463dd0b6167",
+    "external-evidence/float-constructor-tag-mappings-final-regression-installed-20261210/installed-callers.stdout": "536785f3fb787c28e531dd2117efc349ca7179dbac58c306c73ba2bbf2fb18ed",
+    "external-evidence/float-constructor-tag-mappings-final-regression-installed-20261210/installed-callers.stderr": "43114dd607550db5e936bbce6973effd12d9d77e7b025fe6525b2a7e14678c30",
+    "external-evidence/float-constructor-tag-mappings-default-regression-installed-20261210/installed-callers.stdout": "83655fdd00d0f887abe8b205d23c06fab9c01525813984610c332d09c3295b57",
+    "external-evidence/float-constructor-tag-mappings-default-regression-installed-20261210/installed-callers.stderr": "19732954bc548ae298a457f6e45260d141611d556f801700f19938aa3321ad64",
+    "external-evidence/float-constructor-tag-mappings-wheel-20261210/overlay-merge-report.json": "0912806abf5efcc7d978b393ce92d25b17ec5cd5f0c09883aa1365404f426e99",
+    "external-evidence/float-constructor-tag-mappings-wheel-20261210/source-projections.json": "c32e5212bdf5ceabe77f9c5c6ad58ca652322a8e5744baa6062aaf8f267efb00",
+    "external-evidence/float-constructor-tag-mappings-wheel-20261210/overlay-before.pyi": "a6d5bc5caa34939384a5c2f35b8bae71e1364a648713e649157b23feb79499f9",
+    "external-evidence/float-constructor-tag-mappings-wheel-20261210/shipped-before.pyi": "cb073c0b7ff433e2585042a5470bbbbf9afc8378df7f71bf4ae67141fed35aa0",
+    "external-evidence/float_constructor_tag_mappings_native.py": "6594d15821557c3df3a1f067492ca60597d7acc0ef343fca02225166bffef23b",
+    "external-evidence/run_float_constructor_tag_mappings_native.py": "e7568cf7cb494067e728bb77c2bd85e382e12c4c3cf6e811a23ce7e9742419af",
+    "external-evidence/check_float_constructor_tag_mappings_baseline.py": "764db776957c91b54b75151d0414cdf32757c477c2d7a7a40f1a764f3a9c2d88",
+    "external-evidence/float_constructor_tag_mappings_baseline_positive.py": "d050276b4bce0eddfb2b2d453c7416045a41394ae789743c8bd21971b0696f17",
+    "external-evidence/float_constructor_tag_mappings_baseline_negative.py": "52f619e290b6855717d8468df5e356ce77f0d1dbf79b1d9e6e5af745c20136c5",
+    "external-evidence/float_constructor_tag_mappings_positive.py": "5e69502ea6f51d0bbf7467be5dcf5a7742fa2a47e8347d38c6eb6a10ee107c15",
+    "external-evidence/float_constructor_tag_mappings_negative.py": "50fb58de70305c27dede7364fa3ded51413d6d656d0b1e9ba2b121785786b5c5",
+    "external-evidence/project_float_constructor_tag_mappings.py": "895f0865d69266ebd143c151fd25b3c6ad3add6cbb4e925868ab5cbfbb9c53e5",
+    "external-evidence/project_float_constructor_tag_mappings_candidate.py": "712a3a7205e205f240f15b89e637cce9c63adadfefbfc1cff18bd98f76f28e1c",
+    "external-evidence/implement_float_constructor_tag_mappings.py": "d0f2ec29b2256dfe7706881e38a6deb7874e6c4e13fa4a3a403c9e0baaada262",
+    "external-evidence/install_and_check_float_constructor_tag_mappings.py": "fae0b447432a5557c3df2a0eda4d7f80961bee4b1313834964675108b4c5fd63",
+    "external-evidence/external-evidence/float-parm-template-tag-constructor-static-route-assessment-20261210.json": "2301973c22388c39e168d9442cf5b3ce14b5d18ed00a4f26b7e523bf0c894e0a",
+    "external-evidence/external-evidence/float-constructor-tag-mappings-selection-question-20261210.json": "0aa6dbcc527bdbfd83d3aa305bdf7f1f95709356c107b438ba328ef12b76cc89",
+    "houdini/annotation_overlays.py": "f5d8584287b9d53bfbee85c8742cecc0d9e8c6fa7fa25787beff1748cf9d2ac1",
+    "houdini/stubgen_houdini.py": "ae586a8bdb8194eb696177aadfefde29c264f932d497f4b7b9b1993b0930f4e8",
+    "external-evidence/float-constructor-tag-mappings-preimplementation-projection-20261210.json": "36a775d5b0d6fa09e9fa83a78f6457010bef55f8001811861e4bf2c318a356c6",
+    "external-evidence/record_float_constructor_tag_mappings.py": "108edde2f2c774b631c5dc8bb4e3b75cd417c2e2143e80b96248424efc7f8538"
+  },
+  "next_action": "At the next task-selection boundary assess the independently established seven-constructor tags family (Int/String/Toggle/Button/Menu/Folder/Label) for one coherent per-owner native discriminator and a single combined validation candidate if outcomes justify corrections. Static routes are candidates, not accepted defects; do not duplicate the completed scout or transfer Float evidence. Continue the full public hou+pdg goal autonomously; full public unique inventory and all four milestones remain open. Preserve sole source custody, medium review and resource caps; no unchanged native/checker replay."
+}

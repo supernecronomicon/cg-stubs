@@ -39626,7 +39626,7 @@ class FloatParmTemplate(ParmTemplate):
 
     """
     thisown: bool
-    def __init__(self, name: str, label: str, num_components: int, default_value: _FloatSequence = ..., min: float = ..., max: float = ..., min_is_strict: bool = ..., max_is_strict: bool = ..., look: EnumValue[parmLook] = ..., naming_scheme: EnumValue[parmNamingScheme] = ..., disable_when: str|None = ..., is_hidden: bool = ..., is_label_hidden: bool = ..., join_with_next: bool = ..., help: str|None = ..., script_callback: str|None = ..., script_callback_language: EnumValue[scriptLanguage] = ..., tags: Mapping[str, str] = ..., conditionals: Mapping[EnumValue[parmCondType], str] = ..., default_expression: Sequence[str] = ..., default_expression_language: Sequence[EnumValue[scriptLanguage]] = ...) -> None:
+    def __init__(self, name: str, label: str, num_components: int, default_value: _FloatSequence=..., min: float=..., max: float=..., min_is_strict: bool=..., max_is_strict: bool=..., look: EnumValue[parmLook]=..., naming_scheme: EnumValue[parmNamingScheme]=..., disable_when: str | None=..., is_hidden: bool=..., is_label_hidden: bool=..., join_with_next: bool=..., help: str | None=..., script_callback: str | None=..., script_callback_language: EnumValue[scriptLanguage]=..., tags: dict[str, str]=..., conditionals: Mapping[EnumValue[parmCondType], str]=..., default_expression: Sequence[str]=..., default_expression_language: Sequence[EnumValue[scriptLanguage]]=...) -> None:
         """
 
         __init__(self, name, label, num_components, default_value=(), min=0.0,
