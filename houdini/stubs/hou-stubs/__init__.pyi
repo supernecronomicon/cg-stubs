@@ -19754,7 +19754,35 @@ class OpNodeTypeCategory(NodeTypeCategory):
     def __hash__(self) -> int: ...
     def __eq__(self, other: object) -> bool: ...
     def __ne__(self, other: object) -> bool: ...
-    def createDigitalAsset(self, name: str | None = None, hda_file_name: str | None = None, description: str | None = None) -> OpNodeType:
+    @typing.overload
+    def createDigitalAsset(self, name: None=None, hda_file_name: str | None=None, description: str | None=None) -> None:
+        """
+
+        createDigitalAsset(self, name=None, hda_file_name=None,
+        description=None) -> NodeType
+
+            Create a digital asset in this category. Use
+            hou.Node.createDigitalAsset instead as the representative node will
+            setup the metadata properly.
+
+
+            name
+                The name of the node type that the new digital asset will
+                define. If None, nothing is done.
+
+            hda_file_name
+                The name of the hda file where Houdini will save the digital
+                asset. If None Houdini will use
+                $HOME/houdiniX.Y/hda/OPcustom.hda.
+
+            description
+                The name that will appear in the tab menu. If None, Houdini will
+                use the name for the description.
+
+
+        """
+    @typing.overload
+    def createDigitalAsset(self, name: str, hda_file_name: str | None=None, description: str | None=None) -> OpNodeType:
         """
 
         createDigitalAsset(self, name=None, hda_file_name=None,
