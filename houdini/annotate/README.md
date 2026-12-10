@@ -5590,3 +5590,22 @@ Newly typed owners, signature improvements, discoveries and native/installed own
 Evidence: `tests/integration/qt-first-yield-evidence.json`.
 
 Resume: Assess a coherent bounded continuation of the required public hou.qt loader from this observed first initializer. Avoid one wheel or PR per bundled extension. This result does not admit later recursion, a wrapper import or graphical startup. Continue the full public hou/pdg goal autonomously under sole medium review and existing resource limits.
+
+
+## Reject reference-following flags when clearing a parameter
+
+One existing hou.Parm.set input contract is corrected: clearing with None accepts an omitted or None reference-following flag, while explicit Boolean flags are rejected. All non-None value types and the existing language argument branch remain available. One signature precision improvement; zero newly typed owners, 166 cumulative first-time owners.
+
+One disposable native child passed 16 target calls in 13.52 seconds: 14 None returns and two exact SDK-source OperationFailed exceptions. Thirty-two parameter geometry readbacks verify clear, retention and non-None controls. Owned node cleanup, scene/context preservation, source custody, process exit and licensed endpoint restoration pass. This is finite geometry-parameter evidence, not every Parm.set value or expression branch.
+
+Before the correction the actual installed checker accepted two forbidden explicit Boolean-flag calls alongside two valid omitted/None-flag controls. The new generated wheel passes ten installed return assertions and rejects four forbidden calls: those two keyword forms plus two added positional controls. Six assertions have matching native forms; four positional/language/union assertions preserve static domains only. Two 228-key profiles preserve all 226 prior keys with 26 actual providers including hou and hrecipes.rtypes. All 2,165 source/wheel/installed package files and 2,168 wheel RECORD entries match.
+
+Exactly one local generated wheel was built and installed offline without dependencies or builds into the existing isolated uv-managed consumer. Interpreter identity, disabled system packages, unrelated distributions and wheel hash are preserved. Standing own-package approval applies; third-party dependencies still require explicit approval. Historical a178 approval requests remain canceled and superseded, not pending.
+
+Two unexecuted native packets were rejected and corrected before the sole native run. Three SDK-free raw-recording failure controls pass; an intermediate control naming error and pure projection expectation error are preserved off tree. Native-time annotation bytes were recovered afterward from the exact captured Git object; immutable native plans retain their historical mutable-path pins. No fresh native run was used to repair records.
+
+One historical owner gains native and installed links, bringing separate totals to 1,327 and 1,383; newer-target links remain 2 and 9. These are evidence links, not full public coverage. The full unique denominator remains unknown; 498 historical mappings are not 498 missing annotations. Inventory, annotation precision, native/installed usage and generation/packaging completion milestones all remain open.
+
+Completed ratios: {"actual_providers_per_profile": "26/26", "caller_keys_per_profile": "228/228", "expected_OperationFailed": "2/2", "expected_returns": "14/14", "forbidden_boolean_flag_refusals": "4/4", "installed_positive_assertions": "10/10", "native_backed_installed_forms": "6/10; remaining four are static preservation controls", "native_child": "1/1", "parameter_geometry_readbacks": "32/32", "preserved_installed_profiles": "2/2", "prior_keys_per_profile": "226/226", "source_wheel_installed_files": "2165/2165", "target_calls": "16/16", "wheel_RECORD_entries": "2168/2168"}.
+
+Resume: Assess the next concrete public annotation-precision or finite public-inventory completion lead under sole medium review. Preserve the qualified Qt loader and failed serializer limits; no unchanged native retry. Continue autonomously with standing managed own-wheel authority. Full unique public denominator remains unknown; 498 historical correspondences and all four completion milestones remain open.
