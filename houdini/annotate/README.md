@@ -5798,3 +5798,24 @@ Annotations,generated stubs and public map bytes are unchanged. Zero newly typed
 Completed ratios: {"SDK_free_controls": "26/26", "deferred_QtWebView_skip": "1/1", "extension_import_returns": "51/51;second child replay is setup only", "extension_provider_identity_checks": "51/51", "final_child_cache_guards": "161/161", "full_public_unique_denominator": "unknown", "metadata_import_returns": "2/2", "metadata_provider_identity_checks": "2/2", "native_children": "1/2 complete;original failed fence remains incomplete", "reused_installed_profiles": "2/2 at original scope;zero new runs", "scripts_package_fence": "1/1;not imported or resumed"}.
 
 Resume: Assess the remaining scripts/support package yields together under the exact required hou.qt wrapper walk,including source initializers and unqualified fallback routes. Choose one coherent supported continuation;do not infer normal-wrapper or full public inventory completion. Continue the full public goal autonomously.
+
+
+## Finish walking the required Qt package list
+
+The controlled package walk required by public hou.qt reached its actual end. It requested the final qualified scripts and support packages,then observed exhaustion after guarded unqualified fallbacks. This omits real hutil.PySide alias/global writes and does not establish public hou.qt registration.
+
+One capped child completed in 49.19 seconds. Both package providers,returned identities and unqualified lookup results matched. Each fallback produced the expected missing-name error and two source-bound Python callback entries with None returns. The final support resumption ended with actual StopIteration. There were 63 next attempts after the first yield,including that final exhaustion attempt,and 169 fresh cache guards. Support was already loaded before the tail:its return is preserved-identity evidence,not fresh initializer execution.
+
+The support request retained the checked existing Shiboken module and VoidPtr export beforehand. Both source export and support alias matched that retained object afterward;it was not invoked. No child tool,application,event loop,widget/window construction or normal wrapper alias write was requested. Transitive native effects are not excluded. Opaque native feature/lazy callback and ordinary-import slots remain trusted SDK state.
+
+The accepted extension and metadata imports and first QtAsyncio fallback were replayed as necessary setup without new credit. The earlier failed-fence child belongs to the previous task and remains incomplete in immutable evidence;it is not a new run here. The pre-import export review rejection and exact packet preimages are archived. SDK-free controls reject replaced exports,unobserved exhaustion and non-import StopIteration failures.
+
+Scene,context,source,process and license preservation passed. Each temporary observer was restored. All five selected before/after metadata comparisons were true within their bounded scope;this does not prove unchanged all-native state,graphical readiness or normal wrapper execution.
+
+Eleven SDK-free tail/export controls and eighteen exact profile controls passed. No checker,build,byte recheck or installation ran. The previously installed generated wheel and two 232-key regression profiles with 26 checked providers retain their original scopes under standing managed own-wheel approval;there is no installed Qt usage claim.
+
+Annotations,generated stubs and map bytes are unchanged. Zero newly typed owners,signature improvements,public discoveries or native/installed usage links. Cumulative first-time typing remains 166;historical links remain 1334 native and 1390 installed,new-target links 2 native and 9 installed. There are 498 unresolved historical correspondences,not 498 proven missing annotations. The full unique-owner denominator remains unknown,and all four completion milestones remain open.
+
+Completed ratios: {"SDK_free_controls": "29/29", "actual_walker_exhaustion": "1/1", "current_native_children": "1/1 bounded completion", "expected_missing_name_errors": "2/2", "fresh_cache_guards": "169/169", "full_public_unique_denominator": "unknown", "qualified_package_provider_identity_checks": "2/2", "qualified_tail_package_returns": "2/2", "retained_VoidPtr_export_identity": "1/1;not invoked", "reused_installed_profiles": "2/2 at original scope;zero new runs", "source_bound_tail_Python_entries": "4/4", "tail_callback_None_returns": "4/4", "unqualified_module_absence_and_None_resolution": "2/2"}.
+
+Resume: Assess normal wrapper registration and remaining hou.qt Python/native import dependencies as one source-supported public-discovery continuation. Reuse the completed controlled walk without unchanged retries. Do not execute unassessed UI/native code or claim full public inventory completion;continue the full goal autonomously.
