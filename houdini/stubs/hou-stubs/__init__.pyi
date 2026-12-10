@@ -85408,7 +85408,7 @@ class SopVerb(OpVerb):
 
 
         """
-    def executeAtTime(self, dest: Geometry, inputs: Sequence[Geometry], time: float, add_time_dep: bool) -> None:
+    def executeAtTime(self, dest: Geometry, inputs: Sequence[Geometry | None], time: float, add_time_dep: bool) -> None:
         """
 
         executeAtTime(self, destgeo, inputgeolist, time, add_time_dep)
