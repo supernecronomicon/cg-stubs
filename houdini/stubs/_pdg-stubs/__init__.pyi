@@ -4202,7 +4202,7 @@ class Graph(AttributeOwner):
 
         Deletes all work items in the graph
         """
-    def node(self, arg0: str) -> Node | None:
+    def node(self, arg0: str) -> Node | PyNode | None:
         """node(self: _pdg.Graph, arg0: str) -> PDG_Node
 
         Looks up a node in the graph by it's name
@@ -4235,7 +4235,7 @@ class Graph(AttributeOwner):
         Returns a port reference for a give node and port name, in
         the format node.port
         """
-    def nodes(self) -> list[Node]:
+    def nodes(self) -> list[Node | PyNode]:
         """nodes(self: _pdg.Graph) -> list
 
         Returns the list of nodes in the graph
