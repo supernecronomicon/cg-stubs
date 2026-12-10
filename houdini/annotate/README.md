@@ -5735,3 +5735,24 @@ Annotations,generated stubs and map bytes unchanged. Zero newly typed owners,pre
 Completed ratios: {"SDK_free_controls": "10/10", "actual_prefix_yields": "7/7;setup only", "conditional_resumption": "0/1;not admitted", "effective_unqualified_lookup": "0/1;guard refused before lookup", "full_public_unique_denominator": "unknown", "necessary_extension_steps": "6/6;setup only", "necessary_qualified_package": "1/1;setup only", "next_yield_imports": "0", "owned_native_child": "0/1 native pass;process/source/license preservation passed", "package_source_provider_matches": "4/4;setup only", "reused_installed_profiles": "2/2 at original scope;zero new runs"}.
 
 Resume: Continue issue735 through exact installed PySide/shiboken feature-import provider/delegation assessment. Embedded Python source documents a C hook and original-import fallback,but live hook identity remains unproved. Prepare the smallest discriminating metadata check only after sole review;do not relax on name alone or retry unchanged. Continue full public goal autonomously.
+
+
+## Resolve the first Qt package name without executing it
+
+The public hou.qt dependency uses hutil.PySide and unqualified pkgutil recursion. This continuation observes only the effective top-level QtAsyncio spec lookup;original issue735 walker-resumption acceptance remains open.
+
+One capped resolution-only child completed in 14.25 seconds. Actual outcome:absent_spec_stopped. One lookup,zero generator resumption or target import. Seven prefix yields,six extension steps and one qualified package replay are setup only. Original13.73-second guard child remains failed/incomplete and immutable;this changed source-supported resolution check does not convert it into a pass.
+
+The controlled prefix omits real wrapper qualified alias/global writes and is not normal-wrapper equivalence. Active PySide builtin hook metadata is observed only,not accepted as ordinary import or delegated C/Python callback identity.
+
+Actual util/bootstrap code and effective top-level path/importer cache are guarded. Unsupported cached importers are refused without invocation;cachedNone differs from absent. Applicable cache identities/path entries are rechecked immediately before lookup. Spec metadata is recorded without loader execution;None is a current controlled-state observation,not universal module absence.
+
+All five selected metadata comparisons are retained individually. Scene/context/source/process/license preservation passed. No event-loop/policy/task/future construction,application query,widget or graphical startup requested;application state remains unobserved. Module additions are bounded observations,not full transitive safety proof.
+
+Eight SDK-free controls passed;the initial unexecuted resolution packet lacked a top-level cached-importer guard and its exact NoGo/bytes are archived. No checker,byte recheck,build or installation ran. Retained ownwheel23049cf6641792c16e526506e82cba28ad45a1e5ac55dd98f4363d246eb2bda0,Face focused proof andtwo232-key/26-provider profiles retain originalscope under standing managed own-wheel approval.
+
+Annotations,generated stubs and map bytes unchanged. Zero newly typed owners,precision improvements,public discoveries or usage links. Cumulative166;historical links1334/1390,newer2/9;498historicalcorrespondences. Full unique denominator unknown and all four completion milestones open.
+
+Completed ratios: {"SDK_free_controls": "8/8", "actual_prefix_yields": "7/7;setup only", "effective_unqualified_lookup": "1/1", "full_public_unique_denominator": "unknown", "necessary_extension_steps": "6/6;setup only", "necessary_qualified_package": "1/1;setup only", "original_guard_child": "0/1 complete;immutable", "owned_resolution_child": "1/1", "package_source_provider_matches": "4/4;setup only", "reused_installed_profiles": "2/2 at original scope;zero new runs", "selected_metadata_equalities": "5/5;observed,not universally required", "target_loader_execution": "0", "walker_resumption": "0;not admitted"}.
+
+Resume: Assess the actual effective spec outcome before selecting continuation of issue735. A present spec needs exactprovider/source assessment;None leaves active feature-import delegation and one walker-resumption prerequisite open. Do not infer that unexecuted hook is ordinary or accept originalfailedchild. Continue concrete public discovery/annotation repairs autonomously under sole review/caps.
