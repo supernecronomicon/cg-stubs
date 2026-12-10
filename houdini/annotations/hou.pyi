@@ -7805,6 +7805,8 @@ class logging:
 class SopVerb:
     @replace
     def execute(self, dest: Geometry, inputs: Sequence[Geometry | None]) -> None: ...
+    @replace
+    def executeAtTime(self, dest: Geometry, inputs: Sequence[Geometry | None], time: float, add_time_dep: bool) -> None: ...
 
 
 class HDAModule:
