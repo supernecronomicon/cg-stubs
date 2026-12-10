@@ -34395,7 +34395,7 @@ class crowds:
 
         '''
     @staticmethod
-    def replaceAgentDefinitions(geometry: Geometry, new_definition_map: Mapping[AgentDefinition, AgentDefinition], group: str = ..., group_type: EnumValue[geometryType] = ...) -> None:
+    def replaceAgentDefinitions(geometry: Geometry, new_definition_map: dict[AgentDefinition, AgentDefinition], group: str = ..., group_type: EnumValue[geometryType] | None = ...) -> None:
         '''
 
         replaceAgentDefinitions(geometry, new_definition_map, group = \\"\\",
