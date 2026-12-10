@@ -5606,7 +5606,7 @@ class Port:
         The evaluated expression as an bool for a particular index
         """
     @overload
-    def evaluateBool(self, arg0: WorkItem, arg1: int) -> bool:
+    def evaluateBool(self, arg0: WorkItem | None, arg1: int) -> bool:
         """evaluateBool(*args, **kwargs)
         Overloaded function.
 
@@ -5663,7 +5663,7 @@ class Port:
         The evaluated expression as a float for a particular index
         """
     @overload
-    def evaluateFloat(self, arg0: WorkItem, arg1: int) -> float:
+    def evaluateFloat(self, arg0: WorkItem | None, arg1: int) -> float:
         """evaluateFloat(*args, **kwargs)
         Overloaded function.
 
@@ -5720,7 +5720,7 @@ class Port:
         The evaluated expression as an int for a particular index
         """
     @overload
-    def evaluateInt(self, arg0: WorkItem, arg1: int) -> int:
+    def evaluateInt(self, arg0: WorkItem | None, arg1: int) -> int:
         """evaluateInt(*args, **kwargs)
         Overloaded function.
 
@@ -5778,7 +5778,7 @@ class Port:
         respect to a specific work item, without expression expansion
         """
     @overload
-    def evaluateRawString(self, arg0: WorkItem, arg1: int) -> str:
+    def evaluateRawString(self, arg0: WorkItem | None, arg1: int) -> str:
         """evaluateRawString(*args, **kwargs)
         Overloaded function.
 
@@ -5837,7 +5837,7 @@ class Port:
         respect to a specific work item
         """
     @overload
-    def evaluateString(self, arg0: WorkItem, arg1: int) -> str:
+    def evaluateString(self, arg0: WorkItem | None, arg1: int) -> str:
         """evaluateString(*args, **kwargs)
         Overloaded function.
 
