@@ -5714,3 +5714,24 @@ Annotations, generated stubs and public map bytes are unchanged. Newly typed own
 Completed ratios: {"SDK_free_interruption_controls": "11/11", "actual_yields": "7/7", "already_loaded_identity_controls": "2/2", "full_public_unique_denominator": "unknown", "matching_loaded_providers": "6/6", "new_installed_public_owners": "0", "new_native_public_owners": "0", "owned_native_child": "1/1", "package_source_provider_matches": "4/4", "qualified_extension_steps": "6/6", "qualified_package_return": "1/1;no later generator resumption", "reused_installed_profiles": "2/2 at original scope;zero new runs", "selected_metadata_equalities": "5/5;observed,not required universally equal"}.
 
 Resume: Assess the actual post-qualified-package state and exact pkgutil unqualified-recursion boundary before any generator resumption. Use the saved actual module/cache/path facts to define a discriminating bounded proposal;do not infer ImportError from an old physical comparison or sys.modules absence. Continue concrete public discovery and supported annotation repairs autonomously with sole review,resource bounds and no new dependency. Full unique public denominator and all four completion milestones remain open.
+
+
+## Check the Qt loader first unqualified package lookup
+
+The public hou.qt dependency uses hutil.PySide and its unqualified pkgutil package recursion. This task remains incomplete:an actual import-hook prerequisite prevented its first effective lookup.
+
+One capped child exited1 after 13.73 seconds,complete=false. The actual built-in import function was named __feature_import__ with moduleNone,so the ordinary-import guard refused before find_spec or next. Seven prefix yields,six extension steps and one qualified package return are necessary setup,not new owner acceptance. Zero successful native children,one incomplete child;no unchanged retry.
+
+The controlled prefix omits real wrapper qualified alias/global writes and is not normal-wrapper equivalence. The observed hook name/type do not by themselves identify its native provider or prove fallback delegation.
+
+The saved import guard records all actual checks before asserting. No lookup,resumption,handled callback error or next yield occurred. Finally captured zero added module names for this boundary. Original failure/log/receipt/exercise hashes remain immutable;incomplete cannot become a pass through narrower wording.
+
+Scene/context/source/process/license preservation passed. No event-loop/policy/task/future construction,application query,widget or graphical startup was requested;application state remains unobserved. After-snapshot comparisons were not reached and are not claimed.
+
+Ten SDK-free controls passed;they test branch fences and exception recording,not SDK behavior. No checker,byte recheck,build or installation ran. Retained own wheel23049cf6641792c16e526506e82cba28ad45a1e5ac55dd98f4363d246eb2bda0,Face focused proof and two232-key/26-provider profiles keep original scope under standing managed own-wheel approval.
+
+Annotations,generated stubs and map bytes unchanged. Zero newly typed owners,precision improvements,public discoveries or usage links. Cumulative166;historical links1334/1390,newer2/9;498 historical correspondences. Full unique denominator unknown and all four completion milestones open.
+
+Completed ratios: {"SDK_free_controls": "10/10", "actual_prefix_yields": "7/7;setup only", "conditional_resumption": "0/1;not admitted", "effective_unqualified_lookup": "0/1;guard refused before lookup", "full_public_unique_denominator": "unknown", "necessary_extension_steps": "6/6;setup only", "necessary_qualified_package": "1/1;setup only", "next_yield_imports": "0", "owned_native_child": "0/1 native pass;process/source/license preservation passed", "package_source_provider_matches": "4/4;setup only", "reused_installed_profiles": "2/2 at original scope;zero new runs"}.
+
+Resume: Continue issue735 through exact installed PySide/shiboken feature-import provider/delegation assessment. Embedded Python source documents a C hook and original-import fallback,but live hook identity remains unproved. Prepare the smallest discriminating metadata check only after sole review;do not relax on name alone or retry unchanged. Continue full public goal autonomously.
