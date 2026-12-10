@@ -5819,3 +5819,24 @@ Annotations,generated stubs and map bytes are unchanged. Zero newly typed owners
 Completed ratios: {"SDK_free_controls": "29/29", "actual_walker_exhaustion": "1/1", "current_native_children": "1/1 bounded completion", "expected_missing_name_errors": "2/2", "fresh_cache_guards": "169/169", "full_public_unique_denominator": "unknown", "qualified_package_provider_identity_checks": "2/2", "qualified_tail_package_returns": "2/2", "retained_VoidPtr_export_identity": "1/1;not invoked", "reused_installed_profiles": "2/2 at original scope;zero new runs", "source_bound_tail_Python_entries": "4/4", "tail_callback_None_returns": "4/4", "unqualified_module_absence_and_None_resolution": "2/2"}.
 
 Resume: Assess normal wrapper registration and remaining hou.qt Python/native import dependencies as one source-supported public-discovery continuation. Reuse the completed controlled walk without unchanged retries. Do not execute unassessed UI/native code or claim full public inventory completion;continue the full goal autonomously.
+
+
+## Check normal Qt wrapper registration
+
+The real unchanged hutil.PySide initializer imported and registered all 62 expected module aliases. This closes normal wrapper registration as a concrete dependency of public hou.qt;the public hou.qt implementation and its complete unique-owner inventory remain unproved.
+
+One capped child completed in 14.24 seconds. All 62 module aliases matched both wrapper globals and sys.modules and their expected provider bytes. QAction and QActionGroup identities matched. No selected Qt alias modules were present before the wrapper request;transitive preloading within that request was not measured per alias,so this is not proof of 62 fresh initializers. All three selected path/hook comparisons passed.
+
+The actual Qt6 branch,empty __all__,parent binding and deferred QtWebView tuple matched. QtWebView remained absent from the relevant module/global bindings. The actual standard resolver found no unqualified QtAsyncio,scripts or support module before the request. Module-table writes are expected:159 new names were captured within the 512-name bound, including 62 registered aliases. Full raw alias/provider and module tables remain in the pinned native result rather than duplicated here.
+
+The wrapper ran with its default walker and ImportError handling,without replaced hooks,resolvers,walkers or injected callbacks. No hutil.Qt/public hou.qt import,widget/window/application/event-loop constructor or deferred export was requested. Transitive/native effects remain possible;opaque feature/lazy native state is trusted SDK state. Selected metadata and preservation checks do not establish graphical readiness or all-native-state invariance.
+
+Scene,context,source,process and license preservation passed. Execution review caught a missing finalizer observations field and missing partial-alias failure capture before any SDK run. Exact rejected preimages are archived. Eleven SDK-free controls include the actual reused finalizer baseline failure/current-schema success and partial import/check/capture error preservation. No failed native child occurred.
+
+No checker,build,byte recheck or installation ran. The current generated wheel 23049cf6641792c16e526506e82cba28ad45a1e5ac55dd98f4363d246eb2bda0 and two retained 232-key profiles with 26 providers preserve their original scope under standing managed own-wheel approval. This creates no installed Qt usage proof.
+
+Annotations,generated stubs and public map bytes are unchanged. Zero newly typed owners,precision improvements,public discoveries or native/installed usage links. Cumulative first-time typing remains 166; historical links remain 1334 native and 1390 installed, and new-target links remain 2 native and 9 installed. The 498 unresolved historical correspondences are not 498 proven missing types. Full unique public-owner denominator remains unknown;all four completion milestones remain open.
+
+Completed ratios: {"SDK_free_controls": "11/11", "action_identities": "2/2", "current_native_children": "1/1 bounded completion", "full_public_unique_denominator": "unknown", "normal_wrapper_import": "1/1", "partial_alias_capture": "62/62", "reused_installed_profiles": "2/2 at original scope;zero new runs", "selected_path_metadata_comparisons": "3/3", "stored_alias_provider_and_identity_checks": "62/62", "unqualified_absent_module_and_None_spec_prerequisites": "3/3"}.
+
+Resume: Assess the concrete hutil.Qt compatibility initializer and remaining hou.qt Python/native registration as a meaningful grouped public-discovery continuation. Fence actual QtSiteConfig and optional module resolution,binding selection and native version-call prerequisites before execution. Reuse accepted normal-wrapper proof without unchanged retries;continue full public hou/pdg goal autonomously.
